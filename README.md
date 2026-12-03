@@ -29,4 +29,20 @@ Approximate combined listens across Spotify, Apple Music, YouTube and Last.fm.
 
 Albums live in `data/albums.js`. After adding some, run `node tools/sort-catalog.js` to check them and sort the file by genre, newest release first.
 
-The weekly top 5 lives in `data/weekly.js`, overall (`any`) and per genre. "New this week" is worked out from the release dates in `data/albums.js`.
+The weekly top 5 comes from Billboard's weekly album charts. To refresh it, run `python3 tools/update-weekly.py` (needs `pip install beautifulsoup4`). It writes `data/weekly.js`.
+
+| Genre | Billboard chart |
+|---|---|
+| Any genre | Billboard 200 |
+| Rock | Top Rock Albums |
+| Pop | none (Billboard has no pop albums chart) |
+| Hip-Hop | Top Rap Albums |
+| R&B / Soul | Top R&B Albums |
+| Jazz | Jazz Albums |
+| Electronic | Top Dance/Electronic Albums |
+| Indie / Alternative | Top Alternative Albums |
+| Country / Folk | Top Country Albums |
+| Metal | Top Hard Rock Albums (Billboard has no metal chart) |
+| Latin | Top Latin Albums |
+
+Chart albums that are also in the catalog link to their card; the rest run a search when clicked. "New this week" is worked out from the release dates in `data/albums.js`.

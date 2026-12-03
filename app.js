@@ -381,8 +381,10 @@
     );
   }
 
-  function tableRow(cells, album) {
-    const tr = el("tr", album ? { class: "link", onclick: () => openInSearch(album) } : {},
+  // Rows open the album's card; chart albums not in the catalog run a search instead.
+  function tableRow(cells, album, query) {
+    const open = album ? () => openInSearch(album) : query ? () => runSearch(query) : null;
+    const tr = el("tr", open ? { class: "link", onclick: open } : {},
       ...cells.map((c) => (c instanceof Node ? c : el("td", {}, c))));
     return tr;
   }
@@ -396,17 +398,19 @@
     const weekly = window.DJ_WEEKLY_TOP || { charts: {} };
     const top = (weekly.charts?.[genre] || []).slice(0, 5);
     $("#top-title").textContent = `Top 5 this week${label}`;
+    const chartName = weekly.chartNames?.[genre];
     $("#top-sub").textContent = weekly.weekOf
-      ? `Week of ${fmtDate(weekly.weekOf + "T00:00:00")}${weekly.source ? " · " + weekly.source : ""}`
+      ? [chartName && weekly.source && !chartName.startsWith(weekly.source) ? `${weekly.source} ${chartName}` : chartName || weekly.source,
+         `chart dated ${fmtDate(weekly.weekOf + "T00:00:00")}`].filter(Boolean).join(" · ")
       : "";
     const topBox = $("#top-table");
     topBox.innerHTML = "";
     if (!top.length) {
-      topBox.append(el("p", { class: "empty" }, "This week's chart hasn't been added yet."));
+      topBox.append(el("p", { class: "empty" }, weekly.notes?.[genre] || "This week's chart hasn't been added yet."));
     } else {
       topBox.append(table(["#", "Album", "Artist"], top.map((t, i) => {
         const a = t.albumId ? findAlbum(t.albumId) : null;
-        return tableRow([el("td", { class: "rank" }, String(i + 1)), t.title, t.artist], a);
+        return tableRow([el("td", { class: "rank" }, String(i + 1)), t.title, t.artist], a, `${t.title} ${t.artist}`);
       })));
     }
 
@@ -431,6 +435,12 @@
         tableRow([a.title, a.artist, shortDate(new Date(a.releaseDate + "T12:00:00")), binFor(a.popularity)?.label || ""], a)
       )));
     }
+  }
+
+  function runSearch(query) {
+    showTab("search");
+    $("#search-input").value = query;
+    $("#search-form").requestSubmit();
   }
 
   function openInSearch(album) {
