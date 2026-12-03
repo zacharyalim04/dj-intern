@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DJ INTERN</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>DJ INTERN</h1>
+    <nav>
+      <button class="tab active" data-tab="dashboard">Dashboard</button>
+      <button class="tab" data-tab="search">Search</button>
+      <button class="tab" data-tab="diary">Diary</button>
+      <button class="tab" data-tab="history">History</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="dashboard" class="panel active">
+      <div class="controls">
+        <label>Genre
+          <select id="genre-select"></select>
+        </label>
+        <label>Popularity
+          <select id="pop-select"></select>
+        </label>
+        <button id="new-rec" class="primary">New recommendation</button>
+      </div>
+      <div id="rec-card"></div>
+    </section>
+
+    <section id="search" class="panel">
+      <form id="search-form" class="controls">
+        <input id="search-input" type="search" placeholder="Search an album or artist" autocomplete="off">
+        <button class="primary" type="submit">Search</button>
+      </form>
+      <div id="search-results"></div>
+      <div id="search-card"></div>
+    </section>
+
+    <section id="diary" class="panel">
+      <h2>Diary</h2>
+      <p class="hint">Albums you've liked, with your rating and notes.</p>
+      <div id="diary-list"></div>
+    </section>
+
+    <section id="history" class="panel">
+      <h2>Recommendation history</h2>
+      <div id="history-list"></div>
+    </section>
+  </main>
+
+  <script src="data/albums.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
