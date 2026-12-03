@@ -219,6 +219,7 @@
       }
     }
 
+    renderWeekly();
     const target = $("#rec-card");
     if (!album) {
       target.innerHTML = "";
@@ -361,6 +362,75 @@
       ));
     });
     list.append(wrap);
+  }
+
+  // ---------- Weekly tables (follow the genre dropdown) ----------
+  function weekRange() {
+    const end = new Date();
+    end.setHours(23, 59, 59, 999);
+    const start = new Date(end);
+    start.setDate(end.getDate() - 6);
+    start.setHours(0, 0, 0, 0);
+    return { start, end };
+  }
+
+  function table(headers, rows) {
+    return el("table", {},
+      el("thead", {}, el("tr", {}, ...headers.map((h) => el("th", {}, h)))),
+      el("tbody", {}, ...rows)
+    );
+  }
+
+  function tableRow(cells, album) {
+    const tr = el("tr", album ? { class: "link", onclick: () => openInSearch(album) } : {},
+      ...cells.map((c) => (c instanceof Node ? c : el("td", {}, c))));
+    return tr;
+  }
+
+  function renderWeekly() {
+    const genre = genreSelect.value;
+    const label = genre === ANY ? "" : ` in ${genre}`;
+    const shortDate = (d) => d.toLocaleDateString(undefined, { month: "short", day: "numeric" });
+
+    // Top 5
+    const weekly = window.DJ_WEEKLY_TOP || { charts: {} };
+    const top = (weekly.charts?.[genre] || []).slice(0, 5);
+    $("#top-title").textContent = `Top 5 this week${label}`;
+    $("#top-sub").textContent = weekly.weekOf
+      ? `Week of ${fmtDate(weekly.weekOf + "T00:00:00")}${weekly.source ? " · " + weekly.source : ""}`
+      : "";
+    const topBox = $("#top-table");
+    topBox.innerHTML = "";
+    if (!top.length) {
+      topBox.append(el("p", { class: "empty" }, "This week's chart hasn't been added yet."));
+    } else {
+      topBox.append(table(["#", "Album", "Artist"], top.map((t, i) => {
+        const a = t.albumId ? findAlbum(t.albumId) : null;
+        return tableRow([el("td", { class: "rank" }, String(i + 1)), t.title, t.artist], a);
+      })));
+    }
+
+    // New this week (last 7 days, from the catalog)
+    const { start, end } = weekRange();
+    const fresh = catalog
+      .filter((a) => genre === ANY || a.genre === genre)
+      .filter((a) => {
+        const d = new Date(a.releaseDate + "T12:00:00");
+        return d >= start && d <= end;
+      })
+      .sort((a, b) => b.releaseDate.localeCompare(a.releaseDate))
+      .slice(0, 5);
+    $("#new-title").textContent = `New this week${label}`;
+    $("#new-sub").textContent = `Released ${shortDate(start)} – ${shortDate(end)}`;
+    const newBox = $("#new-table");
+    newBox.innerHTML = "";
+    if (!fresh.length) {
+      newBox.append(el("p", { class: "empty" }, "No new albums here this week yet."));
+    } else {
+      newBox.append(table(["Album", "Artist", "Released", "Popularity"], fresh.map((a) =>
+        tableRow([a.title, a.artist, shortDate(new Date(a.releaseDate + "T12:00:00")), binFor(a.popularity)?.label || ""], a)
+      )));
+    }
   }
 
   function openInSearch(album) {

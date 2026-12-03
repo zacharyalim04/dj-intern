@@ -138,6 +138,23 @@ textarea { width: 100%; min-height: 90px; resize: vertical; }
 .row-stars { color: var(--pink); }
 #search-results { margin-bottom: 18px; }
 
+.weekly { display: grid; gap: 24px; margin-top: 32px; }
+.weekly h2 { font-size: 1.15rem; margin-bottom: 4px; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(232, 69, 139, 0.08);
+}
+th, td { text-align: left; padding: 9px 12px; }
+th { background: var(--pink-soft); color: var(--pink-dark); font-size: 0.85rem; }
+tbody tr + tr td { border-top: 1px solid var(--bg); }
+tr.link { cursor: pointer; }
+tr.link:hover td { background: #fff7fb; }
+td.rank { color: var(--pink); font-weight: 700; width: 2.5em; }
+
 @media (max-width: 520px) {
   .card-top { flex-direction: column; }
 }
