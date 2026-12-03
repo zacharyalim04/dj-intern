@@ -22,7 +22,7 @@ body {
 header {
   background: var(--pink);
   color: #fff;
-  padding: 16px 20px 0;
+  padding: calc(16px + env(safe-area-inset-top)) 20px 0;
   text-align: center;
 }
 header h1 {
@@ -156,5 +156,16 @@ tr.link:hover td { background: #fff7fb; }
 td.rank { color: var(--pink); font-weight: 700; width: 2.5em; }
 
 @media (max-width: 520px) {
-  .card-top { flex-direction: column; }
+  header h1 { font-size: 1.5rem; margin-bottom: 8px; }
+  nav { flex-wrap: nowrap; gap: 0; }
+  .tab { padding: 9px 10px; font-size: 0.95rem; }
+  main { padding: 16px 12px 48px; }
+  .controls label { flex: 1 1 40%; }
+  .controls select { width: 100%; }
+  #new-rec { width: 100%; }
+  .card { padding: 16px; }
+  .cover { width: 84px; height: 84px; font-size: 1.6rem; }
+  .card-top { gap: 14px; }
+  .card h3 { font-size: 1.2rem; }
+  th, td { padding: 8px; font-size: 0.9rem; }
 }
