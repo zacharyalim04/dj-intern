@@ -4109,6 +4109,26 @@ window.DJ_ALBUMS = [
     "history": "The Sensational Alex Harvey Band were a Scottish rock band from Glasgow, led by the theatrical singer Alex Harvey. Next mixes hard rock, glam and cabaret, and its title track is a dramatic cover of a Jacques Brel song about soldiers. Their wild live shows made them one of Britain's most exciting bands of the 1970s."
   },
   {
+    "id": "thin-lizzy-vagabonds-of-the-western-world",
+    "title": "Vagabonds of the Western World",
+    "artist": "Thin Lizzy",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Thin Lizzy were an Irish rock band from Dublin, led by singer and bassist Phil Lynott. Vagabonds of the Western World was their third album and the last with guitarist Eric Bell. It mixes hard rock with Irish folk and storytelling, and includes \"The Rocker\", one of their early classics."
+  },
+  {
+    "id": "horslips-the-tain",
+    "title": "The Táin",
+    "artist": "Horslips",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Horslips were an Irish rock band from Dublin who mixed rock with traditional Irish music, using fiddles, pipes and concertina alongside electric guitars. The Táin is a concept album based on the Irish epic Táin Bó Cúailnge, about a war over a prize bull. It helped create Celtic rock."
+  },
+  {
     "id": "lou-reed-transformer",
     "title": "Transformer",
     "artist": "Lou Reed",
@@ -4509,6 +4529,16 @@ window.DJ_ALBUMS = [
     "history": "Roy Harper is an English singer-songwriter and guitarist admired by Led Zeppelin, who named \"Hats Off to (Roy) Harper\" after him. Stormcock has just four long songs with complex acoustic guitar, orchestra and angry, poetic lyrics. Jimmy Page plays guitar on it under a fake name."
   },
   {
+    "id": "pink-fairies-never-never-land",
+    "title": "Never Never Land",
+    "artist": "Pink Fairies",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Pink Fairies were an English rock band from London's Ladbroke Grove underground scene, known for playing free concerts and their close ties to Hawkwind. Never Never Land was their debut album and mixes heavy, druggy psychedelic rock with long jams and proto-punk energy. It later influenced punk and space rock bands."
+  },
+  {
     "id": "led-zeppelin-led-zeppelin-iii",
     "title": "Led Zeppelin III",
     "artist": "Led Zeppelin",
@@ -4749,6 +4779,16 @@ window.DJ_ALBUMS = [
     "history": "Atomic Rooster were an English rock band led by organist Vincent Crane, who had played with the Crazy World of Arthur Brown. Death Walks Behind You mixes heavy organ riffs, dark moods and blues-rock guitar. Its cover uses a painting by the poet William Blake, and it includes \"Tomorrow Night\", a British hit."
   },
   {
+    "id": "taste-on-the-boards",
+    "title": "On the Boards",
+    "artist": "Taste",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Taste were an Irish blues rock trio from Cork, led by guitarist and singer Rory Gallagher. On the Boards was their second and final studio album, mixing heavy blues rock with jazz touches and Gallagher's saxophone. The band split soon after, and Gallagher went on to a famous solo career."
+  },
+  {
     "id": "the-rolling-stones-let-it-bleed",
     "title": "Let It Bleed",
     "artist": "The Rolling Stones",
@@ -4947,6 +4987,46 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Procol Harum were an English rock band from London, led by singer and pianist Gary Brooker with lyricist Keith Reid. A Salty Dog is a sea-themed album mixing rock, blues and orchestral arrangements. Its title song, with seagull sounds and a full orchestra, is often named their finest moment after \"A Whiter Shade of Pale\"."
+  },
+  {
+    "id": "spooky-tooth-spooky-two",
+    "title": "Spooky Two",
+    "artist": "Spooky Tooth",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Spooky Tooth were an English rock band led by singers and keyboard players Gary Wright and Mike Harrison. Spooky Two mixes heavy blues rock with soulful vocals and organ. It includes \"Better by You, Better Than Me\", later covered by Judas Priest, and is seen as their best album."
+  },
+  {
+    "id": "free-tons-of-sobs",
+    "title": "Tons of Sobs",
+    "artist": "Free",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Free were an English blues rock band from London, with singer Paul Rodgers and guitarist Paul Kossoff, and band members still in their teens. Tons of Sobs was their debut album, recorded quickly and cheaply, with raw, heavy blues and lots of space. They soon had a huge hit with \"All Right Now\"."
+  },
+  {
+    "id": "humble-pie-as-safe-as-yesterday-is",
+    "title": "As Safe as Yesterday Is",
+    "artist": "Humble Pie",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Humble Pie were an English rock band formed by Steve Marriott of the Small Faces and Peter Frampton of the Herd. As Safe as Yesterday Is was their debut album and mixes heavy blues rock with folk and country touches. Some critics have called its title track an early example of heavy metal."
+  },
+  {
+    "id": "mott-the-hoople-mott-the-hoople",
+    "title": "Mott the Hoople",
+    "artist": "Mott the Hoople",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mott the Hoople were an English rock band from Herefordshire, led by singer Ian Hunter. Their debut album was produced by Guy Stevens and opens with an instrumental version of the Kinks' \"You Really Got Me\". It mixes Dylan-style rock with heavy guitars. They later had a big hit with David Bowie's \"All the Young Dudes\"."
   },
   {
     "id": "the-rolling-stones-beggars-banquet",
@@ -5429,6 +5509,16 @@ window.DJ_ALBUMS = [
     "history": "Blossom Toes were an English psychedelic band from London, managed by Giorgio Gomelsky, who also worked with the Yardbirds. We Are Ever So Clean is a playful, whimsical album full of odd sounds, orchestras and very English humor. It sold little at the time but later became a cult classic of British psychedelia."
   },
   {
+    "id": "traffic-mr-fantasy",
+    "title": "Mr. Fantasy",
+    "artist": "Traffic",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Traffic were an English rock band formed by Steve Winwood after he left the Spencer Davis Group, with Dave Mason, Jim Capaldi and Chris Wood. Mr. Fantasy was their debut album, written partly at a cottage in the countryside, and mixes psychedelic pop, folk, jazz and soul. Its title song became one of their classics."
+  },
+  {
     "id": "the-beatles-revolver",
     "title": "Revolver",
     "artist": "The Beatles",
@@ -5607,6 +5697,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Dave Clark Five were an English beat group from Tottenham in north London, led by drummer Dave Clark. Glad All Over was their first American album and includes the title song, a stomping hit with pounding drums that knocked the Beatles' \"I Want to Hold Your Hand\" from the top of the British charts."
+  },
+  {
+    "id": "manfred-mann-the-five-faces-of-manfred-mann",
+    "title": "The Five Faces of Manfred Mann",
+    "artist": "Manfred Mann",
+    "releaseDate": "1964",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Manfred Mann were an English band from London, named after their South African-born keyboard player, with Paul Jones as singer. Their debut album mixes rhythm and blues, jazz and soul covers with a tight, organ-driven sound. They soon had big hits like \"Do Wah Diddy Diddy\" and \"Pretty Flamingo\"."
   },
   {
     "id": "the-searchers-meet-the-searchers",
