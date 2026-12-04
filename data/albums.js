@@ -40949,6 +40949,16 @@ window.DJ_ALBUMS = [
     "history": "Gillian Welch is an American singer and songwriter who works with her partner David Rawlings, playing old-time Appalachian folk and country. Revival was her debut album, produced by T Bone Burnett, with spare acoustic arrangements and songs that sound decades old. It includes \"Orphan Girl\" and was nominated for a Grammy."
   },
   {
+    "id": "johnny-cash-unchained",
+    "title": "Unchained",
+    "artist": "Johnny Cash",
+    "releaseDate": "1996",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Cash was an American country singer from Arkansas known as the Man in Black. Unchained was his second album with producer Rick Rubin, recorded with Tom Petty and the Heartbreakers as his backing band. It includes covers of Soundgarden's \"Rusty Cage\" and Beck's \"Rowboat\" and won a Grammy."
+  },
+  {
     "id": "emmylou-harris-wrecking-ball",
     "title": "Wrecking Ball",
     "artist": "Emmylou Harris",
@@ -41097,6 +41107,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Joe Diffie was an American country singer from Oklahoma, known for his strong voice and good-humored songs. Honky Tonk Attitude includes \"Prop Me Up Beside the Jukebox (If I Die)\" and \"John Deere Green\", about a boy who paints a love message on a water tower. It became one of his best-selling albums."
+  },
+  {
+    "id": "willie-nelson-across-the-borderline",
+    "title": "Across the Borderline",
+    "artist": "Willie Nelson",
+    "releaseDate": "1993",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Willie Nelson is an American country singer from Abbott, Texas. Across the Borderline was produced mostly by Don Was and features guests including Bob Dylan, Paul Simon, Sinéad O'Connor and Bonnie Raitt. It mixes his own songs with covers of Simon, Peter Gabriel and Lyle Lovett."
   },
   {
     "id": "george-strait-pure-country",
@@ -41739,6 +41759,16 @@ window.DJ_ALBUMS = [
     "history": "John Anderson is an American country singer from Florida with a distinctive twangy, drawling voice. Wild & Blue includes the title track and \"Swingin'\", a bouncy, funny song about young love on a front porch swing that became one of the biggest country hits of the 1980s. He later had a comeback in the early 1990s."
   },
   {
+    "id": "willie-nelson-always-on-my-mind",
+    "title": "Always on My Mind",
+    "artist": "Willie Nelson",
+    "releaseDate": "1982",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Willie Nelson is an American country singer and songwriter from Abbott, Texas. Always on My Mind is an album of cover songs, produced by Chips Moman. Its title song, first recorded by others including Elvis Presley, became one of his biggest hits and won Grammys, including Song of the Year for its writers."
+  },
+  {
     "id": "ricky-skaggs-waitin-for-the-sun-to-shine",
     "title": "Waitin' for the Sun to Shine",
     "artist": "Ricky Skaggs",
@@ -41787,6 +41817,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "George Strait is an American country singer from Texas, often called the King of Country. Strait Country was his debut album, bringing back a traditional honky-tonk and western swing sound at a time when country was becoming more pop. It includes his first hit, \"Unwound\"."
+  },
+  {
+    "id": "merle-haggard-big-city",
+    "title": "Big City",
+    "artist": "Merle Haggard",
+    "releaseDate": "1981",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Merle Haggard was an American country singer and songwriter from Oildale, California. Big City was recorded in a single night with his band, the Strangers, and has a loose, relaxed sound. It includes the title song, about a man tired of city life, and \"Are the Good Times Really Over\"."
+  },
+  {
+    "id": "the-oak-ridge-boys-fancy-free",
+    "title": "Fancy Free",
+    "artist": "The Oak Ridge Boys",
+    "releaseDate": "1981",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Oak Ridge Boys are an American country and gospel vocal group known for their four-part harmonies. Fancy Free was their most successful album, selling millions of copies. It includes \"Elvira\", their biggest hit, famous for the deep \"oom papa mow mow\" bass line sung by Richard Sterban."
   },
   {
     "id": "george-jones-i-am-what-i-am",
@@ -41987,6 +42037,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Emmylou Harris is an American singer from Alabama who sang with Gram Parsons before starting her solo career. Luxury Liner mixes country, rock and folk with her pure, clear voice and her talented Hot Band, featuring guitarist Albert Lee. It includes a version of Townes Van Zandt's \"Pancho and Lefty\"."
+  },
+  {
+    "id": "waylon-jennings-ol-waylon",
+    "title": "Ol' Waylon",
+    "artist": "Waylon Jennings",
+    "releaseDate": "1977",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Waylon Jennings was an American country singer from Texas. Ol' Waylon was a huge success at the height of the outlaw country movement and became one of the first country albums certified platinum. It includes \"Luckenbach, Texas (Back to the Basics of Love)\" with Willie Nelson."
+  },
+  {
+    "id": "dolly-parton-here-you-come-again",
+    "title": "Here You Come Again",
+    "artist": "Dolly Parton",
+    "releaseDate": "1977",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Dolly Parton is an American country singer, songwriter and actress from Tennessee. Here You Come Again moved her toward pop music and became her first album certified platinum. Its title song, written by Barry Mann and Cynthia Weil, was a big crossover hit and won a Grammy."
+  },
+  {
+    "id": "ronnie-milsap-it-was-almost-like-a-song",
+    "title": "It Was Almost Like a Song",
+    "artist": "Ronnie Milsap",
+    "releaseDate": "1977",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ronnie Milsap is an American country singer and pianist from North Carolina who was born almost completely blind. It Was Almost Like a Song mixes country with pop and soul. Its title song became one of his biggest hits, crossing over to the pop charts in America."
   },
   {
     "id": "ola-belle-reed-my-epitaph",
@@ -42227,6 +42307,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Joni Mitchell is a Canadian singer-songwriter from Alberta. The Hissing of Summer Lawns moved her toward jazz, with lyrics about life in wealthy American suburbs. It includes \"The Jungle Line\", which uses a recording of drummers from Burundi, an early example of sampling world music in pop."
+  },
+  {
+    "id": "waylon-jennings-dreaming-my-dreams",
+    "title": "Dreaming My Dreams",
+    "artist": "Waylon Jennings",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Waylon Jennings was an American country singer and guitarist from Littlefield, Texas, a leader of the outlaw country movement. Dreaming My Dreams was produced by Jack Clement and includes \"Are You Sure Hank Done It This Way\", a song questioning the Nashville music industry."
   },
   {
     "id": "dolly-parton-jolene",
@@ -43279,6 +43369,16 @@ window.DJ_ALBUMS = [
     "history": "Joni Mitchell is a Canadian singer-songwriter from Alberta. Song to a Seagull was her debut album, produced by David Crosby. It is divided into two parts about the city and the countryside, and its quiet songs feature only her voice, guitar and piano."
   },
   {
+    "id": "loretta-lynn-fist-city",
+    "title": "Fist City",
+    "artist": "Loretta Lynn",
+    "releaseDate": "1968",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Loretta Lynn was an American country singer from Butcher Hollow, Kentucky. Fist City is built around its title song, a bold warning to another woman to stay away from her husband. The song reached number one on the country chart, and the album shows her tough, honest songwriting."
+  },
+  {
     "id": "leonard-cohen-songs-of-leonard-cohen",
     "title": "Songs of Leonard Cohen",
     "artist": "Leonard Cohen",
@@ -43367,6 +43467,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bob Dylan is an American singer and songwriter from Minnesota, one of the most influential figures in popular music. John Wesley Harding was a quiet, stripped-back return after his motorcycle accident, with simple folk and country arrangements. It includes \"All Along the Watchtower\", later made famous by Jimi Hendrix."
+  },
+  {
+    "id": "merle-haggard-branded-man",
+    "title": "Branded Man",
+    "artist": "Merle Haggard",
+    "releaseDate": "1967",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Merle Haggard was an American country singer from Oildale, California, who spent time in San Quentin prison as a young man. Branded Man includes its title song, about an ex-convict who cannot escape his past, and \"I Threw Away the Rose\". Its raw, twangy sound helped create the Bakersfield style."
   },
   {
     "id": "fred-neil-fred-neil",
