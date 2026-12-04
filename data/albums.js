@@ -28519,6 +28519,16 @@ window.DJ_ALBUMS = [
     "history": "Ryan Bingham is an American singer-songwriter from New Mexico who grew up in Texas and rode in rodeos as a young man. His debut Mescalito mixes country, blues and folk with his raspy voice. He later won an Oscar for \"The Weary Kind\" from the film Crazy Heart."
   },
   {
+    "id": "brandi-carlile-the-story",
+    "title": "The Story",
+    "artist": "Brandi Carlile",
+    "releaseDate": "2007",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Brandi Carlile is an American singer-songwriter from Washington state known for her powerful voice. The Story was produced by T Bone Burnett and recorded mostly live with her band. Its title track, with her voice cracking with emotion, was used on Grey's Anatomy and made her famous."
+  },
+  {
     "id": "dixie-chicks-taking-the-long-way",
     "title": "Taking the Long Way",
     "artist": "Dixie Chicks",
@@ -28647,6 +28657,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Big & Rich are an American country duo of Big Kenny and John Rich from Nashville. Their debut mixes country with rock, rap and big party energy, and they called their style music without prejudice. It includes \"Save a Horse (Ride a Cowboy)\" and sold millions."
+  },
+  {
+    "id": "karine-polwart-faultlines",
+    "title": "Faultlines",
+    "artist": "Karine Polwart",
+    "releaseDate": "2004",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Karine Polwart is a Scottish folk singer-songwriter from near Stirling who studied philosophy before turning to music. Faultlines, her first solo album, mixes traditional folk with her own songs about history, politics and everyday life. It won Best Album at the BBC Radio 2 Folk Awards."
   },
   {
     "id": "brad-paisley-mud-on-the-tires",
@@ -28829,6 +28849,16 @@ window.DJ_ALBUMS = [
     "history": "Sara Evans is an American country singer from Missouri who grew up singing with her family band. Born to Fly was her most successful album and went double platinum. Its title track, about a farm girl dreaming of leaving home, became a number-one country hit."
   },
   {
+    "id": "the-be-good-tanyas-blue-horse",
+    "title": "Blue Horse",
+    "artist": "The Be Good Tanyas",
+    "releaseDate": "2000",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Be Good Tanyas are a Canadian folk trio from Vancouver of Frazey Ford, Samantha Parton and Trish Klein. Blue Horse mixes old-time Appalachian folk, blues and bluegrass with their soft, ghostly harmonies. Its song \"The Littlest Birds\" became their best-known song."
+  },
+  {
     "id": "faith-hill-breathe",
     "title": "Breathe",
     "artist": "Faith Hill",
@@ -28949,6 +28979,16 @@ window.DJ_ALBUMS = [
     "history": "Alison Krauss is an American bluegrass singer and fiddler from Illinois, backed by her band Union Station with dobro player Jerry Douglas. So Long So Wrong mixes traditional bluegrass with gentle, modern songs and her pure, light voice. It won the Grammy for Best Bluegrass Album."
   },
   {
+    "id": "kate-rusby-hourglass",
+    "title": "Hourglass",
+    "artist": "Kate Rusby",
+    "releaseDate": "1997",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kate Rusby is an English folk singer from Barnsley in South Yorkshire known for her soft, clear voice and her Yorkshire accent. Hourglass, her first solo album, mixes traditional English folk songs with her own. She became one of the most popular singers in the English folk scene."
+  },
+  {
     "id": "leann-rimes-blue",
     "title": "Blue",
     "artist": "LeAnn Rimes",
@@ -29007,6 +29047,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Son Volt were formed by Jay Farrar after the breakup of Uncle Tupelo. Trace mixes rough rock songs with quiet country ballads and lyrics about the American Midwest. \"Drown\" was a rock radio hit, and \"Windfall\" is often named one of the best alt-country songs."
+  },
+  {
+    "id": "alison-krauss-now-that-i-ve-found-you-a-collection",
+    "title": "Now That I've Found You: A Collection",
+    "artist": "Alison Krauss",
+    "releaseDate": "1995",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Alison Krauss is an American bluegrass singer and fiddler from Illinois. This collection gathered songs from her earlier albums along with new recordings, including her cover of Keith Whitley's \"When You Say Nothing at All\". It sold millions and introduced bluegrass to a huge new audience."
   },
   {
     "id": "robert-earl-keen-gringo-honeymoon",
@@ -29599,6 +29649,16 @@ window.DJ_ALBUMS = [
     "history": "Kate and Anna McGarrigle were sisters from Quebec, Canada, who sang folk songs in English and French with close harmonies. Their debut includes \"Heart Like a Wheel\", which Linda Ronstadt had already made famous, and \"Talk to Me of Mendocino\". Kate was the mother of Rufus and Martha Wainwright."
   },
   {
+    "id": "joan-armatrading-joan-armatrading",
+    "title": "Joan Armatrading",
+    "artist": "Joan Armatrading",
+    "releaseDate": "1976",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joan Armatrading is a British singer-songwriter born on the Caribbean island of Saint Kitts and raised in Birmingham, England. Her self-titled album, produced by Glyn Johns, mixes folk, rock and soul with her rich, deep voice. It includes \"Love and Affection\", her best-known song."
+  },
+  {
     "id": "bob-dylan-blood-on-the-tracks",
     "title": "Blood on the Tracks",
     "artist": "Bob Dylan",
@@ -29749,6 +29809,16 @@ window.DJ_ALBUMS = [
     "history": "Jackson Browne is an American singer-songwriter from California who wrote songs for other singers before going solo. Late for the Sky is about love, loss and the end of a relationship, with songs like \"Fountain of Sorrow\" and \"Before the Deluge\". Its cover was inspired by René Magritte's painting The Empire of Light."
   },
   {
+    "id": "ronnie-milsap-pure-love",
+    "title": "Pure Love",
+    "artist": "Ronnie Milsap",
+    "releaseDate": "1974",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ronnie Milsap is an American singer and pianist from North Carolina who was born almost completely blind and trained in classical music at a school for the blind. Pure Love includes its title track, written by Eddie Rabbitt, a number-one country hit. He later had many hits mixing country and pop."
+  },
+  {
     "id": "waylon-jennings-honky-tonk-heroes",
     "title": "Honky Tonk Heroes",
     "artist": "Waylon Jennings",
@@ -29877,6 +29947,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Harry Chapin was an American singer-songwriter from New York known for long story songs. His debut Heads & Tales includes \"Taxi\", about a cab driver who picks up his old girlfriend. Chapin was also a famous campaigner against world hunger and died in a car crash in 1981."
+  },
+  {
+    "id": "ricky-nelson-garden-party",
+    "title": "Garden Party",
+    "artist": "Ricky Nelson",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ricky Nelson was an American singer who became a teen idol in the 1950s on his family's TV show. On Garden Party, with his country rock group the Stone Canyon Band, the title track tells how he was booed at a Madison Square Garden oldies concert for playing new songs. It became one of his biggest hits."
   },
   {
     "id": "dolly-parton-coat-of-many-colors",
@@ -30019,6 +30099,36 @@ window.DJ_ALBUMS = [
     "history": "Don McLean is an American singer-songwriter from New Rochelle, New York. The title track of American Pie is an eight-minute song about \"the day the music died\", when Buddy Holly was killed in a plane crash, and the changes in America that followed. The album also includes \"Vincent\", about painter Vincent van Gogh."
   },
   {
+    "id": "charley-pride-charley-pride-sings-heart-songs",
+    "title": "Charley Pride Sings Heart Songs",
+    "artist": "Charley Pride",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Charley Pride was an American country singer from Mississippi who played baseball in the Negro Leagues before music. He became country music's first Black superstar. This album includes \"Kiss an Angel Good Mornin'\", which crossed over to the pop chart and became his biggest hit."
+  },
+  {
+    "id": "new-riders-of-the-purple-sage-new-riders-of-the-purple-sage",
+    "title": "New Riders of the Purple Sage",
+    "artist": "New Riders of the Purple Sage",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "New Riders of the Purple Sage were an American country rock band from the San Francisco Bay Area closely connected to the Grateful Dead. On their debut Jerry Garcia plays pedal steel guitar. Songs like \"Louisiana Lady\" mix country, rock and hippie culture."
+  },
+  {
+    "id": "commander-cody-and-his-lost-planet-airmen-lost-in-the-ozone",
+    "title": "Lost in the Ozone",
+    "artist": "Commander Cody and His Lost Planet Airmen",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Commander Cody and His Lost Planet Airmen were an American band from Michigan who moved to the San Francisco area, led by pianist George Frayne. Lost in the Ozone mixes country, western swing, boogie-woogie and rockabilly. It includes \"Hot Rod Lincoln\", which became a hit."
+  },
+  {
     "id": "cat-stevens-tea-for-the-tillerman",
     "title": "Tea for the Tillerman",
     "artist": "Cat Stevens",
@@ -30117,6 +30227,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Lynn Anderson was a singer from North Dakota whose mother was a country songwriter. The title song of this album, written by Joe South, was a crossover hit that reached the top 5 of the US pop chart and was popular around the world. It won her a Grammy."
+  },
+  {
+    "id": "conway-twitty-hello-darlin",
+    "title": "Hello Darlin'",
+    "artist": "Conway Twitty",
+    "releaseDate": "1970",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Conway Twitty was an American singer from Mississippi who first found fame as a rock and roll singer in the 1950s before turning to country. Hello Darlin' includes its title track, which opens with his famous spoken greeting and became one of his signature songs. He went on to have dozens of number-one country hits."
   },
   {
     "id": "nick-drake-five-leaves-left",
@@ -30227,6 +30347,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ralph McTell is an English folk singer and guitarist from Croydon, known for his fingerpicking blues guitar. Spiral Staircase includes the first version of \"Streets of London\", a gentle song about homeless and lonely people. He re-recorded it in 1974 and it became a huge UK hit."
+  },
+  {
+    "id": "poco-pickin-up-the-pieces",
+    "title": "Pickin' Up the Pieces",
+    "artist": "Poco",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Poco were an American band formed by Richie Furay and Jim Messina after Buffalo Springfield split up. Their debut mixes rock with country harmonies and Rusty Young's pedal steel guitar. It helped create country rock in Los Angeles alongside the Flying Burrito Brothers."
   },
   {
     "id": "glen-campbell-wichita-lineman",
@@ -30657,6 +30787,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Everly Brothers were Don and Phil Everly from Kentucky, famous for rock and roll hits like \"Bye Bye Love\". This album is a quiet set of old folk and country songs their father taught them, sung with just guitars and their perfect harmonies. It influenced Simon & Garfunkel and the Beatles."
+  },
+  {
+    "id": "bill-monroe-knee-deep-in-bluegrass",
+    "title": "Knee Deep in Bluegrass",
+    "artist": "Bill Monroe",
+    "releaseDate": "1958",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bill Monroe was an American mandolin player and singer from Kentucky known as the Father of Bluegrass; the style is named after his band, the Blue Grass Boys. Knee Deep in Bluegrass was his first long-playing album, full of high, lonesome singing and fast mandolin and fiddle playing."
   },
   {
     "id": "johnny-cash-johnny-cash-with-his-hot-and-blue-guitar",
