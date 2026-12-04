@@ -19479,6 +19479,16 @@ window.DJ_ALBUMS = [
     "history": "Brandy is an American R&B singer and actress from McComb, Mississippi. Afrodisiac was mostly produced by Timbaland, with sharp, unusual beats and layered vocals. It includes \"Talk About Our Love\" with Kanye West and \"Who Is She 2 U\", and is often seen as one of her most creative albums."
   },
   {
+    "id": "janet-jackson-damita-jo",
+    "title": "Damita Jo",
+    "artist": "Janet Jackson",
+    "releaseDate": "2004",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Janet Jackson is an American singer and dancer from Gary, Indiana. Damita Jo, named after her middle name, explores different sides of her personality, including romance and sex. It was released shortly after her controversial Super Bowl halftime show and includes \"All Nite (Don't Stop)\" and \"I Want You\"."
+  },
+  {
     "id": "alicia-keys-the-diary-of-alicia-keys",
     "title": "The Diary of Alicia Keys",
     "artist": "Alicia Keys",
@@ -19909,6 +19919,16 @@ window.DJ_ALBUMS = [
     "history": "TLC were an American R&B and pop group from Atlanta, made up of T-Boz, Left Eye and Chilli. FanMail has a futuristic, digital theme and includes \"No Scrubs\", a sharp song rejecting men with no money or ambition, and \"Unpretty\", about self-esteem. Both reached number one, and the album won Grammys."
   },
   {
+    "id": "mariah-carey-rainbow",
+    "title": "Rainbow",
+    "artist": "Mariah Carey",
+    "releaseDate": "1999",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Mariah Carey is an American singer from New York famous for her wide vocal range. Rainbow mixes pop ballads with hip-hop collaborations, featuring guests like Jay-Z, Snoop Dogg and Missy Elliott. It includes \"Heartbreaker\" and \"Thank God I Found You\", both number-one hits in America."
+  },
+  {
     "id": "lauryn-hill-the-miseducation-of-lauryn-hill",
     "title": "The Miseducation of Lauryn Hill",
     "artist": "Lauryn Hill",
@@ -19967,6 +19987,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Whitney Houston was an American singer from New Jersey, one of the best-selling and most admired vocalists ever. My Love Is Your Love mixes R&B, hip-hop and reggae with producers like Wyclef Jean and Missy Elliott. It includes \"It's Not Right but It's Okay\" and the title song, and won her a Grammy."
+  },
+  {
+    "id": "112-room-112",
+    "title": "Room 112",
+    "artist": "112",
+    "releaseDate": "1998",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "112 are an American R&B group from Atlanta, Georgia, signed to Sean Combs's Bad Boy Records. Room 112, their second album, has smooth, romantic songs with hip-hop production. It includes \"Love Me\" with Mase and \"Anywhere\" featuring Lil' Zane."
   },
   {
     "id": "janet-jackson-the-velvet-rope",
@@ -20169,6 +20199,26 @@ window.DJ_ALBUMS = [
     "history": "Babyface is an American singer, songwriter and producer from Indianapolis who wrote and produced hits for Whitney Houston, Boyz II Men and Toni Braxton. The Day is a warm, gentle album with guests including Stevie Wonder, Eric Clapton and Mariah Carey. It includes \"Every Time I Close My Eyes\"."
   },
   {
+    "id": "total-total",
+    "title": "Total",
+    "artist": "Total",
+    "releaseDate": "1996",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Total were an American R&B girl group from New Jersey, signed to Sean Combs's Bad Boy Records. Their self-titled debut album mixes R&B with hip-hop beats, with guests like the Notorious B.I.G. It includes \"Kissin' You\" and \"Can't You See\" featuring the Notorious B.I.G."
+  },
+  {
+    "id": "702-no-doubt",
+    "title": "No Doubt",
+    "artist": "702",
+    "releaseDate": "1996",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "702 are an American R&B girl group from Las Vegas, named after the city's area code. No Doubt, their debut album, mixes R&B and hip-hop with sweet harmonies. It includes \"Steelo\", produced with Missy Elliott, and \"Get It Together\", which reached the top ten in America."
+  },
+  {
     "id": "mariah-carey-daydream",
     "title": "Daydream",
     "artist": "Mariah Carey",
@@ -20297,6 +20347,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Des'ree is an English singer-songwriter from London of Caribbean descent. I Ain't Movin' mixes soul and pop with positive, uplifting lyrics. It includes \"You Gotta Be\", a song about strength and confidence that became a worldwide hit."
+  },
+  {
+    "id": "brownstone-from-the-bottom-up",
+    "title": "From the Bottom Up",
+    "artist": "Brownstone",
+    "releaseDate": "1994",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Brownstone were an American R&B girl group from Los Angeles, signed to Michael Jackson's MJJ Music label. From the Bottom Up, their debut album, mixes smooth harmonies with hip-hop soul. It includes \"If You Love Me\", which was nominated for a Grammy, and \"Grapevyne\"."
   },
   {
     "id": "jodeci-diary-of-a-mad-band",
@@ -20489,6 +20549,26 @@ window.DJ_ALBUMS = [
     "history": "Buddy Guy is an American blues guitarist from Louisiana who became a star of Chicago blues and influenced Jimi Hendrix and Eric Clapton. Damn Right, I've Got the Blues was a big comeback for him, with guests Eric Clapton, Jeff Beck and Mark Knopfler. It won a Grammy."
   },
   {
+    "id": "boyz-ii-men-cooleyhighharmony",
+    "title": "Cooleyhighharmony",
+    "artist": "Boyz II Men",
+    "releaseDate": "1991",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Boyz II Men are an American vocal group from Philadelphia famous for their smooth harmonies. Cooleyhighharmony, their debut album, mixes new jack swing with doo-wop style a cappella singing. It includes \"Motownphilly\" and their version of \"It's So Hard to Say Goodbye to Yesterday\"."
+  },
+  {
+    "id": "jodeci-forever-my-lady",
+    "title": "Forever My Lady",
+    "artist": "Jodeci",
+    "releaseDate": "1991",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jodeci were an American R&B group from Charlotte, North Carolina, made up of two pairs of brothers, K-Ci and JoJo Hailey and DeVante Swing and Mr. Dalvin. Forever My Lady, their debut album, mixes gospel-style singing with hip-hop attitude. It includes \"Come and Talk to Me\" and \"Stay\"."
+  },
+  {
     "id": "bell-biv-devoe-poison",
     "title": "Poison",
     "artist": "Bell Biv DeVoe",
@@ -20607,6 +20687,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Anita Baker is an American soul and jazz singer from Toledo, Ohio, raised in Detroit. Giving You the Best That I Got followed her breakthrough album Rapture and reached number one on the Billboard 200. Its title song won Grammy awards for both Best R&B Song and Best Female R&B Vocal Performance."
+  },
+  {
+    "id": "prince-lovesexy",
+    "title": "Lovesexy",
+    "artist": "Prince",
+    "releaseDate": "1988",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Prince was an American singer, songwriter and multi-instrumentalist from Minneapolis. Lovesexy was made after he cancelled the dark Black Album, and it is full of joyful, spiritual songs about good and evil. Its cover shows him nude on a bed of flowers, and it includes \"Alphabet St.\"."
   },
   {
     "id": "prince-sign-o-the-times",
@@ -20757,6 +20847,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Sade are an English band led by Nigerian-born singer Sade Adu, mixing soul, jazz and pop. Promise, their second album, reached number one in both the UK and America. Its smooth, elegant songs include \"The Sweetest Taboo\" and \"Is It a Crime\"."
+  },
+  {
+    "id": "prince-around-the-world-in-a-day",
+    "title": "Around the World in a Day",
+    "artist": "Prince",
+    "releaseDate": "1985",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Prince was an American singer and multi-instrumentalist from Minneapolis. Around the World in a Day followed his huge album Purple Rain and surprised fans with its colorful, psychedelic sound. It includes \"Raspberry Beret\" and \"Pop Life\" and reached number one in America."
   },
   {
     "id": "chaka-khan-i-feel-for-you",
@@ -21139,6 +21239,16 @@ window.DJ_ALBUMS = [
     "history": "Teddy Pendergrass was an American singer from Philadelphia who first became famous as the lead singer of Harold Melvin & the Blue Notes. Teddy was his third solo album and includes \"Come Go with Me\" and \"Turn Off the Lights\". His deep, passionate voice made him one of the biggest R&B stars of the late 1970s."
   },
   {
+    "id": "prince-prince",
+    "title": "Prince",
+    "artist": "Prince",
+    "releaseDate": "1979",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Prince was an American singer and multi-instrumentalist from Minneapolis. His self-titled second album was his breakthrough, with catchy funk, disco and soft rock songs. It includes \"I Wanna Be Your Lover\", which reached number one on the R&B chart, and \"I Feel for You\", later a big hit for Chaka Khan."
+  },
+  {
     "id": "marvin-gaye-here-my-dear",
     "title": "Here, My Dear",
     "artist": "Marvin Gaye",
@@ -21237,6 +21347,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Chaka Khan is an American singer from Chicago who first became famous with the funk band Rufus. Chaka was her first solo album, produced by Arif Mardin, and includes \"I'm Every Woman\", written by Ashford & Simpson, which became an anthem and was later covered by Whitney Houston."
+  },
+  {
+    "id": "prince-for-you",
+    "title": "For You",
+    "artist": "Prince",
+    "releaseDate": "1978",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Prince was an American singer and multi-instrumentalist from Minneapolis. For You was his debut album, released when he was nineteen. He wrote, produced, arranged and played every instrument on it himself. It includes \"Soft and Wet\", his first single, which reached the R&B top twenty."
   },
   {
     "id": "ann-sexton-the-beginning",
