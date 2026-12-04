@@ -5669,6 +5669,46 @@ window.DJ_ALBUMS = [
     "history": "Pink Floyd were an English rock band from London. Atom Heart Mother was their first number-one album in the UK. Its side-long title piece features a brass band and choir arranged with composer Ron Geesin, and its famous cover shows just a cow in a field, with no band name or title."
   },
   {
+    "id": "jimi-hendrix-band-of-gypsys",
+    "title": "Band of Gypsys",
+    "artist": "Jimi Hendrix",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jimi Hendrix was an American guitarist and singer from Seattle. Band of Gypsys was recorded live on New Year's Eve and New Year's Day 1969–70 at the Fillmore East in New York, with bassist Billy Cox and drummer Buddy Miles. It includes \"Machine Gun\", a long anti-war piece often called one of his greatest performances."
+  },
+  {
+    "id": "the-doors-morrison-hotel",
+    "title": "Morrison Hotel",
+    "artist": "The Doors",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Doors were an American rock band from Los Angeles led by singer Jim Morrison. Morrison Hotel returned to a raw, bluesy rock sound after their more orchestral previous album. It includes \"Roadhouse Blues\" and \"Peace Frog\", and is named after a real hotel in Los Angeles shown on its cover."
+  },
+  {
+    "id": "grateful-dead-workingman-s-dead",
+    "title": "Workingman's Dead",
+    "artist": "Grateful Dead",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Grateful Dead were an American rock band from San Francisco led by guitarist Jerry Garcia. Workingman's Dead moved from long psychedelic jams to short, country- and folk-influenced songs with close harmonies, influenced by Crosby, Stills & Nash. It includes \"Uncle John's Band\" and \"Casey Jones\"."
+  },
+  {
+    "id": "the-band-stage-fright",
+    "title": "Stage Fright",
+    "artist": "The Band",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Band were a Canadian-American rock group who first backed Bob Dylan. Stage Fright was recorded on a stage in Woodstock, New York, and has songs about fame and stage nerves. It includes the title song and \"The Shape I'm In\", both sung by Rick Danko and Richard Manuel."
+  },
+  {
     "id": "the-rolling-stones-let-it-bleed",
     "title": "Let It Bleed",
     "artist": "The Rolling Stones",
@@ -5929,6 +5969,26 @@ window.DJ_ALBUMS = [
     "history": "The Kinks were an English rock band from London, led by songwriter Ray Davies, known for witty songs about English life. Arthur was written as the music for a planned TV play about a working-class family. It includes \"Victoria\" and \"Shangri-La\" and is seen as one of their finest albums."
   },
   {
+    "id": "jefferson-airplane-volunteers",
+    "title": "Volunteers",
+    "artist": "Jefferson Airplane",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jefferson Airplane were an American rock band from San Francisco with singers Grace Slick and Marty Balin. Volunteers is their most political album, with songs about revolution and the counterculture. It includes the title song and \"We Can Be Together\", and features guests like Jerry Garcia and Stephen Stills."
+  },
+  {
+    "id": "creedence-clearwater-revival-bayou-country",
+    "title": "Bayou Country",
+    "artist": "Creedence Clearwater Revival",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Creedence Clearwater Revival were an American rock band from El Cerrito, California, led by John Fogerty. Bayou Country, their second album, has a swampy, Southern rock sound, although the band came from California. It includes \"Proud Mary\" and \"Born on the Bayou\"."
+  },
+  {
     "id": "the-rolling-stones-beggars-banquet",
     "title": "Beggars Banquet",
     "artist": "The Rolling Stones",
@@ -6187,6 +6247,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pink Floyd were an English rock band from London. A Saucerful of Secrets was their second album and the only one with all five members, as David Gilmour joined while founder Syd Barrett was leaving. Its long, spacey title track pointed to their later style, and it includes \"Set the Controls for the Heart of the Sun\"."
+  },
+  {
+    "id": "cream-wheels-of-fire",
+    "title": "Wheels of Fire",
+    "artist": "Cream",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cream were an English rock trio made up of Eric Clapton, Jack Bruce and Ginger Baker. Wheels of Fire is a double album with one studio disc and one live disc, and was the first double album to go platinum. It includes \"White Room\" and a live version of Robert Johnson's \"Crossroads\"."
   },
   {
     "id": "the-jimi-hendrix-experience-axis-bold-as-love",
@@ -6459,6 +6529,36 @@ window.DJ_ALBUMS = [
     "history": "The Doors were an American rock band from Los Angeles, led by the poetic, rebellious singer Jim Morrison. Strange Days was their second album, released the same year as their debut, and has dark, eerie songs like \"People Are Strange\", \"Love Me Two Times\" and the long, haunting \"When the Music's Over\"."
   },
   {
+    "id": "the-kinks-something-else-by-the-kinks",
+    "title": "Something Else by the Kinks",
+    "artist": "The Kinks",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Kinks were an English rock band from London led by Ray Davies. Something Else by the Kinks has gentle, witty songs about English life. It ends with \"Waterloo Sunset\", one of the most loved British songs of the 1960s, and also includes \"Death of a Clown\", written and sung by Dave Davies."
+  },
+  {
+    "id": "the-rolling-stones-between-the-buttons",
+    "title": "Between the Buttons",
+    "artist": "The Rolling Stones",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Rolling Stones are an English rock band from London. Between the Buttons has a lighter, more pop and music-hall-influenced sound, with Brian Jones playing many different instruments. The American version includes \"Ruby Tuesday\" and \"Let's Spend the Night Together\"."
+  },
+  {
+    "id": "the-byrds-younger-than-yesterday",
+    "title": "Younger Than Yesterday",
+    "artist": "The Byrds",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Byrds were an American rock band from Los Angeles, pioneers of folk rock and country rock. Younger Than Yesterday mixes folk rock with psychedelic and country sounds, and bassist Chris Hillman began writing songs for it. It includes \"So You Want to Be a Rock 'n' Roll Star\" and a cover of Bob Dylan's \"My Back Pages\"."
+  },
+  {
     "id": "the-beatles-revolver",
     "title": "Revolver",
     "artist": "The Beatles",
@@ -6579,6 +6679,16 @@ window.DJ_ALBUMS = [
     "history": "The Kinks were an English rock band from London led by Ray Davies. Face to Face was their first album made up entirely of Davies's songs, with sharp, funny stories about English life and social class. It includes \"Sunny Afternoon\", which reached number one in the UK."
   },
   {
+    "id": "cream-fresh-cream",
+    "title": "Fresh Cream",
+    "artist": "Cream",
+    "releaseDate": "1966",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cream were an English rock trio and one of the first supergroups, made up of Eric Clapton, Jack Bruce and Ginger Baker. Fresh Cream, their debut, mixes blues covers with original songs. It includes \"I Feel Free\" on some versions and \"Toad\", one of the first recorded rock drum solos."
+  },
+  {
     "id": "the-beatles-rubber-soul",
     "title": "Rubber Soul",
     "artist": "The Beatles",
@@ -6627,6 +6737,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Them were a band from Belfast, Northern Ireland, led by a young Van Morrison. Their debut album is tough, garage-style rhythm and blues. It includes \"Gloria\", with its simple three-chord riff, which became one of the most covered songs in rock, and \"Mystic Eyes\". Morrison soon left for a solo career."
+  },
+  {
+    "id": "the-who-my-generation",
+    "title": "My Generation",
+    "artist": "The Who",
+    "releaseDate": "1965",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Who are an English rock band from London with Roger Daltrey, Pete Townshend, John Entwistle and Keith Moon. My Generation, their debut album, is loud and energetic, influenced by American R&B. Its title song, with the line about hoping to die before getting old, became an anthem of youth rebellion."
   },
   {
     "id": "the-beatles-a-hard-day-s-night",
@@ -6707,6 +6827,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Beatles were an English rock band from Liverpool made up of John Lennon, Paul McCartney, George Harrison and Ringo Starr. With the Beatles was their second album, with a famous black-and-white cover photo by Robert Freeman. It includes \"All My Loving\" and Harrison's first song, \"Don't Bother Me\"."
+  },
+  {
+    "id": "the-beatles-please-please-me",
+    "title": "Please Please Me",
+    "artist": "The Beatles",
+    "releaseDate": "1963",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Beatles were an English rock band from Liverpool. Please Please Me, their debut album, was recorded mostly in one long day at Abbey Road Studios in London. It includes \"I Saw Her Standing There\", \"Love Me Do\" and their wild cover of \"Twist and Shout\", and spent thirty weeks at number one in the UK."
   },
   {
     "id": "dick-dale-and-his-del-tones-surfers-choice",
