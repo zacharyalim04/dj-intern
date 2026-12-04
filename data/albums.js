@@ -13339,6 +13339,36 @@ window.DJ_ALBUMS = [
     "history": "The D.O.C. is a rapper from Dallas, Texas, who moved to Los Angeles and wrote lyrics for N.W.A and Eazy-E. His debut, produced by Dr. Dre, shows off his sharp, skillful rapping on songs like \"It's Funky Enough\". Months after its release a car crash damaged his voice and ended his rapping career."
   },
   {
+    "id": "the-2-live-crew-as-nasty-as-they-wanna-be",
+    "title": "As Nasty as They Wanna Be",
+    "artist": "The 2 Live Crew",
+    "releaseDate": "1989",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The 2 Live Crew were a group from Miami led by Luther Campbell who played booming Miami bass music with very explicit lyrics. In 1990 a federal judge in Florida declared As Nasty as They Wanna Be legally obscene, and store owners were arrested for selling it. The ruling was later overturned in a famous free-speech case."
+  },
+  {
+    "id": "tone-loc-loc-ed-after-dark",
+    "title": "Lōc-ed After Dark",
+    "artist": "Tone Lōc",
+    "releaseDate": "1989",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tone Lōc is a rapper from Los Angeles known for his very deep, raspy voice. Lōc-ed After Dark reached number one in the US. It includes \"Wild Thing\" and \"Funky Cold Medina\", playful party songs co-written by Young MC, which became huge hits."
+  },
+  {
+    "id": "young-mc-stone-cold-rhymin",
+    "title": "Stone Cold Rhymin'",
+    "artist": "Young MC",
+    "releaseDate": "1989",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Young MC is a rapper born in London and raised in Queens, New York, who studied economics at the University of Southern California. Stone Cold Rhymin' includes \"Bust a Move\", a funny, catchy song about trying to find love on the dance floor, which won a Grammy."
+  },
+  {
     "id": "slick-rick-the-great-adventures-of-slick-rick",
     "title": "The Great Adventures of Slick Rick",
     "artist": "Slick Rick",
@@ -13439,6 +13469,36 @@ window.DJ_ALBUMS = [
     "history": "Ice-T is a rapper from Los Angeles who was one of the pioneers of gangsta rap. Power includes \"I'm Your Pusher\", which samples Curtis Mayfield's \"Pusherman\" but is actually an anti-drug song. Its cover, with Darlene Ortiz holding a shotgun, caused controversy."
   },
   {
+    "id": "stetsasonic-in-full-gear",
+    "title": "In Full Gear",
+    "artist": "Stetsasonic",
+    "releaseDate": "1988",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Stetsasonic were a group from Brooklyn known as the first hip-hop band to play live instruments, with rapper Daddy-O and producer Prince Paul. In Full Gear includes \"Talkin' All That Jazz\", which defends sampling against critics who said it was stealing. It is a key album of hip-hop's golden age."
+  },
+  {
+    "id": "rob-base-and-dj-e-z-rock-it-takes-two",
+    "title": "It Takes Two",
+    "artist": "Rob Base and DJ E-Z Rock",
+    "releaseDate": "1988",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rob Base and DJ E-Z Rock were a hip-hop duo from Harlem, New York. The title track of It Takes Two, built on a sample of Lyn Collins's \"Think (About It)\", became one of the most famous party songs in hip-hop. The album went platinum."
+  },
+  {
+    "id": "dj-jazzy-jeff-and-the-fresh-prince-he-s-the-dj-i-m-the-rapper",
+    "title": "He's the DJ, I'm the Rapper",
+    "artist": "DJ Jazzy Jeff & the Fresh Prince",
+    "releaseDate": "1988",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "DJ Jazzy Jeff & the Fresh Prince were a duo from Philadelphia; the Fresh Prince was Will Smith, later a film star. He's the DJ, I'm the Rapper was one of the first double albums in hip-hop. It includes \"Parents Just Don't Understand\", which won the first Grammy given for rap."
+  },
+  {
     "id": "eric-b-and-rakim-paid-in-full",
     "title": "Paid in Full",
     "artist": "Eric B. & Rakim",
@@ -13457,6 +13517,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Boogie Down Productions were KRS-One and DJ Scott La Rock from the Bronx, who met at a homeless shelter where Scott worked. Criminal Minded includes \"South Bronx,\" part of a famous feud with the Juice Crew over where hip-hop began. Scott La Rock was shot and killed months after its release, at 25."
+  },
+  {
+    "id": "kool-moe-dee-how-ya-like-me-now",
+    "title": "How Ya Like Me Now",
+    "artist": "Kool Moe Dee",
+    "releaseDate": "1987",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kool Moe Dee is a rapper from Harlem who first became famous in the Treacherous Three. How Ya Like Me Now went platinum, and its title track was an attack on LL Cool J that began one of hip-hop's famous feuds. He was known for his sunglasses and his skillful, complex rhymes."
   },
   {
     "id": "beastie-boys-licensed-to-ill",
@@ -13489,6 +13559,26 @@ window.DJ_ALBUMS = [
     "history": "Schoolly D is a rapper from Philadelphia whose raw, booming drum-machine beats and street stories are seen as an early form of gangsta rap. Songs like \"P.S.K. What Does It Mean?\", about a local gang, influenced artists such as Ice-T and the Beastie Boys. His DJ Code Money provided the scratching."
   },
   {
+    "id": "afrika-bambaataa-and-the-soulsonic-force-planet-rock-the-album",
+    "title": "Planet Rock: The Album",
+    "artist": "Afrika Bambaataa & the Soulsonic Force",
+    "releaseDate": "1986",
+    "genre": "Hip-Hop",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Afrika Bambaataa is a DJ from the Bronx who founded the Universal Zulu Nation, a group that turned gang members toward hip-hop culture. This album collects \"Planet Rock\", produced by Arthur Baker, which mixed Kraftwerk melodies with a Roland TR-808 drum machine. It created electro and shaped hip-hop and dance music."
+  },
+  {
+    "id": "doug-e-fresh-and-the-get-fresh-crew-oh-my-god",
+    "title": "Oh, My God!",
+    "artist": "Doug E. Fresh and the Get Fresh Crew",
+    "releaseDate": "1986",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Doug E. Fresh is a rapper from Harlem known as the Human Beatbox for making drum sounds with his mouth. He became famous with \"The Show\" and \"La Di Da Di\", recorded with Slick Rick. His debut album Oh, My God! shows off his beatboxing and party rhymes."
+  },
+  {
     "id": "ll-cool-j-radio",
     "title": "Radio",
     "artist": "LL Cool J",
@@ -13497,6 +13587,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "LL Cool J was a teenager from Queens when he became the first artist released on Def Jam Records. Radio was produced by Rick Rubin, whose credit on the back cover famously said \"Reduced by Rick Rubin\". Its spare, booming drum machines and LL's cocky rhymes, on songs like \"I Can't Live Without My Radio\", made it a classic."
+  },
+  {
+    "id": "mantronix-the-album",
+    "title": "The Album",
+    "artist": "Mantronix",
+    "releaseDate": "1985",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mantronix were a hip-hop duo from New York of producer Kurtis Mantronik, born in Jamaica, and rapper MC Tee. The Album is built on hard, programmed drum machine beats, scratches and electronic sounds. Songs like \"Fresh Is the Word\" influenced hip-hop, electro and later house and techno producers."
   },
   {
     "id": "whodini-escape",
