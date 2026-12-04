@@ -25296,7 +25296,7 @@ window.DJ_ALBUMS = [
     "genre": "Jazz",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "Donald Byrd was an American jazz trumpeter from Detroit. A New Perspective mixes hard bop jazz with a gospel choir, creating a spiritual, churchy sound. It includes \"Christo Redentor\", arranged by Duke Pearson, which became one of the most famous tracks in the Blue Note catalog."
+    "history": "Donald Byrd was an American jazz trumpeter from Detroit. A New Perspective mixes hard bop jazz with a gospel choir, creating a spiritual, churchy sound. It includes \"Christo Redentor\", written by Duke Pearson, which became one of the most famous tracks in the Blue Note catalog."
   },
   {
     "id": "wayne-shorter-night-dreamer",
