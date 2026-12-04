@@ -9519,6 +9519,16 @@ window.DJ_ALBUMS = [
     "history": "Action Bronson is a rapper and former chef from Queens, famous for his food references and his voice, which was often compared to Ghostface Killah's. Mr. Wonderful mixes rap with soul, rock and piano ballads, and includes \"Easy Rider\". He later hosted TV shows about food."
   },
   {
+    "id": "rae-sremmurd-sremmlife",
+    "title": "SremmLife",
+    "artist": "Rae Sremmurd",
+    "releaseDate": "2015",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rae Sremmurd are a rap duo of brothers Swae Lee and Slim Jxmmi from Tupelo, Mississippi, signed to producer Mike Will Made It. Their debut SremmLife is bright, playful party rap. It includes \"No Flex Zone\", \"No Type\" and \"Throw Sum Mo\", which made them stars."
+  },
+  {
     "id": "j-cole-2014-forest-hills-drive",
     "title": "2014 Forest Hills Drive",
     "artist": "J. Cole",
@@ -9899,6 +9909,16 @@ window.DJ_ALBUMS = [
     "history": "Rick Ross is a rapper from Miami known for his deep voice and lavish, mafia-boss image. Teflon Don, named after the mobster John Gotti, features grand, luxurious beats and guests like Jay-Z and Kanye West. \"Aston Martin Music\" and \"B.M.F. (Blowin' Money Fast)\" made it a critical and commercial hit."
   },
   {
+    "id": "b-o-b-b-o-b-presents-the-adventures-of-bobby-ray",
+    "title": "B.o.B Presents: The Adventures of Bobby Ray",
+    "artist": "B.o.B",
+    "releaseDate": "2010",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "B.o.B is a rapper, singer and producer from Atlanta who mixes rap with pop and rock. His debut album reached number one in the US. It includes \"Nothin' on You\" with Bruno Mars and \"Airplanes\" with Hayley Williams of Paramore, both huge hits."
+  },
+  {
     "id": "gucci-mane-the-state-vs-radric-davis",
     "title": "The State vs. Radric Davis",
     "artist": "Gucci Mane",
@@ -9927,6 +9947,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Fashawn is a rapper from Fresno, California. His debut was produced entirely by Exile, with warm, soulful beats. Its honest songs about growing up in hard circumstances, like \"Life as a Shorty\", made it a favorite of fans of underground West Coast rap."
+  },
+  {
+    "id": "k-naan-troubadour",
+    "title": "Troubadour",
+    "artist": "K'naan",
+    "releaseDate": "2009",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "K'naan is a Somali-Canadian rapper who fled the civil war in Somalia as a child and grew up in Toronto. Troubadour mixes hip-hop with African music and rock. It includes \"Wavin' Flag\", which in a remixed version became the Coca-Cola anthem of the 2010 World Cup."
   },
   {
     "id": "kanye-west-808s-and-heartbreak",
@@ -10049,6 +10079,16 @@ window.DJ_ALBUMS = [
     "history": "CunninLynguists are a group from Kentucky and Atlanta led by producer Kno. A Piece of Strange is a concept album about sin, faith and redemption, with soulful Southern beats. It is often named one of the best underground hip-hop albums of the 2000s."
   },
   {
+    "id": "hilltop-hoods-the-hard-road",
+    "title": "The Hard Road",
+    "artist": "Hilltop Hoods",
+    "releaseDate": "2006",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Hilltop Hoods are a hip-hop group from Adelaide, Australia. The Hard Road became the first Australian hip-hop album to reach number one in Australia. Its songs mix boom-bap beats with Australian accents and lyrics about their long struggle to succeed."
+  },
+  {
     "id": "lil-wayne-tha-carter-ii",
     "title": "Tha Carter II",
     "artist": "Lil Wayne",
@@ -10137,6 +10177,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Chamillionaire is a rapper from Houston known for his fast flow and business skills. His major-label debut includes \"Ridin'\", with Krayzie Bone, a song about being pulled over by police, which topped the US chart and won a Grammy. It was a key album of the Houston rap boom."
+  },
+  {
+    "id": "the-game-the-documentary",
+    "title": "The Documentary",
+    "artist": "The Game",
+    "releaseDate": "2005",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Game is a rapper from Compton, California, who was signed by Dr. Dre and 50 Cent. The Documentary brought West Coast rap back to the top and reached number one in the US. It includes \"How We Do\" and \"Hate It or Love It\", both with 50 Cent, and sold millions."
   },
   {
     "id": "mf-doom-mm-food",
@@ -10299,6 +10349,26 @@ window.DJ_ALBUMS = [
     "history": "Immortal Technique is a rapper born in Peru who grew up in Harlem. Revolutionary Vol. 2 is fierce, political rap attacking racism, capitalism and the US government. Released independently, it sold well without a major label, and \"Dance with the Devil\" became an underground classic."
   },
   {
+    "id": "bubba-sparxxx-deliverance",
+    "title": "Deliverance",
+    "artist": "Bubba Sparxxx",
+    "releaseDate": "2003",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bubba Sparxxx is a rapper from rural Georgia. Deliverance was produced mostly by Timbaland and Organized Noize, and mixes Southern hip-hop with country and bluegrass sounds like banjos and fiddles. It was a commercial disappointment but was praised by critics as ahead of its time."
+  },
+  {
+    "id": "freeway-philadelphia-freeway",
+    "title": "Philadelphia Freeway",
+    "artist": "Freeway",
+    "releaseDate": "2003",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Freeway is a rapper from Philadelphia known for his long beard and intense, rapid delivery, signed to Jay-Z's Roc-A-Fella Records. Philadelphia Freeway, produced partly by Just Blaze and Kanye West, includes \"What We Do\" with Jay-Z and Beanie Sigel. It is a favorite of 2000s East Coast rap fans."
+  },
+  {
     "id": "talib-kweli-quality",
     "title": "Quality",
     "artist": "Talib Kweli",
@@ -10407,6 +10477,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "People Under the Stairs were Thes One and Double K, a duo from Los Angeles who made sunny, sample-based rap from their huge record collections. O.S.T. includes \"Acid Raindrops,\" one of their most beloved songs. They made all their music themselves."
+  },
+  {
+    "id": "lil-jon-and-the-east-side-boyz-kings-of-crunk",
+    "title": "Kings of Crunk",
+    "artist": "Lil Jon & the East Side Boyz",
+    "releaseDate": "2002",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lil Jon is a rapper and producer from Atlanta who popularized crunk, a loud, rowdy style of Southern club rap with shouted chants. Kings of Crunk includes \"Get Low\" with the Ying Yang Twins, which became a huge hit, and made his shouts of \"Yeah!\" and \"Okay!\" famous."
   },
   {
     "id": "nas-stillmatic",
@@ -10617,6 +10697,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Reflection Eternal was a duo of rapper Talib Kweli and producer DJ Hi-Tek. Train of Thought mixes jazzy, soulful beats with Kweli's thoughtful, socially aware lyrics. Songs like \"The Blast\" made it a classic of the late-90s conscious hip-hop movement."
+  },
+  {
+    "id": "mystikal-let-s-get-ready",
+    "title": "Let's Get Ready",
+    "artist": "Mystikal",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mystikal is a rapper from New Orleans known for his rapid, shouting delivery, often compared to James Brown. Let's Get Ready was his biggest album and reached number one in the US. It includes \"Shake Ya Ass\", produced by The Neptunes, and \"Danger (Been So Long)\"."
+  },
+  {
+    "id": "xzibit-restless",
+    "title": "Restless",
+    "artist": "Xzibit",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Xzibit is a rapper from Los Angeles who later became famous hosting the TV show Pimp My Ride. Restless was executive produced by Dr. Dre and features Snoop Dogg, Eminem and Nate Dogg. It includes \"X\" and went platinum, his most successful album."
+  },
+  {
+    "id": "ja-rule-rule-3-36",
+    "title": "Rule 3:36",
+    "artist": "Ja Rule",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ja Rule is a rapper from Queens, New York, known for his gravelly voice and his mix of hard rap with pop and R&B hooks. Rule 3:36 reached number one in the US and includes \"Between Me and You\" with Christina Milian and \"Put It on Me\". It sold millions."
   },
   {
     "id": "dr-dre-2001",
@@ -10877,6 +10987,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Capone-N-Noreaga were a duo from Queens. Their debut was made while Capone was in prison for part of the time. Its gritty, hard beats and street lyrics made it a classic of late-90s New York rap, with songs like \"T.O.N.Y.\" and \"Bloody Money\"."
+  },
+  {
+    "id": "master-p-ghetto-d",
+    "title": "Ghetto D",
+    "artist": "Master P",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Master P is a rapper and businessman from New Orleans who built the No Limit Records empire by selling music independently. Ghetto D, short for ghetto dope, was a huge success and includes \"Make 'Em Say Uhh!\", with its basketball-court video. It helped make Southern rap a national force."
+  },
+  {
+    "id": "iam-l-ecole-du-micro-d-argent",
+    "title": "L'École du micro d'argent",
+    "artist": "IAM",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "IAM are a hip-hop group from Marseille, France, led by rappers Akhenaton and Shurik'n, who use imagery from ancient Egypt and Asian films. L'École du micro d'argent sold over a million copies and is often called the greatest French rap album. It includes \"Petit frère\" and \"Demain, c'est loin\"."
   },
   {
     "id": "mobb-deep-hell-on-earth",
@@ -11179,6 +11309,16 @@ window.DJ_ALBUMS = [
     "history": "AZ is a rapper from Brooklyn who first became known for his verse on Nas's Illmatic. His debut album, produced by Pete Rock, L.E.S. and others, is full of smooth, detailed lyrics about drug dealing and luxury. \"Sugar Hill\" was a hit, and the album is seen as an underrated classic."
   },
   {
+    "id": "supreme-ntm-paris-sous-les-bombes",
+    "title": "Paris sous les bombes",
+    "artist": "Suprême NTM",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Suprême NTM were a hip-hop group from Saint-Denis near Paris, led by rappers JoeyStarr and Kool Shen. Paris sous les bombes is angry and political, about police violence, poverty and life in the suburbs. It includes \"La Fièvre\" and \"Qu'est-ce qu'on attend\", and is a classic of French rap."
+  },
+  {
     "id": "o-c-word-life",
     "title": "Word...Life",
     "artist": "O.C.",
@@ -11267,6 +11407,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Gravediggaz were a group of RZA from Wu-Tang Clan, Prince Paul, Frukwan and Poetic. 6 Feet Deep mixed hip-hop with horror-movie themes, creating a style called horrorcore. Its dark humor and eerie beats were very different from other rap of the time, and the album became a cult classic."
+  },
+  {
+    "id": "da-brat-funkdafied",
+    "title": "Funkdafied",
+    "artist": "Da Brat",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Da Brat is a rapper from Chicago who was discovered by producer Jermaine Dupri. Her debut Funkdafied, influenced by West Coast G-funk, made her the first solo female rapper to have a platinum album. Its title track, a laid-back tribute to the Isley Brothers' \"Between the Sheets\", became a big hit."
+  },
+  {
+    "id": "mc-solaar-prose-combat",
+    "title": "Prose Combat",
+    "artist": "MC Solaar",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "MC Solaar is a French rapper born in Senegal and raised near Paris, known for his playful, poetic wordplay. Prose Combat mixes jazzy beats with clever French lyrics and sold well across Europe. It includes \"Nouveau Western\" and helped make French rap popular worldwide."
   },
   {
     "id": "snoop-doggy-dogg-doggystyle",
@@ -11397,6 +11557,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Onyx were a group from Queens with shaved heads and an angry, shouting style. Their debut, produced partly by Jam Master Jay of Run-DMC, includes \"Slam\", which became a crossover hit in the mosh pits of rock fans. It went platinum."
+  },
+  {
+    "id": "guru-jazzmatazz-vol-1",
+    "title": "Jazzmatazz Vol. 1",
+    "artist": "Guru",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Guru was the rapper of the duo Gang Starr. Jazzmatazz Vol. 1 mixes hip-hop with live jazz played by musicians like Donald Byrd, Roy Ayers and Branford Marsalis, along with singers N'Dea Davenport and the French rapper MC Solaar. It helped launch jazz rap as a style."
   },
   {
     "id": "dr-dre-the-chronic",
