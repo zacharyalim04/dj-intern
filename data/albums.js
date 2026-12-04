@@ -22669,6 +22669,16 @@ window.DJ_ALBUMS = [
     "history": "Miguel is an American singer and songwriter from Los Angeles, of Mexican and African-American heritage. Wildheart mixes R&B with rock guitars and psychedelic sounds, with lyrics about sex, love and feeling like an outsider. It includes \"Coffee\" and \"Waves\"."
   },
   {
+    "id": "jeremih-late-nights",
+    "title": "Late Nights",
+    "artist": "Jeremih",
+    "releaseDate": "2015",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jeremih is an American R&B singer and producer from Chicago. Late Nights: The Album has moody, late-night R&B with guests including J. Cole and Future. It includes \"Oui\", a smooth love song that became one of his best-known hits."
+  },
+  {
     "id": "d-angelo-and-the-vanguard-black-messiah",
     "title": "Black Messiah",
     "artist": "D'Angelo and the Vanguard",
@@ -22889,6 +22899,16 @@ window.DJ_ALBUMS = [
     "history": "Keri Hilson is an American singer and songwriter from Georgia who wrote songs for other artists before going solo. In a Perfect World..., her debut album, mixes R&B with pop. It includes \"Knock You Down\" with Kanye West and Ne-Yo, which became her biggest hit."
   },
   {
+    "id": "charlie-wilson-uncle-charlie",
+    "title": "Uncle Charlie",
+    "artist": "Charlie Wilson",
+    "releaseDate": "2009",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Charlie Wilson is an American singer from Tulsa, Oklahoma, the former lead singer of the Gap Band. Uncle Charlie, named after his nickname, has smooth, grown-up R&B. It includes \"There Goes My Baby\", which became one of the biggest hits of his solo career."
+  },
+  {
     "id": "raphael-saadiq-the-way-i-see-it",
     "title": "The Way I See It",
     "artist": "Raphael Saadiq",
@@ -22959,6 +22979,26 @@ window.DJ_ALBUMS = [
     "history": "Jazmine Sullivan is an American R&B singer from Philadelphia with a big, powerful voice. Fearless was her debut album. It includes \"Need U Bad\", produced by Missy Elliott, and \"Bust Your Windows\", a dramatic song about getting revenge on a cheating boyfriend by smashing his car."
   },
   {
+    "id": "usher-here-i-stand",
+    "title": "Here I Stand",
+    "artist": "Usher",
+    "releaseDate": "2008",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Usher is an American R&B singer and dancer from Tennessee, raised in Atlanta. Here I Stand, made after he married and became a father, has more grown-up songs about love and family. It debuted at number one in America and includes \"Love in This Club\" with Young Jeezy."
+  },
+  {
+    "id": "anthony-hamilton-the-point-of-it-all",
+    "title": "The Point of It All",
+    "artist": "Anthony Hamilton",
+    "releaseDate": "2008",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Anthony Hamilton is an American soul singer from Charlotte, North Carolina, with a rough, warm voice. The Point of It All has traditional Southern soul with gospel influences. Its songs about love and everyday life show why he is admired as a true soul singer."
+  },
+  {
     "id": "sharon-jones-and-the-dap-kings-100-days-100-nights",
     "title": "100 Days, 100 Nights",
     "artist": "Sharon Jones & The Dap-Kings",
@@ -23017,6 +23057,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Chris Brown is an American singer and dancer from Tappahannock, Virginia. Exclusive, his second album, mixes R&B with dance-pop and features guests including T-Pain and Kanye West. It includes \"With You\" and \"Kiss Kiss\", which reached number one in America."
+  },
+  {
+    "id": "mary-j-blige-growing-pains",
+    "title": "Growing Pains",
+    "artist": "Mary J. Blige",
+    "releaseDate": "2007",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mary J. Blige is an American singer from New York known as the Queen of Hip-Hop Soul. Growing Pains is about the challenges of personal growth and happiness. It includes \"Just Fine\", an upbeat song about feeling good, and won the Grammy Award for Best Contemporary R&B Album."
+  },
+  {
+    "id": "keyshia-cole-just-like-you",
+    "title": "Just like You",
+    "artist": "Keyshia Cole",
+    "releaseDate": "2007",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Keyshia Cole is an American R&B singer from Oakland, California, known for her raw, emotional voice. Just like You includes \"Let It Go\" with Missy Elliott and Lil' Kim and the ballad \"I Remember\". It became one of her most successful albums."
   },
   {
     "id": "amy-winehouse-back-to-black",
@@ -23099,6 +23159,36 @@ window.DJ_ALBUMS = [
     "history": "Ciara is an American singer and dancer from Atlanta known for crunk and R&B dance songs. Ciara: The Evolution, her second album, debuted at number one in America. It includes \"Get Up\", \"Promise\" and \"Like a Boy\", and shows her strong focus on dance."
   },
   {
+    "id": "john-legend-once-again",
+    "title": "Once Again",
+    "artist": "John Legend",
+    "releaseDate": "2006",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "John Legend is an American singer, songwriter and pianist from Springfield, Ohio. Once Again, his second album, mixes classic soul with pop and 1960s influences. It includes \"Save Room\" and \"Heaven\", which won a Grammy Award."
+  },
+  {
+    "id": "india-arie-testimony-vol-1-life-and-relationship",
+    "title": "Testimony: Vol. 1, Life & Relationship",
+    "artist": "India.Arie",
+    "releaseDate": "2006",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "India.Arie is an American singer and songwriter from Denver, raised in Atlanta, known for positive, uplifting acoustic soul. Testimony: Vol. 1, Life & Relationship debuted at number one in America. Its songs are about self-love, faith and relationships."
+  },
+  {
+    "id": "robin-thicke-the-evolution-of-robin-thicke",
+    "title": "The Evolution of Robin Thicke",
+    "artist": "Robin Thicke",
+    "releaseDate": "2006",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Robin Thicke is an American singer and songwriter from Los Angeles, the son of actor Alan Thicke. The Evolution of Robin Thicke was his breakthrough album. It includes \"Lost Without U\", a smooth ballad that reached number one on the R&B chart."
+  },
+  {
     "id": "chris-brown-chris-brown",
     "title": "Chris Brown",
     "artist": "Chris Brown",
@@ -23157,6 +23247,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Amerie is an American R&B singer born in Massachusetts to a military family and partly raised in Korea and Germany. Touch includes \"1 Thing\", produced by Rich Harrison, built on a pounding, go-go-style drum break. The song became a big hit and is often named one of the best R&B songs of the 2000s."
+  },
+  {
+    "id": "jamie-foxx-unpredictable",
+    "title": "Unpredictable",
+    "artist": "Jamie Foxx",
+    "releaseDate": "2005",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Jamie Foxx is an American actor, comedian and singer from Texas, who won an Academy Award for playing Ray Charles. Unpredictable debuted at number one in America. Its title track features Ludacris, and the album has smooth, romantic R&B."
   },
   {
     "id": "john-legend-get-lifted",
@@ -23327,6 +23427,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Joss Stone is an English singer from Devon who became famous for her deep, soulful voice while still a teenager. The Soul Sessions, recorded when she was 16 in Miami with veteran musicians, is an album of covers of old soul songs and a White Stripes song, \"Fell in Love with a Girl\"."
+  },
+  {
+    "id": "monica-after-the-storm",
+    "title": "After the Storm",
+    "artist": "Monica",
+    "releaseDate": "2003",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Monica is an American R&B singer from Georgia. After the Storm debuted at number one in America. It includes \"So Gone\", produced by Missy Elliott, a soulful song built on a classic soul sample that became one of her biggest hits."
   },
   {
     "id": "brandy-full-moon",
@@ -23527,6 +23637,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Mary J. Blige is an American singer from the Bronx, New York, known as the Queen of Hip-Hop Soul. No More Drama is about leaving pain behind and finding happiness. It includes \"Family Affair\", a joyful dance song produced by Dr. Dre, and the title track, built on the theme from The Young and the Restless."
+  },
+  {
+    "id": "maxwell-now",
+    "title": "Now",
+    "artist": "Maxwell",
+    "releaseDate": "2001",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Maxwell is an American R&B singer and songwriter from Brooklyn, New York, a leader of neo-soul. Now debuted at number one in America. It includes \"Lifetime\" and his version of Kate Bush's \"This Woman's Work\", a dramatic falsetto performance."
   },
   {
     "id": "erykah-badu-mama-s-gun",
@@ -23767,6 +23887,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Brian McKnight is an American R&B singer, songwriter and multi-instrumentalist from Buffalo, New York. Back at One includes its title track, a ballad in which he counts the steps of falling in love from one to five. It became his biggest hit and a favorite at weddings."
+  },
+  {
+    "id": "ginuwine-100-ginuwine",
+    "title": "100% Ginuwine",
+    "artist": "Ginuwine",
+    "releaseDate": "1999",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ginuwine is an American R&B singer from Washington, D.C. 100% Ginuwine was produced mostly by Timbaland, with his stuttering, futuristic beats. It includes \"So Anxious\" and \"None of Ur Friends Business\", and showed Ginuwine's smooth, romantic style."
   },
   {
     "id": "lauryn-hill-the-miseducation-of-lauryn-hill",
@@ -24477,6 +24607,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Aaron Neville is an American singer from New Orleans with a famous high, trembling voice, a member of the Neville Brothers. Warm Your Heart was produced by Linda Ronstadt. It includes his version of \"Everybody Plays the Fool\", which became a big hit."
+  },
+  {
+    "id": "luther-vandross-power-of-love",
+    "title": "Power of Love",
+    "artist": "Luther Vandross",
+    "releaseDate": "1991",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Luther Vandross was an American R&B singer from New York City, famous for his rich, velvety voice. Power of Love includes \"Power of Love/Love Power\", which won Grammy Awards and became one of his biggest hits, and \"Don't Want to Be a Fool\"."
   },
   {
     "id": "bell-biv-devoe-poison",
