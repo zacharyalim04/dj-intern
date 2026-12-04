@@ -33389,6 +33389,16 @@ window.DJ_ALBUMS = [
     "history": "iLe is Ileana Cabra, a singer from Puerto Rico who was part of the group Calle 13 with her brothers. iLevitable, her solo debut, revisits classic boleros and Caribbean music of the 1940s and 1950s with a modern touch. It won the Grammy for Best Latin Rock, Urban or Alternative Album."
   },
   {
+    "id": "morat-sobre-el-amor-y-sus-efectos-secundarios",
+    "title": "Sobre el Amor y Sus Efectos Secundarios",
+    "artist": "Morat",
+    "releaseDate": "2016",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Morat are a pop band from Bogotá, Colombia, who mix pop with folk instruments like the banjo and mandolin. Their debut, whose title means About Love and Its Side Effects, was a big hit in Spain and Latin America. It includes \"Cómo Te Atreves\" and \"Mi Nuevo Vicio\" with Paulina Rubio."
+  },
+  {
     "id": "bomba-estereo-amanecer",
     "title": "Amanecer",
     "artist": "Bomba Estéreo",
@@ -33447,6 +33457,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Elza Soares was a Brazilian samba singer who had a hard life, rising from poverty in Rio de Janeiro. At 78, she released this album of experimental songs mixing samba with punk, noise and electronic music. Its lyrics about violence against women, race and sexuality made it a sensation, and it won a Latin Grammy."
+  },
+  {
+    "id": "monsieur-perine-caja-de-musica",
+    "title": "Caja de Música",
+    "artist": "Monsieur Periné",
+    "releaseDate": "2015",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Monsieur Periné are a band from Bogotá, Colombia, led by singer Catalina García. They mix Latin rhythms with gypsy jazz in the style of Django Reinhardt, a style they call Latin swing. Caja de Música was produced by Eduardo Cabra of Calle 13 and won them a Latin Grammy for Best New Artist."
   },
   {
     "id": "ana-tijoux-vengo",
@@ -33577,6 +33597,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Criolo is a rapper from São Paulo who had spent years in the city's underground hip-hop scene. Nó na orelha mixes rap with samba, Afrobeat and reggae, and its lyrics deal with poverty and inequality. It was praised as one of the best Brazilian albums of the 2010s and brought him a large audience."
+  },
+  {
+    "id": "pablo-alboran-pablo-alboran",
+    "title": "Pablo Alborán",
+    "artist": "Pablo Alborán",
+    "releaseDate": "2011",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pablo Alborán is a Spanish singer-songwriter from Málaga who became known through videos he posted on YouTube. His debut is full of romantic ballads with flamenco influences. Its single \"Solamente Tú\" became a huge hit, and the album topped the Spanish chart for many weeks."
   },
   {
     "id": "calle-13-entren-los-que-quieran",
@@ -33819,6 +33849,16 @@ window.DJ_ALBUMS = [
     "history": "Reik are a pop trio from Mexicali, Mexico, made up of singer Jesús Navarro and guitarists Julio Ramírez and Gilberto Marín. Their debut mixes soft pop with acoustic guitars and romantic ballads. It was a big success in Mexico and launched one of the most popular Latin pop groups of the 2000s."
   },
   {
+    "id": "fonseca-corazon",
+    "title": "Corazón",
+    "artist": "Fonseca",
+    "releaseDate": "2005",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fonseca is a Colombian singer-songwriter from Bogotá who mixes pop with vallenato and other Colombian folk rhythms. Corazón was his breakthrough album. Its song \"Te Mando Flores\" became a big hit across Latin America and won him Latin Grammy awards."
+  },
+  {
     "id": "rbd-rebelde",
     "title": "Rebelde",
     "artist": "RBD",
@@ -33919,6 +33959,26 @@ window.DJ_ALBUMS = [
     "history": "Marcelo D2 is a Brazilian rapper from Rio de Janeiro who first became known in the band Planet Hemp. On À Procura da Batida Perfeita, whose title means In Search of the Perfect Beat, he mixes hip-hop with samba, produced with Mario Caldato Jr. It became a landmark of Brazilian rap."
   },
   {
+    "id": "pitty-admiravel-chip-novo",
+    "title": "Admirável Chip Novo",
+    "artist": "Pitty",
+    "releaseDate": "2003",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pitty is a Brazilian rock singer from Salvador, Bahia, who started in the hardcore punk scene. Her debut Admirável Chip Novo, whose title plays on Brave New World, mixes hard rock with catchy melodies. It made her one of the biggest rock stars in Brazil in the 2000s."
+  },
+  {
+    "id": "maria-rita-maria-rita",
+    "title": "Maria Rita",
+    "artist": "Maria Rita",
+    "releaseDate": "2003",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Maria Rita is a Brazilian singer and the daughter of the legendary singer Elis Regina, who died when she was a child. Her debut album mixes MPB, samba and jazz, with songs by Milton Nascimento and Marcelo Camelo. It was a big success in Brazil and won Latin Grammy awards."
+  },
+  {
     "id": "juanes-un-dia-normal",
     "title": "Un Día Normal",
     "artist": "Juanes",
@@ -33999,6 +34059,26 @@ window.DJ_ALBUMS = [
     "history": "Tribalistas were a Brazilian trio of Marisa Monte, Arnaldo Antunes and Carlinhos Brown. Their only album at the time was recorded quietly at home, and they refused to tour or give many interviews. Songs like \"Já Sei Namorar\" and \"Velha Infância\" made it a huge success in Brazil."
   },
   {
+    "id": "bacilos-caraluna",
+    "title": "Caraluna",
+    "artist": "Bacilos",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bacilos were a band formed by students at the University of Miami, led by Colombian singer Jorge Villamizar. Caraluna mixes pop with Latin rhythms like vallenato and bossa nova. It includes the title track and \"Mi Primer Millón\", and won a Grammy for Best Latin Pop Album."
+  },
+  {
+    "id": "david-bisbal-corazon-latino",
+    "title": "Corazón Latino",
+    "artist": "David Bisbal",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "David Bisbal is a Spanish singer from Almería who became famous on the TV talent show Operación Triunfo. His debut Corazón Latino mixes pop with Latin rhythms and sold over a million copies in Spain. It includes \"Ave María\" and won a Latin Grammy for Best New Artist."
+  },
+  {
     "id": "celia-cruz-la-negra-tiene-tumbao",
     "title": "La Negra Tiene Tumbao",
     "artist": "Celia Cruz",
@@ -34047,6 +34127,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Gotan Project were a Paris-based group of French, Argentine and Swiss musicians. Their name reverses the syllables of \"tango\". La revancha del tango mixes traditional tango with electronic beats, dub and jazz. It was a huge success and created a new style called electrotango."
+  },
+  {
+    "id": "cassia-eller-acustico-mtv",
+    "title": "Acústico MTV",
+    "artist": "Cássia Eller",
+    "releaseDate": "2001",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cássia Eller was a Brazilian singer with a deep, powerful voice who sang rock, MPB and samba. Her Acústico MTV live album includes songs by Nando Reis, Renato Russo and The Beatles. It sold over a million copies, and she died at the end of 2001, at the height of her success."
+  },
+  {
+    "id": "los-hermanos-bloco-do-eu-sozinho",
+    "title": "Bloco do Eu Sozinho",
+    "artist": "Los Hermanos",
+    "releaseDate": "2001",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Hermanos were a band from Rio de Janeiro led by Marcelo Camelo and Rodrigo Amarante. Bloco do Eu Sozinho mixes rock with samba, marchinha and horns. Their label expected a pop hit, but the band made a more ambitious record, which became one of the most loved Brazilian rock albums."
   },
   {
     "id": "la-oreja-de-van-gogh-el-viaje-de-copperpot",
@@ -34479,6 +34579,26 @@ window.DJ_ALBUMS = [
     "history": "Jaguares were formed by Saúl Hernández after his band Caifanes broke up. Their debut album mixes dark, atmospheric rock with Mexican folk and mystical lyrics. Songs like \"Detrás de los cerros\" and \"Dime jaguar\" made it a big success with Mexican rock fans."
   },
   {
+    "id": "extremoduro-agila",
+    "title": "Agila",
+    "artist": "Extremoduro",
+    "releaseDate": "1996",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Extremoduro were a rock band from Plasencia, Spain, led by singer and guitarist Robe Iniesta, known for his raw, poetic lyrics. Agila was their breakthrough album and includes \"So Payaso\" and \"Buscando una Luna\". It made them one of the most important Spanish rock bands of the 1990s."
+  },
+  {
+    "id": "rosana-lunas-rotas",
+    "title": "Lunas Rotas",
+    "artist": "Rosana",
+    "releaseDate": "1996",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rosana Arbelo is a singer-songwriter from the Canary Islands who wrote songs for other singers before releasing her own. Her debut Lunas Rotas mixes pop with Latin and folk rhythms. It sold millions and includes \"El Talismán\" and \"A Fuego Lento\"."
+  },
+  {
     "id": "shakira-pies-descalzos",
     "title": "Pies Descalzos",
     "artist": "Shakira",
@@ -34657,6 +34777,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Divididos are an Argentine rock trio formed by Ricardo Mollo and Diego Arnedo after the death of their bandmate Luca Prodan in Sumo. La era de la boludez mixes hard rock with Argentine folk music. Its cover of the folk song \"El arriero\" became famous, and it is often called one of the best Argentine albums."
+  },
+  {
+    "id": "los-rodriguez-sin-documentos",
+    "title": "Sin Documentos",
+    "artist": "Los Rodríguez",
+    "releaseDate": "1993",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Rodríguez were a band formed in Madrid by Argentines Andrés Calamaro and Ariel Rot with Spanish musicians. Sin Documentos mixes rock with rumba, flamenco and Latin rhythms. Its title track and \"Dulce Condena\" made it one of the most loved rock albums in Spanish."
   },
   {
     "id": "mana-donde-jugaran-los-ninos",
