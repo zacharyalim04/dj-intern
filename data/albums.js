@@ -10159,6 +10159,26 @@ window.DJ_ALBUMS = [
     "history": "Laufey grew up between Iceland and China, trained as a classical cellist, and fell in love with jazz through her father's Ella Fitzgerald and Chet Baker records. She began posting jazz-influenced songs online during the pandemic, attracting millions of young fans. Bewitched, with songs like \"From the Start,\" won the Grammy for Best Traditional Pop Vocal Album and introduced jazz to a new generation."
   },
   {
+    "id": "yussef-dayes-black-classical-music",
+    "title": "Black Classical Music",
+    "artist": "Yussef Dayes",
+    "releaseDate": "2023-09-08",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Yussef Dayes is a drummer from South London, known for his work with Tom Misch and in the duo Yussef Kamaal. Black Classical Music, his debut solo album, mixes jazz with reggae, Afrobeat and soul. Its title celebrates jazz as a Black art form."
+  },
+  {
+    "id": "lakecia-benjamin-phoenix",
+    "title": "Phoenix",
+    "artist": "Lakecia Benjamin",
+    "releaseDate": "2023-01-27",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lakecia Benjamin is an alto saxophonist from New York who has played with Stevie Wonder and Alicia Keys. Phoenix was made after she survived a serious car accident, and features activist Angela Davis and pianist Patrice Rushen. It was nominated for several Grammys."
+  },
+  {
     "id": "ezra-collective-where-i-m-meant-to-be",
     "title": "Where I'm Meant to Be",
     "artist": "Ezra Collective",
@@ -10239,6 +10259,26 @@ window.DJ_ALBUMS = [
     "history": "Nala Sinephro is a Belgian-Caribbean harpist and composer based in London. Space 1.8, her debut, blends jazz improvisation with ambient electronic music and modular synthesizers, featuring saxophonist Nubya Garcia. The album's calm, meditative sound was praised as a new direction for jazz."
   },
   {
+    "id": "emma-jean-thackray-yellow",
+    "title": "Yellow",
+    "artist": "Emma-Jean Thackray",
+    "releaseDate": "2021-07-09",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Emma-Jean Thackray is a trumpeter, singer and producer from Yorkshire, England, who started out playing in brass bands. Yellow, which she wrote, produced and played most of herself, mixes jazz with funk, psychedelia and dance music. It celebrates joy, love and togetherness."
+  },
+  {
+    "id": "kenny-garrett-sounds-from-the-ancestors",
+    "title": "Sounds from the Ancestors",
+    "artist": "Kenny Garrett",
+    "releaseDate": "2021-06-04",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kenny Garrett is an alto saxophonist from Detroit who played in Miles Davis's band in the late 1980s. Sounds from the Ancestors mixes jazz with gospel, Afro-Cuban rhythms and Yoruba chants. It honors the musicians and traditions that inspired him."
+  },
+  {
     "id": "sons-of-kemet-black-to-the-future",
     "title": "Black to the Future",
     "artist": "Sons of Kemet",
@@ -10257,6 +10297,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Promises brought together electronic producer Floating Points and 80-year-old saxophone legend Pharoah Sanders, who had played with John Coltrane in the 1960s. Floating Points wrote a single 46-minute piece built around a gentle seven-note pattern on harpsichord and piano. Sanders improvises over it, joined later by the London Symphony Orchestra. It was Sanders' last major album before his death in 2022."
+  },
+  {
+    "id": "brandee-younger-somewhere-different",
+    "title": "Somewhere Different",
+    "artist": "Brandee Younger",
+    "releaseDate": "2021",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Brandee Younger is a harpist from New York inspired by jazz harpists Alice Coltrane and Dorothy Ashby. Somewhere Different, her major-label debut on Impulse!, mixes jazz harp with soul, hip-hop and R&B grooves. She has also played harp for artists like Lauryn Hill and Common."
   },
   {
     "id": "nubya-garcia-source",
@@ -10279,6 +10329,16 @@ window.DJ_ALBUMS = [
     "history": "Immanuel Wilkins is an alto saxophonist from Philadelphia. Omega, his debut album on Blue Note, produced by pianist Jason Moran, deals with the Black American experience, including police violence. The New York Times named it the best jazz album of 2020."
   },
   {
+    "id": "tom-misch-and-yussef-dayes-what-kinda-music",
+    "title": "What Kinda Music",
+    "artist": "Tom Misch & Yussef Dayes",
+    "releaseDate": "2020-04-24",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tom Misch is a guitarist and singer-producer from London, and Yussef Dayes is a drummer from South London. What Kinda Music, released on Blue Note, mixes jazz with hip-hop beats, psychedelic guitar and moody R&B. Freddie Gibbs appears on \"Nightrider.\""
+  },
+  {
     "id": "irreversible-entanglements-who-sent-you",
     "title": "Who Sent You?",
     "artist": "Irreversible Entanglements",
@@ -10297,6 +10357,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Shabaka Hutchings is a London saxophonist who led several bands, including Sons of Kemet. Shabaka and the Ancestors is his group with South African musicians. We Are Sent Here by History, released on Impulse!, is about the end of humanity and how to face it."
+  },
+  {
+    "id": "moses-boyd-dark-matter",
+    "title": "Dark Matter",
+    "artist": "Moses Boyd",
+    "releaseDate": "2020-02-14",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Moses Boyd is a drummer and producer from South London and a key figure in the city's new jazz scene. Dark Matter mixes jazz with electronic music, grime and Afrobeat, with lyrics about life in modern London. It was nominated for the Mercury Prize."
   },
   {
     "id": "jeff-parker-suite-for-max-brown",
@@ -10337,6 +10407,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Joel Ross is a vibraphone player from Chicago, who grew up playing in church. KingMaker, his debut album on Blue Note, features his band Good Vibes, with saxophonist Immanuel Wilkins. Critics praised him as one of the most exciting young jazz musicians."
+  },
+  {
+    "id": "ezra-collective-you-can-t-steal-my-joy",
+    "title": "You Can't Steal My Joy",
+    "artist": "Ezra Collective",
+    "releaseDate": "2019-04-26",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Ezra Collective are a London band led by drummer Femi Koleoso, mixing jazz with Afrobeat, hip-hop and reggae. You Can't Steal My Joy, their debut album, features rapper Loyle Carner on \"What Am I to Do.\" Their later album won the Mercury Prize."
   },
   {
     "id": "christian-scott-atunde-adjuah-ancestral-recall",
@@ -10409,6 +10489,16 @@ window.DJ_ALBUMS = [
     "history": "Thundercat is bassist Stephen Bruner, who played with the punk band Suicidal Tendencies and on Kendrick Lamar's To Pimp a Butterfly. Drunk is a funny, sad album full of short songs about cats, video games and loneliness. Guests include Kendrick Lamar, Pharrell, and 1980s soft rock singers Michael McDonald and Kenny Loggins."
   },
   {
+    "id": "kurt-rosenwinkel-caipi",
+    "title": "Caipi",
+    "artist": "Kurt Rosenwinkel",
+    "releaseDate": "2017-02-10",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kurt Rosenwinkel is a jazz guitarist from Philadelphia. Caipi is a dreamy album inspired by Brazilian music, which he spent ten years making and on which he plays most instruments and sings. Eric Clapton appears on one song."
+  },
+  {
     "id": "alfa-mist-antiphon",
     "title": "Antiphon",
     "artist": "Alfa Mist",
@@ -10447,6 +10537,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jacob Collier grew up in London, where his mother was a violinist and teacher. He became famous for YouTube videos where he sang and played every part himself in split-screen. In My Room was recorded entirely in his bedroom, and his complex vocal harmonies won him two Grammys for arrangements on the album."
+  },
+  {
+    "id": "snarky-puppy-culcha-vulcha",
+    "title": "Culcha Vulcha",
+    "artist": "Snarky Puppy",
+    "releaseDate": "2016-04-29",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Snarky Puppy are a large jazz-fusion band from Denton, Texas, led by bassist Michael League. Culcha Vulcha was their first album recorded in a studio without an audience, mixing jazz with funk, African and Middle Eastern rhythms. It won the Grammy for Best Contemporary Instrumental Album."
   },
   {
     "id": "esperanza-spalding-emily-s-d-evolution",
@@ -10907,6 +11007,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Idris Muhammad was a drummer from New Orleans who converted to Islam and changed his name from Leo Morris. He played on many soul and jazz records. Promise of the Sun is a spiritual soul-jazz album with a warm, funky groove. His later album Power of Soul is better known, but this record is a favorite among collectors."
+  },
+  {
+    "id": "abdullah-ibrahim-mannenberg-is-where-it-s-happening",
+    "title": "Mannenberg – 'Is Where It's Happening'",
+    "artist": "Abdullah Ibrahim",
+    "releaseDate": "1974",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Abdullah Ibrahim, once known as Dollar Brand, is a pianist from Cape Town, South Africa. \"Mannenberg,\" the title song, mixes jazz with South African township music and became an unofficial anthem of the anti-apartheid struggle. Its name comes from a Cape Town township."
   },
   {
     "id": "herbie-hancock-head-hunters",
@@ -11599,6 +11709,16 @@ window.DJ_ALBUMS = [
     "history": "Tony Bennett grew up in Queens, the son of an Italian immigrant grocer. He first sang \"I Left My Heart in San Francisco\" at a hotel in San Francisco, and it became his signature song. It won two Grammys and was played for decades at San Francisco Giants games."
   },
   {
+    "id": "jackie-mclean-let-freedom-ring",
+    "title": "Let Freedom Ring",
+    "artist": "Jackie McLean",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jackie McLean was an alto saxophonist from New York who played with Charles Mingus and Art Blakey. Let Freedom Ring, recorded for Blue Note, pushed his bebop playing toward free jazz, with high, crying notes. It marked a turning point in his career."
+  },
+  {
     "id": "miles-davis-someday-my-prince-will-come",
     "title": "Someday My Prince Will Come",
     "artist": "Miles Davis",
@@ -11637,6 +11757,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Yusef Lateef was a saxophonist and flutist from Detroit who studied music from Asia and the Middle East long before it was common in jazz. On Eastern Sounds, he plays oboe and a Chinese globular flute along with saxophone, blending these sounds with ballads and film themes. He later rejected the word \"jazz,\" preferring to call his music autophysiopsychic."
+  },
+  {
+    "id": "gil-evans-out-of-the-cool",
+    "title": "Out of the Cool",
+    "artist": "Gil Evans",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gil Evans was an arranger and bandleader from Canada, famous for his work with Miles Davis on albums like Sketches of Spain. Out of the Cool, recorded for Impulse!, showcases his rich, unusual orchestral sound. It includes \"La Nevada.\""
   },
   {
     "id": "miles-davis-sketches-of-spain",
@@ -11727,6 +11857,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Freddie Hubbard grew up in Indianapolis and moved to New York at 20. Open Sesame, his first album as a leader, was recorded with saxophonist Tina Brooks and pianist McCoy Tyner. Hubbard's bright, powerful trumpet made him one of the leading players of his generation."
+  },
+  {
+    "id": "max-roach-we-insist",
+    "title": "We Insist!",
+    "artist": "Max Roach",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Max Roach was a drummer from Brooklyn who helped create bebop. We Insist!, also called the Freedom Now Suite, is a protest album about civil rights and the history of slavery. Singer Abbey Lincoln's screams on \"Triptych\" became one of the most powerful moments in jazz."
   },
   {
     "id": "the-dave-brubeck-quartet-time-out",
