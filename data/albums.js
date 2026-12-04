@@ -46659,6 +46659,16 @@ window.DJ_ALBUMS = [
     "history": "Zion & Lennox are a reggaeton duo from Carolina, Puerto Rico. Their debut album came out during reggaeton's first big boom in the mid-2000s. Their smooth, melodic style, with Zion singing and Lennox rapping, made it popular, and \"yal\" is Puerto Rican slang for a girl."
   },
   {
+    "id": "seu-jorge-cru",
+    "title": "Cru",
+    "artist": "Seu Jorge",
+    "releaseDate": "2004",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Seu Jorge is a Brazilian singer, guitarist and actor from Rio de Janeiro who appeared in the film City of God. Cru, meaning raw, is a stripped-back album of samba, soul and funk, sung over his guitar. It includes covers of Serge Gainsbourg and Elvis Presley, and helped make him known outside Brazil."
+  },
+  {
     "id": "julieta-venegas-si",
     "title": "Sí",
     "artist": "Julieta Venegas",
@@ -48209,6 +48219,16 @@ window.DJ_ALBUMS = [
     "history": "Plebe Rude are a Brazilian punk and post-punk band from Brasília, part of the same scene as Legião Urbana and Capital Inicial. O Concreto Já Rachou was their debut, a short record with angry, sharp songs about politics and society, including \"Até Quando Esperar\". It is one of the key records of Brazilian rock."
   },
   {
+    "id": "fito-paez-giros",
+    "title": "Giros",
+    "artist": "Fito Páez",
+    "releaseDate": "1985",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fito Páez is an Argentine singer, songwriter and pianist from Rosario who played with Charly García before going solo. Giros mixes rock, pop and tango with energetic piano and poetic lyrics. It includes \"Giros\" and \"Yo Vengo a Ofrecer Mi Corazón\", which became a classic of Argentine rock."
+  },
+  {
     "id": "ruben-blades-y-seis-del-solar-buscando-america",
     "title": "Buscando América",
     "artist": "Rubén Blades y Seis del Solar",
@@ -48459,6 +48479,16 @@ window.DJ_ALBUMS = [
     "history": "Irakere were a Cuban band founded by pianist Chucho Valdés, whose members included trumpeter Arturo Sandoval and saxophonist Paquito D'Rivera. They mixed Afro-Cuban rhythms with jazz, rock and funk. This live album, recorded partly at the Newport Jazz Festival, won a Grammy."
   },
   {
+    "id": "caetano-veloso-cinema-transcendental",
+    "title": "Cinema Transcendental",
+    "artist": "Caetano Veloso",
+    "releaseDate": "1979",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Caetano Veloso is a Brazilian singer and songwriter from Bahia, a founder of Tropicália. Cinema Transcendental is gentle and warm, mixing MPB, reggae, frevo and pop. It includes \"Lua de São Jorge\", \"Oração ao Tempo\" and \"Beleza Pura\", and is seen as one of his most beautiful albums."
+  },
+  {
     "id": "willie-colon-and-ruben-blades-siembra",
     "title": "Siembra",
     "artist": "Willie Colón & Rubén Blades",
@@ -48477,6 +48507,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Maria Bethânia is a Brazilian singer from Santo Amaro, Bahia, the younger sister of Caetano Veloso, known for her deep, dramatic voice. Álibi became the first album by a female singer in Brazil to sell a million copies. It includes songs by her brother, Chico Buarque and Gilberto Gil, among other great writers."
+  },
+  {
+    "id": "milton-nascimento-clube-da-esquina-2",
+    "title": "Clube da Esquina 2",
+    "artist": "Milton Nascimento",
+    "releaseDate": "1978",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Milton Nascimento is a Brazilian singer and songwriter from Minas Gerais, leader of the Clube da Esquina group of musicians. Clube da Esquina 2 is a double album sequel to their 1972 classic, with guests including Elis Regina and Chico Buarque. It includes \"Maria Maria\" and \"O Que Foi Feito Devera\"."
   },
   {
     "id": "banda-black-rio-maria-fumaca",
@@ -48597,6 +48637,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Taiguara was a Brazilian singer and songwriter born in Uruguay, whose songs were among the most censored during Brazil's military dictatorship. Imyra, Tayra, Ipy is an ambitious, orchestral album with Hermeto Pascoal among the musicians. It was pulled from stores shortly after its release and later became a cult classic."
+  },
+  {
+    "id": "chico-buarque-meus-caros-amigos",
+    "title": "Meus Caros Amigos",
+    "artist": "Chico Buarque",
+    "releaseDate": "1976",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Chico Buarque is a Brazilian singer, songwriter and novelist from Rio de Janeiro, famous for clever songs that slipped past the censors of the military dictatorship. Meus Caros Amigos includes \"O Que Será\", sung with Milton Nascimento, and \"Meu Caro Amigo\", a letter-song to a friend in exile."
   },
   {
     "id": "hector-lavoe-la-voz",
@@ -48889,6 +48939,26 @@ window.DJ_ALBUMS = [
     "history": "João Donato was a Brazilian pianist and composer from Acre who helped create bossa nova and later played Latin jazz in the United States. Quem É Quem was the first album on which he sang, with a gentle, casual voice over light, jazzy arrangements. It is now admired as a hidden gem of 1970s Brazilian music."
   },
   {
+    "id": "gal-costa-india",
+    "title": "Índia",
+    "artist": "Gal Costa",
+    "releaseDate": "1973",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gal Costa was a Brazilian singer from Salvador, Bahia, one of the great voices of Tropicália and MPB. Índia mixes sensual, delicate songs with experimental touches and was produced by Gilberto Gil. Its cover, a close-up of her in a red bikini, was censored by the military government."
+  },
+  {
+    "id": "joao-gilberto-joao-gilberto",
+    "title": "João Gilberto",
+    "artist": "João Gilberto",
+    "releaseDate": "1973",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "João Gilberto was a Brazilian singer and guitarist from Bahia, the creator of the bossa nova guitar style. This self-titled album, often called the white album, features only his whispering voice, guitar and light percussion. Its quiet, minimal beauty makes it a favorite of many musicians and critics."
+  },
+  {
     "id": "milton-nascimento-and-lo-borges-clube-da-esquina",
     "title": "Clube da Esquina",
     "artist": "Milton Nascimento & Lô Borges",
@@ -49157,6 +49227,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Los Ángeles Negros were a Chilean band from San Carlos who mixed romantic ballads with organ, rock guitar and soul. The title song, a Spanish version of a French song by Alain Barrière, became a huge hit across Latin America. Their moody sound was later sampled by hip-hop producers and influenced many Latin bands."
+  },
+  {
+    "id": "tim-maia-tim-maia",
+    "title": "Tim Maia",
+    "artist": "Tim Maia",
+    "releaseDate": "1970",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tim Maia was a Brazilian singer and songwriter from Rio de Janeiro who brought American soul and funk to Brazil after living in the United States. His debut album mixes soul, funk and Brazilian rhythms with his powerful voice. It includes \"Azul da Cor do Mar\" and \"Primavera\" and was a big success."
   },
   {
     "id": "mercedes-sosa-mujeres-argentinas",
