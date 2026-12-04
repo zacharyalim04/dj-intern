@@ -8889,6 +8889,16 @@ window.DJ_ALBUMS = [
     "history": "Calum Scott is an English singer and songwriter from Hull who first became known on the talent show Britain's Got Talent. Only Human, his debut album, has emotional pop ballads. It includes his slow cover of Robyn's \"Dancing On My Own\" and \"You Are the Reason\"."
   },
   {
+    "id": "anne-marie-speak-your-mind",
+    "title": "Speak Your Mind",
+    "artist": "Anne-Marie",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Anne-Marie is an English singer and songwriter from Essex who was a karate champion as a child. Speak Your Mind, her debut album, has catchy, honest pop songs. It includes \"Ciao Adios\", \"2002\" and \"Friends\" with Marshmello, all big hits."
+  },
+  {
     "id": "charli-xcx-pop-2",
     "title": "Pop 2",
     "artist": "Charli XCX",
@@ -9799,6 +9809,16 @@ window.DJ_ALBUMS = [
     "history": "Lykke Li is a Swedish singer and songwriter from Ystad. Wounded Rhymes, her second album, has darker, moodier songs with heavy drums and echoing vocals. It includes \"I Follow Rivers\", which became a big hit across Europe after a remix by the Magician."
   },
   {
+    "id": "rizzle-kicks-stereo-typical",
+    "title": "Stereo Typical",
+    "artist": "Rizzle Kicks",
+    "releaseDate": "2011",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rizzle Kicks are an English duo from Brighton, Jordan Stephens and Harley Alexander-Sule. Stereo Typical, their debut album, mixes hip-hop with pop, jazz and ska. It includes \"Down with the Trumpets\" and \"Mama Do the Hump\", produced with Fatboy Slim."
+  },
+  {
     "id": "robyn-body-talk",
     "title": "Body Talk",
     "artist": "Robyn",
@@ -10017,6 +10037,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Cheryl is an English singer from Newcastle, first famous as a member of Girls Aloud and a judge on The X Factor. 3 Words, her debut solo album, was made largely with will.i.am. It includes \"Fight for This Love\", which reached number one in the United Kingdom."
+  },
+  {
+    "id": "the-saturdays-wordshaker",
+    "title": "Wordshaker",
+    "artist": "The Saturdays",
+    "releaseDate": "2009",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Saturdays were a British-Irish girl group from London. Wordshaker, their second album, has bright, catchy electropop. It includes \"Ego\" and \"Forever Is Over\", and showed a slightly darker, more grown-up side of the group."
   },
   {
     "id": "beyonce-i-am-sasha-fierce",
@@ -10677,6 +10707,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Dido is an English singer and songwriter from London. Life for Rent followed her hugely successful debut No Angel and was one of the fastest-selling albums in British history at the time. It includes \"White Flag\", a soft song about refusing to give up on love, and the title track."
+  },
+  {
+    "id": "jamelia-thank-you",
+    "title": "Thank You",
+    "artist": "Jamelia",
+    "releaseDate": "2003",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jamelia is an English singer from Birmingham who mixes R&B and pop. Thank You includes \"Superstar\", a catchy dance-pop hit, and its title track, a powerful song about surviving an abusive relationship. It was nominated for several awards in the United Kingdom."
   },
   {
     "id": "justin-timberlake-justified",
@@ -11489,6 +11529,16 @@ window.DJ_ALBUMS = [
     "history": "Madonna is an American pop singer from Michigan, called the Queen of Pop. Bedtime Stories has a softer R&B sound, made with producers including Babyface and Dallas Austin, after the controversy around her Erotica era. It includes \"Take a Bow\", which spent seven weeks at number one in America, and \"Human Nature\"."
   },
   {
+    "id": "roxette-crash-boom-bang",
+    "title": "Crash! Boom! Bang!",
+    "artist": "Roxette",
+    "releaseDate": "1994",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Roxette were a Swedish pop duo, Per Gessle and Marie Fredriksson. Crash! Boom! Bang! includes its dramatic title ballad and \"Sleeping in My Car\", a cheerful rock song. It was a big success across Europe and Latin America."
+  },
+  {
     "id": "bjork-debut",
     "title": "Debut",
     "artist": "Björk",
@@ -11919,6 +11969,26 @@ window.DJ_ALBUMS = [
     "history": "Tears for Fears are an English pop duo, Roland Orzabal and Curt Smith, from Bath. The Seeds of Love took years to make and was very expensive, with a lush sound influenced by the Beatles, jazz and soul. It includes \"Sowing the Seeds of Love\" and \"Woman in Chains\", sung with Oleta Adams."
   },
   {
+    "id": "cher-heart-of-stone",
+    "title": "Heart of Stone",
+    "artist": "Cher",
+    "releaseDate": "1989",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cher is an American singer and actor famous for her deep voice and long career. Heart of Stone has big, glossy pop-rock songs. It includes \"If I Could Turn Back Time\", famous for its music video filmed on a navy battleship, and \"Just Like Jesse James\"."
+  },
+  {
+    "id": "debbie-gibson-electric-youth",
+    "title": "Electric Youth",
+    "artist": "Debbie Gibson",
+    "releaseDate": "1989",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Debbie Gibson is an American singer and songwriter from Long Island who wrote her own hits as a teenager. Electric Youth reached number one in America. It includes the ballad \"Lost in Your Eyes\", which also reached number one, and the upbeat title track."
+  },
+  {
     "id": "roxette-look-sharp",
     "title": "Look Sharp!",
     "artist": "Roxette",
@@ -12047,6 +12117,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Prefab Sprout are an English pop band from County Durham, led by songwriter Paddy McAloon. From Langley Park to Memphis is a polished, ambitious pop album with guests including Stevie Wonder and Pete Townshend. It includes \"The King of Rock 'n' Roll\", their biggest British hit."
+  },
+  {
+    "id": "bette-midler-beaches",
+    "title": "Beaches",
+    "artist": "Bette Midler",
+    "releaseDate": "1988",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Bette Midler is an American singer, comedian and actor from Hawaii. Beaches is the soundtrack to her film about a lifelong friendship. It includes \"Wind Beneath My Wings\", a ballad about an unsung hero that reached number one in America and won the Grammy Award for Record of the Year."
+  },
+  {
+    "id": "information-society-information-society",
+    "title": "Information Society",
+    "artist": "Information Society",
+    "releaseDate": "1988",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Information Society are an American synth-pop band from Minneapolis. Their self-titled album mixes electronic pop with freestyle dance beats. It includes \"What's on Your Mind (Pure Energy)\", which uses a voice sample of Mr. Spock from Star Trek and became a top-ten hit."
   },
   {
     "id": "george-michael-faith",
@@ -12259,6 +12349,16 @@ window.DJ_ALBUMS = [
     "history": "The Christians were an English pop and soul band from Liverpool, built around brothers Garry, Roger and Russell Christian with songwriter Henry Priestman. Their debut album includes \"Forgotten Town\", \"Hooverville\" and \"Ideal World\" and became one of the best-selling debut albums of its time on Island Records."
   },
   {
+    "id": "expose-exposure",
+    "title": "Exposure",
+    "artist": "Exposé",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Exposé are an American girl group from Miami known for freestyle, a Latin-flavored dance-pop style. Exposure, their debut album, includes \"Point of No Return\", \"Come Go with Me\" and the ballad \"Seasons Change\", which reached number one in America."
+  },
+  {
     "id": "xtc-skylarking",
     "title": "Skylarking",
     "artist": "XTC",
@@ -12469,6 +12569,16 @@ window.DJ_ALBUMS = [
     "history": "Dead or Alive were an English band from Liverpool led by the flamboyant singer Pete Burns. Youthquake was produced by Stock Aitken Waterman and includes \"You Spin Me Round (Like a Record)\", a fast, pounding dance-pop hit that reached number one in Britain. The song became one of the defining hits of the 1980s."
   },
   {
+    "id": "barbra-streisand-the-broadway-album",
+    "title": "The Broadway Album",
+    "artist": "Barbra Streisand",
+    "releaseDate": "1985",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Barbra Streisand is an American singer, actor and director from Brooklyn. The Broadway Album has songs from Broadway musicals, including several by Stephen Sondheim. Her record company doubted it would sell, but it reached number one in America and won a Grammy Award."
+  },
+  {
     "id": "madonna-like-a-virgin",
     "title": "Like a Virgin",
     "artist": "Madonna",
@@ -12627,6 +12737,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Laura Branigan was an American pop singer from New York with a powerful voice. Self Control includes its title track, an English version of an Italian song, which became a big international hit with a dark, mysterious music video. The album mixes dramatic pop ballads with dance songs."
+  },
+  {
+    "id": "sheena-easton-a-private-heaven",
+    "title": "A Private Heaven",
+    "artist": "Sheena Easton",
+    "releaseDate": "1984",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sheena Easton is a Scottish singer from Bellshill who became famous after a television documentary about her trying to become a star. A Private Heaven moved her toward dance-pop and R&B. It includes \"Strut\" and \"Sugar Walls\", written by Prince under a pseudonym."
   },
   {
     "id": "anri-timely",
@@ -12809,6 +12929,16 @@ window.DJ_ALBUMS = [
     "history": "Irene Cara was an American singer and actor from New York who starred in the film Fame. What a Feelin' includes \"Flashdance... What a Feeling\", the theme from the film Flashdance, which reached number one and won the Academy Award for Best Original Song. It also includes \"Why Me?\"."
   },
   {
+    "id": "donna-summer-she-works-hard-for-the-money",
+    "title": "She Works Hard for the Money",
+    "artist": "Donna Summer",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Donna Summer was an American singer from Boston known as the Queen of Disco. She Works Hard for the Money moved away from disco toward pop and new wave. Its title track, inspired by a tired restroom attendant she met, became an anthem for working women and a big hit."
+  },
+  {
     "id": "michael-jackson-thriller",
     "title": "Thriller",
     "artist": "Michael Jackson",
@@ -12967,6 +13097,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Lionel Richie is an American singer and songwriter from Tuskegee, Alabama, formerly of the Commodores. His self-titled debut solo album was a huge success, mixing soft ballads with pop. It includes \"Truly\", a number-one hit in America, and \"You Are\"."
+  },
+  {
+    "id": "dionne-warwick-heartbreaker",
+    "title": "Heartbreaker",
+    "artist": "Dionne Warwick",
+    "releaseDate": "1982",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dionne Warwick is an American singer from New Jersey famous for her songs by Burt Bacharach and Hal David. Heartbreaker was written and produced mostly by Barry Gibb of the Bee Gees. Its title track became a big hit in the United Kingdom and around the world."
   },
   {
     "id": "japan-tin-drum",
