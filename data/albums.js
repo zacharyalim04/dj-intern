@@ -12379,6 +12379,16 @@ window.DJ_ALBUMS = [
     "history": "Handsome Boy Modeling School was a duo of producers Prince Paul and Dan the Automator, named after a sketch in the TV show Get a Life. So... How's Your Girl? mixes hip-hop with comedy skits and many guests, including Del the Funky Homosapien, Sean Lennon and DJ Shadow."
   },
   {
+    "id": "kool-keith-black-elvis-lost-in-space",
+    "title": "Black Elvis/Lost in Space",
+    "artist": "Kool Keith",
+    "releaseDate": "1999",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kool Keith is a rapper from the Bronx who was a member of Ultramagnetic MCs and created many alter egos, such as Dr. Octagon. On Black Elvis/Lost in Space he becomes a Black Elvis Presley, with strange, funny and surreal lyrics about outer space and fame. It was his only album for a major label."
+  },
+  {
     "id": "outkast-aquemini",
     "title": "Aquemini",
     "artist": "OutKast",
@@ -13069,6 +13079,16 @@ window.DJ_ALBUMS = [
     "history": "The Beatnuts are a rap and production group from Queens, New York, of JuJu Mad Money and Psycho Les. Street Level, their first full album, is built from funky jazz and soul samples with rowdy, funny lyrics. They became known as producers for other rappers too."
   },
   {
+    "id": "scarface-the-diary",
+    "title": "The Diary",
+    "artist": "Scarface",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Scarface is a rapper from Houston, Texas, and a member of the Geto Boys. The Diary is dark and personal, with lyrics about death, violence and depression. It includes \"I Seen a Man Die\" and went platinum, making him one of the most respected rappers from the South."
+  },
+  {
     "id": "snoop-doggy-dogg-doggystyle",
     "title": "Doggystyle",
     "artist": "Snoop Doggy Dogg",
@@ -13299,6 +13319,16 @@ window.DJ_ALBUMS = [
     "history": "Kris Kross were a duo of Chris Kelly and Chris Smith from Atlanta, discovered by producer Jermaine Dupri when they were 12 and 13. They wore their clothes backwards. Totally Krossed Out includes \"Jump\", which spent eight weeks at number one in the US."
   },
   {
+    "id": "fu-schnickens-f-u-don-t-take-it-personal",
+    "title": "F.U. Don't Take It Personal",
+    "artist": "Fu-Schnickens",
+    "releaseDate": "1992",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fu-Schnickens were a rap trio from Brooklyn who used kung fu movie themes and fast, tongue-twisting rhymes, especially from Chip Fu. Their debut, released by Jive, includes \"La Schmoove\" and \"Ring the Alarm\". They later recorded \"What's Up Doc?\" with basketball star Shaquille O'Neal."
+  },
+  {
     "id": "del-the-funky-homosapien-i-wish-my-brother-george-was-here",
     "title": "I Wish My Brother George Was Here",
     "artist": "Del the Funky Homosapien",
@@ -13399,6 +13429,26 @@ window.DJ_ALBUMS = [
     "history": "DJ Quik is a rapper and producer from Compton, California, known for his funky, smooth production. His debut includes \"Tonite\" and \"Born and Raised in Compton\". He produced it himself, and his G-funk style influenced later West Coast rap."
   },
   {
+    "id": "kmd-mr-hood",
+    "title": "Mr. Hood",
+    "artist": "KMD",
+    "releaseDate": "1991",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "KMD were a rap group from Long Island led by Zev Love X, who later became the masked rapper MF DOOM, and his brother DJ Subroc. Mr. Hood is playful and clever, built around samples from Sesame Street and old records, with lyrics about race and identity. Subroc died in 1993."
+  },
+  {
+    "id": "gang-starr-step-in-the-arena",
+    "title": "Step in the Arena",
+    "artist": "Gang Starr",
+    "releaseDate": "1991",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gang Starr were a duo of rapper Guru from Boston and producer DJ Premier from Texas, based in Brooklyn. Step in the Arena was where Premier's style of chopped jazz samples and scratched hooks took shape. It includes \"Just to Get a Rep\" and is a classic of 1990s East Coast rap."
+  },
+  {
     "id": "brand-nubian-one-for-all",
     "title": "One for All",
     "artist": "Brand Nubian",
@@ -13467,6 +13517,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lord Finesse is a rapper and producer from the Bronx, New York, and a founder of the crew D.I.T.C. Funky Technician, made with DJ Mike Smooth, is full of witty punchlines and complex rhymes over beats by DJ Premier, Diamond D and Showbiz. It is a classic of early 1990s underground rap."
+  },
+  {
+    "id": "poor-righteous-teachers-holy-intellect",
+    "title": "Holy Intellect",
+    "artist": "Poor Righteous Teachers",
+    "releaseDate": "1990",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Poor Righteous Teachers were a rap group from Trenton, New Jersey, led by Wise Intelligent. Holy Intellect mixes reggae-influenced rapping with teachings of the Five Percent Nation. Its song \"Rock Dis Funky Joint\" became a hit in hip-hop clubs."
+  },
+  {
+    "id": "x-clan-to-the-east-blackwards",
+    "title": "To the East, Blackwards",
+    "artist": "X Clan",
+    "releaseDate": "1990",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "X Clan were a rap group from Brooklyn led by Brother J and Professor X, who was the son of activist Sonny Carson. To the East, Blackwards is full of Afrocentric and Black nationalist ideas, with funky samples and dramatic delivery. It is a key album of conscious rap."
+  },
+  {
+    "id": "paris-the-devil-made-me-do-it",
+    "title": "The Devil Made Me Do It",
+    "artist": "Paris",
+    "releaseDate": "1990",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Paris is a rapper and producer from San Francisco who was called the Black Panther of hip-hop. His debut The Devil Made Me Do It, released by Tommy Boy, is angry, political rap about racism and police violence, influenced by Public Enemy. Its title track was banned from MTV."
   },
   {
     "id": "queen-latifah-all-hail-the-queen",
