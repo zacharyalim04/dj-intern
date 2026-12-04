@@ -46079,6 +46079,16 @@ window.DJ_ALBUMS = [
     "history": "Undeath are a death metal band from Rochester, New York, known for catchy riffs and gory, horror-movie lyrics with a sense of humor. Their second album, It's Time...to Rise from the Grave, was praised for making old-school death metal fun again."
   },
   {
+    "id": "megadeth-the-sick-the-dying-and-the-dead",
+    "title": "The Sick, the Dying... and the Dead!",
+    "artist": "Megadeth",
+    "releaseDate": "2022",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Megadeth are an American thrash metal band from Los Angeles led by Dave Mustaine. The Sick, the Dying... and the Dead! was made after Mustaine recovered from throat cancer. Its songs are about disease, death and survival, and it features bassist Steve Di Giorgio and drummer Dirk Verbeuren."
+  },
+  {
     "id": "archspire-bleed-the-future",
     "title": "Bleed the Future",
     "artist": "Archspire",
@@ -46497,6 +46507,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Megadeth are an American thrash metal band from Los Angeles led by Dave Mustaine. Dystopia introduced Brazilian guitarist Kiko Loureiro and drummer Chris Adler of Lamb of God. Its title track won the Grammy for Best Metal Performance, the band's first Grammy win after many nominations."
+  },
+  {
+    "id": "anthrax-for-all-kings",
+    "title": "For All Kings",
+    "artist": "Anthrax",
+    "releaseDate": "2016",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Anthrax are an American thrash metal band from New York City. For All Kings was their first album with guitarist Jonathan Donais and features singer Joey Belladonna. It includes \"Evil Twin\", about terrorism, and \"Breathing Lightning\", and reached the top ten in America."
   },
   {
     "id": "baroness-purple",
@@ -47409,6 +47429,16 @@ window.DJ_ALBUMS = [
     "history": "Iron Maiden are an English heavy metal band from London led by bassist Steve Harris. A Matter of Life and Death is a dark album with many songs about war and religion, recorded mostly live in the studio. The band played the whole album in concert on its tour, and it includes \"The Reincarnation of Benjamin Breeg\"."
   },
   {
+    "id": "slayer-christ-illusion",
+    "title": "Christ Illusion",
+    "artist": "Slayer",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Slayer were an American thrash metal band from Huntington Park, California. Christ Illusion was their first album with original drummer Dave Lombardo since 1990. It includes \"Eyes of the Insane\" and \"Final Six\", which both won Grammys for Best Metal Performance."
+  },
+  {
     "id": "bullet-for-my-valentine-the-poison",
     "title": "The Poison",
     "artist": "Bullet for My Valentine",
@@ -48057,6 +48087,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Dimmu Borgir are a Norwegian symphonic black metal band from Oslo. Puritanical Euphoric Misanthropia was recorded with a full orchestra, the Gothenburg Symphony, giving it a huge, dramatic sound. It was the first album with drummer Nicholas Barker and bassist ICS Vortex."
+  },
+  {
+    "id": "slayer-god-hates-us-all",
+    "title": "God Hates Us All",
+    "artist": "Slayer",
+    "releaseDate": "2001",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Slayer were an American thrash metal band from California. God Hates Us All is one of their angriest albums, with fast, aggressive songs about religion, violence and hate. It was released on September 11, 2001, and includes \"Disciple\", which was nominated for a Grammy."
   },
   {
     "id": "linkin-park-hybrid-theory",
@@ -49299,6 +49339,26 @@ window.DJ_ALBUMS = [
     "history": "Anthrax are an American thrash metal band from New York City. Sound of White Noise was their first album with singer John Bush, formerly of Armored Saint, and has a darker, more alternative sound. It includes \"Only\", which James Hetfield of Metallica reportedly called a perfect song."
   },
   {
+    "id": "morbid-angel-covenant",
+    "title": "Covenant",
+    "artist": "Morbid Angel",
+    "releaseDate": "1993",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Morbid Angel are an American death metal band from Tampa, Florida. Covenant was the first death metal album released by a major label, Giant Records, part of Warner Bros. It was produced by Flemming Rasmussen, known for his work with Metallica, and includes \"God of Emptiness\"."
+  },
+  {
+    "id": "entombed-wolverine-blues",
+    "title": "Wolverine Blues",
+    "artist": "Entombed",
+    "releaseDate": "1993",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Entombed are a Swedish death metal band from Stockholm. Wolverine Blues mixes death metal with rock and roll grooves, a style later called death 'n' roll. It caused controversy when the American label promoted it with a Marvel comics tie-in to the X-Men character Wolverine."
+  },
+  {
     "id": "rage-against-the-machine-rage-against-the-machine",
     "title": "Rage Against the Machine",
     "artist": "Rage Against the Machine",
@@ -49417,6 +49477,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Black Sabbath were an English heavy metal band from Birmingham. Dehumanizer reunited guitarist Tony Iommi with singer Ronnie James Dio, bassist Geezer Butler and drummer Vinny Appice, the lineup from Mob Rules. Its heavy, dark sound includes \"TV Crimes\", about corrupt television preachers."
+  },
+  {
+    "id": "deicide-legion",
+    "title": "Legion",
+    "artist": "Deicide",
+    "releaseDate": "1992",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Deicide are an American death metal band from Tampa, Florida, led by singer and bassist Glen Benton. Legion, their second album, is short, fast and complex, with intense guitar work by brothers Brian and Eric Hoffman. It is often called one of the most extreme death metal albums of its time."
   },
   {
     "id": "ozzy-osbourne-no-more-tears",
@@ -49579,6 +49649,16 @@ window.DJ_ALBUMS = [
     "history": "Death were an American metal band from Florida led by singer and guitarist Chuck Schuldiner. Human moved them toward a more technical and progressive style, with Cynic members Paul Masvidal and Sean Reinert and bassist Steve DiGiorgio. It includes \"Lack of Comprehension\"."
   },
   {
+    "id": "carcass-necroticism-descanting-the-insalubrious",
+    "title": "Necroticism – Descanting the Insalubrious",
+    "artist": "Carcass",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Carcass are an English metal band from Liverpool, pioneers of grindcore and melodic death metal. Necroticism was their first album with Swedish guitarist Michael Amott. It mixes extreme speed with more melodic guitar parts, and its lyrics use medical language about death and disease."
+  },
+  {
     "id": "slayer-seasons-in-the-abyss",
     "title": "Seasons in the Abyss",
     "artist": "Slayer",
@@ -49727,6 +49807,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Iron Maiden are an English heavy metal band from London. No Prayer for the Dying returned to a simpler, rawer sound after the progressive Seventh Son of a Seventh Son. It was the first album with guitarist Janick Gers and includes \"Bring Your Daughter... to the Slaughter\", their only UK number-one single."
+  },
+  {
+    "id": "death-spiritual-healing",
+    "title": "Spiritual Healing",
+    "artist": "Death",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Death were an American metal band from Florida led by Chuck Schuldiner. Spiritual Healing moved away from gore toward lyrics about social issues like abortion, drug abuse and televangelists. It was the only Death album with guitarist James Murphy and includes \"Living Monstrosity\"."
+  },
+  {
+    "id": "obituary-cause-of-death",
+    "title": "Cause of Death",
+    "artist": "Obituary",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Obituary are an American death metal band from Tampa, Florida, with singer John Tardy. Cause of Death, their second album, was recorded with guitarist James Murphy and produced by Scott Burns. It has slow, heavy grooves and includes a cover of Celtic Frost's \"Circle of the Tyrants\"."
   },
   {
     "id": "godflesh-streetcleaner",
@@ -49899,6 +49999,16 @@ window.DJ_ALBUMS = [
     "history": "Sepultura are a Brazilian metal band from Belo Horizonte, then led by brothers Max and Igor Cavalera. Beneath the Remains was their first album for Roadrunner Records and was produced by Scott Burns. Its fast, tight thrash metal made them one of the first metal bands from South America to become famous worldwide."
   },
   {
+    "id": "kreator-extreme-aggression",
+    "title": "Extreme Aggression",
+    "artist": "Kreator",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kreator are a German thrash metal band from Essen led by singer and guitarist Mille Petrozza. Extreme Aggression was their first album for a major label and was recorded in Los Angeles with producer Randy Burns. Its fast, tight thrash includes \"Betrayer\" and the title track."
+  },
+  {
     "id": "bathory-blood-fire-death",
     "title": "Blood Fire Death",
     "artist": "Bathory",
@@ -50069,6 +50179,16 @@ window.DJ_ALBUMS = [
     "history": "Pantera were an American heavy metal band from Arlington, Texas. Power Metal was their first album with singer Phil Anselmo and the last of their early glam metal albums before they changed their style. It shows them moving toward the heavier, harder sound of their later classics."
   },
   {
+    "id": "testament-the-new-order",
+    "title": "The New Order",
+    "artist": "Testament",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Testament are an American thrash metal band from the San Francisco Bay Area with singer Chuck Billy. The New Order, their second album, has tight, melodic thrash with guitar solos by Alex Skolnick. It includes \"Into the Pit\" and a cover of Aerosmith's \"Nobody's Fault\"."
+  },
+  {
     "id": "napalm-death-scum",
     "title": "Scum",
     "artist": "Napalm Death",
@@ -50207,6 +50327,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Overkill are an American thrash metal band from New Jersey with singer Bobby \"Blitz\" Ellsworth and bassist D.D. Verni. Taking Over was their second album and their first for the major label Atlantic Records. Its fast, punk-influenced thrash includes \"Wrecking Crew\" and \"In Union We Stand\"."
+  },
+  {
+    "id": "sodom-persecution-mania",
+    "title": "Persecution Mania",
+    "artist": "Sodom",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sodom are a German thrash metal band from Gelsenkirchen led by singer and bassist Tom Angelripper. Persecution Mania was their first full album with guitarist Frank Blackfire. Its fast, raw songs include \"Nuclear Winter\" and \"Christ Passion\", and it helped define Teutonic thrash."
   },
   {
     "id": "slayer-reign-in-blood",
