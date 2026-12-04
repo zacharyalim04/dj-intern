@@ -23166,7 +23166,7 @@ window.DJ_ALBUMS = [
     "genre": "Jazz",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Miles Davis was an American trumpeter and bandleader whose music changed jazz many times. Filles de Kilimanjaro was the last album by his second great quintet and the first to use electric piano and bass. It mixes jazz with rock and soul rhythms, pointing toward In a Silent Way and Bitches Brew."
+    "history": "Miles Davis was an American trumpeter and bandleader whose music changed jazz many times. Filles de Kilimanjaro was the last album by his second great quintet and leans heavily on electric piano and electric bass. It mixes jazz with rock and soul rhythms, pointing toward In a Silent Way and Bitches Brew."
   },
   {
     "id": "miles-davis-miles-smiles",
