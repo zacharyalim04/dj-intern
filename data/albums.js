@@ -31599,6 +31599,16 @@ window.DJ_ALBUMS = [
     "history": "Emicida is a rapper from São Paulo. AmarElo mixes hip-hop with samba and MPB, and its title plays on the words for yellow and love. It has guests like Pabllo Vittar, Majur and Zeca Pagodinho, and its themes of Black Brazilian history and hope were later explored in a Netflix documentary."
   },
   {
+    "id": "wos-caravana",
+    "title": "Caravana",
+    "artist": "Wos",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Wos is an Argentine rapper from Buenos Aires who first became famous by winning freestyle battle competitions as a teenager. His debut album Caravana mixes rap with rock, funk and live instruments, and his lyrics talk about society and inequality. It won him a Latin Grammy."
+  },
+  {
     "id": "bad-bunny-x-100pre",
     "title": "X 100PRE",
     "artist": "Bad Bunny",
@@ -32109,6 +32119,16 @@ window.DJ_ALBUMS = [
     "history": "Ximena Sariñana is a Mexican singer and actor from Guadalajara who had appeared in telenovelas as a child. Her debut album is jazzy, sophisticated pop with piano and keyboards, influenced by 70s songwriters. It was nominated for Latin Grammy awards, and singles like \"Vidas paralelas\" became radio favorites in Mexico."
   },
   {
+    "id": "vetusta-morla-un-dia-en-el-mundo",
+    "title": "Un Día en el Mundo",
+    "artist": "Vetusta Morla",
+    "releaseDate": "2008",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vetusta Morla are an indie rock band from Tres Cantos near Madrid, named after the old turtle in The NeverEnding Story. Their debut Un Día en el Mundo was released on their own label after years of playing live. Songs like \"Copenhague\" made them one of Spain's biggest indie bands."
+  },
+  {
     "id": "vicente-fernandez-para-siempre",
     "title": "Para Siempre",
     "artist": "Vicente Fernández",
@@ -32127,6 +32147,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "El Guincho is Pablo Díaz-Reixa from the Canary Islands. Alegranza, named after an island in the archipelago, is built from loops of samples, steel drums and tropical rhythms. He later co-produced Rosalía's El Mal Querer and Motomami."
+  },
+  {
+    "id": "kany-garcia-cualquier-dia",
+    "title": "Cualquier Día",
+    "artist": "Kany García",
+    "releaseDate": "2007",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Kany García is a singer-songwriter from Puerto Rico who first appeared on a TV talent show. Her debut Cualquier Día is full of emotional pop ballads with personal lyrics. It made her a star and won her the Latin Grammy for Best New Artist."
   },
   {
     "id": "don-omar-king-of-kings",
@@ -32197,6 +32227,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Belanova are a synth-pop trio from Guadalajara, Mexico, with singer Denisse Guerrero. Dulce beat mixes electronic dance beats with sweet melodies. Songs like \"Me pregunto\" and \"Por ti\" made it a big success in Mexico and across Latin America."
+  },
+  {
+    "id": "reik-reik",
+    "title": "Reik",
+    "artist": "Reik",
+    "releaseDate": "2005",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Reik are a pop trio from Mexicali, Mexico, made up of singer Jesús Navarro and guitarists Julio Ramírez and Gilberto Marín. Their debut mixes soft pop with acoustic guitars and romantic ballads. It was a big success in Mexico and launched one of the most popular Latin pop groups of the 2000s."
   },
   {
     "id": "rbd-rebelde",
@@ -32289,6 +32329,16 @@ window.DJ_ALBUMS = [
     "history": "Pianist Bebo Valdés was a Cuban jazz legend who had lived in Sweden for decades. Flamenco singer Diego El Cigala is from Madrid. Lágrimas negras combines Cuban boleros with flamenco singing. Produced by Fernando Trueba, it was a huge success in Spain and won a Latin Grammy."
   },
   {
+    "id": "marcelo-d2-a-procura-da-batida-perfeita",
+    "title": "À Procura da Batida Perfeita",
+    "artist": "Marcelo D2",
+    "releaseDate": "2003",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Marcelo D2 is a Brazilian rapper from Rio de Janeiro who first became known in the band Planet Hemp. On À Procura da Batida Perfeita, whose title means In Search of the Perfect Beat, he mixes hip-hop with samba, produced with Mario Caldato Jr. It became a landmark of Brazilian rap."
+  },
+  {
     "id": "juanes-un-dia-normal",
     "title": "Un Día Normal",
     "artist": "Juanes",
@@ -32347,6 +32397,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Amaral are the duo of singer Eva Amaral and guitarist Juan Aguirre from Zaragoza, Spain. Estrella de mar was their breakthrough, with folk-influenced pop-rock and Amaral's strong voice. \"Sin ti no soy nada\" became one of the most famous Spanish pop songs of the 2000s, and the album sold over a million copies."
+  },
+  {
+    "id": "ojos-de-brujo-bari",
+    "title": "Barí",
+    "artist": "Ojos de Brujo",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ojos de Brujo were a collective from Barcelona who mixed flamenco with hip-hop, rumba, reggae and electronic beats, with DJ scratches over flamenco guitars. Barí was released on their own label and spread by word of mouth. It won them a BBC Radio 3 Award for World Music."
+  },
+  {
+    "id": "tribalistas-tribalistas",
+    "title": "Tribalistas",
+    "artist": "Tribalistas",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tribalistas were a Brazilian trio of Marisa Monte, Arnaldo Antunes and Carlinhos Brown. Their only album at the time was recorded quietly at home, and they refused to tour or give many interviews. Songs like \"Já Sei Namorar\" and \"Velha Infância\" made it a huge success in Brazil."
   },
   {
     "id": "celia-cruz-la-negra-tiene-tumbao",
@@ -32539,6 +32609,26 @@ window.DJ_ALBUMS = [
     "history": "Joaquín Sabina is a singer-songwriter from Úbeda, Spain, famous for his rough voice and witty, poetic lyrics about nightlife and heartbreak. 19 días y 500 noches mixes rock with Latin rhythms, and its title song about a failed love affair became one of his most famous. It is often called his best album."
   },
   {
+    "id": "los-van-van-llego-van-van",
+    "title": "Llegó... Van Van",
+    "artist": "Los Van Van",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Van Van are a Cuban dance band founded in Havana in 1969 by bassist Juan Formell, who created the songo style by mixing son with funk, rock and electric instruments. Llegó... Van Van won the Grammy for Best Salsa Performance and brought the band new fans outside Cuba."
+  },
+  {
+    "id": "marco-antonio-solis-trozos-de-mi-alma",
+    "title": "Trozos de Mi Alma",
+    "artist": "Marco Antonio Solís",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Marco Antonio Solís is a Mexican singer and songwriter from Michoacán who first found fame as the leader of Los Bukis. On his solo album Trozos de Mi Alma he sings romantic ballads he wrote himself. It became one of his biggest successes and made him a star across Latin America."
+  },
+  {
     "id": "shakira-donde-estan-los-ladrones",
     "title": "Dónde Están los Ladrones?",
     "artist": "Shakira",
@@ -32637,6 +32727,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Elvis Crespo is a merengue singer born in New York and raised in Puerto Rico. His solo debut includes \"Suavemente\", a fast, catchy merengue that became a worldwide party anthem and spent many weeks at number one on Billboard's Latin chart. It is still played at weddings and parties across Latin America."
+  },
+  {
+    "id": "compay-segundo-lo-mejor-de-la-vida",
+    "title": "Lo Mejor de la Vida",
+    "artist": "Compay Segundo",
+    "releaseDate": "1998",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Compay Segundo was a Cuban singer and guitarist born in 1907, who invented a seven-string guitar called the armónico. After he found worldwide fame with the Buena Vista Social Club, he recorded Lo Mejor de la Vida in his nineties, full of warm, gentle son and bolero songs."
+  },
+  {
+    "id": "chayanne-atado-a-tu-amor",
+    "title": "Atado a Tu Amor",
+    "artist": "Chayanne",
+    "releaseDate": "1998",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chayanne is a Puerto Rican singer, actor and dancer who started as a child in the boy band Los Chicos. Atado a Tu Amor is one of his most successful albums and includes the romantic ballad \"Dejaría Todo\", which became one of the biggest Latin hits of the late 1990s."
   },
   {
     "id": "marc-anthony-contra-la-corriente",
@@ -32829,6 +32939,46 @@ window.DJ_ALBUMS = [
     "history": "Enrique Iglesias is the son of Spanish singer Julio Iglesias. He first recorded under a fake name so he would not be judged by his father's fame. His self-titled debut of romantic Spanish-language ballads sold millions, with hits such as \"Si tú te vas\", and it won him the Grammy for Best Latin Pop Performance."
   },
   {
+    "id": "illya-kuryaki-and-the-valderramas-chaco",
+    "title": "Chaco",
+    "artist": "Illya Kuryaki and the Valderramas",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Illya Kuryaki and the Valderramas were an Argentine duo of Dante Spinetta, son of rock legend Luis Alberto Spinetta, and Emmanuel Horvilleur. Chaco mixes funk, hip-hop and rock with Spanish lyrics and a playful, psychedelic style. It helped bring Latin funk and rap to the mainstream."
+  },
+  {
+    "id": "la-ley-invisible",
+    "title": "Invisible",
+    "artist": "La Ley",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "La Ley were a rock band from Santiago, Chile, led by singer Beto Cuevas. Invisible mixes alternative rock with dark, atmospheric sounds and made them famous across Latin America, especially in Mexico. They later won a Grammy and became one of Chile's most successful bands."
+  },
+  {
+    "id": "los-tres-la-espada-and-la-pared",
+    "title": "La Espada & la Pared",
+    "artist": "Los Tres",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Tres are a rock band from Concepción, Chile, led by singer and guitarist Álvaro Henríquez. They mix rock and roll with jazz and Chilean folk styles like cueca. La Espada & la Pared is one of their most loved albums and helped make them one of Chile's most important rock bands."
+  },
+  {
+    "id": "mamonas-assassinas-mamonas-assassinas",
+    "title": "Mamonas Assassinas",
+    "artist": "Mamonas Assassinas",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mamonas Assassinas were a comedy rock band from Guarulhos, São Paulo, who mixed rock with silly, crude humor and parodies of other styles. Their only album sold millions of copies in Brazil within months. In 1996 all five members died in a plane crash at the height of their fame."
+  },
+  {
     "id": "selena-amor-prohibido",
     "title": "Amor Prohibido",
     "artist": "Selena",
@@ -32867,6 +33017,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Chico Science & Nação Zumbi were a band from Recife, Brazil, who created manguebeat, a mix of maracatu drums, rock, funk and hip-hop. Their debut is a manifesto of that movement, with lyrics about poverty and the city's mangrove swamps. Chico Science died in a car crash in 1997."
+  },
+  {
+    "id": "skank-calango",
+    "title": "Calango",
+    "artist": "Skank",
+    "releaseDate": "1994",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Skank are a band from Belo Horizonte, Brazil, who started out mixing rock with reggae and ska. Calango was their breakthrough album and sold over a million copies in Brazil. Its catchy, danceable songs made them one of the most popular Brazilian bands of the 1990s."
+  },
+  {
+    "id": "cachao-master-sessions-volume-1",
+    "title": "Master Sessions Volume 1",
+    "artist": "Cachao",
+    "releaseDate": "1994",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Israel \"Cachao\" López was a Cuban bassist who, with his brother Orestes, helped invent the mambo in the 1930s. Master Sessions Volume 1 was produced by actor Andy García, a fan, to celebrate his music late in his life. It won a Grammy and brought Cachao back into the spotlight."
   },
   {
     "id": "gloria-estefan-mi-tierra",
@@ -33099,6 +33269,16 @@ window.DJ_ALBUMS = [
     "history": "Radio Futura were a band from Madrid led by Santiago Auserón. La canción de Juan Perro mixes rock with Latin, African and Caribbean rhythms, and Auserón's lyrics are poetic and literary. It is often named among the most important Spanish rock albums, and Auserón later used Juan Perro as his solo name."
   },
   {
+    "id": "julio-iglesias-un-hombre-solo",
+    "title": "Un Hombre Solo",
+    "artist": "Julio Iglesias",
+    "releaseDate": "1987",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Julio Iglesias is a Spanish singer who was a goalkeeper for Real Madrid's youth team before a car crash ended his football career. Un Hombre Solo, with songs written by Manuel Alejandro, is a set of dramatic romantic ballads. It won the Grammy for Best Latin Pop Performance."
+  },
+  {
     "id": "soda-stereo-signos",
     "title": "Signos",
     "artist": "Soda Stereo",
@@ -33299,6 +33479,16 @@ window.DJ_ALBUMS = [
     "history": "Joyce Moreno is a Brazilian singer, guitarist and songwriter who started her career in the late 1960s, at a time when few women in Brazil wrote their own songs. Feminina celebrates womanhood with intricate guitar playing and joyful melodies. Its song \"Aldeia de Ogum\" became a favorite of DJs in Europe, introducing her to a new audience."
   },
   {
+    "id": "seru-giran-bicicleta",
+    "title": "Bicicleta",
+    "artist": "Serú Girán",
+    "releaseDate": "1980",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Serú Girán were an Argentine supergroup led by Charly García with David Lebón, Pedro Aznar and Oscar Moro. Bicicleta mixes rock, jazz and pop, and some of its songs, like \"Canción de Alicia en el País\", hid criticism of the military dictatorship in poetic lyrics."
+  },
+  {
     "id": "camaron-de-la-isla-la-leyenda-del-tiempo",
     "title": "La leyenda del tiempo",
     "artist": "Camarón de la Isla",
@@ -33307,6 +33497,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Camarón de la Isla was a Romani flamenco singer from San Fernando, near Cádiz. La leyenda del tiempo mixed flamenco with rock, jazz and electric instruments, and set poems by Federico García Lorca to music. Purists hated it at first, but it is now seen as the album that modernized flamenco."
+  },
+  {
+    "id": "irakere-irakere",
+    "title": "Irakere",
+    "artist": "Irakere",
+    "releaseDate": "1979",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Irakere were a Cuban band founded by pianist Chucho Valdés, whose members included trumpeter Arturo Sandoval and saxophonist Paquito D'Rivera. They mixed Afro-Cuban rhythms with jazz, rock and funk. This live album, recorded partly at the Newport Jazz Festival, won a Grammy."
   },
   {
     "id": "willie-colon-and-ruben-blades-siembra",
