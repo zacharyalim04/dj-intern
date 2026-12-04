@@ -719,6 +719,16 @@ window.DJ_ALBUMS = [
     "history": "Tom Petty was an American rock singer and songwriter from Gainesville, Florida, best known with his band the Heartbreakers. Highway Companion, his third solo album, was co-produced by Jeff Lynne. Its relaxed songs about travel, aging and time passing include \"Saving Grace\"."
   },
   {
+    "id": "daughtry-daughtry",
+    "title": "Daughtry",
+    "artist": "Daughtry",
+    "releaseDate": "2006",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Daughtry is an American rock band led by Chris Daughtry, who became famous on the television show American Idol. Their debut album was one of the fastest-selling debut rock albums in American history. It includes \"It's Not Over\" and \"Home\"."
+  },
+  {
     "id": "panic-at-the-disco-a-fever-you-can-t-sweat-out",
     "title": "A Fever You Can't Sweat Out",
     "artist": "Panic! at the Disco",
@@ -747,6 +757,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Wolfmother are a band from Sydney, Australia, led by Andrew Stockdale. Their debut brings back the heavy, riff-based rock of Led Zeppelin and Black Sabbath. \"Woman\" won a Grammy, and \"Joker & the Thief\" became a popular sports and film song."
+  },
+  {
+    "id": "the-fray-how-to-save-a-life",
+    "title": "How to Save a Life",
+    "artist": "The Fray",
+    "releaseDate": "2005",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Fray are an American rock band from Denver, Colorado, led by singer and pianist Isaac Slade. How to Save a Life, their debut album, has emotional, piano-led rock songs. Its title track and \"Over My Head (Cable Car)\" became big hits, helped by the television show Grey's Anatomy."
   },
   {
     "id": "green-day-american-idiot",
@@ -929,6 +949,26 @@ window.DJ_ALBUMS = [
     "history": "Foo Fighters are an American rock band from Seattle led by Dave Grohl, formerly the drummer of Nirvana. One by One was partly re-recorded after the band nearly broke up. It includes \"All My Life\", which won a Grammy, and \"Times Like These\", and won the Grammy for Best Rock Album."
   },
   {
+    "id": "alanis-morissette-under-rug-swept",
+    "title": "Under Rug Swept",
+    "artist": "Alanis Morissette",
+    "releaseDate": "2002",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alanis Morissette is a Canadian-American singer and songwriter. Under Rug Swept was the first album she wrote and produced entirely by herself. It debuted at number one in America and includes \"Hands Clean\", about a relationship she had when she was very young."
+  },
+  {
+    "id": "good-charlotte-the-young-and-the-hopeless",
+    "title": "The Young and the Hopeless",
+    "artist": "Good Charlotte",
+    "releaseDate": "2002",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Good Charlotte are an American pop-punk band from Waldorf, Maryland, led by twin brothers Joel and Benji Madden. The Young and the Hopeless was their breakthrough album. It includes \"Lifestyles of the Rich & the Famous\" and \"The Anthem\", about refusing to live an ordinary life."
+  },
+  {
     "id": "the-white-stripes-white-blood-cells",
     "title": "White Blood Cells",
     "artist": "The White Stripes",
@@ -977,6 +1017,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Muse are an English rock band from Teignmouth, Devon, led by singer and guitarist Matt Bellamy. Origin of Symmetry mixes heavy rock with classical piano, church organ and soaring falsetto vocals. It includes \"Plug In Baby\", \"New Born\" and their cover of \"Feeling Good\", and is a fan favorite."
+  },
+  {
+    "id": "train-drops-of-jupiter",
+    "title": "Drops of Jupiter",
+    "artist": "Train",
+    "releaseDate": "2001",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Train are an American rock band from San Francisco led by singer Pat Monahan. Drops of Jupiter includes its title track, a sweeping song with strings arranged by Paul Buckmaster, written after the death of Monahan's mother. The song won two Grammy Awards."
+  },
+  {
+    "id": "sum-41-all-killer-no-filler",
+    "title": "All Killer No Filler",
+    "artist": "Sum 41",
+    "releaseDate": "2001",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sum 41 are a Canadian rock band from Ajax, Ontario, known for fast, fun pop-punk with metal guitar riffs. All Killer No Filler, their first full-length album, includes \"Fat Lip\", which mixes punk and rap, and \"In Too Deep\"."
   },
   {
     "id": "coldplay-parachutes",
@@ -1047,6 +1107,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "U2 are an Irish rock band from Dublin. All That You Can't Leave Behind returned to a simpler rock sound after their experimental 1990s albums, produced again by Brian Eno and Daniel Lanois. It includes \"Beautiful Day\", \"Elevation\" and \"Walk On\", and won several Grammys."
+  },
+  {
+    "id": "fuel-something-like-human",
+    "title": "Something Like Human",
+    "artist": "Fuel",
+    "releaseDate": "2000",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fuel are an American rock band formed in Pennsylvania and later based in Tennessee. Something Like Human was their most successful album. It includes \"Hemorrhage (In My Hands)\", a dramatic post-grunge ballad that became one of the biggest rock radio hits of its year."
+  },
+  {
+    "id": "lifehouse-no-name-face",
+    "title": "No Name Face",
+    "artist": "Lifehouse",
+    "releaseDate": "2000",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lifehouse are an American rock band from Los Angeles led by singer Jason Wade. No Name Face, their debut album, includes \"Hanging by a Moment\", a heartfelt song about falling in love that became one of the most played songs on American radio in 2001."
   },
   {
     "id": "red-hot-chili-peppers-californication",
@@ -1337,6 +1417,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Pearl Jam are an American rock band from Seattle led by singer Eddie Vedder. No Code is a quieter, more experimental album influenced by world music, folk and garage rock. It debuted at number one in America and includes \"Who You Are\" and \"Hail, Hail\"."
+  },
+  {
+    "id": "mark-knopfler-golden-heart",
+    "title": "Golden Heart",
+    "artist": "Mark Knopfler",
+    "releaseDate": "1996",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mark Knopfler is a Scottish-born guitarist and singer, the leader of Dire Straits. Golden Heart, his first true solo album after the band ended, mixes rock with Celtic folk, country and blues. It includes \"Darling Pretty\" and shows his gentle, fingerpicked guitar style."
+  },
+  {
+    "id": "sheryl-crow-sheryl-crow",
+    "title": "Sheryl Crow",
+    "artist": "Sheryl Crow",
+    "releaseDate": "1996",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sheryl Crow is an American singer and songwriter from Missouri. Her second album, which she produced herself, has a rawer rock sound than her debut. It includes \"If It Makes You Happy\" and \"Everyday Is a Winding Road\", and it won the Grammy Award for Best Rock Album."
   },
   {
     "id": "oasis-what-s-the-story-morning-glory",
@@ -2199,6 +2299,16 @@ window.DJ_ALBUMS = [
     "history": "Aerosmith are an American rock band from Boston led by Steven Tyler and Joe Perry. Pump continued their big comeback in the late 1980s and sold millions of copies. It includes \"Love in an Elevator\", \"Janie's Got a Gun\", which won a Grammy, and \"What It Takes\"."
   },
   {
+    "id": "eric-clapton-journeyman",
+    "title": "Journeyman",
+    "artist": "Eric Clapton",
+    "releaseDate": "1989",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Eric Clapton is an English guitarist and singer, a former member of the Yardbirds and Cream. Journeyman mixes blues, rock and pop with guest musicians including George Harrison. It includes \"Pretending\" and \"Bad Love\", which won a Grammy Award."
+  },
+  {
     "id": "mudhoney-superfuzz-bigmuff",
     "title": "Superfuzz Bigmuff",
     "artist": "Mudhoney",
@@ -2287,6 +2397,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Joan Jett is an American rock singer and guitarist, formerly of the Runaways. Up Your Alley includes \"I Hate Myself for Loving You\", a tough rock song that became one of her biggest hits. It also includes a cover of the Stooges' \"I Wanna Be Your Dog\"."
+  },
+  {
+    "id": "mike-the-mechanics-living-years",
+    "title": "Living Years",
+    "artist": "Mike + the Mechanics",
+    "releaseDate": "1988",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mike + the Mechanics are an English rock band formed by Genesis guitarist Mike Rutherford. Living Years includes its title song, sung by Paul Carrack and written by Rutherford and B.A. Robertson about making peace with a father before he dies. It reached number one in America."
   },
   {
     "id": "dinosaur-jr-you-re-living-all-over-me",
@@ -2609,6 +2729,16 @@ window.DJ_ALBUMS = [
     "history": "Robert Palmer was an English singer known for his smooth voice and sharp suits. Riptide includes \"Addicted to Love\", which reached number one in America and is famous for its music video with a band of identical, expressionless models. It also includes \"I Didn't Mean to Turn You On\"."
   },
   {
+    "id": "heart-heart",
+    "title": "Heart",
+    "artist": "Heart",
+    "releaseDate": "1985",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Heart are an American rock band from Seattle led by sisters Ann and Nancy Wilson. Their self-titled 1985 album was a big comeback and their first to reach number one in America. It includes the power ballads \"What About Love\", \"Never\" and \"These Dreams\", which reached number one."
+  },
+  {
     "id": "the-replacements-let-it-be",
     "title": "Let It Be",
     "artist": "The Replacements",
@@ -2737,6 +2867,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Don Henley is an American singer and drummer from Texas and a founder of the Eagles. Building the Perfect Beast, his second solo album, includes \"The Boys of Summer\", a moody, nostalgic song about lost youth that became one of the defining songs of the 1980s."
+  },
+  {
+    "id": "glenn-frey-the-allnighter",
+    "title": "The Allnighter",
+    "artist": "Glenn Frey",
+    "releaseDate": "1984",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Glenn Frey was an American singer and guitarist from Detroit and a founder of the Eagles. The Allnighter, his second solo album, includes \"Smuggler's Blues\", which inspired an episode of the television series Miami Vice in which he also acted, and \"Sexy Girl\"."
   },
   {
     "id": "the-police-synchronicity",
