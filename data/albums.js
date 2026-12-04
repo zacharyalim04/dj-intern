@@ -20129,6 +20129,16 @@ window.DJ_ALBUMS = [
     "history": "Tini is Martina Stoessel, an Argentine singer and actress who became famous as a teenager starring in the Disney Channel series Violetta. Cupido mixes reggaeton, cumbia and pop, including \"Cupido\" and \"La Triple T.\" It made her one of the biggest pop stars in Argentina."
   },
   {
+    "id": "quevedo-donde-quiero-estar",
+    "title": "Donde Quiero Estar",
+    "artist": "Quevedo",
+    "releaseDate": "2023",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Quevedo is a rapper and singer from the Canary Islands, Spain, who became a global star after his session with Argentine producer Bizarrap, \"Quédate,\" went to number one around the world. Donde Quiero Estar, his debut album, mixes reggaeton and trap with his deep, relaxed voice."
+  },
+  {
     "id": "rauw-alejandro-saturno",
     "title": "Saturno",
     "artist": "Rauw Alejandro",
@@ -20237,6 +20247,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Silvana Estrada grew up in Veracruz, Mexico, the daughter of instrument makers, and plays the Venezuelan cuatro, a small four-string guitar. Marchita, meaning \"withered,\" is a quiet album about heartbreak, sung in her powerful, folk-inspired voice. She won the Latin Grammy for Best New Artist in 2022."
+  },
+  {
+    "id": "ivan-cornejo-danado",
+    "title": "Dañado",
+    "artist": "Ivan Cornejo",
+    "releaseDate": "2022",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ivan Cornejo is a singer from Riverside, California, born to Mexican parents, who began posting songs as a teenager. Dañado mixes sierreño, a style of Mexican acoustic guitar music, with sad, emo-style lyrics about heartbreak. He became a leader of the \"sad sierreño\" wave."
   },
   {
     "id": "rauw-alejandro-vice-versa",
@@ -20477,6 +20497,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ed Maverick is Eduardo Hernández from Chihuahua, Mexico, who became famous as a teenager after his song \"Fuentes de Ortiz\" went viral. Mix Pa Llorar en Tu Cuarto, meaning \"mix to cry in your room,\" is a collection of sad acoustic songs about love and loneliness."
+  },
+  {
+    "id": "danny-ocean-54-1",
+    "title": "54+1",
+    "artist": "Danny Ocean",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Danny Ocean is a singer and producer from Caracas, Venezuela, who moved to Miami during Venezuela's crisis. His song \"Me Rehúso,\" about leaving his girlfriend behind, became a global hit and one of the most streamed Latin songs ever. 54+1 is his debut album."
   },
   {
     "id": "bad-bunny-x-100pre",
@@ -20729,6 +20759,16 @@ window.DJ_ALBUMS = [
     "history": "Rodrigo Amarante is a Brazilian singer from Rio de Janeiro who was in the rock band Los Hermanos. Cavalo, his first solo album, was recorded after he moved to Los Angeles and is sung in Portuguese, English and French. He also wrote and sang \"Tuyo,\" the theme song for the Netflix series Narcos."
   },
   {
+    "id": "la-santa-cecilia-treinta-dias",
+    "title": "Treinta Días",
+    "artist": "La Santa Cecilia",
+    "releaseDate": "2013",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "La Santa Cecilia are a band from Los Angeles led by singer La Marisoul, who mix cumbia, bossa nova, rock and Mexican music. Treinta Días includes \"Ice El Hielo,\" about immigration raids. It won the Grammy for Best Latin Rock, Urban or Alternative Album."
+  },
+  {
     "id": "carla-morrison-dejenme-llorar",
     "title": "Déjenme llorar",
     "artist": "Carla Morrison",
@@ -20949,6 +20989,16 @@ window.DJ_ALBUMS = [
     "history": "Daddy Yankee grew up in a public housing project in San Juan, Puerto Rico, and was nearly killed by a stray bullet as a teenager, which ended his dream of playing baseball. Barrio Fino took reggaeton from the island's underground to the world, led by \"Gasolina,\" a high-energy party anthem. It became one of the best-selling Latin albums of the decade."
   },
   {
+    "id": "bebe-pafuera-telaranas",
+    "title": "Pafuera Telarañas",
+    "artist": "Bebe",
+    "releaseDate": "2004",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bebe is a Spanish singer from Extremadura. Pafuera Telarañas mixes pop, flamenco and folk, and includes \"Malo,\" a powerful song about domestic violence. She won the Latin Grammy for Best New Artist in 2005."
+  },
+  {
     "id": "julieta-venegas-si",
     "title": "Sí",
     "artist": "Julieta Venegas",
@@ -20987,6 +21037,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Tego Calderón is an Afro-Puerto Rican rapper from Santurce. El Abayarde mixes reggaeton with salsa, bomba and hip-hop, with lyrics about race and Black pride. It was hugely influential in reggaeton's early days and he later acted in Fast & Furious films."
+  },
+  {
+    "id": "celia-cruz-la-negra-tiene-tumbao",
+    "title": "La Negra Tiene Tumbao",
+    "artist": "Celia Cruz",
+    "releaseDate": "2001",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Celia Cruz was a Cuban singer known as \"the Queen of Salsa,\" famous for shouting \"¡Azúcar!\" on stage. La Negra Tiene Tumbao mixes salsa with hip-hop and reggae, and its title track was a big hit. It won a Grammy for Best Salsa Album."
   },
   {
     "id": "bebel-gilberto-tanto-tempo",
@@ -21129,6 +21189,16 @@ window.DJ_ALBUMS = [
     "history": "Aterciopelados are a Bogotá band led by Andrea Echeverri and Héctor Buitrago. La Pipa de la Paz, recorded in London with producer Phil Manzanera of Roxy Music, mixes rock with Colombian folk rhythms. Their songs often deal with feminism and the environment."
   },
   {
+    "id": "jarabe-de-palo-la-flaca",
+    "title": "La Flaca",
+    "artist": "Jarabe de Palo",
+    "releaseDate": "1996",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jarabe de Palo were a band from Barcelona led by singer Pau Donés. La Flaca, their debut album, mixes rock, pop and Cuban rhythms. Its title track became a huge hit across Spain and Latin America. Donés died of cancer in 2020."
+  },
+  {
     "id": "shakira-pies-descalzos",
     "title": "Pies Descalzos",
     "artist": "Shakira",
@@ -21229,6 +21299,16 @@ window.DJ_ALBUMS = [
     "history": "Maná came from Guadalajara, Mexico, and their breakthrough album ¿Dónde Jugarán los Niños? (\"Where Will the Children Play?\") mixed pop rock with lyrics about the environment and love. Songs like \"Oye Mi Amor\" and \"Vivir Sin Aire\" made them stars across Latin America. It became one of the best-selling Spanish-language rock albums ever."
   },
   {
+    "id": "los-lobos-kiko",
+    "title": "Kiko",
+    "artist": "Los Lobos",
+    "releaseDate": "1992-05-26",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Los Lobos are a band from East Los Angeles famous for their 1987 cover of \"La Bamba.\" Kiko, produced by Mitchell Froom, is a dreamy, experimental album mixing rock, blues, Mexican folk and strange studio sounds. Critics called it their masterpiece."
+  },
+  {
     "id": "caifanes-el-silencio",
     "title": "El Silencio",
     "artist": "Caifanes",
@@ -21287,6 +21367,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Soda Stereo were the biggest band in Latin American rock, led by Argentine singer and guitarist Gustavo Cerati. Canción Animal was a turn toward heavier, guitar-driven rock inspired by 1970s classic rock. \"De Música Ligera\" became one of the most famous Spanish-language rock songs ever. Cerati fell into a coma in 2010 after a stroke and died in 2014."
+  },
+  {
+    "id": "mano-negra-puta-s-fever",
+    "title": "Puta's Fever",
+    "artist": "Mano Negra",
+    "releaseDate": "1989",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mano Negra were a band from Paris led by Manu Chao, who later became a solo star. Puta's Fever mixes punk, rockabilly, reggae, flamenco and Latin music, with lyrics in French, Spanish, English and Arabic. Its wild mix of styles inspired many bands across Latin America."
   },
   {
     "id": "soda-stereo-signos",
