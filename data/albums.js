@@ -909,6 +909,16 @@ window.DJ_ALBUMS = [
     "history": "Bruce Springsteen is an American rock singer and songwriter from New Jersey. The Rising was his first studio album with the E Street Band in almost twenty years, and many of its songs respond to the September 11 attacks. It won the Grammy for Best Rock Album and debuted at number one in America."
   },
   {
+    "id": "foo-fighters-one-by-one",
+    "title": "One by One",
+    "artist": "Foo Fighters",
+    "releaseDate": "2002",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Foo Fighters are an American rock band from Seattle led by Dave Grohl, formerly the drummer of Nirvana. One by One was partly re-recorded after the band nearly broke up. It includes \"All My Life\", which won a Grammy, and \"Times Like These\", and won the Grammy for Best Rock Album."
+  },
+  {
     "id": "the-white-stripes-white-blood-cells",
     "title": "White Blood Cells",
     "artist": "The White Stripes",
@@ -1077,6 +1087,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Smash Mouth were an American band from San Jose, California, who mixed rock with ska, surf and 1960s pop. Astro Lounge includes \"All Star\", which was used in the films Mystery Men and Shrek and later became one of the internet's most famous memes. It also includes \"Then the Morning Comes\"."
+  },
+  {
+    "id": "foo-fighters-there-is-nothing-left-to-lose",
+    "title": "There Is Nothing Left to Lose",
+    "artist": "Foo Fighters",
+    "releaseDate": "1999",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Foo Fighters are an American rock band from Seattle led by Dave Grohl. There Is Nothing Left to Lose was recorded in the basement of Grohl's home in Virginia as a trio. It includes \"Learn to Fly\", famous for its comedy video, and \"Breakout\", and won the Grammy for Best Rock Album."
   },
   {
     "id": "refused-the-shape-of-punk-to-come",
@@ -1437,6 +1457,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Green Day are an American punk rock band from the San Francisco Bay Area led by singer Billie Joe Armstrong. Insomniac, made after their huge breakthrough Dookie, has a darker, angrier sound. It includes \"Brain Stew\", \"Jaded\" and \"Geek Stink Breath\"."
+  },
+  {
+    "id": "red-hot-chili-peppers-one-hot-minute",
+    "title": "One Hot Minute",
+    "artist": "Red Hot Chili Peppers",
+    "releaseDate": "1995",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Red Hot Chili Peppers are an American rock band from Los Angeles. One Hot Minute was their only album with guitarist Dave Navarro of Jane's Addiction, giving it a darker, heavier, more psychedelic sound. It includes \"My Friends\" and \"Aeroplane\"."
   },
   {
     "id": "nirvana-mtv-unplugged-in-new-york",
@@ -1877,6 +1907,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Faith No More were an American rock band from San Francisco, led by singer Mike Patton. Angel Dust is strange, dark and varied, mixing metal, funk, lounge music and samples. It includes \"Midlife Crisis\" and a cover of the Commodores' \"Easy\", and is now seen as one of the most influential alternative metal albums."
+  },
+  {
+    "id": "bruce-springsteen-human-touch",
+    "title": "Human Touch",
+    "artist": "Bruce Springsteen",
+    "releaseDate": "1992",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bruce Springsteen is an American rock singer and songwriter from New Jersey. Human Touch was released on the same day as Lucky Town and was made with session musicians instead of the E Street Band. It reached number two in America, and its title song is about finding love and comfort in hard times."
   },
   {
     "id": "u2-achtung-baby",
@@ -2329,6 +2369,16 @@ window.DJ_ALBUMS = [
     "history": "The Georgia Satellites were a rock band from Atlanta who played simple, rowdy Southern rock and roll. Their debut album includes \"Keep Your Hands to Yourself\", a fun song about a girl who won't go further without marriage, which reached number two in the US."
   },
   {
+    "id": "van-halen-5150",
+    "title": "5150",
+    "artist": "Van Halen",
+    "releaseDate": "1986",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Van Halen were an American rock band from Pasadena, California. 5150 was their first album with singer Sammy Hagar, who replaced David Lee Roth. It added more keyboards and became their first number-one album in America, with songs like \"Why Can't This Be Love\" and \"Dreams\"."
+  },
+  {
     "id": "the-jesus-and-mary-chain-psychocandy",
     "title": "Psychocandy",
     "artist": "The Jesus and Mary Chain",
@@ -2457,6 +2507,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Tom Waits is an American singer and songwriter from California, famous for his gravelly voice and odd, junkyard sound. Rain Dogs mixes blues, tango, polka and rock, with guitarist Marc Ribot and guest Keith Richards. It includes \"Downtown Train\", later a hit for Rod Stewart, and is often named among the best albums of the 1980s."
+  },
+  {
+    "id": "tom-petty-and-the-heartbreakers-southern-accents",
+    "title": "Southern Accents",
+    "artist": "Tom Petty and the Heartbreakers",
+    "releaseDate": "1985",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tom Petty was an American rock singer from Gainesville, Florida. Southern Accents started as a concept album about the American South. During its stressful recording Petty broke his hand punching a wall. It includes \"Don't Come Around Here No More\", co-written with Dave Stewart of Eurythmics."
   },
   {
     "id": "the-replacements-let-it-be",
@@ -2649,6 +2709,16 @@ window.DJ_ALBUMS = [
     "history": "Pink Floyd were an English rock band from London. The Final Cut was written almost entirely by Roger Waters as a requiem for his father, who died in World War II. It was the last album with Waters, and keyboardist Richard Wright does not appear on it at all."
   },
   {
+    "id": "the-rolling-stones-undercover",
+    "title": "Undercover",
+    "artist": "The Rolling Stones",
+    "releaseDate": "1983",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Rolling Stones are an English rock band from London. Undercover is a dark, edgy album mixing rock with dance, reggae and hip-hop influences, with lyrics about violence and politics. It includes \"Undercover of the Night\", whose violent video was banned by some TV stations, and \"She Was Hot\"."
+  },
+  {
     "id": "mission-of-burma-vs",
     "title": "Vs.",
     "artist": "Mission of Burma",
@@ -2787,6 +2857,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Dire Straits were an English rock band from London led by singer and guitarist Mark Knopfler. Love over Gold has only five songs, including the fourteen-minute \"Telegraph Road\" about the growth of an American town. It reached number one in the UK and also includes \"Private Investigations\"."
+  },
+  {
+    "id": "led-zeppelin-coda",
+    "title": "Coda",
+    "artist": "Led Zeppelin",
+    "releaseDate": "1982",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Led Zeppelin were an English rock band from London. Coda was released after drummer John Bonham's death and the band's breakup, collecting unreleased songs from across their career. It includes \"Bonzo's Montreux\", a drum solo by Bonham, and \"Wearing and Tearing\"."
   },
   {
     "id": "journey-escape",
@@ -2997,6 +3077,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Van Halen were an American rock band from Pasadena, California, with guitarist Eddie Van Halen and singer David Lee Roth. Fair Warning is their darkest and heaviest album with Roth, made during tension within the band. It includes \"Unchained\" and \"Mean Street\", famous for Eddie's tapping guitar parts."
+  },
+  {
+    "id": "tom-petty-and-the-heartbreakers-hard-promises",
+    "title": "Hard Promises",
+    "artist": "Tom Petty and the Heartbreakers",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tom Petty was an American rock singer and songwriter from Gainesville, Florida, who led the Heartbreakers. Hard Promises was delayed after Petty fought his record label over its planned higher price. It includes \"The Waiting\" and \"Insider\", a duet with Stevie Nicks."
   },
   {
     "id": "talking-heads-remain-in-light",
@@ -3227,6 +3317,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Rolling Stones are an English rock band from London. Emotional Rescue was made from sessions in Paris and the Bahamas and mixes rock with disco, reggae and country. Its title song, sung by Mick Jagger in falsetto, was a big hit, and the album reached number one in America and the UK."
+  },
+  {
+    "id": "van-halen-women-and-children-first",
+    "title": "Women and Children First",
+    "artist": "Van Halen",
+    "releaseDate": "1980",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Van Halen were an American rock band from Pasadena, California, with guitarist Eddie Van Halen and singer David Lee Roth. Women and Children First is heavier and darker than their first two albums. It includes \"And the Cradle Will Rock...\", on which Eddie plays electric piano through a guitar amplifier."
   },
   {
     "id": "the-clash-london-calling",
@@ -3849,6 +3949,16 @@ window.DJ_ALBUMS = [
     "history": "Rush were a Canadian rock band from Toronto made up of Geddy Lee, Alex Lifeson and Neil Peart. Hemispheres has a side-long song about the battle between the gods of reason and emotion. It also includes \"La Villa Strangiato\", a complex nine-minute instrumental."
   },
   {
+    "id": "the-police-outlandos-d-amour",
+    "title": "Outlandos d'Amour",
+    "artist": "The Police",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Police were an English rock band from London made up of Sting, Andy Summers and Stewart Copeland. Outlandos d'Amour was their debut album and mixes punk energy with reggae rhythms. It includes \"Roxanne\", \"Can't Stand Losing You\" and \"So Lonely\"."
+  },
+  {
     "id": "queen-news-of-the-world",
     "title": "News of the World",
     "artist": "Queen",
@@ -4077,6 +4187,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "AC/DC are an Australian rock band formed in Sydney by brothers Malcolm and Angus Young. Let There Be Rock has a raw, loud sound with long guitar solos from Angus. It includes \"Whole Lotta Rosie\" and the title song, which tells a funny version of how rock and roll was born."
+  },
+  {
+    "id": "rush-a-farewell-to-kings",
+    "title": "A Farewell to Kings",
+    "artist": "Rush",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rush were a Canadian rock band from Toronto made up of Geddy Lee, Alex Lifeson and Neil Peart. A Farewell to Kings was recorded in Wales and added synthesizers and new instruments to their progressive rock. It includes \"Closer to the Heart\" and the long space story \"Cygnus X-1\"."
   },
   {
     "id": "eagles-hotel-california",
@@ -4447,6 +4567,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Fleetwood Mac are a British-American rock band. This self-titled album was the first with Lindsey Buckingham and Stevie Nicks, who changed their sound into soft, catchy pop rock. It includes \"Rhiannon\", \"Landslide\" and \"Over My Head\" and reached number one in America."
+  },
+  {
+    "id": "eagles-one-of-these-nights",
+    "title": "One of These Nights",
+    "artist": "Eagles",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Eagles were an American rock band from Los Angeles led by Glenn Frey and Don Henley. One of These Nights mixed country rock with R&B and harder rock, and became their first number-one album in America. It includes the title song, \"Lyin' Eyes\" and \"Take It to the Limit\"."
   },
   {
     "id": "queen-sheer-heart-attack",
