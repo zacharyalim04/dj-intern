@@ -16169,6 +16169,16 @@ window.DJ_ALBUMS = [
     "history": "The-Dream is Terius Nash, a songwriter from Atlanta who co-wrote Rihanna's \"Umbrella\" and Beyoncé's \"Single Ladies\". His solo debut, made with producer Tricky Stewart, includes \"Shawty Is a 10\" and \"Falsetto\". Critics praised its sleek, synth-heavy R&B and catchy hooks."
   },
   {
+    "id": "lloyd-street-love",
+    "title": "Street Love",
+    "artist": "Lloyd",
+    "releaseDate": "2007",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lloyd is an American R&B singer from New Orleans, raised in Atlanta, known for his high, sweet voice. Street Love was his second album and includes \"You\", a smooth, bouncy love song featuring rapper Lil Wayne, which became a big hit. The album reached the top of the Billboard 200 chart."
+  },
+  {
     "id": "amy-winehouse-back-to-black",
     "title": "Back to Black",
     "artist": "Amy Winehouse",
@@ -16649,6 +16659,16 @@ window.DJ_ALBUMS = [
     "history": "Lucy Pearl was a supergroup of Raphael Saadiq of Tony! Toni! Toné!, Dawn Robinson of En Vogue and Ali Shaheed Muhammad of A Tribe Called Quest. Their only album mixes R&B, funk and hip-hop. It includes \"Dance Tonight\", which became a hit."
   },
   {
+    "id": "avant-my-thoughts",
+    "title": "My Thoughts",
+    "artist": "Avant",
+    "releaseDate": "2000",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Avant is an American R&B singer from Cleveland, Ohio, known for his smooth voice and slow jams. My Thoughts was his debut album and includes \"Separated\", a song about a broken relationship, and \"My First Love\", a duet with Keke Wyatt. The album went platinum and established him as a leading R&B balladeer."
+  },
+  {
     "id": "meshell-ndegeocello-bitter",
     "title": "Bitter",
     "artist": "Meshell Ndegeocello",
@@ -16887,6 +16907,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Tony Rich is an American singer, songwriter and producer from Detroit who first worked writing songs for other artists. Words, released under the name The Tony Rich Project, mixes soft R&B with acoustic guitars and folk. It includes \"Nobody Knows\" and won the Grammy for Best R&B Album."
+  },
+  {
+    "id": "kenny-lattimore-kenny-lattimore",
+    "title": "Kenny Lattimore",
+    "artist": "Kenny Lattimore",
+    "releaseDate": "1996",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kenny Lattimore is an American R&B singer from Washington, D.C., known for his smooth, warm voice and romantic songs. His debut album includes \"For You\", a tender wedding ballad that became one of the most popular R&B love songs of the 1990s. He later recorded duet albums with his then-wife, Chanté Moore."
   },
   {
     "id": "mariah-carey-daydream",
@@ -17469,6 +17499,16 @@ window.DJ_ALBUMS = [
     "history": "Billy Ocean is a singer born in Trinidad who grew up in London. Suddenly was his breakthrough in the US and sold millions. It includes \"Caribbean Queen (No More Love on the Run)\", which won a Grammy, and the ballad \"Suddenly\"."
   },
   {
+    "id": "klymaxx-meeting-in-the-ladies-room",
+    "title": "Meeting in the Ladies Room",
+    "artist": "Klymaxx",
+    "releaseDate": "1984",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Klymaxx were an American all-female R&B and funk band from Los Angeles, unusual for a time when few bands were made up only of women who played their own instruments. Meeting in the Ladies Room includes \"The Men All Pause\" and \"I Miss You\", a slow ballad that became their biggest hit."
+  },
+  {
     "id": "lionel-richie-can-t-slow-down",
     "title": "Can't Slow Down",
     "artist": "Lionel Richie",
@@ -17967,6 +18007,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Dorothy Moore is an American soul singer from Jackson, Mississippi. Misty Blue was released by the Malaco label, and its title track, a slow, aching ballad first recorded years earlier, became an unexpected crossover hit. Her emotional, bluesy singing made the song a soul classic and a lasting radio favorite."
+  },
+  {
+    "id": "brick-good-high",
+    "title": "Good High",
+    "artist": "Brick",
+    "releaseDate": "1976",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Brick were an American funk band from Atlanta who mixed funk, disco and jazz, with flute as a lead instrument. Good High includes \"Dazz\", a name made from the words disco and jazz, which became a big R&B and pop hit. Their jazzy, flute-led grooves set them apart from other funk bands of the time."
   },
   {
     "id": "parliament-mothership-connection",
@@ -18509,6 +18559,16 @@ window.DJ_ALBUMS = [
     "history": "Betty Wright was an American soul singer from Miami who began recording as a young teenager. This album includes \"Clean Up Woman\", a hit she recorded at 17, about a woman who steals a careless wife's husband. Its bright, chiming guitar riff by Willie \"Little Beaver\" Hale is one of the most famous in soul."
   },
   {
+    "id": "the-main-ingredient-bitter-sweet",
+    "title": "Bitter Sweet",
+    "artist": "The Main Ingredient",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Main Ingredient were an American soul vocal group from Harlem, New York, with Cuba Gooding Sr., the father of the actor Cuba Gooding Jr., as lead singer. Bitter Sweet includes \"Everybody Plays the Fool\", a gentle song of advice to a heartbroken friend that became a big pop and R&B hit."
+  },
+  {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
     "title": "There's a Riot Goin' On",
     "artist": "Sly and the Family Stone",
@@ -18739,6 +18799,26 @@ window.DJ_ALBUMS = [
     "history": "Edwin Starr was an American soul singer from Nashville who grew up in Cleveland and recorded for Motown. War & Peace includes \"War\", written by Norman Whitfield and Barrett Strong, with its shouted line \"War! What is it good for? Absolutely nothing!\" It became a number-one protest song during the Vietnam War."
   },
   {
+    "id": "the-five-stairsteps-stairsteps",
+    "title": "Stairsteps",
+    "artist": "The Five Stairsteps",
+    "releaseDate": "1970",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Five Stairsteps were an American soul group from Chicago made up of the Burke family's children, named for how they looked standing in a row by height. Stairsteps includes \"O-o-h Child\", a hopeful, gentle song promising that \"things are gonna get easier\", which became a classic and has been covered many times."
+  },
+  {
+    "id": "brook-benton-brook-benton-today",
+    "title": "Brook Benton Today",
+    "artist": "Brook Benton",
+    "releaseDate": "1970",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Brook Benton was an American singer from South Carolina with a deep, smooth baritone, who had many hits in the late 1950s and early 1960s. Brook Benton Today was a comeback album and includes \"Rainy Night in Georgia\", a slow, moody song written by Tony Joe White, which became one of his biggest and most loved hits."
+  },
+  {
     "id": "roberta-flack-first-take",
     "title": "First Take",
     "artist": "Roberta Flack",
@@ -18957,6 +19037,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Marvelettes were a girl group from Inkster, Michigan, who gave Motown its first number-one hit with \"Please Mr. Postman\" in 1961. This 1967 album, known as the Pink Album, includes \"The Hunter Gets Captured by the Game\", written by Smokey Robinson. It is a favorite of Motown fans."
+  },
+  {
+    "id": "the-bar-kays-soul-finger",
+    "title": "Soul Finger",
+    "artist": "The Bar-Kays",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Bar-Kays were an American soul and funk band from Memphis, signed to Stax Records as a young backing band. Soul Finger includes the title track, a party instrumental with kids shouting in the background, which became a hit. Later that year most members died in the plane crash that also killed Otis Redding."
   },
   {
     "id": "sam-and-dave-hold-on-i-m-comin",
