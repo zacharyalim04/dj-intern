@@ -10859,6 +10859,26 @@ window.DJ_ALBUMS = [
     "history": "Gary Lewis & the Playboys were an American pop band from Los Angeles led by Gary Lewis, the son of comedian Jerry Lewis. This Diamond Ring was their debut album, and its title song, co-written by Al Kooper, became a number-one hit. They had a string of hits in the mid-1960s."
   },
   {
+    "id": "cilla-black-cilla",
+    "title": "Cilla",
+    "artist": "Cilla Black",
+    "releaseDate": "1965",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cilla Black was an English singer and TV host from Liverpool who once worked in the cloakroom of the Cavern Club, where the Beatles played. She was managed by the Beatles' manager Brian Epstein. Cilla was her debut album, mixing pop ballads and soul covers, and she later became one of Britain's best-loved TV presenters."
+  },
+  {
+    "id": "sandie-shaw-sandie",
+    "title": "Sandie",
+    "artist": "Sandie Shaw",
+    "releaseDate": "1965",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sandie Shaw is an English singer from Dagenham, famous for performing barefoot. Sandie was her debut album, released after her hits with Burt Bacharach and Hal David's \"(There's) Always Something There to Remind Me\". In 1967 she became the first British act to win the Eurovision Song Contest, with \"Puppet on a String\"."
+  },
+  {
     "id": "the-supremes-where-did-our-love-go",
     "title": "Where Did Our Love Go",
     "artist": "The Supremes",
@@ -10887,6 +10907,26 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Dionne Warwick is an American singer from New Jersey who began singing in church. Her partnership with songwriters Burt Bacharach and Hal David produced dozens of hits. Make Way for Dionne Warwick includes \"Walk On By\" and \"Reach Out for Me\", elegant pop songs with unusual chords and rhythms."
+  },
+  {
+    "id": "dusty-springfield-a-girl-called-dusty",
+    "title": "A Girl Called Dusty",
+    "artist": "Dusty Springfield",
+    "releaseDate": "1964",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dusty Springfield was an English singer from London, famous for her soulful, breathy voice and her love of American soul music. A Girl Called Dusty was her debut solo album, made after she left the folk-pop group the Springfields. It mixes covers of soul, Motown and Bacharach-David songs, showing her deep love of American R&B."
+  },
+  {
+    "id": "the-dixie-cups-chapel-of-love",
+    "title": "Chapel of Love",
+    "artist": "The Dixie Cups",
+    "releaseDate": "1964",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Dixie Cups were an American girl group from New Orleans, made up of sisters Barbara and Rosa Hawkins and their cousin Joan Johnson. Their debut album includes \"Chapel of Love\", a sweet wedding song that knocked the Beatles from number one, and \"Iko Iko\", based on a New Orleans Mardi Gras chant."
   },
   {
     "id": "roy-orbison-in-dreams",
@@ -10929,6 +10969,56 @@ window.DJ_ALBUMS = [
     "history": "Bobby Vinton was an American singer from Pennsylvania, known as the Polish Prince, who had many romantic hits in the 1960s. Blue Velvet includes his version of the title song, a dreamy ballad that reached number one. Decades later, David Lynch used the song for his 1986 film Blue Velvet, giving it new fame."
   },
   {
+    "id": "little-peggy-march-i-will-follow-him",
+    "title": "I Will Follow Him",
+    "artist": "Little Peggy March",
+    "releaseDate": "1963",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Little Peggy March is an American singer from Pennsylvania. Her debut album includes \"I Will Follow Him\", a sweeping, devoted love song based on a French instrumental, which reached number one when she was just fifteen. She remains the youngest female artist ever to top the Billboard Hot 100."
+  },
+  {
+    "id": "the-crystals-he-s-a-rebel",
+    "title": "He's a Rebel",
+    "artist": "The Crystals",
+    "releaseDate": "1963",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Crystals were an American girl group from Brooklyn produced by Phil Spector. The title song of He's a Rebel, a number-one hit about a misunderstood bad boy, was actually sung by Darlene Love and her group, but released under the Crystals' name. The album also includes \"Uptown\" and \"There's No Other (Like My Baby)\"."
+  },
+  {
+    "id": "the-chiffons-he-s-so-fine",
+    "title": "He's So Fine",
+    "artist": "The Chiffons",
+    "releaseDate": "1963",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Chiffons were an American girl group from the Bronx. Their debut album includes \"He's So Fine\", a catchy number-one hit with its famous \"doo-lang doo-lang\" backing. Years later, a court ruled that George Harrison's \"My Sweet Lord\" had unconsciously copied the song's melody."
+  },
+  {
+    "id": "the-angels-my-boyfriend-s-back",
+    "title": "My Boyfriend's Back",
+    "artist": "The Angels",
+    "releaseDate": "1963",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Angels were an American girl group from New Jersey. My Boyfriend's Back includes the title song, a sassy warning to a boy who spread rumors, telling him that her tough boyfriend is coming home. It became a number-one hit and one of the most famous girl-group songs of the 1960s."
+  },
+  {
+    "id": "ruby-and-the-romantics-our-day-will-come",
+    "title": "Our Day Will Come",
+    "artist": "Ruby & the Romantics",
+    "releaseDate": "1963",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ruby & the Romantics were an American vocal group from Akron, Ohio, led by singer Ruby Nash. Our Day Will Come includes the title song, a gentle, bossa nova-flavored love song about a young couple's hopes for the future. It became a number-one hit and has been covered by many singers, including Amy Winehouse."
+  },
+  {
     "id": "the-four-seasons-sherry-and-11-others",
     "title": "Sherry & 11 Others",
     "artist": "The Four Seasons",
@@ -10947,6 +11037,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Andy Williams was an American singer from Iowa with a smooth, gentle voice, who hosted a popular TV variety show. This album of film songs includes \"Moon River\" from Breakfast at Tiffany's, which became his signature song and the theme of his TV show. It was one of the best-selling albums of the early 1960s."
+  },
+  {
+    "id": "dee-dee-sharp-it-s-mashed-potato-time",
+    "title": "It's Mashed Potato Time",
+    "artist": "Dee Dee Sharp",
+    "releaseDate": "1962",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dee Dee Sharp is an American singer from Philadelphia who started as a teenage backing singer for Cameo-Parkway Records. Her debut album includes \"Mashed Potato Time\", a bouncy song about a popular dance craze, which became a big hit. She was one of the leading voices of the early 1960s dance-song boom."
+  },
+  {
+    "id": "little-eva-llllloco-motion",
+    "title": "Llllloco-Motion",
+    "artist": "Little Eva",
+    "releaseDate": "1962",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Little Eva was an American singer from North Carolina who worked as a babysitter for the songwriters Gerry Goffin and Carole King. They wrote \"The Loco-Motion\" and had her record it, and the song became a number-one hit and launched a dance craze. Her debut album was built around the hit."
   },
   {
     "id": "del-shannon-runaway-with-del-shannon",
