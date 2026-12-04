@@ -29069,6 +29069,16 @@ window.DJ_ALBUMS = [
     "history": "Skrillex had been the face of American dubstep in the early 2010s, then spent nearly a decade producing for others. Quest for Fire was his first album in nine years, with guests like Fred again.. and Four Tet, and blends dubstep, UK garage and emotional melodies. He released a second album, Don't Get Too Close, the next day."
   },
   {
+    "id": "depeche-mode-memento-mori",
+    "title": "Memento Mori",
+    "artist": "Depeche Mode",
+    "releaseDate": "2023",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Depeche Mode are an English electronic band from Basildon, Essex. Memento Mori, Latin for \"remember you must die\", was their first album after the death of founding member Andy Fletcher in 2022. Made by Dave Gahan and Martin Gore as a duo, it includes \"Ghosts Again\" and reached number one in several countries."
+  },
+  {
     "id": "beyonce-renaissance",
     "title": "Renaissance",
     "artist": "Beyoncé",
@@ -29477,6 +29487,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "LCD Soundsystem are an American band from Brooklyn led by James Murphy. American Dream was their first album after they reunited, following their farewell concert at Madison Square Garden in 2011. It reached number one in America, and its song \"Tonite\" won a Grammy for Best Dance Recording."
+  },
+  {
+    "id": "depeche-mode-spirit",
+    "title": "Spirit",
+    "artist": "Depeche Mode",
+    "releaseDate": "2017",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Depeche Mode are an English electronic band from Basildon, Essex. Spirit, produced by James Ford of Simian Mobile Disco, is one of their most political albums, with songs about social problems and a call for change. It includes \"Where's the Revolution\"."
   },
   {
     "id": "flume-skin",
@@ -29907,6 +29927,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Rudimental are a band from Hackney, London, who mix drum and bass with soul and pop. Their debut album includes \"Feel the Love\", with John Newman, which reached number one in the UK, and \"Waiting All Night\", with Ella Eyre. It topped the UK chart and was nominated for the Mercury Prize."
+  },
+  {
+    "id": "pet-shop-boys-electric",
+    "title": "Electric",
+    "artist": "Pet Shop Boys",
+    "releaseDate": "2013",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pet Shop Boys are an English synth-pop duo from London. Electric was produced by Stuart Price and is a high-energy dance album, released on their own label. It includes \"Vocal\" and a cover of Bruce Springsteen's \"The Last to Die\"."
   },
   {
     "id": "flume-flume",
@@ -31319,6 +31349,16 @@ window.DJ_ALBUMS = [
     "history": "The Chemical Brothers are an English electronic duo from Manchester made up of Tom Rowlands and Ed Simons. Come with Us, their fourth album, reached number one in the UK. It includes \"Star Guitar\", famous for its Michel Gondry video synced to scenery passing a train window, and \"The Test\" with Richard Ashcroft."
   },
   {
+    "id": "underworld-a-hundred-days-off",
+    "title": "A Hundred Days Off",
+    "artist": "Underworld",
+    "releaseDate": "2002",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Underworld are an English electronic group made up of Karl Hyde and Rick Smith. A Hundred Days Off was their first album after Darren Emerson left the group. It has a softer, more melodic sound and includes \"Two Months Off\", a dreamy dance track."
+  },
+  {
     "id": "aphex-twin-drukqs",
     "title": "Drukqs",
     "artist": "Aphex Twin",
@@ -31467,6 +31507,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "New Order are an English band from Manchester. Get Ready was their first album in eight years and has a louder, more guitar-driven rock sound. It includes \"Crystal\" and features guests Billy Corgan of the Smashing Pumpkins and Bobby Gillespie of Primal Scream."
+  },
+  {
+    "id": "depeche-mode-exciter",
+    "title": "Exciter",
+    "artist": "Depeche Mode",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Depeche Mode are an English electronic band from Basildon. Exciter was produced by Mark Bell of the electronic group LFO and has a quieter, more minimal sound with glitchy electronic details. It includes \"Dream On\" and \"I Feel Loved\"."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -31657,6 +31707,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Air are a French electronic duo from Versailles made up of Nicolas Godin and Jean-Benoît Dunckel. The Virgin Suicides is their soundtrack for Sofia Coppola's first film, with dreamy, haunting, 1970s-style music for organ, synths and soft guitars. It includes \"Playground Love\", sung by Gordon Tracks."
+  },
+  {
+    "id": "roni-size-reprazent-in-the-mode",
+    "title": "In the Mode",
+    "artist": "Roni Size / Reprazent",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Roni Size is an English drum and bass producer from Bristol who leads the collective Reprazent. In the Mode, their second album, has a harder, darker drum and bass sound than their Mercury Prize-winning debut. It features guests including Method Man, Zack de la Rocha and Rahzel."
   },
   {
     "id": "the-chemical-brothers-surrender",
@@ -32299,6 +32359,36 @@ window.DJ_ALBUMS = [
     "history": "Fatboy Slim is the stage name of English DJ Norman Cook, who was formerly in the Housemartins. Better Living Through Chemistry, his debut album, mixes big beat with hip-hop breaks, rock samples and funny vocal clips. It includes \"Everybody Needs a 303\" and \"Going Out of My Head\"."
   },
   {
+    "id": "pet-shop-boys-bilingual",
+    "title": "Bilingual",
+    "artist": "Pet Shop Boys",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pet Shop Boys are an English synth-pop duo from London made up of Neil Tennant and Chris Lowe. Bilingual mixes their electronic pop with Latin rhythms and percussion. It includes \"Se a Vida É (That's the Way Life Is)\" and \"Single-Bilingual\"."
+  },
+  {
+    "id": "tricky-pre-millennium-tension",
+    "title": "Pre-Millennium Tension",
+    "artist": "Tricky",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tricky is an English musician from Bristol who first worked with Massive Attack. Pre-Millennium Tension was recorded mostly in Jamaica and is darker and more paranoid than his debut Maxinquaye. It features singer Martina Topley-Bird and includes \"Christiansands\"."
+  },
+  {
+    "id": "the-future-sound-of-london-dead-cities",
+    "title": "Dead Cities",
+    "artist": "The Future Sound of London",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Future Sound of London are an English electronic duo made up of Garry Cobain and Brian Dougans. Dead Cities is a dark, cinematic album about broken-down cities and technology. It includes \"We Have Explosive\", which samples many sounds, and was released with a book of artwork."
+  },
+  {
     "id": "autechre-tri-repetae",
     "title": "Tri Repetae",
     "artist": "Autechre",
@@ -32849,6 +32939,16 @@ window.DJ_ALBUMS = [
     "history": "Ultramarine are an English duo from Essex of Ian Cooper and Paul Hammond. Every Man and Woman Is a Star mixes ambient house beats with folk-like melodies, violin and harmonica, creating a gentle, pastoral sound. Tracks like \"Saratoga\" made it a key album of early 1990s chill-out music."
   },
   {
+    "id": "erasure-chorus",
+    "title": "Chorus",
+    "artist": "Erasure",
+    "releaseDate": "1991",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Erasure are an English synth-pop duo made up of Andy Bell and Vince Clarke. Chorus was made using vintage analog synthesizers and reached number one in the UK. It includes \"Love to Hate You\" and \"Breath of Life\"."
+  },
+  {
     "id": "depeche-mode-violator",
     "title": "Violator",
     "artist": "Depeche Mode",
@@ -33017,6 +33117,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Nitzer Ebb are an English electronic band from Chelmsford, Essex, known for hard, pounding beats and shouted vocals. That Total Age was their debut album and includes \"Join in the Chant\" and \"Let Your Body Learn\". It became a key record of electronic body music, a harsh, danceable style also called EBM."
+  },
+  {
+    "id": "erasure-the-circus",
+    "title": "The Circus",
+    "artist": "Erasure",
+    "releaseDate": "1987",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Erasure are an English synth-pop duo made up of singer Andy Bell and keyboardist Vince Clarke. The Circus, their second album, includes the hits \"Sometimes\" and \"Victim of Love\". It mixes catchy dance-pop with lyrics about social problems and the struggles of working people."
   },
   {
     "id": "beverly-glenn-copeland-keyboard-fantasies",
@@ -33247,6 +33357,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Eurythmics are an English duo made up of singer Annie Lennox and musician Dave Stewart. Touch mixes synth-pop with Caribbean steel drums, strings and soul. It includes \"Here Comes the Rain Again\", \"Who's That Girl?\" and \"Right by Your Side\" and reached number one in the UK."
+  },
+  {
+    "id": "orchestral-manoeuvres-in-the-dark-dazzle-ships",
+    "title": "Dazzle Ships",
+    "artist": "Orchestral Manoeuvres in the Dark",
+    "releaseDate": "1983",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Orchestral Manoeuvres in the Dark are an English synth-pop band from the Wirral led by Andy McCluskey and Paul Humphreys. Dazzle Ships mixes pop songs with experimental collages of shortwave radio and spoken voices. It sold poorly at first but is now admired as a bold, ahead-of-its-time album."
+  },
+  {
+    "id": "yazoo-you-and-me-both",
+    "title": "You and Me Both",
+    "artist": "Yazoo",
+    "releaseDate": "1983",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Yazoo were an English synth-pop duo made up of singer Alison Moyet and keyboardist Vince Clarke. You and Me Both, their second and last album before they split, reached number one in the UK. It includes \"Nobody's Diary\", written by Moyet."
   },
   {
     "id": "suzanne-ciani-seven-waves",
