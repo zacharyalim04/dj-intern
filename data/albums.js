@@ -9399,6 +9399,16 @@ window.DJ_ALBUMS = [
     "history": "Sampa the Great is a rapper born in Zambia who grew up in Botswana and moved to Australia. The Return is a long album about identity, home and belonging, mixing hip-hop with jazz, soul and African music. It won the Australian Music Prize."
   },
   {
+    "id": "aj-tracey-aj-tracey",
+    "title": "AJ Tracey",
+    "artist": "AJ Tracey",
+    "releaseDate": "2019",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "AJ Tracey is an English rapper and producer from Ladbroke Grove, West London. His independently released debut album mixes grime, UK rap, trap and garage. It includes \"Ladbroke Grove\", a tribute to UK garage that became one of the biggest hits of 2019, and \"Butterflies\"."
+  },
+  {
     "id": "21-savage-i-am-i-was",
     "title": "i am > i was",
     "artist": "21 Savage",
@@ -9809,6 +9819,16 @@ window.DJ_ALBUMS = [
     "history": "Kamaiyah is a rapper from Oakland, California. Her debut mixtape is full of bouncy, 90s-style Bay Area beats and positive songs about friendship and having fun. \"How Does It Feel\" became popular, and she featured on YG's \"Why You Always Hatin?\" with Drake."
   },
   {
+    "id": "kevin-gates-islah",
+    "title": "Islah",
+    "artist": "Kevin Gates",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kevin Gates is a rapper and singer from Baton Rouge, Louisiana, known for his raw, emotional lyrics about struggle, loyalty and mental health. Islah, named after his daughter, was his first official studio album. It includes \"2 Phones\" and \"Really Really\", and went platinum."
+  },
+  {
     "id": "travis-scott-rodeo",
     "title": "Rodeo",
     "artist": "Travis Scott",
@@ -9967,6 +9987,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "YG is a rapper from Compton, California. My Krazy Life, produced largely by DJ Mustard, tells the story of a day in the life of a young man in Los Angeles. Its bouncy, minimal ratchet beats made songs like \"My Hitta\" and \"Who Do You Love?\" hits, and critics praised its storytelling."
+  },
+  {
+    "id": "azealia-banks-broke-with-expensive-taste",
+    "title": "Broke with Expensive Taste",
+    "artist": "Azealia Banks",
+    "releaseDate": "2014",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Azealia Banks is a rapper from Harlem, New York, who became famous with her 2011 single \"212\". Her debut album was delayed for years by label problems and finally released by surprise. It mixes rap with house, electronic dance music, garage and Latin sounds, and was praised by critics."
   },
   {
     "id": "drake-nothing-was-the-same",
@@ -10277,6 +10307,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "B.o.B is a rapper, singer and producer from Atlanta who mixes rap with pop and rock. His debut album reached number one in the US. It includes \"Nothin' on You\" with Bruno Mars and \"Airplanes\" with Hayley Williams of Paramore, both huge hits."
+  },
+  {
+    "id": "big-boi-sir-lucious-left-foot-the-son-of-chico-dusty",
+    "title": "Sir Lucious Left Foot: The Son of Chico Dusty",
+    "artist": "Big Boi",
+    "releaseDate": "2010",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Big Boi is a rapper from Atlanta and one half of OutKast with André 3000. His first official solo album was delayed for years by fights with his record label. It mixes funk, electro and Southern rap with his fast, nimble flow, and songs like \"Shutterbugg\" made it one of the best-reviewed rap albums of 2010."
+  },
+  {
+    "id": "tinie-tempah-disc-overy",
+    "title": "Disc-Overy",
+    "artist": "Tinie Tempah",
+    "releaseDate": "2010",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tinie Tempah is an English rapper from London with Nigerian parents. His debut Disc-Overy reached number one in the UK and mixes rap with grime, pop and dance music. It includes \"Pass Out\", a UK number one, and \"Written in the Stars\", which was a hit in the US too."
   },
   {
     "id": "gucci-mane-the-state-vs-radric-davis",
@@ -10629,6 +10679,16 @@ window.DJ_ALBUMS = [
     "history": "Twista is a rapper from Chicago once listed by Guinness as the fastest rapper in the world. Kamikaze includes \"Slow Jamz\", with Kanye West and Jamie Foxx, which reached number one in the US, and \"Overnight Celebrity\". It made him a mainstream star after years in the underground."
   },
   {
+    "id": "k-os-joyful-rebellion",
+    "title": "Joyful Rebellion",
+    "artist": "k-os",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "k-os is a Canadian rapper, singer and producer from Toronto who criticizes the materialism of mainstream hip-hop. Joyful Rebellion mixes rap with rock, funk, reggae and acoustic guitars. It includes \"Crabbuckit\" and \"B-Boy Stance\", and won Juno Awards in Canada."
+  },
+  {
     "id": "jay-z-the-black-album",
     "title": "The Black Album",
     "artist": "Jay-Z",
@@ -10849,6 +10909,16 @@ window.DJ_ALBUMS = [
     "history": "Lil Jon is a rapper and producer from Atlanta who popularized crunk, a loud, rowdy style of Southern club rap with shouted chants. Kings of Crunk includes \"Get Low\" with the Ying Yang Twins, which became a huge hit, and made his shouts of \"Yeah!\" and \"Okay!\" famous."
   },
   {
+    "id": "ms-dynamite-a-little-deeper",
+    "title": "A Little Deeper",
+    "artist": "Ms. Dynamite",
+    "releaseDate": "2002",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ms. Dynamite is an English rapper and singer from London who came from the UK garage scene. Her debut A Little Deeper mixes rap, R&B, garage and reggae with lyrics about social issues. It includes \"It Takes More\" and \"Dy-Na-Mi-Tee\", and won the Mercury Prize."
+  },
+  {
     "id": "nas-stillmatic",
     "title": "Stillmatic",
     "artist": "Nas",
@@ -10907,6 +10977,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "cLOUDDEAD were Doseone, Why? and Odd Nosdam, members of the experimental hip-hop label Anticon. Their debut collects a series of ten-inch records, with dreamy, foggy beats and surreal, mumbled raps. It blurred the lines between hip-hop, ambient music and indie rock, and became a cult classic."
+  },
+  {
+    "id": "fat-joe-jealous-ones-still-envy-j-o-s-e",
+    "title": "Jealous Ones Still Envy (J.O.S.E.)",
+    "artist": "Fat Joe",
+    "releaseDate": "2001",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fat Joe is a rapper from the Bronx, New York, of Puerto Rican and Cuban descent, who led the crew Terror Squad and was a close friend of Big Pun. Jealous Ones Still Envy mixes hard street rap with smooth R&B hooks. It includes \"What's Luv?\" with Ashanti and Ja Rule, a huge hit."
+  },
+  {
+    "id": "fabolous-ghetto-fabolous",
+    "title": "Ghetto Fabolous",
+    "artist": "Fabolous",
+    "releaseDate": "2001",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fabolous is a rapper from Brooklyn, New York, discovered by DJ Clue. His debut Ghetto Fabolous is full of witty punchlines and smooth delivery. It includes \"Can't Deny It\" with Nate Dogg and \"Young'n (Holla Back)\", and launched his long career."
+  },
+  {
+    "id": "roots-manuva-run-come-save-me",
+    "title": "Run Come Save Me",
+    "artist": "Roots Manuva",
+    "releaseDate": "2001",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Roots Manuva is Rodney Smith, an English rapper from London of Jamaican descent whose father was a Pentecostal preacher. Run Come Save Me mixes hip-hop with dub, reggae and electronic sounds, with very British lyrics. It includes \"Witness (1 Hope)\" and was nominated for the Mercury Prize."
   },
   {
     "id": "outkast-stankonia",
@@ -11157,6 +11257,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Pharoahe Monch is a rapper from Queens who was part of Organized Konfusion. Internal Affairs, his debut solo album on Rawkus, includes \"Simon Says,\" built on the theme from Godzilla, which became a club hit. He is known for complex, tongue-twisting rhymes."
+  },
+  {
+    "id": "q-tip-amplified",
+    "title": "Amplified",
+    "artist": "Q-Tip",
+    "releaseDate": "1999",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Q-Tip is a rapper and producer from Queens, New York, who led A Tribe Called Quest. His solo debut Amplified was produced with J Dilla and moves toward shiny, danceable beats. It includes \"Vivrant Thing\" and \"Breathe and Stop\", and went gold."
   },
   {
     "id": "outkast-aquemini",
