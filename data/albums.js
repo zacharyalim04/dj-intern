@@ -54539,6 +54539,16 @@ window.DJ_ALBUMS = [
     "history": "Becky G is an American singer of Mexican heritage from Inglewood, California. On Esquinas she turned to regional Mexican music, with mariachi, norteño and corrido sounds, honoring the music her family loved. The album shows a different side of a singer best known for pop and reggaeton."
   },
   {
+    "id": "manuel-turizo-2000",
+    "title": "2000",
+    "artist": "Manuel Turizo",
+    "releaseDate": "2023",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Manuel Turizo is a Colombian singer from Montería known for romantic reggaeton and pop. 2000, named after the year he was born, mixes reggaeton, bachata and pop. It includes \"La Bachata\", a heartbreak song that became one of the biggest Latin hits of its year."
+  },
+  {
     "id": "rauw-alejandro-saturno",
     "title": "Saturno",
     "artist": "Rauw Alejandro",
@@ -55889,6 +55899,16 @@ window.DJ_ALBUMS = [
     "history": "Hello Seahorse! are an indie pop band from Mexico City led by singer Denise Gutiérrez. Bestia has dreamy, layered songs that mix electronic sounds with guitars, sung mostly in Spanish. The album helped make them one of the best-known Mexican indie bands of their time."
   },
   {
+    "id": "systema-solar-systema-solar",
+    "title": "Systema Solar",
+    "artist": "Systema Solar",
+    "releaseDate": "2009",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Systema Solar are a Colombian band from the Caribbean coast who mix local styles like cumbia and champeta with hip-hop and electronic music. Their debut album is loud, colorful and full of dance energy, inspired by the sound-system parties of Barranquilla and Cartagena."
+  },
+  {
     "id": "ximena-sarinana-mediocre",
     "title": "Mediocre",
     "artist": "Ximena Sariñana",
@@ -56147,6 +56167,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Fonseca is a Colombian singer-songwriter from Bogotá who mixes pop with vallenato and other Colombian folk rhythms. Corazón was his breakthrough album. Its song \"Te Mando Flores\" became a big hit across Latin America and won him Latin Grammy awards."
+  },
+  {
+    "id": "aventura-god-s-project",
+    "title": "God's Project",
+    "artist": "Aventura",
+    "releaseDate": "2005",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Aventura were a bachata group from the Bronx in New York, led by singer Romeo Santos. They brought the Dominican bachata style to a young, bilingual audience, mixing it with R&B and hip-hop. God's Project includes \"La Boda\" and \"Ella y Yo\" with reggaeton star Don Omar."
   },
   {
     "id": "rbd-rebelde",
@@ -57319,6 +57349,16 @@ window.DJ_ALBUMS = [
     "history": "Héroes del Silencio were a Spanish rock band from Zaragoza led by singer Enrique Bunbury. Avalancha, their last studio album, was produced by Bob Ezrin, known for his work with Pink Floyd and Alice Cooper. It has a heavier, darker rock sound and includes \"Iberia Sumergida\" and \"La Chispa Adecuada\"."
   },
   {
+    "id": "marc-anthony-todo-a-su-tiempo",
+    "title": "Todo a Su Tiempo",
+    "artist": "Marc Anthony",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Marc Anthony is an American salsa singer of Puerto Rican heritage from New York City. Todo a Su Tiempo, his second salsa album, made him one of the biggest names in tropical music and earned a Grammy nomination. It includes \"Te Conozco Bien\" and \"Hasta Ayer\"."
+  },
+  {
     "id": "selena-amor-prohibido",
     "title": "Amor Prohibido",
     "artist": "Selena",
@@ -57417,6 +57457,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Caifanes were a Mexican rock band from Mexico City led by singer Saúl Hernández. El Nervio del Volcán, their fourth album, has a heavier, more psychedelic sound with guitarist Adrian Belew, formerly of King Crimson, producing. It includes \"Afuera\" and was their last album before breaking up."
+  },
+  {
+    "id": "la-india-dicen-que-soy",
+    "title": "Dicen Que Soy",
+    "artist": "La India",
+    "releaseDate": "1994",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "La India is a Puerto Rican-American singer from New York known as the Princess of Salsa. Dicen Que Soy was produced by Sergio George and mixes salsa with strong, emotional lyrics. It includes \"Ese Hombre\", and it made her one of the leading women in salsa."
   },
   {
     "id": "gloria-estefan-mi-tierra",
@@ -57699,6 +57749,16 @@ window.DJ_ALBUMS = [
     "history": "Gloria Estefan is a Cuban-American singer from Havana, raised in Miami. Into the Light was her comeback album after a serious tour bus accident in 1990 that broke her back. It includes \"Coming Out of the Dark\", a song about her recovery, which reached number one in America."
   },
   {
+    "id": "gilberto-santa-rosa-perspectiva",
+    "title": "Perspectiva",
+    "artist": "Gilberto Santa Rosa",
+    "releaseDate": "1991",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gilberto Santa Rosa is a Puerto Rican salsa singer known as \"El Caballero de la Salsa\". Perspectiva has elegant, romantic salsa with smooth arrangements. It helped make him one of the leading salsa singers of the 1990s, known for his clear voice and graceful style."
+  },
+  {
     "id": "juan-luis-guerra-y-440-bachata-rosa",
     "title": "Bachata Rosa",
     "artist": "Juan Luis Guerra y 440",
@@ -57777,6 +57837,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Juan Luis Guerra is a Dominican singer and songwriter who studied at Berklee in Boston and leads the group 440. Ojalá Que Llueva Café mixes merengue and bachata with jazz-style harmonies and poetic lyrics. Its title song, a prayer that coffee might rain on poor farmers, became a classic."
+  },
+  {
+    "id": "grupo-niche-sutil-y-contundente",
+    "title": "Sutil y Contundente",
+    "artist": "Grupo Niche",
+    "releaseDate": "1989",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grupo Niche are a Colombian salsa band from Cali, founded by songwriter Jairo Varela. Sutil y Contundente has smooth, polished salsa with strong horns. It includes \"Una Aventura\", one of their best-loved songs, and it helped make Cali a center of salsa."
   },
   {
     "id": "los-lobos-la-pistola-y-el-corazon",
@@ -58017,6 +58087,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Hombres G are a Spanish pop rock band from Madrid, led by singer David Summers, hugely popular with teenagers in Spain and Latin America in the 1980s. La Cagaste... Burt Lancaster includes catchy, funny songs about youth and love. It was one of the best-selling Spanish albums of its time."
+  },
+  {
+    "id": "eddie-santiago-atrevido-y-diferente",
+    "title": "Atrevido y Diferente",
+    "artist": "Eddie Santiago",
+    "releaseDate": "1986",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Eddie Santiago is a Puerto Rican salsa singer known as \"El Rey de la Salsa Romántica\". Atrevido y Diferente was his debut solo album and helped make salsa romántica, a smoother, love-focused style of salsa, very popular. It includes \"Tú Me Quemas\"."
   },
   {
     "id": "hombres-g-hombres-g",
@@ -58499,6 +58579,16 @@ window.DJ_ALBUMS = [
     "history": "Ivan Lins is a Brazilian singer, songwriter and pianist from Rio de Janeiro whose songs have been recorded by jazz and pop stars. Somos Todos Iguais Nesta Noite was made with lyricist Vítor Martins during Brazil's military dictatorship. Its songs mix romantic ballads with hidden political messages."
   },
   {
+    "id": "larry-harlow-la-raza-latina",
+    "title": "La Raza Latina",
+    "artist": "Larry Harlow",
+    "releaseDate": "1977",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Larry Harlow was an American pianist and bandleader from Brooklyn, nicknamed \"El Judío Maravilloso\", and a key Fania Records artist. La Raza Latina is a salsa suite that tells the history of Latin music, from its African and Spanish roots to modern salsa in New York."
+  },
+  {
     "id": "tom-ze-estudando-o-samba",
     "title": "Estudando o Samba",
     "artist": "Tom Zé",
@@ -58577,6 +58667,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Chico Buarque is a Brazilian singer, songwriter and novelist from Rio de Janeiro, famous for clever songs that slipped past the censors of the military dictatorship. Meus Caros Amigos includes \"O Que Será\", sung with Milton Nascimento, and \"Meu Caro Amigo\", a letter-song to a friend in exile."
+  },
+  {
+    "id": "hector-lavoe-de-ti-depende",
+    "title": "De Ti Depende",
+    "artist": "Héctor Lavoe",
+    "releaseDate": "1976",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Héctor Lavoe was a Puerto Rican salsa singer known as \"El Cantante\", famous for his bright voice and witty improvisations. De Ti Depende was produced by Willie Colón for Fania Records. It includes \"Periódico de Ayer\", a song comparing a lost love to yesterday's newspaper."
   },
   {
     "id": "hector-lavoe-la-voz",
@@ -59037,6 +59137,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Nino Bravo was a Spanish singer from the Valencia region, known for his powerful, soaring voice. Un Beso y una Flor includes the title song, a dramatic ballad about saying goodbye, and \"Libre\". He died in a car accident in 1973 at only 28, and his songs remain classics in Spain and Latin America."
+  },
+  {
+    "id": "ismael-rivera-esto-fue-lo-que-trajo-el-barco",
+    "title": "Esto Fue lo Que Trajo el Barco",
+    "artist": "Ismael Rivera",
+    "releaseDate": "1972",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ismael Rivera was a Puerto Rican singer known as \"El Sonero Mayor\", one of the greatest improvisers in salsa. He first became famous singing with Rafael Cortijo's band. This album, recorded with his band Los Cachimbos, celebrates the African roots of Caribbean music."
   },
   {
     "id": "victor-jara-el-derecho-de-vivir-en-paz",
