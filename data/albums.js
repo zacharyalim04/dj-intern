@@ -15159,6 +15159,16 @@ window.DJ_ALBUMS = [
     "history": "Skee Mask is Bryan Müller, a producer from Munich who releases music on the local label Ilian Tape. Compro mixes ambient, breakbeat and techno into a deep, detailed listening experience. It was named one of the best electronic albums of the 2010s by several critics."
   },
   {
+    "id": "nils-frahm-all-melody",
+    "title": "All Melody",
+    "artist": "Nils Frahm",
+    "releaseDate": "2018",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Nils Frahm is a German composer and pianist known for mixing piano with synthesizers. All Melody was recorded in the Funkhaus, a former East German radio building in Berlin, where he built his own studio. It mixes piano, organ, choir and electronic rhythms, and it led to a long world tour."
+  },
+  {
     "id": "odesza-a-moment-apart",
     "title": "A Moment Apart",
     "artist": "ODESZA",
@@ -15759,6 +15769,26 @@ window.DJ_ALBUMS = [
     "history": "Chase & Status are Saul Milton and Will Kennard, London producers known for heavy drum and bass and dubstep. No More Idols features Plan B, Tinie Tempah, Cee Lo Green and Dizzee Rascal, and includes \"Blind Faith.\" It reached number two in the UK."
   },
   {
+    "id": "com-truise-galactic-melt",
+    "title": "Galactic Melt",
+    "artist": "Com Truise",
+    "releaseDate": "2011",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Com Truise is Seth Haley, a producer from New Jersey whose name is a play on Tom Cruise. Galactic Melt is instrumental music with slow, warped synths and funky beats inspired by 80s TV and films. It helped create the synthwave style and was released on Ghostly International."
+  },
+  {
+    "id": "tycho-dive",
+    "title": "Dive",
+    "artist": "Tycho",
+    "releaseDate": "2011",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tycho is Scott Hansen, a designer and producer from San Francisco who also makes the art for his albums. Dive mixes soft synthesizers, guitar and gentle beats in a sunny, nostalgic style. It was praised for its warm, relaxing sound and became popular for studying and working."
+  },
+  {
     "id": "deadmau5-4x4-12",
     "title": "4x4=12",
     "artist": "deadmau5",
@@ -15929,6 +15959,16 @@ window.DJ_ALBUMS = [
     "history": "Hans-Peter Lindstrøm is a Norwegian producer of space disco, a slow, cosmic form of dance music. His debut album has just three long tracks, the first nearly half an hour long, built from layers of synths, guitars and steady disco beats. It is a key album of the Scandinavian nu-disco scene."
   },
   {
+    "id": "hercules-and-love-affair-hercules-and-love-affair",
+    "title": "Hercules and Love Affair",
+    "artist": "Hercules and Love Affair",
+    "releaseDate": "2008",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hercules and Love Affair was led by New York DJ Andy Butler. The debut album mixes disco, house and dance music with Antony Hegarty's (now Anohni's) distinctive voice. \"Blind\" became a club hit and was named one of the best songs of the year. The album celebrates gay club culture."
+  },
+  {
     "id": "daft-punk-alive-2007",
     "title": "Alive 2007",
     "artist": "Daft Punk",
@@ -16029,6 +16069,26 @@ window.DJ_ALBUMS = [
     "history": "Kode9 is Steve Goodman, a London producer and academic who founded the Hyperdub label. With poet the Spaceape, he made Memories of the Future, a slow, haunting dubstep album. Spaceape died of cancer in 2014. Hyperdub went on to release Burial and many others."
   },
   {
+    "id": "junior-boys-so-this-is-goodbye",
+    "title": "So This Is Goodbye",
+    "artist": "Junior Boys",
+    "releaseDate": "2006",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Junior Boys are a Canadian duo from Hamilton, Ontario, of Jeremy Greenspan and Matt Didemus. So This Is Goodbye mixes soft synth-pop with gentle house beats and Greenspan's sad, soft voice. It includes a cover of Frank Sinatra's \"When No One Cares\", and it was shortlisted for the Polaris Prize."
+  },
+  {
+    "id": "ratatat-classics",
+    "title": "Classics",
+    "artist": "Ratatat",
+    "releaseDate": "2006",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ratatat are a Brooklyn duo of guitarist Mike Stroud and producer Evan Mast. Classics is mostly instrumental, with layered, melodic guitar riffs over hip-hop and electronic beats. Tracks like \"Wildcat\", with a big cat's roar, and \"Lex\" made them popular in the indie and blog era."
+  },
+  {
     "id": "pendulum-hold-your-colour",
     "title": "Hold Your Colour",
     "artist": "Pendulum",
@@ -16097,6 +16157,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Mylo is Myles MacInnes, a Scottish producer who made his debut album on a laptop in his bedroom. It mixes house beats with samples of 80s pop songs. The title track lists dozens of pop stars' names taken from an American religious radio rant against rock music. \"In My Arms\", which samples Kim Carnes and Boy Meets Girl, became a hit."
+  },
+  {
+    "id": "tiesto-just-be",
+    "title": "Just Be",
+    "artist": "Tiësto",
+    "releaseDate": "2004",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tiësto is Tijs Verwest, a Dutch DJ who became the world's most famous trance DJ. He played at the opening ceremony of the 2004 Athens Olympics. Just Be includes \"Adagio for Strings\", a trance version of Samuel Barber's classical piece, and \"Traffic\". It sold strongly around the world."
   },
   {
     "id": "four-tet-rounds",
@@ -16319,6 +16389,16 @@ window.DJ_ALBUMS = [
     "history": "Goldfrapp are the duo of singer Alison Goldfrapp and composer Will Gregory. Their debut album is slow and cinematic, with lush strings, whistling and spooky electronics, inspired by old film soundtracks and cabaret. It was nominated for the Mercury Prize, and later albums went in a more dance-pop direction."
   },
   {
+    "id": "paul-van-dyk-out-there-and-back",
+    "title": "Out There and Back",
+    "artist": "Paul van Dyk",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paul van Dyk is a DJ and producer from East Germany who grew up listening to Western radio before the Berlin Wall fell. Out There and Back is full of soaring, emotional trance with tracks like \"Tell Me Why (The Riddle)\" and \"We Are Alive\". It made him one of the world's top DJs."
+  },
+  {
     "id": "the-chemical-brothers-surrender",
     "title": "Surrender",
     "artist": "The Chemical Brothers",
@@ -16387,6 +16467,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Eiffel 65 were an Italian group from Turin. Their debut includes \"Blue (Da Ba Dee)\", a catchy song with a pitched, robotic vocal about a man living in a blue world. It became a hit in many countries and is one of the best-known dance songs of the late 1990s."
+  },
+  {
+    "id": "atb-movin-melodies",
+    "title": "Movin' Melodies",
+    "artist": "ATB",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "ATB is André Tanneberger, a German producer. His debut album includes \"9 PM (Till I Come)\", a trance hit built on a simple, wiry guitar-like synth sound that topped the UK chart. Its catchy, melodic trance made it a classic of the late 90s club scene."
+  },
+  {
+    "id": "mr-oizo-analog-worms-attack",
+    "title": "Analog Worms Attack",
+    "artist": "Mr. Oizo",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mr. Oizo is Quentin Dupieux, a French producer and film director. He became famous for \"Flat Beat\", a track used in a Levi's jeans ad featuring a yellow puppet called Flat Eric, which topped the UK chart. His debut album is full of strange, buzzing synth sounds and quirky humor."
   },
   {
     "id": "fatboy-slim-you-ve-come-a-long-way-baby",
@@ -16569,6 +16669,16 @@ window.DJ_ALBUMS = [
     "history": "The Crystal Method are Ken Jordan and Scott Kirkland from Las Vegas. Their debut album is a key record of big beat, mixing breakbeats, rock guitars and heavy bass. Tracks like \"Busy Child\" and \"Keep Hope Alive\" were used in films, games and adverts, and the album went platinum in the US."
   },
   {
+    "id": "ziq-lunatic-harness",
+    "title": "Lunatic Harness",
+    "artist": "µ-Ziq",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "µ-Ziq is Mike Paradinas, an English producer who founded the Planet Mu label. Lunatic Harness mixes sweet, catchy melodies with fast, chopped-up drum and bass rhythms in a style called drill 'n' bass. Tracks like \"Brace Yourself Jason\" made it one of his most-loved albums."
+  },
+  {
     "id": "aphex-twin-richard-d-james-album",
     "title": "Richard D. James Album",
     "artist": "Aphex Twin",
@@ -16637,6 +16747,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sneaker Pimps were an English band from Hartlepool with singer Kelli Dayton. Their debut album is dark, moody trip-hop. \"6 Underground\", which samples John Barry's music for the James Bond film Thunderball, became their biggest hit. Dayton left after this album, and the band took a darker direction."
+  },
+  {
+    "id": "sasha-and-john-digweed-northern-exposure",
+    "title": "Northern Exposure",
+    "artist": "Sasha & John Digweed",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sasha and John Digweed were two of Britain's most famous DJs, residents at the club Renaissance and later at New York's Twilo. Northern Exposure is a DJ mix album of progressive house, with long, emotional builds and dreamy melodies. It helped make the DJ mix a popular album format."
   },
   {
     "id": "autechre-tri-repetae",
@@ -16819,6 +16939,16 @@ window.DJ_ALBUMS = [
     "history": "Robert Hood is a Detroit techno producer who was an early member of the group Underground Resistance. Minimal Nation, released on his own M-Plant label, stripped techno down to bare, repetitive patterns and steady drums. It helped create the minimal techno style that spread to Berlin and the rest of Europe."
   },
   {
+    "id": "the-future-sound-of-london-lifeforms",
+    "title": "Lifeforms",
+    "artist": "The Future Sound of London",
+    "releaseDate": "1994",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Future Sound of London are the Manchester duo of Garry Cobain and Brian Dougans, who had a rave hit with \"Papua New Guinea\". Lifeforms is a long, flowing ambient album built from samples, nature sounds and drifting synths. The Cocteau Twins' Elizabeth Fraser sings on \"Lifeforms\", and it is one of the key ambient albums of the 90s."
+  },
+  {
     "id": "orbital-orbital-2",
     "title": "Orbital 2",
     "artist": "Orbital",
@@ -16869,6 +16999,16 @@ window.DJ_ALBUMS = [
     "history": "Jeff Mills is a Detroit DJ and producer who co-founded the group Underground Resistance and is known for lightning-fast mixing on three turntables. Waveform Transmission Vol. 1, released on Berlin's Tresor label, is relentless, stripped-down techno that influenced the genre for decades."
   },
   {
+    "id": "deep-forest-deep-forest",
+    "title": "Deep Forest",
+    "artist": "Deep Forest",
+    "releaseDate": "1992",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Deep Forest were French musicians Michel Sanchez and Éric Mouquet. Their debut mixes chill-out beats with recordings of singing from Central Africa and other places. \"Sweet Lullaby\" became a hit, though the album was criticized for how it used recordings of Indigenous people. It was nominated for a Grammy."
+  },
+  {
     "id": "massive-attack-blue-lines",
     "title": "Blue Lines",
     "artist": "Massive Attack",
@@ -16909,6 +17049,26 @@ window.DJ_ALBUMS = [
     "history": "Depeche Mode formed in Basildon, Essex, as a bright synth-pop band, but grew darker over the 1980s. Violator includes \"Enjoy the Silence\" and \"Personal Jesus,\" which mixes synths with bluesy guitar. When the band held a record store signing in Los Angeles, thousands of fans caused a near-riot."
   },
   {
+    "id": "enigma-mcmxc-a-d",
+    "title": "MCMXC a.D.",
+    "artist": "Enigma",
+    "releaseDate": "1990",
+    "genre": "Electronic",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Enigma was the project of Michael Cretu, a Romanian-born producer living in Germany. Its debut album mixes Gregorian chants with slow dance beats and whispered French vocals. \"Sadeness (Part I)\" topped charts in many countries, and the album sold millions, creating a new genre of new age dance music."
+  },
+  {
+    "id": "front-242-front-by-front",
+    "title": "Front by Front",
+    "artist": "Front 242",
+    "releaseDate": "1988",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Front 242 are a Belgian group who coined the term electronic body music for their hard, rhythmic electronic sound. Front by Front includes \"Headhunter\", which became their most famous song. Their military image and aggressive beats influenced industrial and techno music."
+  },
+  {
     "id": "pet-shop-boys-actually",
     "title": "Actually",
     "artist": "Pet Shop Boys",
@@ -16927,6 +17087,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Beverly Glenn-Copeland is a Black transgender musician who grew up in Philadelphia and settled in Canada. He recorded Keyboard Fantasies at home with a synthesizer and an Atari computer and released it on cassette, selling very few copies. In 2015 a Japanese record collector discovered it, and the reissue led to his first world tours in his seventies."
+  },
+  {
+    "id": "yello-stella",
+    "title": "Stella",
+    "artist": "Yello",
+    "releaseDate": "1985",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Yello are a Swiss duo of Dieter Meier, a singer and wealthy artist, and Boris Blank, who builds music from samples. Stella includes \"Oh Yeah\", a slow song with Meier's deep voice, which became famous in the films Ferris Bueller's Day Off and The Secret of My Success. Their playful sound influenced house and techno."
+  },
+  {
+    "id": "art-of-noise-who-s-afraid-of-the-art-of-noise",
+    "title": "(Who's Afraid of?) The Art of Noise!",
+    "artist": "Art of Noise",
+    "releaseDate": "1984",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Art of Noise were a British group formed by producer Trevor Horn, with Anne Dudley, J. J. Jeczalik, Gary Langan and writer Paul Morley. They built music from samples of everyday sounds using the Fairlight sampler. \"Moments in Love\" and \"Beat Box\" became club favorites, and their sound influenced early hip-hop."
   },
   {
     "id": "new-order-power-corruption-and-lies",
@@ -17009,6 +17189,16 @@ window.DJ_ALBUMS = [
     "history": "Vangelis was a Greek composer who played synthesizers. His score for the film Chariots of Fire, about two British runners at the 1924 Olympics, used electronic music for a period drama, which surprised many. Its main theme became a number one hit in the US, and the score won the Academy Award."
   },
   {
+    "id": "cabaret-voltaire-red-mecca",
+    "title": "Red Mecca",
+    "artist": "Cabaret Voltaire",
+    "releaseDate": "1981",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cabaret Voltaire were an industrial music group from Sheffield, named after a Zurich nightclub where the Dada art movement began. Red Mecca mixes harsh electronic noise with funky rhythms and distorted vocals. Its political themes and dark, tense sound made it a key industrial album."
+  },
+  {
     "id": "laurie-spiegel-the-expanding-universe",
     "title": "The Expanding Universe",
     "artist": "Laurie Spiegel",
@@ -17087,6 +17277,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Giorgio Moroder was an Italian producer working in Munich who created the electronic disco of Donna Summer's \"I Feel Love.\" From Here to Eternity is his own album of pulsing synthesizer disco, which advertised that only electronic keyboards were used. His work laid the groundwork for techno, house and synth-pop."
+  },
+  {
+    "id": "cerrone-supernature",
+    "title": "Supernature",
+    "artist": "Cerrone",
+    "releaseDate": "1977",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cerrone is Marc Cerrone, a French drummer and disco producer. Supernature's title track is a sci-fi disco song about animals mutated by chemicals, with pulsing synthesizers and a dark mood. It became an international hit and influenced electronic dance music."
   },
   {
     "id": "jean-michel-jarre-oxygene",
