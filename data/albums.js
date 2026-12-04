@@ -40769,6 +40769,16 @@ window.DJ_ALBUMS = [
     "history": "Valerie June is an American singer and songwriter from Tennessee who mixes folk, blues, country, gospel and soul. Pushin' Against a Stone was co-produced by Dan Auerbach of the Black Keys and features her distinctive high, quivering voice and banjo. Critics praised it as a fresh take on old roots music."
   },
   {
+    "id": "blake-shelton-based-on-a-true-story",
+    "title": "Based on a True Story...",
+    "artist": "Blake Shelton",
+    "releaseDate": "2013",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Blake Shelton is an American country singer from Ada, Oklahoma, also known as a coach on the TV show The Voice. Based on a True Story... debuted at number one on the country chart and includes \"Boys 'Round Here\" and \"Mine Would Be You\"."
+  },
+  {
     "id": "florida-georgia-line-here-s-to-the-good-times",
     "title": "Here's to the Good Times",
     "artist": "Florida Georgia Line",
@@ -41269,6 +41279,16 @@ window.DJ_ALBUMS = [
     "history": "Brad Paisley is an American country singer and guitarist from West Virginia. Time Well Wasted mixes funny and touching songs with his fast guitar playing. It includes \"When I Get Where I'm Going\" with Dolly Parton and won Album of the Year at the Country Music Association Awards."
   },
   {
+    "id": "faith-hill-fireflies",
+    "title": "Fireflies",
+    "artist": "Faith Hill",
+    "releaseDate": "2005",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Faith Hill is an American country singer from Mississippi. Fireflies was a return to a more country sound after her pop-influenced album Cry. It includes \"Mississippi Girl\", about staying true to her roots, and debuted at number one in America."
+  },
+  {
     "id": "old-crow-medicine-show-o-c-m-s",
     "title": "O.C.M.S.",
     "artist": "Old Crow Medicine Show",
@@ -41527,6 +41547,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Joe Nichols is an American country singer from Arkansas with a deep, traditional voice compared to George Strait and Merle Haggard. Man with a Memory was his breakthrough album and includes \"Brokenheartsville\", a song about a man left heartbroken in a bar, which became a number-one country hit."
+  },
+  {
+    "id": "shania-twain-up",
+    "title": "Up!",
+    "artist": "Shania Twain",
+    "releaseDate": "2002",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Shania Twain is a Canadian country-pop singer from Windsor, Ontario. Up! was released in different versions, with the same songs recorded in country, pop and world-music styles. It includes \"I'm Gonna Getcha Good!\" and \"Forever and for Always\" and debuted at number one in America."
+  },
+  {
+    "id": "dixie-chicks-home",
+    "title": "Home",
+    "artist": "Dixie Chicks",
+    "releaseDate": "2002",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Chicks, then called the Dixie Chicks, are an American country band from Dallas, Texas. Home is an acoustic album with bluegrass instruments like banjo, fiddle and dobro, produced by the band with Lloyd Maines. It includes a cover of Fleetwood Mac's \"Landslide\" and won the Grammy for Best Country Album."
   },
   {
     "id": "drive-by-truckers-southern-rock-opera",
@@ -41979,6 +42019,16 @@ window.DJ_ALBUMS = [
     "history": "Iris DeMent is an American folk and country singer-songwriter born in Arkansas. My Life, her second album, is a quiet, personal record that she dedicated to her father, who had died. Its plain, honest songs about family and loss were nominated for a Grammy for Best Contemporary Folk Album."
   },
   {
+    "id": "tim-mcgraw-not-a-moment-too-soon",
+    "title": "Not a Moment Too Soon",
+    "artist": "Tim McGraw",
+    "releaseDate": "1994",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Tim McGraw is an American country singer from Louisiana. Not a Moment Too Soon was his breakthrough album and the best-selling country album of 1994. It includes \"Don't Take the Girl\", a sad, emotional story song, and \"Down on the Farm\"."
+  },
+  {
     "id": "nanci-griffith-other-voices-other-rooms",
     "title": "Other Voices, Other Rooms",
     "artist": "Nanci Griffith",
@@ -42027,6 +42077,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Willie Nelson is an American country singer from Abbott, Texas. Across the Borderline was produced mostly by Don Was and features guests including Bob Dylan, Paul Simon, Sinéad O'Connor and Bonnie Raitt. It mixes his own songs with covers of Simon, Peter Gabriel and Lyle Lovett."
+  },
+  {
+    "id": "garth-brooks-in-pieces",
+    "title": "In Pieces",
+    "artist": "Garth Brooks",
+    "releaseDate": "1993",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Garth Brooks is an American country singer from Oklahoma. In Pieces has a rowdier, more rock-influenced sound than his earlier albums. It includes \"Ain't Goin' Down ('Til the Sun Comes Up)\" and \"American Honky-Tonk Bar Association\", and debuted at number one on the Billboard 200."
   },
   {
     "id": "george-strait-pure-country",
@@ -42127,6 +42187,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Lyle Lovett is an American singer-songwriter and actor from Texas who mixes country, folk, swing, gospel and jazz. Joshua Judges Ruth, named after three books of the Bible, has a more serious and soulful sound than his earlier records. It includes \"She's Already Made Up Her Mind\" and \"North Dakota\"."
+  },
+  {
+    "id": "garth-brooks-the-chase",
+    "title": "The Chase",
+    "artist": "Garth Brooks",
+    "releaseDate": "1992",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Garth Brooks is an American country singer from Oklahoma and one of the best-selling solo artists in American history. The Chase mixes country with rock and gospel and has more serious songs about social issues. It includes \"We Shall Be Free\", about tolerance, and \"Somewhere Other Than the Night\", and debuted at number one."
   },
   {
     "id": "reba-mcentire-for-my-broken-heart",
@@ -42237,6 +42307,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "John Prine was an American singer-songwriter from Maywood, Illinois, loved for his funny and touching lyrics. The Missing Years was released on his own label, Oh Boy Records, and produced by Howie Epstein of Tom Petty's Heartbreakers. It won the Grammy for Best Contemporary Folk Album and features guests like Bruce Springsteen."
+  },
+  {
+    "id": "vince-gill-pocket-full-of-gold",
+    "title": "Pocket Full of Gold",
+    "artist": "Vince Gill",
+    "releaseDate": "1991",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Vince Gill is an American country singer and guitarist from Oklahoma, famous for his clear, high voice. Pocket Full of Gold was one of his most successful albums. It includes \"Look at Us\" and the title song, and sold over a million copies."
   },
   {
     "id": "garth-brooks-no-fences",
@@ -42577,6 +42657,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Nanci Griffith was an American singer and songwriter from Texas who called her mix of country and folk \"folkabilly\". Last of the True Believers includes \"Love at the Five and Dime\", a story song about a long marriage that later became a hit for Kathy Mattea. Its gentle, literary songs earned her a loyal following."
+  },
+  {
+    "id": "reba-mcentire-whoever-s-in-new-england",
+    "title": "Whoever's in New England",
+    "artist": "Reba McEntire",
+    "releaseDate": "1986",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Reba McEntire is an American country singer and actress from Oklahoma. Whoever's in New England was one of her biggest early albums. Its title song, about a woman whose husband has an affair while on business trips, became her first music video and a number-one country hit."
   },
   {
     "id": "emmylou-harris-the-ballad-of-sally-rose",
@@ -43449,6 +43539,26 @@ window.DJ_ALBUMS = [
     "history": "Willie Nelson is an American country singer and songwriter from Abbott, Texas. Shotgun Willie was his first album for Atlantic Records, recorded in New York, after he left Nashville and moved back to Texas. Its rough, relaxed sound helped start the outlaw country movement."
   },
   {
+    "id": "paul-simon-there-goes-rhymin-simon",
+    "title": "There Goes Rhymin' Simon",
+    "artist": "Paul Simon",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paul Simon is an American singer-songwriter from New Jersey, raised in Queens, New York. There Goes Rhymin' Simon was partly recorded in Muscle Shoals, Alabama, with famous session musicians. It includes \"Kodachrome\", \"Loves Me Like a Rock\" with the Dixie Hummingbirds, and \"American Tune\"."
+  },
+  {
+    "id": "jackson-browne-for-everyman",
+    "title": "For Everyman",
+    "artist": "Jackson Browne",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jackson Browne is an American singer-songwriter raised in Los Angeles. For Everyman, his second album, includes his own version of \"Take It Easy\", a song he co-wrote with Glenn Frey that became the Eagles' first hit. It also includes \"These Days\" and features guests like David Crosby and Joni Mitchell."
+  },
+  {
     "id": "nick-drake-pink-moon",
     "title": "Pink Moon",
     "artist": "Nick Drake",
@@ -43847,6 +43957,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "James Taylor is an American singer-songwriter from Massachusetts, raised in North Carolina. Mud Slide Slim and the Blue Horizon includes his version of Carole King's \"You've Got a Friend\", which reached number one in America and won a Grammy. Joni Mitchell sings backing vocals on several songs."
+  },
+  {
+    "id": "carole-king-music",
+    "title": "Music",
+    "artist": "Carole King",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Carole King is an American singer-songwriter from New York who wrote many hits in the 1960s. Music was her follow-up to the huge album Tapestry and also reached number one in America. It includes \"Sweet Seasons\" and \"It's Going to Take Some Time\", and has a warm, relaxed soft rock sound."
   },
   {
     "id": "cat-stevens-tea-for-the-tillerman",
@@ -44437,6 +44557,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Simon & Garfunkel were an American folk duo from Queens, New York, made up of Paul Simon and Art Garfunkel. Sounds of Silence was rushed out after a producer added electric instruments to their acoustic song \"The Sound of Silence\" without telling them, and it became a number-one hit. The album also includes \"I Am a Rock\"."
+  },
+  {
+    "id": "simon-and-garfunkel-parsley-sage-rosemary-and-thyme",
+    "title": "Parsley, Sage, Rosemary and Thyme",
+    "artist": "Simon & Garfunkel",
+    "releaseDate": "1966",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Simon & Garfunkel were an American folk duo made up of Paul Simon and Art Garfunkel. Parsley, Sage, Rosemary and Thyme takes its title from the traditional song \"Scarborough Fair\", which they recorded with a second melody added. It also includes \"Homeward Bound\" and \"The 59th Street Bridge Song (Feelin' Groovy)\"."
   },
   {
     "id": "bert-jansch-bert-jansch",
