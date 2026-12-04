@@ -33099,6 +33099,16 @@ window.DJ_ALBUMS = [
     "history": "Lisa Hannigan is an Irish singer from County Meath who first became known singing with Damien Rice. Her solo debut Sea Sew is gentle, playful folk with ukulele, harmonium and banjo. It was nominated for the Mercury Prize and includes \"I Don't Know\"."
   },
   {
+    "id": "the-steeldrivers-the-steeldrivers",
+    "title": "The SteelDrivers",
+    "artist": "The SteelDrivers",
+    "releaseDate": "2008",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The SteelDrivers are an American bluegrass band from Nashville. Their first lead singer was Chris Stapleton, who later became a major country star. Their debut album mixes traditional bluegrass instruments with dark, bluesy songs and Stapleton's raw, soulful voice. It brought them attention far outside bluegrass circles."
+  },
+  {
     "id": "carrie-underwood-carnival-ride",
     "title": "Carnival Ride",
     "artist": "Carrie Underwood",
@@ -33319,6 +33329,16 @@ window.DJ_ALBUMS = [
     "history": "Karine Polwart is a Scottish folk singer-songwriter from near Stirling who studied philosophy before turning to music. Faultlines, her first solo album, mixes traditional folk with her own songs about history, politics and everyday life. It won Best Album at the BBC Radio 2 Folk Awards."
   },
   {
+    "id": "the-wailin-jennys-40-days",
+    "title": "40 Days",
+    "artist": "The Wailin' Jennys",
+    "releaseDate": "2004",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Wailin' Jennys are a Canadian folk group from Winnipeg, known for close three-part harmonies between three women singers. 40 Days was their first full album and mixes original songs with traditional folk tunes. Their gentle, beautiful singing later made them regulars on the radio show A Prairie Home Companion."
+  },
+  {
     "id": "brad-paisley-mud-on-the-tires",
     "title": "Mud on the Tires",
     "artist": "Brad Paisley",
@@ -33447,6 +33467,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kathleen Edwards is a Canadian singer-songwriter from Ottawa who mixes country, folk and rock. Her debut Failer is full of honest, gritty songs about small-town life and failed relationships. Songs like \"Six O'Clock News\" earned her comparisons to Lucinda Williams."
+  },
+  {
+    "id": "joe-nichols-man-with-a-memory",
+    "title": "Man with a Memory",
+    "artist": "Joe Nichols",
+    "releaseDate": "2002",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joe Nichols is an American country singer from Arkansas with a deep, traditional voice compared to George Strait and Merle Haggard. Man with a Memory was his breakthrough album and includes \"Brokenheartsville\", a song about a man left heartbroken in a bar, which became a number-one country hit."
   },
   {
     "id": "drive-by-truckers-southern-rock-opera",
@@ -33899,6 +33929,26 @@ window.DJ_ALBUMS = [
     "history": "Travis Tritt is an American country singer from Georgia who mixed country with Southern rock and blues. It's All About to Change was his most successful album and sold millions. It includes \"Here's a Quarter (Call Someone Who Cares)\" and \"Anymore\", one of his best-loved ballads."
   },
   {
+    "id": "suzy-bogguss-aces",
+    "title": "Aces",
+    "artist": "Suzy Bogguss",
+    "releaseDate": "1991",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Suzy Bogguss is an American country singer from Illinois who started out singing at Dollywood and in small clubs. Aces became her breakthrough album, with her clear, warm voice on songs like the title track, \"Outbound Plane\" and \"Someday Soon\". It went platinum and won her the CMA Horizon Award."
+  },
+  {
+    "id": "pam-tillis-put-yourself-in-my-place",
+    "title": "Put Yourself in My Place",
+    "artist": "Pam Tillis",
+    "releaseDate": "1991",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pam Tillis is an American country singer from Florida, the daughter of country star Mel Tillis, who spent years in rock and pop before returning to country. Put Yourself in My Place was her breakthrough album and includes \"Don't Tell Me What to Do\", a top-five hit. It made her one of the key women in 1990s country."
+  },
+  {
     "id": "garth-brooks-no-fences",
     "title": "No Fences",
     "artist": "Garth Brooks",
@@ -34097,6 +34147,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Highway 101 were an American country band from Los Angeles, formed by manager Chuck Morgan and fronted by singer Paulette Carlson. Their debut album mixes traditional country, rock and tight harmonies, and produced several big country hits, including \"Somewhere Tonight\". They won awards as one of the top country groups of the late 1980s."
+  },
+  {
+    "id": "kathy-mattea-untasted-honey",
+    "title": "Untasted Honey",
+    "artist": "Kathy Mattea",
+    "releaseDate": "1987",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kathy Mattea is an American country singer from West Virginia, known for her warm alto voice and interest in folk and acoustic music. Untasted Honey was her breakthrough album and includes \"Goin' Gone\", her first number-one hit, and \"Eighteen Wheels and a Dozen Roses\", a story song about a retiring truck driver."
   },
   {
     "id": "randy-travis-storms-of-life",
@@ -35049,6 +35109,26 @@ window.DJ_ALBUMS = [
     "history": "Sammi Smith was an American country singer from California, raised in Oklahoma, known for her low, husky voice. Her version of Kris Kristofferson's \"Help Me Make It Through the Night\" became a huge crossover hit and won a Grammy. The album also connected her with the outlaw country scene around Willie Nelson and Waylon Jennings."
   },
   {
+    "id": "jerry-reed-when-you-re-hot-you-re-hot",
+    "title": "When You're Hot, You're Hot",
+    "artist": "Jerry Reed",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jerry Reed was an American country singer and guitarist from Atlanta, admired for his fast, tricky finger-picking style. The title song of When You're Hot, You're Hot, a funny talking-blues story about a gambler, became a number-one country hit and won a Grammy. He later starred with Burt Reynolds in Smokey and the Bandit."
+  },
+  {
+    "id": "freddie-hart-easy-loving",
+    "title": "Easy Loving",
+    "artist": "Freddie Hart",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Freddie Hart was an American country singer and songwriter from Alabama who had been working for years before his big breakthrough. The title song of Easy Loving, a warm, gentle love song, became a number-one country hit and a pop crossover. It won the Country Music Association's Song of the Year award two years running."
+  },
+  {
     "id": "cat-stevens-tea-for-the-tillerman",
     "title": "Tea for the Tillerman",
     "artist": "Cat Stevens",
@@ -35639,6 +35719,16 @@ window.DJ_ALBUMS = [
     "history": "Roger Miller was an American country singer and songwriter from Texas, raised in Oklahoma, known for funny, clever wordplay. The Return of Roger Miller includes \"King of the Road\", his cool, finger-snapping song about a happy hobo, which became a huge crossover hit. He later wrote the songs for the Broadway musical Big River."
   },
   {
+    "id": "jody-miller-queen-of-the-house",
+    "title": "Queen of the House",
+    "artist": "Jody Miller",
+    "releaseDate": "1965",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jody Miller was an American singer, raised in Oklahoma, who moved between folk, pop and country. Queen of the House includes the title song, a playful answer to Roger Miller's hit \"King of the Road\", told from the view of a busy housewife. It became a hit and won her a Grammy for best female country vocal."
+  },
+  {
     "id": "shirley-collins-and-davy-graham-folk-roots-new-routes",
     "title": "Folk Roots, New Routes",
     "artist": "Shirley Collins & Davy Graham",
@@ -35747,6 +35837,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Sandy Bull was an American guitarist and banjo player who mixed folk with music from India, the Middle East and Europe. Fantasias for Guitar and Banjo includes \"Blend\", a long improvisation with jazz drummer Billy Higgins, and a banjo version of music from Carmina Burana. It helped inspire psychedelic and world music."
+  },
+  {
+    "id": "skeeter-davis-the-end-of-the-world",
+    "title": "The End of the World",
+    "artist": "Skeeter Davis",
+    "releaseDate": "1963",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Skeeter Davis was an American country singer from Kentucky who first recorded in a duo called the Davis Sisters. The End of the World includes the title song, a heartbroken ballad asking why the world keeps going after a breakup. It became a huge hit on the country, pop and R&B charts and has been covered many times."
   },
   {
     "id": "peter-paul-and-mary-peter-paul-and-mary",
