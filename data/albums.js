@@ -7179,6 +7179,16 @@ window.DJ_ALBUMS = [
     "history": "Tove Styrke is a Swedish pop singer from Umeå who first became known on the TV show Swedish Idol. Sway is a short, minimal and catchy pop album with bright synthesizers and quirky rhythms. Songs like \"Say My Name\" and \"Mistakes\" were praised by pop critics."
   },
   {
+    "id": "troye-sivan-bloom",
+    "title": "Bloom",
+    "artist": "Troye Sivan",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Troye Sivan is an Australian singer, songwriter and actor born in South Africa and raised in Perth, who first became famous on YouTube. Bloom mixes glossy synth-pop with open, honest songs about young gay love and growing up. It includes \"My My My!\" and the title track, and critics praised it widely."
+  },
+  {
     "id": "charli-xcx-pop-2",
     "title": "Pop 2",
     "artist": "Charli XCX",
@@ -7307,6 +7317,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kenshi Yonezu is a Japanese singer-songwriter who first became known as Hachi, a producer of songs for the Vocaloid singing software. Bootleg mixes rock, pop and electronic sounds. It includes \"Peace Sign\", used as an opening for the anime My Hero Academia, and \"Uchiage Hanabi\" with Daoko."
+  },
+  {
+    "id": "kesha-rainbow",
+    "title": "Rainbow",
+    "artist": "Kesha",
+    "releaseDate": "2017",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kesha is an American singer and songwriter from Los Angeles, raised partly in Nashville, who became famous with party anthems like \"Tik Tok\". Rainbow was her first album in five years, made after a long legal fight with her former producer. It includes \"Praying\", an emotional ballad, and was nominated for a Grammy."
   },
   {
     "id": "bruno-mars-24k-magic",
@@ -10559,6 +10579,16 @@ window.DJ_ALBUMS = [
     "history": "Rickie Lee Jones is an American singer-songwriter from Chicago known for her jazzy, bohemian style and her red beret. Her debut includes \"Chuck E.'s in Love\", about her friend Chuck E. Weiss, which became a big hit. She won the Grammy for Best New Artist."
   },
   {
+    "id": "rupert-holmes-partners-in-crime",
+    "title": "Partners in Crime",
+    "artist": "Rupert Holmes",
+    "releaseDate": "1979",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rupert Holmes is an English-born American singer, songwriter and playwright who later won Tony Awards for The Mystery of Edwin Drood. Partners in Crime includes \"Escape (The Piña Colada Song)\", a twisty story song about a couple who answer each other's personal ads, which became a number-one hit."
+  },
+  {
     "id": "kate-bush-the-kick-inside",
     "title": "The Kick Inside",
     "artist": "Kate Bush",
@@ -10567,6 +10597,46 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kate Bush was discovered as a teenager by Pink Floyd's David Gilmour, who paid for her demos. Her debut includes \"Wuthering Heights,\" which she wrote at 18 after watching a TV adaptation of Emily Brontë's novel. It made her the first woman to reach number one in the UK with a song she had written herself. Her high, unusual voice and dramatic style were unlike anything else in pop."
+  },
+  {
+    "id": "gerry-rafferty-city-to-city",
+    "title": "City to City",
+    "artist": "Gerry Rafferty",
+    "releaseDate": "1978",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gerry Rafferty was a Scottish singer and songwriter from Paisley who earlier led Stealers Wheel with \"Stuck in the Middle with You\". City to City includes \"Baker Street\", famous for its saxophone riff played by Raphael Ravenscroft. The album reached number one in America and sold millions."
+  },
+  {
+    "id": "kenny-loggins-nightwatch",
+    "title": "Nightwatch",
+    "artist": "Kenny Loggins",
+    "releaseDate": "1978",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kenny Loggins is an American singer and songwriter from Washington state who first found fame in the duo Loggins and Messina. Nightwatch was his second solo album and includes \"Whenever I Call You 'Friend'\", a duet with Stevie Nicks. He later became famous for soundtrack songs like \"Footloose\" and \"Danger Zone\"."
+  },
+  {
+    "id": "gino-vannelli-brother-to-brother",
+    "title": "Brother to Brother",
+    "artist": "Gino Vannelli",
+    "releaseDate": "1978",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gino Vannelli is a Canadian singer from Montreal, known for his powerful voice and his blend of pop, jazz and rock. Brother to Brother, made with his brothers Joe and Ross, includes \"I Just Wanna Stop\", a dramatic ballad that became his biggest American hit. Musicians admire its complex jazz-fusion playing."
+  },
+  {
+    "id": "exile-mixed-emotions",
+    "title": "Mixed Emotions",
+    "artist": "Exile",
+    "releaseDate": "1978",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Exile are an American band from Kentucky who started as a rock and pop group and later became a country act. Mixed Emotions includes \"Kiss You All Over\", a steamy soft-rock song written by Mike Chapman and Nicky Chinn, which became a number-one hit in America. In the 1980s they had many country hits."
   },
   {
     "id": "billy-joel-the-stranger",
@@ -10587,6 +10657,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Taeko Onuki was a member of the Japanese band Sugar Babe with Tatsuro Yamashita. Sunshower, her second solo album, features arrangements by Ryuichi Sakamoto, who later co-founded Yellow Magic Orchestra. It mixes pop with jazz fusion and funk, and is now considered a classic of Japanese city pop."
+  },
+  {
+    "id": "little-river-band-diamantina-cocktail",
+    "title": "Diamantina Cocktail",
+    "artist": "Little River Band",
+    "releaseDate": "1977",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Little River Band are an Australian soft-rock band from Melbourne, known for smooth vocal harmonies. Diamantina Cocktail includes \"Help Is on Its Way\" and \"Happy Anniversary\" and became their breakthrough in America. They were one of the first Australian bands to have long-lasting success in the United States."
   },
   {
     "id": "abba-arrival",
@@ -10617,6 +10697,56 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Akiko Yano is a Japanese singer and pianist who later worked with Yellow Magic Orchestra. Her debut Japanese Girl mixes Japanese folk melodies with pop, jazz and funk. Half of it was recorded in Los Angeles with members of the American band Little Feat."
+  },
+  {
+    "id": "al-stewart-year-of-the-cat",
+    "title": "Year of the Cat",
+    "artist": "Al Stewart",
+    "releaseDate": "1976",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Al Stewart is a Scottish singer and songwriter, raised in England, known for story songs about history and travel. Year of the Cat was produced by Alan Parsons, and its title song, a misty, cinematic story set in an exotic city, with piano, guitar and saxophone, became his biggest hit."
+  },
+  {
+    "id": "andrew-gold-what-s-wrong-with-this-picture",
+    "title": "What's Wrong with This Picture?",
+    "artist": "Andrew Gold",
+    "releaseDate": "1976",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Andrew Gold was an American singer, songwriter and multi-instrumentalist from Los Angeles who played on many of Linda Ronstadt's records. What's Wrong with This Picture? includes \"Lonely Boy\", a catchy, piano-driven song about a neglected child that became a hit. He later wrote \"Thank You for Being a Friend\"."
+  },
+  {
+    "id": "stephen-bishop-careless",
+    "title": "Careless",
+    "artist": "Stephen Bishop",
+    "releaseDate": "1976",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Stephen Bishop is an American singer and songwriter from San Diego with a gentle, soft voice. Careless was his debut album, with guests including Eric Clapton and Art Garfunkel. It includes \"On and On\", a sad, breezy song about heartbreak, and \"Save It for a Rainy Day\", both hits in America."
+  },
+  {
+    "id": "england-dan-and-john-ford-coley-nights-are-forever",
+    "title": "Nights Are Forever",
+    "artist": "England Dan & John Ford Coley",
+    "releaseDate": "1976",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "England Dan & John Ford Coley were an American soft-rock duo from Texas, made up of Dan Seals and John Ford Coley. Nights Are Forever includes \"I'd Really Love to See You Tonight\", a gentle, soothing song that became a big hit, and the title track. Dan Seals later became a country star."
+  },
+  {
+    "id": "starbuck-moonlight-feels-right",
+    "title": "Moonlight Feels Right",
+    "artist": "Starbuck",
+    "releaseDate": "1976",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Starbuck were an American pop band from Atlanta, Georgia. Their debut album includes the title song, a breezy, flirty love song that became a big hit. It is famous for having a marimba solo, which is very unusual in a pop hit. The song has stayed a favorite of soft-rock fans."
   },
   {
     "id": "10cc-the-original-soundtrack",
