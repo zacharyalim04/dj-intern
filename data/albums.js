@@ -29006,7 +29006,7 @@ window.DJ_ALBUMS = [
     "genre": "Jazz",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Bill Evans was an American jazz pianist from New Jersey. Alone was his first album of solo piano, with no other musicians. It includes a long, beautiful version of \"Never Let Me Go\" and won a Grammy Award for its gentle, careful playing."
+    "history": "Bill Evans was an American jazz pianist from New Jersey. Alone is an album of solo piano, with no other musicians. It includes a long, beautiful version of \"Never Let Me Go\" and won a Grammy Award for its gentle, careful playing."
   },
   {
     "id": "miles-davis-miles-smiles",
