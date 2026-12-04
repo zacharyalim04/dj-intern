@@ -7969,6 +7969,16 @@ window.DJ_ALBUMS = [
     "history": "Clean Bandit are an English electronic pop group formed in Cambridge, known for mixing classical strings with dance beats. New Eyes was their debut album and includes \"Rather Be\", featuring singer Jess Glynne, which topped the British charts and won a Grammy. Its catchy violin hook made it one of the biggest songs of 2014."
   },
   {
+    "id": "tove-lo-queen-of-the-clouds",
+    "title": "Queen of the Clouds",
+    "artist": "Tove Lo",
+    "releaseDate": "2014",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Tove Lo is a Swedish singer and songwriter from Stockholm who wrote songs for other pop stars. Queen of the Clouds, her debut album, is divided into three parts about a relationship: sex, love and pain. It includes \"Habits (Stay High)\", a dark song about heartbreak that became a worldwide hit."
+  },
+  {
     "id": "one-direction-midnight-memories",
     "title": "Midnight Memories",
     "artist": "One Direction",
@@ -8039,6 +8049,16 @@ window.DJ_ALBUMS = [
     "history": "f(x) were a South Korean girl group known for experimental, quirky K-pop. Pink Tape, their second album, mixes electronic pop, R&B and rock. Songs like \"Rum Pum Pum Pum\" and \"Shadow\" made it critically praised, and some Western critics called it one of the best K-pop albums ever."
   },
   {
+    "id": "miley-cyrus-bangerz",
+    "title": "Bangerz",
+    "artist": "Miley Cyrus",
+    "releaseDate": "2013",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Miley Cyrus is an American singer and actress from Tennessee who became famous on the TV show Hannah Montana. Bangerz was her first album after leaving that image behind, mixing pop with hip-hop production by Mike Will Made It. It includes \"Wrecking Ball\", her first number-one hit in America, and \"We Can't Stop\"."
+  },
+  {
     "id": "ellie-goulding-halcyon",
     "title": "Halcyon",
     "artist": "Ellie Goulding",
@@ -8077,6 +8097,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kyary Pamyu Pamyu is a Japanese singer and model famous for her colorful Harajuku fashion. Her music is produced by Yasutaka Nakata of the group Capsule. Pamyu Pamyu Revolution includes \"PonPonPon\", whose wild, cute video went viral around the world, and \"Fashion Monster\"."
+  },
+  {
+    "id": "taylor-swift-red",
+    "title": "Red",
+    "artist": "Taylor Swift",
+    "releaseDate": "2012",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Taylor Swift is an American singer-songwriter from Pennsylvania who started in country music. Red mixes country with pop, rock and electronic sounds, working with producers including Max Martin. It includes \"We Are Never Ever Getting Back Together\", her first number-one hit in America, and \"All Too Well\"."
+  },
+  {
+    "id": "bruno-mars-unorthodox-jukebox",
+    "title": "Unorthodox Jukebox",
+    "artist": "Bruno Mars",
+    "releaseDate": "2012",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Bruno Mars is an American singer and songwriter from Honolulu, Hawaii. Unorthodox Jukebox, his second album, mixes pop with funk, reggae, rock and soul influences from the 1970s and 1980s. It includes \"Locked Out of Heaven\" and \"When I Was Your Man\", both number-one hits in America."
+  },
+  {
+    "id": "marina-and-the-diamonds-electra-heart",
+    "title": "Electra Heart",
+    "artist": "Marina and the Diamonds",
+    "releaseDate": "2012",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Marina Diamandis is a Welsh singer and songwriter of Greek heritage. Electra Heart, her second album, is a concept record built around a fictional character who parodies American pop-culture ideas about women. It includes \"Primadonna\" and became her first number-one album in the UK."
   },
   {
     "id": "kelly-clarkson-stronger",
@@ -8669,6 +8719,16 @@ window.DJ_ALBUMS = [
     "history": "The Veronicas are an Australian pop duo made up of twin sisters Jessica and Lisa Origliasso from Brisbane. Their debut album mixes pop and pop-punk with catchy, punchy hooks and includes \"4ever\" and \"Everything I'm Not\". It became a big hit in Australia and made them stars of the mid-2000s."
   },
   {
+    "id": "shakira-oral-fixation-vol-2",
+    "title": "Oral Fixation Vol. 2",
+    "artist": "Shakira",
+    "releaseDate": "2005",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Shakira is a Colombian singer and songwriter from Barranquilla. Oral Fixation Vol. 2 was her English-language companion to the Spanish album Fijación Oral Vol. 1, released the same year. Its reissue included \"Hips Don't Lie\" with Wyclef Jean, which became one of the biggest hits of the 2000s."
+  },
+  {
     "id": "kelly-clarkson-breakaway",
     "title": "Breakaway",
     "artist": "Kelly Clarkson",
@@ -8979,6 +9039,26 @@ window.DJ_ALBUMS = [
     "history": "S Club 7 were a British pop group created by Simon Fuller, the manager of the Spice Girls, who starred in their own TV series. Their second album 7 includes \"Reach\" and \"Never Had a Dream Come True\", which became much-loved British pop songs of the turn of the millennium."
   },
   {
+    "id": "madonna-music",
+    "title": "Music",
+    "artist": "Madonna",
+    "releaseDate": "2000",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Madonna is an American pop singer from Michigan who reinvented her style many times. Music was mostly produced with French electronic producer Mirwais Ahmadzaï, mixing glitchy electro, dance and acoustic folk sounds. Its title track reached number one in America, and the album also includes \"Don't Tell Me\"."
+  },
+  {
+    "id": "kylie-minogue-light-years",
+    "title": "Light Years",
+    "artist": "Kylie Minogue",
+    "releaseDate": "2000",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kylie Minogue is an Australian singer and actress from Melbourne. Light Years was her comeback album after a more experimental period, returning to fun disco and dance-pop. It includes \"Spinning Around\", which reached number one in the UK, and the camp party song \"Your Disco Needs You\"."
+  },
+  {
     "id": "christina-aguilera-christina-aguilera",
     "title": "Christina Aguilera",
     "artist": "Christina Aguilera",
@@ -9239,6 +9319,16 @@ window.DJ_ALBUMS = [
     "history": "Meredith Brooks is an American singer and guitarist from Oregon. Blurring the Edges mixes pop with rock guitars. It includes \"Bitch\", a song about a woman who is many things at once, which became a worldwide hit and was nominated for two Grammys."
   },
   {
+    "id": "mariah-carey-butterfly",
+    "title": "Butterfly",
+    "artist": "Mariah Carey",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Mariah Carey is an American singer from New York, famous for her five-octave vocal range. Butterfly moved her toward R&B and hip-hop, with producers like Sean Combs and features from rappers. It includes \"Honey\", which debuted at number one in America, and the gentle title ballad."
+  },
+  {
     "id": "spice-girls-spice",
     "title": "Spice",
     "artist": "Spice Girls",
@@ -9349,6 +9439,16 @@ window.DJ_ALBUMS = [
     "history": "Lisa Loeb is an American singer-songwriter known for her cat-eye glasses. Her song \"Stay (I Missed You)\", from the film Reality Bites, made her the first artist to reach number one in the US without a record deal. Her debut album Tails followed, with acoustic pop songs like \"Do You Sleep?\"."
   },
   {
+    "id": "michael-jackson-history-past-present-and-future-book-i",
+    "title": "HIStory: Past, Present and Future, Book I",
+    "artist": "Michael Jackson",
+    "releaseDate": "1995",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Michael Jackson was an American singer from Gary, Indiana, called the King of Pop. HIStory is a double album, with one disc of greatest hits and one of new songs. The new songs include \"Scream\", a duet with his sister Janet, \"You Are Not Alone\" and \"Earth Song\", a big hit in Europe."
+  },
+  {
     "id": "seal-seal",
     "title": "Seal",
     "artist": "Seal",
@@ -9457,6 +9557,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sophie B. Hawkins is an American singer and songwriter from New York who once played percussion for Bryan Ferry. Tongues and Tails was her debut album and includes \"Damn I Wish I Was Your Lover\", a bold, passionate song that became a big hit. Its daring lyrics and her strong voice made her stand out."
+  },
+  {
+    "id": "madonna-erotica",
+    "title": "Erotica",
+    "artist": "Madonna",
+    "releaseDate": "1992",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Madonna is an American singer from Michigan, often called the Queen of Pop. Erotica was released alongside her photo book Sex and explores sexuality and romance with dark house and hip-hop beats, mostly produced with Shep Pettibone. It caused controversy at the time but includes the hits \"Deeper and Deeper\" and \"Rain\"."
   },
   {
     "id": "michael-jackson-dangerous",
