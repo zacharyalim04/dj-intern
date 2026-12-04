@@ -35226,7 +35226,7 @@ window.DJ_ALBUMS = [
     "genre": "Electronic",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "808 State are an English electronic group from Manchester who were pioneers of acid house. Ex:El mixes techno and house with pop songs and features guest singers, including Bernard Sumner of New Order and Björk. It was one of the first electronic albums to reach the British top five."
+    "history": "808 State are an English electronic group from Manchester who were pioneers of acid house. Ex:El mixes techno and house with pop songs and features guest singers, including Bernard Sumner of New Order and Björk. It reached the top five of the British album chart."
   },
   {
     "id": "depeche-mode-violator",
