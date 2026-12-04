@@ -27649,6 +27649,16 @@ window.DJ_ALBUMS = [
     "history": "Melody Gardot is a singer from New Jersey who began writing songs while recovering from a serious bicycle accident that damaged her brain and spine. My One and Only Thrill, produced by Larry Klein, has lush strings and her soft, smoky voice. It sold strongly and made her an international star."
   },
   {
+    "id": "miguel-zenon-esta-plena",
+    "title": "Esta Plena",
+    "artist": "Miguel Zenón",
+    "releaseDate": "2009",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Miguel Zenón is a Puerto Rican alto saxophonist and composer from San Juan. Esta Plena combines modern jazz with plena, a Puerto Rican folk style with hand drums and sung stories. It features plena singers and percussionists alongside his jazz quartet."
+  },
+  {
     "id": "esperanza-spalding-esperanza",
     "title": "Esperanza",
     "artist": "Esperanza Spalding",
@@ -27829,6 +27839,16 @@ window.DJ_ALBUMS = [
     "history": "Dianne Reeves is an American jazz singer from Detroit, raised in Denver. The Calling is a tribute to Sarah Vaughan, with big orchestral arrangements of songs Vaughan sang. It won the Grammy for Best Jazz Vocal Album."
   },
   {
+    "id": "danilo-perez-motherland",
+    "title": "Motherland",
+    "artist": "Danilo Pérez",
+    "releaseDate": "2000",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Danilo Pérez is a jazz pianist and composer from Panama who played with Dizzy Gillespie and Wayne Shorter. Motherland explores the music of Panama and the Americas, mixing jazz with folk rhythms. It features guests including singer Luciana Souza."
+  },
+  {
     "id": "bill-frisell-good-dog-happy-man",
     "title": "Good Dog, Happy Man",
     "artist": "Bill Frisell",
@@ -27967,6 +27987,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Norwegian saxophonist Jan Garbarek recorded with the Hilliard Ensemble, a British vocal group known for medieval and Renaissance music, in an Austrian monastery. Garbarek improvises over their ancient chants and choral music. The album became a surprise bestseller and one of ECM's most successful releases."
+  },
+  {
+    "id": "arturo-sandoval-danzon",
+    "title": "Danzón",
+    "artist": "Arturo Sandoval",
+    "releaseDate": "1994",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Arturo Sandoval is a Cuban trumpeter who defected to the United States in 1990 and became a protégé of Dizzy Gillespie. Danzón mixes Latin jazz with Cuban styles including the danzón, an elegant dance music. It won a Grammy Award."
+  },
+  {
+    "id": "eddie-palmieri-palmas",
+    "title": "Palmas",
+    "artist": "Eddie Palmieri",
+    "releaseDate": "1994",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Eddie Palmieri is an American pianist and bandleader of Puerto Rican heritage from New York, a leading figure in salsa and Latin jazz. Palmas is an instrumental Latin jazz album with powerful horns and complex rhythms. It shows his bold, modern piano style."
   },
   {
     "id": "cassandra-wilson-blue-light-til-dawn",
@@ -28179,6 +28219,16 @@ window.DJ_ALBUMS = [
     "history": "Steve Coleman is an American alto saxophonist from Chicago who led the M-Base movement in Brooklyn in the 1980s. Motherland Pulse was his debut album, recorded for the German label JMT, with Geri Allen on piano. Its twisting rhythms and odd meters influenced many younger jazz musicians."
   },
   {
+    "id": "michel-camilo-why-not",
+    "title": "Why Not?",
+    "artist": "Michel Camilo",
+    "releaseDate": "1985",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Michel Camilo is a pianist and composer from the Dominican Republic known for his fast, powerful playing. Why Not? mixes jazz with Caribbean rhythms. Its title piece was later recorded by the Manhattan Transfer, whose version won a Grammy Award."
+  },
+  {
     "id": "pat-metheny-group-offramp",
     "title": "Offramp",
     "artist": "Pat Metheny Group",
@@ -28269,6 +28319,16 @@ window.DJ_ALBUMS = [
     "history": "James Blood Ulmer is an American guitarist from South Carolina who studied the harmolodic ideas of Ornette Coleman and played in his band. Are You Glad to Be in America? mixes free jazz, funk, blues and punk energy, with jagged guitar and raw vocals. It became a favorite of the New York downtown scene."
   },
   {
+    "id": "george-duke-brazilian-love-affair",
+    "title": "Brazilian Love Affair",
+    "artist": "George Duke",
+    "releaseDate": "1980",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "George Duke was an American keyboardist, singer and producer from California. Brazilian Love Affair was recorded partly in Rio de Janeiro with Brazilian musicians including Milton Nascimento, Flora Purim and Airto Moreira. It mixes jazz fusion, funk and Brazilian music."
+  },
+  {
     "id": "spyro-gyra-morning-dance",
     "title": "Morning Dance",
     "artist": "Spyro Gyra",
@@ -28347,6 +28407,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Bob James is an American jazz keyboardist and producer from Missouri, a pioneer of smooth jazz. Touchdown includes \"Angela\", which became famous as the theme song of the TV comedy Taxi. Its smooth, soft sound made it one of his most popular albums."
+  },
+  {
+    "id": "joe-sample-rainbow-seeker",
+    "title": "Rainbow Seeker",
+    "artist": "Joe Sample",
+    "releaseDate": "1978",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joe Sample was an American pianist and composer from Houston, a founding member of the Crusaders. Rainbow Seeker, his solo album, has smooth, melodic jazz-funk with electric and acoustic piano. Its gentle, catchy tunes made it a favorite of smooth jazz fans."
   },
   {
     "id": "weather-report-heavy-weather",
@@ -28859,6 +28929,16 @@ window.DJ_ALBUMS = [
     "history": "Donald Byrd was an American jazz trumpeter from Detroit. Black Byrd was produced by Larry Mizell and mixes jazz with funk and soul grooves. It became one of the best-selling albums in Blue Note's history, although some jazz critics disliked its pop sound, and it was later sampled by many hip-hop producers."
   },
   {
+    "id": "gato-barbieri-chapter-one-latin-america",
+    "title": "Chapter One: Latin America",
+    "artist": "Gato Barbieri",
+    "releaseDate": "1973",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gato Barbieri was an Argentine tenor saxophonist from Rosario known for his fiery, crying tone. Chapter One: Latin America was recorded with musicians in Argentina and Brazil. It mixes free jazz with South American folk instruments and rhythms."
+  },
+  {
     "id": "mulatu-astatke-mulatu-of-ethiopia",
     "title": "Mulatu of Ethiopia",
     "artist": "Mulatu Astatke",
@@ -28967,6 +29047,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Charles Mingus was an American jazz bassist and composer from Arizona, raised in Los Angeles. Let My Children Hear Music features his compositions arranged for a large orchestra. Mingus considered it one of his best albums, and it includes \"The Chill of Death\", which Mingus narrates himself."
+  },
+  {
+    "id": "airto-moreira-free",
+    "title": "Free",
+    "artist": "Airto Moreira",
+    "releaseDate": "1972",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Airto Moreira is a Brazilian percussionist who played with Miles Davis and Return to Forever. Free, recorded for CTI Records, mixes Brazilian percussion with jazz fusion. It features musicians including Chick Corea, Keith Jarrett and his wife, singer Flora Purim."
   },
   {
     "id": "alice-coltrane-journey-in-satchidananda",
@@ -29129,6 +29219,16 @@ window.DJ_ALBUMS = [
     "history": "Miles Davis was an American jazz trumpeter who kept changing jazz throughout his career. Jack Johnson, also called A Tribute to Jack Johnson, was made as music for a documentary about the boxer. It has two long jams with hard rock guitar from John McLaughlin, and it is one of his most rock-influenced albums."
   },
   {
+    "id": "hubert-laws-the-rite-of-spring",
+    "title": "The Rite of Spring",
+    "artist": "Hubert Laws",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hubert Laws is an American jazz flutist from Houston, Texas, trained in both jazz and classical music. On The Rite of Spring, made for CTI Records, he plays pieces by Stravinsky, Bach and Debussy with jazz musicians including Ron Carter and Jack DeJohnette."
+  },
+  {
     "id": "miles-davis-bitches-brew",
     "title": "Bitches Brew",
     "artist": "Miles Davis",
@@ -29277,6 +29377,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ahmad Jamal was an American jazz pianist from Pittsburgh, famous for his use of space and silence, which deeply influenced Miles Davis. The Awakening was recorded for Impulse! with his trio and mixes elegant standards with moody, open originals. Its tracks were later sampled by hip-hop producers for artists including Nas."
+  },
+  {
+    "id": "antonio-carlos-jobim-stone-flower",
+    "title": "Stone Flower",
+    "artist": "Antônio Carlos Jobim",
+    "releaseDate": "1970",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Antônio Carlos Jobim was a Brazilian composer and one of the creators of bossa nova. Stone Flower was produced by Creed Taylor and arranged by Eumir Deodato. It mixes bossa nova with darker, earthier Brazilian rhythms and includes the song \"Brazil\"."
   },
   {
     "id": "miles-davis-in-a-silent-way",
@@ -29677,6 +29787,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Duke Ellington was an American composer and bandleader. The Far East Suite, written with Billy Strayhorn, was inspired by the band's 1963 tour of the Middle East and Asia. It includes \"Isfahan\", a beautiful ballad featuring the alto saxophone of Johnny Hodges."
+  },
+  {
+    "id": "stan-getz-sweet-rain",
+    "title": "Sweet Rain",
+    "artist": "Stan Getz",
+    "releaseDate": "1967",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Stan Getz was an American tenor saxophonist known for his warm, lyrical tone. Sweet Rain features young pianist Chick Corea, bassist Ron Carter and drummer Grady Tate. Its mix of gentle ballads and modern jazz shows Getz moving beyond bossa nova."
   },
   {
     "id": "wayne-shorter-speak-no-evil",
@@ -30929,6 +31049,16 @@ window.DJ_ALBUMS = [
     "history": "Charles Mingus was an American jazz bassist and composer known for fiery, passionate music. Tijuana Moods was recorded in 1957 but released five years later. Inspired by a trip to Tijuana, Mexico, it mixes jazz with Latin rhythms, castanets and Spanish-style melodies."
   },
   {
+    "id": "stan-getz-and-charlie-byrd-jazz-samba",
+    "title": "Jazz Samba",
+    "artist": "Stan Getz & Charlie Byrd",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Stan Getz was an American tenor saxophonist, and Charlie Byrd was an American guitarist who had toured Brazil. Jazz Samba brought Brazilian bossa nova to American listeners. It includes \"Desafinado\", a hit single, and the album reached number one on the American pop chart."
+  },
+  {
     "id": "miles-davis-someday-my-prince-will-come",
     "title": "Someday My Prince Will Come",
     "artist": "Miles Davis",
@@ -31837,6 +31967,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Cannonball Adderley was an American alto saxophonist from Florida. This live album was recorded at the Jazz Workshop club in San Francisco with his brother Nat on cornet. It includes \"This Here\" by pianist Bobby Timmons, and its success helped start the soul jazz movement."
+  },
+  {
+    "id": "mongo-santamaria-mongo",
+    "title": "Mongo",
+    "artist": "Mongo Santamaría",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mongo Santamaría was a Cuban conga player and bandleader who moved to the United States. Mongo is full of Afro-Cuban rhythms and percussion. It includes the first recording of his composition \"Afro Blue\", which later became a jazz standard played by John Coltrane."
   },
   {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
