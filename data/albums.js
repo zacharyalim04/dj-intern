@@ -5836,7 +5836,7 @@ window.DJ_ALBUMS = [
     "genre": "Rock",
     "popularity": "legendary",
     "addedOn": "2026-12-04",
-    "history": "The Rolling Stones are an English rock band from London, one of the most famous bands in history. Aftermath was their first album made up entirely of songs written by Mick Jagger and Keith Richards. Brian Jones added unusual instruments like sitar, marimba and dulcimer, on songs like \"Paint It Black\" and \"Under My Thumb\"."
+    "history": "The Rolling Stones are an English rock band from London, one of the most famous bands in history. Aftermath was their first album made up entirely of songs written by Mick Jagger and Keith Richards. Brian Jones added unusual instruments like sitar, marimba and dulcimer, on songs like \"Under My Thumb\" and, on the American edition, \"Paint It Black\"."
   },
   {
     "id": "the-beatles-rubber-soul",
