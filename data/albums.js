@@ -2799,6 +2799,16 @@ window.DJ_ALBUMS = [
     "history": "Billie Eilish and her brother Finneas made Hit Me Hard and Soft without releasing any singles ahead of time, asking fans to hear it as a whole. The songs explore love, queerness and identity, and \"Lunch\" became an anthem for queer fans. \"Birds of a Feather,\" a tender love song, became one of the biggest songs of 2024. The album was made in the same intimate way as her earlier records."
   },
   {
+    "id": "dua-lipa-radical-optimism",
+    "title": "Radical Optimism",
+    "artist": "Dua Lipa",
+    "releaseDate": "2024-05-03",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dua Lipa worked with Kevin Parker of Tame Impala on Radical Optimism, which draws on psychedelia and British dance music. The album is about facing heartbreak with optimism. \"Houdini\" and \"Training Season\" became hits."
+  },
+  {
     "id": "taylor-swift-the-tortured-poets-department",
     "title": "The Tortured Poets Department",
     "artist": "Taylor Swift",
@@ -2827,6 +2837,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Ariana Grande named Eternal Sunshine after the film Eternal Sunshine of the Spotless Mind, in which a couple erases their memories of each other. She made it after her divorce, and the songs look at the end of a marriage and the public scrutiny of a new relationship. \"Yes, And?\" answers critics of her personal life, and \"We Can't Be Friends\" became a hit."
+  },
+  {
+    "id": "taylor-swift-1989-taylor-s-version",
+    "title": "1989 (Taylor's Version)",
+    "artist": "Taylor Swift",
+    "releaseDate": "2023-10-27",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "1989 (Taylor's Version) is Taylor Swift's re-recording of her 2014 pop album, part of her project to own her master recordings. It added five unreleased \"vault\" songs, including \"Is It Over Now?\" It broke Spotify records on release and became one of the biggest albums of 2023."
+  },
+  {
+    "id": "troye-sivan-something-to-give-each-other",
+    "title": "Something to Give Each Other",
+    "artist": "Troye Sivan",
+    "releaseDate": "2023-10-13",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Troye Sivan made Something to Give Each Other after moving back to Melbourne. It celebrates queer joy, dancing and casual romance, inspired by club nights. \"Rush\" became a hit with its sweaty, energetic video, and the album was praised as his most confident work."
   },
   {
     "id": "chappell-roan-the-rise-and-fall-of-a-midwest-princess",
@@ -2859,6 +2889,16 @@ window.DJ_ALBUMS = [
     "history": "Miley Cyrus released Endless Summer Vacation after her divorce from actor Liam Hemsworth. \"Flowers,\" an empowering song about loving yourself after a breakup, broke Spotify's record for most streams in a week. The song earned her first Grammy awards, more than 15 years after she became famous as Hannah Montana."
   },
   {
+    "id": "gracie-abrams-good-riddance",
+    "title": "Good Riddance",
+    "artist": "Gracie Abrams",
+    "releaseDate": "2023-02-24",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gracie Abrams is the daughter of film director J.J. Abrams. Good Riddance, produced by Aaron Dessner of the National, is a quiet, intimate album about heartbreak and self-doubt. Her career grew when she opened for Taylor Swift's Eras Tour."
+  },
+  {
     "id": "taylor-swift-midnights",
     "title": "Midnights",
     "artist": "Taylor Swift",
@@ -2877,6 +2917,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "In 2021, Sabrina Carpenter was pulled into tabloid speculation about a love triangle, and her song \"Skin\" led to harassment online. Emails I Can't Send was her response: songs written as letters she never sent. \"Because I Liked a Boy\" is about the death threats she received. \"Nonsense,\" with its improvised rhyming outros, became a live favorite."
+  },
+  {
+    "id": "lizzo-special",
+    "title": "Special",
+    "artist": "Lizzo",
+    "releaseDate": "2022-07-15",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Special continued Lizzo's celebration of confidence and joy. Its lead single, \"About Damn Time,\" a disco-flavored song about feeling good again after hard times, became a number one hit and won the Grammy for Record of the Year."
   },
   {
     "id": "muna-muna",
@@ -2919,6 +2969,16 @@ window.DJ_ALBUMS = [
     "history": "After the master recordings of her early albums were sold without her consent, Taylor Swift began re-recording them so she would own new versions. Red (Taylor's Version) included \"All Too Well (10 Minute Version),\" an extended cut of a fan-favorite breakup song, which became the longest song ever to top the Billboard Hot 100. She also released a short film to go with it."
   },
   {
+    "id": "coldplay-music-of-the-spheres",
+    "title": "Music of the Spheres",
+    "artist": "Coldplay",
+    "releaseDate": "2021-10-15",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Music of the Spheres is a concept album set in an imaginary solar system, produced by Max Martin. \"My Universe,\" a collaboration with the Korean group BTS, became Coldplay's first song to debut at number one in the US. Its tour was planned to reduce environmental impact."
+  },
+  {
     "id": "billie-eilish-happier-than-ever",
     "title": "Happier Than Ever",
     "artist": "Billie Eilish",
@@ -2959,6 +3019,16 @@ window.DJ_ALBUMS = [
     "history": "Justin Bieber released Justice after years of struggles with fame and mental health, and after marrying Hailey Baldwin. The album is about love, faith and personal growth, and includes the hits \"Peaches\" and \"Ghost.\" Its use of speeches by Martin Luther King Jr. was criticized by some as out of place."
   },
   {
+    "id": "kylie-minogue-disco",
+    "title": "Disco",
+    "artist": "Kylie Minogue",
+    "releaseDate": "2020-11-06",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kylie Minogue recorded much of Disco at home during the COVID-19 lockdown, learning to record and engineer her own vocals. It is a joyful tribute to 1970s and 1980s disco, with \"Say Something\" and \"Magic.\" It made her the first woman to have a number one album in the UK in five consecutive decades."
+  },
+  {
     "id": "ariana-grande-positions",
     "title": "Positions",
     "artist": "Ariana Grande",
@@ -2987,6 +3057,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Kate NV is Kate Shilonosova, a musician from Moscow who also played in a post-punk band. Room for the Moon was inspired by Soviet pop music and 1980s Japanese pop. It blends playful synths, saxophone and her soft vocals in Russian, Japanese and English, and was released on the US label RVNG Intl."
+  },
+  {
+    "id": "lady-gaga-chromatica",
+    "title": "Chromatica",
+    "artist": "Lady Gaga",
+    "releaseDate": "2020-05-29",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chromatica is set on an imaginary planet and was Lady Gaga's return to dance music. Its songs are about mental health, trauma and healing. \"Rain on Me,\" a duet with Ariana Grande, became a number one hit and won a Grammy. Its release was delayed by the COVID-19 pandemic."
   },
   {
     "id": "charli-xcx-how-i-m-feeling-now",
@@ -3019,6 +3099,16 @@ window.DJ_ALBUMS = [
     "history": "Dua Lipa was born in London to parents from Kosovo, and Future Nostalgia was her bid to make a timeless dance record inspired by disco and 1980s pop. She moved its release up after it leaked, and it came out just as the world went into COVID-19 lockdowns. Its songs of escape on the dance floor became a soundtrack for people dancing alone at home. \"Levitating\" and \"Don't Start Now\" became huge hits."
   },
   {
+    "id": "conan-gray-kid-krow",
+    "title": "Kid Krow",
+    "artist": "Conan Gray",
+    "releaseDate": "2020-03-20",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Conan Gray grew up in Texas with a Japanese mother and moved often as a child. He became popular as a YouTube vlogger before releasing music. Kid Krow, his debut, is full of songs about teenage heartbreak and loneliness, including \"Heather,\" which became a viral hit."
+  },
+  {
     "id": "harry-styles-fine-line",
     "title": "Fine Line",
     "artist": "Harry Styles",
@@ -3037,6 +3127,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Hannah Diamond is a London singer and photographer associated with PC Music, the label founded by producer A.G. Cook. Reflections, her debut album, is glossy, emotional pop about heartbreak, with her voice processed to sound almost digital. It was one of the defining albums of the hyperpop sound."
+  },
+  {
+    "id": "doja-cat-hot-pink",
+    "title": "Hot Pink",
+    "artist": "Doja Cat",
+    "releaseDate": "2019-11-07",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Hot Pink mixes pop, rap and R&B, and \"Say So,\" a disco-inspired song, became a hit after a TikTok dance went viral. A remix with Nicki Minaj gave Doja Cat her first number one. Her playful, internet-savvy persona helped make her one of the biggest pop stars of the decade."
   },
   {
     "id": "caroline-polachek-pang",
@@ -3069,6 +3169,16 @@ window.DJ_ALBUMS = [
     "history": "Dorian Electra is a genderfluid artist from Houston who first became known for educational music videos about economics and history. Flamboyant is a theatrical hyperpop album that pokes fun at stereotypes of masculinity, from businessmen to gamers. Their wild costumes and painted-on mustache made the videos stand out online."
   },
   {
+    "id": "jonas-brothers-happiness-begins",
+    "title": "Happiness Begins",
+    "artist": "Jonas Brothers",
+    "releaseDate": "2019-06-07",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Jonas Brothers were teen stars on the Disney Channel before splitting in 2013. Six years later, they reunited with \"Sucker,\" which debuted at number one. Happiness Begins celebrates the brothers' reconciliation and their marriages, with its video featuring their wives."
+  },
+  {
     "id": "lewis-capaldi-divinely-uninspired-to-a-hellish-extent",
     "title": "Divinely Uninspired to a Hellish Extent",
     "artist": "Lewis Capaldi",
@@ -3089,6 +3199,16 @@ window.DJ_ALBUMS = [
     "history": "After \"Call Me Maybe\" made her famous and Emotion made her a critics' favorite, Carly Rae Jepsen wrote around 200 songs for Dedicated. The album is softer and more disco-inspired, about falling in and out of love. Her devoted fan base, especially among LGBTQ listeners, made her a cult pop icon."
   },
   {
+    "id": "lizzo-cuz-i-love-you",
+    "title": "Cuz I Love You",
+    "artist": "Lizzo",
+    "releaseDate": "2019-04-19",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Lizzo grew up in Houston and studied classical flute, and she struggled for years, at one point living in her car. Her 2017 song \"Truth Hurts\" went viral two years later, becoming a number one hit. Cuz I Love You is a joyful mix of soul, funk and rap about self-love and body positivity."
+  },
+  {
     "id": "billie-eilish-when-we-all-fall-asleep-where-do-we-go",
     "title": "When We All Fall Asleep, Where Do We Go?",
     "artist": "Billie Eilish",
@@ -3107,6 +3227,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Ariana Grande made Thank U, Next in a rush of grief and change. In 2017 a bomb attack at her concert in Manchester killed 22 people; in 2018 her ex-boyfriend Mac Miller died and her engagement to Pete Davidson ended. She recorded the album quickly with close friends. The title track thanks her exes, and \"7 rings\" borrows \"My Favorite Things\" from The Sound of Music."
+  },
+  {
+    "id": "sabrina-carpenter-singular-act-i",
+    "title": "Singular: Act I",
+    "artist": "Sabrina Carpenter",
+    "releaseDate": "2018-11-09",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sabrina Carpenter grew up in Pennsylvania and starred on the Disney Channel's Girl Meets World. Singular: Act I marked her move to a more grown-up pop sound, with \"Sue Me\" and \"Paris.\" Years later, she became one of the biggest pop stars in the world."
   },
   {
     "id": "robyn-honey",
@@ -3159,6 +3289,26 @@ window.DJ_ALBUMS = [
     "history": "After a public feud with Kanye West and Kim Kardashian in 2016, Taylor Swift was mocked online with snake emojis and disappeared from public view. She returned with reputation, a dark, electronic album that turned the snake into a symbol of her comeback. She gave no interviews to promote it, letting the songs speak, and its love songs hinted at a new private relationship."
   },
   {
+    "id": "niall-horan-flicker",
+    "title": "Flicker",
+    "artist": "Niall Horan",
+    "releaseDate": "2017-10-20",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Niall Horan grew up in Mullingar, Ireland, and became famous as a member of One Direction. Flicker, his first solo album, is a gentle folk-pop record influenced by the Eagles and Fleetwood Mac. \"This Town\" and \"Slow Hands\" became hits."
+  },
+  {
+    "id": "billie-eilish-don-t-smile-at-me",
+    "title": "Don't Smile at Me",
+    "artist": "Billie Eilish",
+    "releaseDate": "2017-08-11",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Billie Eilish was 13 when she and her brother Finneas recorded \"Ocean Eyes\" for her dance teacher and uploaded it to SoundCloud, where it went viral. Don't Smile at Me, her debut EP, includes \"Bellyache\" and \"idontwannabeyouanymore,\" and introduced her whispery, moody style."
+  },
+  {
     "id": "dua-lipa-dua-lipa",
     "title": "Dua Lipa",
     "artist": "Dua Lipa",
@@ -3209,6 +3359,16 @@ window.DJ_ALBUMS = [
     "history": "Kero Kero Bonito formed in London when producers Gus Lobban and Jamie Bulled met Sarah Midori Perry through an online ad for Japanese speakers. Perry, who is half-Japanese, raps and sings in English and Japanese. Bonito Generation is bright, playful pop inspired by video game music and J-pop, with lyrics about everyday life like graduating and waking up."
   },
   {
+    "id": "lady-gaga-joanne",
+    "title": "Joanne",
+    "artist": "Lady Gaga",
+    "releaseDate": "2016-10-21",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Joanne is named after Lady Gaga's aunt, who died of lupus at 19, years before Gaga was born. The album is a stripped-down mix of country, rock and soft pop, far from her earlier dance hits. \"Million Reasons\" became one of its best-known songs, and a documentary followed its making."
+  },
+  {
     "id": "shawn-mendes-illuminate",
     "title": "Illuminate",
     "artist": "Shawn Mendes",
@@ -3227,6 +3387,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Ariana Grande began as an actress on Nickelodeon before becoming a pop star with a huge vocal range. Dangerous Woman, with its cover of her in a black latex bunny mask, was more mature and confident, with hits like \"Side to Side\" featuring Nicki Minaj. In 2017, a bombing at her concert in Manchester killed 22 people, and she organized the One Love Manchester benefit concert weeks later."
+  },
+  {
+    "id": "sia-this-is-acting",
+    "title": "This Is Acting",
+    "artist": "Sia",
+    "releaseDate": "2016-01-29",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Sia wrote many of the songs on This Is Acting for other pop stars, who turned them down, so she recorded them herself, imagining she was playing a role. \"Cheap Thrills\" became a number one hit after a remix with Sean Paul. She continued to perform with her face hidden."
   },
   {
     "id": "troye-sivan-blue-neighbourhood",
@@ -3259,6 +3429,36 @@ window.DJ_ALBUMS = [
     "history": "After a run of public scandals, Justin Bieber used Purpose to rebuild his image. He worked with electronic producers Skrillex and Diplo, and the album's tropical house sound produced three US number ones: \"What Do You Mean?,\" \"Sorry\" and \"Love Yourself,\" which Ed Sheeran co-wrote. Bieber said the album was about being honest about his mistakes and his faith."
   },
   {
+    "id": "demi-lovato-confident",
+    "title": "Confident",
+    "artist": "Demi Lovato",
+    "releaseDate": "2015-10-16",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Demi Lovato starred in Disney's Camp Rock before going through public struggles with addiction and mental health, including a bipolar diagnosis. Confident is about strength and independence, with \"Cool for the Summer\" and the title track. It earned her first Grammy nomination."
+  },
+  {
+    "id": "selena-gomez-revival",
+    "title": "Revival",
+    "artist": "Selena Gomez",
+    "releaseDate": "2015-10-09",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Selena Gomez starred in the Disney series Wizards of Waverly Place before focusing on music. Revival was made after her lupus diagnosis and a period away from the spotlight. \"Hands to Myself\" and \"Same Old Love,\" co-written by Charli XCX, became hits."
+  },
+  {
+    "id": "halsey-badlands",
+    "title": "Badlands",
+    "artist": "Halsey",
+    "releaseDate": "2015-08-28",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Halsey is Ashley Frangipane from New Jersey, whose stage name is an anagram of Ashley and a reference to Halsey Street in Brooklyn. She has spoken openly about having bipolar disorder. Badlands is a concept album set in a dystopian wasteland, and its moody pop made her a star."
+  },
+  {
     "id": "carly-rae-jepsen-emotion",
     "title": "Emotion",
     "artist": "Carly Rae Jepsen",
@@ -3267,6 +3467,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "After the global smash \"Call Me Maybe,\" Carly Rae Jepsen was in danger of being remembered as a one-hit wonder. She reportedly wrote more than 200 songs for Emotion, working with indie and pop producers to make a record inspired by 1980s pop. It sold modestly in the US but built a devoted cult following, and opener \"Run Away with Me\" became a fan favorite."
+  },
+  {
+    "id": "shawn-mendes-handwritten",
+    "title": "Handwritten",
+    "artist": "Shawn Mendes",
+    "releaseDate": "2015-04-14",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Handwritten, Shawn Mendes's debut, came out when he was 16, after he became famous covering songs on Vine. \"Stitches,\" a song about heartbreak, became a worldwide hit. The album debuted at number one in the US."
   },
   {
     "id": "jessica-pratt-on-your-own-love-again",
@@ -3289,6 +3499,26 @@ window.DJ_ALBUMS = [
     "history": "Molly Nilsson is a Swedish singer living in Berlin who writes, records and releases her own music on her label, Dark Skies Association. Her songs mix deadpan vocals with cheap synths and drum machines, and her lyrics are witty and sad. Zenith is one of her most loved albums."
   },
   {
+    "id": "charli-xcx-sucker",
+    "title": "Sucker",
+    "artist": "Charli XCX",
+    "releaseDate": "2014-12-15",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Charli XCX grew up in Essex, England, and began performing at raves as a teenager. She co-wrote Icona Pop's \"I Love It\" and sang on Iggy Azalea's \"Fancy.\" Sucker is a bratty, punk-influenced pop album, and \"Boom Clap,\" from the film The Fault in Our Stars, became a hit."
+  },
+  {
+    "id": "one-direction-four",
+    "title": "Four",
+    "artist": "One Direction",
+    "releaseDate": "2014-11-17",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Four was One Direction's last album with Zayn Malik, who left the band months later. It has a more mature rock-influenced sound, with \"Steal My Girl\" and \"Night Changes.\" The band went on hiatus after their next album."
+  },
+  {
     "id": "taylor-swift-1989",
     "title": "1989",
     "artist": "Taylor Swift",
@@ -3297,6 +3527,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "1989 was Taylor Swift's official move from country to pop. Named after the year she was born, it was inspired by the synth-pop of the late 1980s and made with producers Max Martin and Shellback. Swift had just moved to New York City, celebrated in \"Welcome to New York.\" \"Shake It Off\" answers media gossip about her love life, and \"Blank Space\" mocks her portrayal as a serial dater. It won the Grammy for Album of the Year."
+  },
+  {
+    "id": "maroon-5-v",
+    "title": "V",
+    "artist": "Maroon 5",
+    "releaseDate": "2014-08-29",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "V was Maroon 5's fifth album, made with pop producers including Max Martin. \"Sugar\" became a hit with a video in which the band surprised couples by playing at their weddings in Los Angeles. \"Maps\" was also a hit."
   },
   {
     "id": "ariana-grande-my-everything",
@@ -3329,6 +3569,16 @@ window.DJ_ALBUMS = [
     "history": "Ed Sheeran's second album, pronounced \"multiply,\" was made with producers including Rick Rubin and Pharrell Williams, who worked on the funky \"Sing.\" \"Thinking Out Loud,\" a slow wedding-dance favorite, won the Grammy for Song of the Year. \"Photograph\" was written about long-distance love while touring. The album made him one of the biggest stars in the world."
   },
   {
+    "id": "sam-smith-in-the-lonely-hour",
+    "title": "In the Lonely Hour",
+    "artist": "Sam Smith",
+    "releaseDate": "2014-05-26",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Sam Smith first became known singing on Disclosure's \"Latch.\" In the Lonely Hour is about unrequited love for a man. \"Stay with Me,\" a gospel-tinged ballad, became a worldwide hit, and the album won four Grammys, including Best New Artist."
+  },
+  {
     "id": "one-direction-midnight-memories",
     "title": "Midnight Memories",
     "artist": "One Direction",
@@ -3347,6 +3597,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Katy Perry grew up in a strict Christian family in California and first released a gospel album under her real name, Katy Hudson. Prism followed her divorce from Russell Brand and includes the empowerment anthem \"Roar\" and \"Dark Horse\" with Juicy J. A lawsuit claimed \"Dark Horse\" copied a Christian rap song, but the verdict was later overturned."
+  },
+  {
+    "id": "ariana-grande-yours-truly",
+    "title": "Yours Truly",
+    "artist": "Ariana Grande",
+    "releaseDate": "2013-08-30",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Ariana Grande grew up in Boca Raton, Florida, and appeared on Broadway in the musical 13 before starring on Nickelodeon's Victorious. Her debut album, Yours Truly, is a tribute to 1990s R&B, and her vocals drew comparisons to Mariah Carey. \"The Way,\" featuring Mac Miller, became a hit."
+  },
+  {
+    "id": "ellie-goulding-halcyon",
+    "title": "Halcyon",
+    "artist": "Ellie Goulding",
+    "releaseDate": "2012-10-05",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Ellie Goulding grew up near Hereford, England, and mixed folk songwriting with electronic beats. Halcyon is about the end of a relationship, with \"Anything Could Happen.\" Its reissue, Halcyon Days, added \"Burn,\" which became her biggest hit. She had sung at the reception of Prince William's wedding in 2011."
+  },
+  {
+    "id": "kelly-clarkson-stronger",
+    "title": "Stronger",
+    "artist": "Kelly Clarkson",
+    "releaseDate": "2011-10-24",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Kelly Clarkson's fifth album includes \"Stronger (What Doesn't Kill You),\" whose title borrows a famous line from the philosopher Friedrich Nietzsche. The song became an empowerment anthem, with fans making videos of themselves dancing to it. The album won the Grammy for Best Pop Vocal Album."
   },
   {
     "id": "ed-sheeran",
@@ -3459,6 +3739,16 @@ window.DJ_ALBUMS = [
     "history": "Kesha grew up in Nashville, the daughter of songwriter Pebe Sebert. Her debut, Animal, made her famous for brash, glittery party anthems, especially \"TiK ToK,\" with her name spelled with a dollar sign. Years later, she sued her producer Dr. Luke, accusing him of abuse, and her legal fight became a major story in the music industry."
   },
   {
+    "id": "rihanna-rated-r",
+    "title": "Rated R",
+    "artist": "Rihanna",
+    "releaseDate": "2009-11-20",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rated R was released months after Rihanna was assaulted by her then-boyfriend Chris Brown. The album is dark and aggressive, with rock guitars and themes of anger and survival. \"Russian Roulette\" and \"Rude Boy\" were hits, and the album marked a turn to a tougher image."
+  },
+  {
     "id": "lady-gaga-the-fame-monster",
     "title": "The Fame Monster",
     "artist": "Lady Gaga",
@@ -3499,6 +3789,36 @@ window.DJ_ALBUMS = [
     "history": "Stefani Germanotta performed in Lower East Side clubs in New York and wrote songs for other artists before reinventing herself as Lady Gaga. The Fame is about the hunger for celebrity, which she treated as a performance art project. \"Just Dance\" was written with producer RedOne in about ten minutes, and \"Poker Face\" became a worldwide hit. Her outrageous outfits made every appearance an event."
   },
   {
+    "id": "katy-perry-one-of-the-boys",
+    "title": "One of the Boys",
+    "artist": "Katy Perry",
+    "releaseDate": "2008-06-17",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "After her gospel album failed and several label deals fell apart, Katy Perry broke through with One of the Boys. \"I Kissed a Girl\" became a number one hit and caused controversy for its playful treatment of same-sex attraction. \"Hot n Cold\" followed, making her a star."
+  },
+  {
+    "id": "adele-19",
+    "title": "19",
+    "artist": "Adele",
+    "releaseDate": "2008-01-28",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Adele grew up in Tottenham, London, and studied at the BRIT School. A friend posted her demo on MySpace, and a record label contacted her. 19, named after her age when writing it, includes \"Chasing Pavements\" and a cover of Bob Dylan's \"Make You Feel My Love.\" She won the Grammy for Best New Artist."
+  },
+  {
+    "id": "onerepublic-dreaming-out-loud",
+    "title": "Dreaming Out Loud",
+    "artist": "OneRepublic",
+    "releaseDate": "2007-11-20",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "OneRepublic were led by Ryan Tedder, who grew up in Colorado and Oklahoma. The band became popular on MySpace before signing with Timbaland's label. \"Apologize,\" especially Timbaland's remix, became one of the biggest songs of its year, and Tedder went on to write hits for Beyoncé and Adele."
+  },
+  {
     "id": "britney-spears-blackout",
     "title": "Blackout",
     "artist": "Britney Spears",
@@ -3529,6 +3849,26 @@ window.DJ_ALBUMS = [
     "history": "Rihanna grew up in Barbados and was signed by Jay-Z as a teenager. For Good Girl Gone Bad, she cut her hair short and took on an edgier image. \"Umbrella,\" written by The-Dream and Tricky Stewart and reportedly offered first to Britney Spears, topped charts worldwide and won a Grammy. The album made her a global superstar."
   },
   {
+    "id": "taylor-swift-taylor-swift",
+    "title": "Taylor Swift",
+    "artist": "Taylor Swift",
+    "releaseDate": "2006-10-24",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Taylor Swift's family moved from Pennsylvania to Hendersonville, Tennessee, when she was 14 so she could pursue music. She was the first artist signed to Big Machine Records, and she wrote her debut album's songs while in high school. \"Tim McGraw\" and \"Teardrops on My Guitar\" made her a teen country star."
+  },
+  {
+    "id": "justin-timberlake-futuresex-lovesounds",
+    "title": "FutureSex/LoveSounds",
+    "artist": "Justin Timberlake",
+    "releaseDate": "2006-09-08",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "For FutureSex/LoveSounds, Justin Timberlake worked mainly with Timbaland to create a futuristic mix of pop, funk and electronic music inspired by Prince and David Bowie. \"SexyBack,\" \"My Love\" and \"What Goes Around... Comes Around\" all became number one hits."
+  },
+  {
     "id": "kelly-clarkson-breakaway",
     "title": "Breakaway",
     "artist": "Kelly Clarkson",
@@ -3547,6 +3887,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Gwen Stefani was the singer of the ska-punk band No Doubt before making her first solo album, a tribute to 1980s pop and dance music. \"Hollaback Girl,\" produced by the Neptunes, became the first song to sell a million digital downloads in the US. Her use of four Japanese dancers called the Harajuku Girls drew criticism."
+  },
+  {
+    "id": "justin-timberlake-justified",
+    "title": "Justified",
+    "artist": "Justin Timberlake",
+    "releaseDate": "2002-11-05",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Justified was Justin Timberlake's first solo album after *NSYNC, made with the Neptunes and Timbaland. \"Cry Me a River\" was widely understood to be about his breakup with Britney Spears, and its video featured a lookalike. The album helped him become a credible adult R&B and pop star."
   },
   {
     "id": "christina-aguilera-stripped",
@@ -3599,6 +3949,36 @@ window.DJ_ALBUMS = [
     "history": "Kylie Minogue began as an actress on the Australian soap opera Neighbours before becoming a pop star. Fever is a sleek, disco-influenced album that includes \"Can't Get You Out of My Head,\" whose hypnotic \"la la la\" hook made it one of the biggest songs of the 2000s. It became her first album to chart high in the US."
   },
   {
+    "id": "bjork-vespertine",
+    "title": "Vespertine",
+    "artist": "Björk",
+    "releaseDate": "2001-08-27",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vespertine is a quiet, intimate album built from music boxes, harps, choirs and tiny clicking beats made with the duo Matmos. Björk made it around the time she starred in Lars von Trier's film Dancer in the Dark. She famously wore a swan dress to the 2001 Oscars."
+  },
+  {
+    "id": "robbie-williams-sing-when-you-re-winning",
+    "title": "Sing When You're Winning",
+    "artist": "Robbie Williams",
+    "releaseDate": "2000-08-28",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Robbie Williams left the boy band Take That in 1995 and became one of Britain's biggest solo stars. Sing When You're Winning, named after a football chant, includes \"Rock DJ,\" whose video, in which he peels off his skin and muscles, was banned in some places."
+  },
+  {
+    "id": "britney-spears-oops-i-did-it-again",
+    "title": "Oops!... I Did It Again",
+    "artist": "Britney Spears",
+    "releaseDate": "2000-05-16",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Britney Spears released her second album at 18, and it sold over 1.3 million copies in its first week, a record for a female artist at the time. The title track's video, in which she wears a red latex catsuit on Mars, became iconic. It was largely written and produced by Max Martin."
+  },
+  {
     "id": "nsync-no-strings-attached",
     "title": "No Strings Attached",
     "artist": "*NSYNC",
@@ -3607,6 +3987,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "*NSYNC, featuring Justin Timberlake, fought a legal battle to escape their manager Lou Pearlman, who was later convicted of fraud. The album's title and puppet-string cover refer to their newfound freedom. It sold 2.4 million copies in its first week in the US, a record that stood for 15 years until Adele's 25."
+  },
+  {
+    "id": "christina-aguilera-christina-aguilera",
+    "title": "Christina Aguilera",
+    "artist": "Christina Aguilera",
+    "releaseDate": "1999-08-24",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Christina Aguilera was a child performer on The Mickey Mouse Club alongside Britney Spears and Justin Timberlake. Her recording of \"Reflection\" for the Disney film Mulan helped her land a record deal. Her debut includes \"Genie in a Bottle,\" and she won the Grammy for Best New Artist."
   },
   {
     "id": "backstreet-boys-millennium",
@@ -3639,6 +4029,16 @@ window.DJ_ALBUMS = [
     "history": "Ray of Light was Madonna's first album after the birth of her daughter Lourdes, and she was studying Kabbalah, yoga and Eastern spirituality. Working with electronic producer William Orbit, she made a reflective album of trance, ambient and techno. Her voice had grown stronger after vocal training for the film Evita. It won four Grammys and is often called her best work."
   },
   {
+    "id": "bjork-homogenic",
+    "title": "Homogenic",
+    "artist": "Björk",
+    "releaseDate": "1997-09-22",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Björk recorded Homogenic partly in Spain after a disturbing incident in which an obsessed fan mailed a bomb to her London home, which was intercepted. The album combines strings with harsh electronic beats, inspired by Iceland's volcanic landscape. \"Jóga\" and \"Bachelorette\" are among her most celebrated songs."
+  },
+  {
     "id": "pizzicato-five-happy-end-of-the-world",
     "title": "Happy End of the World",
     "artist": "Pizzicato Five",
@@ -3669,6 +4069,56 @@ window.DJ_ALBUMS = [
     "history": "The Spice Girls were brought together through an advertisement in a British entertainment newspaper seeking singers for a girl group. They broke away from their original managers and became huge on their own terms, each with a nickname such as Posh, Scary and Baby. Their debut single \"Wannabe\" reached number one in dozens of countries."
   },
   {
+    "id": "the-cardigans-first-band-on-the-moon",
+    "title": "First Band on the Moon",
+    "artist": "The Cardigans",
+    "releaseDate": "1996-08-26",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Cardigans were a Swedish band led by singer Nina Persson. First Band on the Moon includes \"Lovefool,\" a sweet, catchy song that became a worldwide hit after it was used in Baz Luhrmann's film Romeo + Juliet. The album also includes a lounge cover of Black Sabbath's \"Iron Man.\""
+  },
+  {
+    "id": "bjork-debut",
+    "title": "Debut",
+    "artist": "Björk",
+    "releaseDate": "1993-07-05",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Björk was a child star in Iceland and sang with the band the Sugarcubes before moving to London. Debut, produced with Nellee Hooper, mixes club music, jazz and pop with her extraordinary voice. The video for \"Human Behaviour,\" directed by Michel Gondry, began a long creative partnership."
+  },
+  {
+    "id": "janet-jackson-janet",
+    "title": "janet.",
+    "artist": "Janet Jackson",
+    "releaseDate": "1993-05-18",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "janet. was Janet Jackson's first album after leaving her father's influence, exploring sensuality and intimacy. Its Rolling Stone cover photo, showing her topless with her husband's hands covering her chest, became famous. \"That's the Way Love Goes\" spent eight weeks at number one."
+  },
+  {
+    "id": "annie-lennox-diva",
+    "title": "Diva",
+    "artist": "Annie Lennox",
+    "releaseDate": "1992-04-06",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "After a decade with Eurythmics, Annie Lennox made her first solo album, Diva, after the stillbirth of her first child. It includes \"Why,\" a delicate ballad about miscommunication, and \"Walking on Broken Glass.\" The cover shows her in elaborate costume and makeup."
+  },
+  {
+    "id": "michael-jackson-dangerous",
+    "title": "Dangerous",
+    "artist": "Michael Jackson",
+    "releaseDate": "1991-11-26",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "For Dangerous, Michael Jackson worked with producer Teddy Riley, a creator of new jack swing, mixing R&B with hip-hop beats. \"Black or White\" premiered with a video featuring face-morphing effects, watched by an enormous TV audience. In 1993, Jackson performed at the Super Bowl halftime show, which helped make the halftime show a major event."
+  },
+  {
     "id": "saint-etienne-foxbase-alpha",
     "title": "Foxbase Alpha",
     "artist": "Saint Etienne",
@@ -3679,6 +4129,26 @@ window.DJ_ALBUMS = [
     "history": "Saint Etienne were music journalists Bob Stanley and Pete Wiggs, joined by singer Sarah Cracknell. Named after a French football club, their debut mixes 1960s pop, dance music and samples from old films. \"Only Love Can Break Your Heart\" turned a Neil Young song into a house track. It captured a playful, nostalgic London in the early 1990s."
   },
   {
+    "id": "george-michael-listen-without-prejudice-vol-1",
+    "title": "Listen Without Prejudice Vol. 1",
+    "artist": "George Michael",
+    "releaseDate": "1990-09-03",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Listen Without Prejudice Vol. 1 was George Michael's attempt to be taken seriously as a songwriter. He refused to appear in the videos, and the video for \"Freedom! '90\" featured top supermodels lip-syncing instead. He later sued his label, Sony, over his contract."
+  },
+  {
+    "id": "mariah-carey-mariah-carey",
+    "title": "Mariah Carey",
+    "artist": "Mariah Carey",
+    "releaseDate": "1990-06-12",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Mariah Carey grew up on Long Island and worked as a waitress and backup singer while trying to break into music. Her demo tape reached Sony executive Tommy Mottola at a party. Her debut showcased her five-octave range and whistle notes, produced four number one singles, and won her the Grammy for Best New Artist."
+  },
+  {
     "id": "the-blue-nile-hats",
     "title": "Hats",
     "artist": "The Blue Nile",
@@ -3687,6 +4157,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Blue Nile were three Glasgow friends whose first records were released by Linn, a Scottish company that made expensive hi-fi equipment. They worked famously slowly, taking five years to make Hats. Its seven songs are late-night city ballads built on synthesizers and Paul Buchanan's aching voice. They became a quiet influence on many later songwriters."
+  },
+  {
+    "id": "kate-bush-the-sensual-world",
+    "title": "The Sensual World",
+    "artist": "Kate Bush",
+    "releaseDate": "1989-10-16",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The title song of The Sensual World was inspired by Molly Bloom's soliloquy in James Joyce's novel Ulysses, but Joyce's estate refused permission to use the text, so Kate Bush wrote her own lyrics. In 2011, permission was finally granted and she re-recorded it. The album features the Bulgarian vocal group Trio Bulgarka."
+  },
+  {
+    "id": "madonna-like-a-prayer",
+    "title": "Like a Prayer",
+    "artist": "Madonna",
+    "releaseDate": "1989-03-21",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Like a Prayer is Madonna's most personal album, touching on her Catholic upbringing, her mother's death when she was five, and her divorce from Sean Penn. The title track's video, featuring burning crosses and a Black saint, caused outrage, and Pepsi cancelled an advertising deal with her."
+  },
+  {
+    "id": "roxette-look-sharp",
+    "title": "Look Sharp!",
+    "artist": "Roxette",
+    "releaseDate": "1988-10-21",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Roxette were Swedish duo Per Gessle and Marie Fredriksson. Their American breakthrough came when an exchange student brought Look Sharp! home to Minneapolis and persuaded a radio station to play \"The Look,\" which then became a US number one. Fredriksson died in 2019 after a long illness."
   },
   {
     "id": "the-go-betweens-16-lovers-lane",
@@ -3719,6 +4219,26 @@ window.DJ_ALBUMS = [
     "history": "Following Thriller was an impossible task, and Michael Jackson spent years working on Bad, his last album with Quincy Jones. The video for the title track was directed by Martin Scorsese. \"Man in the Mirror\" became an anthem of personal change. Bad was the first album to produce five US number one singles, and its world tour was the biggest of its time."
   },
   {
+    "id": "whitney-houston-whitney",
+    "title": "Whitney",
+    "artist": "Whitney Houston",
+    "releaseDate": "1987-06-02",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Whitney Houston's second album made her the first female artist to debut at number one on the Billboard 200. It includes \"I Wanna Dance with Somebody (Who Loves Me)\" and gave her a run of number one singles. Her success helped open doors for Black women in mainstream pop."
+  },
+  {
+    "id": "fleetwood-mac-tango-in-the-night",
+    "title": "Tango in the Night",
+    "artist": "Fleetwood Mac",
+    "releaseDate": "1987-04-13",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Tango in the Night began as a Lindsey Buckingham solo project before becoming a Fleetwood Mac album, recorded largely in his home studio. Christine McVie's \"Everywhere\" and \"Little Lies\" became hits. The band was in turmoil, and Buckingham quit shortly before the tour."
+  },
+  {
     "id": "xtc-skylarking",
     "title": "Skylarking",
     "artist": "XTC",
@@ -3727,6 +4247,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "XTC were a band from Swindon, England, whose leader Andy Partridge stopped touring because of stage fright. For Skylarking, their label paired them with producer Todd Rundgren, and the sessions were full of clashes. The album flows like a single day, from morning to night. \"Dear God,\" a song questioning religion, was first a B-side but became a hit on American college radio."
+  },
+  {
+    "id": "cyndi-lauper-true-colors",
+    "title": "True Colors",
+    "artist": "Cyndi Lauper",
+    "releaseDate": "1986-09-15",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "True Colors was Cyndi Lauper's second album. Its title song, written by Billy Steinberg and Tom Kelly, is a gentle ballad about accepting someone as they are, and it became an anthem for the LGBTQ community. Lauper later founded a charity for homeless LGBTQ youth called the True Colors Fund."
   },
   {
     "id": "paul-simon-graceland",
@@ -3749,6 +4279,26 @@ window.DJ_ALBUMS = [
     "history": "Madonna dedicated True Blue to her new husband, actor Sean Penn. \"Papa Don't Preach,\" about a pregnant teenager who decides to keep her baby, sparked debate between anti-abortion groups and family planning advocates. \"La Isla Bonita\" added Latin influences to her pop, and the album topped charts in many countries."
   },
   {
+    "id": "peter-gabriel-so",
+    "title": "So",
+    "artist": "Peter Gabriel",
+    "releaseDate": "1986-05-19",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Peter Gabriel left Genesis in 1975 and made experimental solo albums before So. Its video for \"Sledgehammer,\" made with stop-motion animation, became one of the most-played videos in MTV history. \"In Your Eyes\" was famously used in the film Say Anything, and \"Don't Give Up\" is a duet with Kate Bush."
+  },
+  {
+    "id": "talk-talk-the-colour-of-spring",
+    "title": "The Colour of Spring",
+    "artist": "Talk Talk",
+    "releaseDate": "1986-02-17",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Colour of Spring was Talk Talk's move away from synth-pop toward organic instruments, with organ, piano and acoustic sounds. \"Life's What You Make It\" became a hit. It was their best-selling album and gave Mark Hollis the freedom to make the experimental Spirit of Eden."
+  },
+  {
     "id": "kate-bush-hounds-of-love",
     "title": "Hounds of Love",
     "artist": "Kate Bush",
@@ -3769,6 +4319,26 @@ window.DJ_ALBUMS = [
     "history": "Prefab Sprout came from County Durham, England, led by songwriter Paddy McAloon. Steve McQueen, produced by Thomas Dolby, is full of clever, romantic pop songs with jazz chords. In the US it had to be renamed Two Wheels Good after the actor's estate objected. It became a cult classic of sophisticated 1980s pop."
   },
   {
+    "id": "a-ha-hunting-high-and-low",
+    "title": "Hunting High and Low",
+    "artist": "a-ha",
+    "releaseDate": "1985-06-01",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "a-ha were three Norwegians who moved to London to make it in music. \"Take On Me\" flopped twice before its third release, accompanied by a video that mixed live action with pencil-sketch animation. The video made it a worldwide number one, and it remains one of the most-watched 1980s videos."
+  },
+  {
+    "id": "tears-for-fears-songs-from-the-big-chair",
+    "title": "Songs from the Big Chair",
+    "artist": "Tears for Fears",
+    "releaseDate": "1985-02-25",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Tears for Fears were Roland Orzabal and Curt Smith from Bath, England, who named themselves after a concept from psychologist Arthur Janov's primal therapy. Songs from the Big Chair includes \"Everybody Wants to Rule the World\" and \"Shout.\" The title comes from the TV film Sybil."
+  },
+  {
     "id": "whitney-houston-whitney-houston",
     "title": "Whitney Houston",
     "artist": "Whitney Houston",
@@ -3779,6 +4349,16 @@ window.DJ_ALBUMS = [
     "history": "Whitney Houston grew up in New Jersey, the daughter of gospel singer Cissy Houston and cousin of Dionne Warwick. Label boss Clive Davis spent two years carefully developing her debut. It includes \"Saving All My Love for You\" and \"Greatest Love of All,\" and it became the best-selling debut album by a female artist at the time."
   },
   {
+    "id": "phil-collins-no-jacket-required",
+    "title": "No Jacket Required",
+    "artist": "Phil Collins",
+    "releaseDate": "1985-01-25",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Phil Collins was the drummer and later singer of Genesis. The title of No Jacket Required came from an incident when he was refused entry to a restaurant because his jacket did not meet the dress code. The album includes \"Sussudio\" and \"One More Night,\" and it won the Grammy for Album of the Year."
+  },
+  {
     "id": "madonna-like-a-virgin",
     "title": "Like a Virgin",
     "artist": "Madonna",
@@ -3787,6 +4367,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "For her second album, Madonna worked with Nile Rodgers of Chic, who gave it a sleek dance-pop sound. The title track was written by songwriters Billy Steinberg and Tom Kelly. Madonna's performance of it at the first MTV Video Music Awards, rolling on the stage in a wedding dress, shocked viewers and made her a star. \"Material Girl\" became an anthem of 1980s excess."
+  },
+  {
+    "id": "wham-make-it-big",
+    "title": "Make It Big",
+    "artist": "Wham!",
+    "releaseDate": "1984-10-23",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wham! were George Michael and Andrew Ridgeley, friends since school. \"Wake Me Up Before You Go-Go\" was inspired by a note Ridgeley left for his parents. Make It Big also includes \"Careless Whisper,\" which Michael wrote as a teenager while riding a bus."
   },
   {
     "id": "lloyd-cole-and-the-commotions-rattlesnakes",
@@ -3869,6 +4459,16 @@ window.DJ_ALBUMS = [
     "history": "After the success of Off the Wall, Michael Jackson and producer Quincy Jones set out to make an album where every song could be a hit. Thriller crossed every boundary: Eddie Van Halen played the guitar solo on \"Beat It,\" and horror film star Vincent Price recorded a spooky rap for the title track. Its videos, especially \"Billie Jean\" and the 14-minute \"Thriller\" short film, broke MTV's color barrier at a time when the channel rarely played Black artists. It became the best-selling album of all time."
   },
   {
+    "id": "prince-1999",
+    "title": "1999",
+    "artist": "Prince",
+    "releaseDate": "1982-10-27",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Prince wrote the title track of 1999 about partying in the face of nuclear anxiety. The double album combines synthesizers, drum machines and funk in what became known as the Minneapolis sound. \"Little Red Corvette\" became one of the first videos by a Black artist to get heavy play on MTV."
+  },
+  {
     "id": "kate-bush-the-dreaming",
     "title": "The Dreaming",
     "artist": "Kate Bush",
@@ -3887,6 +4487,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "The Associates were a Scottish duo, singer Billy Mackenzie and multi-instrumentalist Alan Rankine. Mackenzie had a dramatic, operatic voice, and Sulk is a lush, strange synth-pop album full of odd sounds. Mackenzie turned down major-label opportunities and struggled with depression. He died in 1997."
+  },
+  {
+    "id": "duran-duran-rio",
+    "title": "Rio",
+    "artist": "Duran Duran",
+    "releaseDate": "1982-05-10",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Duran Duran formed in Birmingham, England, and became leaders of the New Romantic movement. Rio became a huge hit in the US thanks to MTV and its glamorous videos, especially \"Rio,\" filmed on a yacht in Antigua. The band were mobbed by fans like the Beatles."
   },
   {
     "id": "tatsuro-yamashita-for-you",
@@ -3929,6 +4539,16 @@ window.DJ_ALBUMS = [
     "history": "Off the Wall was Michael Jackson's first album with producer Quincy Jones, made when he was 21 and stepping out from the Jackson 5. It blends disco, funk and soul, and \"Don't Stop 'Til You Get Enough\" was the first song he wrote himself to become a hit. Jackson was hurt when it won only one Grammy, which drove him to make Thriller even bigger."
   },
   {
+    "id": "bee-gees-spirits-having-flown",
+    "title": "Spirits Having Flown",
+    "artist": "Bee Gees",
+    "releaseDate": "1979-02-05",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Bee Gees were brothers Barry, Robin and Maurice Gibb. After the huge success of the Saturday Night Fever soundtrack, Spirits Having Flown continued their falsetto disco sound with \"Tragedy\" and \"Too Much Heaven,\" whose royalties they donated to UNICEF. All three singles reached number one."
+  },
+  {
     "id": "kate-bush-the-kick-inside",
     "title": "The Kick Inside",
     "artist": "Kate Bush",
@@ -3937,6 +4557,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kate Bush was discovered as a teenager by Pink Floyd's David Gilmour, who paid for her demos. Her debut includes \"Wuthering Heights,\" which she wrote at 18 after watching a TV adaptation of Emily Brontë's novel. It made her the first woman to reach number one in the UK with a song she had written herself. Her high, unusual voice and dramatic style were unlike anything else in pop."
+  },
+  {
+    "id": "billy-joel-the-stranger",
+    "title": "The Stranger",
+    "artist": "Billy Joel",
+    "releaseDate": "1977-09-29",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Billy Joel grew up in Hicksville, Long Island, and nearly gave up after his early albums struggled. The Stranger, produced by Phil Ramone, made him a star. He wrote \"Just the Way You Are\" for his wife Elizabeth but disliked it, and almost left it off until Linda Ronstadt and Phoebe Snow convinced him to keep it. It won two Grammys."
   },
   {
     "id": "taeko-onuki-sunshower",
@@ -3987,6 +4617,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Haruomi Hosono was the bassist of the Japanese folk rock band Happy End and later co-founded Yellow Magic Orchestra. His first solo album, Hosono House, was recorded in his own wooden house in Sayama, outside Tokyo, giving it a relaxed, homemade feel. Inspired by American artists like James Taylor, it became a cornerstone of Japanese pop."
+  },
+  {
+    "id": "carpenters-a-song-for-you",
+    "title": "A Song for You",
+    "artist": "Carpenters",
+    "releaseDate": "1972-06-13",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Carpenters were siblings Karen and Richard Carpenter from Connecticut, later Downey, California. Karen began as the band's drummer and was known for her warm contralto. A Song for You includes \"Top of the World\" and \"Goodbye to Love,\" which features a fuzz guitar solo unusual for soft pop. Karen died in 1983 of complications of anorexia."
+  },
+  {
+    "id": "elton-john-honky-chateau",
+    "title": "Honky Château",
+    "artist": "Elton John",
+    "releaseDate": "1972-05-19",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Elton John recorded Honky Château at the Château d'Hérouville, an old French mansion converted into a studio, with his touring band. Lyricist Bernie Taupin wrote \"Rocket Man,\" inspired by a Ray Bradbury story about an astronaut for whom space travel is just a job. It became Elton's first US number one album."
   },
   {
     "id": "todd-rundgren-something-anything",
@@ -4089,6 +4739,16 @@ window.DJ_ALBUMS = [
     "history": "Serge Gainsbourg originally recorded \"Je t'aime... moi non plus\" with Brigitte Bardot, but she asked him not to release it. He re-recorded it with his new partner, British actress Jane Birkin. The song's heavy breathing caused a scandal: it was banned in several countries and criticized by the Vatican's newspaper, yet it became a number one hit in the UK."
   },
   {
+    "id": "simon-and-garfunkel-bookends",
+    "title": "Bookends",
+    "artist": "Simon & Garfunkel",
+    "releaseDate": "1968-04-03",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bookends is a short album whose first side follows life from youth to old age, including recordings of elderly people talking. It includes \"America\" and \"Mrs. Robinson,\" a version of which was written for the film The Graduate. It became one of the best-selling albums of 1968."
+  },
+  {
     "id": "margo-guryan-take-a-picture",
     "title": "Take a Picture",
     "artist": "Margo Guryan",
@@ -4117,6 +4777,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "After a panic attack on a plane in 1964, Brian Wilson stopped touring with the Beach Boys and stayed home to write. Inspired by the Beatles' Rubber Soul, he set out to make an album with no filler. With lyricist Tony Asher and top session players known as the Wrecking Crew, he wrote songs about growing up and losing innocence. The album even ends with the sounds of his dogs and a passing train. Paul McCartney called \"God Only Knows\" his favorite song."
+  },
+  {
+    "id": "petula-clark-downtown",
+    "title": "Downtown",
+    "artist": "Petula Clark",
+    "releaseDate": "1965",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Petula Clark was a British child star who became a pop singer in France and Britain. Songwriter Tony Hatch wrote \"Downtown\" after his first visit to New York. It became a number one hit in the US, making her the first British woman of the rock era to top the American charts."
+  },
+  {
+    "id": "the-supremes-where-did-our-love-go",
+    "title": "Where Did Our Love Go",
+    "artist": "The Supremes",
+    "releaseDate": "1964-08-31",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Supremes were three young women from Detroit's Brewster housing projects, led by Diana Ross. They were called the \"no-hit Supremes\" at Motown before the songwriting team Holland–Dozier–Holland gave them \"Where Did Our Love Go,\" first offered to the Marvelettes. It began a run of five consecutive number one hits."
   },
   {
     "id": "clipse-let-god-sort-em-out",
