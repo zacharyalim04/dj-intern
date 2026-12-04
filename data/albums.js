@@ -50529,6 +50529,16 @@ window.DJ_ALBUMS = [
     "history": "Ghost are a Swedish rock band led by Tobias Forge, whose members wear masks and costumes. Prequelle has a theme of the Black Death and other plagues in medieval times. It includes \"Rats\" and \"Dance Macabre\", which mix heavy metal with catchy 1980s-style pop melodies."
   },
   {
+    "id": "band-maid-world-domination",
+    "title": "World Domination",
+    "artist": "Band-Maid",
+    "releaseDate": "2018",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Band-Maid are a Japanese hard rock band from Tokyo whose members perform dressed as maids. World Domination mixes hard rock and metal with catchy pop melodies and strong guitar playing. Its energy helped them build a growing international fan base."
+  },
+  {
     "id": "bell-witch-mirror-reaper",
     "title": "Mirror Reaper",
     "artist": "Bell Witch",
@@ -51319,6 +51329,16 @@ window.DJ_ALBUMS = [
     "history": "Megadeth are an American thrash metal band from Los Angeles led by Dave Mustaine. Endgame was the first album with guitarist Chris Broderick and returned to fast, technical thrash metal. It includes \"Head Crusher\", which was nominated for a Grammy, and \"1,320\"."
   },
   {
+    "id": "insomnium-across-the-dark",
+    "title": "Across the Dark",
+    "artist": "Insomnium",
+    "releaseDate": "2009",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Insomnium are a Finnish melodic death metal band from Joensuu. Across the Dark mixes heavy riffs and growled vocals with sad, beautiful melodies and keyboards. Its melancholy sound reflects the long, dark Finnish winters."
+  },
+  {
     "id": "amon-amarth-twilight-of-the-thunder-god",
     "title": "Twilight of the Thunder God",
     "artist": "Amon Amarth",
@@ -51467,6 +51487,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Judas Priest are an English heavy metal band from Birmingham led by singer Rob Halford. Nostradamus is a double concept album about the life of the French prophet Nostradamus. It uses keyboards and orchestral sounds and has a theatrical, operatic style unlike their usual records."
+  },
+  {
+    "id": "krisiun-southern-storm",
+    "title": "Southern Storm",
+    "artist": "Krisiun",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Krisiun are a Brazilian death metal band formed by three brothers from Rio Grande do Sul. Southern Storm has extremely fast drumming, heavy riffs and brutal vocals. It shows the tight, powerful playing that made them one of the leading extreme metal bands from South America."
+  },
+  {
+    "id": "dir-en-grey-uroboros",
+    "title": "Uroboros",
+    "artist": "Dir En Grey",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dir En Grey are a Japanese metal band from Osaka who started in the visual kei scene. Uroboros mixes heavy metal with progressive rock and Eastern influences, with dramatic changes between soft and brutal sections. It is often called their most ambitious album."
   },
   {
     "id": "wolves-in-the-throne-room-two-hunters",
@@ -51727,6 +51767,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Satyricon are a Norwegian black metal band from Oslo, led by Satyr and drummer Frost. Now, Diabolical has slower, groove-heavy songs with a cleaner, rock-influenced sound. It includes \"K.I.N.G.\", which became one of their best-known songs."
+  },
+  {
+    "id": "korpiklaani-tales-along-this-road",
+    "title": "Tales Along This Road",
+    "artist": "Korpiklaani",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Korpiklaani are a Finnish folk metal band from Lahti whose music uses accordion and violin. Tales Along This Road has fast, cheerful songs inspired by Finnish folk music, many about drinking and nature. It includes \"Happy Little Boozer\"."
   },
   {
     "id": "bullet-for-my-valentine-the-poison",
@@ -52079,6 +52129,16 @@ window.DJ_ALBUMS = [
     "history": "Rammstein are a German industrial metal band from Berlin, famous for their heavy riffs and fiery shows. Reise, Reise has a sailing theme and mixes metal with folk and orchestral sounds. It includes \"Amerika\", a song about American culture spreading around the world, and the ballad \"Ohne Dich\"."
   },
   {
+    "id": "edguy-hellfire-club",
+    "title": "Hellfire Club",
+    "artist": "Edguy",
+    "releaseDate": "2004",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Edguy are a German power metal band from Fulda led by singer Tobias Sammet, also known for the Avantasia project. Hellfire Club mixes fast power metal with hard rock and humor. It was their first album for the label Nuclear Blast and includes \"Mysteria\"."
+  },
+  {
     "id": "linkin-park-meteora",
     "title": "Meteora",
     "artist": "Linkin Park",
@@ -52429,6 +52489,26 @@ window.DJ_ALBUMS = [
     "history": "Kreator are a German thrash metal band from Essen led by Mille Petrozza. Violent Revolution marked their return to fast thrash after several experimental albums in the 1990s. It was their first album with Finnish guitarist Sami Yli-Sirniö and includes \"Reconquering the Throne\"."
   },
   {
+    "id": "evergrey-in-search-of-truth",
+    "title": "In Search of Truth",
+    "artist": "Evergrey",
+    "releaseDate": "2001",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Evergrey are a Swedish progressive metal band from Gothenburg led by singer Tom Englund. In Search of Truth is a concept album about a man who believes he was abducted by aliens. Its dark, heavy sound and emotional vocals made it one of their best-known albums."
+  },
+  {
+    "id": "sigh-imaginary-sonicscape",
+    "title": "Imaginary Sonicscape",
+    "artist": "Sigh",
+    "releaseDate": "2001",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sigh are a Japanese metal band from Tokyo who started in black metal and became famous for experimental music. Imaginary Sonicscape mixes metal with psychedelic rock, jazz, disco and classical music. Its strange, unpredictable style made it a cult favorite."
+  },
+  {
     "id": "linkin-park-hybrid-theory",
     "title": "Hybrid Theory",
     "artist": "Linkin Park",
@@ -52607,6 +52687,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Mägo de Oz are a Spanish folk metal band from Madrid known for mixing heavy metal with Celtic flutes and violins. Finisterra is a double concept album set in a future world. It includes \"Fiesta Pagana\", a rousing anthem that became one of their most famous songs."
+  },
+  {
+    "id": "apocalyptica-cult",
+    "title": "Cult",
+    "artist": "Apocalyptica",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Apocalyptica are a Finnish band from Helsinki who play metal on cellos. They became famous for covering Metallica songs on four cellos. Cult was mostly made of their own compositions and includes \"Path\", showing that cellos could create heavy, dramatic metal music."
   },
   {
     "id": "korn-issues",
@@ -53449,6 +53539,16 @@ window.DJ_ALBUMS = [
     "history": "Gamma Ray are a German power metal band led by guitarist Kai Hansen, a founder of Helloween. Land of the Free was the first album with Hansen singing lead himself. Its fast, uplifting songs tell a loose story about freedom and fighting against evil, and it is a power metal classic."
   },
   {
+    "id": "almafuerte-mundo-guanaco",
+    "title": "Mundo Guanaco",
+    "artist": "Almafuerte",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Almafuerte were an Argentine heavy metal band formed by Ricardo Iorio after Hermética split up. Mundo Guanaco, their debut album, mixes heavy metal with Argentine folk influences. Its lyrics about the countryside, national pride and ordinary people gave the band a devoted following."
+  },
+  {
     "id": "korn-korn",
     "title": "Korn",
     "artist": "Korn",
@@ -54069,6 +54169,16 @@ window.DJ_ALBUMS = [
     "history": "Savatage were an American heavy metal band from Florida led by brothers Jon and Criss Oliva. Streets: A Rock Opera tells the story of a fallen rock star in New York City and mixes heavy metal with Broadway-style drama. Producer Paul O'Neill later formed Trans-Siberian Orchestra with members of the band."
   },
   {
+    "id": "hermetica-acido-argentino",
+    "title": "Ácido Argentino",
+    "artist": "Hermética",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hermética were an Argentine heavy metal band led by bassist and singer Ricardo Iorio. Ácido Argentino mixes thrash metal with lyrics about poverty, working people and Argentine identity, sung in Spanish. The band became one of the most influential metal groups in Latin America."
+  },
+  {
     "id": "slayer-seasons-in-the-abyss",
     "title": "Seasons in the Abyss",
     "artist": "Slayer",
@@ -54449,6 +54559,16 @@ window.DJ_ALBUMS = [
     "history": "X Japan are a Japanese heavy metal band led by drummer and pianist Yoshiki, pioneers of the visual kei style with dramatic hair and costumes. Blue Blood, their first major-label album, mixes speed metal with piano ballads. It includes \"Kurenai\" and \"Endless Rain\"."
   },
   {
+    "id": "ratos-de-porao-brasil",
+    "title": "Brasil",
+    "artist": "Ratos de Porão",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ratos de Porão are a Brazilian band from São Paulo who started as a hardcore punk group and later mixed in thrash metal. Brasil, recorded in Berlin, has fast, angry songs about poverty, violence and politics in Brazil. It is one of the key crossover albums from Latin America."
+  },
+  {
     "id": "bathory-blood-fire-death",
     "title": "Blood Fire Death",
     "artist": "Bathory",
@@ -54827,6 +54947,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Warlock were a German heavy metal band led by singer Doro Pesch, known as the Queen of Metal. Triumph and Agony was their most successful album. It includes \"All We Are\", an anthem about unity that became her signature song, and the ballad \"Für Immer\"."
+  },
+  {
+    "id": "running-wild-under-jolly-roger",
+    "title": "Under Jolly Roger",
+    "artist": "Running Wild",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Running Wild are a German heavy metal band from Hamburg led by Rolf Kasparek. Under Jolly Roger was the first album with their famous pirate theme, with songs about sailing and battles at sea. The band helped inspire the later pirate metal style."
   },
   {
     "id": "slayer-reign-in-blood",
