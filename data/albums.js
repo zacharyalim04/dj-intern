@@ -13726,7 +13726,7 @@ window.DJ_ALBUMS = [
     "genre": "Hip-Hop",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Benny the Butcher is an American rapper from Buffalo, New York, and a member of the Griselda collective. Burden of Proof was produced entirely by Hit-Boy and is full of tough, detailed stories about his life in the drug trade. It includes \"Where Would I Be\" and features guests like Lil Wayne and Rick Ross."
+    "history": "Benny the Butcher is an American rapper from Buffalo, New York, and a member of the Griselda collective. Burden of Proof was produced entirely by Hit-Boy and is full of tough, detailed stories about his life in the drug trade. It features guests like Lil Wayne and Rick Ross, and was praised as one of the best rap albums of the year."
   },
   {
     "id": "roddy-ricch-please-excuse-me-for-being-antisocial",
