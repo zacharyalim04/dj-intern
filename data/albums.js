@@ -13639,6 +13639,46 @@ window.DJ_ALBUMS = [
     "history": "Harmonia was a supergroup of Cluster's Roedelius and Moebius with Michael Rother of Neu!, formed in the farmhouse in Forst. Musik von Harmonia blends gentle guitars, drum machines and synthesizers. Brian Eno called them the most important rock band in the world at the time."
   },
   {
+    "id": "cigarettes-after-sex-x-s",
+    "title": "X's",
+    "artist": "Cigarettes After Sex",
+    "releaseDate": "2024-07-12",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cigarettes After Sex are a band led by Greg Gonzalez, who started the project in El Paso, Texas. Their slow, hushed dream pop went viral on YouTube and TikTok. X's is about past relationships and lost love, with the same soft, romantic sound that made them famous."
+  },
+  {
+    "id": "the-marias-submarine",
+    "title": "Submarine",
+    "artist": "The Marías",
+    "releaseDate": "2024-05-31",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Marías are a Los Angeles band led by Puerto Rican singer María Zardoya and drummer Josh Conway, singing in English and Spanish. Submarine is a dreamy, moody album about a breakup between the two of them. It includes \"No One Noticed,\" which went viral."
+  },
+  {
+    "id": "wallows-model",
+    "title": "Model",
+    "artist": "Wallows",
+    "releaseDate": "2024-05-24",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wallows are a Los Angeles band whose members include actor Dylan Minnette, known for the Netflix series 13 Reasons Why. Model is upbeat indie rock about fame, relationships and growing up. They have been playing together since they were teenagers."
+  },
+  {
+    "id": "vampire-weekend-only-god-was-above-us",
+    "title": "Only God Was Above Us",
+    "artist": "Vampire Weekend",
+    "releaseDate": "2024-04-05",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vampire Weekend are a New York band led by Ezra Koenig, who met at Columbia University. Only God Was Above Us, named after a headline in a 1980s newspaper, is noisier and grittier than their earlier albums, with songs about New York and growing older. It was nominated for a Grammy."
+  },
+  {
     "id": "cindy-lee-diamond-jubilee",
     "title": "Diamond Jubilee",
     "artist": "Cindy Lee",
@@ -13667,6 +13707,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Mk.gee is Michael Gordon, a singer and guitarist from New Jersey. Two Star & the Dream Police is a hazy album with a strange, muffled guitar sound inspired by 1980s pop and rock. Justin Bieber and Eric Clapton praised him, and it made him one of the most talked-about new artists of 2024."
+  },
+  {
+    "id": "sufjan-stevens-javelin",
+    "title": "Javelin",
+    "artist": "Sufjan Stevens",
+    "releaseDate": "2023-10-06",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sufjan Stevens is a singer-songwriter from Michigan, known for albums like Illinois and Carrie & Lowell. Javelin is dedicated to his late partner, Evans Richardson. Around its release, Stevens was in the hospital recovering from Guillain-Barré syndrome."
   },
   {
     "id": "mitski-the-land-is-inhospitable-and-so-are-we",
@@ -13729,6 +13779,16 @@ window.DJ_ALBUMS = [
     "history": "Weyes Blood is Natalie Mering, a singer-songwriter from California known for lush, 1970s-style soft rock. And in the Darkness, Hearts Aglow is the second part of a planned trilogy that began with Titanic Rising. It is about loneliness and connection in a troubled world."
   },
   {
+    "id": "the-1975-being-funny-in-a-foreign-language",
+    "title": "Being Funny in a Foreign Language",
+    "artist": "The 1975",
+    "releaseDate": "2022-10-14",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The 1975 are a band from Manchester, England, led by Matty Healy. Being Funny in a Foreign Language, co-produced by Jack Antonoff, is shorter and warmer than their earlier albums. It includes \"I'm in Love with You\" and \"Happiness.\""
+  },
+  {
     "id": "alvvays-blue-rev",
     "title": "Blue Rev",
     "artist": "Alvvays",
@@ -13737,6 +13797,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Alvvays are a Toronto band led by Molly Rankin, whose father was a member of the famous Canadian folk group the Rankin Family. While making Blue Rev, a thief stole a recorder holding their demos, and a flood damaged their equipment. The band recorded the songs largely in quick live takes, creating a dense, shoegaze-tinged pop record."
+  },
+  {
+    "id": "djo-decide",
+    "title": "Decide",
+    "artist": "Djo",
+    "releaseDate": "2022-09-16",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Djo is the music project of Joe Keery, the actor who plays Steve Harrington in Stranger Things. Decide is synth-heavy psychedelic pop about life in the internet age. Its song \"End of Beginning,\" about missing Chicago, went viral two years after release and became a huge hit."
   },
   {
     "id": "julia-jacklin-pre-pleasure",
@@ -13799,6 +13869,16 @@ window.DJ_ALBUMS = [
     "history": "Rhian Teasdale and Hester Chambers met at college on the Isle of Wight, and formed Wet Leg after a ride on a Ferris wheel. Their debut single \"Chaise Longue,\" full of deadpan humor and innuendo, went viral. Their self-titled album topped the UK charts and won two Grammys."
   },
   {
+    "id": "lizzy-mcalpine-five-seconds-flat",
+    "title": "Five Seconds Flat",
+    "artist": "Lizzy McAlpine",
+    "releaseDate": "2022-04-08",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lizzy McAlpine is a singer-songwriter from Philadelphia who studied at Berklee College of Music. Five Seconds Flat is a gentle, folk-pop breakup album with a short film to go with it. Its song \"Ceilings\" went viral on TikTok and became her biggest hit."
+  },
+  {
     "id": "nilufer-yanya-painless",
     "title": "Painless",
     "artist": "Nilüfer Yanya",
@@ -13807,6 +13887,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Nilüfer Yanya is a London singer and guitarist of Turkish, Irish and Barbadian heritage. Painless is a moody indie rock album with tense, looping guitars and electronic beats, including \"Stabilise\" and \"Midnight Sun.\" Critics called it a big step forward from her debut."
+  },
+  {
+    "id": "beach-house-once-twice-melody",
+    "title": "Once Twice Melody",
+    "artist": "Beach House",
+    "releaseDate": "2022-02-18",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Beach House are Victoria Legrand and Alex Scally from Baltimore, known for slow, dreamy music. Once Twice Melody, a double album released in four chapters over several months, adds strings and electronic sounds to their dream pop. It was the first album they produced themselves."
   },
   {
     "id": "big-thief-dragon-new-warm-mountain-i-believe-in-you",
@@ -13967,6 +14057,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Slow Pulp are a band from Madison, Wisconsin, who moved to Chicago, led by singer and guitarist Emily Massey. Moveys, their debut album, mixes fuzzy guitar rock, soft folk and shoegaze. It was mostly finished during the early months of the pandemic."
+  },
+  {
+    "id": "fleet-foxes-shore",
+    "title": "Shore",
+    "artist": "Fleet Foxes",
+    "releaseDate": "2020-09-22",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fleet Foxes are a band from Seattle led by Robin Pecknold, known for rich folk harmonies. Shore was released on the autumn equinox in the middle of the pandemic and is a warm, hopeful album about enjoying life. Pecknold made most of it with session musicians."
+  },
+  {
+    "id": "declan-mckenna-zeros",
+    "title": "Zeros",
+    "artist": "Declan McKenna",
+    "releaseDate": "2020-09-04",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Declan McKenna is a singer-songwriter from Hertfordshire, England, who went viral as a teenager with \"Brazil,\" a song criticizing FIFA. Zeros is inspired by 1970s glam rock and David Bowie, with songs about the future and space. It reached number two in the UK."
   },
   {
     "id": "glass-animals-dreamland",
@@ -14149,6 +14259,16 @@ window.DJ_ALBUMS = [
     "history": "Jessica Pratt is a singer-songwriter from San Francisco now living in Los Angeles. Quiet Signs was her first album recorded in a studio, with gentle nylon-string guitar, flute and organ. Her soft, otherworldly voice recalls 1960s folk."
   },
   {
+    "id": "hippo-campus-bambi",
+    "title": "Bambi",
+    "artist": "Hippo Campus",
+    "releaseDate": "2018-09-28",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Hippo Campus are a band from St. Paul, Minnesota, who met at a performing arts high school. Bambi is about anxiety, depression and growing up, adding electronic sounds to their bright indie rock. It includes \"Bambi\" and \"Golden.\""
+  },
+  {
     "id": "mitski-be-the-cowboy",
     "title": "Be the Cowboy",
     "artist": "Mitski",
@@ -14307,6 +14427,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Jay Som is Melina Duterte, a Filipino-American musician from the San Francisco Bay Area who records everything herself in her bedroom. Everybody Works mixes dreamy indie rock, funk and shoegaze, including \"The Bus Song\" and \"Baybee.\""
+  },
+  {
+    "id": "bon-iver-22-a-million",
+    "title": "22, A Million",
+    "artist": "Bon Iver",
+    "releaseDate": "2016-09-30",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bon Iver is the project of Justin Vernon from Wisconsin, who first became known for recording For Emma, Forever Ago in a cabin. 22, A Million is strange and experimental, with song titles made of numbers and symbols and his voice heavily processed by effects. It was nominated for Grammys."
   },
   {
     "id": "angel-olsen-my-woman",
