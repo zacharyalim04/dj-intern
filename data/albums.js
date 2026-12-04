@@ -26939,6 +26939,16 @@ window.DJ_ALBUMS = [
     "history": "John Coltrane was an American saxophonist from North Carolina. Kulu Sé Mama was released shortly before his death. Its title track features singer and percussionist Juno Lewis chanting in a Creole language, with Pharoah Sanders on saxophone and several percussionists."
   },
   {
+    "id": "john-coltrane-expression",
+    "title": "Expression",
+    "artist": "John Coltrane",
+    "releaseDate": "1967",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina who explored free and spiritual jazz. Expression was the last album he approved before his death in July 1967. It features his late group with Alice Coltrane on piano and Rashied Ali on drums, and he also plays flute on one piece."
+  },
+  {
     "id": "wayne-shorter-speak-no-evil",
     "title": "Speak No Evil",
     "artist": "Wayne Shorter",
@@ -27127,6 +27137,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lee Morgan was an American jazz trumpeter from Philadelphia. The Rumproller was released after his hit album The Sidewinder and tried to repeat its catchy, funky groove. Its title track was written by pianist Andrew Hill, and saxophonist Joe Henderson also plays on it."
+  },
+  {
+    "id": "miles-davis-four-and-more",
+    "title": "Four & More",
+    "artist": "Miles Davis",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter and bandleader from Illinois. Four & More was recorded live at a 1964 benefit concert at New York's Philharmonic Hall with George Coleman, Herbie Hancock, Ron Carter and Tony Williams. It collects the fast songs from the concert, played at breathtaking speed."
+  },
+  {
+    "id": "max-roach-drums-unlimited",
+    "title": "Drums Unlimited",
+    "artist": "Max Roach",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Max Roach was an American jazz drummer from North Carolina, raised in Brooklyn, one of the most important drummers in jazz. Drums Unlimited includes several solo drum pieces showing that drums can play melodies and tell stories. Other tracks feature trumpeter Freddie Hubbard and saxophonist James Spaulding."
   },
   {
     "id": "herbie-hancock-maiden-voyage",
@@ -27357,6 +27387,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Horace Silver was an American jazz pianist and composer from Connecticut whose father came from Cape Verde. The Cape Verdean Blues celebrates his father's heritage with Portuguese and African rhythms. It features trumpeter Woody Shaw, saxophonist Joe Henderson and trombonist J.J. Johnson."
+  },
+  {
+    "id": "miles-davis-my-funny-valentine",
+    "title": "My Funny Valentine",
+    "artist": "Miles Davis",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter from Illinois. My Funny Valentine comes from the same 1964 Philharmonic Hall concert as Four & More, but collects the slow ballads. Its long, delicate version of the title song shows the band's gentle side and Davis's tender muted trumpet."
   },
   {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
@@ -28279,6 +28319,26 @@ window.DJ_ALBUMS = [
     "history": "Art Blakey was an American jazz drummer from Pittsburgh who led the Jazz Messengers for decades. Mosaic was the first album by his sextet with trumpeter Freddie Hubbard, saxophonist Wayne Shorter and trombonist Curtis Fuller. Its title track was written by pianist Cedar Walton."
   },
   {
+    "id": "john-coltrane-coltrane-jazz",
+    "title": "Coltrane Jazz",
+    "artist": "John Coltrane",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina. Coltrane Jazz was recorded for Atlantic Records mostly with pianist Wynton Kelly, bassist Paul Chambers and drummer Jimmy Cobb, the rhythm section of Miles Davis's band. One track, \"Village Blues\", features the first recording with McCoy Tyner and Elvin Jones."
+  },
+  {
+    "id": "grant-green-green-street",
+    "title": "Green Street",
+    "artist": "Grant Green",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grant Green was an American jazz guitarist from St. Louis, Missouri. Green Street is a trio album recorded for Blue Note with bassist Ben Tucker and drummer Dave Bailey. Its simple setting shows his clean, horn-like single-note guitar lines and bluesy feel."
+  },
+  {
     "id": "miles-davis-sketches-of-spain",
     "title": "Sketches of Spain",
     "artist": "Miles Davis",
@@ -28547,6 +28607,46 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Max Roach was an American jazz drummer from North Carolina, raised in Brooklyn, a pioneer of bebop. We Insist! is a civil rights album written with lyricist Oscar Brown Jr. and featuring singer Abbey Lincoln. Its pieces about slavery and freedom include \"Triptych\", where Lincoln moves from quiet prayer to screaming protest."
+  },
+  {
+    "id": "horace-silver-horace-scope",
+    "title": "Horace-Scope",
+    "artist": "Horace Silver",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Horace Silver was an American jazz pianist and composer from Connecticut, a pioneer of hard bop. Horace-Scope was recorded for Blue Note with trumpeter Blue Mitchell and saxophonist Junior Cook. It includes \"Strollin'\" and \"Nica's Dream\", two of his best-known tunes."
+  },
+  {
+    "id": "kenny-dorham-quiet-kenny",
+    "title": "Quiet Kenny",
+    "artist": "Kenny Dorham",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kenny Dorham was an American jazz trumpeter from Texas who played with Charlie Parker and the Jazz Messengers. Quiet Kenny is a gentle, relaxed album with pianist Tommy Flanagan, bassist Paul Chambers and drummer Art Taylor. It includes his ballad \"Lotus Blossom\"."
+  },
+  {
+    "id": "blue-mitchell-blue-s-moods",
+    "title": "Blue's Moods",
+    "artist": "Blue Mitchell",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Blue Mitchell was an American jazz trumpeter from Miami who played in Horace Silver's band. Blue's Moods is a warm quartet album recorded for Riverside with pianist Wynton Kelly. It includes \"I'll Close My Eyes\" and is loved for its clear, singing trumpet tone."
+  },
+  {
+    "id": "booker-little-booker-little",
+    "title": "Booker Little",
+    "artist": "Booker Little",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Booker Little was an American jazz trumpeter from Memphis, Tennessee, who died at just twenty-three. His self-titled album was recorded with pianists Tommy Flanagan and Wynton Kelly, bassist Scott LaFaro and drummer Roy Haynes. It shows his thoughtful, original style, which influenced later trumpeters."
   },
   {
     "id": "the-dave-brubeck-quartet-time-out",
@@ -29319,6 +29419,16 @@ window.DJ_ALBUMS = [
     "history": "Hampton Hawes was an American jazz pianist from Los Angeles known for his bluesy, swinging style. The Trio, Vol. 1, recorded for Contemporary Records with bassist Red Mitchell, made him a star of West Coast jazz. He was later imprisoned for heroin use and was pardoned by President John F. Kennedy."
   },
   {
+    "id": "clifford-brown-and-max-roach-study-in-brown",
+    "title": "Study in Brown",
+    "artist": "Clifford Brown and Max Roach",
+    "releaseDate": "1955",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Clifford Brown was an American jazz trumpeter from Delaware who co-led a famous quintet with drummer Max Roach. Study in Brown shows their tight, exciting hard bop style with saxophonist Harold Land. It includes \"Cherokee\" and \"Sandu\". Brown died in a car accident the next year, aged only twenty-five."
+  },
+  {
     "id": "chet-baker-chet-baker-sings",
     "title": "Chet Baker Sings",
     "artist": "Chet Baker",
@@ -29359,6 +29469,16 @@ window.DJ_ALBUMS = [
     "history": "Dizzy Gillespie was an American trumpeter from South Carolina, a creator of bebop and a pioneer of Latin jazz. Afro mixes jazz with Afro-Cuban rhythms and features a big band and Cuban percussionists. Its \"Manteca Suite\", arranged by Chico O'Farrill, is a landmark of Afro-Cuban jazz."
   },
   {
+    "id": "art-blakey-a-night-at-birdland",
+    "title": "A Night at Birdland",
+    "artist": "Art Blakey",
+    "releaseDate": "1954",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Art Blakey was an American jazz drummer from Pittsburgh. A Night at Birdland was recorded live at the famous New York club with trumpeter Clifford Brown, saxophonist Lou Donaldson and pianist Horace Silver. It is often seen as an early example of hard bop and helped lead to the Jazz Messengers."
+  },
+  {
     "id": "the-quintet-jazz-at-massey-hall",
     "title": "Jazz at Massey Hall",
     "artist": "The Quintet",
@@ -29387,6 +29507,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Dave Brubeck Quartet was an American jazz group led by pianist Dave Brubeck with alto saxophonist Paul Desmond. Jazz at Oberlin was recorded live at a concert at Oberlin College in Ohio and helped make jazz popular with college students. It is admired for the inventive interplay between Brubeck and Desmond."
+  },
+  {
+    "id": "charlie-parker-bird-and-diz",
+    "title": "Bird and Diz",
+    "artist": "Charlie Parker",
+    "releaseDate": "1952",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Charlie Parker was an American alto saxophonist from Kansas City, one of the inventors of bebop. Bird and Diz was recorded with trumpeter Dizzy Gillespie, his main partner in creating bebop, along with Thelonious Monk on piano and Buddy Rich on drums. It includes \"Bloomdido\" and \"Leap Frog\"."
   },
   {
     "id": "bud-powell-the-amazing-bud-powell",
