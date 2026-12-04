@@ -209,6 +209,16 @@ window.DJ_ALBUMS = [
     "history": "Paramore are a band from Franklin, Tennessee, led by singer Hayley Williams. This Is Why mixes post-punk rhythms with their pop-rock sound, with lyrics about anxiety and the news. It won the Grammy for Best Rock Album and its title track won Best Alternative Music Performance."
   },
   {
+    "id": "the-rolling-stones-hackney-diamonds",
+    "title": "Hackney Diamonds",
+    "artist": "The Rolling Stones",
+    "releaseDate": "2023",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Rolling Stones are an English rock band from London formed in 1962. Hackney Diamonds was their first album of new original songs in eighteen years and their first since drummer Charlie Watts died. Guests include Paul McCartney, Lady Gaga, Elton John and Stevie Wonder, and it includes \"Angry\"."
+  },
+  {
     "id": "arctic-monkeys-the-car",
     "title": "The Car",
     "artist": "Arctic Monkeys",
@@ -1797,6 +1807,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Pink Floyd were an English rock band from London. The Division Bell was the second album by the band without Roger Waters, led by guitarist David Gilmour. Its lyrics, many co-written by Gilmour's wife Polly Samson, are about communication, and it includes \"High Hopes\" and \"Keep Talking\" with a voice from Stephen Hawking."
+  },
+  {
+    "id": "the-rolling-stones-voodoo-lounge",
+    "title": "Voodoo Lounge",
+    "artist": "The Rolling Stones",
+    "releaseDate": "1994",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Rolling Stones are an English rock band from London. Voodoo Lounge, produced by Don Was, was their first album without longtime bassist Bill Wyman. It returns to their classic blues-rock sound, includes \"Love Is Strong\" and \"You Got Me Rocking\", and won the Grammy Award for Best Rock Album."
   },
   {
     "id": "pearl-jam-vs",
@@ -3389,6 +3409,16 @@ window.DJ_ALBUMS = [
     "history": "Pat Benatar is an American rock singer from New York with a powerful, trained voice. Precious Time was her first album to reach number one in America. It includes \"Promises in the Dark\" and \"Fire and Ice\", which won her a Grammy Award for Best Female Rock Vocal Performance."
   },
   {
+    "id": "the-cars-shake-it-up",
+    "title": "Shake It Up",
+    "artist": "The Cars",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Cars were an American new wave band from Boston led by Ric Ocasek. Shake It Up, their fourth album, has bright, catchy synth-rock. Its title track, a playful party song, became one of their biggest hits in America."
+  },
+  {
     "id": "talking-heads-remain-in-light",
     "title": "Remain in Light",
     "artist": "Talking Heads",
@@ -3959,6 +3989,16 @@ window.DJ_ALBUMS = [
     "history": "The Police were an English rock band from London made up of Sting, Andy Summers and Stewart Copeland. Reggatta de Blanc, French-sounding slang for \"white reggae\", mixes rock and reggae. It includes \"Message in a Bottle\" and \"Walking on the Moon\", both UK number-one hits."
   },
   {
+    "id": "elvis-costello-and-the-attractions-armed-forces",
+    "title": "Armed Forces",
+    "artist": "Elvis Costello and the Attractions",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Elvis Costello is an English singer and songwriter from London. Armed Forces, produced by Nick Lowe, has catchy, polished pop songs with sharp lyrics about politics and power. It includes \"Oliver's Army\", a bouncy song about soldiers that became his biggest hit in the United Kingdom."
+  },
+  {
     "id": "cheap-trick-cheap-trick-at-budokan",
     "title": "Cheap Trick at Budokan",
     "artist": "Cheap Trick",
@@ -4299,6 +4339,16 @@ window.DJ_ALBUMS = [
     "history": "Joe Walsh is an American rock guitarist and singer who played with the James Gang and the Eagles. But Seriously, Folks... was recorded while he was a member of the Eagles. It includes \"Life's Been Good\", a funny song about the silly side of rock stardom."
   },
   {
+    "id": "blondie-plastic-letters",
+    "title": "Plastic Letters",
+    "artist": "Blondie",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Blondie are an American rock band from New York City led by singer Debbie Harry. Plastic Letters, their second album, was a big hit in the United Kingdom. It includes \"Denis\", a cover of an old doo-wop song, and \"(I'm Always Touched by Your) Presence, Dear\"."
+  },
+  {
     "id": "queen-news-of-the-world",
     "title": "News of the World",
     "artist": "Queen",
@@ -4567,6 +4617,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Eric Clapton is an English guitarist and singer, nicknamed \"Slowhand\", who played with the Yardbirds, Cream and Derek and the Dominos. Slowhand has relaxed, laid-back rock and blues. It includes the love ballad \"Wonderful Tonight\" and \"Lay Down Sally\"."
+  },
+  {
+    "id": "ramones-rocket-to-russia",
+    "title": "Rocket to Russia",
+    "artist": "Ramones",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ramones were an American punk rock band from Queens, New York, famous for short, fast songs and matching leather jackets. Rocket to Russia, their third album, mixes punk with surf rock and bubblegum pop. It includes \"Sheena Is a Punk Rocker\" and \"Rockaway Beach\"."
   },
   {
     "id": "eagles-hotel-california",
@@ -4957,6 +5017,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Neil Young is a Canadian-American singer and songwriter, and Crazy Horse is his loose, loud backing band. Zuma was their first album together after guitarist Frank Sampedro joined. It includes \"Cortez the Killer\", a long, slow guitar epic about the Spanish conquest of the Aztec empire."
+  },
+  {
+    "id": "paul-mccartney-and-wings-venus-and-mars",
+    "title": "Venus and Mars",
+    "artist": "Paul McCartney & Wings",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Wings were a British rock band formed by Paul McCartney after the Beatles split. Venus and Mars was recorded largely in New Orleans and reached number one in America and the United Kingdom. It includes \"Listen to What the Man Said\", a cheerful number-one hit in America."
   },
   {
     "id": "queen-sheer-heart-attack",
@@ -5407,6 +5477,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Steely Dan were an American band led by Walter Becker and Donald Fagen. Countdown to Ecstasy, their second album, was the only one recorded mostly as a working band before they turned to studio musicians. It includes \"My Old School\" and \"Show Biz Kids\"."
+  },
+  {
+    "id": "ringo-starr-ringo",
+    "title": "Ringo",
+    "artist": "Ringo Starr",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ringo Starr is an English drummer and singer, the drummer of the Beatles. Ringo was his most successful solo album, with all four former Beatles contributing to different songs. It includes \"Photograph\", written with George Harrison, and \"You're Sixteen\", both number-one hits in America."
+  },
+  {
+    "id": "iggy-and-the-stooges-raw-power",
+    "title": "Raw Power",
+    "artist": "Iggy and the Stooges",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Stooges were an American rock band from Michigan led by wild frontman Iggy Pop. Raw Power was mixed by David Bowie and has loud, ferocious guitar from James Williamson. It includes \"Search and Destroy\" and was a big influence on punk rock."
+  },
+  {
+    "id": "new-york-dolls-new-york-dolls",
+    "title": "New York Dolls",
+    "artist": "New York Dolls",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "New York Dolls were an American rock band from New York City famous for wearing women's clothes and makeup. Their debut album, produced by Todd Rundgren, has loose, trashy rock and roll. It includes \"Personality Crisis\" and helped inspire punk rock in New York and London."
   },
   {
     "id": "lou-reed-transformer",
@@ -5869,6 +5969,16 @@ window.DJ_ALBUMS = [
     "history": "The Kinks were an English rock band from London led by Ray Davies. Muswell Hillbillies is named after the area of north London where the Davies brothers grew up. It mixes rock with country, blues and music-hall styles, telling stories about working-class families pushed out of their old neighborhoods."
   },
   {
+    "id": "santana-santana-iii",
+    "title": "Santana III",
+    "artist": "Santana",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Santana are an American rock band from San Francisco led by guitarist Carlos Santana, known for mixing rock with Latin rhythms. Santana III added teenage guitarist Neal Schon, later of Journey. It reached number one in America and includes \"No One to Depend On\" and \"Everybody's Everything\"."
+  },
+  {
     "id": "led-zeppelin-led-zeppelin-iii",
     "title": "Led Zeppelin III",
     "artist": "Led Zeppelin",
@@ -6217,6 +6327,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Three Dog Night were an American rock band from Los Angeles with three lead singers. Naturally includes \"Joy to the World\", written by Hoyt Axton and famous for its opening line about a bullfrog named Jeremiah, which was the best-selling single of 1971 in America."
+  },
+  {
+    "id": "john-lennon-john-lennon-plastic-ono-band",
+    "title": "John Lennon/Plastic Ono Band",
+    "artist": "John Lennon",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "John Lennon was an English singer and songwriter, a founder of the Beatles. His first proper solo album after the Beatles split was made after he went through primal therapy, and its spare, raw songs are deeply personal. It includes \"Mother\", \"Working Class Hero\" and \"God\"."
+  },
+  {
+    "id": "the-velvet-underground-loaded",
+    "title": "Loaded",
+    "artist": "The Velvet Underground",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Velvet Underground were an American rock band from New York City led by Lou Reed. Loaded, made to sound more commercial, includes two of Reed's most famous songs, \"Sweet Jane\" and \"Rock & Roll\". Reed left the band before the album was released."
   },
   {
     "id": "the-rolling-stones-let-it-bleed",
