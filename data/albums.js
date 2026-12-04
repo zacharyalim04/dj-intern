@@ -13149,6 +13149,16 @@ window.DJ_ALBUMS = [
     "history": "Nicolas Jaar grew up between New York and Santiago, Chile, the son of artist Alfredo Jaar. He released Space Is Only Noise at 21 while still a student at Brown University. Its slow, minimal house mixes jazz, samples and whispered vocals, and its quiet, intimate style influenced electronic music."
   },
   {
+    "id": "chase-and-status-no-more-idols",
+    "title": "No More Idols",
+    "artist": "Chase & Status",
+    "releaseDate": "2011-01-31",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Chase & Status are Saul Milton and Will Kennard, London producers known for heavy drum and bass and dubstep. No More Idols features Plan B, Tinie Tempah, Cee Lo Green and Dizzee Rascal, and includes \"Blind Faith.\" It reached number two in the UK."
+  },
+  {
     "id": "deadmau5-4x4-12",
     "title": "4x4=12",
     "artist": "deadmau5",
@@ -13227,6 +13237,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kieran Hebden, known as Four Tet, grew up in London and played in the post-rock band Fridge. There Is Love in You was inspired by DJing at the London club Plastic People, where he heard how his music worked on a dance floor. It mixes warm, organic samples with house rhythms, and \"Love Cry\" became a favorite of DJs everywhere."
+  },
+  {
+    "id": "netsky-netsky",
+    "title": "Netsky",
+    "artist": "Netsky",
+    "releaseDate": "2010",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Netsky is Boris Daenen, a drum and bass producer from Belgium signed to London's Hospital Records. His self-titled debut album is upbeat, melodic liquid drum and bass. He became one of the most popular drum and bass producers of the 2010s."
   },
   {
     "id": "deadmau5-for-lack-of-a-better-name",
@@ -13379,6 +13399,16 @@ window.DJ_ALBUMS = [
     "history": "Kode9 is Steve Goodman, a London producer and academic who founded the Hyperdub label. With poet the Spaceape, he made Memories of the Future, a slow, haunting dubstep album. Spaceape died of cancer in 2014. Hyperdub went on to release Burial and many others."
   },
   {
+    "id": "pendulum-hold-your-colour",
+    "title": "Hold Your Colour",
+    "artist": "Pendulum",
+    "releaseDate": "2005-07-25",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pendulum are a band from Perth, Australia, who moved to the UK and mixed drum and bass with rock and metal. Hold Your Colour includes \"Slam\" and \"Tarantula,\" and became one of the best-selling drum and bass albums ever. They later played live with guitars and drums."
+  },
+  {
     "id": "royksopp-the-understanding",
     "title": "The Understanding",
     "artist": "Röyksopp",
@@ -13469,6 +13499,16 @@ window.DJ_ALBUMS = [
     "history": "In 2001, composer William Basinski tried to digitize old tape loops he had made in the 1980s, only to find the tapes falling apart as they played, so the music slowly decayed. He finished the recordings on the morning of September 11, 2001, and filmed the smoke over Manhattan from his Brooklyn rooftop. He dedicated the work to the victims of the attacks."
   },
   {
+    "id": "lemon-jelly-lost-horizons",
+    "title": "Lost Horizons",
+    "artist": "Lemon Jelly",
+    "releaseDate": "2002",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Lemon Jelly are Fred Deakin and Nick Franglen, two London friends who made playful, sample-based electronic music with colorful artwork. Lost Horizons includes \"Nice Weather for Ducks\" and \"Space Walk.\" It was nominated for the Mercury Prize."
+  },
+  {
     "id": "aphex-twin-drukqs",
     "title": "Drukqs",
     "artist": "Aphex Twin",
@@ -13497,6 +13537,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Daft Punk said Discovery was about remembering how it felt to hear music as a child, when you loved songs without judging them. Its bright, filtered disco and soft-rock samples became hugely influential. The duo collaborated with Japanese manga artist Leiji Matsumoto on an anime film, Interstella 5555, set to the entire album. \"Harder, Better, Faster, Stronger\" was later sampled by Kanye West on \"Stronger.\""
+  },
+  {
+    "id": "zero-7-simple-things",
+    "title": "Simple Things",
+    "artist": "Zero 7",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Zero 7 are Henry Binns and Sam Hardaker, two London producers who worked as studio engineers. Simple Things is lush, gentle downtempo music, with a then-unknown Sia singing on \"Destiny\" and \"Distractions.\" It was nominated for the Mercury Prize."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -13537,6 +13587,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Susumu Yokota was a Japanese producer who made techno and house but also deeply calm ambient music. Sakura, named after Japan's cherry blossoms, uses gentle loops of guitar, piano and samples to create a feeling of floating calm. He released dozens of albums before dying in 2015."
+  },
+  {
+    "id": "st-germain-tourist",
+    "title": "Tourist",
+    "artist": "St Germain",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "St Germain is Ludovic Navarre, a French producer who mixes house music with jazz and blues. Tourist, released on the jazz label Blue Note, includes \"Rose Rouge,\" which samples Dave Brubeck's \"Take Five.\" It sold millions of copies and became a café and lounge favorite."
+  },
+  {
+    "id": "thievery-corporation-the-mirror-conspiracy",
+    "title": "The Mirror Conspiracy",
+    "artist": "Thievery Corporation",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Thievery Corporation are Rob Garza and Eric Hilton, a duo from Washington, D.C., who mix downtempo electronic music with bossa nova, dub and Indian music. The Mirror Conspiracy includes \"Lebanese Blonde,\" which appeared in the film Garden State."
   },
   {
     "id": "the-chemical-brothers-surrender",
@@ -13619,6 +13689,36 @@ window.DJ_ALBUMS = [
     "history": "Air are Nicolas Godin and Jean-Benoît Dunckel from Versailles, France. Moon Safari mixes vintage synthesizers, vocoders and 1960s lounge music into a dreamy, retro-futuristic sound. \"Sexy Boy\" and \"Kelly Watch the Stars\" became hits. The album helped make French electronic music fashionable worldwide in the late 1990s."
   },
   {
+    "id": "theo-parrish-first-floor",
+    "title": "First Floor",
+    "artist": "Theo Parrish",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Theo Parrish is a Detroit producer and DJ known for raw, soulful house music made from old records. First Floor, his debut album, is slow, dusty and jazzy, with loops that feel hand-cut. He is a hero to DJs who prefer feeling over polish."
+  },
+  {
+    "id": "kruder-and-dorfmeister-the-k-and-d-sessions",
+    "title": "The K&D Sessions",
+    "artist": "Kruder & Dorfmeister",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Kruder & Dorfmeister are Peter Kruder and Richard Dorfmeister, two producers from Vienna, Austria. The K&D Sessions is a double album of their slow, smoky remixes of artists like Depeche Mode, Roni Size and Bomb the Bass. It became a classic of downtempo and trip-hop."
+  },
+  {
+    "id": "morcheeba-big-calm",
+    "title": "Big Calm",
+    "artist": "Morcheeba",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Morcheeba are a band formed by brothers Paul and Ross Godfrey with singer Skye Edwards. Big Calm mixes trip-hop with folk, soul and country, including \"The Sea\" and \"Part of the Process.\" Its relaxed sound made it one of the defining chill-out albums of the late 1990s."
+  },
+  {
     "id": "the-prodigy-the-fat-of-the-land",
     "title": "The Fat of the Land",
     "artist": "The Prodigy",
@@ -13699,6 +13799,26 @@ window.DJ_ALBUMS = [
     "history": "Carl Craig is a Detroit producer, part of the second wave of Detroit techno. More Songs About Food and Revolutionary Art, whose title plays on a Talking Heads album, mixes techno with jazz, ambient and soul. It is considered one of the great techno albums."
   },
   {
+    "id": "derrick-may-innovator",
+    "title": "Innovator",
+    "artist": "Derrick May",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Derrick May is one of the \"Belleville Three,\" the Detroit friends who invented techno along with Juan Atkins and Kevin Saunderson. Innovator collects his tracks as Rhythim Is Rhythim, including \"Strings of Life,\" one of the most famous dance tracks ever made."
+  },
+  {
+    "id": "photek-modus-operandi",
+    "title": "Modus Operandi",
+    "artist": "Photek",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Photek is Rupert Parkes, a producer from Ipswich, England, known for precise, detailed drum and bass inspired by martial arts films and jazz. Modus Operandi, his debut album, was nominated for the Mercury Prize. He later composed music for films and TV."
+  },
+  {
     "id": "aphex-twin-richard-d-james-album",
     "title": "Richard D. James Album",
     "artist": "Aphex Twin",
@@ -13737,6 +13857,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Faithless were a London group led by producer Rollo, singer and rapper Maxi Jazz, and Sister Bliss. Reverence, their debut album, includes \"Insomnia\" and \"Salva Mea,\" two of the biggest dance anthems of the 1990s. Maxi Jazz died in 2022."
+  },
+  {
+    "id": "ltj-bukem-logical-progression",
+    "title": "Logical Progression",
+    "artist": "LTJ Bukem",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "LTJ Bukem is Danny Williamson, a DJ and producer from Watford, England, who ran the label Good Looking Records. Logical Progression is a compilation of his smooth, jazzy drum and bass, often called \"atmospheric\" or \"intelligent\" drum and bass. It includes \"Horizons.\""
   },
   {
     "id": "autechre-tri-repetae",
@@ -13809,6 +13939,16 @@ window.DJ_ALBUMS = [
     "history": "Model 500 is the project of Juan Atkins, one of the Belleville Three who created Detroit techno with Derrick May and Kevin Saunderson. Atkins's 1985 single \"No UFO's\" is a foundational techno record. Deep Space, released on Berlin's R&S label, is a futuristic album inspired by science fiction."
   },
   {
+    "id": "basic-channel-bcd",
+    "title": "BCD",
+    "artist": "Basic Channel",
+    "releaseDate": "1995",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Basic Channel were Berlin producers Moritz von Oswald and Mark Ernestus, who created dub techno by mixing Detroit techno with the echo and space of Jamaican dub. BCD collects their early releases. Their hypnotic, foggy sound influenced generations of producers."
+  },
+  {
     "id": "massive-attack-protection",
     "title": "Protection",
     "artist": "Massive Attack",
@@ -13879,6 +14019,16 @@ window.DJ_ALBUMS = [
     "history": "Vangelis was a Greek composer who had won an Oscar for Chariots of Fire. His synthesizer score for the 1982 film Blade Runner, mixing lush, melancholy textures with jazz saxophone, was not officially released for 12 years because of legal problems. It became one of the most famous film scores in electronic music."
   },
   {
+    "id": "larry-heard-sceneries-not-songs-volume-one",
+    "title": "Sceneries Not Songs, Volume One",
+    "artist": "Larry Heard",
+    "releaseDate": "1994",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Larry Heard is a Chicago producer who, as Mr. Fingers, made \"Can You Feel It,\" one of the first deep house records. Sceneries Not Songs is a calm, jazzy collection of instrumental tracks meant to paint pictures in sound. He is considered a pioneer of soulful, emotional house music."
+  },
+  {
     "id": "orbital-orbital-2",
     "title": "Orbital 2",
     "artist": "Orbital",
@@ -13917,6 +14067,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Prodigy formed in Braintree, Essex, around producer Liam Howlett, who made music in his bedroom. Experience is a fast, sample-heavy rave album, with \"Charly,\" which sampled a public information film featuring a cartoon cat, and \"Out of Space.\" It captured Britain's early-1990s rave culture."
+  },
+  {
+    "id": "jeff-mills-waveform-transmission-vol-1",
+    "title": "Waveform Transmission Vol. 1",
+    "artist": "Jeff Mills",
+    "releaseDate": "1992",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jeff Mills is a Detroit DJ and producer who co-founded the group Underground Resistance and is known for lightning-fast mixing on three turntables. Waveform Transmission Vol. 1, released on Berlin's Tresor label, is relentless, stripped-down techno that influenced the genre for decades."
   },
   {
     "id": "massive-attack-blue-lines",
