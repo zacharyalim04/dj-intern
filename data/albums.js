@@ -969,6 +969,16 @@ window.DJ_ALBUMS = [
     "history": "Creed were a band from Tallahassee, Florida, led by Scott Stapp, known for his deep, dramatic voice. Human Clay includes \"Higher\" and \"With Arms Wide Open\", about becoming a father, which topped the US chart and won a Grammy. It sold over 11 million copies in the US."
   },
   {
+    "id": "smash-mouth-astro-lounge",
+    "title": "Astro Lounge",
+    "artist": "Smash Mouth",
+    "releaseDate": "1999",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Smash Mouth were an American band from San Jose, California, who mixed rock with ska, surf and 1960s pop. Astro Lounge includes \"All Star\", which was used in the films Mystery Men and Shrek and later became one of the internet's most famous memes. It also includes \"Then the Morning Comes\"."
+  },
+  {
     "id": "refused-the-shape-of-punk-to-come",
     "title": "The Shape of Punk to Come",
     "artist": "Refused",
@@ -1007,6 +1017,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Semisonic were a rock band from Minneapolis led by singer and guitarist Dan Wilson, who later co-wrote hits for Adele and other stars. Feeling Strangely Fine includes \"Closing Time\", which sounds like a song about the end of a night at a bar but was also written about the birth of Wilson's daughter."
+  },
+  {
+    "id": "fastball-all-the-pain-money-can-buy",
+    "title": "All the Pain Money Can Buy",
+    "artist": "Fastball",
+    "releaseDate": "1998",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fastball are an American rock band from Austin, Texas. All the Pain Money Can Buy includes \"The Way\", inspired by a news story about an elderly couple who drove off to a family reunion and disappeared. The catchy, mysterious song became a big radio hit."
   },
   {
     "id": "spiritualized-ladies-and-gentlemen-we-are-floating-in-space",
@@ -1429,6 +1449,16 @@ window.DJ_ALBUMS = [
     "history": "Sloan are a band from Halifax, Nova Scotia, in which all four members write and sing. Twice Removed moved away from their earlier noisy sound toward catchy, Beatles-influenced power pop. Their label barely promoted it, but it is often voted one of the best Canadian albums ever."
   },
   {
+    "id": "blues-traveler-four",
+    "title": "Four",
+    "artist": "Blues Traveler",
+    "releaseDate": "1994",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Blues Traveler are an American rock band from New Jersey led by singer and harmonica player John Popper, famous for his fast harmonica solos. Four mixes rock with blues and jam band music. It includes \"Run-Around\", which won a Grammy, and \"Hook\", and sold millions."
+  },
+  {
     "id": "pearl-jam-vs",
     "title": "Vs.",
     "artist": "Pearl Jam",
@@ -1779,6 +1809,16 @@ window.DJ_ALBUMS = [
     "history": "Mother Love Bone were a Seattle band led by flamboyant singer Andrew Wood, with Stone Gossard and Jeff Ament, who later formed Pearl Jam. Wood died of a heroin overdose days before Apple was released. Songs like \"Stardog Champion\" and \"Crown of Thorns\" made it a key early grunge record."
   },
   {
+    "id": "the-black-crowes-shake-your-money-maker",
+    "title": "Shake Your Money Maker",
+    "artist": "The Black Crowes",
+    "releaseDate": "1990",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Black Crowes are an American rock band from Atlanta led by brothers Chris and Rich Robinson. Their debut mixes 1970s rock and roll with Southern soul and blues. It includes a cover of Otis Redding's \"Hard to Handle\" and the ballad \"She Talks to Angels\", and sold millions."
+  },
+  {
     "id": "nirvana-bleach",
     "title": "Bleach",
     "artist": "Nirvana",
@@ -1987,6 +2027,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Bon Jovi were a New Jersey band that had not quite broken through when they teamed up with songwriter Desmond Child, who co-wrote \"You Give Love a Bad Name\" and \"Livin' on a Prayer.\" The second song tells the story of Tommy and Gina, a working-class couple holding on through hard times. To choose the songs, the band played demos to local teenagers and let their reactions decide the track list. The original cover showed a woman in a wet T-shirt, but it was swapped for a wet garbage bag with the title written on it. The album made them one of the biggest bands in the world."
+  },
+  {
+    "id": "the-georgia-satellites-georgia-satellites",
+    "title": "Georgia Satellites",
+    "artist": "The Georgia Satellites",
+    "releaseDate": "1986",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Georgia Satellites were a rock band from Atlanta who played simple, rowdy Southern rock and roll. Their debut album includes \"Keep Your Hands to Yourself\", a fun song about a girl who won't go further without marriage, which reached number two in the US."
   },
   {
     "id": "the-jesus-and-mary-chain-psychocandy",
@@ -2217,6 +2267,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Billy Idol had been the singer of the London punk band Generation X before moving to New York. Rebel Yell, made with guitarist Steve Stevens, mixes punk attitude with hard rock and synthesizers. Its title track and \"Eyes Without a Face\" were hits on MTV, where his sneer and spiky hair became famous."
+  },
+  {
+    "id": "stevie-ray-vaughan-and-double-trouble-texas-flood",
+    "title": "Texas Flood",
+    "artist": "Stevie Ray Vaughan and Double Trouble",
+    "releaseDate": "1983",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Stevie Ray Vaughan was an American blues guitarist from Dallas who played with great power and speed. After David Bowie heard him and hired him for Let's Dance, his band recorded Texas Flood in just a few days. It includes \"Pride and Joy\" and helped bring the blues back to the mainstream."
   },
   {
     "id": "mission-of-burma-vs",
@@ -3139,6 +3199,16 @@ window.DJ_ALBUMS = [
     "history": "The Stranglers are an English band from Guildford who became part of the punk scene, though they were older and more musical than most punk bands. Their debut mixes punk with Dave Greenfield's swirling keyboards. It includes \"Peaches\" and \"Hanging Around\", and was a big success in the UK."
   },
   {
+    "id": "ufo-lights-out",
+    "title": "Lights Out",
+    "artist": "UFO",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "UFO are an English hard rock band from London whose guitarist at the time was Michael Schenker from Germany. Lights Out mixes hard rock riffs with melodic songs and strings. Its title track and \"Too Hot to Handle\" made it one of their best albums and an influence on heavy metal."
+  },
+  {
     "id": "eagles-hotel-california",
     "title": "Hotel California",
     "artist": "Eagles",
@@ -3379,6 +3449,16 @@ window.DJ_ALBUMS = [
     "history": "Nazareth are a Scottish hard rock band from Dunfermline led by singer Dan McCafferty, known for his raspy voice. Hair of the Dog includes the heavy title track and the US release added their cover of the ballad \"Love Hurts\", which became a big hit in the US."
   },
   {
+    "id": "foghat-fool-for-the-city",
+    "title": "Fool for the City",
+    "artist": "Foghat",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Foghat are an English rock band formed by former members of the blues band Savoy Brown, who became more popular in the US than at home. Fool for the City mixes boogie rock with blues. It includes \"Slow Ride\", a long, driving song that became a classic of rock radio."
+  },
+  {
     "id": "queen-sheer-heart-attack",
     "title": "Sheer Heart Attack",
     "artist": "Queen",
@@ -3457,6 +3537,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Sweet were an English glam rock band known for high vocal harmonies and heavy guitars. Desolation Boulevard includes \"The Six Teens\", and its US version added \"The Ballroom Blitz\" and \"Fox on the Run\", which became big hits in America. Their sound influenced later hard rock and metal bands."
+  },
+  {
+    "id": "rory-gallagher-irish-tour-74",
+    "title": "Irish Tour '74",
+    "artist": "Rory Gallagher",
+    "releaseDate": "1974",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rory Gallagher was an Irish blues rock guitarist from Cork, famous for his battered Stratocaster guitar and his plaid shirts. Irish Tour '74 was recorded live in Cork, Dublin and Belfast at a time when few musicians played in Northern Ireland because of the Troubles. It is one of the great live rock albums."
   },
   {
     "id": "the-who-quadrophenia",
@@ -3577,6 +3667,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Golden Earring are a rock band from The Hague in the Netherlands that formed in 1961. Moontan includes \"Radar Love\", a driving song about a man racing through the night to his lover. It became a worldwide hit and one of the most famous rock songs from the Netherlands."
+  },
+  {
+    "id": "montrose-montrose",
+    "title": "Montrose",
+    "artist": "Montrose",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Montrose were an American hard rock band led by guitarist Ronnie Montrose, with a young Sammy Hagar on vocals. Their debut is tough, riff-heavy rock with songs like \"Bad Motor Scooter\" and \"Rock the Nation\". It was called America's answer to Led Zeppelin and influenced Van Halen."
   },
   {
     "id": "lou-reed-transformer",
@@ -3737,6 +3837,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Slade were an English glam rock band from Wolverhampton led by singer Noddy Holder, known for his loud voice and top hat. Slayed? reached number one in the UK. It includes \"Mama Weer All Crazee Now\" and \"Gudbuy T'Jane\", whose misspelled titles were part of the band's style."
+  },
+  {
+    "id": "the-edgar-winter-group-they-only-come-out-at-night",
+    "title": "They Only Come Out at Night",
+    "artist": "The Edgar Winter Group",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Edgar Winter Group was led by Edgar Winter, an American keyboardist and saxophonist from Texas and the brother of blues guitarist Johnny Winter. They Only Come Out at Night includes \"Frankenstein\", an instrumental with synthesizer that reached number one in the US, and \"Free Ride\"."
   },
   {
     "id": "david-bowie-hunky-dory",
@@ -3937,6 +4047,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Focus are a Dutch progressive rock band led by organist and flautist Thijs van Leer and guitarist Jan Akkerman. Moving Waves includes \"Hocus Pocus\", a wild instrumental with yodeling, whistling and heavy guitar riffs, which became a hit in Britain and the US."
+  },
+  {
+    "id": "humble-pie-performance-rockin-the-fillmore",
+    "title": "Performance: Rockin' the Fillmore",
+    "artist": "Humble Pie",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Humble Pie were an English band formed by Steve Marriott of the Small Faces and Peter Frampton. Performance is a live album recorded at the Fillmore East in New York, with long, heavy blues rock jams like \"I Don't Need No Doctor\". It was their breakthrough in the US, and Frampton left soon after."
   },
   {
     "id": "led-zeppelin-led-zeppelin-iii",
