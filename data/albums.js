@@ -12759,6 +12759,16 @@ window.DJ_ALBUMS = [
     "history": "beabadoobee is Bea Kristi, born in the Philippines and raised in London. She became known when her song \"Coffee\" was sampled in the viral hit \"Death Bed.\" Beatopia is named after an imaginary world she created when she was seven, and \"Glue Song\" became a hit on TikTok."
   },
   {
+    "id": "momma-household-name",
+    "title": "Household Name",
+    "artist": "Momma",
+    "releaseDate": "2022-07-01",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Momma are a band led by Etta Friedman and Allegra Weingarten, who met as teenagers in Los Angeles. Household Name, released on Polyvinyl, is fuzzy guitar rock inspired by 1990s alternative bands. Its lyrics joke about wanting to become famous rock stars."
+  },
+  {
     "id": "wet-leg-wet-leg",
     "title": "Wet Leg",
     "artist": "Wet Leg",
@@ -12779,6 +12789,16 @@ window.DJ_ALBUMS = [
     "history": "Big Thief recorded Dragon New Warm Mountain I Believe in You in four very different places, including upstate New York, the Rocky Mountains, Arizona and California. The 20-song double album ranges from folk to country to noisy rock. \"Simulation Swarm\" and \"Change\" became fan favorites."
   },
   {
+    "id": "big-thief-dragon-new-mountain-i-believe-in-you",
+    "title": "Dragon New Mountain I Believe in You",
+    "artist": "Big Thief",
+    "releaseDate": "2022-02-11",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Big Thief are a Brooklyn band led by singer-songwriter Adrianne Lenker. Dragon New Mountain I Believe in You is a 20-song double album recorded in four very different places: upstate New York, Topanga Canyon, the Colorado Rockies and the Arizona desert. It mixes folk, country and rock."
+  },
+  {
     "id": "black-country-new-road-ants-from-up-there",
     "title": "Ants from Up There",
     "artist": "Black Country, New Road",
@@ -12787,6 +12807,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Black Country, New Road are a large group of friends from the Cambridge area who play rock with saxophone, violin and piano. Ants from Up There is full of references to the Concorde airplane as a symbol of something beautiful but lost. Four days before its release, singer Isaac Wood announced he was leaving the band for mental health reasons, which made the album feel like a farewell."
+  },
+  {
+    "id": "lomelda-hannah",
+    "title": "Hannah",
+    "artist": "Lomelda",
+    "releaseDate": "2022",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lomelda is Hannah Read, a singer-songwriter from Silsbee, a small town in East Texas. Hannah is a gentle, intimate album of short songs about love, faith and figuring out who you are. She became a favorite in the indie scene known for soft, honest songwriting."
+  },
+  {
+    "id": "indigo-de-souza-any-shape-you-take",
+    "title": "Any Shape You Take",
+    "artist": "Indigo De Souza",
+    "releaseDate": "2021-08-27",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Indigo De Souza is a singer-songwriter from Asheville, North Carolina. Any Shape You Take, her second album and first on Saddle Creek, moves between pop, grunge and screaming rock, including \"Kill Me\" and \"Hold U.\" Critics praised her raw honesty about love and mental health."
   },
   {
     "id": "wednesday-twin-plagues",
@@ -12807,6 +12847,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Michelle Zauner's mother died of cancer in 2014, and her first albums as Japanese Breakfast dealt with grief. After writing a bestselling memoir, Crying in H Mart, about her Korean American family, food and loss, she made Jubilee as an album about joy. It earned two Grammy nominations, including Best New Artist."
+  },
+  {
+    "id": "cassandra-jenkins-an-overview-on-phenomenal-nature",
+    "title": "An Overview on Phenomenal Nature",
+    "artist": "Cassandra Jenkins",
+    "releaseDate": "2021-02-19",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cassandra Jenkins is a New York singer-songwriter who was supposed to tour with David Berman's band Purple Mountains before his death in 2019. This album came from that grief. Its song \"Hard Drive\" uses spoken-word stories from people she met."
+  },
+  {
+    "id": "wild-pink-a-billion-little-lights",
+    "title": "A Billion Little Lights",
+    "artist": "Wild Pink",
+    "releaseDate": "2021-02-19",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Wild Pink are a band led by John Ross from New York. A Billion Little Lights is a warm, big-sounding album of heartland rock and indie, inspired by artists like Bruce Springsteen. Ross was diagnosed with cancer the following year and wrote about it on the next album."
   },
   {
     "id": "black-country-new-road-for-the-first-time",
@@ -12837,6 +12897,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Adrianne Lenker, the singer of Big Thief, spent part of the 2020 lockdown in a small cabin in the woods of western Massachusetts. She recorded songs there on an analog tape machine, capturing the sounds of rain and birds. The album is quiet and raw, about heartbreak after a relationship ended."
+  },
+  {
+    "id": "slow-pulp-moveys",
+    "title": "Moveys",
+    "artist": "Slow Pulp",
+    "releaseDate": "2020-10-09",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Slow Pulp are a band from Madison, Wisconsin, who moved to Chicago, led by singer and guitarist Emily Massey. Moveys, their debut album, mixes fuzzy guitar rock, soft folk and shoegaze. It was mostly finished during the early months of the pandemic."
   },
   {
     "id": "glass-animals-dreamland",
@@ -12929,6 +12999,16 @@ window.DJ_ALBUMS = [
     "history": "Clairo is Claire Cottrill from Atlanta and Massachusetts, who became famous at 19 when her lo-fi video for \"Pretty Girl,\" filmed on a webcam, went viral. Immunity, co-produced by Rostam Batmanglij, is a more polished album about her queer identity, her arthritis and growing up. \"Sofia\" became a hit."
   },
   {
+    "id": "florist-emily-alone",
+    "title": "Emily Alone",
+    "artist": "Florist",
+    "releaseDate": "2019-07-26",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Florist is a band led by Emily Sprague from upstate New York. After her mother died, Sprague moved to Los Angeles and recorded Emily Alone entirely by herself. It is a quiet folk album about grief, nature and loneliness."
+  },
+  {
     "id": "horse-jumper-of-love-so-divine",
     "title": "So Divine",
     "artist": "Horse Jumper of Love",
@@ -12999,6 +13079,16 @@ window.DJ_ALBUMS = [
     "history": "Alex Turner wrote Tranquility Base Hotel & Casino on a piano given to him for his 30th birthday, imagining a luxury hotel on the moon. The album replaced guitar riffs with lounge music, crooning and science fiction themes. It confused many fans but became a cult favorite."
   },
   {
+    "id": "hop-along-bark-your-head-off-dog",
+    "title": "Bark Your Head Off, Dog",
+    "artist": "Hop Along",
+    "releaseDate": "2018-04-06",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hop Along are a band from Philadelphia led by Frances Quinlan, known for her raspy, powerful voice. Bark Your Head Off, Dog is about power, gender and relationships, with strings and complex arrangements. Critics called it one of the best indie rock albums of the year."
+  },
+  {
     "id": "soccer-mommy-clean",
     "title": "Clean",
     "artist": "Soccer Mommy",
@@ -13039,6 +13129,16 @@ window.DJ_ALBUMS = [
     "history": "Hovvdy are Charlie Martin and Will Taylor, two drummers from Austin, Texas, who decided to start a band together where they would trade off singing and songwriting. Cranberry is a soft, warm album of hazy guitar and hushed vocals, sometimes called \"pillowcore.\" Their songs focus on friendship, home and everyday moments."
   },
   {
+    "id": "hovvdy-heavy-lifter",
+    "title": "Heavy Lifter",
+    "artist": "Hovvdy",
+    "releaseDate": "2018",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hovvdy are Charlie Martin and Will Taylor, a duo from Austin, Texas, who both sing and play drums and guitar. Heavy Lifter is soft, cozy indie rock about friendship and growing up. Their gentle sound is sometimes called \"pillow-core.\""
+  },
+  {
     "id": "phoebe-bridgers-stranger-in-the-alps",
     "title": "Stranger in the Alps",
     "artist": "Phoebe Bridgers",
@@ -13047,6 +13147,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Phoebe Bridgers grew up in Pasadena, California, and busked at farmers markets as a teenager. Stranger in the Alps, her debut, is a quiet, darkly funny album about death, depression and love. Its title comes from a censored version of a line in the film The Big Lebowski. It made her a voice for a generation of sad, witty songwriters."
+  },
+  {
+    "id": "japanese-breakfast-soft-sounds-from-another-planet",
+    "title": "Soft Sounds from Another Planet",
+    "artist": "Japanese Breakfast",
+    "releaseDate": "2017-07-14",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Japanese Breakfast is Michelle Zauner, a Korean-American musician who later wrote the bestselling memoir Crying in H Mart. Soft Sounds from Another Planet uses sci-fi ideas to deal with grief after her mother's death, with songs like \"Boyish\" and \"Road Head.\""
   },
   {
     "id": "lorde-melodrama",
@@ -13079,6 +13189,16 @@ window.DJ_ALBUMS = [
     "history": "Mount Eerie is the later project of Phil Elverum. In 2016, his wife, the artist Geneviève Castrée, died of pancreatic cancer, leaving him with their young daughter. A Crow Looked at Me was recorded in the room where she died, using her instruments. Its songs are plain, unflinching descriptions of grief, and many listeners found it hard but important to hear."
   },
   {
+    "id": "jay-som-everybody-works",
+    "title": "Everybody Works",
+    "artist": "Jay Som",
+    "releaseDate": "2017-03-10",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Jay Som is Melina Duterte, a Filipino-American musician from the San Francisco Bay Area who records everything herself in her bedroom. Everybody Works mixes dreamy indie rock, funk and shoegaze, including \"The Bus Song\" and \"Baybee.\""
+  },
+  {
     "id": "angel-olsen-my-woman",
     "title": "My Woman",
     "artist": "Angel Olsen",
@@ -13107,6 +13227,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Car Seat Headrest began as Will Toledo's solo bedroom project in Virginia, released on Bandcamp. Teens of Denial was his first album recorded in a proper studio with a band. Its long, wordy songs about depression and youth include \"Drunk Drivers/Killer Whales.\""
+  },
+  {
+    "id": "andy-shauf-the-party",
+    "title": "The Party",
+    "artist": "Andy Shauf",
+    "releaseDate": "2016-05-20",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Andy Shauf is a singer-songwriter from Saskatchewan, Canada, who played almost every instrument on The Party himself. Each song tells the story of a different person at the same small-town party, with soft clarinets and strings. It was shortlisted for the Polaris Prize."
   },
   {
     "id": "frankie-cosmos-next-thing",
