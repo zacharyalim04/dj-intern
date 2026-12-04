@@ -15629,6 +15629,16 @@ window.DJ_ALBUMS = [
     "history": "Sfera Ebbasta is an Italian rapper from Cinisello Balsamo near Milan and a leading figure in Italian trap. Rockstar broke streaming records in Italy when it came out. Its dark, melodic trap songs made him one of the most popular Italian artists of his generation."
   },
   {
+    "id": "quavo-quavo-huncho",
+    "title": "Quavo Huncho",
+    "artist": "Quavo",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Quavo is an American rapper from Georgia and a member of the trio Migos. Quavo Huncho was his debut solo album, released at the same time as solo albums from the other members of Migos. It reached the top five in America and features many guest artists."
+  },
+  {
     "id": "rapsody-laila-s-wisdom",
     "title": "Laila's Wisdom",
     "artist": "Rapsody",
@@ -17189,6 +17199,16 @@ window.DJ_ALBUMS = [
     "history": "Rick Ross is an American rapper from Miami known for his deep voice and luxurious lyrics. Port of Miami, his debut album, debuted at number one in America. It includes \"Hustlin'\", whose simple, booming beat made it one of the biggest rap songs of its year."
   },
   {
+    "id": "the-game-doctor-s-advocate",
+    "title": "Doctor's Advocate",
+    "artist": "The Game",
+    "releaseDate": "2006",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Game is an American rapper from Compton, California. Doctor's Advocate was his second album, made after he left G-Unit and fell out with 50 Cent. Its title expresses his loyalty to Dr. Dre. It debuted at number one in America and includes \"Wouldn't Get Far\" with Kanye West."
+  },
+  {
     "id": "lil-wayne-tha-carter-ii",
     "title": "Tha Carter II",
     "artist": "Lil Wayne",
@@ -17519,6 +17539,16 @@ window.DJ_ALBUMS = [
     "history": "Pitbull is an American rapper of Cuban heritage from Miami. M.I.A.M.I., his debut album, mixes crunk beats, many of them from Lil Jon, with Latin rhythms and Spanish phrases. It made him a star of Miami hip-hop before he moved toward worldwide pop hits."
   },
   {
+    "id": "lloyd-banks-the-hunger-for-more",
+    "title": "The Hunger for More",
+    "artist": "Lloyd Banks",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lloyd Banks is an American rapper from Queens, New York, and a member of G-Unit. The Hunger for More, his debut album, debuted at number one in America. It includes \"On Fire\", produced by Eminem, and \"Karma\"."
+  },
+  {
     "id": "jay-z-the-black-album",
     "title": "The Black Album",
     "artist": "Jay-Z",
@@ -17647,6 +17677,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "T.I. is an American rapper from Atlanta, Georgia. Trap Muzik, his second album, helped popularize trap music, a style of Southern rap about street life. It includes \"Rubber Band Man\" and \"24's\", and its success made him a star of the Atlanta rap scene."
+  },
+  {
+    "id": "the-diplomats-diplomatic-immunity",
+    "title": "Diplomatic Immunity",
+    "artist": "The Diplomats",
+    "releaseDate": "2003",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Diplomats, also known as Dipset, are an American hip-hop group from Harlem led by Cam'ron with Juelz Santana and Jim Jones. Diplomatic Immunity, their debut album, has soulful, sped-up samples and bold, flashy rhymes. It includes \"Dipset Anthem\"."
+  },
+  {
+    "id": "g-unit-beg-for-mercy",
+    "title": "Beg for Mercy",
+    "artist": "G-Unit",
+    "releaseDate": "2003",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "G-Unit are an American hip-hop group from Queens, New York, led by 50 Cent with Lloyd Banks and Young Buck. Beg for Mercy, their debut album, came out at the height of 50 Cent's fame. It includes \"Stunt 101\" and \"Wanna Get to Know You\"."
+  },
+  {
+    "id": "chingy-jackpot",
+    "title": "Jackpot",
+    "artist": "Chingy",
+    "releaseDate": "2003",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chingy is an American rapper from St. Louis, Missouri, signed to Ludacris's label Disturbing tha Peace. Jackpot, his debut album, has bouncy Midwest party rap. It includes \"Right Thurr\" and \"Holidae In\" with Ludacris and Snoop Dogg."
   },
   {
     "id": "talib-kweli-quality",
@@ -18689,6 +18749,26 @@ window.DJ_ALBUMS = [
     "history": "DMX was an American rapper from Yonkers, New York, known for his growling voice and intense, emotional style. Flesh of My Flesh, Blood of My Blood was his second album of 1998, after his debut earlier that year. It debuted at number one, and its cover, showing him covered in blood, caused controversy."
   },
   {
+    "id": "beastie-boys-hello-nasty",
+    "title": "Hello Nasty",
+    "artist": "Beastie Boys",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Beastie Boys were an American hip-hop group from New York City. Hello Nasty, their first album with DJ Mix Master Mike, mixes rap with electro, funk and bossa nova. It includes \"Intergalactic\", with its robot-voice chorus, and it won Grammy Awards."
+  },
+  {
+    "id": "pras-ghetto-supastar",
+    "title": "Ghetto Supastar",
+    "artist": "Pras",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pras is an American rapper from Brooklyn and a member of the Fugees. Ghetto Supastar, his debut solo album, includes its title track with Ol' Dirty Bastard and singer Mýa, which uses the melody of \"Islands in the Stream\" and became a worldwide hit."
+  },
+  {
     "id": "company-flow-funcrusher-plus",
     "title": "Funcrusher Plus",
     "artist": "Company Flow",
@@ -19579,6 +19659,16 @@ window.DJ_ALBUMS = [
     "history": "Pete Rock & CL Smooth were an American hip-hop duo from Mount Vernon, New York. The Main Ingredient, their second and last album together, is built on Pete Rock's warm, jazzy soul samples. It includes \"I Got a Love\" and \"Take You There\"."
   },
   {
+    "id": "fugees-blunted-on-reality",
+    "title": "Blunted on Reality",
+    "artist": "Fugees",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fugees were an American hip-hop group from New Jersey with Lauryn Hill, Wyclef Jean and Pras. Blunted on Reality, their debut album, was not a big success, and their record label had pushed them toward a harder sound. Two years later their album The Score made them stars."
+  },
+  {
     "id": "snoop-doggy-dogg-doggystyle",
     "title": "Doggystyle",
     "artist": "Snoop Doggy Dogg",
@@ -19787,6 +19877,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Queen Latifah is an American rapper, singer and actor from New Jersey. Black Reign mixes hip-hop with R&B and reggae and was dedicated to her brother, who had died in an accident. It includes \"U.N.I.T.Y.\", a song against disrespect toward women, which won a Grammy Award."
+  },
+  {
+    "id": "naughty-by-nature-19-naughty-iii",
+    "title": "19 Naughty III",
+    "artist": "Naughty by Nature",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Naughty by Nature are an American hip-hop trio from East Orange, New Jersey, led by rapper Treach. 19 Naughty III includes \"Hip Hop Hooray\", a party anthem famous for its crowd-waving chorus, and it became one of their most successful albums."
   },
   {
     "id": "dr-dre-the-chronic",
@@ -20087,6 +20187,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ice-T is an American rapper and actor from New Jersey who grew up in Los Angeles. O.G. Original Gangster is one of his best-known albums, mixing West Coast gangsta rap with social commentary. It includes the title track and \"New Jack Hustle\", and introduced his metal band Body Count on one song."
+  },
+  {
+    "id": "public-enemy-apocalypse-91-the-enemy-strikes-black",
+    "title": "Apocalypse 91... The Enemy Strikes Black",
+    "artist": "Public Enemy",
+    "releaseDate": "1991",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Public Enemy are an American hip-hop group from Long Island led by Chuck D and Flavor Flav. Apocalypse 91 has angry, political songs about racism and injustice. It includes \"Can't Truss It\", \"By the Time I Get to Arizona\" and a new version of \"Bring the Noise\" with the metal band Anthrax."
+  },
+  {
+    "id": "heavy-d-and-the-boyz-peaceful-journey",
+    "title": "Peaceful Journey",
+    "artist": "Heavy D & the Boyz",
+    "releaseDate": "1991",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Heavy D was an American rapper from Mount Vernon, New York, known for his smooth, friendly style. Peaceful Journey mixes rap with new jack swing and R&B. It includes \"Now That We Found Love\", a cover of the O'Jays song that became a big international hit."
   },
   {
     "id": "brand-nubian-one-for-all",
@@ -20627,6 +20747,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Mantronix were a hip-hop duo from New York of producer Kurtis Mantronik, born in Jamaica, and rapper MC Tee. The Album is built on hard, programmed drum machine beats, scratches and electronic sounds. Songs like \"Fresh Is the Word\" influenced hip-hop, electro and later house and techno producers."
+  },
+  {
+    "id": "run-dmc-king-of-rock",
+    "title": "King of Rock",
+    "artist": "Run-DMC",
+    "releaseDate": "1985",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Run-DMC were an American hip-hop group from Hollis, Queens, with Run, DMC and DJ Jam Master Jay. King of Rock mixes rap with loud rock guitars, especially on its title track. The group's mix of rap and rock helped bring hip-hop to rock radio and MTV."
   },
   {
     "id": "whodini-escape",
