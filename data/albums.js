@@ -24056,7 +24056,7 @@ window.DJ_ALBUMS = [
     "genre": "Electronic",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "White Noise was a project of American musician David Vorhaus with Delia Derbyshire and Brian Hodgson of the BBC Radiophonic Workshop, who created the Doctor Who theme sound. An Electric Storm was built from cut-up tape loops and early synthesizers, mixing psychedelic pop with spooky sound collage. It became a cult classic."
+    "history": "White Noise was a project of American musician David Vorhaus with Delia Derbyshire and Brian Hodgson of the BBC Radiophonic Workshop; Derbyshire had realized the famous electronic Doctor Who theme. An Electric Storm was built from cut-up tape loops and early synthesizers, mixing psychedelic pop with spooky sound collage. It became a cult classic."
   },
   {
     "id": "terry-riley-a-rainbow-in-curved-air",
@@ -33539,6 +33539,16 @@ window.DJ_ALBUMS = [
     "history": "HammerFall are a Swedish power metal band from Gothenburg led by singer Joacim Cans and guitarist Oscar Dronjak. Their debut Glory to the Brave revived traditional heavy metal at a time when it was out of fashion, with songs about knights and battles. It inspired a new wave of European power metal."
   },
   {
+    "id": "arcturus-la-masquerade-infernale",
+    "title": "La Masquerade Infernale",
+    "artist": "Arcturus",
+    "releaseDate": "1997",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Arcturus are a Norwegian band with members from the black metal scene, including drummer Hellhammer of Mayhem and singer Garm of Ulver. La Masquerade Infernale mixes metal with opera, classical music, electronic sounds and theatrical vocals. It is a landmark of avant-garde metal."
+  },
+  {
     "id": "type-o-negative-october-rust",
     "title": "October Rust",
     "artist": "Type O Negative",
@@ -33759,6 +33769,16 @@ window.DJ_ALBUMS = [
     "history": "Monster Magnet are an American band from New Jersey led by Dave Wyndorf, mixing stoner rock, space rock and heavy metal. Dopes to Infinity is a big, psychedelic record inspired by comics and science fiction. Its single \"Negasonic Teenage Warhead\" gave its name to a Marvel comics character who later appeared in the film Deadpool."
   },
   {
+    "id": "ved-buens-ende-written-in-waters",
+    "title": "Written in Waters",
+    "artist": "Ved Buens Ende",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ved Buens Ende were a Norwegian band from Oslo with members who also played in Dodheimsgard and Aura Noir. Written in Waters, their only album, mixes black metal with jazz-like dissonant chords, clean vocals and odd rhythms. It became a key influence on avant-garde black metal."
+  },
+  {
     "id": "korn-korn",
     "title": "Korn",
     "artist": "Korn",
@@ -33869,6 +33889,16 @@ window.DJ_ALBUMS = [
     "history": "Tiamat are a Swedish band led by Johan Edlund who started in death metal and moved to gothic and atmospheric sounds. Wildhoney is a dreamy, psychedelic album influenced by Pink Floyd, with flowing tracks and soft vocals. It is often called their masterpiece."
   },
   {
+    "id": "thergothon-stream-from-the-heavens",
+    "title": "Stream from the Heavens",
+    "artist": "Thergothon",
+    "releaseDate": "1994",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Thergothon were a band from Espoo, Finland, inspired by the horror stories of H.P. Lovecraft. Stream from the Heavens, their only album, is extremely slow, with deep growls, droning keyboards and mournful guitars. It is credited as one of the first albums of funeral doom metal."
+  },
+  {
     "id": "sepultura-chaos-a-d",
     "title": "Chaos A.D.",
     "artist": "Sepultura",
@@ -33957,6 +33987,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Angra are a Brazilian power metal band from São Paulo whose first singer was Andre Matos. Angels Cry mixes fast, melodic metal with classical music and Brazilian rhythms. It includes a cover of Kate Bush's \"Wuthering Heights\" and made them stars in Brazil and Japan."
+  },
+  {
+    "id": "demilich-nespithe",
+    "title": "Nespithe",
+    "artist": "Demilich",
+    "releaseDate": "1993",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Demilich were a Finnish death metal band led by guitarist and singer Antti Boman, known for his extremely low, belching vocals. Nespithe, their only album, has strange, twisting riffs, odd rhythms and very long song titles. Little noticed at first, it later became a cult favorite and influenced modern technical death metal."
+  },
+  {
+    "id": "disembowelment-transcendence-into-the-peripheral",
+    "title": "Transcendence into the Peripheral",
+    "artist": "Disembowelment",
+    "releaseDate": "1993",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Disembowelment were a band from Melbourne, Australia. Their only album, released by Relapse Records, mixes very fast grindcore blasts with extremely slow, crushing doom and dreamy, ethereal passages. It was ahead of its time and influenced later funeral doom and atmospheric metal bands."
   },
   {
     "id": "rage-against-the-machine-rage-against-the-machine",
@@ -34129,6 +34179,16 @@ window.DJ_ALBUMS = [
     "history": "Dismember were a Swedish death metal band from Stockholm. Their debut, recorded at Sunlight Studio, has the buzzsaw guitar tone of the Swedish death metal scene. It was famously taken to court in Britain for its gory lyrics, but the band won."
   },
   {
+    "id": "confessor-condemned",
+    "title": "Condemned",
+    "artist": "Confessor",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Confessor were a band from Raleigh, North Carolina, released by the British label Earache. Condemned mixes slow, heavy doom metal with complicated, unusual drumming and singer Scott Jeffreys's very high voice. Its strange style made it a cult favorite of technical doom metal."
+  },
+  {
     "id": "slayer-seasons-in-the-abyss",
     "title": "Seasons in the Abyss",
     "artist": "Slayer",
@@ -34187,6 +34247,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Deicide are a death metal band from Tampa, Florida, led by singer and bassist Glen Benton, famous for branding an upside-down cross on his forehead. Their debut is fast, brutal and fiercely anti-Christian. It was one of the best-selling death metal albums of its time and helped make Florida the center of death metal."
+  },
+  {
+    "id": "winter-into-darkness",
+    "title": "Into Darkness",
+    "artist": "Winter",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Winter were a band from New York who mixed death metal and doom with the heaviness of Celtic Frost and the bleakness of hardcore punk. Into Darkness, their only album, is extremely slow, heavy and gloomy. It became a cult classic and an important influence on death-doom and sludge."
+  },
+  {
+    "id": "psychotic-waltz-a-social-grace",
+    "title": "A Social Grace",
+    "artist": "Psychotic Waltz",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Psychotic Waltz were a progressive metal band from San Diego with singer Devon Graves, who also played flute. A Social Grace, first released on their own, mixes complex metal riffs with psychedelic moods, flute and odd time signatures. It became a cult classic of progressive metal."
   },
   {
     "id": "godflesh-streetcleaner",
@@ -34297,6 +34377,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Pestilence were a Dutch band from Enschede led by guitarist Patrick Mameli. Consuming Impulse moved them from thrash into brutal death metal, with Martin van Drunen's harsh vocals and gory lyrics. They later mixed death metal with jazz fusion on Testimony of the Ancients and Spheres."
+  },
+  {
+    "id": "watchtower-control-and-resistance",
+    "title": "Control and Resistance",
+    "artist": "Watchtower",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Watchtower were a band from Austin, Texas, known for playing extremely complex metal with jazz-like rhythms and harmonies. Control and Resistance, with singer Alan Tecchio and guitarist Ron Jarzombek, is a landmark of technical progressive metal that influenced bands like Dream Theater."
   },
   {
     "id": "bathory-blood-fire-death",
@@ -34417,6 +34507,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Crimson Glory were an American heavy metal band from Florida whose members wore silver masks. Transcendence features the soaring high voice of singer Midnight and mixes power metal with progressive songwriting. Songs like \"Lost Reflection\" made it a cult classic of 1980s metal."
+  },
+  {
+    "id": "sabbat-history-of-a-time-to-come",
+    "title": "History of a Time to Come",
+    "artist": "Sabbat",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sabbat were an English thrash metal band from Nottingham whose singer, Martin Walkyier, wrote poetic lyrics about paganism, folklore and religion. History of a Time to Come is fast, dramatic thrash. Guitarist Andy Sneap later became a famous metal producer and joined Judas Priest on tour."
   },
   {
     "id": "napalm-death-scum",
