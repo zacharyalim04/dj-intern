@@ -33239,6 +33239,16 @@ window.DJ_ALBUMS = [
     "history": "Jon Pardi is a singer from Dixon, California, known for his traditional honky-tonk style. California Sunrise includes \"Head Over Boots\" and \"Dirt on My Boots\", both number-one country hits. His fiddle and steel guitar sound stood out from the pop-country of the time."
   },
   {
+    "id": "hiss-golden-messenger-heart-like-a-levee",
+    "title": "Heart Like a Levee",
+    "artist": "Hiss Golden Messenger",
+    "releaseDate": "2016",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hiss Golden Messenger is the project of M.C. Taylor, an American singer and songwriter based in North Carolina. Heart Like a Levee mixes folk, country, soul and gospel with warm, rolling grooves. Its songs about family, faith, work and being away from home on tour won wide praise from critics."
+  },
+  {
     "id": "thomas-rhett-tangled-up",
     "title": "Tangled Up",
     "artist": "Thomas Rhett",
@@ -33659,6 +33669,26 @@ window.DJ_ALBUMS = [
     "history": "Dierks Bentley is an American country singer from Arizona who became a mainstream star in the 2000s. Up on the Ridge was a turn away from radio country toward bluegrass, with guests including Del McCoury, the Punch Brothers, Alison Krauss and Kris Kristofferson. Critics praised his bold change of direction."
   },
   {
+    "id": "anais-mitchell-hadestown",
+    "title": "Hadestown",
+    "artist": "Anaïs Mitchell",
+    "releaseDate": "2010",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Anaïs Mitchell is an American singer and songwriter from Vermont. Hadestown is a folk opera retelling the Greek myth of Orpheus and Eurydice, with guests including Justin Vernon of Bon Iver, Ani DiFranco and Greg Brown. It later grew into a Broadway musical that won the Tony Award for Best Musical."
+  },
+  {
+    "id": "mountain-man-made-the-harbor",
+    "title": "Made the Harbor",
+    "artist": "Mountain Man",
+    "releaseDate": "2010",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mountain Man are an American folk trio of women singers who met at Bennington College in Vermont. Made the Harbor was their debut album and is built mostly on their bare, close three-part harmonies, with little or no instruments. Its simple, old-time sound won praise from critics and folk fans."
+  },
+  {
     "id": "mumford-and-sons-sigh-no-more",
     "title": "Sigh No More",
     "artist": "Mumford & Sons",
@@ -33769,6 +33799,16 @@ window.DJ_ALBUMS = [
     "history": "The SteelDrivers are an American bluegrass band from Nashville. Their first lead singer was Chris Stapleton, who later became a major country star. Their debut album mixes traditional bluegrass instruments with dark, bluesy songs and Stapleton's raw, soulful voice. It brought them attention far outside bluegrass circles."
   },
   {
+    "id": "the-low-anthem-oh-my-god-charlie-darwin",
+    "title": "Oh My God, Charlie Darwin",
+    "artist": "The Low Anthem",
+    "releaseDate": "2008",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Low Anthem are an American folk band from Providence, Rhode Island, known for playing many old and unusual instruments. Oh My God, Charlie Darwin mixes soft, hushed falsetto songs with rough, bluesy stompers, and its lyrics deal with faith, nature and survival. It brought them international attention."
+  },
+  {
     "id": "carrie-underwood-carnival-ride",
     "title": "Carnival Ride",
     "artist": "Carrie Underwood",
@@ -33847,6 +33887,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Alela Diane is a singer-songwriter from Nevada City, California, the same town as Joanna Newsom. Her debut was first self-released, then reissued by the Holocene label. It is simple, haunting folk sung over acoustic guitar, and her clear voice and old-fashioned style were often compared to traditional Appalachian music."
+  },
+  {
+    "id": "josh-ritter-the-animal-years",
+    "title": "The Animal Years",
+    "artist": "Josh Ritter",
+    "releaseDate": "2006",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Josh Ritter is an American singer and songwriter from Moscow, Idaho, known for literary, detailed lyrics. The Animal Years mixes folk, rock and country with songs about America, war and faith. It includes \"Girl in the War\" and the long, wordy \"Thin Blue Flame\", and critics praised it as his breakthrough."
   },
   {
     "id": "carrie-underwood-some-hearts",
@@ -35169,6 +35219,16 @@ window.DJ_ALBUMS = [
     "history": "Joan Armatrading is a British singer-songwriter born on the Caribbean island of Saint Kitts and raised in Birmingham, England. Her self-titled album, produced by Glyn Johns, mixes folk, rock and soul with her rich, deep voice. It includes \"Love and Affection\", her best-known song."
   },
   {
+    "id": "red-sovine-teddy-bear",
+    "title": "Teddy Bear",
+    "artist": "Red Sovine",
+    "releaseDate": "1976",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Red Sovine was an American country singer from West Virginia, famous for spoken-word songs about truck drivers. Teddy Bear includes the title song, a tearjerker about a disabled boy who talks to truckers on his CB radio, which became a number-one country hit during the CB craze of the 1970s."
+  },
+  {
     "id": "bob-dylan-blood-on-the-tracks",
     "title": "Blood on the Tracks",
     "artist": "Bob Dylan",
@@ -35277,6 +35337,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Old & In the Way were a bluegrass band with Jerry Garcia of the Grateful Dead on banjo, mandolinist David Grisman, singer Peter Rowan and fiddler Vassar Clements. This live album was recorded in San Francisco in 1973. For many years it was the best-selling bluegrass album ever and introduced rock fans to bluegrass."
+  },
+  {
+    "id": "c-w-mccall-black-bear-road",
+    "title": "Black Bear Road",
+    "artist": "C.W. McCall",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "C.W. McCall was a character created by Bill Fries, an American advertising man from Iowa, first for bread commercials. Black Bear Road includes \"Convoy\", a talking song full of CB radio slang about truckers banding together against the police. It became a number-one hit and sparked a CB radio craze and a movie."
   },
   {
     "id": "dolly-parton-jolene",
@@ -36509,6 +36579,16 @@ window.DJ_ALBUMS = [
     "history": "Skeeter Davis was an American country singer from Kentucky who first recorded in a duo called the Davis Sisters. The End of the World includes the title song, a heartbroken ballad asking why the world keeps going after a breakup. It became a huge hit on the country, pop and R&B charts and has been covered many times."
   },
   {
+    "id": "bill-anderson-still",
+    "title": "Still",
+    "artist": "Bill Anderson",
+    "releaseDate": "1963",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bill Anderson is an American country singer and songwriter from South Carolina, raised in Georgia, nicknamed Whisperin' Bill for his soft, half-spoken vocal style. The title song of Still, a gentle recitation about lost love, became a big country and pop hit. He also wrote hits for many other country singers."
+  },
+  {
     "id": "peter-paul-and-mary-peter-paul-and-mary",
     "title": "Peter, Paul and Mary",
     "artist": "Peter, Paul and Mary",
@@ -36537,6 +36617,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Lester Flatt and Earl Scruggs had played in Bill Monroe's band, where Scruggs' fast, three-finger banjo picking helped define bluegrass. Foggy Mountain Banjo is an instrumental album built around his playing. Their music later reached millions through the TV show The Beverly Hillbillies and the film Bonnie and Clyde."
+  },
+  {
+    "id": "jimmy-dean-big-bad-john-and-other-fabulous-songs-and-tales",
+    "title": "Big Bad John and Other Fabulous Songs and Tales",
+    "artist": "Jimmy Dean",
+    "releaseDate": "1961",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jimmy Dean was an American country singer and TV host from Texas, later famous for his sausage brand. This album includes \"Big Bad John\", a spoken story song about a huge, quiet miner who saves his fellow workers in a mine collapse. It became a number-one pop hit and won a Grammy."
   },
   {
     "id": "joan-baez-joan-baez",
@@ -36657,6 +36747,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Harry Belafonte was a singer and actor from Harlem, with family from Jamaica. Calypso, his album of Caribbean folk songs, includes \"Day-O (The Banana Boat Song)\" and \"Jamaica Farewell\". It was the first album by a single artist to sell over a million copies, and Belafonte became a leading civil rights activist."
+  },
+  {
+    "id": "jean-shepard-songs-of-a-love-affair",
+    "title": "Songs of a Love Affair",
+    "artist": "Jean Shepard",
+    "releaseDate": "1956",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jean Shepard was an American country singer from Oklahoma, raised in California, and one of the first women to succeed in honky-tonk music. Songs of a Love Affair tells the story of a marriage broken by cheating, with one side from the wife's view and the other from the other woman's view. It is often called one of country's first concept albums."
   },
   {
     "id": "lead-belly-last-sessions",
