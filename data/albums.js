@@ -16989,6 +16989,16 @@ window.DJ_ALBUMS = [
     "history": "The War on Drugs are a Philadelphia band led by Adam Granduciel. He made Lost in the Dream while struggling with depression and anxiety after a breakup, spending months perfecting its sound. Its long, driving songs recall Bruce Springsteen and Dire Straits, and \"Red Eyes\" became a hit."
   },
   {
+    "id": "perfume-genius-too-bright",
+    "title": "Too Bright",
+    "artist": "Perfume Genius",
+    "releaseDate": "2014",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Perfume Genius is Mike Hadreas, a singer from Seattle. Too Bright is bolder and angrier than his earlier quiet piano songs. Its single \"Queen\" is a defiant song about being gay, with the line \"No family is safe when I sashay\". It was produced with Adrian Utley of Portishead."
+  },
+  {
     "id": "lorde-pure-heroine",
     "title": "Pure Heroine",
     "artist": "Lorde",
@@ -17179,6 +17189,46 @@ window.DJ_ALBUMS = [
     "history": "Destroyer is the project of Dan Bejar from Vancouver, who is also a member of The New Pornographers. Kaputt surprised fans by turning to smooth 1980s soft rock, with saxophones, trumpets and synths. Critics named it one of the best albums of the year."
   },
   {
+    "id": "st-vincent-strange-mercy",
+    "title": "Strange Mercy",
+    "artist": "St. Vincent",
+    "releaseDate": "2011",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "St. Vincent is Annie Clark, a guitarist and singer from Texas who had played with the Polyphonic Spree and Sufjan Stevens. Strange Mercy mixes beautiful, gentle melodies with harsh, distorted guitar. Songs like \"Cruel\" and \"Cheerleader\" established her as one of the most inventive musicians of her generation."
+  },
+  {
+    "id": "yuck-yuck",
+    "title": "Yuck",
+    "artist": "Yuck",
+    "releaseDate": "2011",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Yuck were a London band formed by Daniel Blumberg and Max Bloom, both former members of Cajun Dance Party. Their debut album revives the fuzzy, catchy guitar sound of 90s bands like Dinosaur Jr., Teenage Fanclub and Sonic Youth. \"Get Away\" and \"The Wall\" made it a favorite among indie fans."
+  },
+  {
+    "id": "wye-oak-civilian",
+    "title": "Civilian",
+    "artist": "Wye Oak",
+    "releaseDate": "2011",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Wye Oak are a duo from Baltimore: Jenn Wasner on vocals and guitar and Andy Stack on drums and keyboards, played at the same time. Civilian mixes folk with loud, crashing guitar. Its title track was used in the TV show The Walking Dead, which brought them many new listeners."
+  },
+  {
+    "id": "cymbals-eat-guitars-lenses-alien",
+    "title": "Lenses Alien",
+    "artist": "Cymbals Eat Guitars",
+    "releaseDate": "2011",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cymbals Eat Guitars were a band from Staten Island, New York, led by Joseph D'Agostino. Their second album, produced by John Agnello, is noisy and ambitious, opening with the eight-minute \"Rifle Eyesight (Proper Name)\". Its sound recalls 90s bands like Pavement and Built to Spill."
+  },
+  {
     "id": "women-public-strain",
     "title": "Public Strain",
     "artist": "Women",
@@ -17319,6 +17369,36 @@ window.DJ_ALBUMS = [
     "history": "Animal Collective grew up in Baltimore and named this album after an outdoor concert venue in Maryland. It mixes psychedelic pop with electronic loops and Beach Boys-style harmonies. \"My Girls,\" written by Panda Bear, is about wanting nothing more than a home for his wife and daughter. It became the band's most popular album and was released early after a leak."
   },
   {
+    "id": "the-antlers-hospice",
+    "title": "Hospice",
+    "artist": "The Antlers",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Antlers are a Brooklyn band led by Peter Silberman. Hospice is a concept album about a hospice worker caring for a young woman dying of bone cancer, a metaphor for an emotionally abusive relationship. First self-released, its slow, swelling songs became one of the most emotional indie albums of the decade."
+  },
+  {
+    "id": "dirty-projectors-bitte-orca",
+    "title": "Bitte Orca",
+    "artist": "Dirty Projectors",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dirty Projectors are a Brooklyn band led by David Longstreth. Bitte Orca mixes indie rock with African guitar styles, R&B and complex vocal harmonies, sung by Amber Coffman and Angel Deradoorian. \"Stillness Is the Move\" was later covered by Solange, and the album was widely praised as one of the best of 2009."
+  },
+  {
+    "id": "bombay-bicycle-club-i-had-the-blues-but-i-shook-them-loose",
+    "title": "I Had the Blues But I Shook Them Loose",
+    "artist": "Bombay Bicycle Club",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Bombay Bicycle Club are a London band who formed while still at school. Their debut album is energetic indie rock with jangly guitars and Jack Steadman's shaky voice. Songs like \"Always Like This\" were hits on British radio, and the band later moved toward folk and electronic sounds."
+  },
+  {
     "id": "vampire-weekend-vampire-weekend",
     "title": "Vampire Weekend",
     "artist": "Vampire Weekend",
@@ -17347,6 +17427,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Grouper is the project of Liz Harris, from Portland, Oregon, who grew up in a commune in the San Francisco Bay Area. Dragging a Dead Deer Up a Hill features hazy voice and acoustic guitar buried in reverb, like songs heard through fog. The album is quieter and more song-like than her earlier drones, and it is often recommended as an entry point to her work."
+  },
+  {
+    "id": "frightened-rabbit-the-midnight-organ-fight",
+    "title": "The Midnight Organ Fight",
+    "artist": "Frightened Rabbit",
+    "releaseDate": "2008",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Frightened Rabbit were a Scottish band led by singer Scott Hutchison. The Midnight Organ Fight was written after a painful breakup, and its lyrics are brutally honest and full of dark humor. Songs like \"The Modern Leper\" and \"Keep Yourself Warm\" made it a cult classic. Hutchison died by suicide in 2018."
+  },
+  {
+    "id": "los-campesinos-hold-on-now-youngster",
+    "title": "Hold On Now, Youngster...",
+    "artist": "Los Campesinos!",
+    "releaseDate": "2008",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Los Campesinos! are a band formed at Cardiff University in Wales. Their debut album is chaotic, joyful indie pop with glockenspiels, violins and shouted gang vocals. Gareth Campesinos's lyrics are witty and self-mocking about love and youth. Songs like \"You! Me! Dancing!\" became indie disco classics."
   },
   {
     "id": "radiohead-in-rainbows",
@@ -17409,6 +17509,16 @@ window.DJ_ALBUMS = [
     "history": "Arcade Fire recorded much of Neon Bible in a former church they bought in Farnham, Quebec, using its pipe organ. The album is darker than Funeral, about fear, religion and the media in post-9/11 America. \"No Cars Go\" and \"Intervention\" are among its best-known songs."
   },
   {
+    "id": "of-montreal-hissing-fauna-are-you-the-destroyer",
+    "title": "Hissing Fauna, Are You the Destroyer?",
+    "artist": "of Montreal",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "of Montreal are a band from Athens, Georgia, led by Kevin Barnes. Hissing Fauna was written during Barnes's depression and the breakdown of his marriage. It mixes funky, glam-rock dance music with painful lyrics, including the 12-minute \"The Past Is a Grotesque Animal\", and it was widely praised."
+  },
+  {
     "id": "joanna-newsom-ys",
     "title": "Ys",
     "artist": "Joanna Newsom",
@@ -17457,6 +17567,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "TV on the Radio are a band from Brooklyn who mix rock, soul, electronic sounds and doo-wop harmonies. Return to Cookie Mountain includes \"Wolf Like Me,\" and David Bowie sings backing vocals on \"Province.\" Critics named it one of the best albums of the 2000s."
+  },
+  {
+    "id": "neko-case-fox-confessor-brings-the-flood",
+    "title": "Fox Confessor Brings the Flood",
+    "artist": "Neko Case",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Neko Case is a singer from Virginia who also sings with the New Pornographers. Fox Confessor Brings the Flood mixes alternative country with dark folk tales and strange imagery. Her powerful voice is backed by members of Calexico and The Band's Garth Hudson. It became her first album to reach the Billboard top 100."
   },
   {
     "id": "wolf-parade-apologies-to-the-queen-mary",
@@ -17559,6 +17679,16 @@ window.DJ_ALBUMS = [
     "history": "Clap Your Hands Say Yeah are a band led by Alec Ounsworth, who met at college in Connecticut. They self-released their debut album without a label, and it became famous through music blogs, selling tens of thousands of copies. It includes \"The Skin of My Yellow Country Teeth.\""
   },
   {
+    "id": "deerhoof-the-runners-four",
+    "title": "The Runners Four",
+    "artist": "Deerhoof",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Deerhoof are a San Francisco band with Japanese singer Satomi Matsuzaki. The Runners Four is a long double album of short, quirky songs that switch quickly between noise, pop melody and rock riffs. It was recorded in a rehearsal space with the band playing together, and many fans think it is their best album."
+  },
+  {
     "id": "interpol-antics",
     "title": "Antics",
     "artist": "Interpol",
@@ -17619,6 +17749,26 @@ window.DJ_ALBUMS = [
     "history": "Franz Ferdinand formed in Glasgow and named themselves after the archduke whose assassination started World War I. Their debut has danceable, angular guitar rock, and \"Take Me Out\" became one of the defining songs of the 2000s. It won the Mercury Prize."
   },
   {
+    "id": "rilo-kiley-more-adventurous",
+    "title": "More Adventurous",
+    "artist": "Rilo Kiley",
+    "releaseDate": "2004",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rilo Kiley were a Los Angeles band led by singer Jenny Lewis, a former child actor. More Adventurous mixes indie rock with country and soul. Songs like \"Portions for Foxes\" and \"It's a Hit\" were praised for Lewis's sharp lyrics. It was their first album on a major label, and Lewis later had a successful solo career."
+  },
+  {
+    "id": "the-walkmen-bows-arrows",
+    "title": "Bows + Arrows",
+    "artist": "The Walkmen",
+    "releaseDate": "2004",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Walkmen were a New York band formed from members of Jonathan Fire*Eater and the Recoys. Bows + Arrows includes \"The Rat\", a furious song with crashing drums and Hamilton Leithauser's raw, yelling vocals, about a bitter ex-friend. It is often named one of the best songs of the 2000s."
+  },
+  {
     "id": "sun-kil-moon-ghosts-of-the-great-highway",
     "title": "Ghosts of the Great Highway",
     "artist": "Sun Kil Moon",
@@ -17677,6 +17827,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Songs: Ohia was the project of Jason Molina, from Ohio, who wrote haunting songs about loneliness and darkness. The Magnolia Electric Co. was recorded live by Steve Albini with a full band, sounding like Neil Young and Crazy Horse. Molina later renamed his band after the album. He struggled with alcoholism and died in 2013 at 39."
+  },
+  {
+    "id": "cursive-the-ugly-organ",
+    "title": "The Ugly Organ",
+    "artist": "Cursive",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cursive are a band from Omaha, Nebraska, part of the Saddle Creek label scene along with Bright Eyes. The Ugly Organ is a dark concept album about a songwriter whose relationships are ruined by his art. Tim Kasher's screamed vocals and the band's use of cello made it an emo and indie rock landmark."
   },
   {
     "id": "broken-social-scene-you-forgot-it-in-people",
@@ -17879,6 +18039,16 @@ window.DJ_ALBUMS = [
     "history": "Built to Spill are a band from Boise, Idaho, led by singer and guitarist Doug Martsch, known for long, winding guitar solos. Keep It Like a Secret is tighter and catchier than their earlier work, including \"Carry the Zero\" and \"Center of the Universe.\" It is a classic of 1990s indie rock."
   },
   {
+    "id": "the-dismemberment-plan-emergency-and-i",
+    "title": "Emergency & I",
+    "artist": "The Dismemberment Plan",
+    "releaseDate": "1999",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Dismemberment Plan were a band from Washington, D.C. Emergency & I mixes indie rock with funk, electronic beats and hip-hop rhythms. Travis Morrison's lyrics are funny and anxious, about loneliness and city life, on songs like \"What Do You Want Me to Say?\". It is often listed among the best indie albums of its decade."
+  },
+  {
     "id": "silver-jews-american-water",
     "title": "American Water",
     "artist": "Silver Jews",
@@ -17947,6 +18117,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Cap'n Jazz were a band of teenagers in Chicago, including brothers Tim and Mike Kinsella, who played frantic, emotional punk. They broke up before their members turned 20, but their recordings were collected on Shmap'n Shmazz. Members went on to form American Football, Joan of Arc and the Promise Ring."
+  },
+  {
+    "id": "mercury-rev-deserter-s-songs",
+    "title": "Deserter's Songs",
+    "artist": "Mercury Rev",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mercury Rev are a band from Buffalo, New York. They were about to break up when they recorded Deserter's Songs in the Catskill Mountains. It mixes psychedelic rock with old-fashioned orchestral sounds, saws and theremins, and members of the Band appear. Singles like \"Goddess on a Hiway\" made it a surprise success."
   },
   {
     "id": "modest-mouse-the-lonesome-crowded-west",
@@ -18077,6 +18257,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Stereolab were formed in London by Tim Gane and French singer Lætitia Sadier. They mixed krautrock rhythms with 1960s lounge music and lyrics about Marxist politics, sung in French and English. Emperor Tomato Ketchup, named after a Japanese film, is one of their most popular albums."
+  },
+  {
+    "id": "tortoise-millions-now-living-will-never-die",
+    "title": "Millions Now Living Will Never Die",
+    "artist": "Tortoise",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tortoise are a Chicago band who mix rock instruments with jazz, dub, electronic music and minimalism. Their second album opens with \"Djed\", a 20-minute piece that keeps shifting through different sections. It helped define post-rock, a style that uses rock instruments without traditional songs."
   },
   {
     "id": "pulp-different-class",
@@ -18229,6 +18419,26 @@ window.DJ_ALBUMS = [
     "history": "Bedhead were a band from the Dallas area led by brothers Bubba and Matt Kadane. They used three guitars that start soft and repetitive and slowly build into waves of noise, with quiet, murmured vocals. WhatFunLifeWas, their debut, was released by the Texas indie label Trance Syndicate and is a touchstone of slowcore."
   },
   {
+    "id": "sebadoh-bakesale",
+    "title": "Bakesale",
+    "artist": "Sebadoh",
+    "releaseDate": "1994",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sebadoh were formed by Lou Barlow after he was kicked out of Dinosaur Jr. They were known for messy, homemade lo-fi recordings. Bakesale is their most polished and tuneful album, with Barlow's sad, honest love songs like \"Rebound\" and \"Magnet's Coil\". It became their best-selling record."
+  },
+  {
+    "id": "superchunk-foolish",
+    "title": "Foolish",
+    "artist": "Superchunk",
+    "releaseDate": "1994",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Superchunk are a band from Chapel Hill who also founded the indie label Merge Records. Foolish was written after singer Mac McCaughan and bassist Laura Ballance broke up as a couple, and it is darker and slower than their earlier punk-pop. Songs like \"Driveway to Driveway\" make it a fan favorite."
+  },
+  {
     "id": "mazzy-star-so-tonight-that-i-might-see",
     "title": "So Tonight That I Might See",
     "artist": "Mazzy Star",
@@ -18287,6 +18497,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Radiohead formed at Abingdon School near Oxford. Their debut, Pablo Honey, is a straightforward guitar rock album, but it includes \"Creep,\" a self-loathing song whose loud guitar crunches were added by Jonny Greenwood. \"Creep\" was a hit in Israel and the US before Britain, and the band grew to resent playing it."
+  },
+  {
+    "id": "archers-of-loaf-icky-mettle",
+    "title": "Icky Mettle",
+    "artist": "Archers of Loaf",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Archers of Loaf were a band from Chapel Hill, North Carolina, led by Eric Bachmann. Their debut on Alias Records is noisy, off-kilter indie rock with dissonant guitars and shouted, catchy choruses. \"Web in Front\" became their best-known song, and the album is a key record of 90s American indie rock."
+  },
+  {
+    "id": "the-breeders-last-splash",
+    "title": "Last Splash",
+    "artist": "The Breeders",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Breeders were formed by Kim Deal of the Pixies, with her twin sister Kelley Deal. Last Splash includes \"Cannonball\", a song with a famous bass line and distorted vocals that became a surprise hit. The album went platinum in the United States, much more successful than anything the Pixies had done."
+  },
+  {
+    "id": "belly-star",
+    "title": "Star",
+    "artist": "Belly",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Belly were a band from Rhode Island formed by Tanya Donelly, who had been in Throwing Muses and the Breeders. Their debut is dreamy, catchy guitar pop with dark, fairy-tale lyrics. The single \"Feed the Tree\" became a hit on alternative radio and MTV, and the album went gold."
   },
   {
     "id": "r-e-m-automatic-for-the-people",
