@@ -3429,6 +3429,16 @@ window.DJ_ALBUMS = [
     "history": "Peter Frampton is an English guitarist and singer who first played in the band Humble Pie. Frampton Comes Alive! is a double live album that became one of the best-selling live albums ever. It includes \"Show Me the Way\" and \"Do You Feel Like We Do\", where he uses a talk box to make his guitar talk."
   },
   {
+    "id": "be-bop-deluxe-sunburst-finish",
+    "title": "Sunburst Finish",
+    "artist": "Be-Bop Deluxe",
+    "releaseDate": "1976",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Be-Bop Deluxe were an English band led by guitarist and singer Bill Nelson. Sunburst Finish mixes glam rock with progressive rock and science-fiction themes, and is full of Nelson's flashy guitar playing. It includes \"Ships in the Night\", which became their biggest hit."
+  },
+  {
     "id": "patti-smith-horses",
     "title": "Horses",
     "artist": "Patti Smith",
@@ -3649,6 +3659,16 @@ window.DJ_ALBUMS = [
     "history": "Hatfield and the North were an English band from the Canterbury scene with bassist Richard Sinclair, guitarist Phil Miller, keyboardist Dave Stewart and drummer Pip Pyle. Their debut mixes jazz, rock, humor and soft vocals, and Robert Wyatt sings on one track. It is a favorite of Canterbury fans."
   },
   {
+    "id": "cockney-rebel-the-psychomodo",
+    "title": "The Psychomodo",
+    "artist": "Cockney Rebel",
+    "releaseDate": "1974",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cockney Rebel were an English band from London led by singer Steve Harley, known for his theatrical style. The Psychomodo mixes glam rock with violin, keyboards and cabaret drama, without a lead guitarist. It includes \"Mr. Soft\" and was a hit in the UK."
+  },
+  {
     "id": "the-who-quadrophenia",
     "title": "Quadrophenia",
     "artist": "The Who",
@@ -3807,6 +3827,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Henry Cow were an English avant-garde rock band formed at Cambridge University by guitarist Fred Frith and Tim Hodgkinson. Legend, their debut on the Virgin label, mixes rock with jazz, contemporary classical music and improvisation. Its cover shows a painted sock, which became the band's symbol."
+  },
+  {
+    "id": "mott-the-hoople-mott",
+    "title": "Mott",
+    "artist": "Mott the Hoople",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mott the Hoople were an English rock band led by Ian Hunter, who had been saved from breaking up when David Bowie gave them \"All the Young Dudes\". Mott, their next album, is about life in a rock band and fading fame. It includes \"All the Way from Memphis\" and \"Honaloochie Boogie\"."
   },
   {
     "id": "lou-reed-transformer",
@@ -4199,6 +4229,16 @@ window.DJ_ALBUMS = [
     "history": "Link Wray was an American guitarist from North Carolina whose 1958 instrumental \"Rumble\" helped invent the power chord. His 1971 album was recorded in a converted chicken shed on his family's farm in Maryland. It mixes rock, country, blues and gospel, and was a surprise rediscovery."
   },
   {
+    "id": "roy-harper-stormcock",
+    "title": "Stormcock",
+    "artist": "Roy Harper",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Roy Harper is an English singer-songwriter and guitarist admired by Led Zeppelin, who named \"Hats Off to (Roy) Harper\" after him. Stormcock has just four long songs with complex acoustic guitar, orchestra and angry, poetic lyrics. Jimmy Page plays guitar on it under a fake name."
+  },
+  {
     "id": "led-zeppelin-led-zeppelin-iii",
     "title": "Led Zeppelin III",
     "artist": "Led Zeppelin",
@@ -4389,6 +4429,26 @@ window.DJ_ALBUMS = [
     "history": "The Groundhogs were an English blues rock trio led by guitarist and singer Tony McPhee. Thank Christ for the Bomb is a concept album about war, alienation and modern life, mixing heavy blues with progressive rock. It reached the top ten in the UK."
   },
   {
+    "id": "the-move-shazam",
+    "title": "Shazam",
+    "artist": "The Move",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Move were an English band from Birmingham led by songwriter Roy Wood, who had many British pop hits in the 1960s. Shazam is heavier and more ambitious, with long, loud versions of their own songs and covers. Wood and later member Jeff Lynne went on to form Electric Light Orchestra."
+  },
+  {
+    "id": "syd-barrett-the-madcap-laughs",
+    "title": "The Madcap Laughs",
+    "artist": "Syd Barrett",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Syd Barrett was an English singer and guitarist who founded Pink Floyd and wrote most of their first album before leaving the band because of his mental health. The Madcap Laughs, partly produced by Roger Waters and David Gilmour, is fragile, strange and sometimes broken. It became a cult classic."
+  },
+  {
     "id": "the-rolling-stones-let-it-bleed",
     "title": "Let It Bleed",
     "artist": "The Rolling Stones",
@@ -4557,6 +4617,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "High Tide were an English band from London with guitarist Tony Hill and violinist Simon House, who later joined Hawkwind. Sea Shanties is loud, heavy and psychedelic, with distorted guitar and electric violin swirling together. It is now seen as an early example of heavy metal and progressive rock."
+  },
+  {
+    "id": "kevin-ayers-joy-of-a-toy",
+    "title": "Joy of a Toy",
+    "artist": "Kevin Ayers",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kevin Ayers was an English singer and songwriter and a founder of Soft Machine. Joy of a Toy, his first solo album, is whimsical and playful, mixing psychedelic pop with jazz and his deep, lazy voice. His Soft Machine bandmates Robert Wyatt and Mike Ratledge play on it."
   },
   {
     "id": "the-rolling-stones-beggars-banquet",
@@ -4747,6 +4817,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Pretty Things were an English band from London who started as a wild R&B group. S.F. Sorrow, recorded at Abbey Road Studios, is one of the first rock operas, telling the life story of a man named Sebastian F. Sorrow. It came out before The Who's Tommy and influenced it."
+  },
+  {
+    "id": "family-music-in-a-doll-s-house",
+    "title": "Music in a Doll's House",
+    "artist": "Family",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Family were an English band from Leicester led by singer Roger Chapman, famous for his strange, shaking vibrato. Their debut, produced by Dave Mason of Traffic, mixes psychedelic rock with folk, jazz and strings. It is a cult classic of British psychedelia."
   },
   {
     "id": "the-jimi-hendrix-experience-axis-bold-as-love",
