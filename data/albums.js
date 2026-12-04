@@ -13636,7 +13636,7 @@ window.DJ_ALBUMS = [
     "genre": "Hip-Hop",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Big Sean is an American rapper from Detroit signed to Kanye West's label GOOD Music. Dark Sky Paradise, his third album, debuted at number one in America. It includes \"I Don't Fuck with You\" with E-40 and \"Blessings\" with Drake."
+    "history": "Big Sean is an American rapper from Detroit signed to Kanye West's label GOOD Music. Dark Sky Paradise, his third album, debuted at number one in America. It includes \"Blessings\" with Drake and \"One Man Can Change the World\" with Kanye West and John Legend."
   },
   {
     "id": "j-cole-2014-forest-hills-drive",
