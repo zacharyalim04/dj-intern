@@ -34999,6 +34999,16 @@ window.DJ_ALBUMS = [
     "history": "Confessor were a band from Raleigh, North Carolina, released by the British label Earache. Condemned mixes slow, heavy doom metal with complicated, unusual drumming and singer Scott Jeffreys's very high voice. Its strange style made it a cult favorite of technical doom metal."
   },
   {
+    "id": "master-s-hammer-ritual",
+    "title": "Ritual",
+    "artist": "Master's Hammer",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Master's Hammer are a Czech band from Prague. Ritual is early black metal with a dramatic, theatrical style and lyrics in Czech. It was praised by Fenriz of Darkthrone as one of the first true Norwegian-style black metal albums, though it came from Czechoslovakia."
+  },
+  {
     "id": "slayer-seasons-in-the-abyss",
     "title": "Seasons in the Abyss",
     "artist": "Slayer",
@@ -35077,6 +35087,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Psychotic Waltz were a progressive metal band from San Diego with singer Devon Graves, who also played flute. A Social Grace, first released on their own, mixes complex metal riffs with psychedelic moods, flute and odd time signatures. It became a cult classic of progressive metal."
+  },
+  {
+    "id": "blasphemy-fallen-angel-of-doom",
+    "title": "Fallen Angel of Doom",
+    "artist": "Blasphemy",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Blasphemy are a Canadian band from Burnaby, British Columbia. Fallen Angel of Doom is noisy, chaotic and extremely fast, mixing black metal, death metal and grindcore. It created the style later called war metal and influenced many underground extreme metal bands."
   },
   {
     "id": "godflesh-streetcleaner",
@@ -35407,6 +35427,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Death Angel are a thrash metal band from the San Francisco Bay Area made up of Filipino-American cousins. They recorded The Ultra-Violence when drummer Andy Galeon was just 14. Its fast, complex riffs made it a key record of the Bay Area thrash scene."
+  },
+  {
+    "id": "sarcofago-i-n-r-i",
+    "title": "I.N.R.I.",
+    "artist": "Sarcófago",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sarcófago were a Brazilian band from Belo Horizonte led by singer Wagner Antichrist. I.N.R.I. is raw, chaotic and extremely fast, with harsh vocals and blasphemous lyrics. The band's spikes and face paint, and the album's sound, influenced the Norwegian black metal bands of the early 1990s."
   },
   {
     "id": "slayer-reign-in-blood",
@@ -35759,6 +35789,16 @@ window.DJ_ALBUMS = [
     "history": "Quiet Riot were a Los Angeles band whose original guitarist was Randy Rhoads, who left to join Ozzy Osbourne. Metal Health includes \"Cum On Feel the Noize\", a cover of a Slade song, and the title track \"Bang Your Head\". It was the first heavy metal album to reach number one on the US chart."
   },
   {
+    "id": "satan-court-in-the-act",
+    "title": "Court in the Act",
+    "artist": "Satan",
+    "releaseDate": "1983",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Satan were an English heavy metal band from Newcastle, part of the New Wave of British Heavy Metal. Court in the Act is fast and technical, with twin guitar harmonies and high vocals. It sold little at the time but influenced thrash and speed metal bands and is now a cult classic."
+  },
+  {
     "id": "judas-priest-screaming-for-vengeance",
     "title": "Screaming for Vengeance",
     "artist": "Judas Priest",
@@ -35807,6 +35847,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Anvil are a Canadian heavy metal band from Toronto led by singer and guitarist Steve \"Lips\" Kudlow, who sometimes played guitar with a vibrator. Metal on Metal influenced bands like Metallica and Slayer. The band's long struggle for success was later told in the documentary Anvil! The Story of Anvil."
+  },
+  {
+    "id": "witchfinder-general-death-penalty",
+    "title": "Death Penalty",
+    "artist": "Witchfinder General",
+    "releaseDate": "1982",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Witchfinder General were an English band from Stourbridge, part of the New Wave of British Heavy Metal. Death Penalty mixes slow, Sabbath-like doom with faster heavy metal and lyrics about witchcraft. Its controversial cover was photographed in a churchyard. It is now seen as an early doom metal classic."
   },
   {
     "id": "ozzy-osbourne-diary-of-a-madman",
@@ -35919,6 +35969,46 @@ window.DJ_ALBUMS = [
     "history": "Black Sabbath struggled with writer's block until they moved to Clearwell Castle in England, which they believed was haunted. Tony Iommi then wrote the riff for \"Sabbath Bloody Sabbath.\" The album added synthesizers and strings, with Rick Wakeman of Yes playing keyboards on one track."
   },
   {
+    "id": "buffalo-volcanic-rock",
+    "title": "Volcanic Rock",
+    "artist": "Buffalo",
+    "releaseDate": "1973",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Buffalo were an Australian hard rock band from Sydney. Volcanic Rock, released on the Vertigo label, is loud, slow and heavy, influenced by Black Sabbath, with crude, rowdy lyrics. It is now seen as one of the first great Australian heavy metal albums."
+  },
+  {
+    "id": "budgie-never-turn-your-back-on-a-friend",
+    "title": "Never Turn Your Back on a Friend",
+    "artist": "Budgie",
+    "releaseDate": "1973",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Budgie were a Welsh hard rock trio from Cardiff led by bassist and singer Burke Shelley, known for his high voice. Never Turn Your Back on a Friend includes \"Breadfan\", a fast, heavy song that Metallica later covered. Budgie were a key influence on early heavy metal."
+  },
+  {
+    "id": "dust-hard-attack",
+    "title": "Hard Attack",
+    "artist": "Dust",
+    "releaseDate": "1972",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dust were an American hard rock trio from New York whose drummer, Marc Bell, later became Marky Ramone of the Ramones. Hard Attack mixes heavy proto-metal riffs with acoustic songs, and its cover is a painting by fantasy artist Frank Frazetta. It became a cult favorite of early metal fans."
+  },
+  {
+    "id": "captain-beyond-captain-beyond",
+    "title": "Captain Beyond",
+    "artist": "Captain Beyond",
+    "releaseDate": "1972",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Captain Beyond were an American band formed by Rod Evans, the first singer of Deep Purple, with former members of Iron Butterfly and drummer Bobby Caldwell. Their debut mixes heavy rock with space rock and jazz-like rhythms in a continuous flow of songs. Its original cover had a 3D image."
+  },
+  {
     "id": "black-sabbath-master-of-reality",
     "title": "Master of Reality",
     "artist": "Black Sabbath",
@@ -35927,6 +36017,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "On Master of Reality, Tony Iommi tuned his guitar down to ease the pain in his injured fingertips, and the result was a heavier, sludgier sound. \"Sweet Leaf\" opens with Iommi coughing after a smoke. \"Children of the Grave\" is an anti-war anthem. The album became a blueprint for doom metal and stoner rock."
+  },
+  {
+    "id": "leaf-hound-growers-of-mushroom",
+    "title": "Growers of Mushroom",
+    "artist": "Leaf Hound",
+    "releaseDate": "1971",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Leaf Hound were an English hard rock band from London led by singer Peter French. Growers of Mushroom, recorded in about a day, is heavy, bluesy proto-metal with fuzzy riffs and wailing vocals. Original copies are among the rarest and most valuable hard rock records ever pressed."
   },
   {
     "id": "black-sabbath-paranoid",
