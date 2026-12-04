@@ -17699,6 +17699,26 @@ window.DJ_ALBUMS = [
     "history": "Lomelda is Hannah Read, a singer-songwriter from Silsbee, a small town in East Texas. Hannah is a gentle, intimate album of short songs about love, faith and figuring out who you are. She became a favorite in the indie scene known for soft, honest songwriting."
   },
   {
+    "id": "jockstrap-i-love-you-jennifer-b",
+    "title": "I Love You Jennifer B",
+    "artist": "Jockstrap",
+    "releaseDate": "2022",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jockstrap are a London duo of singer Georgia Ellery and producer Taylor Skye, who met at a music school. Their debut mixes orchestral strings and folk with glitchy electronic beats and sudden changes. Songs like \"Concrete Over Water\" and \"Greatest Hits\" made it one of the most praised albums of 2022."
+  },
+  {
+    "id": "caroline-caroline",
+    "title": "caroline",
+    "artist": "caroline",
+    "releaseDate": "2022",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "caroline are an eight-person band from London who mix folk, post-rock and minimalism. Their debut album, released on Rough Trade, has slow songs that build gradually with violins, guitars and group singing. It was praised as a fresh, emotional record and nominated for the Mercury Prize."
+  },
+  {
     "id": "indigo-de-souza-any-shape-you-take",
     "title": "Any Shape You Take",
     "artist": "Indigo De Souza",
@@ -18019,6 +18039,16 @@ window.DJ_ALBUMS = [
     "history": "Jessica Pratt is a singer-songwriter from San Francisco now living in Los Angeles. Quiet Signs was her first album recorded in a studio, with gentle nylon-string guitar, flute and organ. Her soft, otherworldly voice recalls 1960s folk."
   },
   {
+    "id": "men-i-trust-oncle-jazz",
+    "title": "Oncle Jazz",
+    "artist": "Men I Trust",
+    "releaseDate": "2019",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Men I Trust are a band from Quebec City, with singer Emmanuelle Proulx. Oncle Jazz is a long album of dreamy, soft indie pop with funky bass and gentle guitars. Songs like \"Show Me How\" and \"Tailwhip\" built a big following online, though the band released it independently."
+  },
+  {
     "id": "hippo-campus-bambi",
     "title": "Bambi",
     "artist": "Hippo Campus",
@@ -18187,6 +18217,36 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Jay Som is Melina Duterte, a Filipino-American musician from the San Francisco Bay Area who records everything herself in her bedroom. Everybody Works mixes dreamy indie rock, funk and shoegaze, including \"The Bus Song\" and \"Baybee.\""
+  },
+  {
+    "id": "portugal-the-man-woodstock",
+    "title": "Woodstock",
+    "artist": "Portugal. The Man",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Portugal. The Man are a band from Wasilla, Alaska. Woodstock was named after John Gourley's father's ticket to the 1969 festival. It includes \"Feel It Still\", a catchy song with a whistle-and-bass groove inspired by Motown, which became a worldwide hit and won a Grammy."
+  },
+  {
+    "id": "rex-orange-county-apricot-princess",
+    "title": "Apricot Princess",
+    "artist": "Rex Orange County",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Rex Orange County is Alex O'Connor, a singer-songwriter from Surrey, England. Apricot Princess is soft, jazzy bedroom pop, with songs like \"Loving Is Easy\" about his girlfriend. He became popular after featuring on Tyler, the Creator's Flower Boy, and the album built a big young fanbase."
+  },
+  {
+    "id": "sidney-gish-no-dogs-allowed",
+    "title": "No Dogs Allowed",
+    "artist": "Sidney Gish",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sidney Gish is a singer-songwriter from New Jersey who recorded this album in her college dorm room. It is clever, quirky indie pop with looped guitars and witty, wordy lyrics. Songs like \"Sin Triangle\" made her a cult favorite online, though she never signed to a label."
   },
   {
     "id": "bon-iver-22-a-million",
@@ -18529,6 +18589,16 @@ window.DJ_ALBUMS = [
     "history": "Alex G is Alex Giannascoli from Philadelphia, who recorded songs in his bedroom and posted them on Bandcamp as a college student. Trick is a collection of short, fuzzy songs with odd vocal effects and sweet melodies. It built the devoted online following that later led to his work with Frank Ocean."
   },
   {
+    "id": "alt-j-an-awesome-wave",
+    "title": "An Awesome Wave",
+    "artist": "alt-J",
+    "releaseDate": "2012",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "alt-J are a band from Leeds named after the keyboard shortcut that makes the Greek letter delta on a Mac. Their debut mixes folk, electronic and indie rock with odd vocals. Songs like \"Breezeblocks\" and \"Tessellate\" made it a hit, and it won the Mercury Prize."
+  },
+  {
     "id": "real-estate-days",
     "title": "Days",
     "artist": "Real Estate",
@@ -18699,6 +18769,16 @@ window.DJ_ALBUMS = [
     "history": "Teen Dream was Beach House's first album for Sub Pop and their breakthrough. Recorded in an old church in upstate New York, it sharpened their dream pop with stronger drums and hooks. Songs like \"Zebra\" and \"Norway\" became fan favorites, and the album was widely praised as one of the best of its year."
   },
   {
+    "id": "young-the-giant-young-the-giant",
+    "title": "Young the Giant",
+    "artist": "Young the Giant",
+    "releaseDate": "2010",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Young the Giant are a band from Irvine, California, with lead singer Sameer Gadhia. Their debut includes \"My Body\" and \"Cough Syrup\", which became hits on alternative radio. Its big choruses and Gadhia's soaring voice made them one of the leading American indie bands of the early 2010s."
+  },
+  {
     "id": "the-xx-xx",
     "title": "xx",
     "artist": "The xx",
@@ -18789,6 +18869,26 @@ window.DJ_ALBUMS = [
     "history": "Bombay Bicycle Club are a London band who formed while still at school. Their debut album is energetic indie rock with jangly guitars and Jack Steadman's shaky voice. Songs like \"Always Like This\" were hits on British radio, and the band later moved toward folk and electronic sounds."
   },
   {
+    "id": "passion-pit-manners",
+    "title": "Manners",
+    "artist": "Passion Pit",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Passion Pit began as a project by Michael Angelakos, who made songs as a Valentine's Day gift for his girlfriend. Manners is bright, synth-heavy indie pop with his high falsetto voice. Songs like \"Sleepyhead\" and \"Little Secrets\" made it a hit, though its lyrics are often about anxiety and depression."
+  },
+  {
+    "id": "wild-beasts-two-dancers",
+    "title": "Two Dancers",
+    "artist": "Wild Beasts",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Wild Beasts were a band from Kendal, England, known for Hayden Thorpe's high, theatrical voice. Two Dancers mixes art-rock with dancey rhythms and lyrics about masculinity, sex and violence. It was nominated for the Mercury Prize and is often seen as their best album."
+  },
+  {
     "id": "vampire-weekend-vampire-weekend",
     "title": "Vampire Weekend",
     "artist": "Vampire Weekend",
@@ -18837,6 +18937,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Los Campesinos! are a band formed at Cardiff University in Wales. Their debut album is chaotic, joyful indie pop with glockenspiels, violins and shouted gang vocals. Gareth Campesinos's lyrics are witty and self-mocking about love and youth. Songs like \"You! Me! Dancing!\" became indie disco classics."
+  },
+  {
+    "id": "empire-of-the-sun-walking-on-a-dream",
+    "title": "Walking on a Dream",
+    "artist": "Empire of the Sun",
+    "releaseDate": "2008",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Empire of the Sun are an Australian duo of Luke Steele and Nick Littlemore, famous for their colorful costumes and headdresses. Walking on a Dream mixes 80s synth-pop with psychedelic dance music. Its title track and \"We Are the People\" became hits around the world."
   },
   {
     "id": "radiohead-in-rainbows",
@@ -18909,6 +19019,26 @@ window.DJ_ALBUMS = [
     "history": "of Montreal are a band from Athens, Georgia, led by Kevin Barnes. Hissing Fauna was written during Barnes's depression and the breakdown of his marriage. It mixes funky, glam-rock dance music with painful lyrics, including the 12-minute \"The Past Is a Grotesque Animal\", and it was widely praised."
   },
   {
+    "id": "panda-bear-person-pitch",
+    "title": "Person Pitch",
+    "artist": "Panda Bear",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Panda Bear is Noah Lennox of Animal Collective, who made this album while living in Lisbon. It is built from layered loops and samples with his voice echoing like the Beach Boys. Songs like \"Bros\" and \"Comfy in Nautica\" made it hugely influential, and Pitchfork named it the best album of 2007."
+  },
+  {
+    "id": "klaxons-myths-of-the-near-future",
+    "title": "Myths of the Near Future",
+    "artist": "Klaxons",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Klaxons were a London band who were linked to the \"new rave\" scene, a mix of indie rock and dance music. Their debut includes \"Golden Skans\" and \"Atlantis to Interzone\". It won the Mercury Prize in 2007, beating Arctic Monkeys and Amy Winehouse."
+  },
+  {
     "id": "joanna-newsom-ys",
     "title": "Ys",
     "artist": "Joanna Newsom",
@@ -18967,6 +19097,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Neko Case is a singer from Virginia who also sings with the New Pornographers. Fox Confessor Brings the Flood mixes alternative country with dark folk tales and strange imagery. Her powerful voice is backed by members of Calexico and The Band's Garth Hudson. It became her first album to reach the Billboard top 100."
+  },
+  {
+    "id": "the-decemberists-the-crane-wife",
+    "title": "The Crane Wife",
+    "artist": "The Decemberists",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Crane Wife was the Decemberists' first album on a major label, Capitol. It takes its title from a Japanese folk tale about a crane that turns into a woman. The album mixes folk with progressive rock, with long songs like \"The Island\". Its title songs became some of the band's most-loved pieces."
+  },
+  {
+    "id": "the-kooks-inside-in-inside-out",
+    "title": "Inside In/Inside Out",
+    "artist": "The Kooks",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Kooks are a band from Brighton, England, who formed at music school. Their debut album is catchy, guitar-driven indie pop influenced by the Beatles and the Rolling Stones. Songs like \"Naïve\" and \"She Moves in Her Own Way\" made it a big hit in the UK."
   },
   {
     "id": "wolf-parade-apologies-to-the-queen-mary",
@@ -19077,6 +19227,46 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Deerhoof are a San Francisco band with Japanese singer Satomi Matsuzaki. The Runners Four is a long double album of short, quirky songs that switch quickly between noise, pop melody and rock riffs. It was recorded in a rehearsal space with the band playing together, and many fans think it is their best album."
+  },
+  {
+    "id": "the-decemberists-picaresque",
+    "title": "Picaresque",
+    "artist": "The Decemberists",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Decemberists are a band from Portland, Oregon, led by Colin Meloy, known for story songs full of old-fashioned words and history. Picaresque includes \"The Mariner's Revenge Song\", an eight-minute tale of revenge inside a whale, and \"16 Military Wives\". Its theatrical, literary style made it a favorite of indie fans."
+  },
+  {
+    "id": "andrew-bird-the-mysterious-production-of-eggs",
+    "title": "The Mysterious Production of Eggs",
+    "artist": "Andrew Bird",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Andrew Bird is a violinist, singer and expert whistler from Chicago. He builds songs live by looping his violin, guitar and whistling. The Mysterious Production of Eggs mixes folk, pop and classical influences with clever, wordy lyrics. Songs like \"A Nervous Tic Motion of the Head to the Left\" made it a favorite."
+  },
+  {
+    "id": "kaiser-chiefs-employment",
+    "title": "Employment",
+    "artist": "Kaiser Chiefs",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kaiser Chiefs are a band from Leeds named after a South African football club. Their debut includes \"I Predict a Riot\", about a rough night out in Leeds, and \"Oh My God\". Its catchy, singalong choruses made it one of the biggest British indie albums of the 2000s."
+  },
+  {
+    "id": "editors-the-back-room",
+    "title": "The Back Room",
+    "artist": "Editors",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Editors are a band from Birmingham, England, led by singer Tom Smith, known for his deep voice. Their debut is dark, driving post-punk revival with songs like \"Munich\" and \"Blood\". Its sound was often compared to Joy Division and Interpol, and it was nominated for the Mercury Prize."
   },
   {
     "id": "interpol-antics",
@@ -19229,6 +19419,16 @@ window.DJ_ALBUMS = [
     "history": "Cursive are a band from Omaha, Nebraska, part of the Saddle Creek label scene along with Bright Eyes. The Ugly Organ is a dark concept album about a songwriter whose relationships are ruined by his art. Tim Kasher's screamed vocals and the band's use of cello made it an emo and indie rock landmark."
   },
   {
+    "id": "the-unicorns-who-will-cut-our-hair-when-we-re-gone",
+    "title": "Who Will Cut Our Hair When We're Gone?",
+    "artist": "The Unicorns",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Unicorns were a band from Montreal whose only full album is playful, messy and catchy, with songs about death and ghosts. Their wild live shows and homemade sound made them a cult favorite. They broke up the next year, and members went on to form Islands."
+  },
+  {
     "id": "broken-social-scene-you-forgot-it-in-people",
     "title": "You Forgot It in People",
     "artist": "Broken Social Scene",
@@ -19267,6 +19467,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "When Wilco delivered Yankee Hotel Foxtrot, their label Reprise called it uncommercial and dropped them. The band streamed it free on their website, building excitement, and Nonesuch, another label owned by the same parent company, bought it back. The album wraps country-rock songs in static and experimental noise, and its title comes from a recording of a shortwave numbers station. The saga was filmed in the documentary I Am Trying to Break Your Heart."
+  },
+  {
+    "id": "the-libertines-up-the-bracket",
+    "title": "Up the Bracket",
+    "artist": "The Libertines",
+    "releaseDate": "2002",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Libertines were a London band led by Pete Doherty and Carl Barât. Their debut, produced by Mick Jones of the Clash, is ragged, energetic punk-rock about London life and their friendship. Doherty's drug problems and chaotic behavior made them tabloid stars, and the album inspired many British bands."
   },
   {
     "id": "the-microphones-the-glow-pt-2",
@@ -19337,6 +19547,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Sparklehorse was the project of Mark Linkous from Virginia, known for strange, dreamy lo-fi songs. It's a Wonderful Life features guests including PJ Harvey and Tom Waits. Linkous worked with Danger Mouse on the album Dark Night of the Soul before his death in 2010."
+  },
+  {
+    "id": "liars-they-threw-us-all-in-a-trench-and-stuck-a-monument-on-top",
+    "title": "They Threw Us All in a Trench and Stuck a Monument on Top",
+    "artist": "Liars",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Liars are a band formed in Los Angeles who moved to New York, part of the early 2000s dance-punk scene. Their debut mixes punk energy with repetitive, danceable rhythms. Its last song lasts about 30 minutes, built from a single repeated loop, and it hinted at the experimental direction they took later."
   },
   {
     "id": "radiohead-kid-a",
