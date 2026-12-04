@@ -12719,6 +12719,16 @@ window.DJ_ALBUMS = [
     "history": "Saul Williams is an American poet, rapper and actor from New York who starred in the 1998 film Slam. Amethyst Rock Star was his debut album, produced by Rick Rubin. It mixes slam poetry, hip-hop, rock guitars and strings, with fierce, fast spoken words about race, spirit and society."
   },
   {
+    "id": "project-pat-mista-don-t-play-everythangs-workin",
+    "title": "Mista Don't Play: Everythangs Workin",
+    "artist": "Project Pat",
+    "releaseDate": "2001",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Project Pat is an American rapper from Memphis, the older brother of Juicy J of Three 6 Mafia, who produced much of his music. Mista Don't Play includes \"Chickenhead\" and \"Don't Save Her\". Its menacing Memphis beats and his slow, half-sung style made it a classic of Southern rap that later rappers often quote."
+  },
+  {
     "id": "outkast-stankonia",
     "title": "Stankonia",
     "artist": "OutKast",
@@ -13137,6 +13147,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Killah Priest is a rapper from Brooklyn connected to the Wu-Tang Clan, first heard on \"B.I.B.L.E.\" on GZA's Liquid Swords. His debut Heavy Mental is full of deep lyrics about religion, history and spirituality over dark Wu-Tang-style beats, and is a cult favorite of Wu-Tang fans."
+  },
+  {
+    "id": "kurupt-kuruption",
+    "title": "Kuruption!",
+    "artist": "Kurupt",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kurupt is an American rapper from Philadelphia who moved to Los Angeles and became a member of Tha Dogg Pound with Daz Dillinger. Kuruption! was his first solo album and is a double album, with one disc made with West Coast producers and the other with East Coast artists, meant to heal the rivalry between the two coasts."
   },
   {
     "id": "company-flow-funcrusher-plus",
@@ -13619,6 +13639,36 @@ window.DJ_ALBUMS = [
     "history": "Luniz are a rap duo from Oakland, California, of Yukmouth and Numskull. Operation Stackola includes \"I Got 5 on It\", a laid-back song about chipping in to buy weed, built on a sample of Club Nouveau. It became a huge hit and was used again in Jordan Peele's horror film Us in 2019."
   },
   {
+    "id": "brotha-lynch-hung-season-of-da-siccness",
+    "title": "Season of da Siccness",
+    "artist": "Brotha Lynch Hung",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Brotha Lynch Hung is an American rapper and producer from Sacramento, California, known for very dark, violent horror-themed lyrics. Season of da Siccness mixes gangsta rap with horror-movie imagery over slow, creepy beats he produced himself. It became an underground classic and a key record of horrorcore."
+  },
+  {
+    "id": "mack-10-mack-10",
+    "title": "Mack 10",
+    "artist": "Mack 10",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mack 10 is an American rapper from Inglewood, California, who was brought into the music business by Ice Cube. His debut album includes \"Foe Life\", a hit single. He later formed the group Westside Connection with Ice Cube and WC. The album's laid-back West Coast sound helped it sell strongly."
+  },
+  {
+    "id": "kool-g-rap-4-5-6",
+    "title": "4,5,6",
+    "artist": "Kool G Rap",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kool G Rap is an American rapper from Queens, New York, admired for his dense, fast rhymes and vivid crime stories. 4,5,6 was his first solo album after he split with DJ Polo. It features guests including Nas and Mobb Deep and helped shape the mafia-themed style later used by many New York rappers."
+  },
+  {
     "id": "o-c-word-life",
     "title": "Word...Life",
     "artist": "O.C.",
@@ -14039,6 +14089,16 @@ window.DJ_ALBUMS = [
     "history": "Grand Puba is a rapper from New Rochelle, New York, and the founder of Brand Nubian. His solo debut Reel to Reel mixes playful, stylish rapping with Five Percent teachings over funky samples. It includes \"360° (What Goes Around)\" and features a young Mary J. Blige."
   },
   {
+    "id": "compton-s-most-wanted-music-to-driveby",
+    "title": "Music to Driveby",
+    "artist": "Compton's Most Wanted",
+    "releaseDate": "1992",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Compton's Most Wanted were an American hip-hop group from Compton, California, led by the rapper MC Eiht. Music to Driveby mixes dark, jazzy and funky beats with vivid stories of gang life. It includes \"Hood Took Me Under\", one of their best-known songs. Eiht later became famous for his feud with DJ Quik."
+  },
+  {
     "id": "del-the-funky-homosapien-i-wish-my-brother-george-was-here",
     "title": "I Wish My Brother George Was Here",
     "artist": "Del the Funky Homosapien",
@@ -14257,6 +14317,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Paris is a rapper and producer from San Francisco who was called the Black Panther of hip-hop. His debut The Devil Made Me Do It, released by Tommy Boy, is angry, political rap about racism and police violence, influenced by Public Enemy. Its title track was banned from MTV."
+  },
+  {
+    "id": "above-the-law-livin-like-hustlers",
+    "title": "Livin' Like Hustlers",
+    "artist": "Above the Law",
+    "releaseDate": "1990",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Above the Law were an American hip-hop group from Pomona, California, signed to Eazy-E's label Ruthless Records. Their debut album was produced by the group together with Dr. Dre. Its smooth, funk-based beats and laid-back style helped point toward the G-funk sound that Dre made famous a few years later."
   },
   {
     "id": "queen-latifah-all-hail-the-queen",
@@ -14517,6 +14587,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Eazy-E was a rapper from Compton, California, who co-founded Ruthless Records and the group N.W.A. Eazy-Duz-It was produced by Dr. Dre and DJ Yella, and many of its lyrics were written by Ice Cube, MC Ren and The D.O.C. It sold millions and helped launch gangsta rap. Eazy-E died of AIDS in 1995."
+  },
+  {
+    "id": "too-hort-life-is-too-hort",
+    "title": "Life Is... Too $hort",
+    "artist": "Too $hort",
+    "releaseDate": "1988",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Too $hort is an American rapper from Oakland, California, who began by selling homemade tapes from the trunk of his car. Life Is... Too $hort was his first album for Jive Records and went platinum, bringing slow, bass-heavy Bay Area rap to a national audience. His laid-back, foul-mouthed style influenced West Coast rap."
   },
   {
     "id": "eric-b-and-rakim-paid-in-full",
