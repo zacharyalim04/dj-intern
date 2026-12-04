@@ -35149,6 +35149,16 @@ window.DJ_ALBUMS = [
     "history": "Patty Loveless is a singer from Kentucky, a distant cousin of Loretta Lynn. When Fallen Angels Fly mixes traditional country with gentle rock. It includes \"Here I Am\" and \"Halfway Down\", and it won the Country Music Association award for Album of the Year."
   },
   {
+    "id": "david-ball-thinkin-problem",
+    "title": "Thinkin' Problem",
+    "artist": "David Ball",
+    "releaseDate": "1994",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "David Ball is an American country singer and songwriter from South Carolina who earlier played in the Texas band Uncle Walt's Band. Thinkin' Problem includes the title song, a clever play on the phrase drinking problem about a man who cannot stop thinking about his ex. It became a big hit."
+  },
+  {
     "id": "nanci-griffith-other-voices-other-rooms",
     "title": "Other Voices, Other Rooms",
     "artist": "Nanci Griffith",
@@ -35249,6 +35259,26 @@ window.DJ_ALBUMS = [
     "history": "Wynonna Judd is an American country singer from Kentucky who first became famous as half of the Judds with her mother Naomi. Wynonna was her first solo album, made after illness forced Naomi to retire. Its powerful, bluesy singing produced several number-one country hits and made it one of the biggest country albums of its year."
   },
   {
+    "id": "collin-raye-in-this-life",
+    "title": "In This Life",
+    "artist": "Collin Raye",
+    "releaseDate": "1992",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Collin Raye is an American country singer from Arkansas, known for his high, emotional tenor and big ballads. In This Life includes the title song, a heartfelt love song that became a number-one hit and a popular wedding song. It established him as one of the leading ballad singers of 1990s country."
+  },
+  {
+    "id": "john-michael-montgomery-life-s-a-dance",
+    "title": "Life's a Dance",
+    "artist": "John Michael Montgomery",
+    "releaseDate": "1992",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "John Michael Montgomery is an American country singer from Kentucky. Life's a Dance was his debut album and includes the title song and \"I Love the Way You Love Me\", a romantic ballad that became a number-one hit and a wedding favorite. The album sold millions and made him a major 1990s country star."
+  },
+  {
     "id": "reba-mcentire-for-my-broken-heart",
     "title": "For My Broken Heart",
     "artist": "Reba McEntire",
@@ -35327,6 +35357,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pam Tillis is an American country singer from Florida, the daughter of country star Mel Tillis, who spent years in rock and pop before returning to country. Put Yourself in My Place was her breakthrough album and includes \"Don't Tell Me What to Do\", a top-five hit. It made her one of the key women in 1990s country."
+  },
+  {
+    "id": "diamond-rio-diamond-rio",
+    "title": "Diamond Rio",
+    "artist": "Diamond Rio",
+    "releaseDate": "1991",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Diamond Rio are an American country band from Nashville who began as a group performing at the Opryland theme park. Their debut album includes \"Meet in the Middle\", which made them the first band in history to reach number one on the country chart with their debut single. Their tight harmonies and playing won many awards."
+  },
+  {
+    "id": "tracy-lawrence-sticks-and-stones",
+    "title": "Sticks and Stones",
+    "artist": "Tracy Lawrence",
+    "releaseDate": "1991",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tracy Lawrence is an American country singer from Texas, raised in Arkansas, known for his traditional honky-tonk sound. Shortly before his debut album came out, he was shot several times during a robbery and survived. The title song of Sticks and Stones became a number-one hit, launching his long career."
   },
   {
     "id": "garth-brooks-no-fences",
@@ -35479,6 +35529,16 @@ window.DJ_ALBUMS = [
     "history": "Keith Whitley was a singer from Kentucky who played bluegrass with Ricky Skaggs as a teenager. Don't Close Your Eyes includes the title song, \"When You Say Nothing at All\" and \"I'm No Stranger to the Rain\", all number-one country hits. He died of alcohol poisoning in 1989, at 34."
   },
   {
+    "id": "vern-gosdin-chiseled-in-stone",
+    "title": "Chiseled in Stone",
+    "artist": "Vern Gosdin",
+    "releaseDate": "1988",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vern Gosdin was an American country singer from Alabama known as The Voice for his deep, aching delivery of sad songs. Chiseled in Stone includes the title song, about a man who learns the real meaning of loss from a widower, which won the CMA Song of the Year award. It is one of the great traditional country records of the 1980s."
+  },
+  {
     "id": "dolly-parton-linda-ronstadt-and-emmylou-harris-trio",
     "title": "Trio",
     "artist": "Dolly Parton, Linda Ronstadt & Emmylou Harris",
@@ -35567,6 +35627,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Dwight Yoakam is a singer from Kentucky who couldn't break into Nashville and instead played the punk and rock clubs of Los Angeles. His debut brought back the twangy Bakersfield sound of Buck Owens. His cover of Johnny Horton's \"Honky Tonk Man\" was a hit, and his tight jeans and cowboy hat became his image."
+  },
+  {
+    "id": "restless-heart-wheels",
+    "title": "Wheels",
+    "artist": "Restless Heart",
+    "releaseDate": "1986",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Restless Heart are an American country band from Nashville, known for smooth vocal harmonies and a soft rock influence. Wheels includes several number-one country hits, among them \"I'll Still Be Loving You\", a tender ballad that also reached the pop charts. It made them one of the top country groups of the late 1980s."
   },
   {
     "id": "emmylou-harris-the-ballad-of-sally-rose",
@@ -35809,6 +35879,16 @@ window.DJ_ALBUMS = [
     "history": "Hank Williams was an American country singer and songwriter from Alabama who died in 1953 at just 29 years old. 40 Greatest Hits gathers his classic songs, including \"Your Cheatin' Heart\", \"Hey, Good Lookin'\", \"I'm So Lonesome I Could Cry\" and \"Jambalaya\". These plain, honest songs shaped almost all the country music that came after him."
   },
   {
+    "id": "john-conlee-rose-colored-glasses",
+    "title": "Rose Colored Glasses",
+    "artist": "John Conlee",
+    "releaseDate": "1978",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Conlee is an American country singer from Kentucky who worked as a licensed mortician and a radio DJ before his music career. Rose Colored Glasses includes the title song, about a man who refuses to see the truth about his unfaithful partner. Its sad, honest style made it his signature song."
+  },
+  {
     "id": "townes-van-zandt-live-at-the-old-quarter-houston-texas",
     "title": "Live at the Old Quarter, Houston, Texas",
     "artist": "Townes Van Zandt",
@@ -36017,6 +36097,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "C.W. McCall was a character created by Bill Fries, an American advertising man from Iowa, first for bread commercials. Black Bear Road includes \"Convoy\", a talking song full of CB radio slang about truckers banding together against the police. It became a number-one hit and sparked a CB radio craze and a movie."
+  },
+  {
+    "id": "gene-watson-love-in-the-hot-afternoon",
+    "title": "Love in the Hot Afternoon",
+    "artist": "Gene Watson",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gene Watson is an American country singer from Texas, admired by other singers for his pure, powerful traditional voice. Love in the Hot Afternoon was his breakthrough album, and its title song, a steamy story of a summer romance in New Orleans, became his first big hit. He worked as an auto-body repairman before his success."
   },
   {
     "id": "dolly-parton-jolene",
@@ -36297,6 +36387,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Steve Young was an American singer-songwriter from Georgia and Alabama, a pioneer of outlaw country who wrote \"Lonesome, On'ry and Mean\" for Waylon Jennings. Seven Bridges Road mixes country, folk and Southern rock. Its title song, about a road near Montgomery, Alabama, later became a hit for the Eagles."
+  },
+  {
+    "id": "johnny-rodriguez-introducing-johnny-rodriguez",
+    "title": "Introducing Johnny Rodriguez",
+    "artist": "Johnny Rodriguez",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Rodriguez is an American country singer from Texas, of Mexican descent, who often sang in both English and Spanish. His debut album includes \"Pass Me By (If You're Only Passing Through)\", which launched his career. He was one of the first Mexican-American stars in country music and had many hits in the 1970s."
   },
   {
     "id": "dolly-parton-coat-of-many-colors",
