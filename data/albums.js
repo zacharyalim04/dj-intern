@@ -19319,6 +19319,16 @@ window.DJ_ALBUMS = [
     "history": "Karol G grew up in Medellín, Colombia, and wrote Mañana Será Bonito (\"Tomorrow Will Be Beautiful\") after a painful breakup. The album moves from sadness to self-love, and \"TQG,\" a duet with Shakira, became an empowerment anthem. It was the first all-Spanish album by a woman to reach number one on the Billboard 200, and it won the Grammy for Best Música Urbana Album."
   },
   {
+    "id": "tini-cupido",
+    "title": "Cupido",
+    "artist": "Tini",
+    "releaseDate": "2023-02-16",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tini is Martina Stoessel, an Argentine singer and actress who became famous as a teenager starring in the Disney Channel series Violetta. Cupido mixes reggaeton, cumbia and pop, including \"Cupido\" and \"La Triple T.\" It made her one of the biggest pop stars in Argentina."
+  },
+  {
     "id": "rauw-alejandro-saturno",
     "title": "Saturno",
     "artist": "Rauw Alejandro",
@@ -19487,6 +19497,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Kali Uchis was born in Virginia and raised partly in Colombia. Her first Spanish-language album, Sin Miedo, draws on bolero, reggaeton and dream pop. \"Telepatía,\" a soft love song about long-distance connection, went viral on TikTok and became one of her biggest hits, introducing her to millions of new listeners."
+  },
+  {
+    "id": "nathy-peluso-calambre",
+    "title": "Calambre",
+    "artist": "Nathy Peluso",
+    "releaseDate": "2020-11-12",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nathy Peluso is a singer and rapper born in Buenos Aires who moved to Spain as a child. Calambre mixes salsa, bolero, hip-hop and R&B with her bold, theatrical voice, including \"Buenos Aires\" and \"Sana Sana.\" It won the Latin Grammy for Best Alternative Music Album."
   },
   {
     "id": "ela-minus-acts-of-rebellion",
