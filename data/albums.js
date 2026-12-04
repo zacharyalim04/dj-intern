@@ -32509,6 +32509,16 @@ window.DJ_ALBUMS = [
     "history": "The Japanese House is Amber Bain, an English musician signed to the Dirty Hit label with the 1975. Her debut album mixes dreamy indie pop with layered, processed vocals. It is about a breakup with her girlfriend, and its soft, honest songs made her a favorite of young fans."
   },
   {
+    "id": "vampire-weekend-father-of-the-bride",
+    "title": "Father of the Bride",
+    "artist": "Vampire Weekend",
+    "releaseDate": "2019",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Vampire Weekend are an American indie rock band from New York led by Ezra Koenig. Father of the Bride, their first album after Rostam Batmanglij left, is a long double album with country, folk and jam-band sounds. It features singer Danielle Haim on several duets and won a Grammy for Best Alternative Music Album."
+  },
+  {
     "id": "hippo-campus-bambi",
     "title": "Bambi",
     "artist": "Hippo Campus",
@@ -33139,6 +33149,26 @@ window.DJ_ALBUMS = [
     "history": "Bastille are an English band from London led by singer Dan Smith, named after Bastille Day, his birthday. Their debut Bad Blood mixes indie rock with big pop choruses and electronic sounds. It reached number one in the UK and includes \"Pompeii\", a worldwide hit with chanting vocals."
   },
   {
+    "id": "arcade-fire-reflektor",
+    "title": "Reflektor",
+    "artist": "Arcade Fire",
+    "releaseDate": "2013",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Arcade Fire are a Canadian indie rock band from Montreal led by Win Butler and Régine Chassagne. Reflektor, co-produced by James Murphy of LCD Soundsystem, adds dance and disco rhythms and Haitian influences to their sound. Its title track features David Bowie on backing vocals."
+  },
+  {
+    "id": "the-national-trouble-will-find-me",
+    "title": "Trouble Will Find Me",
+    "artist": "The National",
+    "releaseDate": "2013",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The National are an American indie rock band from Cincinnati, Ohio, now based in Brooklyn, with singer Matt Berninger. Trouble Will Find Me is a gentle, sad album about anxiety and growing older. It includes \"Demons\" and \"I Need My Girl\" and reached the top three in America."
+  },
+  {
     "id": "mac-demarco-2",
     "title": "2",
     "artist": "Mac DeMarco",
@@ -33257,6 +33287,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Grizzly Bear are an American indie rock band from Brooklyn, New York, with two singers, Ed Droste and Daniel Rossen. Shields, their fourth album, is a richly arranged record with stormy guitars and layered harmonies. It was written more collaboratively than before and includes \"Yet Again\" and \"Sleeping Ute\"."
+  },
+  {
+    "id": "the-xx-coexist",
+    "title": "Coexist",
+    "artist": "The xx",
+    "releaseDate": "2012",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The xx are an English indie band from London made up of Romy Madley Croft, Oliver Sim and Jamie xx. Coexist, their second album, is even quieter and more minimal than their debut, with whispered vocals and lots of empty space. It includes \"Angels\" and reached number one in the UK."
   },
   {
     "id": "real-estate-days",
@@ -33397,6 +33437,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "King Creosote is the stage name of Kenny Anderson, a Scottish folk singer from Fife, and Jon Hopkins is an English electronic producer. Diamond Mine sets King Creosote's gentle songs against soft piano, ambient sounds and field recordings from a Scottish fishing village. It was nominated for the Mercury Prize."
+  },
+  {
+    "id": "radiohead-the-king-of-limbs",
+    "title": "The King of Limbs",
+    "artist": "Radiohead",
+    "releaseDate": "2011",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Radiohead are an English rock band from Abingdon, Oxfordshire, led by Thom Yorke. The King of Limbs, their eighth album, is built on looped, layered rhythms and electronic textures. It was released first as a download from their own website, and includes \"Lotus Flower\", whose video shows Yorke's strange, energetic dancing."
   },
   {
     "id": "women-public-strain",
@@ -34019,6 +34069,16 @@ window.DJ_ALBUMS = [
     "history": "The Shins are an American indie rock band formed in Albuquerque, New Mexico, and led by James Mercer. Wincing the Night Away, their third album, adds more studio effects and experimental sounds to their melodic pop. It reached number two on the Billboard 200 and includes \"Phantom Limb\"."
   },
   {
+    "id": "modest-mouse-we-were-dead-before-the-ship-even-sank",
+    "title": "We Were Dead Before the Ship Even Sank",
+    "artist": "Modest Mouse",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Modest Mouse are an American indie rock band from Issaquah, Washington, led by Isaac Brock. This album featured former Smiths guitarist Johnny Marr as a band member and has a loose sea theme. It debuted at number one on the Billboard 200 and includes \"Dashboard\"."
+  },
+  {
     "id": "joanna-newsom-ys",
     "title": "Ys",
     "artist": "Joanna Newsom",
@@ -34177,6 +34237,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Flaming Lips are an American psychedelic rock band from Oklahoma City led by Wayne Coyne. At War with the Mystics mixes colorful pop with political lyrics about power and war. It includes \"The W.A.N.D.\" and \"The Yeah Yeah Yeah Song\", and won a Grammy for Best Rock Instrumental Performance."
+  },
+  {
+    "id": "the-strokes-first-impressions-of-earth",
+    "title": "First Impressions of Earth",
+    "artist": "The Strokes",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Strokes are an American rock band from New York City led by Julian Casablancas. First Impressions of Earth, their third album, is longer and more complex than their earlier records, with bigger guitar solos. It includes \"Juicebox\" and \"You Only Live Once\"."
   },
   {
     "id": "wolf-parade-apologies-to-the-queen-mary",
@@ -34839,6 +34909,16 @@ window.DJ_ALBUMS = [
     "history": "Nada Surf are an American rock band from New York who had a 1990s hit with \"Popular\" and were then dropped by their label. Let Go was their comeback album, released in America by the independent label Barsuk, with gentle, melodic songs like \"Inside of Love\" and \"Blizzard of '77\". Critics praised it and it gave them a lasting second career."
   },
   {
+    "id": "sonic-youth-murray-street",
+    "title": "Murray Street",
+    "artist": "Sonic Youth",
+    "releaseDate": "2002",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sonic Youth were an American rock band from New York City led by Thurston Moore and Kim Gordon. Murray Street, named after the street where their studio was located near the World Trade Center, has a calmer, more melodic sound. It was the first album where Jim O'Rourke was an official member."
+  },
+  {
     "id": "the-microphones-the-glow-pt-2",
     "title": "The Glow Pt. 2",
     "artist": "The Microphones",
@@ -35247,6 +35327,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Blur are an English band from London. 13 moved far from their Britpop hits, mixing gospel, noise, electronics and experimental rock, produced by William Orbit. It includes \"Tender\", a gospel-influenced song about singer Damon Albarn's breakup, and \"Coffee & TV\", sung by guitarist Graham Coxon."
+  },
+  {
+    "id": "pavement-terror-twilight",
+    "title": "Terror Twilight",
+    "artist": "Pavement",
+    "releaseDate": "1999",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pavement were an American indie rock band from Stockton, California, led by Stephen Malkmus. Terror Twilight, their last album, was produced by Nigel Godrich, known for his work with Radiohead. Its smoother, more polished sound includes \"Spit on a Stranger\" and \"Carrot Rope\"."
   },
   {
     "id": "silver-jews-american-water",
@@ -35837,6 +35927,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Wilco are an American rock band from Chicago led by Jeff Tweedy, formed after the breakup of Uncle Tupelo. Being There is a double album that moves beyond alt-country into classic rock, soul, power pop and noisy experiments. It includes \"Misunderstood\" and \"Outtasite (Outta Mind)\" and marked their creative leap forward."
+  },
+  {
+    "id": "r-e-m-new-adventures-in-hi-fi",
+    "title": "New Adventures in Hi-Fi",
+    "artist": "R.E.M.",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "R.E.M. were an American rock band from Athens, Georgia. New Adventures in Hi-Fi was partly recorded during soundchecks and on stage during their 1995 world tour. It was the last album with drummer Bill Berry and includes \"E-Bow the Letter\" with Patti Smith and \"Electrolite\"."
   },
   {
     "id": "pulp-different-class",
@@ -36839,6 +36939,16 @@ window.DJ_ALBUMS = [
     "history": "My Bloody Valentine are an Irish and English band led by guitarist Kevin Shields, the pioneers of shoegaze. Isn't Anything was their debut album, with woozy, bending guitars, hushed vocals and sudden bursts of noise. It set the stage for their landmark album Loveless and influenced countless bands."
   },
   {
+    "id": "r-e-m-green",
+    "title": "Green",
+    "artist": "R.E.M.",
+    "releaseDate": "1988",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "R.E.M. were an American rock band from Athens, Georgia. Green was their first album for the major label Warner Bros., with bigger, brighter production and political songs. It includes \"Stand\" and \"Orange Crush\" and sold millions of copies, leading to their first big world tour."
+  },
+  {
     "id": "the-cure-kiss-me-kiss-me-kiss-me",
     "title": "Kiss Me, Kiss Me, Kiss Me",
     "artist": "The Cure",
@@ -36907,6 +37017,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "R.E.M. were an American rock band from Athens, Georgia, led by singer Michael Stipe. Document was their last album for the independent label I.R.S. and their commercial breakthrough. It includes \"The One I Love\", their first top-ten hit in America, and the fast, wordy \"It's the End of the World as We Know It (And I Feel Fine)\"."
+  },
+  {
+    "id": "pixies-come-on-pilgrim",
+    "title": "Come On Pilgrim",
+    "artist": "Pixies",
+    "releaseDate": "1987",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pixies were an American alternative rock band from Boston led by Black Francis with bassist Kim Deal. Come On Pilgrim was their first release, a short mini-album made from their early demo tape. It includes \"Caribou\" and \"Vamos\", with lyrics mixing English and Spanish."
   },
   {
     "id": "the-smiths-the-queen-is-dead",
@@ -36997,6 +37117,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Smiths formed in Manchester around Morrissey and guitarist Johnny Marr. Their debut includes \"Still Ill\" and \"Suffer Little Children,\" a song about the Moors murders that caused controversy. Marr's jangly guitar and Morrissey's witty, melancholy lyrics made them heroes of British indie."
+  },
+  {
+    "id": "r-e-m-reckoning",
+    "title": "Reckoning",
+    "artist": "R.E.M.",
+    "releaseDate": "1984",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "R.E.M. were an American rock band from Athens, Georgia, with Michael Stipe, Peter Buck, Mike Mills and Bill Berry. Reckoning, their second album, was recorded quickly to capture the energy of their live shows. It includes \"So. Central Rain (I'm Sorry)\" and \"(Don't Go Back To) Rockville\"."
   },
   {
     "id": "aztec-camera-high-land-hard-rain",
