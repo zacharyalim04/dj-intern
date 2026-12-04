@@ -12939,6 +12939,16 @@ window.DJ_ALBUMS = [
     "history": "Heltah Skeltah were a rap duo from Brooklyn of Rock and Ruck, who later rapped as Sean Price, and part of the Boot Camp Clik. Nocturnal is dark and heavy, with murky beats by the Beatminerz and gritty, funny lyrics. It is a favorite of fans of 1990s New York street rap."
   },
   {
+    "id": "sadat-x-wild-cowboys",
+    "title": "Wild Cowboys",
+    "artist": "Sadat X",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sadat X is a rapper from New Rochelle, New York, and a member of Brand Nubian, known for his nasal, playful voice and witty rhymes. His solo debut Wild Cowboys features beats from top New York producers like Pete Rock and Diamond D. It is a favorite of fans of 1990s East Coast rap."
+  },
+  {
     "id": "the-pharcyde-labcabincalifornia",
     "title": "Labcabincalifornia",
     "artist": "The Pharcyde",
@@ -13269,6 +13279,26 @@ window.DJ_ALBUMS = [
     "history": "Scarface is a rapper from Houston, Texas, and a member of the Geto Boys. The Diary is dark and personal, with lyrics about death, violence and depression. It includes \"I Seen a Man Die\" and went platinum, making him one of the most respected rappers from the South."
   },
   {
+    "id": "craig-mack-project-funk-da-world",
+    "title": "Project: Funk da World",
+    "artist": "Craig Mack",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Craig Mack was a rapper from Long Island and the first artist signed to Sean Combs's Bad Boy Records. Project: Funk da World includes \"Flava in Ya Ear\", whose remix featured The Notorious B.I.G., LL Cool J and Busta Rhymes and became one of the most famous remixes in hip-hop."
+  },
+  {
+    "id": "keith-murray-the-most-beautifullest-thing-in-this-world",
+    "title": "The Most Beautifullest Thing in This World",
+    "artist": "Keith Murray",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Keith Murray is a rapper from Long Island and a member of Erick Sermon's Def Squad. His debut, produced by Sermon, is full of complicated vocabulary and wild, energetic rhymes. Its title track became a hit and made his unusual style famous."
+  },
+  {
     "id": "snoop-doggy-dogg-doggystyle",
     "title": "Doggystyle",
     "artist": "Snoop Doggy Dogg",
@@ -13409,6 +13439,16 @@ window.DJ_ALBUMS = [
     "history": "Guru was the rapper of the duo Gang Starr. Jazzmatazz Vol. 1 mixes hip-hop with live jazz played by musicians like Donald Byrd, Roy Ayers and Branford Marsalis, along with singers N'Dea Davenport and the French rapper MC Solaar. It helped launch jazz rap as a style."
   },
   {
+    "id": "erick-sermon-no-pressure",
+    "title": "No Pressure",
+    "artist": "Erick Sermon",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Erick Sermon is a rapper and producer from Long Island and one half of the duo EPMD. No Pressure, his first solo album after EPMD split up, is built on deep, funky basslines and his relaxed, lisping flow. It includes \"Hittin' Switches\" and launched his solo and production career."
+  },
+  {
     "id": "dr-dre-the-chronic",
     "title": "The Chronic",
     "artist": "Dr. Dre",
@@ -13507,6 +13547,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Fu-Schnickens were a rap trio from Brooklyn who used kung fu movie themes and fast, tongue-twisting rhymes, especially from Chip Fu. Their debut, released by Jive, includes \"La Schmoove\" and \"Ring the Alarm\". They later recorded \"What's Up Doc?\" with basketball star Shaquille O'Neal."
+  },
+  {
+    "id": "grand-puba-reel-to-reel",
+    "title": "Reel to Reel",
+    "artist": "Grand Puba",
+    "releaseDate": "1992",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grand Puba is a rapper from New Rochelle, New York, and the founder of Brand Nubian. His solo debut Reel to Reel mixes playful, stylish rapping with Five Percent teachings over funky samples. It includes \"360° (What Goes Around)\" and features a young Mary J. Blige."
   },
   {
     "id": "del-the-funky-homosapien-i-wish-my-brother-george-was-here",
@@ -13839,6 +13889,16 @@ window.DJ_ALBUMS = [
     "history": "Young MC is a rapper born in London and raised in Queens, New York, who studied economics at the University of Southern California. Stone Cold Rhymin' includes \"Bust a Move\", a funny, catchy song about trying to find love on the dance floor, which won a Grammy."
   },
   {
+    "id": "special-ed-youngest-in-charge",
+    "title": "Youngest in Charge",
+    "artist": "Special Ed",
+    "releaseDate": "1989",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Special Ed is a rapper from Brooklyn with Jamaican roots who recorded his debut at about 16. Youngest in Charge, produced by Howie Tee, is full of confident, playful rhymes. Its songs \"I Got It Made\" and \"I'm the Magnificent\" became classics of hip-hop's golden age."
+  },
+  {
     "id": "slick-rick-the-great-adventures-of-slick-rick",
     "title": "The Great Adventures of Slick Rick",
     "artist": "Slick Rick",
@@ -13967,6 +14027,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "DJ Jazzy Jeff & the Fresh Prince were a duo from Philadelphia; the Fresh Prince was Will Smith, later a film star. He's the DJ, I'm the Rapper was one of the first double albums in hip-hop. It includes \"Parents Just Don't Understand\", which won the first Grammy given for rap."
+  },
+  {
+    "id": "eazy-e-eazy-duz-it",
+    "title": "Eazy-Duz-It",
+    "artist": "Eazy-E",
+    "releaseDate": "1988",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Eazy-E was a rapper from Compton, California, who co-founded Ruthless Records and the group N.W.A. Eazy-Duz-It was produced by Dr. Dre and DJ Yella, and many of its lyrics were written by Ice Cube, MC Ren and The D.O.C. It sold millions and helped launch gangsta rap. Eazy-E died of AIDS in 1995."
   },
   {
     "id": "eric-b-and-rakim-paid-in-full",
