@@ -45449,6 +45449,16 @@ window.DJ_ALBUMS = [
     "history": "Vetusta Morla are an indie rock band from Tres Cantos near Madrid, named after the old turtle in The NeverEnding Story. Their debut Un Día en el Mundo was released on their own label after years of playing live. Songs like \"Copenhague\" made them one of Spain's biggest indie bands."
   },
   {
+    "id": "calle-13-los-de-atras-vienen-conmigo",
+    "title": "Los de Atrás Vienen Conmigo",
+    "artist": "Calle 13",
+    "releaseDate": "2008",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Calle 13 were a Puerto Rican group led by stepbrothers René Pérez, known as Residente, and Eduardo Cabra, known as Visitante. Los de Atrás Vienen Conmigo mixes hip-hop, reggaeton, cumbia and rock with sharp, funny and political lyrics. It won the Latin Grammy for Album of the Year."
+  },
+  {
     "id": "vicente-fernandez-para-siempre",
     "title": "Para Siempre",
     "artist": "Vicente Fernández",
@@ -45487,6 +45497,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Porter are an indie rock band from Guadalajara, Mexico, whose first singer was Juan Son. Atemahawke is dreamy and experimental, mixing rock, electronic sounds and Mexican influences, with lyrics in Spanish and English. It made them one of the most loved Mexican indie bands of the 2000s."
+  },
+  {
+    "id": "daddy-yankee-el-cartel-the-big-boss",
+    "title": "El Cartel: The Big Boss",
+    "artist": "Daddy Yankee",
+    "releaseDate": "2007",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Daddy Yankee is a Puerto Rican rapper and singer from San Juan, often called the King of Reggaeton. El Cartel: The Big Boss followed his huge success with \"Gasolina\" and mixes reggaeton with hip-hop and pop, with guests including will.i.am and Fergie. It debuted near the top of the Billboard 200."
   },
   {
     "id": "don-omar-king-of-kings",
@@ -45959,6 +45979,16 @@ window.DJ_ALBUMS = [
     "history": "Omara Portuondo is a Cuban singer who first became famous in the 1950s with the vocal group Cuarteto d'Aida. After appearing in the Buena Vista Social Club project, she recorded this solo album of boleros and son. Her warm, expressive voice brought her late international fame, and she became known as the Cuban Edith Piaf."
   },
   {
+    "id": "julieta-venegas-bueninvento",
+    "title": "Bueninvento",
+    "artist": "Julieta Venegas",
+    "releaseDate": "2000",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Julieta Venegas is a Mexican singer and songwriter from Tijuana known for playing the accordion in her pop and rock songs. Bueninvento was her second solo album, produced with Gustavo Santaolalla. It is darker and more experimental than her later pop hits, and fans see it as one of her most creative records."
+  },
+  {
     "id": "gustavo-cerati-bocanada",
     "title": "Bocanada",
     "artist": "Gustavo Cerati",
@@ -46299,6 +46329,16 @@ window.DJ_ALBUMS = [
     "history": "Rubén González was a Cuban pianist who had played with the great bandleader Arsenio Rodríguez. He had retired and no longer owned a piano when he was invited to join the Buena Vista Social Club sessions. This solo album, recorded in two days, shows his playful, elegant style, mixing son, danzón and jazz."
   },
   {
+    "id": "enrique-iglesias-vivir",
+    "title": "Vivir",
+    "artist": "Enrique Iglesias",
+    "releaseDate": "1997",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Enrique Iglesias is a Spanish singer from Madrid, the son of Julio Iglesias, who became a Latin pop superstar in his own right. Vivir was his second album and includes \"Enamorado por Primera Vez\" and \"Experiencia Religiosa\". It sold millions of copies and set up his later English-language success."
+  },
+  {
     "id": "aterciopelados-la-pipa-de-la-paz",
     "title": "La Pipa de la Paz",
     "artist": "Aterciopelados",
@@ -46399,6 +46439,16 @@ window.DJ_ALBUMS = [
     "history": "Enrique Morente was a Spanish flamenco singer from Granada who loved to experiment. On Omega he joined the Granada rock band Lagartija Nick to sing poems by Federico García Lorca and songs by Leonard Cohen, who was himself inspired by Lorca. It shocked flamenco purists and is now a classic."
   },
   {
+    "id": "cafe-tacvba-avalancha-de-exitos",
+    "title": "Avalancha de Éxitos",
+    "artist": "Café Tacvba",
+    "releaseDate": "1996",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Café Tacvba are a Mexican rock band from Ciudad Satélite, near Mexico City, famous for mixing rock with Mexican folk styles. Avalancha de Éxitos, meaning avalanche of hits, is an album of cover versions of songs by other Latin artists. It includes \"Chilanga Banda\" and their famous version of \"Las Flores\"."
+  },
+  {
     "id": "shakira-pies-descalzos",
     "title": "Pies Descalzos",
     "artist": "Shakira",
@@ -46489,6 +46539,16 @@ window.DJ_ALBUMS = [
     "history": "Planet Hemp were a band from Rio de Janeiro with rappers Marcelo D2 and BNegão. Usuário mixes rap, hardcore punk and samba with lyrics in favor of legalizing marijuana. The band was controversial in Brazil, and its members were once arrested after a concert."
   },
   {
+    "id": "ricky-martin-a-medio-vivir",
+    "title": "A Medio Vivir",
+    "artist": "Ricky Martin",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ricky Martin is a Puerto Rican singer and actor who began his career as a teenager in the boy band Menudo. A Medio Vivir includes \"María\", a flamenco-flavored dance song that became a worldwide hit, and \"Te Extraño, Te Olvido, Te Amo\". It helped set up his later English-language breakthrough."
+  },
+  {
     "id": "selena-amor-prohibido",
     "title": "Amor Prohibido",
     "artist": "Selena",
@@ -46569,6 +46629,16 @@ window.DJ_ALBUMS = [
     "history": "Proyecto Uno are a group from New York with Dominican roots who mixed merengue with hip-hop, house and dance music, a style called merenhouse. In Da House includes \"El Tiburón\", a hit at parties across Latin America, and helped bring Latin rap and dance music to a younger audience."
   },
   {
+    "id": "luis-miguel-segundo-romance",
+    "title": "Segundo Romance",
+    "artist": "Luis Miguel",
+    "releaseDate": "1994",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Luis Miguel is a Mexican singer born in Puerto Rico, known as El Sol de México. Segundo Romance was the second of his albums of classic romantic boleros, following the huge success of Romance. It sold millions of copies, won a Grammy and helped bring the bolero back to younger listeners."
+  },
+  {
     "id": "gloria-estefan-mi-tierra",
     "title": "Mi Tierra",
     "artist": "Gloria Estefan",
@@ -46627,6 +46697,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Los Temerarios are a Mexican band from Zacatecas, led by brothers Adolfo and Gustavo Ángel, known for soft, romantic grupero ballads with keyboards and gentle guitars. Tu Última Canción includes the title song, a sad farewell ballad that became one of their most loved hits across Mexico and among Mexican-Americans."
+  },
+  {
+    "id": "carlos-vives-clasicos-de-la-provincia",
+    "title": "Clásicos de la Provincia",
+    "artist": "Carlos Vives",
+    "releaseDate": "1993",
+    "genre": "Latin",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Carlos Vives is a Colombian singer and actor from Santa Marta who first became famous playing a vallenato singer on a TV series. Clásicos de la Provincia updated old vallenato songs with rock and pop instruments. It sold hugely across Latin America and started a vallenato boom, making him a major star."
+  },
+  {
+    "id": "marc-anthony-otra-nota",
+    "title": "Otra Nota",
+    "artist": "Marc Anthony",
+    "releaseDate": "1993",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Marc Anthony is an American singer of Puerto Rican descent from New York, the best-selling salsa artist of all time. Otra Nota was his first salsa album, after he started out singing freestyle and dance music. It includes \"Hasta Ayer\" and made him a rising star of salsa romántica."
   },
   {
     "id": "mana-donde-jugaran-los-ninos",
@@ -46837,6 +46927,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ana Gabriel is a Mexican singer and songwriter from Sinaloa, known for her deep, powerful voice and heartbreak ballads. Quién Como Tú became one of her most successful albums, and its title track was a big hit across Latin America. She writes most of her own songs and has sold millions of records."
+  },
+  {
+    "id": "juan-luis-guerra-y-440-ojala-que-llueva-cafe",
+    "title": "Ojalá Que Llueva Café",
+    "artist": "Juan Luis Guerra y 440",
+    "releaseDate": "1989",
+    "genre": "Latin",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Juan Luis Guerra is a Dominican singer and songwriter who studied at Berklee in Boston and leads the group 440. Ojalá Que Llueva Café mixes merengue and bachata with jazz-style harmonies and poetic lyrics. Its title song, a prayer that coffee might rain on poor farmers, became a classic."
   },
   {
     "id": "los-lobos-la-pistola-y-el-corazon",
