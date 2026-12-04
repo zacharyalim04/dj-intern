@@ -22092,7 +22092,7 @@ window.DJ_ALBUMS = [
     "id": "chico-hamilton-man-from-two-worlds",
     "title": "Man from Two Worlds",
     "artist": "Chico Hamilton",
-    "releaseDate": "1963",
+    "releaseDate": "1964",
     "genre": "Jazz",
     "popularity": "underground",
     "addedOn": "2026-12-04",
