@@ -22269,6 +22269,16 @@ window.DJ_ALBUMS = [
     "history": "Margo Price grew up in Illinois, where her family lost their farm when she was a child. She struggled in Nashville for years and sold her car to pay for recording her debut. It became the first country album released by Jack White's Third Man Records, and its honest songs about poverty, drinking and jail made her an Americana star."
   },
   {
+    "id": "cody-jinks-i-m-not-the-devil",
+    "title": "I'm Not the Devil",
+    "artist": "Cody Jinks",
+    "releaseDate": "2016",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cody Jinks is a singer from Texas who sang in a thrash metal band before turning to country. I'm Not the Devil was released independently and sold strongly without help from radio. Its traditional, outlaw country sound and dark lyrics about sobriety made him a cult favorite."
+  },
+  {
     "id": "thomas-rhett-tangled-up",
     "title": "Tangled Up",
     "artist": "Thomas Rhett",
@@ -22327,6 +22337,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Punch Brothers are a band led by mandolin player Chris Thile, who also played in Nickel Creek. The Phosphorescent Blues was produced by T Bone Burnett and mixes bluegrass instruments with classical music, rock and pop. It includes arrangements of pieces by Debussy and Scriabin, and it is about how technology affects human connection."
+  },
+  {
+    "id": "turnpike-troubadours-the-turnpike-troubadours",
+    "title": "The Turnpike Troubadours",
+    "artist": "Turnpike Troubadours",
+    "releaseDate": "2015",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Turnpike Troubadours are a Red Dirt country band from Oklahoma led by Evan Felker. Their self-titled album mixes country with rock and fiddle-driven folk, and Felker's lyrics tell detailed stories of working-class life. It became a favorite of Texas and Oklahoma country fans."
   },
   {
     "id": "sam-hunt-montevallo",
@@ -22437,6 +22457,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Phosphorescent is Matthew Houck, a singer-songwriter from Alabama based in Brooklyn. Muchacho, written after a breakup while staying in Mexico, mixes country, folk and electronic sounds. It includes \"Song for Zula,\" his most famous song."
+  },
+  {
+    "id": "brandy-clark-12-stories",
+    "title": "12 Stories",
+    "artist": "Brandy Clark",
+    "releaseDate": "2013",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Brandy Clark is a songwriter from Washington state who wrote hits for Miranda Lambert and the Band Perry. 12 Stories is her debut, with darkly funny and sad story songs about small-town life, drugs and cheating. It was nominated for Grammys and praised as one of the best country albums of its year."
   },
   {
     "id": "florida-georgia-line-here-s-to-the-good-times",
@@ -22627,6 +22657,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Fleet Foxes came from Seattle, led by singer and songwriter Robin Pecknold, and became known for their rich, choir-like harmonies inspired by 1960s folk rock and church music. Their debut album's cover is Pieter Bruegel the Elder's 1559 painting Netherlandish Proverbs. It became one of the most acclaimed indie folk records of the 2000s."
+  },
+  {
+    "id": "jamey-johnson-that-lonesome-song",
+    "title": "That Lonesome Song",
+    "artist": "Jamey Johnson",
+    "releaseDate": "2008",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jamey Johnson is a singer from Alabama who co-wrote Trace Adkins's \"Honky Tonk Badonkadonk\". After his divorce and the loss of his record deal, he made this dark, outlaw country album. \"In Color\", about a grandfather showing old photos, won song of the year awards, and the album was praised."
   },
   {
     "id": "carrie-underwood-carnival-ride",
@@ -22979,6 +23019,16 @@ window.DJ_ALBUMS = [
     "history": "Tim McGraw grew up in Louisiana and only learned as a boy that his father was baseball pitcher Tug McGraw. Everywhere includes \"It's Your Love,\" a duet with Faith Hill, whom he married the year before the album came out. The couple became one of country music's most famous partnerships."
   },
   {
+    "id": "old-97-s-too-far-to-care",
+    "title": "Too Far to Care",
+    "artist": "Old 97's",
+    "releaseDate": "1997",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Old 97's are a band from Dallas led by Rhett Miller. Too Far to Care mixes country with punk energy and catchy rock choruses. Songs like \"Timebomb\" and \"Barrier Reef\" made it one of the defining albums of the alt-country movement."
+  },
+  {
     "id": "leann-rimes-blue",
     "title": "Blue",
     "artist": "LeAnn Rimes",
@@ -23017,6 +23067,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ani DiFranco is a singer-songwriter from Buffalo, New York, who refused offers from major labels and released her music on her own Righteous Babe Records. Not a Pretty Girl shows her fast, percussive guitar playing and fierce, feminist lyrics. Its title track became one of her best-known songs."
+  },
+  {
+    "id": "son-volt-trace",
+    "title": "Trace",
+    "artist": "Son Volt",
+    "releaseDate": "1995",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Son Volt were formed by Jay Farrar after the breakup of Uncle Tupelo. Trace mixes rough rock songs with quiet country ballads and lyrics about the American Midwest. \"Drown\" was a rock radio hit, and \"Windfall\" is often named one of the best alt-country songs."
   },
   {
     "id": "robert-earl-keen-gringo-honeymoon",
@@ -23067,6 +23127,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Mary Chapin Carpenter is a singer-songwriter from New Jersey who grew up partly in Tokyo. Come On Come On was her biggest album, mixing country, folk and rock. It includes \"Passionate Kisses\", written by Lucinda Williams, which won a Grammy, and \"He Thinks He'll Keep Her\", about a housewife who leaves her marriage."
+  },
+  {
+    "id": "iris-dement-infamous-angel",
+    "title": "Infamous Angel",
+    "artist": "Iris DeMent",
+    "releaseDate": "1992",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Iris DeMent is a singer-songwriter from Arkansas, the youngest of 14 children. Her debut album has simple, old-fashioned country and gospel songs, sung in her plain, twangy voice. Songs like \"Let the Mystery Be\" and \"Our Town\" made it a favorite of songwriters, and John Prine was a fan."
+  },
+  {
+    "id": "the-jayhawks-hollywood-town-hall",
+    "title": "Hollywood Town Hall",
+    "artist": "The Jayhawks",
+    "releaseDate": "1992",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Jayhawks are a band from Minneapolis led by Mark Olson and Gary Louris. Hollywood Town Hall, produced by George Drakoulias, is full of country-rock songs with close, beautiful harmonies. \"Waiting for the Sun\" and \"Settled Down Like Rain\" made it a key alt-country album."
   },
   {
     "id": "reba-mcentire-for-my-broken-heart",
@@ -23289,6 +23369,16 @@ window.DJ_ALBUMS = [
     "history": "The Highwaymen were a supergroup of country legends Johnny Cash, Willie Nelson, Waylon Jennings and Kris Kristofferson. Their first album's title song, written by Jimmy Webb, tells of a soul reborn as a highwayman, a sailor, a builder and a starship pilot. It reached number one on the country chart."
   },
   {
+    "id": "the-pogues-rum-sodomy-and-the-lash",
+    "title": "Rum Sodomy & the Lash",
+    "artist": "The Pogues",
+    "releaseDate": "1985",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Pogues were a London band of Irish heritage led by Shane MacGowan, who mixed Irish folk music with punk energy. Rum Sodomy & the Lash, produced by Elvis Costello, includes \"A Pair of Brown Eyes\" and a version of \"The Band Played Waltzing Matilda\". It is seen as their best album."
+  },
+  {
     "id": "the-judds-why-not-me",
     "title": "Why Not Me",
     "artist": "The Judds",
@@ -23317,6 +23407,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ricky Skaggs is a singer and mandolin player from Kentucky who played bluegrass with Ralph Stanley as a teenager. His first major-label album brought bluegrass instruments and harmonies into mainstream country music. Songs like \"Crying My Heart Out Over You\" were number-one hits, and it started the neotraditional country movement."
+  },
+  {
+    "id": "rosanne-cash-seven-year-ache",
+    "title": "Seven Year Ache",
+    "artist": "Rosanne Cash",
+    "releaseDate": "1981",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rosanne Cash is the daughter of Johnny Cash. Seven Year Ache, produced by her then-husband Rodney Crowell, mixes country with rock and new wave. Its title song reached number one on the country chart and became a pop hit too. It helped bring a modern, smart sound to country."
+  },
+  {
+    "id": "dick-gaughan-handful-of-earth",
+    "title": "Handful of Earth",
+    "artist": "Dick Gaughan",
+    "releaseDate": "1981",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dick Gaughan is a Scottish folk singer and guitarist from Leith, known for his political songs and powerful voice. Handful of Earth mixes traditional Scottish songs with modern protest songs. It was named Folk Album of the Decade by the music paper Melody Maker."
   },
   {
     "id": "george-jones-i-am-what-i-am",
@@ -23509,6 +23619,16 @@ window.DJ_ALBUMS = [
     "history": "Jessi Colter was a singer, pianist and songwriter from Arizona, married to outlaw country star Waylon Jennings. Her major-label debut includes \"I'm Not Lisa\", a heartbreaking ballad that became a number-one country hit. She was the only woman on the famous 1976 outlaw country album Wanted! The Outlaws."
   },
   {
+    "id": "gary-stewart-out-of-hand",
+    "title": "Out of Hand",
+    "artist": "Gary Stewart",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gary Stewart was a singer from Kentucky known as the King of Honky-Tonk. Out of Hand mixes hard country with Southern rock energy and his trembling, intense vibrato. Songs like \"She's Actin' Single (I'm Drinkin' Doubles)\" made it a cult classic of honky-tonk."
+  },
+  {
     "id": "dolly-parton-jolene",
     "title": "Jolene",
     "artist": "Dolly Parton",
@@ -23609,6 +23729,16 @@ window.DJ_ALBUMS = [
     "history": "John Martyn was a Scottish guitarist who blended folk with jazz and used echo effects on his acoustic guitar. Solid Air's title track was written for his friend Nick Drake, who was struggling with depression. \"May You Never\" was later covered by Eric Clapton."
   },
   {
+    "id": "planxty-planxty",
+    "title": "Planxty",
+    "artist": "Planxty",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Planxty were an Irish band of Christy Moore, Dónal Lunny, Andy Irvine and Liam O'Flynn. Their debut mixes Irish traditional music with bouzouki and uilleann pipes in a fresh, energetic way. It changed Irish folk music, and it is often called one of the most important Irish albums."
+  },
+  {
     "id": "nick-drake-pink-moon",
     "title": "Pink Moon",
     "artist": "Nick Drake",
@@ -23637,6 +23767,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Jim Croce worked as a truck driver and construction worker while struggling to make it in music. You Don't Mess Around with Jim, with its title story song and \"Operator,\" finally brought him success. Just over a year later, in 1973, he died in a plane crash at 30, and his songs topped the charts after his death."
+  },
+  {
+    "id": "tanya-tucker-delta-dawn",
+    "title": "Delta Dawn",
+    "artist": "Tanya Tucker",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tanya Tucker was only 13 when she recorded this debut album, produced by Billy Sherrill. Its title song, about an aging woman waiting for a lover who never returns, became a country hit. Her mature, husky voice surprised listeners, and she became one of the youngest stars in country music history."
+  },
+  {
+    "id": "steeleye-span-below-the-salt",
+    "title": "Below the Salt",
+    "artist": "Steeleye Span",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Steeleye Span are an English band who played traditional folk songs with electric instruments, led by singer Maddy Prior. Below the Salt includes \"Gaudete\", a Latin Christmas song sung without instruments, which became a surprise UK hit. It helped bring old English folk songs to a rock audience."
   },
   {
     "id": "dolly-parton-coat-of-many-colors",
@@ -23859,6 +24009,16 @@ window.DJ_ALBUMS = [
     "history": "Lee Hazlewood was a producer and singer from Oklahoma, famous for his work with Nancy Sinatra. He moved to Sweden to avoid his son being drafted for the Vietnam War and made a TV film there. This soundtrack mixes his deep, lazy voice with lush, strange country-pop arrangements, and it has a cult following."
   },
   {
+    "id": "lynn-anderson-rose-garden",
+    "title": "Rose Garden",
+    "artist": "Lynn Anderson",
+    "releaseDate": "1970",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lynn Anderson was a singer from North Dakota whose mother was a country songwriter. The title song of this album, written by Joe South, was a crossover hit that reached the top 5 of the US pop chart and was popular around the world. It won her a Grammy."
+  },
+  {
     "id": "nick-drake-five-leaves-left",
     "title": "Five Leaves Left",
     "artist": "Nick Drake",
@@ -23987,6 +24147,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Merle Haggard spent his youth in and out of reform schools and served time in San Quentin prison, where he saw Johnny Cash perform in 1958 and decided to change his life. The title song of Mama Tried is about a son who went wrong despite his mother's efforts. Haggard became a voice of working-class America and a founder of the Bakersfield sound."
+  },
+  {
+    "id": "jeannie-c-riley-harper-valley-p-t-a",
+    "title": "Harper Valley P.T.A.",
+    "artist": "Jeannie C. Riley",
+    "releaseDate": "1968",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jeannie C. Riley was a secretary in Nashville when she recorded \"Harper Valley P.T.A.\", written by Tom T. Hall. The song, about a mother who exposes the hypocrisy of her small town's parent-teacher association, went to number one on both the pop and country charts. It later inspired a film and TV series."
   },
   {
     "id": "leonard-cohen-songs-of-leonard-cohen",
@@ -24179,6 +24349,16 @@ window.DJ_ALBUMS = [
     "history": "Doc Watson was a blind guitarist from Deep Gap, North Carolina, who was discovered by folk fans in the early 60s. His first solo album for Vanguard shows his fast, clean flatpicking guitar and warm voice on old country, blues and folk songs. He influenced many guitarists and won several Grammys."
   },
   {
+    "id": "ian-and-sylvia-northern-journey",
+    "title": "Northern Journey",
+    "artist": "Ian & Sylvia",
+    "releaseDate": "1964",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ian & Sylvia were the Canadian folk duo of Ian Tyson and Sylvia Fricker. Northern Journey includes \"Four Strong Winds\", written by Ian, which became a Canadian classic, and \"You Were on My Mind\", written by Sylvia. Their close harmonies were part of the 60s folk revival."
+  },
+  {
     "id": "bob-dylan-the-freewheelin-bob-dylan",
     "title": "The Freewheelin' Bob Dylan",
     "artist": "Bob Dylan",
@@ -24247,6 +24427,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Joan Baez was 19 when she recorded her debut album of traditional ballads, accompanied only by her guitar and a second guitarist. Her pure soprano voice made her a star of the folk revival. She later introduced a young Bob Dylan to wider audiences and became known for her activism in the civil rights and anti-war movements."
+  },
+  {
+    "id": "jim-reeves-he-ll-have-to-go",
+    "title": "He'll Have to Go",
+    "artist": "Jim Reeves",
+    "releaseDate": "1960",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jim Reeves was a singer from Texas known as Gentleman Jim for his smooth, velvety voice. The title song of this album, in which a man asks his girlfriend to send away the other man she's with, became a huge pop and country hit. His soft Nashville Sound made him popular around the world, especially in South Africa, Norway and Ireland."
   },
   {
     "id": "marty-robbins-gunfighter-ballads-and-trail-songs",
