@@ -6659,6 +6659,16 @@ window.DJ_ALBUMS = [
     "history": "Che Noir is a rapper and producer from Buffalo, New York, connected to the Griselda crew. As God Intended features Griselda's Benny the Butcher and others over gritty, soulful beats. She is known for her vivid storytelling and calm, cool flow."
   },
   {
+    "id": "rico-nasty-nightmare-vacation",
+    "title": "Nightmare Vacation",
+    "artist": "Rico Nasty",
+    "releaseDate": "2020",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Rico Nasty is a rapper from Maryland known for mixing rap with punk energy, screamed vocals and bright, colorful style. Nightmare Vacation, her debut album, features producers such as 100 gecs' Dylan Brady and Kenny Beats. It mixes aggressive songs like \"IPHONE\" with playful, poppier tracks."
+  },
+  {
     "id": "roddy-ricch-please-excuse-me-for-being-antisocial",
     "title": "Please Excuse Me for Being Antisocial",
     "artist": "Roddy Ricch",
@@ -6787,6 +6797,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Your Old Droog is a Ukrainian-born rapper from Coney Island, Brooklyn. When he first appeared, some fans believed he was actually Nas rapping under a fake name. Jewelry is about his Jewish identity, mixing clever rhymes with references to his heritage."
+  },
+  {
+    "id": "earthgang-mirrorland",
+    "title": "Mirrorland",
+    "artist": "EarthGang",
+    "releaseDate": "2019",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "EarthGang are an Atlanta duo of Olu and WowGr8, signed to J. Cole's Dreamville label. Mirrorland is a playful, colorful album inspired by Atlanta and The Wiz. It mixes Southern rap with funk and soul, with guests like T-Pain and Young Thug. Songs like \"Up\" show their energetic, off-beat style."
   },
   {
     "id": "21-savage-i-am-i-was",
@@ -8119,6 +8139,26 @@ window.DJ_ALBUMS = [
     "history": "Hieroglyphics are an Oakland collective including Del the Funky Homosapien, Souls of Mischief and Casual. After several members were dropped by major labels, they started their own label and released 3rd Eye Vision independently. It became a landmark of independent hip-hop and the internet era of fan communities."
   },
   {
+    "id": "dmx-it-s-dark-and-hell-is-hot",
+    "title": "It's Dark and Hell Is Hot",
+    "artist": "DMX",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "DMX was a rapper from Yonkers, New York, known for his growling, barking voice and painful stories of a troubled childhood. His debut on Def Jam went straight to number one and sold millions. Songs like \"Ruff Ryders' Anthem\", produced by Swizz Beatz, and \"Get at Me Dog\" made him one of hip-hop's biggest stars."
+  },
+  {
+    "id": "juvenile-400-degreez",
+    "title": "400 Degreez",
+    "artist": "Juvenile",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Juvenile is a rapper from New Orleans who joined Cash Money Records. 400 Degreez was produced by Mannie Fresh, and its bouncy beats made the city's sound famous. \"Ha\" and \"Back That Azz Up\", with Lil Wayne and Mannie Fresh, became huge party anthems. The album sold millions."
+  },
+  {
     "id": "company-flow-funcrusher-plus",
     "title": "Funcrusher Plus",
     "artist": "Company Flow",
@@ -8157,6 +8197,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Christopher Wallace was shot and killed in Los Angeles on March 9, 1997, just 16 days before Life After Death was released. The double album, with hits like \"Hypnotize\" and \"Mo Money Mo Problems,\" became a massive success. Its title and cover, showing him beside a hearse, made it feel eerily prophetic."
+  },
+  {
+    "id": "camp-lo-uptown-saturday-night",
+    "title": "Uptown Saturday Night",
+    "artist": "Camp Lo",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Camp Lo are a Bronx duo of Sonny Cheeba and Geechi Suede. Their debut, produced mostly by Ski Beatz, is full of 70s soul samples and slang from blaxploitation films. \"Luchini AKA This Is It\" became a classic for its smooth, funky groove, and the album is loved for its unique, playful style."
   },
   {
     "id": "mobb-deep-hell-on-earth",
@@ -8247,6 +8297,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Kool Keith, formerly of the Ultramagnetic MCs, created Dr. Octagon, a time-traveling alien gynecologist who performs strange operations. The album, produced by Dan the Automator with turntablist DJ Qbert, is surreal and funny, with sci-fi sound effects. It became a landmark of abstract, underground hip-hop."
+  },
+  {
+    "id": "busta-rhymes-the-coming",
+    "title": "The Coming",
+    "artist": "Busta Rhymes",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Busta Rhymes was a member of Leaders of the New School, known for his wild energy and dreadlocks. His solo debut includes \"Woo Hah!! Got You All in Check\", whose video, with Busta in strange costumes, became a classic. His fast, explosive rapping made him one of the most exciting MCs of the late 90s."
+  },
+  {
+    "id": "redman-muddy-waters",
+    "title": "Muddy Waters",
+    "artist": "Redman",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Redman is a rapper from Newark, New Jersey, known for his funny, wild personality. Muddy Waters is full of funky, bass-heavy beats and humorous, energetic rhymes, with songs like \"Whateva Man\". It is often called his best album, and he later had a successful partnership with Method Man."
   },
   {
     "id": "the-pharcyde-labcabincalifornia",
@@ -8349,6 +8419,56 @@ window.DJ_ALBUMS = [
     "history": "Group Home were Lil' Dap and Melachi the Nutcracker, rappers from Brooklyn connected to Gang Starr. Livin' Proof is entirely produced by DJ Premier, with dusty piano loops and hard drums, including \"Supa Star.\" It is loved for its production."
   },
   {
+    "id": "bone-thugs-n-harmony-e-1999-eternal",
+    "title": "E. 1999 Eternal",
+    "artist": "Bone Thugs-n-Harmony",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Bone Thugs-n-Harmony were a group from Cleveland, signed by Eazy-E. Their style mixed very fast rapping with smooth harmonies. E. 1999 Eternal includes \"Tha Crossroads\", a tribute to Eazy-E, who died of AIDS in 1995, which won a Grammy. The album sold millions and topped the Billboard chart."
+  },
+  {
+    "id": "goodie-mob-soul-food",
+    "title": "Soul Food",
+    "artist": "Goodie Mob",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Goodie Mob were an Atlanta group of CeeLo Green, Big Gipp, Khujo and T-Mo, part of the Dungeon Family with OutKast. Soul Food, produced by Organized Noize, mixes Southern soul with lyrics about poverty, religion and racism. Its title track helped coin the term \"Dirty South\" in rap."
+  },
+  {
+    "id": "e-40-in-a-major-way",
+    "title": "In a Major Way",
+    "artist": "E-40",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "E-40 is a rapper from Vallejo, California, famous for his inventive slang, which gave rap words like \"fo shizzle\" and \"you feel me\". In a Major Way, his first album for a major label, mixes funky, mobbed-out Bay Area beats with his playful, rubbery flows. It introduced many listeners to the Bay Area scene."
+  },
+  {
+    "id": "tha-dogg-pound-dogg-food",
+    "title": "Dogg Food",
+    "artist": "Tha Dogg Pound",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tha Dogg Pound were the Long Beach duo of Kurupt and Daz Dillinger, close collaborators of Snoop Dogg on Death Row Records. Their debut was produced mostly by Daz in the G-funk style. Despite political controversy over gangsta rap, it reached number one on the Billboard chart and went double platinum."
+  },
+  {
+    "id": "ol-dirty-bastard-return-to-the-36-chambers-the-dirty-version",
+    "title": "Return to the 36 Chambers: The Dirty Version",
+    "artist": "Ol' Dirty Bastard",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ol' Dirty Bastard was the most unpredictable member of the Wu-Tang Clan, known for his wild singing, shouting and stream-of-consciousness rapping. His solo debut, produced mostly by RZA, includes \"Shimmy Shimmy Ya\" and \"Brooklyn Zoo\". Its raw, chaotic style made it unlike any other rap album of the time."
+  },
+  {
     "id": "o-c-word-life",
     "title": "Word...Life",
     "artist": "O.C.",
@@ -8407,6 +8527,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Nas was 20 years old and from New York's Queensbridge housing projects when he released Illmatic. Its producers were among the best in hip-hop, including DJ Premier, Pete Rock, Q-Tip and Large Professor. The lyrics paint a vivid picture of life in the projects, and the cover shows a photo of Nas as a child over the neighborhood. It sold slowly at first but is now often called one of the greatest hip-hop albums ever."
+  },
+  {
+    "id": "warren-g-regulate-g-funk-era",
+    "title": "Regulate... G Funk Era",
+    "artist": "Warren G",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Warren G is a producer and rapper from Long Beach, California, and the stepbrother of Dr. Dre. His debut includes \"Regulate\", a smooth G-funk song with Nate Dogg about a night of trouble in the city. It samples Michael McDonald's \"I Keep Forgettin'\", and the album sold millions."
+  },
+  {
+    "id": "method-man-tical",
+    "title": "Tical",
+    "artist": "Method Man",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Method Man was the first member of the Wu-Tang Clan to release a solo album. Tical, produced by RZA, is dark and murky, with eerie samples and Meth's smooth, husky voice. Its remix of \"All I Need\", with Mary J. Blige, won a Grammy. The album went platinum."
   },
   {
     "id": "snoop-doggy-dogg-doggystyle",
@@ -8499,6 +8639,16 @@ window.DJ_ALBUMS = [
     "history": "The Coup are a rap group from Oakland led by Boots Riley, known for radical political lyrics about poverty, capitalism and workers' rights. Kill My Landlord, their debut album, mixes funk beats with sharp humor. Riley later directed the film Sorry to Bother You."
   },
   {
+    "id": "lords-of-the-underground-here-come-the-lords",
+    "title": "Here Come the Lords",
+    "artist": "Lords of the Underground",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lords of the Underground were a group from Newark, New Jersey, with production by Marley Marl and K-Def. Their debut is gritty East Coast hip-hop with jazzy, funky beats. Singles like \"Chief Rocka\" and \"Funky Child\" were hits on rap radio and made them popular in the boom-bap era."
+  },
+  {
     "id": "dr-dre-the-chronic",
     "title": "The Chronic",
     "artist": "Dr. Dre",
@@ -8527,6 +8677,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pete Rock is a producer known for layering jazz and soul samples with heavy drums. Mecca and the Soul Brother includes \"They Reminisce Over You (T.R.O.Y.),\" a tribute to their friend Trouble T Roy, a dancer for Heavy D who died in an accident. Its horn intro is one of the most famous sounds in hip-hop."
+  },
+  {
+    "id": "das-efx-dead-serious",
+    "title": "Dead Serious",
+    "artist": "Das EFX",
+    "releaseDate": "1992",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Das EFX were a duo from Brooklyn, Krazy Drayz and Skoob, discovered by EPMD. Dead Serious is known for their fast rap style with nonsense words like \"iggity\" stuffed into their lines. Their single \"They Want EFX\" was a hit, and their style was so widely copied that they soon dropped it."
+  },
+  {
+    "id": "showbiz-and-a-g-runaway-slave",
+    "title": "Runaway Slave",
+    "artist": "Showbiz & A.G.",
+    "releaseDate": "1992",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Showbiz & A.G. were a Bronx duo, part of the Diggin' in the Crates crew with Lord Finesse and Diamond D. Runaway Slave combines Showbiz's dusty jazz and soul samples with A.G.'s sharp rhymes. It includes an early appearance by Big L and is a key record of the 90s New York underground."
+  },
+  {
+    "id": "diamond-and-the-psychotic-neurotics-stunts-blunts-and-hip-hop",
+    "title": "Stunts, Blunts and Hip Hop",
+    "artist": "Diamond and the Psychotic Neurotics",
+    "releaseDate": "1992",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Diamond D is a Bronx producer and rapper from the Diggin' in the Crates crew. His debut, which he mostly produced himself, is full of jazzy samples and laid-back beats. It includes contributions from Q-Tip, Pete Rock and Large Professor, and it is seen as a classic of the golden age of hip-hop production."
   },
   {
     "id": "del-the-funky-homosapien-i-wish-my-brother-george-was-here",
@@ -8577,6 +8757,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Leaders of the New School were a rap group from Long Island whose loudest member, Busta Rhymes, later became a superstar. Their debut album is energetic and playful, and they also appeared on A Tribe Called Quest's famous posse cut \"Scenario.\""
+  },
+  {
+    "id": "cypress-hill-cypress-hill",
+    "title": "Cypress Hill",
+    "artist": "Cypress Hill",
+    "releaseDate": "1991",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cypress Hill are a Latino group from South Gate, Los Angeles. Their debut combines DJ Muggs' dark, smoky beats with B-Real's nasal voice and Sen Dog's barking. Songs like \"How I Could Just Kill a Man\" and \"Hand on the Pump\" made them stars, and they became outspoken campaigners for legalizing marijuana."
+  },
+  {
+    "id": "naughty-by-nature-naughty-by-nature",
+    "title": "Naughty by Nature",
+    "artist": "Naughty by Nature",
+    "releaseDate": "1991",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Naughty by Nature are a trio from East Orange, New Jersey, discovered by Queen Latifah. Their debut includes \"O.P.P.\", a hit built on a sample of the Jackson 5's \"ABC\" that had the whole country chanting \"You down with O.P.P.?\". Treach's fast, punchy rapping made them one of the biggest groups of the early 90s."
+  },
+  {
+    "id": "black-sheep-a-wolf-in-sheep-s-clothing",
+    "title": "A Wolf in Sheep's Clothing",
+    "artist": "Black Sheep",
+    "releaseDate": "1991",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Black Sheep were a duo of Dres and Mista Lawnge, part of the Native Tongues crew with A Tribe Called Quest and De La Soul. Their debut is witty and playful, mocking the tough-guy rap of the time. \"The Choice Is Yours (Revisited)\", with the line \"You can get with this, or you can get with that\", became a classic."
   },
   {
     "id": "brand-nubian-one-for-all",
@@ -8729,6 +8939,16 @@ window.DJ_ALBUMS = [
     "history": "Ultramagnetic MCs were a Bronx group led by Kool Keith, whose bizarre, abstract rhymes were far ahead of their time. Ced-Gee's production on Critical Beatdown used the E-mu SP-1200 sampler in pioneering ways. Kool Keith later created alter egos like Dr. Octagon."
   },
   {
+    "id": "too-short-life-is-too-short",
+    "title": "Life Is...Too Short",
+    "artist": "Too Short",
+    "releaseDate": "1988",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Too Short is a rapper from Oakland who sold his early tapes from the trunk of his car. Life Is...Too Short was his breakthrough on Jive Records, with slow, funky beats and frank stories of street life and women. It went double platinum and helped put West Coast rap on the map before N.W.A."
+  },
+  {
     "id": "eric-b-and-rakim-paid-in-full",
     "title": "Paid in Full",
     "artist": "Eric B. & Rakim",
@@ -8767,6 +8987,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Run-DMC were from Hollis, Queens, and wore Adidas sneakers without laces, leading to one of the first endorsement deals for a rap group. Raising Hell includes their version of Aerosmith's \"Walk This Way,\" recorded with Steven Tyler and Joe Perry, which brought rap to rock radio and MTV. It was the first rap album to go multi-platinum."
+  },
+  {
+    "id": "ll-cool-j-radio",
+    "title": "Radio",
+    "artist": "LL Cool J",
+    "releaseDate": "1985",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "LL Cool J was a teenager from Queens when he became the first artist released on Def Jam Records. Radio was produced by Rick Rubin, whose credit on the back cover famously said \"Reduced by Rick Rubin\". Its spare, booming drum machines and LL's cocky rhymes, on songs like \"I Can't Live Without My Radio\", made it a classic."
+  },
+  {
+    "id": "whodini-escape",
+    "title": "Escape",
+    "artist": "Whodini",
+    "releaseDate": "1984",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Whodini were a Brooklyn duo of Jalil Hutchins and Ecstasy, with DJ Grandmaster Dee. Escape mixed rap with electronic R&B, and its songs \"Friends\" and \"Five Minutes of Funk\" became hits. They were among the first rappers to sing hooks, and Larry Smith's production influenced many later artists."
+  },
+  {
+    "id": "grandmaster-flash-and-the-furious-five-the-message",
+    "title": "The Message",
+    "artist": "Grandmaster Flash and the Furious Five",
+    "releaseDate": "1982",
+    "genre": "Hip-Hop",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Grandmaster Flash was a Bronx DJ who helped invent techniques such as cutting and scratching. The title track of this album, rapped mainly by Melle Mel and Duke Bootee, described poverty, crime and stress in the inner city. It showed that rap could be serious social commentary, and it was the first hip-hop song added to the Library of Congress's National Recording Registry."
   },
   {
     "id": "leon-thomas-mutt",
