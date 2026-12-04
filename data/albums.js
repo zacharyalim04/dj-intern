@@ -22679,6 +22679,16 @@ window.DJ_ALBUMS = [
     "history": "Jimmy Smith was an American jazz organist from Pennsylvania who made the Hammond organ a major jazz instrument. Root Down was recorded live in Los Angeles with a funky young band. Its tracks, especially \"Root Down (and Get It)\", were later sampled by the Beastie Boys for their song \"Root Down\"."
   },
   {
+    "id": "mccoy-tyner-sahara",
+    "title": "Sahara",
+    "artist": "McCoy Tyner",
+    "releaseDate": "1972",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "McCoy Tyner was an American jazz pianist from Philadelphia who played in John Coltrane's classic quartet. Sahara was recorded for Milestone and mixes modal jazz with African influences, with Tyner also playing koto, flute and percussion. It was a big success and was nominated for Grammy awards."
+  },
+  {
     "id": "alice-coltrane-journey-in-satchidananda",
     "title": "Journey in Satchidananda",
     "artist": "Alice Coltrane",
@@ -23149,6 +23159,16 @@ window.DJ_ALBUMS = [
     "history": "Eddie Gale was an American trumpeter from Brooklyn who played with Cecil Taylor and Sun Ra. Ghetto Music, released by Blue Note, mixes free jazz with gospel choirs, folk singing and spiritual chants, with lyrics about Black life and hope. It was rare in its time and later became a favorite of crate diggers and samplers."
   },
   {
+    "id": "miles-davis-filles-de-kilimanjaro",
+    "title": "Filles de Kilimanjaro",
+    "artist": "Miles Davis",
+    "releaseDate": "1968",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter and bandleader whose music changed jazz many times. Filles de Kilimanjaro was the last album by his second great quintet and the first to use electric piano and bass. It mixes jazz with rock and soul rhythms, pointing toward In a Silent Way and Bitches Brew."
+  },
+  {
     "id": "miles-davis-miles-smiles",
     "title": "Miles Smiles",
     "artist": "Miles Davis",
@@ -23347,6 +23367,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Sonny Criss was an American alto saxophonist from Memphis, raised in Los Angeles, who played with Charlie Parker in the 1940s. This Is Criss! was recorded for Prestige with pianist Walter Davis Jr. and shows his bright, bluesy, singing tone on ballads and standards. Many fans see it as his best album."
+  },
+  {
+    "id": "lee-morgan-search-for-the-new-land",
+    "title": "Search for the New Land",
+    "artist": "Lee Morgan",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lee Morgan was an American jazz trumpeter from Philadelphia, famous for The Sidewinder. Search for the New Land was recorded in 1964 but released two years later, and is more ambitious and spiritual than his hit album. It features Wayne Shorter, Herbie Hancock and Grant Green, with long, searching compositions."
   },
   {
     "id": "herbie-hancock-maiden-voyage",
@@ -23647,6 +23677,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Andrew Hill was an American jazz pianist and composer from Chicago, known for unusual, complex compositions. Black Fire was his first album for Blue Note, with saxophonist Joe Henderson, bassist Richard Davis and drummer Roy Haynes. Its tricky rhythms and dark harmonies marked him as one of jazz's most original voices."
+  },
+  {
+    "id": "art-blakey-and-the-jazz-messengers-free-for-all",
+    "title": "Free for All",
+    "artist": "Art Blakey and the Jazz Messengers",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Art Blakey was an American jazz drummer from Pittsburgh who led the Jazz Messengers, a training ground for many young stars. Free for All features Wayne Shorter, Freddie Hubbard and Curtis Fuller, and its title track is one of the most intense and fiery performances in the band's history."
+  },
+  {
+    "id": "hank-mobley-no-room-for-squares",
+    "title": "No Room for Squares",
+    "artist": "Hank Mobley",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hank Mobley was an American tenor saxophonist from Georgia, raised in New Jersey, known as the middleweight champion of the tenor sax for his round, warm tone. No Room for Squares features trumpeters Lee Morgan and Donald Byrd and pianists Andrew Hill and Herbie Hancock. Its swinging, bluesy tunes show him at his best."
   },
   {
     "id": "charles-mingus-the-black-saint-and-the-sinner-lady",
@@ -23999,6 +24049,36 @@ window.DJ_ALBUMS = [
     "history": "Vince Guaraldi was an American jazz pianist from San Francisco, later famous for his music for the Peanuts TV specials. This album plays songs from the Brazilian film Black Orpheus. It also includes his own tune \"Cast Your Fate to the Wind\", which became a surprise hit and won a Grammy."
   },
   {
+    "id": "charles-mingus-oh-yeah",
+    "title": "Oh Yeah",
+    "artist": "Charles Mingus",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Charles Mingus was an American bassist and composer known for passionate, unpredictable music. On Oh Yeah he plays piano and sings instead of bass, with Rahsaan Roland Kirk on saxophones and other horns. It mixes blues, gospel and humor, including the protest song \"Oh Lord Don't Let Them Drop That Atomic Bomb on Me\"."
+  },
+  {
+    "id": "sonny-rollins-the-bridge",
+    "title": "The Bridge",
+    "artist": "Sonny Rollins",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sonny Rollins is an American tenor saxophonist from New York who took a famous break from performing in 1959. During it he practiced alone on the Williamsburg Bridge in New York. The Bridge was his comeback album, with guitarist Jim Hall, and its title track honors that time of practice. Critics praised it highly."
+  },
+  {
+    "id": "freddie-hubbard-hub-tones",
+    "title": "Hub-Tones",
+    "artist": "Freddie Hubbard",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Freddie Hubbard was an American jazz trumpeter from Indianapolis, known for his bright, powerful sound. Hub-Tones was recorded for Blue Note with saxophonist and flutist James Spaulding and pianist Herbie Hancock. It includes \"You're My Everything\" and his own fast, exciting hard-bop tunes."
+  },
+  {
     "id": "miles-davis-someday-my-prince-will-come",
     "title": "Someday My Prince Will Come",
     "artist": "Miles Davis",
@@ -24187,6 +24267,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ray Charles was an American singer and pianist from Georgia, raised in Florida, who helped create soul music by mixing gospel with rhythm and blues. The Genius After Hours is an instrumental album recorded in the late 1950s, with Charles playing jazz and blues piano in a small group. It shows his deep roots in jazz."
+  },
+  {
+    "id": "john-coltrane-africa-brass",
+    "title": "Africa/Brass",
+    "artist": "John Coltrane",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina, one of the most important figures in jazz. Africa/Brass was his first album for Impulse! and sets his quartet against a large brass ensemble, with arrangements by Eric Dolphy and McCoy Tyner. Its long title piece has a powerful, drone-like, African-inspired groove."
+  },
+  {
+    "id": "bill-evans-trio-explorations",
+    "title": "Explorations",
+    "artist": "Bill Evans Trio",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bill Evans was an American jazz pianist from New Jersey, famous for his gentle, impressionist touch. Explorations was recorded with bassist Scott LaFaro and drummer Paul Motian, a trio famous for its close, conversational interplay. It was their second studio album, made a few months before LaFaro's death in a car crash."
   },
   {
     "id": "miles-davis-sketches-of-spain",
@@ -24429,6 +24529,16 @@ window.DJ_ALBUMS = [
     "history": "Barry Harris was an American jazz pianist from Detroit who became one of the most respected teachers of bebop. At the Jazz Workshop was recorded live at a club in San Francisco for Riverside, with bassist Sam Jones and drummer Louis Hayes. It shows his clean, flowing style rooted in Bud Powell and Charlie Parker."
   },
   {
+    "id": "charles-mingus-blues-and-roots",
+    "title": "Blues & Roots",
+    "artist": "Charles Mingus",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Charles Mingus was an American bassist and composer from Arizona, raised in Los Angeles, famous for his fiery temper and powerful music. Blues & Roots was made to answer critics who said his music did not swing. It is full of shouting, gospel-style horns and raw blues, with \"Wednesday Night Prayer Meeting\" as a highlight."
+  },
+  {
     "id": "the-dave-brubeck-quartet-time-out",
     "title": "Time Out",
     "artist": "The Dave Brubeck Quartet",
@@ -24617,6 +24727,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "David \"Fathead\" Newman was an American saxophonist from Texas who was a key member of Ray Charles's band for many years. His debut album was produced with Charles, who also plays piano on it. It includes \"Hard Times\", a slow, bluesy tune that became Newman's signature piece."
+  },
+  {
+    "id": "horace-silver-blowin-the-blues-away",
+    "title": "Blowin' the Blues Away",
+    "artist": "Horace Silver",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Horace Silver was an American jazz pianist and composer from Connecticut, a founder of hard bop. Blowin' the Blues Away features trumpeter Blue Mitchell and saxophonist Junior Cook. It includes \"Sister Sadie\" and the gentle ballad \"Peace\", and shows his gift for catchy, bluesy and gospel-flavored tunes."
   },
   {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
@@ -24887,6 +25007,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Blossom Dearie was an American jazz singer and pianist known for her tiny, girlish voice and witty style. Her first album for Verve, a trio record with guitarist Herb Ellis, is light, playful and swinging. She later sang songs for the educational TV series Schoolhouse Rock!."
+  },
+  {
+    "id": "sonny-rollins-way-out-west",
+    "title": "Way Out West",
+    "artist": "Sonny Rollins",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sonny Rollins is an American tenor saxophonist from New York, one of the greatest improvisers in jazz. Way Out West was recorded in Los Angeles for Contemporary Records with bassist Ray Brown and drummer Shelly Manne, with no piano. It includes cowboy songs like \"I'm an Old Cowhand\", and its cover shows Rollins in a cowboy hat."
   },
   {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
