@@ -11129,6 +11129,16 @@ window.DJ_ALBUMS = [
     "history": "Mary Lou Williams was a self-taught pianist from Pittsburgh who wrote and arranged music for Duke Ellington and Benny Goodman. Her Zodiac Suite is a set of twelve pieces, each dedicated to a star sign and to musicians born under it. It blends jazz with classical writing, and she mentored younger musicians like Thelonious Monk and Dizzy Gillespie."
   },
   {
+    "id": "floating-points-cascade",
+    "title": "Cascade",
+    "artist": "Floating Points",
+    "releaseDate": "2024-09-13",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Floating Points is Sam Shepherd, a producer from Manchester who has a PhD in neuroscience. Cascade is a return to club music after his work with jazz legend Pharoah Sanders on Promises, full of fast rave and techno energy. He built many of the sounds on modular synthesizers."
+  },
+  {
     "id": "fred-again-ten-days",
     "title": "ten days",
     "artist": "Fred again..",
@@ -11159,6 +11169,36 @@ window.DJ_ALBUMS = [
     "history": "Peggy Gou grew up in Incheon, South Korea, studied fashion in London, and became a DJ in Berlin's club scene. She is known for upbeat house tracks with vocals in Korean and English. Her debut album, I Hear You, includes \"(It Goes Like) Nanana,\" a 1990s-inspired dance hit that became a festival anthem."
   },
   {
+    "id": "sofia-kourtesis-madres",
+    "title": "Madres",
+    "artist": "Sofia Kourtesis",
+    "releaseDate": "2023-10-27",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Sofia Kourtesis is a Peruvian producer based in Berlin. Madres, released on Ninja Tune, is a joyful house album dedicated to her mother, who was being treated for cancer, and to the neurosurgeon who helped her. It mixes field recordings from Peru with dance beats."
+  },
+  {
+    "id": "romy-mid-air",
+    "title": "Mid Air",
+    "artist": "Romy",
+    "releaseDate": "2023-09-08",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Romy Madley Croft is a singer and guitarist in the London band The xx. Mid Air, her first solo album, made with Fred again.. and Stuart Price, is euphoric dance-pop inspired by the gay clubs where she found community. It includes \"Enjoy Your Life\" and \"Loveher.\""
+  },
+  {
+    "id": "jessy-lanza-love-hallucination",
+    "title": "Love Hallucination",
+    "artist": "Jessy Lanza",
+    "releaseDate": "2023-07-28",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jessy Lanza is a singer and producer from Hamilton, Ontario, who records for the London label Hyperdub. Love Hallucination mixes house, R&B and footwork with her soft, high voice. Her parents ran a music store and she studied jazz piano."
+  },
+  {
     "id": "overmono-good-lies",
     "title": "Good Lies",
     "artist": "Overmono",
@@ -11187,6 +11227,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Yaeji is Kathy Yaeji Lee, a Korean-American producer and DJ who grew up in New York, Atlanta and South Korea. Her debut album With a Hammer, on XL Recordings, is about learning to deal with anger. She sings and raps in English and Korean over house, trip-hop and live instruments."
+  },
+  {
+    "id": "fever-ray-radical-romantics",
+    "title": "Radical Romantics",
+    "artist": "Fever Ray",
+    "releaseDate": "2023-03-10",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Fever Ray is Karin Dreijer, a Swedish musician who was half of the electronic duo The Knife with their brother Olof. Radical Romantics, which reunites them on several songs, is a strange and playful album about love, desire and identity, including \"What They Call Us.\""
   },
   {
     "id": "skrillex-quest-for-fire",
@@ -11237,6 +11287,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "During the COVID-19 lockdowns, British producer Fred Gibson, known as Fred again.., built songs from voice memos, video clips and voices of friends and strangers. Actual Life became a diary of 2020, full of emotion and longing for the dance floor. Gibson had been mentored by Brian Eno. The album started a series that made him one of the most popular live electronic acts in the world."
+  },
+  {
+    "id": "dj-python-mas-amable",
+    "title": "Mas Amable",
+    "artist": "DJ Python",
+    "releaseDate": "2020",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "DJ Python is Brian Piñeyro, a producer from Queens, New York, of Argentinian and Ecuadorian heritage. He calls his style \"deep reggaeton,\" mixing reggaeton rhythms with dreamy ambient and house. Mas Amable, meaning \"kinder,\" is soft, hazy music for late nights."
   },
   {
     "id": "floating-points-crush",
@@ -11357,6 +11417,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Rival Consoles is Ryan Lee West, a producer from Leicester, England, who releases music on Erased Tapes. Persona is an emotional album of synths and drum machines, inspired by Ingmar Bergman's film of the same name. His music moves between ambient, techno and classical styles."
+  },
+  {
+    "id": "skee-mask-compro",
+    "title": "Compro",
+    "artist": "Skee Mask",
+    "releaseDate": "2018",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Skee Mask is Bryan Müller, a producer from Munich who releases music on the local label Ilian Tape. Compro mixes ambient, breakbeat and techno into a deep, detailed listening experience. It was named one of the best electronic albums of the 2010s by several critics."
   },
   {
     "id": "odesza-a-moment-apart",
@@ -11489,6 +11559,16 @@ window.DJ_ALBUMS = [
     "history": "Huerco S. is Brian Leeds, a producer from Kansas City who later moved to New York. This album is quiet, foggy ambient music made of looping, crackling sounds. It became a favorite of critics and helped start a new wave of ambient music in the 2010s."
   },
   {
+    "id": "oneohtrix-point-never-garden-of-delete",
+    "title": "Garden of Delete",
+    "artist": "Oneohtrix Point Never",
+    "releaseDate": "2015-11-13",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Oneohtrix Point Never is Daniel Lopatin, a Brooklyn electronic musician. Garden of Delete was inspired by touring with Nine Inch Nails and his teenage memories of grunge and puberty, mixing harsh electronics with pop. He also scored films like Uncut Gems."
+  },
+  {
     "id": "floating-points-elaenia",
     "title": "Elaenia",
     "artist": "Floating Points",
@@ -11619,6 +11699,16 @@ window.DJ_ALBUMS = [
     "history": "Objekt is TJ Hertz, a British producer based in Berlin who worked as a software engineer before making music full-time. Flatland, his debut album on the PAN label, is precise, twisting techno and electro full of strange sounds. He is also admired as one of the most skilled DJs in club music."
   },
   {
+    "id": "gesaffelstein-aleph",
+    "title": "Aleph",
+    "artist": "Gesaffelstein",
+    "releaseDate": "2013-10-28",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gesaffelstein is Mike Lévy, a French producer from Lyon known for his dark, heavy techno and his black-clad image. Aleph, his debut album, includes \"Pursuit.\" He also produced songs on Kanye West's Yeezus and later worked with The Weeknd."
+  },
+  {
     "id": "dj-rashad-double-cup",
     "title": "Double Cup",
     "artist": "DJ Rashad",
@@ -11627,6 +11717,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "DJ Rashad was a Chicago producer and a leader of footwork, a fast dance style built on rapid, stuttering beats. Double Cup, released on the British label Hyperdub, brought footwork to an international audience by mixing it with jungle and soul. He died in 2014, at 34, months after the album's release."
+  },
+  {
+    "id": "daniel-avery-drone-logic",
+    "title": "Drone Logic",
+    "artist": "Daniel Avery",
+    "releaseDate": "2013-10-07",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Daniel Avery is a DJ and producer from Bournemouth, England, who played at the famous London club Fabric. Drone Logic, released on Erol Alkan's label Phantasy, mixes acid house and techno with a hazy, psychedelic sound. It became a favorite of both rock and dance fans."
   },
   {
     "id": "darkside-psychic",
