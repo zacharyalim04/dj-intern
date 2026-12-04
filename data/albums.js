@@ -35639,6 +35639,16 @@ window.DJ_ALBUMS = [
     "history": "Adeem the Artist is a nonbinary country singer from Tennessee. White Trash Revelry is a funny and sharp album that criticizes racism, guns and politics in the American South while showing love for the people who live there. Critics named it one of the best country albums of 2022."
   },
   {
+    "id": "big-thief-dragon-new-mountain-i-believe-in-you",
+    "title": "Dragon New Mountain I Believe in You",
+    "artist": "Big Thief",
+    "releaseDate": "2022",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Big Thief are an American indie folk band from Brooklyn, led by singer and songwriter Adrianne Lenker. Dragon New Mountain I Believe in You is a long double album recorded in four different places across America, mixing folk, country and rock. It includes \"Simulation Swarm\" and was nominated for a Grammy."
+  },
+  {
     "id": "cody-johnson-human-the-double-album",
     "title": "Human: The Double Album",
     "artist": "Cody Johnson",
@@ -36147,6 +36157,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Hiss Golden Messenger is the project of M.C. Taylor, an American singer and songwriter based in North Carolina. Heart Like a Levee mixes folk, country, soul and gospel with warm, rolling grooves. Its songs about family, faith, work and being away from home on tour won wide praise from critics."
+  },
+  {
+    "id": "leonard-cohen-you-want-it-darker",
+    "title": "You Want It Darker",
+    "artist": "Leonard Cohen",
+    "releaseDate": "2016",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Leonard Cohen was a Canadian singer, songwriter and poet from Montreal. You Want It Darker was released weeks before his death at 82 and was produced by his son Adam Cohen. Its deep, whispered songs about death, faith and letting go, backed by a synagogue choir, are among his most moving."
   },
   {
     "id": "thomas-rhett-tangled-up",
@@ -36989,6 +37009,16 @@ window.DJ_ALBUMS = [
     "history": "Josh Turner is a singer from South Carolina known for his deep bass voice. The title song of his debut, about resisting temptation, became a hit after he performed it at the Grand Ole Opry and got a standing ovation. His traditional style stood out in 2000s country."
   },
   {
+    "id": "sufjan-stevens-michigan",
+    "title": "Michigan",
+    "artist": "Sufjan Stevens",
+    "releaseDate": "2003",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sufjan Stevens is an American singer and songwriter from Detroit, known for gentle, orchestral folk with banjo, horns and choirs. Michigan, also called Greetings from Michigan, the Great Lake State, is about his home state, with songs about Detroit, Flint and its small towns. It was the first part of his famous plan to make an album for every state."
+  },
+  {
     "id": "johnny-cash-american-iv-the-man-comes-around",
     "title": "American IV: The Man Comes Around",
     "artist": "Johnny Cash",
@@ -37349,6 +37379,16 @@ window.DJ_ALBUMS = [
     "history": "Kate Rusby is an English folk singer from Barnsley in South Yorkshire known for her soft, clear voice and her Yorkshire accent. Hourglass, her first solo album, mixes traditional English folk songs with her own. She became one of the most popular singers in the English folk scene."
   },
   {
+    "id": "bob-dylan-time-out-of-mind",
+    "title": "Time Out of Mind",
+    "artist": "Bob Dylan",
+    "releaseDate": "1997",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bob Dylan is an American singer and songwriter from Minnesota. Time Out of Mind was produced by Daniel Lanois and is dark, moody and bluesy, with songs about aging, lost love and mortality. It includes \"Make You Feel My Love\", later covered by Adele, and won the Grammy for Album of the Year."
+  },
+  {
     "id": "leann-rimes-blue",
     "title": "Blue",
     "artist": "LeAnn Rimes",
@@ -37367,6 +37407,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Deana Carter is a singer from Nashville, the daughter of session guitarist Fred Carter Jr. Her debut album includes \"Strawberry Wine\", a nostalgic song about a first love, which won the Country Music Association award for Single of the Year. The album sold millions."
+  },
+  {
+    "id": "gillian-welch-revival",
+    "title": "Revival",
+    "artist": "Gillian Welch",
+    "releaseDate": "1996",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gillian Welch is an American singer and songwriter who works with her partner David Rawlings, playing old-time Appalachian folk and country. Revival was her debut album, produced by T Bone Burnett, with spare acoustic arrangements and songs that sound decades old. It includes \"Orphan Girl\" and was nominated for a Grammy."
   },
   {
     "id": "emmylou-harris-wrecking-ball",
@@ -37879,6 +37929,16 @@ window.DJ_ALBUMS = [
     "history": "Steve Earle is an American singer and songwriter from Virginia, raised in Texas. Copperhead Road mixes country with hard rock, and its title song, about a Vietnam veteran who grows marijuana in the Tennessee hills, became his most famous song. The album includes a duet with the Irish band the Pogues."
   },
   {
+    "id": "leonard-cohen-i-m-your-man",
+    "title": "I'm Your Man",
+    "artist": "Leonard Cohen",
+    "releaseDate": "1988",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Leonard Cohen was a Canadian singer, songwriter and poet from Montreal, famous for his deep voice. I'm Your Man surprised fans with cheap synthesizers and drum machines, mixed with his dry humor. It includes \"First We Take Manhattan\", \"Everybody Knows\" and \"Tower of Song\", and revived his career."
+  },
+  {
     "id": "dolly-parton-linda-ronstadt-and-emmylou-harris-trio",
     "title": "Trio",
     "artist": "Dolly Parton, Linda Ronstadt & Emmylou Harris",
@@ -38359,6 +38419,16 @@ window.DJ_ALBUMS = [
     "history": "Red Sovine was an American country singer from West Virginia, famous for spoken-word songs about truck drivers. Teddy Bear includes the title song, a tearjerker about a disabled boy who talks to truckers on his CB radio, which became a number-one country hit during the CB craze of the 1970s."
   },
   {
+    "id": "joni-mitchell-hejira",
+    "title": "Hejira",
+    "artist": "Joni Mitchell",
+    "releaseDate": "1976",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joni Mitchell is a Canadian singer, songwriter and painter from Saskatchewan. Hejira was written during long, lonely car trips across America and is full of restless songs about travel and freedom. Jaco Pastorius's fluid fretless bass winds through many songs, including \"Coyote\" and \"Refuge of the Roads\"."
+  },
+  {
     "id": "bob-dylan-blood-on-the-tracks",
     "title": "Blood on the Tracks",
     "artist": "Bob Dylan",
@@ -38809,6 +38879,16 @@ window.DJ_ALBUMS = [
     "history": "Michael Martin Murphey is an American singer and songwriter from Texas, later known for cowboy songs. Geronimo's Cadillac was his debut album, and its title song criticizes the treatment of Native Americans. It made him part of the progressive country scene in Austin, and he later had a hit with \"Wildfire\"."
   },
   {
+    "id": "joni-mitchell-for-the-roses",
+    "title": "For the Roses",
+    "artist": "Joni Mitchell",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joni Mitchell is a Canadian singer and songwriter famous for her personal, poetic songs. For the Roses was written after she retreated from fame to a cabin in British Columbia. It mixes piano and guitar songs with jazzy touches and includes \"You Turn Me On, I'm a Radio\", her answer to her label's request for a hit."
+  },
+  {
     "id": "dolly-parton-coat-of-many-colors",
     "title": "Coat of Many Colors",
     "artist": "Dolly Parton",
@@ -39037,6 +39117,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Freddie Hart was an American country singer and songwriter from Alabama who had been working for years before his big breakthrough. The title song of Easy Loving, a warm, gentle love song, became a number-one country hit and a pop crossover. It won the Country Music Association's Song of the Year award two years running."
+  },
+  {
+    "id": "cat-stevens-teaser-and-the-firecat",
+    "title": "Teaser and the Firecat",
+    "artist": "Cat Stevens",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cat Stevens is an English singer and songwriter from London, later known as Yusuf Islam. Teaser and the Firecat includes \"Moonshadow\", \"Peace Train\" and \"Morning Has Broken\", a gentle version of an old Christian hymn. Its warm, acoustic songs made it one of his most successful albums."
   },
   {
     "id": "cat-stevens-tea-for-the-tillerman",
@@ -39497,6 +39587,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Porter Wagoner was an American country singer from Missouri, famous for his flashy rhinestone suits and his long-running TV show, which helped make Dolly Parton famous. The Cold Hard Facts of Life is a dark album of cheating, murder and heartbreak. Its title song, written by Bill Anderson, was a top-five country hit."
+  },
+  {
+    "id": "bob-dylan-john-wesley-harding",
+    "title": "John Wesley Harding",
+    "artist": "Bob Dylan",
+    "releaseDate": "1967",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bob Dylan is an American singer and songwriter from Minnesota, one of the most influential figures in popular music. John Wesley Harding was a quiet, stripped-back return after his motorcycle accident, with simple folk and country arrangements. It includes \"All Along the Watchtower\", later made famous by Jimi Hendrix."
   },
   {
     "id": "fred-neil-fred-neil",
