@@ -7129,6 +7129,16 @@ window.DJ_ALBUMS = [
     "history": "Run-DMC were from Hollis, Queens, and wore Adidas sneakers without laces, leading to one of the first endorsement deals for a rap group. Raising Hell includes their version of Aerosmith's \"Walk This Way,\" recorded with Steven Tyler and Joe Perry, which brought rap to rock radio and MTV. It was the first rap album to go multi-platinum."
   },
   {
+    "id": "leon-thomas-mutt",
+    "title": "Mutt",
+    "artist": "Leon Thomas",
+    "releaseDate": "2024-09-06",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Leon Thomas is a singer from Brooklyn who acted on the Nickelodeon show Victorious and later became a Grammy-winning songwriter, co-writing SZA's \"Snooze.\" Mutt is about messy relationships, and its title track became his biggest hit."
+  },
+  {
     "id": "ravyn-lenae-bird-s-eye",
     "title": "Bird's Eye",
     "artist": "Ravyn Lenae",
@@ -7137,6 +7147,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ravyn Lenae is a Chicago singer who signed her first record deal at 15 and became part of the Zero Fatigue collective with Smino and Monte Booker. Bird's Eye, her second album, is warm and genre-blending. Its song \"Love Me Not\" became a slow-burning viral hit and her biggest song."
+  },
+  {
+    "id": "tems-born-in-the-wild",
+    "title": "Born in the Wild",
+    "artist": "Tems",
+    "releaseDate": "2024-06-07",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tems is a singer from Lagos, Nigeria, who first went viral featuring on Wizkid's \"Essence\" and later sang on Future's \"Wait for U\" with Drake. Born in the Wild, her debut album, includes \"Love Me JeJe,\" which won a Grammy. She also co-wrote Rihanna's \"Lift Me Up.\""
   },
   {
     "id": "tyla-tyla",
@@ -7169,6 +7189,26 @@ window.DJ_ALBUMS = [
     "history": "Gabriels formed in Los Angeles around singer Jacob Lusk, who had competed on American Idol and sung backup for stars, with composer Ryan Hope and producer Ari Balouzian. Their music is dramatic gospel-infused soul with orchestral arrangements. Elton John became a vocal fan, and their performances drew comparisons to Nina Simone."
   },
   {
+    "id": "foushee-softcore",
+    "title": "Softcore",
+    "artist": "Fousheé",
+    "releaseDate": "2023-03-03",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Fousheé is a singer from New Jersey whose song \"Deep End\" went viral on TikTok. Softcore surprised fans by mixing her R&B with punk and rock, with loud guitars and screaming. It was praised as a bold change in direction."
+  },
+  {
+    "id": "kelela-raven",
+    "title": "Raven",
+    "artist": "Kelela",
+    "releaseDate": "2023-02-10",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Kelela is a singer from the Washington, D.C., area, born to Ethiopian immigrant parents. Raven, released on Warp Records, mixes R&B with ambient, drum and bass and club music. She described it as an album celebrating Black femme voices in dance music."
+  },
+  {
     "id": "sza-sos",
     "title": "SOS",
     "artist": "SZA",
@@ -7177,6 +7217,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Fans waited more than five years for SZA's second album. SOS jumps between R&B, pop punk, rap and folk, and its songs about heartbreak, jealousy and self-worth feel like diary entries. \"Kill Bill,\" a darkly funny revenge fantasy inspired by the Quentin Tarantino film, became her first solo number one. The cover recreates a famous photo of Princess Diana sitting alone on a yacht's diving board."
+  },
+  {
+    "id": "sudan-archives-natural-brown-prom-queen",
+    "title": "Natural Brown Prom Queen",
+    "artist": "Sudan Archives",
+    "releaseDate": "2022-09-09",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Sudan Archives is Brittney Parks, a self-taught violinist from Cincinnati inspired by fiddle music from Sudan and West Africa. Natural Brown Prom Queen is a sprawling album mixing R&B, hip-hop and electronic beats with her violin. It is about her identity and her home."
   },
   {
     "id": "steve-lacy-gemini-rights",
@@ -7219,6 +7269,16 @@ window.DJ_ALBUMS = [
     "history": "Giveon is a singer from Long Beach, California, known for his deep baritone voice, rare in modern R&B. He first gained attention featuring on Drake's \"Chicago Freestyle.\" Give or Take, his debut album, is framed with recorded conversations with his mother."
   },
   {
+    "id": "ravyn-lenae-hypnos",
+    "title": "Hypnos",
+    "artist": "Ravyn Lenae",
+    "releaseDate": "2022-05-20",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ravyn Lenae is a singer from Chicago who trained in classical music and released her first EP as a teenager. Hypnos, her debut album, was partly produced by Steve Lacy. A later deluxe edition added \"Love Me Not,\" which became a viral hit in 2024."
+  },
+  {
     "id": "charles-stepney-step-on-step",
     "title": "Step on Step",
     "artist": "Charles Stepney",
@@ -7239,6 +7299,16 @@ window.DJ_ALBUMS = [
     "history": "Silk Sonic is a duo of Bruno Mars and Anderson .Paak, who became friends while touring together. Their album is a loving tribute to 1970s soul, with Philadelphia soul strings and smooth harmonies, and is hosted by funk legend Bootsy Collins. \"Leave the Door Open\" won four Grammys, including Record and Song of the Year."
   },
   {
+    "id": "dijon-absolutely",
+    "title": "Absolutely",
+    "artist": "Dijon",
+    "releaseDate": "2021-11-12",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Dijon is Dijon Duenas, a singer raised in Maryland and based in Los Angeles. Absolutely, his debut album, was recorded with friends playing live in a rented house, giving it a raw, messy, emotional feel. His sound mixes soul, folk and R&B."
+  },
+  {
     "id": "cleo-sol-mother",
     "title": "Mother",
     "artist": "Cleo Sol",
@@ -7247,6 +7317,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Cleo Sol is a London singer and a member of SAULT. Mother is a gentle, warm soul album about becoming a mother and the love she wants to pass on to her child. Produced by Inflo, it was released quietly and found an audience through word of mouth."
+  },
+  {
+    "id": "amaarae-the-angel-you-don-t-know",
+    "title": "The Angel You Don't Know",
+    "artist": "Amaarae",
+    "releaseDate": "2020-11-19",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Amaarae is a Ghanaian-American singer raised between Ghana, Atlanta and New Jersey, known for her high, breathy voice. Her debut album mixes Afrobeats, R&B and pop punk. Its song \"Sad Girlz Luv Money,\" remixed with Kali Uchis, went viral on TikTok."
   },
   {
     "id": "bryson-tiller-anniversary",
@@ -7277,6 +7357,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sault are an anonymous British collective linked to producer Inflo, who give no interviews and rarely reveal their members. Untitled (Black Is) was released on Juneteenth in 2020, amid the protests that followed the murder of George Floyd. Its mix of soul, funk and spoken word celebrates Black identity and resistance. It became one of the most praised albums of the year."
+  },
+  {
+    "id": "moses-sumney-gr",
+    "title": "Græ",
+    "artist": "Moses Sumney",
+    "releaseDate": "2020-05-15",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Moses Sumney is a singer from San Bernardino, California, born to Ghanaian parents, who spent part of his childhood in Ghana. Græ is a double album about isolation and living between categories, with his soaring falsetto over soul, jazz and art rock. It was released in two parts."
   },
   {
     "id": "the-weeknd-after-hours",
@@ -7329,6 +7419,16 @@ window.DJ_ALBUMS = [
     "history": "Summer Walker grew up in Atlanta and learned guitar by watching YouTube videos. She has spoken openly about her social anxiety, which made touring and interviews hard. Over It, produced largely by London on da Track, is about the ups and downs of a relationship, and it broke streaming records for an R&B album by a woman."
   },
   {
+    "id": "mahalia-love-and-compromise",
+    "title": "Love and Compromise",
+    "artist": "Mahalia",
+    "releaseDate": "2019-09-13",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mahalia is a singer from Leicester, England, who signed a record deal at just 13. Love and Compromise, her debut album, is about relationships and growing up, with songs like \"Simmer,\" featuring Burna Boy, and \"I Wish I Missed My Ex.\""
+  },
+  {
     "id": "snoh-aalegra-ugh-those-feels-again",
     "title": "Ugh, Those Feels Again",
     "artist": "Snoh Aalegra",
@@ -7357,6 +7457,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Black Pumas formed in Austin, Texas, when producer Adrian Quesada was looking for a singer and a friend recommended Eric Burton, who had been busking on the Santa Monica Pier. Their debut blends 1960s soul with psychedelic rock and hip-hop drums. \"Colors\" became their signature song and earned Grammy nominations."
+  },
+  {
+    "id": "steve-lacy-apollo-xxi",
+    "title": "Apollo XXI",
+    "artist": "Steve Lacy",
+    "releaseDate": "2019-05-24",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Steve Lacy is a guitarist and producer from Compton who joined the band The Internet as a teenager and famously made beats on his phone. Apollo XXI, his debut album, explores his bisexuality on songs like \"Like Me.\" It was nominated for a Grammy."
   },
   {
     "id": "raveena-lucid",
@@ -7429,6 +7539,16 @@ window.DJ_ALBUMS = [
     "history": "Georgia Anne Muldrow is a Los Angeles singer, rapper and producer whose parents were jazz musicians. Overload, released on Brainfeeder, mixes soul, funk and hip-hop beats. She is known for her prolific output and Afrocentric spirituality."
   },
   {
+    "id": "nao-saturn",
+    "title": "Saturn",
+    "artist": "Nao",
+    "releaseDate": "2018-10-26",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Nao is Neo Jessica Joshua, a singer from East London who calls her style \"wonky funk.\" Saturn is named after the \"Saturn return,\" a time in your late twenties believed to bring big changes. It includes \"Make It Out Alive\" with SiR and was nominated for a Grammy."
+  },
+  {
     "id": "noname-room-25",
     "title": "Room 25",
     "artist": "Noname",
@@ -7437,6 +7557,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Noname is a Chicago poet and rapper whose soft, conversational flow sits between hip-hop and neo-soul. Room 25, made with producer Phoelix, has live jazz and soul arrangements and witty lyrics about her new life in Los Angeles. Critics named it among the year's best."
+  },
+  {
+    "id": "masego-lady-lady",
+    "title": "Lady Lady",
+    "artist": "Masego",
+    "releaseDate": "2018-09-07",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Masego is a singer and saxophone player born in Jamaica and raised in Virginia, who calls his style \"TrapHouseJazz.\" Lady Lady is a celebration of women, mixing jazz, R&B and hip-hop. He became known for viral videos with producer FKJ."
   },
   {
     "id": "the-internet-hive-mind",
