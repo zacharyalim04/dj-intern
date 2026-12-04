@@ -21529,6 +21529,16 @@ window.DJ_ALBUMS = [
     "history": "Atlantic Starr were an American R&B group from White Plains, New York, built around the Lewis brothers. All in the Name of Love includes \"Always\", a tender wedding-style ballad sung as a duet that topped the Billboard Hot 100. It became their biggest success and a staple of slow-dance playlists."
   },
   {
+    "id": "stevie-wonder-characters",
+    "title": "Characters",
+    "artist": "Stevie Wonder",
+    "releaseDate": "1987",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Stevie Wonder is an American singer, songwriter and multi-instrumentalist from Michigan, blind since infancy. Characters was made with synthesizers and drum machines in his own studio. It includes \"Skeletons\" and \"Get It\", a duet with Michael Jackson, and reached number one on the R&B album chart."
+  },
+  {
     "id": "anita-baker-rapture",
     "title": "Rapture",
     "artist": "Anita Baker",
@@ -21987,6 +21997,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Stevie Wonder is an American singer, songwriter and multi-instrumentalist from Michigan who has been blind since infancy. Hotter than July includes \"Master Blaster (Jammin')\", a tribute to Bob Marley, and \"Happy Birthday\", part of his campaign to make Martin Luther King Jr.'s birthday a national holiday in America."
+  },
+  {
+    "id": "teena-marie-irons-in-the-fire",
+    "title": "Irons in the Fire",
+    "artist": "Teena Marie",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Teena Marie was an American singer, songwriter and producer from Santa Monica, California, called the Ivory Queen of Soul. Irons in the Fire was the first album she produced entirely herself. It includes \"I Need Your Lovin'\", one of her biggest hits."
+  },
+  {
+    "id": "jermaine-jackson-let-s-get-serious",
+    "title": "Let's Get Serious",
+    "artist": "Jermaine Jackson",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jermaine Jackson is an American singer and bassist from Gary, Indiana, formerly of the Jackson 5. Let's Get Serious was his biggest solo album. Its title song was written and produced by Stevie Wonder, who also sings on it, and reached number one on the R&B chart."
+  },
+  {
+    "id": "kool-and-the-gang-celebrate",
+    "title": "Celebrate!",
+    "artist": "Kool & the Gang",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Kool & the Gang are an American funk band from Jersey City, New Jersey. Celebrate! was produced by Eumir Deodato and features singer James \"J.T.\" Taylor. It includes \"Celebration\", a number-one hit in America that became one of the most famous party songs ever."
   },
   {
     "id": "sister-sledge-we-are-family",
@@ -22689,6 +22729,16 @@ window.DJ_ALBUMS = [
     "history": "Stevie Wonder is an American singer, songwriter and multi-instrumentalist from Michigan, blind from infancy and a child star at Motown. Fulfillingness' First Finale was made after he survived a serious car accident. It includes \"Boogie On Reggae Woman\" and \"You Haven't Done Nothin'\", and won the Grammy for Album of the Year."
   },
   {
+    "id": "commodores-machine-gun",
+    "title": "Machine Gun",
+    "artist": "Commodores",
+    "releaseDate": "1974",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Commodores were an American funk and soul band from Tuskegee, Alabama, with singer Lionel Richie. Machine Gun was their debut album for Motown. Its title track is a funky instrumental played on clavinet that became a hit and was later used in films like Boogie Nights."
+  },
+  {
     "id": "marvin-gaye-let-s-get-it-on",
     "title": "Let's Get It On",
     "artist": "Marvin Gaye",
@@ -23109,6 +23159,26 @@ window.DJ_ALBUMS = [
     "history": "The Temptations are an American vocal group from Detroit who recorded for Motown. All Directions was produced by Norman Whitfield, who gave them a dark, psychedelic soul sound. It includes \"Papa Was a Rollin' Stone\", a long, moody song that reached number one in America and won Grammys."
   },
   {
+    "id": "diana-ross-lady-sings-the-blues",
+    "title": "Lady Sings the Blues",
+    "artist": "Diana Ross",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Diana Ross is an American singer and actress from Detroit, formerly the lead singer of the Supremes. Lady Sings the Blues is the soundtrack to the film about jazz singer Billie Holiday, in which Ross starred and earned an Oscar nomination. She sings Holiday's songs, including \"Strange Fruit\" and \"God Bless the Child\"."
+  },
+  {
+    "id": "michael-jackson-got-to-be-there",
+    "title": "Got to Be There",
+    "artist": "Michael Jackson",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Michael Jackson was an American singer from Gary, Indiana, called the King of Pop. Got to Be There was his first solo album, made at thirteen while he was still a member of the Jackson 5. It includes the title song and \"Rockin' Robin\" and \"I Wanna Be Where You Are\"."
+  },
+  {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
     "title": "There's a Riot Goin' On",
     "artist": "Sly and the Family Stone",
@@ -23449,6 +23519,26 @@ window.DJ_ALBUMS = [
     "history": "Aretha Franklin was an American singer from Memphis, raised in Detroit, known as the Queen of Soul. Spirit in the Dark mixes gospel-style soul with blues and includes the title track, which feels like a church revival. It also features covers of B.B. King's \"The Thrill Is Gone\" and the Box Tops' \"The Letter\"."
   },
   {
+    "id": "stevie-wonder-signed-sealed-and-delivered",
+    "title": "Signed, Sealed & Delivered",
+    "artist": "Stevie Wonder",
+    "releaseDate": "1970",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Stevie Wonder is an American singer and multi-instrumentalist from Michigan. Signed, Sealed & Delivered was the first album he co-produced himself at Motown. It includes the title song, written with his future wife Syreeta Wright, and \"Heaven Help Us All\"."
+  },
+  {
+    "id": "the-jackson-5-third-album",
+    "title": "Third Album",
+    "artist": "The Jackson 5",
+    "releaseDate": "1970",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Jackson 5 were an American family band from Gary, Indiana, led by young Michael Jackson. Third Album was released in the same year as their first two albums. It includes \"I'll Be There\", a gentle ballad that became one of Motown's biggest hits, and \"Mama's Pearl\"."
+  },
+  {
     "id": "roberta-flack-first-take",
     "title": "First Take",
     "artist": "Roberta Flack",
@@ -23517,6 +23607,26 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Sly and the Family Stone were an American band from San Francisco, led by Sly Stone, with men and women of different races playing together. Stand! mixes funk, soul, rock and psychedelia, with messages about unity and pride. It includes \"Everyday People\", \"I Want to Take You Higher\" and \"Sing a Simple Song\"."
+  },
+  {
+    "id": "marvin-gaye-m-p-g",
+    "title": "M.P.G.",
+    "artist": "Marvin Gaye",
+    "releaseDate": "1969",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Marvin Gaye was an American soul singer from Washington, D.C. M.P.G., named after his initials, was his first number-one album on the R&B chart. It includes \"Too Busy Thinking About My Baby\" and \"That's the Way Love Is\"."
+  },
+  {
+    "id": "the-jackson-5-diana-ross-presents-the-jackson-5",
+    "title": "Diana Ross Presents The Jackson 5",
+    "artist": "The Jackson 5",
+    "releaseDate": "1969",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Jackson 5 were an American family band from Gary, Indiana, with brothers Jackie, Tito, Jermaine, Marlon and Michael. Their debut album was presented as if Diana Ross had discovered them. It includes \"I Want You Back\", which reached number one in America and became one of the most famous pop songs ever."
   },
   {
     "id": "aretha-franklin-lady-soul",
@@ -23607,6 +23717,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Aretha Franklin was an American singer from Memphis, raised in Detroit, known as the Queen of Soul. Aretha Now, recorded with producer Jerry Wexler in New York, includes \"Think\", one of her most famous songs, and \"I Say a Little Prayer\", a hit cover of a Dionne Warwick song."
+  },
+  {
+    "id": "stevie-wonder-for-once-in-my-life",
+    "title": "For Once in My Life",
+    "artist": "Stevie Wonder",
+    "releaseDate": "1968",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Stevie Wonder is an American singer from Michigan who became a Motown star as a child. For Once in My Life shows him growing as a songwriter at eighteen. It includes his joyful version of the title song and \"My Cherie Amour\", which he co-wrote."
   },
   {
     "id": "aretha-franklin-i-never-loved-a-man-the-way-i-love-you",
