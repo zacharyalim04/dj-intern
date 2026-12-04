@@ -29676,7 +29676,7 @@ window.DJ_ALBUMS = [
     "genre": "Indie / Alternative",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Nada Surf are an American rock band from New York who had a 1990s hit with \"Popular\" and were then dropped by their label. Let Go was their comeback album, released independently first, with gentle, melodic songs like \"Inside of Love\" and \"Blizzard of '77\". Critics praised it and it gave them a lasting second career."
+    "history": "Nada Surf are an American rock band from New York who had a 1990s hit with \"Popular\" and were then dropped by their label. Let Go was their comeback album, released in America by the independent label Barsuk, with gentle, melodic songs like \"Inside of Love\" and \"Blizzard of '77\". Critics praised it and it gave them a lasting second career."
   },
   {
     "id": "the-microphones-the-glow-pt-2",
@@ -30876,7 +30876,7 @@ window.DJ_ALBUMS = [
     "genre": "Indie / Alternative",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "Lungfish were an American band from Baltimore, signed to Ian MacKaye's Dischord Records. Led by singer Daniel Higgs, they played simple, repeating guitar riffs that slowly built into hypnotic grooves. Talking Songs for Walking was their second album and shows the trance-like, almost spiritual sound they became known for."
+    "history": "Lungfish were an American band from Baltimore, signed to Ian MacKaye's Dischord Records. Led by singer Daniel Higgs, they played simple, repeating guitar riffs that slowly built into hypnotic grooves. Talking Songs for Walking was their first album and shows the trance-like, almost spiritual sound they became known for."
   },
   {
     "id": "my-bloody-valentine-loveless",
