@@ -13769,6 +13769,16 @@ window.DJ_ALBUMS = [
     "history": "Kanye West is an American rapper and producer from Chicago. Ye is a short, seven-song album recorded in Wyoming, with lyrics about his mental health and bipolar disorder. Its cover is a photo of mountains with the words \"I hate being Bi-Polar its awesome\", and it includes \"Ghost Town\"."
   },
   {
+    "id": "black-thought-streams-of-thought-vol-1",
+    "title": "Streams of Thought, Vol. 1",
+    "artist": "Black Thought",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Black Thought is an American rapper from Philadelphia, the lead MC of the Roots. Streams of Thought, Vol. 1 is a short EP produced by 9th Wonder and the Soul Council. It was his first solo release, made after his famous ten-minute freestyle on the radio show Funkmaster Flex."
+  },
+  {
     "id": "rapsody-laila-s-wisdom",
     "title": "Laila's Wisdom",
     "artist": "Rapsody",
@@ -13917,6 +13927,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "NF is Nathan Feuerstein, a rapper from Michigan who often raps about mental health, his difficult childhood and his mother's death. Perception reached number one in the US. Its single \"Let You Down\", about a strained relationship with his father, became a big hit."
+  },
+  {
+    "id": "logic-everybody",
+    "title": "Everybody",
+    "artist": "Logic",
+    "releaseDate": "2017",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Logic is an American rapper from Gaithersburg, Maryland. Everybody is a concept album about race, equality and mental health, inspired partly by his own mixed-race background. It includes \"1-800-273-8255\", named after an American suicide prevention hotline, which led to a big increase in calls for help."
+  },
+  {
+    "id": "joey-bada-all-amerikkkan-bada",
+    "title": "All-Amerikkkan Bada$$",
+    "artist": "Joey Bada$$",
+    "releaseDate": "2017",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joey Bada$$ is an American rapper from Brooklyn, New York, who started the collective Pro Era. All-Amerikkkan Bada$$ is a political album about racism, police violence and America, released during the early Trump presidency. It includes \"Land of the Free\" and \"Temptation\"."
   },
   {
     "id": "danny-brown-atrocity-exhibition",
@@ -14069,6 +14099,36 @@ window.DJ_ALBUMS = [
     "history": "Young Thug is an American rapper from Atlanta, Georgia, known for his unusual, shape-shifting voice. Jeffery, named after his real first name, is a mixtape where each song is named after one of his idols, such as \"Harambe\" and \"Wyclef Jean\". Its cover shows him in a flowing dress."
   },
   {
+    "id": "kendrick-lamar-untitled-unmastered",
+    "title": "untitled unmastered.",
+    "artist": "Kendrick Lamar",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kendrick Lamar is an American rapper from Compton, California, who won a Pulitzer Prize for Music. untitled unmastered. is a surprise collection of unfinished songs from the sessions for To Pimp a Butterfly. Its tracks are named only by numbers and dates, and it debuted at number one in America."
+  },
+  {
+    "id": "mac-miller-the-divine-feminine",
+    "title": "The Divine Feminine",
+    "artist": "Mac Miller",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mac Miller was an American rapper and producer from Pittsburgh, Pennsylvania. The Divine Feminine is a warm, jazzy album about love and women, with guests including Ariana Grande, Kendrick Lamar, Anderson .Paak and CeeLo Green. It includes \"Dang!\" with Anderson .Paak."
+  },
+  {
+    "id": "schoolboy-q-blank-face-lp",
+    "title": "Blank Face LP",
+    "artist": "ScHoolboy Q",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "ScHoolboy Q is an American rapper from Los Angeles and a member of the group Black Hippy with Kendrick Lamar. Blank Face LP is a dark, gritty album about gang life in South Central Los Angeles. It features guests including Kanye West, Jadakiss, Vince Staples and Anderson .Paak."
+  },
+  {
     "id": "travis-scott-rodeo",
     "title": "Rodeo",
     "artist": "Travis Scott",
@@ -14187,6 +14247,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Dr. Dre is an American rapper and producer from Compton, California, a founder of N.W.A. Compton was his first album in sixteen years, inspired by the making of the film Straight Outta Compton. It features Kendrick Lamar, Ice Cube and Snoop Dogg, and introduced singer Anderson .Paak to a wider audience."
+  },
+  {
+    "id": "wale-the-album-about-nothing",
+    "title": "The Album About Nothing",
+    "artist": "Wale",
+    "releaseDate": "2015",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wale is an American rapper from Washington, D.C., of Nigerian heritage. The Album About Nothing was made with comedian Jerry Seinfeld, whose voice appears throughout, inspired by the TV show Seinfeld. It debuted at number one in America and includes \"The Body\" with Jeremih."
+  },
+  {
+    "id": "meek-mill-dreams-worth-more-than-money",
+    "title": "Dreams Worth More Than Money",
+    "artist": "Meek Mill",
+    "releaseDate": "2015",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Meek Mill is an American rapper from Philadelphia known for his loud, passionate delivery. Dreams Worth More Than Money, his second album, debuted at number one in America. It includes \"All Eyes on You\" with Chris Brown and Nicki Minaj, and \"R.I.C.O.\" with Drake."
+  },
+  {
+    "id": "mac-miller-go-od-am",
+    "title": "GO:OD AM",
+    "artist": "Mac Miller",
+    "releaseDate": "2015",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mac Miller was an American rapper from Pittsburgh. GO:OD AM was his first album for a major label, Warner Bros., and was made after he got sober. Its title refers to waking up early and starting fresh, and it includes \"Weekend\" with Miguel and \"100 Grandkids\"."
   },
   {
     "id": "j-cole-2014-forest-hills-drive",
@@ -14389,6 +14479,16 @@ window.DJ_ALBUMS = [
     "history": "Run the Jewels are an American hip-hop duo made up of rapper Killer Mike from Atlanta and rapper-producer El-P from Brooklyn. Their debut album was given away for free online. Its hard, noisy beats and funny, aggressive rhymes made them one of the most loved rap duos of the 2010s."
   },
   {
+    "id": "tyler-the-creator-wolf",
+    "title": "Wolf",
+    "artist": "Tyler, the Creator",
+    "releaseDate": "2013",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tyler, the Creator is an American rapper and producer from Los Angeles who led the group Odd Future. Wolf is the last part of a trilogy of albums set at a summer camp, telling a story about characters named Wolf and Sam. It includes \"IFHY\" with Pharrell and \"Answer\"."
+  },
+  {
     "id": "roc-marciano-reloaded",
     "title": "Reloaded",
     "artist": "Roc Marciano",
@@ -14587,6 +14687,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Lil Wayne is an American rapper from New Orleans, one of the most influential rappers of the 2000s. Tha Carter IV was released after he spent eight months in prison and sold close to a million copies in its first week. It includes \"6 Foot 7 Foot\" and \"How to Love\"."
+  },
+  {
+    "id": "j-cole-cole-world-the-sideline-story",
+    "title": "Cole World: The Sideline Story",
+    "artist": "J. Cole",
+    "releaseDate": "2011",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "J. Cole is an American rapper and producer raised in Fayetteville, North Carolina, the first artist signed to Jay-Z's Roc Nation label. Cole World: The Sideline Story was his debut album and debuted at number one in America. It includes \"Work Out\" and \"Can't Get Enough\" with Trey Songz."
+  },
+  {
+    "id": "tyler-the-creator-goblin",
+    "title": "Goblin",
+    "artist": "Tyler, the Creator",
+    "releaseDate": "2011",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tyler, the Creator is an American rapper and producer from Los Angeles. Goblin, his first album for a label, is framed as a series of therapy sessions. It includes \"Yonkers\", whose famous black-and-white video shows him eating a cockroach, and it made Odd Future famous around the world."
   },
   {
     "id": "kanye-west-my-beautiful-dark-twisted-fantasy",
@@ -15977,6 +16097,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Afu-Ra is an American rapper from Brooklyn, closely linked with Gang Starr and the Gang Starr Foundation. Body of the Life Force was his debut album, with beats from DJ Premier and others, and lyrics full of martial arts, spirituality and self-improvement. It includes \"Whirlwind Thru Cities\"."
+  },
+  {
+    "id": "snoop-dogg-tha-last-meal",
+    "title": "Tha Last Meal",
+    "artist": "Snoop Dogg",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Snoop Dogg is an American rapper from Long Beach, California. Tha Last Meal was his last album for No Limit Records and reunited him with Dr. Dre on several songs. It includes \"Snoop Dogg (What's My Name Pt. 2)\" produced by Timbaland, and \"Lay Low\"."
   },
   {
     "id": "dr-dre-2001",
