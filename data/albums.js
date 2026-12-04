@@ -15776,7 +15776,7 @@ window.DJ_ALBUMS = [
     "genre": "Hip-Hop",
     "popularity": "rising",
     "addedOn": "2026-12-04",
-    "history": "Cassper Nyovest is a South African rapper from Mahikeng. Refiloe, named after his late sister, mixes hip-hop with South African house and kwaito sounds. He became famous for his Fill Up concerts, which filled large stadiums in South Africa."
+    "history": "Cassper Nyovest is a South African rapper from Mahikeng. Refiloe, named after his own birth name, Refiloe Phoolo, mixes hip-hop with South African house and kwaito sounds. He became famous for his Fill Up concerts, which filled large stadiums in South Africa."
   },
   {
     "id": "travis-scott-rodeo",
