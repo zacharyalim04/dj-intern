@@ -35749,6 +35749,16 @@ window.DJ_ALBUMS = [
     "history": "Master's Hammer are a Czech band from Prague. Ritual is early black metal with a dramatic, theatrical style and lyrics in Czech. It was praised by Fenriz of Darkthrone as one of the first true Norwegian-style black metal albums, though it came from Czechoslovakia."
   },
   {
+    "id": "asphyx-the-rack",
+    "title": "The Rack",
+    "artist": "Asphyx",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Asphyx are a Dutch death metal band whose singer on The Rack was Martin van Drunen. The album mixes slow, crushing doom with fast death metal and a heavy, buzzing guitar sound. It is a classic of death-doom and a favorite of old-school death metal fans."
+  },
+  {
     "id": "slayer-seasons-in-the-abyss",
     "title": "Seasons in the Abyss",
     "artist": "Slayer",
@@ -35957,6 +35967,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Watchtower were a band from Austin, Texas, known for playing extremely complex metal with jazz-like rhythms and harmonies. Control and Resistance, with singer Alan Tecchio and guitarist Ron Jarzombek, is a landmark of technical progressive metal that influenced bands like Dream Theater."
+  },
+  {
+    "id": "repulsion-horrified",
+    "title": "Horrified",
+    "artist": "Repulsion",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Repulsion were a band from Flint, Michigan, who played extremely fast, short and noisy songs. Horrified was recorded in 1986 as a demo and released officially in 1989 by the label of the band Carcass. It is now seen as one of the first grindcore albums and influenced death metal and grind."
+  },
+  {
+    "id": "terrorizer-world-downfall",
+    "title": "World Downfall",
+    "artist": "Terrorizer",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Terrorizer were a band from Los Angeles whose members included drummer Pete Sandoval, later of Morbid Angel, and guitarist Jesse Pintado, later of Napalm Death. World Downfall, released by Earache, is short, fast and furious grindcore with political lyrics. It is a key album of the genre."
   },
   {
     "id": "bathory-blood-fire-death",
@@ -36359,6 +36389,16 @@ window.DJ_ALBUMS = [
     "history": "Dokken were an American heavy metal band from Los Angeles led by singer Don Dokken and guitarist George Lynch, famous for his flashy solos. Under Lock and Key mixes melodic hard rock with heavy riffs. It includes \"In My Dreams\" and \"It's Not Love\", and went platinum."
   },
   {
+    "id": "agent-steel-skeptics-apocalypse",
+    "title": "Skeptics Apocalypse",
+    "artist": "Agent Steel",
+    "releaseDate": "1985",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Agent Steel were an American speed metal band from Los Angeles led by singer John Cyriis, famous for his very high screams. Skeptics Apocalypse mixes fast thrash riffs with melodic guitar harmonies and lyrics about aliens and the end of the world. It is a cult classic of 1980s speed metal."
+  },
+  {
     "id": "mercyful-fate-don-t-break-the-oath",
     "title": "Don't Break the Oath",
     "artist": "Mercyful Fate",
@@ -36539,6 +36579,26 @@ window.DJ_ALBUMS = [
     "history": "Satan were an English heavy metal band from Newcastle, part of the New Wave of British Heavy Metal. Court in the Act is fast and technical, with twin guitar harmonies and high vocals. It sold little at the time but influenced thrash and speed metal bands and is now a cult classic."
   },
   {
+    "id": "raven-all-for-one",
+    "title": "All for One",
+    "artist": "Raven",
+    "releaseDate": "1983",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Raven are an English heavy metal band from Newcastle led by brothers John and Mark Gallagher, known for their energetic, athletic stage shows. All for One, co-produced by Udo Dirkschneider of Accept, is fast and furious. In 1983 they toured the US with a young Metallica as their support act."
+  },
+  {
+    "id": "exciter-heavy-metal-maniac",
+    "title": "Heavy Metal Maniac",
+    "artist": "Exciter",
+    "releaseDate": "1983",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Exciter are a Canadian speed metal band from Ottawa whose drummer, Dan Beehler, also sang. Heavy Metal Maniac is raw, extremely fast and loud for its time. Along with Venom and Metallica, it helped create speed metal and influenced later thrash and black metal bands."
+  },
+  {
     "id": "judas-priest-screaming-for-vengeance",
     "title": "Screaming for Vengeance",
     "artist": "Judas Priest",
@@ -36599,6 +36659,16 @@ window.DJ_ALBUMS = [
     "history": "Witchfinder General were an English band from Stourbridge, part of the New Wave of British Heavy Metal. Death Penalty mixes slow, Sabbath-like doom with faster heavy metal and lyrics about witchcraft. Its controversial cover was photographed in a churchyard. It is now seen as an early doom metal classic."
   },
   {
+    "id": "tank-filth-hounds-of-hades",
+    "title": "Filth Hounds of Hades",
+    "artist": "Tank",
+    "releaseDate": "1982",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tank were an English heavy metal band from London led by bassist and singer Algy Ward, formerly of punk band The Damned. Their debut, produced by Fast Eddie Clarke of Motörhead, is loud, fast and rough, close to Motörhead's style. It is a cult favorite of the New Wave of British Heavy Metal."
+  },
+  {
     "id": "ozzy-osbourne-diary-of-a-madman",
     "title": "Diary of a Madman",
     "artist": "Ozzy Osbourne",
@@ -36607,6 +36677,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Diary of a Madman was Ozzy Osbourne's second solo album and the last with guitarist Randy Rhoads, whose neoclassical playing defined Ozzy's early solo career. Months after its release, Rhoads was killed in a plane crash while on tour, at 25. \"Over the Mountain\" and \"Flying High Again\" are its best-known songs."
+  },
+  {
+    "id": "tygers-of-pan-tang-spellbound",
+    "title": "Spellbound",
+    "artist": "Tygers of Pan Tang",
+    "releaseDate": "1981",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tygers of Pan Tang are an English heavy metal band from Whitley Bay, part of the New Wave of British Heavy Metal. Spellbound, with new singer Jon Deverill and guitarist John Sykes, who later joined Whitesnake, is melodic and powerful. It is often considered their best album."
+  },
+  {
+    "id": "girlschool-hit-and-run",
+    "title": "Hit and Run",
+    "artist": "Girlschool",
+    "releaseDate": "1981",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Girlschool are an English all-female heavy metal band from London who were close friends of Motörhead and recorded the St. Valentine's Day Massacre EP with them. Hit and Run is fast, punky heavy metal and reached the top five in the UK. It includes a heavy cover of ZZ Top's \"Tush\"."
   },
   {
     "id": "motorhead-ace-of-spades",
