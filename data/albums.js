@@ -41439,6 +41439,16 @@ window.DJ_ALBUMS = [
     "history": "Mano Negra were a band from Paris led by Manu Chao, who later became a solo star. Puta's Fever mixes punk, rockabilly, reggae, flamenco and Latin music, with lyrics in French, Spanish, English and Arabic. Its wild mix of styles inspired many bands across Latin America."
   },
   {
+    "id": "ana-gabriel-quien-como-tu",
+    "title": "Quién Como Tú",
+    "artist": "Ana Gabriel",
+    "releaseDate": "1989",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ana Gabriel is a Mexican singer and songwriter from Sinaloa, known for her deep, powerful voice and heartbreak ballads. Quién Como Tú became one of her most successful albums, and its title track was a big hit across Latin America. She writes most of her own songs and has sold millions of records."
+  },
+  {
     "id": "los-lobos-la-pistola-y-el-corazon",
     "title": "La pistola y el corazón",
     "artist": "Los Lobos",
@@ -41589,6 +41599,16 @@ window.DJ_ALBUMS = [
     "history": "Patricio Rey y sus Redonditos de Ricota, called Los Redondos, were an Argentine band led by singer Indio Solari and guitarist Skay Beilinson. They refused to work with major labels and released their own records. Oktubre, inspired by the Russian Revolution, is dark and political, and it is one of the most loved Argentine rock albums."
   },
   {
+    "id": "rpm-radio-pirata-ao-vivo",
+    "title": "Rádio Pirata ao Vivo",
+    "artist": "RPM",
+    "releaseDate": "1986",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "RPM were a Brazilian rock band from São Paulo, led by singer and bassist Paulo Ricardo, who mixed rock with synthesizers and new wave. Rádio Pirata ao Vivo was a live album recorded during their huge tour and became one of the best-selling albums in Brazilian history. Its success made them the biggest band in Brazil."
+  },
+  {
     "id": "hombres-g-hombres-g",
     "title": "Hombres G",
     "artist": "Hombres G",
@@ -41617,6 +41637,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sumo were an Argentine band led by Luca Prodan, an Italian-born singer raised partly in Scotland who moved to Argentina. Their debut mixes post-punk and reggae with lyrics in English and Spanish. Prodan died in 1987, and the other members went on to form the bands Divididos and Las Pelotas."
+  },
+  {
+    "id": "frankie-ruiz-solista-pero-no-solo",
+    "title": "Solista... pero no Solo",
+    "artist": "Frankie Ruiz",
+    "releaseDate": "1985",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Frankie Ruiz was a Puerto Rican salsa singer, raised partly in New Jersey, who first sang with Orquesta La Solución and Tommy Olivencia. Solista... pero no Solo was his first solo album and includes \"La Cura\", a big hit. His smooth, romantic style made him a leading voice of salsa romántica in the 1980s."
+  },
+  {
+    "id": "ultraje-a-rigor-nos-vamos-invadir-sua-praia",
+    "title": "Nós Vamos Invadir Sua Praia",
+    "artist": "Ultraje a Rigor",
+    "releaseDate": "1985",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ultraje a Rigor are a Brazilian rock band from São Paulo, led by singer Roger Moreira, known for funny, sarcastic lyrics about Brazilian life. Nós Vamos Invadir Sua Praia was their debut album, released as Brazil was leaving military rule. It was full of hits and became a classic of 1980s Brazilian rock."
   },
   {
     "id": "ruben-blades-y-seis-del-solar-buscando-america",
@@ -42317,6 +42357,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cheo Feliciano was a Puerto Rican singer with a deep, smooth baritone who first sang with Joe Cuba's sextet and Eddie Palmieri. Cheo was his comeback album after he recovered from drug addiction. It includes \"Anacaona\", written by Tite Curet Alonso about a Taíno chief, which became a salsa classic."
+  },
+  {
+    "id": "roberto-carlos-roberto-carlos",
+    "title": "Roberto Carlos",
+    "artist": "Roberto Carlos",
+    "releaseDate": "1971",
+    "genre": "Latin",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Roberto Carlos is a Brazilian singer and songwriter known as the King of Brazilian pop. He first became famous in the 1960s with the Jovem Guarda rock movement, then turned to romantic ballads. This 1971 album includes \"Detalhes\", one of his most loved songs, and \"Como Dois e Dois\", written for him by Caetano Veloso."
   },
   {
     "id": "quilapayun-cantata-santa-maria-de-iquique",
