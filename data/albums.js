@@ -53349,6 +53349,16 @@ window.DJ_ALBUMS = [
     "history": "Myke Towers is a Puerto Rican rapper and singer from San Juan known for his smooth flow. La Vida Es Una, meaning \"you only live once\", mixes reggaeton, trap and pop. It includes \"Lala\", which became one of the biggest Latin hits of 2023."
   },
   {
+    "id": "becky-g-esquinas",
+    "title": "Esquinas",
+    "artist": "Becky G",
+    "releaseDate": "2023",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Becky G is an American singer of Mexican heritage from Inglewood, California. On Esquinas she turned to regional Mexican music, with mariachi, norteño and corrido sounds, honoring the music her family loved. The album shows a different side of a singer best known for pop and reggaeton."
+  },
+  {
     "id": "rauw-alejandro-saturno",
     "title": "Saturno",
     "artist": "Rauw Alejandro",
@@ -53607,6 +53617,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Farruko is a Puerto Rican reggaeton singer from Bayamón. La 167, named after the road where he grew up, mixes reggaeton, dembow and dancehall. It includes \"Pepas\", a huge party anthem that topped Latin charts and was nominated for Latin Grammys."
+  },
+  {
+    "id": "mon-laferte-1940-carmen",
+    "title": "1940 Carmen",
+    "artist": "Mon Laferte",
+    "releaseDate": "2021",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mon Laferte is a Chilean singer and songwriter based in Mexico. 1940 Carmen was written in Los Angeles while she was preparing to become a mother. Its songs are personal and moody, mixing bolero, pop and soul, and the title includes her birth name, Carmen."
   },
   {
     "id": "bad-bunny-el-ultimo-tour-del-mundo",
@@ -54209,6 +54229,26 @@ window.DJ_ALBUMS = [
     "history": "Ha*Ash are an American pop duo of sisters Hanna and Ashley Pérez from Lake Charles, Louisiana, singing mostly in Spanish. 30 de Febrero mixes Latin pop with country influences and includes \"100 Años\" with Prince Royce and \"No Pasa Nada\". It became one of their most successful albums in Mexico."
   },
   {
+    "id": "karol-g-unstoppable",
+    "title": "Unstoppable",
+    "artist": "Karol G",
+    "releaseDate": "2017",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Karol G is a Colombian reggaeton singer from Medellín. Unstoppable was her debut album, and it helped make her one of the leading women in reggaeton. It includes \"Ahora Me Llama\", a hit duet with Bad Bunny, and mixes reggaeton beats with pop and romantic lyrics."
+  },
+  {
+    "id": "los-angeles-azules-de-plaza-en-plaza",
+    "title": "De Plaza en Plaza",
+    "artist": "Los Ángeles Azules",
+    "releaseDate": "2017",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Los Ángeles Azules are a Mexican cumbia band from Iztapalapa in Mexico City, made up largely of brothers from one family. De Plaza en Plaza is a live album recorded with many guest singers from pop and rock, who sing their classic cumbias with the band. It introduced their music to a younger audience."
+  },
+  {
     "id": "j-balvin-energia",
     "title": "Energía",
     "artist": "J Balvin",
@@ -54657,6 +54697,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Shakira is a Colombian singer from Barranquilla. She Wolf mixes electro-pop and dance music with Latin rhythms, made with producers including the Neptunes and Wyclef Jean. Its title song, with its howling chorus, became a hit around the world."
+  },
+  {
+    "id": "hello-seahorse-bestia",
+    "title": "Bestia",
+    "artist": "Hello Seahorse!",
+    "releaseDate": "2009",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hello Seahorse! are an indie pop band from Mexico City led by singer Denise Gutiérrez. Bestia has dreamy, layered songs that mix electronic sounds with guitars, sung mostly in Spanish. The album helped make them one of the best-known Mexican indie bands of their time."
   },
   {
     "id": "ximena-sarinana-mediocre",
@@ -55409,6 +55459,16 @@ window.DJ_ALBUMS = [
     "history": "Ricky Martin is a Puerto Rican singer and actor, formerly a member of the boy band Menudo. Sound Loaded was his second English-language album after the huge success of \"Livin' la Vida Loca\". It includes \"She Bangs\", whose energetic video was nominated for awards, and \"Loaded\"."
   },
   {
+    "id": "alejandro-sanz-el-alma-al-aire",
+    "title": "El Alma al Aire",
+    "artist": "Alejandro Sanz",
+    "releaseDate": "2000",
+    "genre": "Latin",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Alejandro Sanz is a Spanish singer and songwriter from Madrid. El Alma al Aire followed his huge album Más and mixes Latin pop ballads with flamenco touches. It includes \"Cuando Nadie Me Ve\" and the title track, and it won major awards at the first Latin Grammy ceremonies."
+  },
+  {
     "id": "gustavo-cerati-bocanada",
     "title": "Bocanada",
     "artist": "Gustavo Cerati",
@@ -55807,6 +55867,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Caetano Veloso is a Brazilian singer and songwriter from Bahia. Livro mixes Brazilian rhythms with orchestral arrangements by Jaques Morelenbaum and drums inspired by the Bahian group Olodum. It won a Grammy for Best World Music Album and includes \"Livros\" and \"Não Enche\"."
+  },
+  {
+    "id": "andres-calamaro-alta-suciedad",
+    "title": "Alta Suciedad",
+    "artist": "Andrés Calamaro",
+    "releaseDate": "1997",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Andrés Calamaro is an Argentine rock singer and songwriter from Buenos Aires who first became known with the band Los Rodríguez. Alta Suciedad, recorded in New York, was a huge solo success across Spain and Latin America. It includes the songs \"Flaca\" and \"Loco\"."
+  },
+  {
+    "id": "los-van-van-te-pone-la-cabeza-mala",
+    "title": "Te Pone la Cabeza Mala",
+    "artist": "Los Van Van",
+    "releaseDate": "1997",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Van Van are a Cuban dance band from Havana, founded by bassist Juan Formell in 1969. They created songo, a style mixing son with funk, rock and modern rhythms. This album shows their busy, joyful dance sound with strings, trombones and drums, and their lively singers."
   },
   {
     "id": "aterciopelados-la-pipa-de-la-paz",
@@ -56257,6 +56337,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Héroes del Silencio were a Spanish rock band from Zaragoza. El Espíritu del Vino is a long, dark album with mystical lyrics and heavier guitars than their earlier records. Its powerful songs and Bunbury's dramatic voice made it a big success in Spain, Latin America and Germany."
+  },
+  {
+    "id": "celia-cruz-azucar-negra",
+    "title": "Azúcar Negra",
+    "artist": "Celia Cruz",
+    "releaseDate": "1993",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Celia Cruz was a Cuban singer known as the Queen of Salsa, famous for her powerful voice and her cry of \"¡Azúcar!\". Azúcar Negra was recorded late in her long career and shows she was still full of energy. Its title track celebrates Black Cuban pride and heritage."
   },
   {
     "id": "mana-donde-jugaran-los-ninos",
@@ -57937,6 +58027,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Tim Maia was a Brazilian singer and songwriter from Rio de Janeiro who brought American soul and funk to Brazil after living in the United States. His debut album mixes soul, funk and Brazilian rhythms with his powerful voice. It includes \"Azul da Cor do Mar\" and \"Primavera\" and was a big success."
+  },
+  {
+    "id": "os-mutantes-a-divina-comedia-ou-ando-meio-desligado",
+    "title": "A Divina Comédia ou Ando Meio Desligado",
+    "artist": "Os Mutantes",
+    "releaseDate": "1970",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Os Mutantes were a Brazilian rock band from São Paulo with Rita Lee and brothers Arnaldo Baptista and Sérgio Dias. They were part of the Tropicália movement, which mixed Brazilian music with psychedelic rock. Their third album has playful, experimental songs full of fuzz guitars and humor."
   },
   {
     "id": "mercedes-sosa-mujeres-argentinas",
