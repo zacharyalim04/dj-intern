@@ -31929,6 +31929,16 @@ window.DJ_ALBUMS = [
     "history": "Béla Fleck is an American banjo player from New York named after composer Béla Bartók. His band the Flecktones included bassist Victor Wooten and drummer Future Man, who played an electronic instrument he invented. Their debut mixes bluegrass banjo with jazz, funk and rock."
   },
   {
+    "id": "the-flatlanders-more-a-legend-than-a-band",
+    "title": "More a Legend Than a Band",
+    "artist": "The Flatlanders",
+    "releaseDate": "1990",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Flatlanders were a group from Lubbock, Texas, of Jimmie Dale Gilmore, Joe Ely and Butch Hancock, who all later had solo careers. They recorded these songs in Nashville in 1972, but they were released only on 8-track tape and almost nobody heard them. The full album finally came out in 1990."
+  },
+  {
     "id": "blaze-foley-live-at-the-austin-outhouse",
     "title": "Live at the Austin Outhouse",
     "artist": "Blaze Foley",
@@ -32059,6 +32069,16 @@ window.DJ_ALBUMS = [
     "history": "Suzanne Vega is a singer-songwriter from New York known for her quiet, plain voice. Solitude Standing includes \"Luka\", a song about an abused child that became a hit, and \"Tom's Diner\", sung without instruments. A dance remix of \"Tom's Diner\" later became a hit, and engineers used her voice to develop the MP3 format."
   },
   {
+    "id": "rosanne-cash-king-s-record-shop",
+    "title": "King's Record Shop",
+    "artist": "Rosanne Cash",
+    "releaseDate": "1987",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rosanne Cash is an American singer-songwriter and the daughter of Johnny Cash. King's Record Shop, produced by her then-husband Rodney Crowell, gave her four number-one country hits, including John Hiatt's \"The Way We Make a Broken Heart\" and her father's \"Tennessee Flat Top Box\"."
+  },
+  {
     "id": "randy-travis-storms-of-life",
     "title": "Storms of Life",
     "artist": "Randy Travis",
@@ -32117,6 +32137,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Pogues were a London band of Irish heritage led by Shane MacGowan, who mixed Irish folk music with punk energy. Rum Sodomy & the Lash, produced by Elvis Costello, includes \"A Pair of Brown Eyes\" and a version of \"The Band Played Waltzing Matilda\". It is seen as their best album."
+  },
+  {
+    "id": "jason-and-the-scorchers-lost-and-found",
+    "title": "Lost & Found",
+    "artist": "Jason & the Scorchers",
+    "releaseDate": "1985",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jason & the Scorchers were a band from Nashville led by singer Jason Ringenberg. Lost & Found mixes country songs with loud punk rock guitars and wild energy, a style called cowpunk. It was praised by critics and influenced the later alternative country movement."
+  },
+  {
+    "id": "lone-justice-lone-justice",
+    "title": "Lone Justice",
+    "artist": "Lone Justice",
+    "releaseDate": "1985",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lone Justice were a band from Los Angeles led by singer Maria McKee, known for her powerful voice. Their debut, produced by Jimmy Iovine, mixes country, rockabilly and rock. It includes \"Ways to Be Wicked\", written by Tom Petty, and was a big influence on later alternative country."
   },
   {
     "id": "the-judds-why-not-me",
@@ -32619,6 +32659,26 @@ window.DJ_ALBUMS = [
     "history": "Gary Higgins is an American singer-songwriter from Connecticut. He recorded Red Hash, a dreamy, psychedelic folk album, just before going to prison for marijuana possession, and it disappeared. Decades later, after the band Six Organs of Admittance covered one of its songs, Drag City reissued it and it found new fans."
   },
   {
+    "id": "doug-sahm-doug-sahm-and-band",
+    "title": "Doug Sahm and Band",
+    "artist": "Doug Sahm",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Doug Sahm was an American musician from San Antonio, Texas, who led the Sir Douglas Quintet. Doug Sahm and Band, produced by Jerry Wexler for Atlantic, mixes Texas country, blues, Tex-Mex and rock with guests including Bob Dylan, Dr. John and accordion player Flaco Jiménez."
+  },
+  {
+    "id": "kinky-friedman-sold-american",
+    "title": "Sold American",
+    "artist": "Kinky Friedman",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kinky Friedman was an American singer, songwriter and humorist from Texas who led a band called the Texas Jewboys. Sold American mixes country music with satire about racism, sexism and Texas life. He later became a best-selling mystery novelist and ran for governor of Texas in 2006."
+  },
+  {
     "id": "nick-drake-pink-moon",
     "title": "Pink Moon",
     "artist": "Nick Drake",
@@ -32707,6 +32767,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Mellow Candle were an Irish band from Dublin whose singers, Alison O'Donnell and Clodagh Simonds, started the group as schoolgirls. Swaddling Songs mixes folk with rock and intricate vocal harmonies. It sold very few copies, and original copies later became expensive collector's items."
+  },
+  {
+    "id": "steve-young-seven-bridges-road",
+    "title": "Seven Bridges Road",
+    "artist": "Steve Young",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Steve Young was an American singer-songwriter from Georgia and Alabama, a pioneer of outlaw country who wrote \"Lonesome, On'ry and Mean\" for Waylon Jennings. Seven Bridges Road mixes country, folk and Southern rock. Its title song, about a road near Montgomery, Alabama, later became a hit for the Eagles."
   },
   {
     "id": "dolly-parton-coat-of-many-colors",
