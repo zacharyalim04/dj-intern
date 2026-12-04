@@ -12919,6 +12919,16 @@ window.DJ_ALBUMS = [
     "history": "J. Cole is an American rapper and producer raised in Fayetteville, North Carolina. The Off-Season focuses on hard work and skill, with lots of fast, technical rapping. It includes \"My Life\" with 21 Savage and Morray and \"Amari\", and debuted at number one in America."
   },
   {
+    "id": "kanye-west-donda",
+    "title": "Donda",
+    "artist": "Kanye West",
+    "releaseDate": "2021",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Kanye West is an American rapper and producer from Chicago. Donda is named after his late mother, Donda West, and is a long, gospel-influenced album about faith, grief and family. It was previewed at listening events in huge stadiums and includes \"Hurricane\" with The Weeknd and Lil Baby."
+  },
+  {
     "id": "playboi-carti-whole-lotta-red",
     "title": "Whole Lotta Red",
     "artist": "Playboi Carti",
@@ -13489,6 +13499,16 @@ window.DJ_ALBUMS = [
     "history": "$uicideboy$ are cousins Ruby da Cherry and $crim from New Orleans. Their debut studio album mixes dark trap beats with lyrics about depression, addiction and suicide, influenced by Memphis rap and metal. It reached the Billboard top 10 and built a huge, devoted fanbase."
   },
   {
+    "id": "kanye-west-ye",
+    "title": "Ye",
+    "artist": "Kanye West",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kanye West is an American rapper and producer from Chicago. Ye is a short, seven-song album recorded in Wyoming, with lyrics about his mental health and bipolar disorder. Its cover is a photo of mountains with the words \"I hate being Bi-Polar its awesome\", and it includes \"Ghost Town\"."
+  },
+  {
     "id": "rapsody-laila-s-wisdom",
     "title": "Laila's Wisdom",
     "artist": "Rapsody",
@@ -13899,6 +13919,16 @@ window.DJ_ALBUMS = [
     "history": "Big Sean is an American rapper from Detroit signed to Kanye West's label GOOD Music. Dark Sky Paradise, his third album, debuted at number one in America. It includes \"Blessings\" with Drake and \"One Man Can Change the World\" with Kanye West and John Legend."
   },
   {
+    "id": "dr-dre-compton",
+    "title": "Compton",
+    "artist": "Dr. Dre",
+    "releaseDate": "2015",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Dr. Dre is an American rapper and producer from Compton, California, a founder of N.W.A. Compton was his first album in sixteen years, inspired by the making of the film Straight Outta Compton. It features Kendrick Lamar, Ice Cube and Snoop Dogg, and introduced singer Anderson .Paak to a wider audience."
+  },
+  {
     "id": "j-cole-2014-forest-hills-drive",
     "title": "2014 Forest Hills Drive",
     "artist": "J. Cole",
@@ -14289,6 +14319,16 @@ window.DJ_ALBUMS = [
     "history": "Wiz Khalifa is a rapper from Pittsburgh. His major-label debut includes \"Black and Yellow\", a tribute to his city's sports teams, which topped the US chart, and \"Roll Up\". Its laid-back party songs made him a star, and he later had a huge hit with \"See You Again\"."
   },
   {
+    "id": "lil-wayne-tha-carter-iv",
+    "title": "Tha Carter IV",
+    "artist": "Lil Wayne",
+    "releaseDate": "2011",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Lil Wayne is an American rapper from New Orleans, one of the most influential rappers of the 2000s. Tha Carter IV was released after he spent eight months in prison and sold close to a million copies in its first week. It includes \"6 Foot 7 Foot\" and \"How to Love\"."
+  },
+  {
     "id": "kanye-west-my-beautiful-dark-twisted-fantasy",
     "title": "My Beautiful Dark Twisted Fantasy",
     "artist": "Kanye West",
@@ -14507,6 +14547,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "T.I. is an American rapper from Atlanta, Georgia, one of the leaders of Southern trap music. Paper Trail was written down on paper, unlike his earlier albums, and made while he faced federal weapons charges. It includes \"Whatever You Like\" and \"Live Your Life\" with Rihanna, both number-one hits in America."
+  },
+  {
+    "id": "nas-untitled",
+    "title": "Untitled",
+    "artist": "Nas",
+    "releaseDate": "2008",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nas is an American rapper from Queensbridge, New York. This album was planned with a controversial title about race, but Nas released it without a name after pressure from his label and stores. It deals with racism and politics in America, includes \"Hero\" and \"Black President\", and debuted at number one."
   },
   {
     "id": "kanye-west-graduation",
@@ -14929,6 +14979,16 @@ window.DJ_ALBUMS = [
     "history": "Mos Def, later known as Yasiin Bey, is an American rapper and actor from Brooklyn. The New Danger mixes hip-hop with rock, blues and soul, featuring his band Black Jack Johnson with members of Bad Brains and Living Colour. It includes \"Sex, Love & Money\" and divided fans who wanted a straight rap album."
   },
   {
+    "id": "eminem-encore",
+    "title": "Encore",
+    "artist": "Eminem",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Eminem is an American rapper from Detroit, one of the best-selling musicians of all time. Encore mixes serious songs about his life with silly comedy tracks. It includes \"Like Toy Soldiers\", about violent rap feuds, and \"Mockingbird\", a song for his daughter Hailie, and debuted at number one."
+  },
+  {
     "id": "jay-z-the-black-album",
     "title": "The Black Album",
     "artist": "Jay-Z",
@@ -15037,6 +15097,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Buck 65 is Rich Terfry, a Canadian rapper and DJ from Nova Scotia with a gravelly voice. Talkin' Honky Blues mixes hip-hop with country, blues and folk, and its lyrics tell stories about small-town characters. It was nominated for a Juno Award and won fans outside rap."
+  },
+  {
+    "id": "ludacris-chicken-n-beer",
+    "title": "Chicken-n-Beer",
+    "artist": "Ludacris",
+    "releaseDate": "2003",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ludacris is an American rapper and actor from Atlanta, Georgia, known for his humor and fast rapping. Chicken-n-Beer was his third album and his first to reach number one in America. It includes \"Stand Up\", produced by Kanye West, and \"Splash Waterfalls\"."
   },
   {
     "id": "talib-kweli-quality",
@@ -15227,6 +15297,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Nelly is an American rapper from St. Louis, Missouri, known for his sing-song rapping style. Nellyville, his second album, debuted at number one in America. It includes \"Hot in Herre\", produced by the Neptunes, and \"Dilemma\" with Kelly Rowland of Destiny's Child, both number-one hits."
+  },
+  {
+    "id": "the-roots-phrenology",
+    "title": "Phrenology",
+    "artist": "The Roots",
+    "releaseDate": "2002",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Roots are an American hip-hop band from Philadelphia led by Black Thought and Questlove. Phrenology mixes hip-hop with rock, punk, soul and electronic music. It includes \"The Seed (2.0)\" with Cody ChesnuTT and the long, intense \"Water\"."
   },
   {
     "id": "nas-stillmatic",
@@ -15807,6 +15887,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Nas is an American rapper from Queensbridge, New York, famous for his debut Illmatic. I Am... was planned as a double album, but many songs leaked before release, so it was cut down to one disc. It includes \"Hate Me Now\" with Puff Daddy and \"Nas Is Like\" produced by DJ Premier, and debuted at number one."
+  },
+  {
+    "id": "missy-elliott-da-real-world",
+    "title": "Da Real World",
+    "artist": "Missy Elliott",
+    "releaseDate": "1999",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Missy Elliott is an American rapper, singer and producer from Portsmouth, Virginia. Da Real World, her second album, has a darker, tougher sound than her debut, again produced mostly by Timbaland. It includes \"Hot Boyz\" with Nas, Eve and Q-Tip."
+  },
+  {
+    "id": "mobb-deep-murda-muzik",
+    "title": "Murda Muzik",
+    "artist": "Mobb Deep",
+    "releaseDate": "1999",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mobb Deep were an American hip-hop duo from Queensbridge, New York, made up of Prodigy and Havoc. Murda Muzik was heavily bootlegged before its release, forcing the duo to change many of the songs. It includes \"Quiet Storm\" and went platinum in America."
   },
   {
     "id": "outkast-aquemini",
@@ -16669,6 +16769,16 @@ window.DJ_ALBUMS = [
     "history": "Mic Geronimo is an American rapper from Queens, New York. The Natural was his debut album, with production from DJ Irv, Buckwild, DJ Premier and others, and includes \"Masta I.C.\". Its smooth, confident rhymes and jazzy beats made it a cult favorite of mid-1990s New York rap."
   },
   {
+    "id": "cypress-hill-iii-temples-of-boom",
+    "title": "III: Temples of Boom",
+    "artist": "Cypress Hill",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cypress Hill are an American hip-hop group from South Gate, California, with rappers B-Real and Sen Dog and producer DJ Muggs. III: Temples of Boom has a dark, eerie sound with slow, smoky beats. It includes \"Throw Your Set in the Air\" and \"Illusions\"."
+  },
+  {
     "id": "o-c-word-life",
     "title": "Word...Life",
     "artist": "O.C.",
@@ -16869,6 +16979,16 @@ window.DJ_ALBUMS = [
     "history": "Beastie Boys were an American hip-hop group from New York City made up of Mike D, Ad-Rock and MCA. Ill Communication mixes rap, punk, funk and jazz instrumentals. It includes \"Sabotage\", famous for its 1970s cop-show music video directed by Spike Jonze, and debuted at number one in America."
   },
   {
+    "id": "pete-rock-and-cl-smooth-the-main-ingredient",
+    "title": "The Main Ingredient",
+    "artist": "Pete Rock & CL Smooth",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pete Rock & CL Smooth were an American hip-hop duo from Mount Vernon, New York. The Main Ingredient, their second and last album together, is built on Pete Rock's warm, jazzy soul samples. It includes \"I Got a Love\" and \"Take You There\"."
+  },
+  {
     "id": "snoop-doggy-dogg-doggystyle",
     "title": "Doggystyle",
     "artist": "Snoop Doggy Dogg",
@@ -17057,6 +17177,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Cypress Hill are an American hip-hop group from South Gate, California, known for B-Real's nasal voice, DJ Muggs's dark beats and songs about marijuana. Black Sunday was their second album and includes \"Insane in the Brain\", a big crossover hit. It debuted at number one on the Billboard 200."
+  },
+  {
+    "id": "ice-cube-lethal-injection",
+    "title": "Lethal Injection",
+    "artist": "Ice Cube",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ice Cube is an American rapper and actor from Los Angeles, formerly a member of N.W.A. Lethal Injection mixes hard political lyrics with smooth G-funk production. It includes \"Really Doe\" and \"You Know How We Do It\", and a cover of Parliament's \"Bop Gun\" with George Clinton."
   },
   {
     "id": "dr-dre-the-chronic",
