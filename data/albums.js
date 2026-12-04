@@ -34979,6 +34979,16 @@ window.DJ_ALBUMS = [
     "history": "Mk.gee is Michael Gordon, a singer and guitarist from New Jersey. Two Star & the Dream Police is a hazy album with a strange, muffled guitar sound inspired by 1980s pop and rock. Justin Bieber and Eric Clapton praised him, and it made him one of the most talked-about new artists of 2024."
   },
   {
+    "id": "the-cure-songs-of-a-lost-world",
+    "title": "Songs of a Lost World",
+    "artist": "The Cure",
+    "releaseDate": "2024",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Cure are an English rock band led by singer Robert Smith. Songs of a Lost World was their first album in sixteen years and deals with aging, loss and the death of family members. Its long, slow songs include \"Alone\" and \"Endsong\", and it reached number one in the UK."
+  },
+  {
     "id": "sufjan-stevens-javelin",
     "title": "Javelin",
     "artist": "Sufjan Stevens",
@@ -36117,6 +36127,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Turnover are a band from Virginia Beach who began as a pop-punk band. Peripheral Vision switched to dreamy, jangly indie rock with soft vocals. Songs like \"Humming\" and \"Cutting My Fingers Off\" made it a favorite of fans of dream pop and emo."
+  },
+  {
+    "id": "modest-mouse-strangers-to-ourselves",
+    "title": "Strangers to Ourselves",
+    "artist": "Modest Mouse",
+    "releaseDate": "2015",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Modest Mouse are an American indie rock band from Issaquah, Washington, led by Isaac Brock. Strangers to Ourselves was their first album in eight years, recorded mostly in their own studio in Portland, Oregon. It includes \"Lampshades on Fire\" and \"The Ground Walks, with Time in a Box\"."
   },
   {
     "id": "grouper-ruins",
@@ -39089,6 +39109,16 @@ window.DJ_ALBUMS = [
     "history": "Oasis were an English rock band from Manchester led by brothers Liam and Noel Gallagher. Be Here Now was their third album and became one of the fastest-selling albums in UK history. Its long, loud, layered songs include \"D'You Know What I Mean?\" and \"Stand by Me\"."
   },
   {
+    "id": "the-charlatans-tellin-stories",
+    "title": "Tellin' Stories",
+    "artist": "The Charlatans",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Charlatans are an English rock band from the West Midlands led by singer Tim Burgess. Tellin' Stories was made around the time keyboardist Rob Collins died in a car accident. It reached number one in the UK and includes \"North Country Boy\" and \"One to Another\"."
+  },
+  {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
     "title": "If You're Feeling Sinister",
     "artist": "Belle and Sebastian",
@@ -39909,6 +39939,16 @@ window.DJ_ALBUMS = [
     "history": "Red House Painters were an American band from San Francisco led by Mark Kozelek, known for slow, sad and beautiful songs. Their first self-titled album is nicknamed Rollercoaster after its cover photo. It is a long, emotional record about memory and heartbreak and is often named their masterpiece."
   },
   {
+    "id": "james-laid",
+    "title": "Laid",
+    "artist": "James",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "James are an English rock band from Manchester led by singer Tim Booth. Laid was produced by Brian Eno and has a quieter, more acoustic sound. Its title song became their biggest hit in America and was later used in the American Pie films."
+  },
+  {
     "id": "r-e-m-automatic-for-the-people",
     "title": "Automatic for the People",
     "artist": "R.E.M.",
@@ -40389,6 +40429,16 @@ window.DJ_ALBUMS = [
     "history": "R.E.M. were an American rock band from Athens, Georgia. Green was their first album for the major label Warner Bros., with bigger, brighter production and political songs. It includes \"Stand\" and \"Orange Crush\" and sold millions of copies, leading to their first big world tour."
   },
   {
+    "id": "the-house-of-love-the-house-of-love",
+    "title": "The House of Love",
+    "artist": "The House of Love",
+    "releaseDate": "1988",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The House of Love were an English rock band from London led by singer Guy Chadwick. Their debut album was released on Creation Records and has a dreamy, jangling guitar sound. It includes \"Christine\" and \"Destroy the Heart\", and influenced later shoegaze and Britpop bands."
+  },
+  {
     "id": "the-cure-kiss-me-kiss-me-kiss-me",
     "title": "Kiss Me, Kiss Me, Kiss Me",
     "artist": "The Cure",
@@ -40477,6 +40527,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Jesus and Mary Chain are a Scottish rock band from East Kilbride led by brothers Jim and William Reid. Darklands dropped most of the screeching feedback of their debut in favor of gentler, darker pop songs. It includes \"April Skies\", their biggest UK hit, and \"Happy When It Rains\"."
+  },
+  {
+    "id": "the-sisters-of-mercy-floodland",
+    "title": "Floodland",
+    "artist": "The Sisters of Mercy",
+    "releaseDate": "1987",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Sisters of Mercy are an English gothic rock band from Leeds led by singer Andrew Eldritch. Floodland was made after the band split, with Eldritch working with Patricia Morrison and producer Jim Steinman. It includes \"This Corrosion\", with a huge choir, and \"Lucretia My Reflection\"."
   },
   {
     "id": "the-smiths-the-queen-is-dead",
@@ -40599,6 +40659,16 @@ window.DJ_ALBUMS = [
     "history": "Aztec Camera were a band from East Kilbride, Scotland, led by Roddy Frame, who wrote these songs as a teenager. High Land, Hard Rain, released on Rough Trade, mixes jangly acoustic guitars with jazz and Latin touches. Songs like \"Oblivious\" and \"Walk Out to Winter\" made it a classic of 1980s indie pop."
   },
   {
+    "id": "echo-and-the-bunnymen-porcupine",
+    "title": "Porcupine",
+    "artist": "Echo & the Bunnymen",
+    "releaseDate": "1983",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Echo & the Bunnymen are an English rock band from Liverpool led by singer Ian McCulloch. Porcupine, their third album, has a cold, dramatic sound, with Indian violinist Shankar playing on some songs. Its cover shows the band on a frozen landscape in Iceland, and it includes \"The Cutter\"."
+  },
+  {
     "id": "orange-juice-you-can-t-hide-your-love-forever",
     "title": "You Can't Hide Your Love Forever",
     "artist": "Orange Juice",
@@ -40629,6 +40699,26 @@ window.DJ_ALBUMS = [
     "history": "Josef K were a post-punk band from Edinburgh named after the hero of Franz Kafka's The Trial, signed to Postcard Records. The Only Fun in Town, their only album, is nervous, fast and angular, with scratchy guitars. They threw away their first album before releasing this one, and split soon after."
   },
   {
+    "id": "the-cure-faith",
+    "title": "Faith",
+    "artist": "The Cure",
+    "releaseDate": "1981",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Cure are an English rock band led by Robert Smith. Faith is a slow, sad album about death and religious doubt, influenced by the deaths of family members. It includes \"Primary\" and \"The Funeral Party\" and was the middle part of their dark early trilogy."
+  },
+  {
+    "id": "echo-and-the-bunnymen-heaven-up-here",
+    "title": "Heaven Up Here",
+    "artist": "Echo & the Bunnymen",
+    "releaseDate": "1981",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Echo & the Bunnymen are an English rock band from Liverpool. Heaven Up Here, their second album, has a dark, moody post-punk sound with echoing guitars. Its cover photo was taken on a beach in Wales, and it includes \"A Promise\" and \"Over the Wall\"."
+  },
+  {
     "id": "young-marble-giants-colossal-youth",
     "title": "Colossal Youth",
     "artist": "Young Marble Giants",
@@ -40647,6 +40737,46 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Durutti Column is the project of Vini Reilly, a guitarist from Manchester signed to Factory Records. Their debut, produced by Martin Hannett, is a set of delicate, echoing guitar instrumentals. Its first copies came in a sleeve made of sandpaper, designed to damage the records stored next to it."
+  },
+  {
+    "id": "the-cure-seventeen-seconds",
+    "title": "Seventeen Seconds",
+    "artist": "The Cure",
+    "releaseDate": "1980",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Cure are an English rock band from Crawley, West Sussex, led by Robert Smith. Seventeen Seconds, their second album, introduced a cold, minimal and atmospheric sound with lots of empty space. It includes \"A Forest\", their first UK hit single, and started the gloomy period that made them gothic rock icons."
+  },
+  {
+    "id": "the-teardrop-explodes-kilimanjaro",
+    "title": "Kilimanjaro",
+    "artist": "The Teardrop Explodes",
+    "releaseDate": "1980",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Teardrop Explodes were an English rock band from Liverpool led by singer Julian Cope. Kilimanjaro, their debut album, mixes post-punk with psychedelic pop and brass. It includes \"Reward\", their biggest hit, and \"Treason (It's Just a Story)\"."
+  },
+  {
+    "id": "siouxsie-and-the-banshees-kaleidoscope",
+    "title": "Kaleidoscope",
+    "artist": "Siouxsie and the Banshees",
+    "releaseDate": "1980",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Siouxsie and the Banshees were an English rock band from London led by singer Siouxsie Sioux. Kaleidoscope added synthesizers and more pop sounds to their post-punk. It features guitarist John McGeoch on many songs and includes \"Happy House\" and \"Christine\"."
+  },
+  {
+    "id": "bauhaus-in-the-flat-field",
+    "title": "In the Flat Field",
+    "artist": "Bauhaus",
+    "releaseDate": "1980",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bauhaus were an English rock band from Northampton led by singer Peter Murphy, one of the first gothic rock bands. In the Flat Field, their debut album, is dark, noisy and theatrical. It includes \"Double Dare\" and \"Dark Entries\", and helped create the sound of goth music."
   },
   {
     "id": "post-malone-f-1-trillion",
