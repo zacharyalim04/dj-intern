@@ -8116,7 +8116,7 @@ window.DJ_ALBUMS = [
     "genre": "Pop",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Delta Goodrem is an Australian singer and actress from Sydney who first became known on the soap opera Neighbours. Innocent Eyes was her debut album and includes \"Born to Try\" and \"Lost Without You\". It spent many weeks at number one in Australia, while she was being treated for cancer, which she later recovered from."
+    "history": "Delta Goodrem is an Australian singer and actress from Sydney who first became known on the soap opera Neighbours. Innocent Eyes was her debut album and includes \"Born to Try\" and \"Lost Without You\". It spent many weeks at number one in Australia. Soon after its release she was diagnosed with cancer, from which she recovered."
   },
   {
     "id": "justin-timberlake-justified",
