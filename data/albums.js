@@ -7369,6 +7369,16 @@ window.DJ_ALBUMS = [
     "history": "Rosé is a singer from New Zealand who grew up in Australia and became famous as a member of the K-pop group Blackpink. Rosie, her first full solo album, is mostly guitar-based pop in English. It includes \"APT.\", a duet with Bruno Mars based on a Korean drinking game, which became a worldwide hit."
   },
   {
+    "id": "lola-young-this-wasn-t-meant-for-you-anyway",
+    "title": "This Wasn't Meant for You Anyway",
+    "artist": "Lola Young",
+    "releaseDate": "2024",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Lola Young is an English singer and songwriter from London with a raw, husky voice. This Wasn't Meant for You Anyway has honest, messy songs about love and self-doubt. It includes \"Messy\", which became a number-one hit in the United Kingdom after spreading on social media."
+  },
+  {
     "id": "tate-mcrae-think-later",
     "title": "Think Later",
     "artist": "Tate McRae",
@@ -7857,6 +7867,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Lorde is a New Zealand singer and songwriter from Auckland. Solar Power, made with producer Jack Antonoff, swaps the dark synths of her earlier albums for bright acoustic guitars. Its songs about summer, nature and leaving fame behind include the title track and \"Stoned at the Nail Salon\"."
+  },
+  {
+    "id": "becky-hill-only-honest-on-the-weekend",
+    "title": "Only Honest on the Weekend",
+    "artist": "Becky Hill",
+    "releaseDate": "2021",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Becky Hill is an English singer and songwriter from Worcestershire who first became known on the talent show The Voice UK. Only Honest on the Weekend, her debut album, is full of dance-pop songs made for clubs. It includes \"Remember\" with David Guetta."
   },
   {
     "id": "bree-runway-2000and4eva",
@@ -9079,6 +9099,16 @@ window.DJ_ALBUMS = [
     "history": "Justin Timberlake is an American singer and actor from Tennessee, formerly of NSYNC. The 20/20 Experience was his first album in seven years, with long, soulful songs produced by Timbaland. It includes \"Suit & Tie\" with Jay-Z and \"Mirrors\", and was the best-selling album of 2013 in America."
   },
   {
+    "id": "tom-odell-long-way-down",
+    "title": "Long Way Down",
+    "artist": "Tom Odell",
+    "releaseDate": "2013",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tom Odell is an English singer, songwriter and pianist from Sussex. Long Way Down, his debut album, has emotional piano-led songs about love and heartbreak. It reached number one in the United Kingdom and includes \"Another Love\", which later found a huge new audience on social media."
+  },
+  {
     "id": "ellie-goulding-halcyon",
     "title": "Halcyon",
     "artist": "Ellie Goulding",
@@ -9369,6 +9399,26 @@ window.DJ_ALBUMS = [
     "history": "Kylie Minogue is an Australian singer and actress from Melbourne. Aphrodite, made with executive producer Stuart Price, is a bright dance-pop album about love and joy. It includes \"All the Lovers\" and \"Get Outta My Way\" and reached number one in the UK."
   },
   {
+    "id": "take-that-progress",
+    "title": "Progress",
+    "artist": "Take That",
+    "releaseDate": "2010",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Take That are an English pop group from Manchester. Progress was their first album in fifteen years with Robbie Williams, who had left the band in 1995. It has a darker, electronic sound and includes \"The Flood\", and it became one of the fastest-selling albums in British history."
+  },
+  {
+    "id": "ellie-goulding-lights",
+    "title": "Lights",
+    "artist": "Ellie Goulding",
+    "releaseDate": "2010",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ellie Goulding is an English singer and songwriter from Herefordshire. Lights, her debut album, mixes folk-style singing with electronic pop. It includes \"Starry Eyed\" and the title track \"Lights\", which became a big hit in America, and it reached number one in the United Kingdom."
+  },
+  {
     "id": "rihanna-rated-r",
     "title": "Rated R",
     "artist": "Rihanna",
@@ -9427,6 +9477,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Whitney Houston was an American singer from Newark, New Jersey, famous for her powerful voice. I Look to You was her comeback album after years of personal struggles, and it debuted at number one in America. It includes the title song, written by R. Kelly, and \"Million Dollar Bill\", written by Alicia Keys."
+  },
+  {
+    "id": "paolo-nutini-sunny-side-up",
+    "title": "Sunny Side Up",
+    "artist": "Paolo Nutini",
+    "releaseDate": "2009",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paolo Nutini is a Scottish singer and songwriter from Paisley, with an Italian family background. Sunny Side Up mixes folk, soul, ska and old-time music. It includes \"Candy\" and \"Pencil Full of Lead\", and it reached number one in the United Kingdom."
   },
   {
     "id": "beyonce-i-am-sasha-fierce",
@@ -9859,6 +9919,16 @@ window.DJ_ALBUMS = [
     "history": "Shakira is a Colombian singer and songwriter from Barranquilla. Oral Fixation Vol. 2 was her English-language companion to the Spanish album Fijación Oral Vol. 1, released the same year. Its reissue included \"Hips Don't Lie\" with Wyclef Jean, which became one of the biggest hits of the 2000s."
   },
   {
+    "id": "girls-aloud-chemistry",
+    "title": "Chemistry",
+    "artist": "Girls Aloud",
+    "releaseDate": "2005",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Girls Aloud were a British-Irish girl group formed on the television show Popstars: The Rivals. Chemistry, made with the production team Xenomania, has inventive pop songs with surprising structures. It includes \"Biology\", which switches between several different sections, and \"Wake Me Up\"."
+  },
+  {
     "id": "kelly-clarkson-breakaway",
     "title": "Breakaway",
     "artist": "Kelly Clarkson",
@@ -9969,6 +10039,16 @@ window.DJ_ALBUMS = [
     "history": "Avril Lavigne is a Canadian singer-songwriter from Napanee, Ontario. Under My Skin, her second album, has a darker, heavier pop-punk and rock sound than her debut. It debuted at number one in America and includes \"My Happy Ending\" and \"Nobody's Home\"."
   },
   {
+    "id": "joss-stone-mind-body-and-soul",
+    "title": "Mind Body & Soul",
+    "artist": "Joss Stone",
+    "releaseDate": "2004",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Joss Stone is an English soul singer from Devon who became famous as a teenager for her big, mature voice. Mind Body & Soul, her second album, includes more of her own songs. It includes \"You Had Me\" and reached number one in the United Kingdom."
+  },
+  {
     "id": "mandy-moore-coverage",
     "title": "Coverage",
     "artist": "Mandy Moore",
@@ -10027,6 +10107,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Madonna is an American pop singer from Michigan. American Life, made with French producer Mirwais, mixes acoustic guitars and electronic beats with lyrics criticizing fame and the American dream. It includes \"Die Another Day\", the theme for the James Bond film, and \"Hollywood\"."
+  },
+  {
+    "id": "dido-life-for-rent",
+    "title": "Life for Rent",
+    "artist": "Dido",
+    "releaseDate": "2003",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Dido is an English singer and songwriter from London. Life for Rent followed her hugely successful debut No Angel and was one of the fastest-selling albums in British history at the time. It includes \"White Flag\", a soft song about refusing to give up on love, and the title track."
   },
   {
     "id": "justin-timberlake-justified",
@@ -10407,6 +10497,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Steps are an English pop group of five singers produced by Pete Waterman. Step One mixes bright Europop with line-dancing on \"5,6,7,8\" and a cover of the Bee Gees' \"Tragedy\", which reached number one in the UK. Its catchy songs and dance routines made them huge in Britain."
+  },
+  {
+    "id": "alanis-morissette-supposed-former-infatuation-junkie",
+    "title": "Supposed Former Infatuation Junkie",
+    "artist": "Alanis Morissette",
+    "releaseDate": "1998",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alanis Morissette is a Canadian-American singer and songwriter. Supposed Former Infatuation Junkie followed her huge album Jagged Little Pill and debuted at number one in America. Its long, wordy songs are about self-discovery and travel, and it includes the gentle single \"Thank U\"."
   },
   {
     "id": "kylie-minogue-impossible-princess",
@@ -10797,6 +10897,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "M People were an English dance-pop band from Manchester with singer Heather Small. Elegant Slumming mixes house music with soul and pop, and won the Mercury Prize. It includes \"Moving On Up\" and \"One Night in Heaven\"."
+  },
+  {
+    "id": "ace-of-base-the-sign",
+    "title": "The Sign",
+    "artist": "Ace of Base",
+    "releaseDate": "1993",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Ace of Base were a Swedish pop group from Gothenburg who mixed pop with reggae rhythms. The Sign, the American version of their debut album, became one of the best-selling debut albums ever. It includes \"All That She Wants\", \"The Sign\" and \"Don't Turn Around\"."
   },
   {
     "id": "annie-lennox-diva",
@@ -11829,6 +11939,16 @@ window.DJ_ALBUMS = [
     "history": "Wang Chung are an English new wave band led by singer Jack Hues. Points on the Curve has synthesizer-heavy pop with moody lyrics. It includes \"Dance Hall Days\", their biggest hit, which looks back on young love and carefree times, and \"Don't Let Go\"."
   },
   {
+    "id": "laura-branigan-self-control",
+    "title": "Self Control",
+    "artist": "Laura Branigan",
+    "releaseDate": "1984",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Laura Branigan was an American pop singer from New York with a powerful voice. Self Control includes its title track, an English version of an Italian song, which became a big international hit with a dark, mysterious music video. The album mixes dramatic pop ballads with dance songs."
+  },
+  {
     "id": "anri-timely",
     "title": "Timely!!",
     "artist": "Anri",
@@ -11997,6 +12117,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Elton John is an English singer and pianist from Pinner, Middlesex. Too Low for Zero was his first album in years written entirely with his lyricist Bernie Taupin and recorded with his classic band. It includes \"I'm Still Standing\" and \"I Guess That's Why They Call It the Blues\" with Stevie Wonder on harmonica."
+  },
+  {
+    "id": "irene-cara-what-a-feelin",
+    "title": "What a Feelin'",
+    "artist": "Irene Cara",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Irene Cara was an American singer and actor from New York who starred in the film Fame. What a Feelin' includes \"Flashdance... What a Feeling\", the theme from the film Flashdance, which reached number one and won the Academy Award for Best Original Song. It also includes \"Why Me?\"."
   },
   {
     "id": "michael-jackson-thriller",
@@ -12547,6 +12677,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Billy Joel is an American singer, pianist and songwriter from Long Island, New York, known as the Piano Man. 52nd Street, named after a street famous for its jazz clubs, mixes pop with jazzy touches and includes \"My Life\", \"Big Shot\" and \"Honesty\". It won the Grammy for Album of the Year."
+  },
+  {
+    "id": "rod-stewart-blondes-have-more-fun",
+    "title": "Blondes Have More Fun",
+    "artist": "Rod Stewart",
+    "releaseDate": "1978",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Rod Stewart is a British rock and pop singer with a famous raspy voice, raised in London. Blondes Have More Fun reached number one in America. It includes \"Da Ya Think I'm Sexy?\", a disco-influenced song that became a worldwide number-one hit, though some rock fans disliked his turn toward disco."
   },
   {
     "id": "billy-joel-the-stranger",
