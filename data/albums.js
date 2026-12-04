@@ -13269,6 +13269,16 @@ window.DJ_ALBUMS = [
     "history": "Erika de Casier is a singer and producer born in Portugal and raised in Denmark. Still, released on 4AD, is cool, soft R&B inspired by early-2000s pop and UK garage. She also co-wrote songs for the K-pop group NewJeans."
   },
   {
+    "id": "normani-dopamine",
+    "title": "Dopamine",
+    "artist": "Normani",
+    "releaseDate": "2024",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Normani is an American singer and dancer who first became famous in the girl group Fifth Harmony. Dopamine, her first solo album, came out after years of delays. It mixes R&B, pop and hip-hop, with songs like \"1:59\" with Gunna and \"Candy Paint\"."
+  },
+  {
     "id": "victoria-monet-jaguar-ii",
     "title": "Jaguar II",
     "artist": "Victoria Monét",
@@ -13437,6 +13447,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Thee Sacred Souls are a trio from San Diego with singer Josh Lane. Their debut on Daptone Records is sweet, old-fashioned soul in the style of 60s and 70s ballads, especially the Chicano soul scene of California. Songs like \"Can I Call You Rose?\" made them popular with fans of vintage soul."
+  },
+  {
+    "id": "muni-long-public-displays-of-affection-the-album",
+    "title": "Public Displays of Affection: The Album",
+    "artist": "Muni Long",
+    "releaseDate": "2022",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Muni Long is an American singer and songwriter from Florida who wrote songs for stars like Rihanna and Mariah Carey under the name Priscilla Renea. Her song \"Hrs and Hrs\" went viral on TikTok and won a Grammy. This album collects it with other romantic R&B songs."
   },
   {
     "id": "silk-sonic-an-evening-with-silk-sonic",
@@ -13777,6 +13797,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "SiR is a singer from Inglewood, California, signed to Top Dawg Entertainment, the label of Kendrick Lamar. Chasing Summer is laid-back, jazzy R&B about love and growing up. It features Kendrick Lamar, Jill Scott and Lil Wayne, and it was nominated for a Grammy."
+  },
+  {
+    "id": "christone-kingfish-ingram-kingfish",
+    "title": "Kingfish",
+    "artist": "Christone \"Kingfish\" Ingram",
+    "releaseDate": "2019",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Christone \"Kingfish\" Ingram is an American blues guitarist and singer from Clarksdale, Mississippi, the home of the Delta blues. His debut, released on Alligator Records when he was 20, features Buddy Guy and Keb' Mo'. It was nominated for a Grammy and made him a rising star of the blues."
   },
   {
     "id": "georgia-anne-muldrow-overload",
@@ -14949,6 +14979,16 @@ window.DJ_ALBUMS = [
     "history": "Sisqó is an American singer from Baltimore, known for his bleached hair, who was the lead singer of the group Dru Hill. His solo debut Unleash the Dragon sold millions and includes \"Thong Song\", a huge, playful hit, and \"Incomplete\", a ballad that reached number one in the US."
   },
   {
+    "id": "donell-jones-where-i-wanna-be",
+    "title": "Where I Wanna Be",
+    "artist": "Donell Jones",
+    "releaseDate": "1999",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Donell Jones is an American R&B singer and producer from Chicago. Where I Wanna Be includes \"U Know What's Up\", with Lisa \"Left Eye\" Lopes of TLC, which became a big hit, and the title track about a man torn between his girlfriend and freedom. It went platinum."
+  },
+  {
     "id": "lauryn-hill-the-miseducation-of-lauryn-hill",
     "title": "The Miseducation of Lauryn Hill",
     "artist": "Lauryn Hill",
@@ -15439,6 +15479,16 @@ window.DJ_ALBUMS = [
     "history": "Vanessa Williams is an American singer and actress who was the first Black woman crowned Miss America. The Comfort Zone mixes R&B, pop and new jack swing. It includes \"Save the Best for Last\", a ballad that spent five weeks at number one in the US."
   },
   {
+    "id": "buddy-guy-damn-right-i-ve-got-the-blues",
+    "title": "Damn Right, I've Got the Blues",
+    "artist": "Buddy Guy",
+    "releaseDate": "1991",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Buddy Guy is an American blues guitarist from Louisiana who became a star of Chicago blues and influenced Jimi Hendrix and Eric Clapton. Damn Right, I've Got the Blues was a big comeback for him, with guests Eric Clapton, Jeff Beck and Mark Knopfler. It won a Grammy."
+  },
+  {
     "id": "bell-biv-devoe-poison",
     "title": "Poison",
     "artist": "Bell Biv DeVoe",
@@ -15487,6 +15537,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Babyface is Kenneth Edmonds, a singer and producer from Indianapolis who wrote hits for many artists. Tender Lover, his second solo album, was produced with L.A. Reid. Songs like \"It's No Crime\" and \"Whip Appeal\" made it a double-platinum success."
+  },
+  {
+    "id": "john-lee-hooker-the-healer",
+    "title": "The Healer",
+    "artist": "John Lee Hooker",
+    "releaseDate": "1989",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "John Lee Hooker was an American blues singer and guitarist from Mississippi who became famous in Detroit with his hypnotic boogie style. The Healer was a comeback album late in his life, with guests including Carlos Santana, Bonnie Raitt and Robert Cray. His duet with Raitt, \"I'm in the Mood\", won a Grammy."
   },
   {
     "id": "new-edition-heart-break",
@@ -15767,6 +15827,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Time were a Minneapolis funk band formed by Prince, led by singer Morris Day. Their second album includes \"777-9311\" and \"The Walk\". Their members included Jimmy Jam and Terry Lewis, who went on to become famous producers. Day's comedy and style made the band famous in the film Purple Rain."
+  },
+  {
+    "id": "z-z-hill-down-home",
+    "title": "Down Home",
+    "artist": "Z.Z. Hill",
+    "releaseDate": "1982",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Z.Z. Hill was an American blues and soul singer from Texas. Down Home, released by the Southern label Malaco Records, includes \"Down Home Blues\", which became an anthem in Black clubs across the South. The album stayed on the soul chart for about two years and revived Southern soul-blues."
   },
   {
     "id": "luther-vandross-never-too-much",
@@ -16569,6 +16639,16 @@ window.DJ_ALBUMS = [
     "history": "Eugene McDaniels was a singer and songwriter who wrote \"Compared to What\" for Les McCann. Headless Heroes is a dark, political album of jazz-funk and soul with lyrics about war and racism. It was reportedly criticized by the US government and sank, but it became a cult favorite of hip-hop producers."
   },
   {
+    "id": "hound-dog-taylor-and-the-houserockers-hound-dog-taylor-and-the-houserockers",
+    "title": "Hound Dog Taylor and the HouseRockers",
+    "artist": "Hound Dog Taylor and the HouseRockers",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hound Dog Taylor was an American blues slide guitarist from Mississippi who played in Chicago's bars and was born with six fingers on each hand. Bruce Iglauer started Alligator Records just to release this loud, raw, joyful album, which became the label's first record."
+  },
+  {
     "id": "minnie-riperton-come-to-my-garden",
     "title": "Come to My Garden",
     "artist": "Minnie Riperton",
@@ -16777,6 +16857,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Albert King was a blues guitarist from Mississippi who played a Flying V guitar upside down, as he was left-handed. Born Under a Bad Sign was recorded for Stax with Booker T. & the M.G.'s. Its title song and \"Crosscut Saw\" influenced Eric Clapton and Stevie Ray Vaughan."
+  },
+  {
+    "id": "magic-sam-west-side-soul",
+    "title": "West Side Soul",
+    "artist": "Magic Sam",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Magic Sam was an American blues guitarist and singer from Mississippi who became a star of Chicago's West Side blues. West Side Soul, released by Delmark Records, mixes blues with soul and his tremolo-heavy guitar. It includes \"Sweet Home Chicago\". He died of a heart attack in 1969 at age 32."
   },
   {
     "id": "sam-and-dave-hold-on-i-m-comin",
