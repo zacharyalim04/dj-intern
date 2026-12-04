@@ -23399,6 +23399,16 @@ window.DJ_ALBUMS = [
     "history": "Enslaved are a Norwegian band that began as a black metal group singing about Viking history. Vertebrae mixes their harsh roots with progressive rock, clean vocals and spacey guitar effects. Its blend of extreme and melodic sounds is often compared to Pink Floyd, and critics praised it highly."
   },
   {
+    "id": "torche-meanderthal",
+    "title": "Meanderthal",
+    "artist": "Torche",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Torche are a band from Miami formed by Steve Brooks. Meanderthal mixes very heavy, low-tuned sludge riffs with bright, catchy pop melodies. Critics praised the surprising combination, and songs like \"Healer\" and \"Grenades\" made it a fan favorite in the stoner and sludge scenes."
+  },
+  {
     "id": "wolves-in-the-throne-room-two-hunters",
     "title": "Two Hunters",
     "artist": "Wolves in the Throne Room",
@@ -23477,6 +23487,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Katatonia are a Swedish band who started in death and doom metal before moving to melancholic, melodic rock with heavy guitars. The Great Cold Distance, with Jonas Renkse's mournful voice, includes \"My Twin\" and \"Deliberation.\" It is considered one of their best albums."
+  },
+  {
+    "id": "dragonforce-inhuman-rampage",
+    "title": "Inhuman Rampage",
+    "artist": "DragonForce",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "DragonForce are a London power metal band famous for their extremely fast guitar solos by Herman Li and Sam Totman. Inhuman Rampage includes \"Through the Fire and Flames\", which became famous as the hardest song in the video game Guitar Hero III. The album went gold in the US."
   },
   {
     "id": "bullet-for-my-valentine-the-poison",
@@ -23559,6 +23579,26 @@ window.DJ_ALBUMS = [
     "history": "Boris are a Japanese trio from Tokyo who mix heavy drone, stoner rock and punk. Pink, their best-known album, combines fuzzy rock songs with towering walls of guitar noise. Its release in the US on Southern Lord made them cult heroes abroad, and they later collaborated with Sunn O)))."
   },
   {
+    "id": "high-on-fire-blessed-black-wings",
+    "title": "Blessed Black Wings",
+    "artist": "High on Fire",
+    "releaseDate": "2005",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "High on Fire are a band from Oakland led by Matt Pike, who had played guitar in the stoner doom band Sleep. Blessed Black Wings, produced by Steve Albini, mixes heavy doom riffs with the speed and aggression of Motörhead. Pike's roaring vocals made it a favorite of the sludge metal scene."
+  },
+  {
+    "id": "as-i-lay-dying-shadows-are-security",
+    "title": "Shadows Are Security",
+    "artist": "As I Lay Dying",
+    "releaseDate": "2005",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "As I Lay Dying were a metalcore band from San Diego. Shadows Are Security mixes melodic Swedish-style guitar riffs with hardcore breakdowns, screams and clean choruses. Songs like \"Confined\" and \"The Darkest Nights\" made it one of the defining albums of 2000s metalcore."
+  },
+  {
     "id": "isis-panopticon",
     "title": "Panopticon",
     "artist": "Isis",
@@ -23627,6 +23667,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Killswitch Engage were from Massachusetts and helped define metalcore, mixing screamed and clean vocals. The End of Heartache was the first album with singer Howard Jones, and its title track appeared in the film Resident Evil: Apocalypse and was nominated for a Grammy."
+  },
+  {
+    "id": "underoath-they-re-only-chasing-safety",
+    "title": "They're Only Chasing Safety",
+    "artist": "Underoath",
+    "releaseDate": "2004",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Underoath are a Christian metalcore band from Tampa, Florida. They're Only Chasing Safety mixes screams with clean, emo-style singing from drummer Aaron Gillespie. Songs like \"Reinventing Your Exit\" and \"It's Dangerous Business Walking Out Your Front Door\" made it a big hit in the 2000s emo and screamo scene."
+  },
+  {
+    "id": "within-temptation-the-silent-force",
+    "title": "The Silent Force",
+    "artist": "Within Temptation",
+    "releaseDate": "2004",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Within Temptation are a Dutch band led by singer Sharon den Adel. The Silent Force mixes heavy guitars with orchestras, choirs and her soaring voice. Songs like \"Stand My Ground\" and \"Angels\" became hits across Europe, and it was their breakthrough in the symphonic metal scene."
   },
   {
     "id": "linkin-park-meteora",
@@ -23969,6 +24029,26 @@ window.DJ_ALBUMS = [
     "history": "Gorguts were a death metal band from Quebec led by Luc Lemay. They wrote Obscura years before it came out, but labels found its dissonant, chaotic music too strange. When it finally appeared, many fans hated it, but it later became a model for avant-garde death metal. Drummer Steve MacDonald died in 2002, and the band broke up for years."
   },
   {
+    "id": "blind-guardian-nightfall-in-middle-earth",
+    "title": "Nightfall in Middle-Earth",
+    "artist": "Blind Guardian",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Blind Guardian are a German power metal band. Nightfall in Middle-Earth is a concept album based on The Silmarillion by J. R. R. Tolkien, with songs and spoken passages telling the story. Its huge, layered choirs and epic arrangements made it a favorite of power metal fans."
+  },
+  {
+    "id": "godsmack-godsmack",
+    "title": "Godsmack",
+    "artist": "Godsmack",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Godsmack are a band from Boston named after an Alice in Chains song. Their self-titled debut includes \"Whatever\" and \"Voodoo\", and its heavy grooves and Sully Erna's rough vocals made it a hit on rock radio. It sold millions, and the band became one of the biggest metal acts of the 2000s."
+  },
+  {
     "id": "deftones-around-the-fur",
     "title": "Around the Fur",
     "artist": "Deftones",
@@ -24169,6 +24249,16 @@ window.DJ_ALBUMS = [
     "history": "White Zombie were a New York band led by Rob Zombie. Astro-Creep: 2000 mixes groovy metal riffs with samples from horror and sci-fi films and touches of electronic music. \"More Human than Human\" became their biggest hit, and the album sold millions before the band split up."
   },
   {
+    "id": "down-nola",
+    "title": "NOLA",
+    "artist": "Down",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Down are a New Orleans supergroup led by Phil Anselmo of Pantera, with members of Corrosion of Conformity, Crowbar and Eyehategod. NOLA, named after New Orleans, mixes heavy sludge and stoner riffs with Southern rock. Songs like \"Stone the Crow\" made it a classic of Southern metal."
+  },
+  {
     "id": "korn-korn",
     "title": "Korn",
     "artist": "Korn",
@@ -24249,6 +24339,26 @@ window.DJ_ALBUMS = [
     "history": "Amorphis are a band from Helsinki, Finland. Tales from the Thousand Lakes is based on the Kalevala, Finland's national epic poem, mixing death metal growls with keyboards, clean singing and Finnish folk melodies. It helped shape melodic and folk metal."
   },
   {
+    "id": "corrosion-of-conformity-deliverance",
+    "title": "Deliverance",
+    "artist": "Corrosion of Conformity",
+    "releaseDate": "1994",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Corrosion of Conformity are a band from Raleigh, North Carolina, who began as a hardcore punk band. Deliverance was their first album with Pepper Keenan as lead singer, and its heavy Southern rock riffs, inspired by Black Sabbath and Lynyrd Skynyrd, marked a big change. \"Albatross\" and \"Clean My Wounds\" became favorites."
+  },
+  {
+    "id": "acid-bath-when-the-kite-string-pops",
+    "title": "When the Kite String Pops",
+    "artist": "Acid Bath",
+    "releaseDate": "1994",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Acid Bath were a band from Louisiana. Their debut mixes sludge metal with gothic rock, blues and folk. Singer Dax Riggs switched between screams and beautiful, haunting singing. Its dark lyrics and cover, a painting by serial killer John Wayne Gacy, made it a cult classic."
+  },
+  {
     "id": "sepultura-chaos-a-d",
     "title": "Chaos A.D.",
     "artist": "Sepultura",
@@ -24297,6 +24407,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "My Dying Bride are from Bradford, England, and play slow, gothic doom metal with violin and keyboards. Turn Loose the Swans mixes Aaron Stainthorpe's growls with clean, mournful singing. It is considered a cornerstone of British doom alongside Paradise Lost and Anathema."
+  },
+  {
+    "id": "eyehategod-take-as-needed-for-pain",
+    "title": "Take as Needed for Pain",
+    "artist": "Eyehategod",
+    "releaseDate": "1993",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Eyehategod are a band from New Orleans who helped invent sludge metal. Take as Needed for Pain mixes very slow, distorted riffs with hardcore punk aggression and Mike Williams' screamed vocals about drugs, pain and poverty. It is one of the most important albums of the New Orleans metal scene."
+  },
+  {
+    "id": "life-of-agony-river-runs-red",
+    "title": "River Runs Red",
+    "artist": "Life of Agony",
+    "releaseDate": "1993",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Life of Agony are a band from Brooklyn whose singer, Mina Caputo, has a powerful, emotional voice. River Runs Red is a concept album about a teenager's last week of life, ending in suicide. It mixes hardcore, metal and alternative rock, and its honest lyrics made it a cult classic."
   },
   {
     "id": "rage-against-the-machine-rage-against-the-machine",
@@ -24377,6 +24507,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Incantation are a death metal band from New Jersey. Their debut is dark, murky and slow at times, with deep growls and anti-Christian themes. Its cavernous sound became a model for later death metal bands, and fans see it as a classic of the American scene."
+  },
+  {
+    "id": "helmet-meantime",
+    "title": "Meantime",
+    "artist": "Helmet",
+    "releaseDate": "1992",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Helmet are a New York band led by Page Hamilton, a jazz-trained guitarist. Meantime is known for its tight, stop-start riffs and precise, mechanical drumming. Songs like \"Unsung\" made it a big influence on nu metal and alternative metal. The band were famous for looking ordinary, with short hair and no stage show."
   },
   {
     "id": "ozzy-osbourne-no-more-tears",
@@ -24489,6 +24629,16 @@ window.DJ_ALBUMS = [
     "history": "Entombed were from Stockholm and created the Swedish death metal sound with a distinctive buzzing guitar tone, made by turning up a Boss HM-2 pedal fully. Left Hand Path's title track ends with a melody borrowed from the horror film Phantasm. It influenced many later bands."
   },
   {
+    "id": "deicide-deicide",
+    "title": "Deicide",
+    "artist": "Deicide",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Deicide are a death metal band from Tampa, Florida, led by singer and bassist Glen Benton, famous for branding an upside-down cross on his forehead. Their debut is fast, brutal and fiercely anti-Christian. It was one of the best-selling death metal albums of its time and helped make Florida the center of death metal."
+  },
+  {
     "id": "godflesh-streetcleaner",
     "title": "Streetcleaner",
     "artist": "Godflesh",
@@ -24527,6 +24677,36 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Morbid Angel were a death metal band from Tampa, Florida, which became a center of the genre. Altars of Madness, their debut, combined blistering speed with complex guitar work by Trey Azagthoth. It is considered one of the most influential death metal albums ever made."
+  },
+  {
+    "id": "sodom-agent-orange",
+    "title": "Agent Orange",
+    "artist": "Sodom",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sodom are a German thrash metal band from Gelsenkirchen led by bassist and singer Tom Angelripper. Agent Orange, named after the chemical used in the Vietnam War, has songs about war and violence. It was their most successful album and became the first German thrash album to enter the national charts."
+  },
+  {
+    "id": "annihilator-alice-in-hell",
+    "title": "Alice in Hell",
+    "artist": "Annihilator",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Annihilator are a Canadian thrash metal band led by guitarist Jeff Waters, who wrote and played most of the music. Their debut is known for its fast, technical riffs and the song \"Alison Hell\", about a girl haunted by monsters. It is one of the best-selling Canadian metal albums."
+  },
+  {
+    "id": "faith-no-more-the-real-thing",
+    "title": "The Real Thing",
+    "artist": "Faith No More",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Faith No More are a San Francisco band. The Real Thing was their first album with singer Mike Patton, then 21. It mixes metal, funk, rap and progressive rock, with keyboards. \"Epic\", with its rap verses and piano outro, became a hit, and its video of a dying fish caused controversy."
   },
   {
     "id": "bathory-blood-fire-death",
@@ -24719,6 +24899,16 @@ window.DJ_ALBUMS = [
     "history": "Kreator are from Essen, in Germany's industrial Ruhr region, led by Mille Petrozza. Pleasure to Kill is extremely fast and brutal, and it influenced the early death metal bands of Florida and Sweden. Kreator are considered part of the \"big four\" of German thrash."
   },
   {
+    "id": "dark-angel-darkness-descends",
+    "title": "Darkness Descends",
+    "artist": "Dark Angel",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dark Angel were a thrash band from Los Angeles. Darkness Descends was their first album with drummer Gene Hoglan, who was only 18 and played at incredible speed. Its fast, violent riffs made it one of the most extreme thrash albums of the 80s, and it influenced death metal."
+  },
+  {
     "id": "celtic-frost-to-mega-therion",
     "title": "To Mega Therion",
     "artist": "Celtic Frost",
@@ -24747,6 +24937,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Pentagram were formed in Virginia in 1971 by singer Bobby Liebling and were among the first American doom metal bands, but they struggled for years without releasing an album. Relentless, their first, finally came out in 1985. Liebling's long battle with addiction was shown in the documentary Last Days Here."
+  },
+  {
+    "id": "possessed-seven-churches",
+    "title": "Seven Churches",
+    "artist": "Possessed",
+    "releaseDate": "1985",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Possessed were a band from the San Francisco Bay Area, whose members were still teenagers. Seven Churches is fast, raw and dark, and its closing song, \"Death Metal\", gave the death metal genre its name. Singer Jeff Becerra later became paralyzed after a robbery, but he continued the band."
   },
   {
     "id": "mercyful-fate-don-t-break-the-oath",
@@ -24959,6 +25159,16 @@ window.DJ_ALBUMS = [
     "history": "Diamond Head were a band from Stourbridge, England, part of the New Wave of British Heavy Metal. Their first album was released in a plain white sleeve on their own label. It never sold widely, but Metallica covered several of its songs, including \"Am I Evil?\", which made the band famous among metal fans."
   },
   {
+    "id": "rainbow-rising",
+    "title": "Rising",
+    "artist": "Rainbow",
+    "releaseDate": "1976",
+    "genre": "Metal",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Rainbow were formed by guitarist Ritchie Blackmore after he left Deep Purple, with singer Ronnie James Dio. Rising has only six songs, including \"Stargazer\", an epic with the Munich Philharmonic Orchestra about a wizard building a tower to the stars. Its fantasy themes and neoclassical guitar helped shape later power metal."
+  },
+  {
     "id": "black-sabbath-sabbath-bloody-sabbath",
     "title": "Sabbath Bloody Sabbath",
     "artist": "Black Sabbath",
@@ -24997,6 +25207,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Black Sabbath's debut was recorded in a single day and released on Friday the 13th. The band took their name from a Boris Karloff horror film, reasoning that if people paid to be scared at the movies, they might pay for scary music. The title track opens with rain, a church bell and a slow, menacing riff built on the tritone, a musical interval once called \"the devil's interval.\" It is often called the first heavy metal album."
+  },
+  {
+    "id": "blue-cheer-vincebus-eruptum",
+    "title": "Vincebus Eruptum",
+    "artist": "Blue Cheer",
+    "releaseDate": "1968",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Blue Cheer were a San Francisco trio named after a type of LSD. Their debut is extremely loud, distorted and heavy for its time. Their cover of Eddie Cochran's \"Summertime Blues\" became a hit. They are often named, along with Black Sabbath, as one of the very first heavy metal bands."
   },
   {
     "id": "rosalia-lux",
