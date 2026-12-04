@@ -49449,6 +49449,16 @@ window.DJ_ALBUMS = [
     "history": "Judas Priest are an English heavy metal band from Birmingham led by singer Rob Halford. Firepower was co-produced by Tom Allom, who worked on their classic 1980s records, and Andy Sneap. Its fast, powerful sound was praised as a return to form, and it became their highest-charting album in America."
   },
   {
+    "id": "ghost-prequelle",
+    "title": "Prequelle",
+    "artist": "Ghost",
+    "releaseDate": "2018",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ghost are a Swedish rock band led by Tobias Forge, whose members wear masks and costumes. Prequelle has a theme of the Black Death and other plagues in medieval times. It includes \"Rats\" and \"Dance Macabre\", which mix heavy metal with catchy 1980s-style pop melodies."
+  },
+  {
     "id": "bell-witch-mirror-reaper",
     "title": "Mirror Reaper",
     "artist": "Bell Witch",
@@ -49637,6 +49647,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Anthrax are an American thrash metal band from New York City. For All Kings was their first album with guitarist Jonathan Donais and features singer Joey Belladonna. It includes \"Evil Twin\", about terrorism, and \"Breathing Lightning\", and reached the top ten in America."
+  },
+  {
+    "id": "babymetal-metal-resistance",
+    "title": "Metal Resistance",
+    "artist": "Babymetal",
+    "releaseDate": "2016",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Babymetal are a Japanese band that mixes heavy metal with Japanese idol pop, with young singers backed by skilled metal musicians. Metal Resistance reached the top forty in America, a rare feat for a Japanese band. It includes \"Karate\" and \"The One\"."
   },
   {
     "id": "baroness-purple",
@@ -50619,6 +50639,26 @@ window.DJ_ALBUMS = [
     "history": "Slayer were an American thrash metal band from Huntington Park, California. Christ Illusion was their first album with original drummer Dave Lombardo since 1990. It includes \"Eyes of the Insane\" and \"Final Six\", which both won Grammys for Best Metal Performance."
   },
   {
+    "id": "lordi-the-arockalypse",
+    "title": "The Arockalypse",
+    "artist": "Lordi",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lordi are a Finnish hard rock band famous for wearing monster costumes and masks. The Arockalypse includes \"Hard Rock Hallelujah\", which won the Eurovision Song Contest in 2006, the first win for Finland. It also features guest appearances from rock musicians."
+  },
+  {
+    "id": "satyricon-now-diabolical",
+    "title": "Now, Diabolical",
+    "artist": "Satyricon",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Satyricon are a Norwegian black metal band from Oslo, led by Satyr and drummer Frost. Now, Diabolical has slower, groove-heavy songs with a cleaner, rock-influenced sound. It includes \"K.I.N.G.\", which became one of their best-known songs."
+  },
+  {
     "id": "bullet-for-my-valentine-the-poison",
     "title": "The Poison",
     "artist": "Bullet for My Valentine",
@@ -50957,6 +50997,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Exodus are an American thrash metal band from the San Francisco Bay Area, one of the first thrash bands. Tempo of the Damned was their comeback album, the last with singer Steve \"Zetro\" Souza for many years. Its fast, aggressive songs include \"Shroud of Urine\" and \"Blacklist\"."
+  },
+  {
+    "id": "rammstein-reise-reise",
+    "title": "Reise, Reise",
+    "artist": "Rammstein",
+    "releaseDate": "2004",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rammstein are a German industrial metal band from Berlin, famous for their heavy riffs and fiery shows. Reise, Reise has a sailing theme and mixes metal with folk and orchestral sounds. It includes \"Amerika\", a song about American culture spreading around the world, and the ballad \"Ohne Dich\"."
   },
   {
     "id": "linkin-park-meteora",
@@ -51477,6 +51527,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Iron Maiden are an English heavy metal band from London and one of the most famous metal bands in the world. Brave New World marked the return of singer Bruce Dickinson and guitarist Adrian Smith, making the band a three-guitar lineup. Its long, epic songs were seen as a strong comeback after a difficult decade."
+  },
+  {
+    "id": "mago-de-oz-finisterra",
+    "title": "Finisterra",
+    "artist": "Mägo de Oz",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mägo de Oz are a Spanish folk metal band from Madrid known for mixing heavy metal with Celtic flutes and violins. Finisterra is a double concept album set in a future world. It includes \"Fiesta Pagana\", a rousing anthem that became one of their most famous songs."
   },
   {
     "id": "korn-issues",
@@ -52107,6 +52167,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Metallica are an American heavy metal band from Los Angeles. Load, produced by Bob Rock, surprised fans with a looser, bluesier hard rock sound and a new image with short hair. It includes \"Until It Sleeps\" and \"Hero of the Day\", and it debuted at number one in America."
+  },
+  {
+    "id": "angra-holy-land",
+    "title": "Holy Land",
+    "artist": "Angra",
+    "releaseDate": "1996",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Angra are a Brazilian power metal band from São Paulo. Holy Land, with singer Andre Matos, is a concept album about the Portuguese arrival in Brazil. It mixes fast power metal with Brazilian rhythms, percussion and classical music, a blend that made the band stand out."
+  },
+  {
+    "id": "grave-digger-tunes-of-war",
+    "title": "Tunes of War",
+    "artist": "Grave Digger",
+    "releaseDate": "1996",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Grave Digger are a German heavy metal band led by singer Chris Boltendahl. Tunes of War is the first part of their medieval trilogy and tells the history of Scotland, from its wars of independence to the Jacobite risings. It includes \"Rebellion (The Clans Are Marching)\"."
   },
   {
     "id": "dark-tranquillity-the-gallery",
@@ -53099,6 +53179,16 @@ window.DJ_ALBUMS = [
     "history": "Black Sabbath were an English heavy metal band from Birmingham led by guitarist Tony Iommi. Tyr, sung by Tony Martin, is loosely based on Norse mythology, named after the Norse god of war. It mixes heavy riffs with keyboards and epic, atmospheric songs."
   },
   {
+    "id": "rata-blanca-magos-espadas-y-rosas",
+    "title": "Magos, Espadas y Rosas",
+    "artist": "Rata Blanca",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rata Blanca are an Argentine heavy metal band from Buenos Aires led by guitarist Walter Giardino. Magos, Espadas y Rosas, with singer Adrián Barilari, was a huge success across Latin America. It includes \"Mujer Amante\" and \"La Leyenda del Hada y el Mago\", classics of Spanish-language metal."
+  },
+  {
     "id": "godflesh-streetcleaner",
     "title": "Streetcleaner",
     "artist": "Godflesh",
@@ -53277,6 +53367,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kreator are a German thrash metal band from Essen led by singer and guitarist Mille Petrozza. Extreme Aggression was their first album for a major label and was recorded in Los Angeles with producer Randy Burns. Its fast, tight thrash includes \"Betrayer\" and the title track."
+  },
+  {
+    "id": "x-japan-blue-blood",
+    "title": "Blue Blood",
+    "artist": "X Japan",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "X Japan are a Japanese heavy metal band led by drummer and pianist Yoshiki, pioneers of the visual kei style with dramatic hair and costumes. Blue Blood, their first major-label album, mixes speed metal with piano ballads. It includes \"Kurenai\" and \"Endless Rain\"."
   },
   {
     "id": "bathory-blood-fire-death",
@@ -53639,6 +53739,26 @@ window.DJ_ALBUMS = [
     "history": "Black Sabbath were an English heavy metal band from Birmingham. The Eternal Idol was the first album with singer Tony Martin, who replaced vocals originally recorded by Ray Gillen. Its title and cover were inspired by a sculpture by Auguste Rodin."
   },
   {
+    "id": "kraken-kraken",
+    "title": "Kraken",
+    "artist": "Kraken",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kraken are a Colombian heavy metal band from Medellín, founded by singer Elkin Ramírez. Their debut album helped start the heavy metal scene in Colombia, with dramatic, poetic lyrics in Spanish. The band became one of the most loved rock groups in the country."
+  },
+  {
+    "id": "warlock-triumph-and-agony",
+    "title": "Triumph and Agony",
+    "artist": "Warlock",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Warlock were a German heavy metal band led by singer Doro Pesch, known as the Queen of Metal. Triumph and Agony was their most successful album. It includes \"All We Are\", an anthem about unity that became her signature song, and the ballad \"Für Immer\"."
+  },
+  {
     "id": "slayer-reign-in-blood",
     "title": "Reign in Blood",
     "artist": "Slayer",
@@ -53937,6 +54057,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Anthrax are an American thrash metal band from New York City. Spreading the Disease was their first album with singer Joey Belladonna and bassist Frank Bello. It includes \"Madhouse\" and \"A.I.R.\" and helped make them one of the \"Big Four\" thrash bands with Metallica, Megadeth and Slayer."
+  },
+  {
+    "id": "loudness-thunder-in-the-east",
+    "title": "Thunder in the East",
+    "artist": "Loudness",
+    "releaseDate": "1985",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Loudness are a Japanese heavy metal band from Osaka, known for guitarist Akira Takasaki. Thunder in the East was recorded in Los Angeles and made them the first Japanese metal band to reach the main American album chart. It includes \"Crazy Nights\"."
   },
   {
     "id": "mercyful-fate-don-t-break-the-oath",
@@ -54287,6 +54417,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Tank were an English heavy metal band from London led by bassist and singer Algy Ward, formerly of punk band The Damned. Their debut, produced by Fast Eddie Clarke of Motörhead, is loud, fast and rough, close to Motörhead's style. It is a cult favorite of the New Wave of British Heavy Metal."
+  },
+  {
+    "id": "accept-restless-and-wild",
+    "title": "Restless and Wild",
+    "artist": "Accept",
+    "releaseDate": "1982",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Accept are a German heavy metal band from Solingen with singer Udo Dirkschneider. Restless and Wild includes \"Fast as a Shark\", whose fast double-bass drumming made it an early speed metal song. The album helped inspire the thrash metal bands of the 1980s."
   },
   {
     "id": "ozzy-osbourne-diary-of-a-madman",
