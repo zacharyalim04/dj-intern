@@ -9159,6 +9159,16 @@ window.DJ_ALBUMS = [
     "history": "Lil Yachty is a rapper from Atlanta known for playful, bubbly songs like \"One Night.\" Let's Start Here. shocked fans by switching to psychedelic rock inspired by Pink Floyd, with live bands and singers. Many critics who had dismissed him called it a brave reinvention."
   },
   {
+    "id": "ken-carson-a-great-chaos",
+    "title": "A Great Chaos",
+    "artist": "Ken Carson",
+    "releaseDate": "2023",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Ken Carson is a rapper from Atlanta signed to Playboi Carti's label Opium. A Great Chaos mixes rap with distorted, synth-heavy rage beats and punk energy. Songs like \"ss\" and \"Jennifer's Body\" made it popular with young fans online."
+  },
+  {
     "id": "metro-boomin-heroes-and-villains",
     "title": "Heroes & Villains",
     "artist": "Metro Boomin",
@@ -9567,6 +9577,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Flo Milli is a rapper from Mobile, Alabama, known for her playful, cocky lyrics and fast flow. Her debut mixtape includes \"Beef FloMix\", which went viral on TikTok, and \"In the Party\". Its fun, confident style made her one of the most exciting new female rappers of 2020."
+  },
+  {
+    "id": "headie-one-edna",
+    "title": "Edna",
+    "artist": "Headie One",
+    "releaseDate": "2020",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Headie One is a rapper from Tottenham, North London, and a leading figure in UK drill. Edna, his debut album named after his late mother, reached number one in the UK. It features guests including Drake, Stormzy, Skepta and AJ Tracey, and mixes drill with more personal songs."
   },
   {
     "id": "roddy-ricch-please-excuse-me-for-being-antisocial",
@@ -10489,6 +10509,16 @@ window.DJ_ALBUMS = [
     "history": "Chief Keef is a rapper from Chicago who became famous as a teenager. Finally Rich includes \"I Don't Like\" and \"Love Sosa\", with dark, booming beats by Young Chop. It helped start Chicago drill music, which later spread to the UK and New York."
   },
   {
+    "id": "2-chainz-based-on-a-t-r-u-story",
+    "title": "Based on a T.R.U. Story",
+    "artist": "2 Chainz",
+    "releaseDate": "2012",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "2 Chainz is a rapper from College Park, Georgia, who was first known as Tity Boi in the duo Playaz Circle. His solo debut, released when he was in his thirties, reached number one in the US. It includes \"No Lie\" with Drake and \"Birthday Song\" with Kanye West."
+  },
+  {
     "id": "drake-take-care",
     "title": "Take Care",
     "artist": "Drake",
@@ -10649,6 +10679,16 @@ window.DJ_ALBUMS = [
     "history": "Tinie Tempah is an English rapper from London with Nigerian parents. His debut Disc-Overy reached number one in the UK and mixes rap with grime, pop and dance music. It includes \"Pass Out\", a UK number one, and \"Written in the Stars\", which was a hit in the US too."
   },
   {
+    "id": "waka-flocka-flame-flockaveli",
+    "title": "Flockaveli",
+    "artist": "Waka Flocka Flame",
+    "releaseDate": "2010",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Waka Flocka Flame is a rapper from Atlanta who was signed to Gucci Mane's label. Flockaveli is loud and aggressive, with booming beats mostly made by producer Lex Luger. Songs like \"Hard in da Paint\" and \"No Hands\" made it a huge influence on trap music."
+  },
+  {
     "id": "gucci-mane-the-state-vs-radric-davis",
     "title": "The State vs. Radric Davis",
     "artist": "Gucci Mane",
@@ -10757,6 +10797,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "El-P is a rapper and producer from Brooklyn who founded the Definitive Jux label. I'll Sleep When You're Dead is dense and noisy, with dark, sci-fi beats and paranoid lyrics about fear and modern life. It features Trent Reznor, Cat Power and the Mars Volta, and he later formed Run the Jewels."
+  },
+  {
+    "id": "soulja-boy-tell-em-souljaboytellem-com",
+    "title": "Souljaboytellem.com",
+    "artist": "Soulja Boy Tell 'Em",
+    "releaseDate": "2007",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Soulja Boy is a rapper from Atlanta who first promoted his music himself on the internet as a teenager. His debut album includes \"Crank That (Soulja Boy)\", which spread online along with its dance and became a US number one. He was one of the first stars made by the internet."
   },
   {
     "id": "clipse-hell-hath-no-fury",
@@ -10917,6 +10967,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "The Game is a rapper from Compton, California, who was signed by Dr. Dre and 50 Cent. The Documentary brought West Coast rap back to the top and reached number one in the US. It includes \"How We Do\" and \"Hate It or Love It\", both with 50 Cent, and sold millions."
+  },
+  {
+    "id": "paul-wall-the-people-s-champ",
+    "title": "The People's Champ",
+    "artist": "Paul Wall",
+    "releaseDate": "2005",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paul Wall is a rapper from Houston, Texas, who also became famous for making grills, jewelry worn over the teeth. The People's Champ reached number one in the US and includes \"Sittin' Sidewayz\". It helped bring Houston's slow, syrupy rap style to a national audience."
+  },
+  {
+    "id": "mike-jones-who-is-mike-jones",
+    "title": "Who Is Mike Jones?",
+    "artist": "Mike Jones",
+    "releaseDate": "2005",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mike Jones is a rapper from Houston, Texas, famous for repeating his own name and giving out his real phone number in his songs. Who Is Mike Jones? includes \"Still Tippin'\" with Slim Thug and Paul Wall and \"Back Then\". It went platinum during the Houston rap boom."
   },
   {
     "id": "mf-doom-mm-food",
@@ -11929,6 +11999,16 @@ window.DJ_ALBUMS = [
     "history": "M.O.P., or Mash Out Posse, are a duo of Billy Danze and Lil' Fame from Brooklyn, famous for their loud, shouted delivery. Firing Squad was produced largely by DJ Premier. Its aggressive energy made it a favorite of fans of hardcore New York rap."
   },
   {
+    "id": "westside-connection-bow-down",
+    "title": "Bow Down",
+    "artist": "Westside Connection",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Westside Connection were a West Coast rap group of Ice Cube, Mack 10 and WC. Bow Down is hard, proud gangsta rap released during the height of the feud between East Coast and West Coast rap. Its title track became a hit and the album went platinum."
+  },
+  {
     "id": "the-pharcyde-labcabincalifornia",
     "title": "Labcabincalifornia",
     "artist": "The Pharcyde",
@@ -12107,6 +12187,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Suprême NTM were a hip-hop group from Saint-Denis near Paris, led by rappers JoeyStarr and Kool Shen. Paris sous les bombes is angry and political, about police violence, poverty and life in the suburbs. It includes \"La Fièvre\" and \"Qu'est-ce qu'on attend\", and is a classic of French rap."
+  },
+  {
+    "id": "luniz-operation-stackola",
+    "title": "Operation Stackola",
+    "artist": "Luniz",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Luniz are a rap duo from Oakland, California, of Yukmouth and Numskull. Operation Stackola includes \"I Got 5 on It\", a laid-back song about chipping in to buy weed, built on a sample of Club Nouveau. It became a huge hit and was used again in Jordan Peele's horror film Us in 2019."
   },
   {
     "id": "o-c-word-life",
@@ -12677,6 +12767,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jungle Brothers were a trio from Harlem and founding members of the Native Tongues collective with De La Soul and A Tribe Called Quest. Their second album mixes hip-hop with jazz, funk and Afrocentric themes. Its positive, playful style influenced alternative rap."
+  },
+  {
+    "id": "the-d-o-c-no-one-can-do-it-better",
+    "title": "No One Can Do It Better",
+    "artist": "The D.O.C.",
+    "releaseDate": "1989",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The D.O.C. is a rapper from Dallas, Texas, who moved to Los Angeles and wrote lyrics for N.W.A and Eazy-E. His debut, produced by Dr. Dre, shows off his sharp, skillful rapping on songs like \"It's Funky Enough\". Months after its release a car crash damaged his voice and ended his rapping career."
   },
   {
     "id": "slick-rick-the-great-adventures-of-slick-rick",
