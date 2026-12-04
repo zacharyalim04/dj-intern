@@ -12309,6 +12309,16 @@ window.DJ_ALBUMS = [
     "history": "Hilltop Hoods are a hip-hop group from Adelaide, Australia. The Hard Road became the first Australian hip-hop album to reach number one in Australia. Its songs mix boom-bap beats with Australian accents and lyrics about their long struggle to succeed."
   },
   {
+    "id": "pimp-c-pimpalation",
+    "title": "Pimpalation",
+    "artist": "Pimp C",
+    "releaseDate": "2006",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pimp C was an American rapper and producer from Port Arthur, Texas, one half of UGK with Bun B. Pimpalation was released after he came home from prison and features many Southern rappers. Its soulful, bluesy production and his bold, colorful personality made it a fan favorite, a year before his death in 2007."
+  },
+  {
     "id": "lil-wayne-tha-carter-ii",
     "title": "Tha Carter II",
     "artist": "Lil Wayne",
@@ -12447,6 +12457,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sean Price was an American rapper from Brownsville, Brooklyn, who first became known as Ruck in the duo Heltah Skeltah and the Boot Camp Clik. Monkey Barz was his first solo album, released on Duck Down. It is known for its gritty boom-bap beats and his funny, brutal, self-mocking rhymes."
+  },
+  {
+    "id": "slim-thug-already-platinum",
+    "title": "Already Platinum",
+    "artist": "Slim Thug",
+    "releaseDate": "2005",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Slim Thug is an American rapper from Houston, known for his deep, slow voice and the nickname the Boss of the North. Already Platinum was his major-label debut, mostly produced by the Neptunes, Pharrell Williams and Chad Hugo. It came out as Houston rap was taking over the charts in the mid-2000s."
+  },
+  {
+    "id": "z-ro-let-the-truth-be-told",
+    "title": "Let the Truth Be Told",
+    "artist": "Z-Ro",
+    "releaseDate": "2005",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Z-Ro is an American rapper and singer from Houston, known for his deep, soulful voice and sad, honest lyrics about loneliness and struggle. Let the Truth Be Told was released through Rap-A-Lot Records and reached a wider audience than his earlier independent albums. It is admired by fans of Houston rap."
   },
   {
     "id": "mf-doom-mm-food",
@@ -12789,6 +12819,16 @@ window.DJ_ALBUMS = [
     "history": "Sage Francis is a rapper from Providence, Rhode Island, who won many freestyle battles. Personal Journals, released by the experimental label Anticon, is full of honest, emotional lyrics about his family, depression and politics, sometimes close to spoken-word poetry. It made him a cult favorite."
   },
   {
+    "id": "lil-flip-undaground-legend",
+    "title": "Undaground Legend",
+    "artist": "Lil' Flip",
+    "releaseDate": "2002",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lil' Flip is an American rapper from Houston who first became known as a freestyle rapper connected to DJ Screw. Undaground Legend was his major-label debut and includes \"The Way We Ball\" and \"I Can Do Dat\". It went platinum and helped bring Houston rap to a national audience."
+  },
+  {
     "id": "nas-stillmatic",
     "title": "Stillmatic",
     "artist": "Nas",
@@ -13119,6 +13159,26 @@ window.DJ_ALBUMS = [
     "history": "Black Rob was an American rapper from Harlem, New York, who signed to Sean Combs's label Bad Boy Records. Life Story was his debut album and includes \"Whoa!\", a hit single built around his excited catchphrase, which became one of the label's best-known songs of the time. The album went platinum."
   },
   {
+    "id": "big-tymers-i-got-that-work",
+    "title": "I Got That Work",
+    "artist": "Big Tymers",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Big Tymers were an American hip-hop duo from New Orleans made up of producer Mannie Fresh and Cash Money co-founder Birdman, then known as Baby. I Got That Work includes \"Get Your Roll On\", a bouncy, flashy party anthem. The album went platinum and showed off the label's love of jewelry, cars and money."
+  },
+  {
+    "id": "big-moe-city-of-syrup",
+    "title": "City of Syrup",
+    "artist": "Big Moe",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Big Moe was an American rapper and singer from Houston, a member of DJ Screw's Screwed Up Click. City of Syrup was his debut album and mixes rapping with his smooth singing, which earned him the nickname the barre-tone. Its slow, chopped and screwed sound made it a key record of Houston rap."
+  },
+  {
     "id": "dr-dre-2001",
     "title": "2001",
     "artist": "Dr. Dre",
@@ -13237,6 +13297,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kool Keith is a rapper from the Bronx who was a member of Ultramagnetic MCs and created many alter egos, such as Dr. Octagon. On Black Elvis/Lost in Space he becomes a Black Elvis Presley, with strange, funny and surreal lyrics about outer space and fame. It was his only album for a major label."
+  },
+  {
+    "id": "b-g-chopper-city-in-the-ghetto",
+    "title": "Chopper City in the Ghetto",
+    "artist": "B.G.",
+    "releaseDate": "1999",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "B.G. is an American rapper from New Orleans, an early member of the Cash Money Records crew with Lil Wayne and Juvenile. Chopper City in the Ghetto was produced by Mannie Fresh and includes \"Bling Bling\", which made the phrase famous around the world. It went platinum during Cash Money's huge 1999 run."
+  },
+  {
+    "id": "hot-boys-guerrilla-warfare",
+    "title": "Guerrilla Warfare",
+    "artist": "Hot Boys",
+    "releaseDate": "1999",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Hot Boys were an American hip-hop group from New Orleans made up of Juvenile, B.G., Turk and a teenage Lil Wayne, signed to Cash Money Records. Guerrilla Warfare was produced by Mannie Fresh and includes \"I Need a Hot Girl\". It went platinum and helped make New Orleans a center of Southern rap."
   },
   {
     "id": "outkast-aquemini",
@@ -13477,6 +13557,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Rakim is an American rapper from Long Island, New York, half of the legendary duo Eric B. & Rakim, and often named one of the greatest rappers ever. The 18th Letter was his first solo album, released years after the duo split. Its title refers to R, the 18th letter of the alphabet and the first letter of his name."
+  },
+  {
+    "id": "mia-x-unlady-like",
+    "title": "Unlady Like",
+    "artist": "Mia X",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mia X is an American rapper from New Orleans, known as the first lady of Master P's No Limit Records. Unlady Like was her second album and includes guests from the No Limit crew. Its tough, motherly attitude and strong rhymes made her one of the most respected female rappers in the South."
   },
   {
     "id": "mobb-deep-hell-on-earth",
