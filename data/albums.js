@@ -32589,6 +32589,16 @@ window.DJ_ALBUMS = [
     "history": "Mary Gauthier is an American singer and songwriter from Louisiana who began writing songs in her mid-thirties after a hard early life. Mercy Now is quiet and serious, with songs about family, faith and forgiveness sung in her low, plain voice. Its title track has been praised by many songwriters and critics."
   },
   {
+    "id": "shooter-jennings-put-the-o-back-in-country",
+    "title": "Put the \"O\" Back in Country",
+    "artist": "Shooter Jennings",
+    "releaseDate": "2005",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Shooter Jennings is an American country and rock musician, the son of Waylon Jennings and Jessi Colter. Put the \"O\" Back in Country was his debut solo album and mixes outlaw country with Southern rock, poking fun at slick Nashville pop country. It includes \"4th of July\", a song that became a radio hit."
+  },
+  {
     "id": "old-crow-medicine-show-o-c-m-s",
     "title": "O.C.M.S.",
     "artist": "Old Crow Medicine Show",
@@ -32909,6 +32919,16 @@ window.DJ_ALBUMS = [
     "history": "Lonestar are a country band from Texas. Lonely Grill was their biggest album and sold millions. It includes \"Amazed\", a romantic power ballad that reached number one on both the country chart and the main US pop chart, a rare feat for a country song."
   },
   {
+    "id": "marty-stuart-the-pilgrim",
+    "title": "The Pilgrim",
+    "artist": "Marty Stuart",
+    "releaseDate": "1999",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Marty Stuart is an American country singer and guitarist from Mississippi who played with Johnny Cash as a young man. The Pilgrim is a concept album based on a true story of love and loss in his hometown, mixing country, bluegrass and rock. Guests include Johnny Cash, Ralph Stanley, Emmylou Harris and Earl Scruggs."
+  },
+  {
     "id": "lucinda-williams-car-wheels-on-a-gravel-road",
     "title": "Car Wheels on a Gravel Road",
     "artist": "Lucinda Williams",
@@ -33119,6 +33139,16 @@ window.DJ_ALBUMS = [
     "history": "Martina McBride is an American country singer from Kansas known for her powerful voice. The Way That I Am was her breakthrough album. It includes \"Independence Day\", a dramatic song about a woman who escapes domestic abuse, which won the Country Music Association award for Song of the Year."
   },
   {
+    "id": "joe-diffie-honky-tonk-attitude",
+    "title": "Honky Tonk Attitude",
+    "artist": "Joe Diffie",
+    "releaseDate": "1993",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Joe Diffie was an American country singer from Oklahoma, known for his strong voice and good-humored songs. Honky Tonk Attitude includes \"Prop Me Up Beside the Jukebox (If I Die)\" and \"John Deere Green\", about a boy who paints a love message on a water tower. It became one of his best-selling albums."
+  },
+  {
     "id": "george-strait-pure-country",
     "title": "Pure Country",
     "artist": "George Strait",
@@ -33167,6 +33197,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Billy Ray Cyrus is a singer from Flatwoods, Kentucky, and the father of Miley Cyrus. His debut includes \"Achy Breaky Heart\", which started a line-dancing craze. The album spent 17 weeks at number one on the US chart, a record for a debut album at the time."
+  },
+  {
+    "id": "wynonna-wynonna",
+    "title": "Wynonna",
+    "artist": "Wynonna",
+    "releaseDate": "1992",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wynonna Judd is an American country singer from Kentucky who first became famous as half of the Judds with her mother Naomi. Wynonna was her first solo album, made after illness forced Naomi to retire. Its powerful, bluesy singing produced several number-one country hits and made it one of the biggest country albums of its year."
   },
   {
     "id": "reba-mcentire-for-my-broken-heart",
@@ -33267,6 +33307,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Flatlanders were a group from Lubbock, Texas, of Jimmie Dale Gilmore, Joe Ely and Butch Hancock, who all later had solo careers. They recorded these songs in Nashville in 1972, but they were released only on 8-track tape and almost nobody heard them. The full album finally came out in 1990."
+  },
+  {
+    "id": "mark-chesnutt-too-cold-at-home",
+    "title": "Too Cold at Home",
+    "artist": "Mark Chesnutt",
+    "releaseDate": "1990",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mark Chesnutt is an American country singer from Beaumont, Texas, known for his traditional honky-tonk style. Too Cold at Home was his debut album for a major label, and its title song, about a man who stays at the bar because things are cold at home, became a hit. It helped bring back old-school country in the early 1990s."
   },
   {
     "id": "blaze-foley-live-at-the-austin-outhouse",
@@ -33409,6 +33459,16 @@ window.DJ_ALBUMS = [
     "history": "Rosanne Cash is an American singer-songwriter and the daughter of Johnny Cash. King's Record Shop, produced by her then-husband Rodney Crowell, gave her four number-one country hits, including John Hiatt's \"The Way We Make a Broken Heart\" and her father's \"Tennessee Flat Top Box\"."
   },
   {
+    "id": "highway-101-highway-101",
+    "title": "Highway 101",
+    "artist": "Highway 101",
+    "releaseDate": "1987",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Highway 101 were an American country band from Los Angeles, formed by manager Chuck Morgan and fronted by singer Paulette Carlson. Their debut album mixes traditional country, rock and tight harmonies, and produced several big country hits, including \"Somewhere Tonight\". They won awards as one of the top country groups of the late 1980s."
+  },
+  {
     "id": "randy-travis-storms-of-life",
     "title": "Storms of Life",
     "artist": "Randy Travis",
@@ -33517,6 +33577,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Kath Bloom is an American singer-songwriter from Connecticut who made several small-label records with experimental guitarist Loren Connors. Sing the Children Over is quiet, raw folk with her fragile voice and his bluesy guitar. One of their songs, \"Come Here\", was later used in the film Before Sunrise."
+  },
+  {
+    "id": "john-anderson-wild-and-blue",
+    "title": "Wild & Blue",
+    "artist": "John Anderson",
+    "releaseDate": "1982",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Anderson is an American country singer from Florida with a distinctive twangy, drawling voice. Wild & Blue includes the title track and \"Swingin'\", a bouncy, funny song about young love on a front porch swing that became one of the biggest country hits of the 1980s. He later had a comeback in the early 1990s."
   },
   {
     "id": "ricky-skaggs-waitin-for-the-sun-to-shine",
@@ -33939,6 +34009,16 @@ window.DJ_ALBUMS = [
     "history": "Ronnie Milsap is an American singer and pianist from North Carolina who was born almost completely blind and trained in classical music at a school for the blind. Pure Love includes its title track, written by Eddie Rabbitt, a number-one country hit. He later had many hits mixing country and pop."
   },
   {
+    "id": "bob-wills-and-his-texas-playboys-for-the-last-time",
+    "title": "For the Last Time",
+    "artist": "Bob Wills and His Texas Playboys",
+    "releaseDate": "1974",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bob Wills was an American fiddler and bandleader from Texas who led the Texas Playboys and helped create western swing, a mix of country, jazz and big-band music. For the Last Time reunited his old band, with Merle Haggard as a guest. Wills suffered a stroke during the sessions and died the following year."
+  },
+  {
     "id": "waylon-jennings-honky-tonk-heroes",
     "title": "Honky Tonk Heroes",
     "artist": "Waylon Jennings",
@@ -34327,6 +34407,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Bill Fay is an English singer-songwriter from London. Time of the Last Persecution mixes folk and rock with dark, religious lyrics about the end of the world, and wild guitar by Ray Russell. He was dropped by his label and disappeared, but fans like Jeff Tweedy of Wilco helped bring him back decades later."
+  },
+  {
+    "id": "sammi-smith-help-me-make-it-through-the-night",
+    "title": "Help Me Make It Through the Night",
+    "artist": "Sammi Smith",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sammi Smith was an American country singer from California, raised in Oklahoma, known for her low, husky voice. Her version of Kris Kristofferson's \"Help Me Make It Through the Night\" became a huge crossover hit and won a Grammy. The album also connected her with the outlaw country scene around Willie Nelson and Waylon Jennings."
   },
   {
     "id": "cat-stevens-tea-for-the-tillerman",
@@ -35177,6 +35267,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Harry Belafonte was a singer and actor from Harlem, with family from Jamaica. Calypso, his album of Caribbean folk songs, includes \"Day-O (The Banana Boat Song)\" and \"Jamaica Farewell\". It was the first album by a single artist to sell over a million copies, and Belafonte became a leading civil rights activist."
+  },
+  {
+    "id": "lead-belly-last-sessions",
+    "title": "Last Sessions",
+    "artist": "Lead Belly",
+    "releaseDate": "1953",
+    "genre": "Country / Folk",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Lead Belly was an American folk and blues singer and twelve-string guitarist from Louisiana, famous for songs like \"Goodnight, Irene\" and \"Midnight Special\". Last Sessions was recorded in New York in 1948, the year before he died, by the writer Frederic Ramsey Jr. It captures him singing and talking about his songs at length."
   },
   {
     "id": "various-artists-anthology-of-american-folk-music",
