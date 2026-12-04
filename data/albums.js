@@ -28616,7 +28616,7 @@ window.DJ_ALBUMS = [
     "genre": "Jazz",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Thelonious Monk was an American jazz pianist and composer known for his unusual harmonies and rhythms. Thelonious Himself is an album of solo piano recordings for Riverside Records. It includes a long version of his ballad \"'Round Midnight\" and a duet with bassist Wilbur Ware on \"Monk's Mood\" with John Coltrane."
+    "history": "Thelonious Monk was an American jazz pianist and composer known for his unusual harmonies and rhythms. Thelonious Himself is an album of solo piano recordings for Riverside Records. It includes a long version of his ballad \"'Round Midnight\" and a trio version of \"Monk's Mood\" with John Coltrane and bassist Wilbur Ware."
   },
   {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
