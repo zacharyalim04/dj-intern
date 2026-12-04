@@ -44709,6 +44709,16 @@ window.DJ_ALBUMS = [
     "history": "Maria Rita is a Brazilian singer and the daughter of the legendary singer Elis Regina, who died when she was a child. Her debut album mixes MPB, samba and jazz, with songs by Milton Nascimento and Marcelo Camelo. It was a big success in Brazil and won Latin Grammy awards."
   },
   {
+    "id": "fito-and-fitipaldis-lo-mas-lejos-a-tu-lado",
+    "title": "Lo Más Lejos a Tu Lado",
+    "artist": "Fito & Fitipaldis",
+    "releaseDate": "2003",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fito & Fitipaldis are a Spanish rock band from Bilbao, led by Fito Cabrales, formerly of Platero y Tú. Lo Más Lejos a Tu Lado mixes rock, blues and soul with heartfelt lyrics and includes \"Soldadito Marinero\", which became one of the most popular Spanish rock songs of the 2000s."
+  },
+  {
     "id": "juanes-un-dia-normal",
     "title": "Un Día Normal",
     "artist": "Juanes",
@@ -45859,6 +45869,16 @@ window.DJ_ALBUMS = [
     "history": "Songhai brought together the Spanish flamenco group Ketama, the Malian kora player Toumani Diabaté and the English jazz and folk bassist Danny Thompson. Produced by Joe Boyd, it blends flamenco guitars and singing with the harp-like kora of West Africa. It is a landmark of world music fusion."
   },
   {
+    "id": "el-ultimo-de-la-fila-como-la-cabeza-al-sombrero",
+    "title": "Como la Cabeza al Sombrero",
+    "artist": "El Último de la Fila",
+    "releaseDate": "1988",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "El Último de la Fila were a Spanish rock band from Barcelona made up of singer Manolo García and guitarist Quimi Portet. Como la Cabeza al Sombrero mixes rock with Mediterranean folk, flamenco touches and poetic, surreal lyrics. It became one of their most successful albums and a classic of Spanish rock."
+  },
+  {
     "id": "gipsy-kings-gipsy-kings",
     "title": "Gipsy Kings",
     "artist": "Gipsy Kings",
@@ -45907,6 +45927,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Engenheiros do Hawaii are a Brazilian rock band from Porto Alegre, led by singer, bassist and songwriter Humberto Gessinger. A Revolta dos Dândis was their second album, with clever, philosophical lyrics and catchy rock songs. It includes \"Infinita Highway\", one of their most famous songs, and made them national stars."
+  },
+  {
+    "id": "duncan-dhu-el-grito-del-tiempo",
+    "title": "El Grito del Tiempo",
+    "artist": "Duncan Dhu",
+    "releaseDate": "1987",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Duncan Dhu were a Spanish pop rock band from San Sebastián in the Basque Country, led by Mikel Erentxun and Diego Vasallo. El Grito del Tiempo was an ambitious double album mixing rock, folk and Americana influences. The band was among the most popular Spanish groups of the late 1980s."
   },
   {
     "id": "soda-stereo-signos",
@@ -46007,6 +46037,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ira! are a Brazilian rock band from São Paulo, influenced by the Who, the Jam and the mod movement. Vivendo e Não Aprendendo was their second album and their most successful, with catchy, energetic songs like \"Envelheço na Cidade\" and \"Flores em Você\". It is a classic of 1980s Brazilian rock."
+  },
+  {
+    "id": "hombres-g-la-cagaste-burt-lancaster",
+    "title": "La Cagaste... Burt Lancaster",
+    "artist": "Hombres G",
+    "releaseDate": "1986",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Hombres G are a Spanish pop rock band from Madrid, led by singer David Summers, hugely popular with teenagers in Spain and Latin America in the 1980s. La Cagaste... Burt Lancaster includes catchy, funny songs about youth and love. It was one of the best-selling Spanish albums of its time."
   },
   {
     "id": "hombres-g-hombres-g",
@@ -46159,6 +46199,26 @@ window.DJ_ALBUMS = [
     "history": "Miguel Bosé is a Spanish singer and actor born in Panama, the son of a famous bullfighter and an Italian actress. Bandido marked a change from his teen-idol image to a bolder, new wave sound and includes \"Amante Bandido\", which became one of his signature songs. It was a big success in Spain and Latin America."
   },
   {
+    "id": "la-union-mil-siluetas",
+    "title": "Mil Siluetas",
+    "artist": "La Unión",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "La Unión are a Spanish pop band from Madrid, part of the Movida Madrileña scene of the early 1980s. Mil Siluetas was their debut album and includes \"Lobo Hombre en París\", a moody new wave song inspired by a story about a werewolf, which became one of the most famous Spanish songs of the decade."
+  },
+  {
+    "id": "siniestro-total-menos-mal-que-nos-queda-portugal",
+    "title": "Menos Mal Que Nos Queda Portugal",
+    "artist": "Siniestro Total",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Siniestro Total are a Spanish punk rock band from Vigo, Galicia, known for absurd, sarcastic humor. Menos Mal Que Nos Queda Portugal, which jokes that at least Spain still has Portugal, mixes punk with rock and silly, clever lyrics. It is a classic of the Galician rock scene of the 1980s."
+  },
+  {
     "id": "charly-garcia-clics-modernos",
     "title": "Clics Modernos",
     "artist": "Charly García",
@@ -46197,6 +46257,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Blitz were a Brazilian rock band from Rio de Janeiro, led by singer Evandro Mesquita, known for theatrical, humorous songs. Their debut album includes \"Você Não Soube Me Amar\", a playful song with spoken dialogue between a couple, which became a huge hit. Blitz helped start the Brazilian rock boom of the 1980s."
+  },
+  {
+    "id": "baron-rojo-volumen-brutal",
+    "title": "Volumen Brutal",
+    "artist": "Barón Rojo",
+    "releaseDate": "1982",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Barón Rojo are a Spanish heavy metal band from Madrid, led by brothers Armando and Carlos de Castro. Volumen Brutal was recorded in London and also released in an English version. It includes \"Los Rockeros Van al Infierno\" and is often named the best Spanish heavy metal album of the 1980s."
+  },
+  {
+    "id": "paralisis-permanente-el-acto",
+    "title": "El Acto",
+    "artist": "Parálisis Permanente",
+    "releaseDate": "1982",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Parálisis Permanente were a Spanish punk and gothic rock band from Madrid, led by Eduardo Benavente, with Ana Curra on keyboards. El Acto was their only full album and mixes dark post-punk with shocking, provocative lyrics. Benavente died in a car accident in 1983, and the band became legendary in Spain."
   },
   {
     "id": "los-jaivas-alturas-de-machu-picchu",
