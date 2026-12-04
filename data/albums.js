@@ -13649,6 +13649,16 @@ window.DJ_ALBUMS = [
     "history": "21 Savage is a rapper from Atlanta. In 2019, he was arrested by immigration officials, revealing he was born in London. American Dream, released after his immigration case was settled, is about his life story, and includes \"Redrum\" and \"Should've Wore a Bonnet.\""
   },
   {
+    "id": "future-and-metro-boomin-we-don-t-trust-you",
+    "title": "We Don't Trust You",
+    "artist": "Future & Metro Boomin",
+    "releaseDate": "2024",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Future is an American rapper from Atlanta, and Metro Boomin is an American producer from St. Louis. Their joint album We Don't Trust You has dark, moody trap beats. It includes \"Like That\" with Kendrick Lamar, which became a number-one hit and sparked a famous feud between rappers."
+  },
+  {
     "id": "mike-burning-desire",
     "title": "Burning Desire",
     "artist": "MIKE",
@@ -13849,6 +13859,16 @@ window.DJ_ALBUMS = [
     "history": "Gunna is an American rapper from College Park, Georgia, known for his smooth, melodic flow. DS4Ever is the fourth part of his Drip Season series and debuted at number one in America. It includes \"Pushin P\" with Future and Young Thug, which made the phrase \"Pushin' P\" popular online."
   },
   {
+    "id": "pusha-t-it-s-almost-dry",
+    "title": "It's Almost Dry",
+    "artist": "Pusha T",
+    "releaseDate": "2022",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pusha T is an American rapper from Virginia, first known as half of the duo Clipse. It's Almost Dry was produced by Pharrell Williams and Kanye West, with each producing about half of the songs. Its sharp, detailed rhymes made it his first album to reach number one in America."
+  },
+  {
     "id": "boldy-james-and-the-alchemist-bo-jackson",
     "title": "Bo Jackson",
     "artist": "Boldy James & The Alchemist",
@@ -14007,6 +14027,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Nas is an American rapper from Queensbridge, New York. Magic is a short surprise album released on Christmas Eve 2021, produced entirely by Hit-Boy as part of their run of albums together. It includes \"Wave Gods\" with A$AP Rocky and DJ Premier."
+  },
+  {
+    "id": "isaiah-rashad-the-house-is-burning",
+    "title": "The House Is Burning",
+    "artist": "Isaiah Rashad",
+    "releaseDate": "2021",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Isaiah Rashad is an American rapper from Chattanooga, Tennessee, signed to Top Dawg Entertainment. The House Is Burning came after a long break in which he struggled with addiction. Its laid-back beats, influenced by Southern rap, and honest lyrics were praised as a strong comeback."
   },
   {
     "id": "playboi-carti-whole-lotta-red",
@@ -14259,6 +14289,16 @@ window.DJ_ALBUMS = [
     "history": "Benny the Butcher is an American rapper from Buffalo, New York, and a member of the Griselda collective. Burden of Proof was produced entirely by Hit-Boy and is full of tough, detailed stories about his life in the drug trade. It features guests like Lil Wayne and Rick Ross, and was praised as one of the best rap albums of the year."
   },
   {
+    "id": "21-savage-and-metro-boomin-savage-mode-ii",
+    "title": "Savage Mode II",
+    "artist": "21 Savage & Metro Boomin",
+    "releaseDate": "2020",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "21 Savage is a rapper from Atlanta, and Metro Boomin is a producer from St. Louis. Savage Mode II, the sequel to their 2016 project, is narrated by actor Morgan Freeman and has dark, cinematic beats. It includes \"Runnin\" and \"Mr. Right Now\" with Drake."
+  },
+  {
     "id": "roddy-ricch-please-excuse-me-for-being-antisocial",
     "title": "Please Excuse Me for Being Antisocial",
     "artist": "Roddy Ricch",
@@ -14427,6 +14467,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Freddie Gibbs is an American rapper from Gary, Indiana, and Madlib is a producer from Oxnard, California. Bandana was their second album together, following Piñata. Madlib reportedly made many of the beats on an iPad, and it includes guests Pusha T, Killer Mike, Yasiin Bey and Black Thought."
+  },
+  {
+    "id": "young-thug-so-much-fun",
+    "title": "So Much Fun",
+    "artist": "Young Thug",
+    "releaseDate": "2019",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Young Thug is an American rapper from Atlanta known for his unusual, shifting voice and creative melodies. So Much Fun was his first number-one album in America. It includes \"Hot\" with Gunna and \"The London\" with J. Cole and Travis Scott."
+  },
+  {
+    "id": "anderson-paak-ventura",
+    "title": "Ventura",
+    "artist": "Anderson .Paak",
+    "releaseDate": "2019",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Anderson .Paak is an American singer, rapper and drummer from Oxnard, California. Ventura, the partner album to Oxnard, has smooth soul and funk grooves. It includes \"Come Home\" with André 3000 and \"Make It Better\" with Smokey Robinson, and it won a Grammy Award."
+  },
+  {
+    "id": "juice-wrld-death-race-for-love",
+    "title": "Death Race for Love",
+    "artist": "Juice WRLD",
+    "releaseDate": "2019",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Juice WRLD was an American rapper and singer from Chicago who mixed rap with emo and rock. Death Race for Love, his second album, debuted at number one in America. It includes \"Robbery\" and \"Hear Me Calling\", and it was the last album released in his lifetime."
   },
   {
     "id": "21-savage-i-am-i-was",
@@ -15039,6 +15109,16 @@ window.DJ_ALBUMS = [
     "history": "Travis Scott is an American rapper and producer from Houston, Texas. Birds in the Trap Sing McKnight, his second album, was his first number-one album in America. It includes \"Goosebumps\" with Kendrick Lamar and \"Pick Up the Phone\" with Young Thug."
   },
   {
+    "id": "mick-jenkins-the-healing-component",
+    "title": "The Healing Component",
+    "artist": "Mick Jenkins",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mick Jenkins is an American rapper from Chicago known for deep, thoughtful lyrics. The Healing Component, his debut album, is built around the theme of love, which he describes as a healing force. It mixes jazz, soul and hip-hop beats with his deep, slow voice."
+  },
+  {
     "id": "travis-scott-rodeo",
     "title": "Rodeo",
     "artist": "Travis Scott",
@@ -15197,6 +15277,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "A$AP Rocky is an American rapper from Harlem, New York, a member of the A$AP Mob collective. At.Long.Last.A$AP is a psychedelic album made partly in memory of his mentor A$AP Yams, who died before its release. It debuted at number one in America and includes \"L$D\" and \"Everyday\" with Rod Stewart and Miguel."
+  },
+  {
+    "id": "logic-the-incredible-true-story",
+    "title": "The Incredible True Story",
+    "artist": "Logic",
+    "releaseDate": "2015",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Logic is an American rapper from Gaithersburg, Maryland. The Incredible True Story is a science-fiction concept album about two space travelers searching for a new home for humanity, with spoken scenes between the songs. Its fast rhymes and polished beats reached the top three in America."
   },
   {
     "id": "j-cole-2014-forest-hills-drive",
@@ -15967,6 +16057,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Jay-Z is an American rapper from Brooklyn, New York. American Gangster is a concept album inspired by the film of the same name about drug lord Frank Lucas, mixing the movie's story with Jay-Z's own past. It uses soul samples from the 1970s and includes \"Roc Boys (And the Winner Is)...\"."
+  },
+  {
+    "id": "lupe-fiasco-the-cool",
+    "title": "The Cool",
+    "artist": "Lupe Fiasco",
+    "releaseDate": "2007",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lupe Fiasco is an American rapper from Chicago known for thoughtful, clever lyrics. The Cool is a loose concept album built around characters such as the Cool, the Streets and the Game. It includes \"Superstar\" with Matthew Santos and earned several Grammy nominations."
   },
   {
     "id": "clipse-hell-hath-no-fury",
@@ -18599,6 +18699,16 @@ window.DJ_ALBUMS = [
     "history": "Ice Cube is an American rapper and actor from Los Angeles, formerly a member of N.W.A. Lethal Injection mixes hard political lyrics with smooth G-funk production. It includes \"Really Doe\" and \"You Know How We Do It\", and a cover of Parliament's \"Bop Gun\" with George Clinton."
   },
   {
+    "id": "queen-latifah-black-reign",
+    "title": "Black Reign",
+    "artist": "Queen Latifah",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Queen Latifah is an American rapper, singer and actor from New Jersey. Black Reign mixes hip-hop with R&B and reggae and was dedicated to her brother, who had died in an accident. It includes \"U.N.I.T.Y.\", a song against disrespect toward women, which won a Grammy Award."
+  },
+  {
     "id": "dr-dre-the-chronic",
     "title": "The Chronic",
     "artist": "Dr. Dre",
@@ -19157,6 +19267,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Special Ed is a rapper from Brooklyn with Jamaican roots who recorded his debut at about 16. Youngest in Charge, produced by Howie Tee, is full of confident, playful rhymes. Its songs \"I Got It Made\" and \"I'm the Magnificent\" became classics of hip-hop's golden age."
+  },
+  {
+    "id": "big-daddy-kane-it-s-a-big-daddy-thing",
+    "title": "It's a Big Daddy Thing",
+    "artist": "Big Daddy Kane",
+    "releaseDate": "1989",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Big Daddy Kane is an American rapper from Brooklyn, New York, and a member of the Juice Crew. It's a Big Daddy Thing shows his smooth style and fast, clever rhymes. It includes \"Smooth Operator\" and \"I Get the Job Done\", produced by Teddy Riley."
   },
   {
     "id": "slick-rick-the-great-adventures-of-slick-rick",
