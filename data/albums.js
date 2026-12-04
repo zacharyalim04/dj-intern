@@ -18379,6 +18379,16 @@ window.DJ_ALBUMS = [
     "history": "Freddie Jackson is an American singer from Harlem who sang in church and as a backing singer before going solo. His debut Rock Me Tonight is full of smooth, romantic quiet-storm ballads. The title track and \"You Are My Lady\" became number-one R&B hits."
   },
   {
+    "id": "alexander-o-neal-alexander-o-neal",
+    "title": "Alexander O'Neal",
+    "artist": "Alexander O'Neal",
+    "releaseDate": "1985",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Alexander O'Neal is an American R&B singer from Mississippi, raised in Minneapolis, who was briefly the singer of a band that became the Time. His debut album was produced by Jimmy Jam and Terry Lewis and includes \"Innocent\" and \"If You Were Here Tonight\". His deep, powerful voice made him especially popular in Britain."
+  },
+  {
     "id": "chaka-khan-i-feel-for-you",
     "title": "I Feel for You",
     "artist": "Chaka Khan",
@@ -18427,6 +18437,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Klymaxx were an American all-female R&B and funk band from Los Angeles, unusual for a time when few bands were made up only of women who played their own instruments. Meeting in the Ladies Room includes \"The Men All Pause\" and \"I Miss You\", a slow ballad that became their biggest hit."
+  },
+  {
+    "id": "cherrelle-fragile",
+    "title": "Fragile",
+    "artist": "Cherrelle",
+    "releaseDate": "1984",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cherrelle is an American R&B singer from Los Angeles who was a family friend and neighbor of Michael Jackson's family as a girl. Fragile was her debut album, produced by Jimmy Jam and Terry Lewis, and includes \"I Didn't Mean to Turn You On\", later a hit for Robert Palmer. She later recorded hit duets with Alexander O'Neal."
   },
   {
     "id": "lionel-richie-can-t-slow-down",
@@ -18637,6 +18657,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Lakeside were an American funk band from Dayton, Ohio, signed to the Solar label, who dressed as pirates on the cover of this album. Fantastic Voyage includes the title track, a bouncy funk hit that later became the basis for Coolio's 1994 hip-hop hit of the same name. Funk fans love its tight grooves."
+  },
+  {
+    "id": "the-s-o-s-band-s-o-s",
+    "title": "S.O.S.",
+    "artist": "The S.O.S. Band",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The S.O.S. Band were an American R&B and funk band from Atlanta. Their debut album includes \"Take Your Time (Do It Right)\", a long, smooth dance song with a famous synth bass line that became a number-one R&B hit. They later worked with producers Jimmy Jam and Terry Lewis on more hits."
+  },
+  {
+    "id": "yarbrough-and-peoples-the-two-of-us",
+    "title": "The Two of Us",
+    "artist": "Yarbrough & Peoples",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Yarbrough & Peoples were an American R&B duo from Dallas, made up of Cavin Yarbrough and Alisa Peoples, who later married. The Two of Us includes \"Don't Stop the Music\", an electronic funk song with a slowed-down robotic voice, which became a number-one R&B hit and a club favorite."
   },
   {
     "id": "sister-sledge-we-are-family",
@@ -18959,6 +18999,26 @@ window.DJ_ALBUMS = [
     "history": "Brick were an American funk band from Atlanta who mixed funk, disco and jazz, with flute as a lead instrument. Good High includes \"Dazz\", a name made from the words disco and jazz, which became a big R&B and pop hit. Their jazzy, flute-led grooves set them apart from other funk bands of the time."
   },
   {
+    "id": "fatback-band-raising-hell",
+    "title": "Raising Hell",
+    "artist": "Fatback Band",
+    "releaseDate": "1976",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fatback Band were an American funk band from New York led by drummer Bill Curtis, known for raw, hard-hitting dance grooves. Raising Hell includes \"(Are You Ready) Do the Bus Stop\", a hit based on a popular line dance. Their 1979 single \"King Tim III\" became one of the first hip-hop records."
+  },
+  {
+    "id": "the-manhattans-the-manhattans",
+    "title": "The Manhattans",
+    "artist": "The Manhattans",
+    "releaseDate": "1976",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Manhattans were an American soul vocal group from New Jersey, known for smooth harmonies and the deep spoken passages of Winfred \"Blue\" Lovett. This album includes \"Kiss and Say Goodbye\", a sad farewell ballad written by Lovett, which became a number-one hit in America and many other countries."
+  },
+  {
     "id": "parliament-mothership-connection",
     "title": "Mothership Connection",
     "artist": "Parliament",
@@ -19067,6 +19127,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Smokey Robinson is an American singer and songwriter from Detroit who led the Miracles and wrote many Motown hits. A Quiet Storm is slow, smooth and romantic, with long, gentle songs and soft production. Its title track gave its name to quiet storm, a late-night radio format of soft R&B."
+  },
+  {
+    "id": "brass-construction-brass-construction",
+    "title": "Brass Construction",
+    "artist": "Brass Construction",
+    "releaseDate": "1975",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Brass Construction were an American funk band from Brooklyn, led by keyboardist Randy Muller, with a big horn section and chanted vocals. Their debut album includes \"Movin'\", a long, driving funk groove that became a big R&B hit. Its repetitive, hypnotic style influenced disco and early hip-hop."
+  },
+  {
+    "id": "tavares-in-the-city",
+    "title": "In the City",
+    "artist": "Tavares",
+    "releaseDate": "1975",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tavares were an American R&B group of five brothers from New Bedford, Massachusetts, of Cape Verdean heritage. In the City includes \"It Only Takes a Minute\", a bouncy, upbeat hit later covered by Take That. The brothers went on to have even bigger success with \"Heaven Must Be Missing an Angel\" and the disco classic \"More Than a Woman\"."
   },
   {
     "id": "labelle-nightbirds",
@@ -19207,6 +19287,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Blue Magic were an American soul vocal group from Philadelphia, known for soft, silky harmonies and the high falsetto of lead singer Ted Mills. Their debut album includes \"Sideshow\", a dreamy ballad comparing a broken heart to a carnival show, which became a big hit. It is a classic of sweet Philadelphia soul."
+  },
+  {
+    "id": "b-t-express-do-it-til-you-re-satisfied",
+    "title": "Do It ('Til You're Satisfied)",
+    "artist": "B.T. Express",
+    "releaseDate": "1974",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "B.T. Express were an American funk and disco band from Brooklyn, whose name stood for Brooklyn Trucking Express. Their debut album includes the title song and \"Express\", two big hits with tight horn riffs and long, danceable grooves. The record helped bridge funk and the coming disco boom."
   },
   {
     "id": "marvin-gaye-let-s-get-it-on",
@@ -19687,6 +19777,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Undisputed Truth were an American soul group from Detroit, created by Motown producer Norman Whitfield as a vehicle for his psychedelic soul ideas. Their debut album includes \"Smiling Faces Sometimes\", a tense, eerie warning about false friends, which became a top-ten pop hit."
+  },
+  {
+    "id": "honey-cone-sweet-replies",
+    "title": "Sweet Replies",
+    "artist": "Honey Cone",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Honey Cone were an American girl group from Los Angeles, signed to Hot Wax, a label of the former Motown songwriters Holland-Dozier-Holland. Sweet Replies includes \"Want Ads\", a sassy song about a woman advertising for a new man, which became a number-one hit. The group was led by singer Edna Wright."
   },
   {
     "id": "minnie-riperton-come-to-my-garden",
