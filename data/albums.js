@@ -679,6 +679,16 @@ window.DJ_ALBUMS = [
     "history": "Jack and Meg White, from Detroit, recorded Elephant in two weeks at a London studio using only equipment made before 1963. \"Seven Nation Army\" was built on a riff Jack played on a guitar through a pitch shifter to sound like a bass. He said he was saving it in case he ever got asked to do a James Bond theme. The riff became a chant at football stadiums around the world."
   },
   {
+    "id": "the-mars-volta-de-loused-in-the-comatorium",
+    "title": "De-Loused in the Comatorium",
+    "artist": "The Mars Volta",
+    "releaseDate": "2003",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Mars Volta were formed by Cedric Bixler-Zavala and Omar Rodríguez-López after At the Drive-In split. Their debut, produced by Rick Rubin, is a concept album about a man who falls into a coma after an overdose. Inspired by their late friend Julio Venegas, it mixes progressive rock, salsa and punk."
+  },
+  {
     "id": "queens-of-the-stone-age-songs-for-the-deaf",
     "title": "Songs for the Deaf",
     "artist": "Queens of the Stone Age",
@@ -769,6 +779,16 @@ window.DJ_ALBUMS = [
     "history": "Coldplay formed at University College London, and Parachutes was their quiet, heartfelt debut. \"Yellow\" was written at Rockfield Studios in Wales, where Chris Martin went outside and looked up at the stars, and the first melody came to him while doing an impression of Neil Young. The video was shot in one take on a rainy beach. The album won the Grammy for Best Alternative Music Album and introduced a softer, sincere style of British rock."
   },
   {
+    "id": "at-the-drive-in-relationship-of-command",
+    "title": "Relationship of Command",
+    "artist": "At the Drive-In",
+    "releaseDate": "2000",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "At the Drive-In were a band from El Paso, Texas, famous for their wild, energetic live shows and Cedric Bixler-Zavala's Afro. Relationship of Command, produced by Ross Robinson, includes \"One Armed Scissor\". The band split shortly after it came out, and members formed the Mars Volta and Sparta."
+  },
+  {
     "id": "red-hot-chili-peppers-californication",
     "title": "Californication",
     "artist": "Red Hot Chili Peppers",
@@ -787,6 +807,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "blink-182 formed in the suburbs of San Diego and were known for juvenile humor and catchy pop punk. Enema of the State was their first album with drummer Travis Barker. The video for \"All the Small Things\" parodied boy bands and pop stars, and \"What's My Age Again?\" showed them running naked through the streets."
+  },
+  {
+    "id": "refused-the-shape-of-punk-to-come",
+    "title": "The Shape of Punk to Come",
+    "artist": "Refused",
+    "releaseDate": "1998",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Refused were a hardcore punk band from Umeå, Sweden. The Shape of Punk to Come mixes hardcore with jazz, electronic music and strings, and its lyrics call for revolution. The band broke up soon after it came out, but the album became hugely influential, especially the song \"New Noise\"."
   },
   {
     "id": "spiritualized-ladies-and-gentlemen-we-are-floating-in-space",
@@ -1019,6 +1049,16 @@ window.DJ_ALBUMS = [
     "history": "PJ Harvey grew up on a farm in Dorset, England. Rid of Me, recorded by Steve Albini, is raw and violent, with songs that swing from whispers to screams. Its lyrics are about obsession, gender and power, including \"50ft Queenie.\" It made Harvey one of the most acclaimed artists of the 1990s."
   },
   {
+    "id": "bikini-kill-pussy-whipped",
+    "title": "Pussy Whipped",
+    "artist": "Bikini Kill",
+    "releaseDate": "1993",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bikini Kill were a band from Olympia, Washington, led by Kathleen Hanna. They were central to riot grrrl, a feminist punk movement. Pussy Whipped includes \"Rebel Girl\", which became the movement's anthem. Their songs attacked sexism and sexual violence, and Hanna later formed Le Tigre."
+  },
+  {
     "id": "stone-temple-pilots-core",
     "title": "Core",
     "artist": "Stone Temple Pilots",
@@ -1037,6 +1077,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Dirt is one of the darkest albums of the grunge era. Singer Layne Staley was addicted to heroin, and many songs, like \"Junkhead\" and \"God Smack,\" describe it bluntly. Guitarist Jerry Cantrell wrote \"Rooster\" about his father, who served in the Vietnam War and was nicknamed Rooster as a boy. The heavy, harmonized vocals of Staley and Cantrell made the band's sound unmistakable. Staley died of an overdose in 2002."
+  },
+  {
+    "id": "screaming-trees-sweet-oblivion",
+    "title": "Sweet Oblivion",
+    "artist": "Screaming Trees",
+    "releaseDate": "1992",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Screaming Trees were a band from Ellensburg, Washington, led by singer Mark Lanegan, famous for his deep, rough voice. Sweet Oblivion includes \"Nearly Lost You\", which appeared on the soundtrack of the film Singles and became their biggest hit. Their psychedelic grunge never reached the fame of Nirvana or Pearl Jam."
+  },
+  {
+    "id": "l7-bricks-are-heavy",
+    "title": "Bricks Are Heavy",
+    "artist": "L7",
+    "releaseDate": "1992",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "L7 were an all-female band from Los Angeles who played heavy, punk-influenced grunge. Bricks Are Heavy, produced by Butch Vig just after Nirvana's Nevermind, includes \"Pretend We're Dead\", their biggest hit. The band were also known for founding Rock for Choice, which raised money for abortion rights."
   },
   {
     "id": "u2-achtung-baby",
@@ -1209,6 +1269,26 @@ window.DJ_ALBUMS = [
     "history": "The Church are a band from Sydney, Australia, known for jangly, psychedelic guitar rock. Starfish, recorded in Los Angeles, includes \"Under the Milky Way,\" which became their biggest hit and a classic of the 1980s. Singer Steve Kilbey wrote most of the songs."
   },
   {
+    "id": "living-colour-vivid",
+    "title": "Vivid",
+    "artist": "Living Colour",
+    "releaseDate": "1988",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Living Colour were a New York band of Black musicians who fought against the idea that rock was white music. Their debut mixes hard rock with funk and jazz, with Vernon Reid's wild guitar. \"Cult of Personality\" won a Grammy, and Mick Jagger helped produce two songs."
+  },
+  {
+    "id": "jane-s-addiction-nothing-s-shocking",
+    "title": "Nothing's Shocking",
+    "artist": "Jane's Addiction",
+    "releaseDate": "1988",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jane's Addiction were a Los Angeles band led by Perry Farrell, who later founded the Lollapalooza festival. Their major-label debut mixes hard rock, punk, funk and psychedelia. Songs like \"Jane Says\" and \"Mountain Song\" helped open the way for the alternative rock boom of the early 90s. Its cover was banned by some stores."
+  },
+  {
     "id": "dinosaur-jr-you-re-living-all-over-me",
     "title": "You're Living All Over Me",
     "artist": "Dinosaur Jr.",
@@ -1257,6 +1337,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Big Black were Steve Albini's first band, using a drum machine named Roland instead of a drummer. Songs About Fucking is harsh and abrasive, with metallic guitars and disturbing lyrics about violence and human cruelty. The band broke up before it was even released, and it became one of the defining records of noise rock."
+  },
+  {
+    "id": "inxs-kick",
+    "title": "Kick",
+    "artist": "INXS",
+    "releaseDate": "1987",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "INXS were an Australian band led by charismatic singer Michael Hutchence. Kick mixed rock with funk and dance grooves, with hits like \"Need You Tonight\", \"New Sensation\" and \"Never Tear Us Apart\". It sold millions around the world and made them one of the biggest bands of the late 80s."
+  },
+  {
+    "id": "midnight-oil-diesel-and-dust",
+    "title": "Diesel and Dust",
+    "artist": "Midnight Oil",
+    "releaseDate": "1987",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Midnight Oil were an Australian band led by tall, bald singer Peter Garrett, who later became a government minister. Diesel and Dust was inspired by a tour of remote Aboriginal communities. Songs like \"Beds Are Burning\", which called for returning land to Indigenous Australians, became worldwide hits."
   },
   {
     "id": "bon-jovi-slippery-when-wet",
@@ -1577,6 +1677,36 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "The Psychedelic Furs are a London band led by Richard Butler, known for his raspy voice. Talk Talk Talk includes \"Pretty in Pink,\" which inspired the 1986 John Hughes film of the same name. Their sound mixes post-punk with dark, catchy pop."
+  },
+  {
+    "id": "foreigner-4",
+    "title": "4",
+    "artist": "Foreigner",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Foreigner were a British-American band formed by guitarist Mick Jones and singer Lou Gramm. 4, produced by Robert John \"Mutt\" Lange, was their biggest album, topping the US chart for ten weeks. It includes the rock anthem \"Urgent\", with a saxophone solo by Junior Walker, and the ballad \"Waiting for a Girl Like You\"."
+  },
+  {
+    "id": "joan-jett-and-the-blackhearts-i-love-rock-n-roll",
+    "title": "I Love Rock 'n Roll",
+    "artist": "Joan Jett & the Blackhearts",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Joan Jett was the guitarist of the Runaways, an all-female 70s rock band. With her Blackhearts she covered \"I Love Rock 'n' Roll\", first recorded by the British band the Arrows. It spent seven weeks at number one in the US, and her tough, leather-jacketed image inspired many women in rock."
+  },
+  {
+    "id": "the-go-go-s-beauty-and-the-beat",
+    "title": "Beauty and the Beat",
+    "artist": "The Go-Go's",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Go-Go's were a band from the Los Angeles punk scene. Beauty and the Beat, with hits like \"We Got the Beat\" and \"Our Lips Are Sealed\", made them the first all-female band who wrote their own songs and played their own instruments to have a number-one album in the US."
   },
   {
     "id": "talking-heads-remain-in-light",
@@ -2379,6 +2509,16 @@ window.DJ_ALBUMS = [
     "history": "After leaving Roxy Music, Brian Eno made his first solo album by inviting musicians, including members of Roxy Music and King Crimson's Robert Fripp, and directing them with unusual instructions. Eno couldn't really play an instrument in the usual way and called himself a \"non-musician.\" The result is a strange, catchy art-rock record that influenced punk and new wave."
   },
   {
+    "id": "bad-company-bad-company",
+    "title": "Bad Company",
+    "artist": "Bad Company",
+    "releaseDate": "1974",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bad Company were a supergroup formed by Paul Rodgers and Simon Kirke from Free, Mick Ralphs from Mott the Hoople and Boz Burrell from King Crimson. Their debut was the first album on Led Zeppelin's Swan Song label. Songs like \"Can't Get Enough\" made it a number-one album in the US."
+  },
+  {
     "id": "the-who-quadrophenia",
     "title": "Quadrophenia",
     "artist": "The Who",
@@ -2699,6 +2839,16 @@ window.DJ_ALBUMS = [
     "history": "Can were a band from Cologne whose members had studied with avant-garde composer Karlheinz Stockhausen. Their singer Damo Suzuki was a Japanese traveler they found busking on the street in Munich and invited to sing that night. Tago Mago, recorded in a castle, mixes hypnotic grooves with long, wild experiments, and it became a cornerstone of krautrock."
   },
   {
+    "id": "janis-joplin-pearl",
+    "title": "Pearl",
+    "artist": "Janis Joplin",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Janis Joplin was a singer from Port Arthur, Texas, famous for her raw, powerful blues voice. Pearl was recorded with her Full Tilt Boogie Band, but she died of a heroin overdose before it was finished. It includes \"Me and Bobby McGee\", written by Kris Kristofferson, which became a posthumous number-one hit."
+  },
+  {
     "id": "led-zeppelin-led-zeppelin-iii",
     "title": "Led Zeppelin III",
     "artist": "Led Zeppelin",
@@ -2777,6 +2927,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Sir Lord Baltimore were a trio from Brooklyn whose debut is one of the earliest records to be called \"heavy metal\" in print, in a 1971 review in Creem magazine. Kingdom Come features drummer John Garner singing and pounding at the same time, with fuzzed-out, chaotic guitars. The band never found a wide audience, but collectors of early hard rock rediscovered them decades later."
+  },
+  {
+    "id": "grateful-dead-american-beauty",
+    "title": "American Beauty",
+    "artist": "Grateful Dead",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Grateful Dead were a San Francisco band known for long jams and devoted fans called Deadheads. American Beauty, recorded soon after Workingman's Dead, swapped psychedelic jamming for gentle folk, country and close harmonies. It includes \"Ripple\", \"Box of Rain\" and \"Truckin'\", which became their signature songs."
+  },
+  {
+    "id": "free-fire-and-water",
+    "title": "Fire and Water",
+    "artist": "Free",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Free were an English blues-rock band with singer Paul Rodgers and guitarist Paul Kossoff, all still teenagers or barely out of their teens. Fire and Water includes \"All Right Now\", with its famous guitar riff, which became a worldwide hit. Rodgers later formed Bad Company and sang with Queen."
   },
   {
     "id": "the-rolling-stones-let-it-bleed",
@@ -3149,6 +3319,16 @@ window.DJ_ALBUMS = [
     "history": "Love were a racially integrated Los Angeles band led by Arthur Lee, one of the few Black frontmen in 1960s rock. Forever Changes pairs acoustic guitars with orchestral strings and horns, but its beautiful sound hides dread: Lee was convinced he was going to die soon and wrote about violence, war and paranoia in the city around him. It sold poorly in America, but it is now regarded as one of the masterpieces of the psychedelic era."
   },
   {
+    "id": "jefferson-airplane-surrealistic-pillow",
+    "title": "Surrealistic Pillow",
+    "artist": "Jefferson Airplane",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jefferson Airplane were a San Francisco band central to the psychedelic movement. Surrealistic Pillow was their first album with singer Grace Slick. It includes \"Somebody to Love\" and \"White Rabbit\", a song comparing drug trips to Alice in Wonderland. It became a soundtrack of the Summer of Love."
+  },
+  {
     "id": "the-beatles-revolver",
     "title": "Revolver",
     "artist": "The Beatles",
@@ -3247,6 +3427,46 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "A Hard Day's Night was the soundtrack to the Beatles' first film, a comedy about a day in their hectic lives. It was their first album made up entirely of songs by John Lennon and Paul McCartney. The title came from a phrase Ringo Starr used after a long day, and the album's opening chord is one of the most famous sounds in rock."
+  },
+  {
+    "id": "chuck-berry-chuck-berry-is-on-top",
+    "title": "Chuck Berry Is on Top",
+    "artist": "Chuck Berry",
+    "releaseDate": "1959",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Chuck Berry was a singer and guitarist from St. Louis whose guitar riffs, duck walk and clever lyrics about teenage life helped invent rock and roll. This album on Chess Records collects many of his classic singles, including \"Johnny B. Goode\", \"Maybellene\", \"Roll Over Beethoven\" and \"Carol\". Almost every rock guitarist since has learned from these songs."
+  },
+  {
+    "id": "the-crickets-the-chirping-crickets",
+    "title": "The \"Chirping\" Crickets",
+    "artist": "The Crickets",
+    "releaseDate": "1957",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "The Crickets were Buddy Holly's band from Lubbock, Texas. Their debut album includes \"That'll Be the Day\", \"Oh, Boy!\" and \"Not Fade Away\". As a self-contained group of two guitars, bass and drums, writing their own songs, they inspired the Beatles, who took their insect-themed name from them. Holly died in a plane crash in 1959."
+  },
+  {
+    "id": "little-richard-here-s-little-richard",
+    "title": "Here's Little Richard",
+    "artist": "Little Richard",
+    "releaseDate": "1957",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Little Richard was a singer and pianist from Macon, Georgia, famous for his wild screams, pounding piano and flamboyant image. His debut album collects hits such as \"Tutti Frutti\", \"Long Tall Sally\" and \"Rip It Up\". Its energy shaped rock and roll, influencing artists from the Beatles to Prince."
+  },
+  {
+    "id": "elvis-presley-elvis-presley",
+    "title": "Elvis Presley",
+    "artist": "Elvis Presley",
+    "releaseDate": "1956",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Elvis Presley was a young singer from Tupelo, Mississippi, who had recorded for Sun Records in Memphis before signing to RCA. His first album mixed rockabilly, country and rhythm and blues, including \"Blue Suede Shoes\". It was the first rock and roll album to reach number one on the Billboard chart, and its pink-and-green cover was famously copied by the Clash."
   },
   {
     "id": "taylor-swift-the-life-of-a-showgirl",
