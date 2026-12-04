@@ -16409,6 +16409,16 @@ window.DJ_ALBUMS = [
     "history": "Cody Johnson is a singer from Sulphur Springs, Texas, who rode bulls in rodeos and worked as a prison guard before music took off. Human is a double album of traditional country, including \"'Til You Can't,\" which won a CMA Award for Single of the Year."
   },
   {
+    "id": "carly-pearce-29-written-in-stone",
+    "title": "29: Written in Stone",
+    "artist": "Carly Pearce",
+    "releaseDate": "2021-09-17",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Carly Pearce is a country singer from Kentucky who dropped out of high school to perform at Dollywood. 29: Written in Stone is about her divorce at age 29 and includes \"Never Wanted to Be That Girl\" with Ashley McBryde, which won a Grammy."
+  },
+  {
     "id": "watchhouse-watchhouse",
     "title": "Watchhouse",
     "artist": "Watchhouse",
@@ -16589,6 +16599,16 @@ window.DJ_ALBUMS = [
     "history": "Kelsey Waldon grew up in Monkey's Eyebrow, Kentucky. She was the first new artist signed to John Prine's label, Oh Boy Records, in about 15 years. White Noise/White Lines is a traditional country album about her home, family and the struggles of rural life."
   },
   {
+    "id": "kane-brown-experiment",
+    "title": "Experiment",
+    "artist": "Kane Brown",
+    "releaseDate": "2018-11-09",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kane Brown is a country singer from Chattanooga, Tennessee, who became famous by posting cover songs on Facebook. Experiment includes \"Lose It\" and \"Good as You,\" and debuted at number one on the Billboard 200. He mixes country with pop and R&B."
+  },
+  {
     "id": "gregory-alan-isakov-evening-machines",
     "title": "Evening Machines",
     "artist": "Gregory Alan Isakov",
@@ -16617,6 +16637,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Morgan Wallen grew up in Sneedville, Tennessee, and was a promising baseball player until an elbow injury. He appeared on the TV competition The Voice before moving to Nashville. His debut album, If I Know Me, mixes country with rock and hip-hop rhythms, and \"Whiskey Glasses\" became his breakout hit."
+  },
+  {
+    "id": "john-prine-the-tree-of-forgiveness",
+    "title": "The Tree of Forgiveness",
+    "artist": "John Prine",
+    "releaseDate": "2018-04-13",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Prine was a singer-songwriter from Maywood, Illinois, who worked as a mailman while writing songs like \"Angel from Montgomery.\" The Tree of Forgiveness, his first album of new songs in 13 years, ends with \"When I Get to Heaven.\" He died of COVID-19 complications in 2020."
   },
   {
     "id": "kacey-musgraves-golden-hour",
@@ -16807,6 +16837,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Margo Price grew up in Illinois, where her family lost their farm when she was a child. She struggled in Nashville for years and sold her car to pay for recording her debut. It became the first country album released by Jack White's Third Man Records, and its honest songs about poverty, drinking and jail made her an Americana star."
+  },
+  {
+    "id": "thomas-rhett-tangled-up",
+    "title": "Tangled Up",
+    "artist": "Thomas Rhett",
+    "releaseDate": "2015-09-25",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Thomas Rhett is a country singer from Georgia, the son of country singer Rhett Akins. Tangled Up includes \"Die a Happy Man,\" a love song for his wife that became one of the biggest country hits of the 2010s. It mixes country with pop, funk and R&B."
+  },
+  {
+    "id": "ashley-monroe-the-blade",
+    "title": "The Blade",
+    "artist": "Ashley Monroe",
+    "releaseDate": "2015-07-24",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ashley Monroe is a singer from Knoxville, Tennessee, and a member of the Pistol Annies with Miranda Lambert and Angaleena Presley. The Blade is a traditional country album about heartbreak and family. Critics praised her clear voice and sharp songwriting."
   },
   {
     "id": "chris-stapleton-traveller",
@@ -17029,6 +17079,16 @@ window.DJ_ALBUMS = [
     "history": "Connie Converse was a singer-songwriter who recorded haunting, intelligent folk songs in New York in the 1950s, decades before the singer-songwriter boom. Her music got little attention, and in 1974 she wrote farewell letters and drove away, never to be seen again. This collection, released in 2009, made her a cult figure."
   },
   {
+    "id": "zac-brown-band-the-foundation",
+    "title": "The Foundation",
+    "artist": "Zac Brown Band",
+    "releaseDate": "2008-11-18",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Zac Brown Band are a country band from Georgia who mix country, Southern rock and jam-band music. The Foundation, their major-label debut, includes \"Chicken Fried\" and \"Toes.\" They won the Grammy for Best New Artist in 2010."
+  },
+  {
     "id": "taylor-swift-fearless",
     "title": "Fearless",
     "artist": "Taylor Swift",
@@ -17227,6 +17287,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Faith Hill grew up in Mississippi and moved to Nashville to pursue music, working at a music publisher. Breathe, with its pop-influenced sound, made her a crossover star. Its title song became the most-played song on US radio in 2000, and the album won the Grammy for Best Country Album."
+  },
+  {
+    "id": "dixie-chicks-fly",
+    "title": "Fly",
+    "artist": "Dixie Chicks",
+    "releaseDate": "1999-08-31",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Dixie Chicks, now known as The Chicks, are a trio from Dallas: Natalie Maines and sisters Emily Strayer and Martie Maguire. Fly includes \"Goodbye Earl,\" a darkly funny song about getting revenge on an abusive husband, and \"Cowboy Take Me Away.\" It sold over ten million copies."
   },
   {
     "id": "bonnie-prince-billy-i-see-a-darkness",
