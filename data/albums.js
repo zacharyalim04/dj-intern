@@ -7789,6 +7789,16 @@ window.DJ_ALBUMS = [
     "history": "Yeat is a rapper from Oregon known for his strange, mumbled flows, new slang and the sound of bells in his beats. 2 Alivë was his major-label debut and reached the top 10 in the US. Songs like \"Poppin\" made him one of the most talked-about young rappers of the early 2020s."
   },
   {
+    "id": "jack-harlow-come-home-the-kids-miss-you",
+    "title": "Come Home the Kids Miss You",
+    "artist": "Jack Harlow",
+    "releaseDate": "2022",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jack Harlow is a rapper from Louisville, Kentucky, known for his relaxed, charming style. Come Home the Kids Miss You includes \"First Class\", built on a sample of Fergie's \"Glamorous\", which went straight to number one in the US. It features Drake, Pharrell and Justin Timberlake."
+  },
+  {
     "id": "boldy-james-and-the-alchemist-bo-jackson",
     "title": "Bo Jackson",
     "artist": "Boldy James & The Alchemist",
@@ -8087,6 +8097,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Lil Baby is a rapper from Atlanta who began rapping after serving time in prison. My Turn was the best-selling album of 2020 in the US. Its deluxe version added \"The Bigger Picture\", a song about police brutality and racism released after the murder of George Floyd."
+  },
+  {
+    "id": "flo-milli-ho-why-is-you-here",
+    "title": "Ho, Why Is You Here?",
+    "artist": "Flo Milli",
+    "releaseDate": "2020",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Flo Milli is a rapper from Mobile, Alabama, known for her playful, cocky lyrics and fast flow. Her debut mixtape includes \"Beef FloMix\", which went viral on TikTok, and \"In the Party\". Its fun, confident style made her one of the most exciting new female rappers of 2020."
   },
   {
     "id": "roddy-ricch-please-excuse-me-for-being-antisocial",
@@ -8539,6 +8559,16 @@ window.DJ_ALBUMS = [
     "history": "Lil Peep was a rapper and singer from Long Island who mixed rap with emo and pop-punk, singing about depression and drug use. His debut studio album was released shortly before his death from an accidental overdose at 21. Songs like \"Awful Things\" made him a key figure of emo rap."
   },
   {
+    "id": "nf-perception",
+    "title": "Perception",
+    "artist": "NF",
+    "releaseDate": "2017",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "NF is Nathan Feuerstein, a rapper from Michigan who often raps about mental health, his difficult childhood and his mother's death. Perception reached number one in the US. Its single \"Let You Down\", about a strained relationship with his father, became a big hit."
+  },
+  {
     "id": "danny-brown-atrocity-exhibition",
     "title": "Atrocity Exhibition",
     "artist": "Danny Brown",
@@ -8929,6 +8959,26 @@ window.DJ_ALBUMS = [
     "history": "Killer Mike is a rapper from Atlanta who first appeared on OutKast songs. R.A.P. Music was produced entirely by El-P, and it led to them forming Run the Jewels. It includes \"Reagan\", an angry song about Ronald Reagan and the war on drugs, and was praised as one of the best albums of 2012."
   },
   {
+    "id": "macklemore-and-ryan-lewis-the-heist",
+    "title": "The Heist",
+    "artist": "Macklemore & Ryan Lewis",
+    "releaseDate": "2012",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Macklemore and Ryan Lewis are a rapper and producer from Seattle who released The Heist independently. It includes \"Thrift Shop\" and \"Can't Hold Us\", both number-one hits, and \"Same Love\", supporting same-sex marriage. It won the Grammy for Best Rap Album."
+  },
+  {
+    "id": "chief-keef-finally-rich",
+    "title": "Finally Rich",
+    "artist": "Chief Keef",
+    "releaseDate": "2012",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Chief Keef is a rapper from Chicago who became famous as a teenager. Finally Rich includes \"I Don't Like\" and \"Love Sosa\", with dark, booming beats by Young Chop. It helped start Chicago drill music, which later spread to the UK and New York."
+  },
+  {
     "id": "drake-take-care",
     "title": "Take Care",
     "artist": "Drake",
@@ -8977,6 +9027,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Shabazz Palaces is the project of Ishmael Butler, who had been a member of the Grammy-winning group Digable Planets in the 1990s. Black Up, recorded with multi-instrumentalist Tendai Maraire, is abstract and mysterious, with spacey, fractured beats. It was the first hip-hop album released by Sub Pop, the label of Nirvana."
+  },
+  {
+    "id": "wiz-khalifa-rolling-papers",
+    "title": "Rolling Papers",
+    "artist": "Wiz Khalifa",
+    "releaseDate": "2011",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wiz Khalifa is a rapper from Pittsburgh. His major-label debut includes \"Black and Yellow\", a tribute to his city's sports teams, which topped the US chart, and \"Roll Up\". Its laid-back party songs made him a star, and he later had a huge hit with \"See You Again\"."
   },
   {
     "id": "kanye-west-my-beautiful-dark-twisted-fantasy",
@@ -9247,6 +9307,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Young Jeezy is a rapper from Atlanta known for his raspy voice and ad-libs. His major-label debut mixes hard street stories with motivational messages. Produced largely by Shawty Redd, its dark, synth-heavy beats helped define trap music, and songs like \"Soul Survivor\" became hits."
+  },
+  {
+    "id": "chamillionaire-the-sound-of-revenge",
+    "title": "The Sound of Revenge",
+    "artist": "Chamillionaire",
+    "releaseDate": "2005",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chamillionaire is a rapper from Houston known for his fast flow and business skills. His major-label debut includes \"Ridin'\", with Krayzie Bone, a song about being pulled over by police, which topped the US chart and won a Grammy. It was a key album of the Houston rap boom."
   },
   {
     "id": "mf-doom-mm-food",
@@ -9939,6 +10009,36 @@ window.DJ_ALBUMS = [
     "history": "Camp Lo are a Bronx duo of Sonny Cheeba and Geechi Suede. Their debut, produced mostly by Ski Beatz, is full of 70s soul samples and slang from blaxploitation films. \"Luchini AKA This Is It\" became a classic for its smooth, funky groove, and the album is loved for its unique, playful style."
   },
   {
+    "id": "mase-harlem-world",
+    "title": "Harlem World",
+    "artist": "Mase",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Mase was a rapper from Harlem signed to Puff Daddy's Bad Boy Records, known for his slow, laid-back flow. Harlem World includes \"Feel So Good\", \"What You Want\" and \"Lookin' at Me\". It sold millions, but Mase soon quit rap to become a pastor."
+  },
+  {
+    "id": "puff-daddy-and-the-family-no-way-out",
+    "title": "No Way Out",
+    "artist": "Puff Daddy & the Family",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Puff Daddy, also known as Diddy, was the founder of Bad Boy Records. No Way Out came out after the murder of the Notorious B.I.G. It includes \"I'll Be Missing You\", a tribute to B.I.G. based on the Police's \"Every Breath You Take\", which became a worldwide number one and won a Grammy."
+  },
+  {
+    "id": "wyclef-jean-the-carnival",
+    "title": "The Carnival",
+    "artist": "Wyclef Jean",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wyclef Jean is a Haitian-American rapper and producer who was a member of the Fugees. His solo debut mixes hip-hop with Haitian kompa, reggae, Cuban music and folk. Songs like \"Gone till November\" and \"We Trying to Stay Alive\" made it a platinum album."
+  },
+  {
     "id": "mobb-deep-hell-on-earth",
     "title": "Hell on Earth",
     "artist": "Mobb Deep",
@@ -10047,6 +10147,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Redman is a rapper from Newark, New Jersey, known for his funny, wild personality. Muddy Waters is full of funky, bass-heavy beats and humorous, energetic rhymes, with songs like \"Whateva Man\". It is often called his best album, and he later had a successful partnership with Method Man."
+  },
+  {
+    "id": "foxy-brown-ill-na-na",
+    "title": "Ill Na Na",
+    "artist": "Foxy Brown",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Foxy Brown is a rapper from Brooklyn who was still a teenager when she made her debut. Ill Na Na includes \"Get Me Home\" and \"I'll Be\", with Jay-Z. Its glamorous, confident style made her one of the leading women in late-90s rap, along with Lil' Kim."
   },
   {
     "id": "the-pharcyde-labcabincalifornia",
@@ -10197,6 +10307,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ol' Dirty Bastard was the most unpredictable member of the Wu-Tang Clan, known for his wild singing, shouting and stream-of-consciousness rapping. His solo debut, produced mostly by RZA, includes \"Shimmy Shimmy Ya\" and \"Brooklyn Zoo\". Its raw, chaotic style made it unlike any other rap album of the time."
+  },
+  {
+    "id": "coolio-gangsta-s-paradise",
+    "title": "Gangsta's Paradise",
+    "artist": "Coolio",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Coolio was a rapper from Compton, California. The title song of this album, built on Stevie Wonder's \"Pastime Paradise\", was made for the film Dangerous Minds. It was the best-selling single of 1995 in the US and won a Grammy. Coolio's spiky hair made him instantly recognizable."
+  },
+  {
+    "id": "az-doe-or-die",
+    "title": "Doe or Die",
+    "artist": "AZ",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "AZ is a rapper from Brooklyn who first became known for his verse on Nas's Illmatic. His debut album, produced by Pete Rock, L.E.S. and others, is full of smooth, detailed lyrics about drug dealing and luxury. \"Sugar Hill\" was a hit, and the album is seen as an underrated classic."
   },
   {
     "id": "o-c-word-life",
@@ -10459,6 +10589,36 @@ window.DJ_ALBUMS = [
     "history": "Diamond D is a Bronx producer and rapper from the Diggin' in the Crates crew. His debut, which he mostly produced himself, is full of jazzy samples and laid-back beats. It includes contributions from Q-Tip, Pete Rock and Large Professor, and it is seen as a classic of the golden age of hip-hop production."
   },
   {
+    "id": "arrested-development-3-years-5-months-and-2-days-in-the-life-of",
+    "title": "3 Years, 5 Months & 2 Days in the Life Of...",
+    "artist": "Arrested Development",
+    "releaseDate": "1992",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Arrested Development were an Atlanta group led by Speech. Their debut, named after how long it took them to get a record deal, mixes rap with Southern soul, blues and gospel. Songs like \"Tennessee\" and \"Mr. Wendal\" made it a hit, and they won two Grammys."
+  },
+  {
+    "id": "house-of-pain-house-of-pain",
+    "title": "House of Pain",
+    "artist": "House of Pain",
+    "releaseDate": "1992",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "House of Pain were an Irish-American rap group from Los Angeles led by Everlast. Their debut includes \"Jump Around\", produced by DJ Muggs of Cypress Hill, with a famous squealing horn sample. The song became a party and sports anthem, still played at stadiums."
+  },
+  {
+    "id": "kris-kross-totally-krossed-out",
+    "title": "Totally Krossed Out",
+    "artist": "Kris Kross",
+    "releaseDate": "1992",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Kris Kross were a duo of Chris Kelly and Chris Smith from Atlanta, discovered by producer Jermaine Dupri when they were 12 and 13. They wore their clothes backwards. Totally Krossed Out includes \"Jump\", which spent eight weeks at number one in the US."
+  },
+  {
     "id": "del-the-funky-homosapien-i-wish-my-brother-george-was-here",
     "title": "I Wish My Brother George Was Here",
     "artist": "Del the Funky Homosapien",
@@ -10579,6 +10739,26 @@ window.DJ_ALBUMS = [
     "history": "Fear of a Black Planet was made with the Bomb Squad, whose production layered dozens of samples into dense, chaotic noise. It includes \"Fight the Power,\" written for Spike Lee's film Do the Right Thing, and \"911 Is a Joke,\" about slow emergency responses in Black neighborhoods. In 2004, it was added to the Library of Congress's National Recording Registry."
   },
   {
+    "id": "digital-underground-sex-packets",
+    "title": "Sex Packets",
+    "artist": "Digital Underground",
+    "releaseDate": "1990",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Digital Underground were an Oakland group led by Shock G, who also performed as his alter ego Humpty Hump, with a fake nose. Sex Packets includes \"The Humpty Dance\", a funny, funky hit. Tupac Shakur was a roadie and dancer for the group before going solo."
+  },
+  {
+    "id": "mc-hammer-please-hammer-don-t-hurt-em",
+    "title": "Please Hammer, Don't Hurt 'Em",
+    "artist": "MC Hammer",
+    "releaseDate": "1990",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "MC Hammer is a rapper from Oakland famous for his energetic dancing and baggy \"Hammer pants\". This album includes \"U Can't Touch This\", built on Rick James's \"Super Freak\". It spent 21 weeks at number one in the US and became one of the best-selling rap albums ever."
+  },
+  {
     "id": "queen-latifah-all-hail-the-queen",
     "title": "All Hail the Queen",
     "artist": "Queen Latifah",
@@ -10627,6 +10807,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "N.W.A came from Compton, California, and Straight Outta Compton put West Coast gangsta rap on the map. Eazy-E helped fund their label, Ruthless Records, and Dr. Dre produced. \"F*** tha Police,\" a protest against police brutality and racial profiling, led the FBI to send a warning letter to the label. The controversy only made them more famous."
+  },
+  {
+    "id": "heavy-d-and-the-boyz-big-tyme",
+    "title": "Big Tyme",
+    "artist": "Heavy D & the Boyz",
+    "releaseDate": "1989",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Heavy D was a rapper from Mount Vernon, New York, who called himself the Overweight Lover. Big Tyme mixed rap with new jack swing and R&B, much of it produced by Teddy Riley and Marley Marl. Songs like \"We Got Our Own Thang\" and \"Somebody for Me\" made it a platinum success."
+  },
+  {
+    "id": "jungle-brothers-done-by-the-forces-of-nature",
+    "title": "Done by the Forces of Nature",
+    "artist": "Jungle Brothers",
+    "releaseDate": "1989",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jungle Brothers were a trio from Harlem and founding members of the Native Tongues collective with De La Soul and A Tribe Called Quest. Their second album mixes hip-hop with jazz, funk and Afrocentric themes. Its positive, playful style influenced alternative rap."
   },
   {
     "id": "slick-rick-the-great-adventures-of-slick-rick",
