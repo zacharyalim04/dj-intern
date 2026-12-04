@@ -7139,6 +7139,26 @@ window.DJ_ALBUMS = [
     "history": "Curtis Jackson, a former drug dealer from Queens, was shot nine times in 2000 and dropped by his label. His mixtapes caught Eminem's attention, and he signed 50 Cent to a joint deal with Dr. Dre. Get Rich or Die Tryin' tells his story of survival, and \"In da Club,\" produced by Dre, became the biggest song of 2003. The album was the year's best seller in the US."
   },
   {
+    "id": "brother-ali-shadows-on-the-sun",
+    "title": "Shadows on the Sun",
+    "artist": "Brother Ali",
+    "releaseDate": "2003",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Brother Ali is a rapper from Minneapolis who was born with albinism and converted to Islam as a teenager. Shadows on the Sun, his debut on the Rhymesayers label, produced by Ant of Atmosphere, is full of honest, personal stories. It includes \"Forest Whitaker.\""
+  },
+  {
+    "id": "talib-kweli-quality",
+    "title": "Quality",
+    "artist": "Talib Kweli",
+    "releaseDate": "2002-11-19",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Talib Kweli is a rapper from Brooklyn who formed the duo Black Star with Mos Def. Quality, his debut solo album, includes \"Get By,\" produced by a then-rising Kanye West, which became his biggest hit. His lyrics focus on politics and social issues."
+  },
+  {
     "id": "missy-elliott-under-construction",
     "title": "Under Construction",
     "artist": "Missy Elliott",
@@ -7229,6 +7249,16 @@ window.DJ_ALBUMS = [
     "history": "Busdriver is a rapper from Los Angeles known for extremely fast, tongue-twisting rhymes and his roots in the Project Blowed open-mic scene. His father, Ralph Farquhar, wrote the screenplay for the film Krush Groove. Temporary Forever mixes jazz, comedy and social criticism in a style unlike any other rapper."
   },
   {
+    "id": "people-under-the-stairs-o-s-t",
+    "title": "O.S.T.",
+    "artist": "People Under the Stairs",
+    "releaseDate": "2002",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "People Under the Stairs were Thes One and Double K, a duo from Los Angeles who made sunny, sample-based rap from their huge record collections. O.S.T. includes \"Acid Raindrops,\" one of their most beloved songs. They made all their music themselves."
+  },
+  {
     "id": "nas-stillmatic",
     "title": "Stillmatic",
     "artist": "Nas",
@@ -7237,6 +7267,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "After years of critics saying he had never matched Illmatic, Nas came back with Stillmatic, whose title deliberately recalls his debut. It includes \"Ether,\" a furious answer to Jay-Z's diss track \"Takeover\" and one of the most famous moments of their feud. \"One Mic\" and \"Got Ur Self A...\" were also highlights."
+  },
+  {
+    "id": "dilated-peoples-expansion-team",
+    "title": "Expansion Team",
+    "artist": "Dilated Peoples",
+    "releaseDate": "2001-10-23",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dilated Peoples are rappers Evidence and Rakaa with DJ Babu, a turntablist from Los Angeles. Expansion Team includes \"Worst Comes to Worst,\" built on a Bill Withers sample, and features production from DJ Premier and The Alchemist."
   },
   {
     "id": "aesop-rock-labor-days",
@@ -7287,6 +7327,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Stankonia, named after the duo's studio in Atlanta, was a wild mix of funk, rock, gospel and drum and bass. \"B.O.B.,\" short for \"Bombs Over Baghdad,\" moved at a frantic pace. \"Ms. Jackson\" is André 3000's apology to the mother of his son, singer Erykah Badu, for the breakup, and it became a number one hit."
+  },
+  {
+    "id": "jurassic-5-quality-control",
+    "title": "Quality Control",
+    "artist": "Jurassic 5",
+    "releaseDate": "2000-06-20",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Jurassic 5 are a Los Angeles crew of four rappers and two DJs, Cut Chemist and DJ Nu-Mark, known for upbeat, old-school style. Quality Control includes \"Quality Control\" and \"Twelve.\" Their routines with rappers trading lines recall 1980s hip-hop."
   },
   {
     "id": "quasimoto-the-unseen",
@@ -7429,6 +7479,16 @@ window.DJ_ALBUMS = [
     "history": "Marshall Mathers grew up poor in Detroit, moving often and being bullied as a white kid in Black neighborhoods. Dr. Dre heard his demo and signed him. The Slim Shady LP introduced his violent, cartoonish alter ego Slim Shady, and \"My Name Is\" made him a star. Its shocking lyrics sparked outrage, and it won the Grammy for Best Rap Album."
   },
   {
+    "id": "pharoahe-monch-internal-affairs",
+    "title": "Internal Affairs",
+    "artist": "Pharoahe Monch",
+    "releaseDate": "1999",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Pharoahe Monch is a rapper from Queens who was part of Organized Konfusion. Internal Affairs, his debut solo album on Rawkus, includes \"Simon Says,\" built on the theme from Godzilla, which became a club hit. He is known for complex, tongue-twisting rhymes."
+  },
+  {
     "id": "outkast-aquemini",
     "title": "Aquemini",
     "artist": "OutKast",
@@ -7517,6 +7577,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Christopher Wallace was shot and killed in Los Angeles on March 9, 1997, just 16 days before Life After Death was released. The double album, with hits like \"Hypnotize\" and \"Mo Money Mo Problems,\" became a massive success. Its title and cover, showing him beside a hearse, made it feel eerily prophetic."
+  },
+  {
+    "id": "mobb-deep-hell-on-earth",
+    "title": "Hell on Earth",
+    "artist": "Mobb Deep",
+    "releaseDate": "1996-11-19",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mobb Deep were Prodigy and Havoc from Queensbridge, New York, known for dark, menacing street rap. Hell on Earth, the follow-up to their classic The Infamous, includes \"G.O.D. Pt. III\" and features Nas, Method Man and Raekwon."
   },
   {
     "id": "lil-kim-hard-core",
@@ -7669,6 +7739,16 @@ window.DJ_ALBUMS = [
     "history": "Tupac Shakur released Me Against the World while he was in prison on a sexual abuse conviction, making him the first artist to have a number one album while incarcerated. It is one of his most reflective albums, including \"Dear Mama,\" a loving tribute to his mother, Afeni Shakur, a former Black Panther."
   },
   {
+    "id": "smif-n-wessun-dah-shinin",
+    "title": "Dah Shinin'",
+    "artist": "Smif-N-Wessun",
+    "releaseDate": "1995-01-10",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Smif-N-Wessun are Tek and Steele, a duo from Brooklyn and part of the Boot Camp Clik. Dah Shinin', produced by Da Beatminerz, mixes gritty New York rap with Jamaican slang and reggae influences. It includes \"Bucktown.\""
+  },
+  {
     "id": "dj-screw-3-n-the-mornin-part-two",
     "title": "3 'n the Mornin' (Part Two)",
     "artist": "DJ Screw",
@@ -7677,6 +7757,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "DJ Screw was a Houston DJ who invented \"chopped and screwed,\" slowing down songs and repeating parts to create a heavy, dreamy effect. He sold his tapes from his home, and fans lined up for hours to buy them. 3 'n the Mornin' (Part Two) is one of his best-known tapes. He died in 2000, and his style influenced artists worldwide."
+  },
+  {
+    "id": "group-home-livin-proof",
+    "title": "Livin' Proof",
+    "artist": "Group Home",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Group Home were Lil' Dap and Melachi the Nutcracker, rappers from Brooklyn connected to Gang Starr. Livin' Proof is entirely produced by DJ Premier, with dusty piano loops and hard drums, including \"Supa Star.\" It is loved for its production."
+  },
+  {
+    "id": "o-c-word-life",
+    "title": "Word...Life",
+    "artist": "O.C.",
+    "releaseDate": "1994-10-18",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "O.C. is a rapper from Brooklyn and a member of the Diggin' in the Crates Crew. Word...Life includes \"Time's Up,\" a famous track criticizing fake rappers. Critics praised his thoughtful, detailed lyrics, and it is considered an underground classic."
   },
   {
     "id": "the-notorious-b-i-g-ready-to-die",
@@ -7759,6 +7859,16 @@ window.DJ_ALBUMS = [
     "history": "Midnight Marauders is the third album by A Tribe Called Quest. Its cover features portraits of dozens of hip-hop figures, including the Beastie Boys, Busta Rhymes and the Notorious B.I.G. Between songs, a robotic tour guide voice offers facts. \"Electric Relaxation\" and \"Award Tour\" are among the group's best-loved songs."
   },
   {
+    "id": "black-moon-enta-da-stage",
+    "title": "Enta da Stage",
+    "artist": "Black Moon",
+    "releaseDate": "1993-10-19",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Black Moon are a Brooklyn rap group led by Buckshot, with production by Da Beatminerz. Enta da Stage is dark, gritty and jazzy, including \"Who Got da Props?\" and \"I Got Cha Opin.\" It launched the Boot Camp Clik crew."
+  },
+  {
     "id": "salt-n-pepa-very-necessary",
     "title": "Very Necessary",
     "artist": "Salt-N-Pepa",
@@ -7797,6 +7907,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Freestyle Fellowship were a Los Angeles group who came out of the Good Life Cafe open-mic scene, known for jazz-inspired improvised rapping. Innercity Griots, their second album, uses live jazz instrumentation and complex rhythms. Though little known outside underground circles, it influenced many later rappers."
+  },
+  {
+    "id": "the-coup-kill-my-landlord",
+    "title": "Kill My Landlord",
+    "artist": "The Coup",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Coup are a rap group from Oakland led by Boots Riley, known for radical political lyrics about poverty, capitalism and workers' rights. Kill My Landlord, their debut album, mixes funk beats with sharp humor. Riley later directed the film Sorry to Bother You."
   },
   {
     "id": "dr-dre-the-chronic",
@@ -7867,6 +7987,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Geto Boys were from Houston's Fifth Ward and helped bring Southern rap to national attention. \"Mind Playing Tricks on Me\" is a haunting song about paranoia and guilt. The album's cover shows member Bushwick Bill on a hospital gurney after he lost his eye in a shooting."
+  },
+  {
+    "id": "leaders-of-the-new-school-a-future-without-a-past",
+    "title": "A Future Without a Past...",
+    "artist": "Leaders of the New School",
+    "releaseDate": "1991",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Leaders of the New School were a rap group from Long Island whose loudest member, Busta Rhymes, later became a superstar. Their debut album is energetic and playful, and they also appeared on A Tribe Called Quest's famous posse cut \"Scenario.\""
+  },
+  {
+    "id": "brand-nubian-one-for-all",
+    "title": "One for All",
+    "artist": "Brand Nubian",
+    "releaseDate": "1990-12-04",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Brand Nubian are a rap group from New Rochelle, New York, led by Grand Puba, whose lyrics draw on the teachings of the Five Percent Nation. One for All includes \"Slow Down,\" which samples Edie Brickell's \"What I Am.\" It is considered a golden-age classic."
   },
   {
     "id": "ice-cube-amerikkka-s-most-wanted",
@@ -7949,6 +8089,16 @@ window.DJ_ALBUMS = [
     "history": "N.W.A came from Compton, California, and Straight Outta Compton put West Coast gangsta rap on the map. Eazy-E helped fund their label, Ruthless Records, and Dr. Dre produced. \"F*** tha Police,\" a protest against police brutality and racial profiling, led the FBI to send a warning letter to the label. The controversy only made them more famous."
   },
   {
+    "id": "slick-rick-the-great-adventures-of-slick-rick",
+    "title": "The Great Adventures of Slick Rick",
+    "artist": "Slick Rick",
+    "releaseDate": "1988-11-01",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Slick Rick is a rapper born in London who moved to the Bronx as a child, known for his eyepatch, gold chains and British accent. His debut album is full of storytelling raps, including \"Children's Story,\" one of the most sampled songs in hip-hop."
+  },
+  {
     "id": "public-enemy-it-takes-a-nation-of-millions-to-hold-us-back",
     "title": "It Takes a Nation of Millions to Hold Us Back",
     "artist": "Public Enemy",
@@ -7957,6 +8107,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Public Enemy, led by Chuck D, wanted to be the voice of Black America. Their production team, the Bomb Squad, built dense, chaotic beats from dozens of samples, sirens and noise. Songs like \"Don't Believe the Hype\" and \"Black Steel in the Hour of Chaos\" tackle the media, racism and prisons. The album is often called the greatest political hip-hop record ever made."
+  },
+  {
+    "id": "big-daddy-kane-long-live-the-kane",
+    "title": "Long Live the Kane",
+    "artist": "Big Daddy Kane",
+    "releaseDate": "1988-06-21",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Big Daddy Kane is a rapper from Brooklyn and a member of the Juice Crew, known for smooth style and lightning-fast rhymes. Long Live the Kane, produced by Marley Marl, includes \"Ain't No Half-Steppin'\" and \"Raw.\" He is considered one of the greatest lyricists of rap's golden age."
+  },
+  {
+    "id": "epmd-strictly-business",
+    "title": "Strictly Business",
+    "artist": "EPMD",
+    "releaseDate": "1988-06-07",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "EPMD are Erick Sermon and Parrish Smith from Brentwood, Long Island, whose name means \"Erick and Parrish Making Dollars.\" Strictly Business, their debut, built laid-back funk beats from samples of Eric Clapton, Zapp and others. Its relaxed style influenced much of 1990s rap."
   },
   {
     "id": "mc-lyte-lyte-as-a-rock",
