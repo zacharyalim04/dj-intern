@@ -18489,6 +18489,16 @@ window.DJ_ALBUMS = [
     "history": "Peso Pluma is from Zapopan, Jalisco, and helped bring corridos tumbados, a mix of Mexican regional music with hip-hop and trap, to a global audience. Éxodo is a double album with collaborations including Cardi B, Anitta and Quavo. It followed his breakthrough album Génesis."
   },
   {
+    "id": "young-miko-att",
+    "title": "att.",
+    "artist": "Young Miko",
+    "releaseDate": "2024-04-19",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Young Miko is a rapper from Añasco, Puerto Rico, who worked as a tattoo artist before releasing music. Openly queer, she became one of the leading women in Latin trap and reggaeton. att., her debut album, includes \"Offline\" and \"Wiggy.\""
+  },
+  {
     "id": "shakira-las-mujeres-ya-no-lloran",
     "title": "Las Mujeres Ya No Lloran",
     "artist": "Shakira",
@@ -18507,6 +18517,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Orquídeas, meaning \"orchids,\" the national flower of Colombia, is Kali Uchis's second Spanish-language album. It mixes reggaeton, bolero, house and R&B, and includes \"Igual que un Ángel\" with Peso Pluma. It debuted in the top five of the Billboard 200."
+  },
+  {
+    "id": "liniker-caju",
+    "title": "Caju",
+    "artist": "Liniker",
+    "releaseDate": "2024",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Liniker is a Brazilian singer from Araraquara, São Paulo, who became the first transgender artist to win a Latin Grammy. Caju is a long, rich album mixing MPB, soul, samba and pop, with lush horns and strings. Critics called it one of the best Brazilian albums of the year."
   },
   {
     "id": "bad-bunny-nadie-sabe-lo-que-va-a-pasar-manana",
@@ -18657,6 +18677,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "The title of MOTOMAMI combines \"moto\" and \"mami,\" representing two sides of Rosalía: speed and strength, and vulnerability. The album jumps from reggaeton and bachata to jazz and experimental noise. She performed songs in a tour filmed vertically like TikTok videos. It won the Latin Grammy for Album of the Year and was praised as one of the boldest pop albums of the decade."
+  },
+  {
+    "id": "los-bitchos-let-the-festivities-begin",
+    "title": "Let the Festivities Begin!",
+    "artist": "Los Bitchos",
+    "releaseDate": "2022-02-25",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Los Bitchos are a London band with members from Uruguay, Australia, Sweden and England. Their debut album, produced by Alex Kapranos of Franz Ferdinand, is mostly instrumental and mixes cumbia, surf rock and Turkish psychedelia. It is fun, party-ready music."
   },
   {
     "id": "sebastian-yatra-dharma",
@@ -18897,6 +18927,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Sessa is a São Paulo singer and guitarist. Grandeza is a quiet, intimate album of nylon-string guitar, soft percussion and female backing vocals, recalling 1970s Brazilian music. It earned international praise from indie music critics."
+  },
+  {
+    "id": "ed-maverick-mix-pa-llorar-en-tu-cuarto",
+    "title": "Mix Pa Llorar en Tu Cuarto",
+    "artist": "Ed Maverick",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ed Maverick is Eduardo Hernández from Chihuahua, Mexico, who became famous as a teenager after his song \"Fuentes de Ortiz\" went viral. Mix Pa Llorar en Tu Cuarto, meaning \"mix to cry in your room,\" is a collection of sad acoustic songs about love and loneliness."
   },
   {
     "id": "bad-bunny-x-100pre",
@@ -19397,6 +19437,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Aventura were four young men from the Bronx of Dominican descent who modernized bachata by mixing it with R&B and hip-hop and singing in Spanglish. We Broke the Rules includes \"Obsesión,\" which became a massive hit in Europe and Latin America. Singer Romeo Santos later became a solo star."
+  },
+  {
+    "id": "tego-calderon-el-abayarde",
+    "title": "El Abayarde",
+    "artist": "Tego Calderón",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tego Calderón is an Afro-Puerto Rican rapper from Santurce. El Abayarde mixes reggaeton with salsa, bomba and hip-hop, with lyrics about race and Black pride. It was hugely influential in reggaeton's early days and he later acted in Fast & Furious films."
   },
   {
     "id": "bebel-gilberto-tanto-tempo",
@@ -19967,6 +20017,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Fania All-Stars were a supergroup of salsa musicians from Fania Records, including Willie Colón, Héctor Lavoe and Ray Barretto. Their 1971 concert at the Cheetah club in New York was filmed for the documentary Our Latin Thing, which helped spread salsa around the world. The live album captures the excitement of that night."
+  },
+  {
+    "id": "jards-macale-jards-macale",
+    "title": "Jards Macalé",
+    "artist": "Jards Macalé",
+    "releaseDate": "1972",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jards Macalé is a Brazilian singer and guitarist from Rio de Janeiro who worked with Caetano Veloso on his album Transa. His self-titled album is a raw, intense mix of samba, rock and blues recorded with just a trio. It is now considered a hidden classic of Brazilian music."
   },
   {
     "id": "victor-jara-el-derecho-de-vivir-en-paz",
