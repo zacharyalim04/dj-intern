@@ -21849,6 +21849,26 @@ window.DJ_ALBUMS = [
     "history": "Julius Hemphill was an American saxophonist and composer from Fort Worth, Texas, who later co-founded the World Saxophone Quartet. Dogon A.D., first released on his own label, mixes free jazz with Texas blues and funk, with Abdul Wadud's cello in place of a bass. It became an influential cult record."
   },
   {
+    "id": "funk-inc-chicken-lickin",
+    "title": "Chicken Lickin'",
+    "artist": "Funk Inc.",
+    "releaseDate": "1972",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Funk Inc. were an American jazz-funk band from Indianapolis, built around organist Bobby Watley and saxophonist Gene Barr. Chicken Lickin' was recorded for Prestige and mixes soul jazz with heavy funk drums and covers of soul hits. Its tough grooves were later sampled by hip-hop producers."
+  },
+  {
+    "id": "jimmy-smith-root-down",
+    "title": "Root Down",
+    "artist": "Jimmy Smith",
+    "releaseDate": "1972",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jimmy Smith was an American jazz organist from Pennsylvania who made the Hammond organ a major jazz instrument. Root Down was recorded live in Los Angeles with a funky young band. Its tracks, especially \"Root Down (and Get It)\", were later sampled by the Beastie Boys for their song \"Root Down\"."
+  },
+  {
     "id": "alice-coltrane-journey-in-satchidananda",
     "title": "Journey in Satchidananda",
     "artist": "Alice Coltrane",
@@ -22039,6 +22059,56 @@ window.DJ_ALBUMS = [
     "history": "The Thad Jones/Mel Lewis Orchestra was a big band led by trumpeter and composer Thad Jones and drummer Mel Lewis. It played every Monday night at the Village Vanguard in New York, a tradition that continues today. Consummation, released by Blue Note, includes Jones's beautiful ballad \"A Child Is Born\"."
   },
   {
+    "id": "rusty-bryant-soul-liberation",
+    "title": "Soul Liberation",
+    "artist": "Rusty Bryant",
+    "releaseDate": "1970",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Rusty Bryant was an American saxophonist from Columbus, Ohio, who played rhythm and blues and soul jazz. Soul Liberation was recorded for Prestige with a funky organ-and-guitar band, and mixes jazz with hard funk grooves. It became a favorite of rare-groove DJs and hip-hop producers looking for breaks."
+  },
+  {
+    "id": "grant-green-alive",
+    "title": "Alive!",
+    "artist": "Grant Green",
+    "releaseDate": "1970",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grant Green was an American jazz guitarist from St. Louis, known for his clean, bluesy single-note lines. Alive! was recorded live at the Cliché Lounge in Newark, New Jersey, and mixes soul jazz with funk, including a version of Kool & the Gang's \"Let the Music Take Your Mind\". It is a favorite of funk and rare-groove fans."
+  },
+  {
+    "id": "lou-donaldson-everything-i-play-is-funky",
+    "title": "Everything I Play Is Funky",
+    "artist": "Lou Donaldson",
+    "releaseDate": "1970",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lou Donaldson is an American alto saxophonist from North Carolina who played bebop with Blue Note in the 1950s and later turned to soul jazz. Everything I Play Is Funky mixes jazz with funky drums and organ, and the title track became popular with hip-hop producers, who sampled it many times."
+  },
+  {
+    "id": "idris-muhammad-black-rhythm-revolution",
+    "title": "Black Rhythm Revolution!",
+    "artist": "Idris Muhammad",
+    "releaseDate": "1970",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Idris Muhammad was an American jazz drummer from New Orleans who played on many soul and jazz records, with a deep, funky groove. Black Rhythm Revolution! was his first album as a leader, recorded for Prestige, and mixes jazz with funk and New Orleans rhythms. It later became a favorite of rare-groove collectors."
+  },
+  {
+    "id": "melvin-sparks-sparks",
+    "title": "Sparks!",
+    "artist": "Melvin Sparks",
+    "releaseDate": "1970",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Melvin Sparks was an American jazz and funk guitarist from Houston who played with Lou Donaldson, Jack McDuff and other organ groups. Sparks! was his first album as a leader, recorded for Prestige, and mixes soul jazz with funky guitar riffs. He became a respected figure in soul jazz and later jam-band circles."
+  },
+  {
     "id": "miles-davis-in-a-silent-way",
     "title": "In a Silent Way",
     "artist": "Miles Davis",
@@ -22147,6 +22217,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Leon Thomas was an American jazz singer from Illinois famous for a yodeling style inspired by African Pygmy music. After singing on Pharoah Sanders's \"The Creator Has a Master Plan\", he recorded this debut for Flying Dutchman. It mixes spiritual jazz with blues and includes his own version of that song."
+  },
+  {
+    "id": "jimmy-mcgriff-electric-funk",
+    "title": "Electric Funk",
+    "artist": "Jimmy McGriff",
+    "releaseDate": "1969",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jimmy McGriff was an American jazz organist from Philadelphia, known for bluesy, gospel-flavored grooves. Electric Funk was recorded for Blue Note with big-band horns arranged by Horace Ott, and mixes soul jazz with hard funk rhythms. Its punchy tracks became favorites of DJs and samplers."
+  },
+  {
+    "id": "gene-ammons-the-boss-is-back",
+    "title": "The Boss Is Back!",
+    "artist": "Gene Ammons",
+    "releaseDate": "1969",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gene Ammons was an American tenor saxophonist from Chicago known as \"Jug\", famous for his big, warm, bluesy sound. The Boss Is Back! was his first album after years in prison and was recorded for Prestige. Its soulful ballads and blues grooves showed he had lost none of his power."
   },
   {
     "id": "louis-armstrong-what-a-wonderful-world",
@@ -22577,6 +22667,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Richard \"Groove\" Holmes was an American jazz organist from New Jersey, known for his huge, walking bass lines played on the Hammond organ's foot pedals. Soul Message is a soulful, bluesy album with guitar and drums, and its version of \"Misty\" became a surprise hit on jazz and pop radio."
+  },
+  {
+    "id": "big-john-patton-let-em-roll",
+    "title": "Let 'Em Roll",
+    "artist": "Big John Patton",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Big John Patton was an American jazz organist from Kansas City who played with Lou Donaldson before recording for Blue Note. Let 'Em Roll features Bobby Hutcherson on vibraphone and Grant Green on guitar, an unusual mix with the organ. Its relaxed, grooving sound is a highlight of Blue Note's soul-jazz era."
   },
   {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
