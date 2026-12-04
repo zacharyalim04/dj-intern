@@ -9269,6 +9269,16 @@ window.DJ_ALBUMS = [
     "history": "Milli Vanilli were a pop duo of Rob Pilatus and Fab Morvan, created by German producer Frank Farian. Their album sold millions and won them the Grammy for Best New Artist. In 1990 it was revealed that they had not sung on the record at all, and their Grammy was taken away, one of pop's biggest scandals."
   },
   {
+    "id": "belinda-carlisle-runaway-horses",
+    "title": "Runaway Horses",
+    "artist": "Belinda Carlisle",
+    "releaseDate": "1989",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Belinda Carlisle is an American singer from California who first found fame as the singer of the punk-pop band the Go-Go's. Runaway Horses includes \"Leave a Light On\", with slide guitar by George Harrison, and \"Summer Rain\". It was especially popular in Britain and Europe, where it produced several hit singles."
+  },
+  {
     "id": "roxette-look-sharp",
     "title": "Look Sharp!",
     "artist": "Roxette",
@@ -9367,6 +9377,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Martika is an American singer from Los Angeles with Cuban parents who started as a child actress on the TV show Kids Incorporated. Her debut includes \"Toy Soldiers\", a song about drug addiction that reached number one in the US, and a cover of Carole King's \"I Feel the Earth Move\"."
+  },
+  {
+    "id": "kylie-minogue-kylie",
+    "title": "Kylie",
+    "artist": "Kylie Minogue",
+    "releaseDate": "1988",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kylie Minogue is an Australian singer and actress from Melbourne who first became famous on the soap opera Neighbours. Kylie was her debut album, produced by Stock Aitken Waterman, and includes \"I Should Be So Lucky\" and \"The Loco-Motion\". It was a huge seller in Britain and launched her long career as a pop star."
+  },
+  {
+    "id": "brother-beyond-get-even",
+    "title": "Get Even",
+    "artist": "Brother Beyond",
+    "releaseDate": "1988",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Brother Beyond were an English pop band from London. Get Even includes \"The Harder I Try\", produced by Stock Aitken Waterman after the band won an auction for their services, which became a big hit in Britain. Their polished dance-pop made them teen favorites in the late 1980s."
   },
   {
     "id": "george-michael-faith",
@@ -9519,6 +9549,66 @@ window.DJ_ALBUMS = [
     "history": "Basia Trzetrzelewska is a Polish singer who moved to Britain and sang with the jazzy pop band Matt Bianco before going solo. Time and Tide was her debut solo album, mixing pop with bossa nova, jazz and soft rhythms, much of it written with keyboardist Danny White. It sold well in America and Japan."
   },
   {
+    "id": "mel-and-kim-f-l-m",
+    "title": "F.L.M.",
+    "artist": "Mel & Kim",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mel & Kim were an English pop duo of sisters Mel and Kim Appleby from London. F.L.M., short for fun, love and money, was their only album, produced by Stock Aitken Waterman. It includes \"Respectable\", a number-one hit in Britain. Sadly, Mel died of cancer in 1990, and Kim later had a solo career."
+  },
+  {
+    "id": "breathe-all-that-jazz",
+    "title": "All That Jazz",
+    "artist": "Breathe",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Breathe were an English pop band from London led by singer David Glasper, known for smooth, soft pop ballads. All That Jazz was their debut album and includes \"Hands to Heaven\", a gentle ballad that became a big hit in America, reaching number two. They had more success in the United States than at home."
+  },
+  {
+    "id": "curiosity-killed-the-cat-keep-your-distance",
+    "title": "Keep Your Distance",
+    "artist": "Curiosity Killed the Cat",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Curiosity Killed the Cat were an English pop band from London led by the stylish singer Ben Volpeliere-Pierrot, known for jazzy, funky pop. Keep Your Distance was their debut album and reached number one in Britain, with singles like \"Down to Earth\" and \"Misfit\". Andy Warhol appeared in one of their videos."
+  },
+  {
+    "id": "living-in-a-box-living-in-a-box",
+    "title": "Living in a Box",
+    "artist": "Living in a Box",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Living in a Box were an English pop band from Sheffield, led by singer Richard Darbyshire. Their debut album includes the title song, a catchy synth-funk hit about feeling trapped, which reached the top five in Britain and became a hit in America. They followed it with \"Blow the House Down\" and \"Room in Your Heart\"."
+  },
+  {
+    "id": "hue-and-cry-seduced-and-abandoned",
+    "title": "Seduced and Abandoned",
+    "artist": "Hue and Cry",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hue and Cry are a Scottish pop duo of brothers Pat and Greg Kane from Coatbridge, known for jazzy, soulful pop with political lyrics. Seduced and Abandoned was their debut album and includes \"Labour of Love\", a hit that mixed a catchy love song with criticism of Thatcher-era politics."
+  },
+  {
+    "id": "the-christians-the-christians",
+    "title": "The Christians",
+    "artist": "The Christians",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Christians were an English pop and soul band from Liverpool, built around brothers Garry, Roger and Russell Christian with songwriter Henry Priestman. Their debut album includes \"Forgotten Town\", \"Hooverville\" and \"Ideal World\" and became one of the best-selling debut albums of its time on Island Records."
+  },
+  {
     "id": "xtc-skylarking",
     "title": "Skylarking",
     "artist": "XTC",
@@ -9587,6 +9677,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "The Bangles were an American band from Los Angeles led by singers Susanna Hoffs and Vicki Peterson, who started in the 1960s-influenced Paisley Underground scene. Different Light includes \"Manic Monday\", written by Prince, and \"Walk Like an Egyptian\", which became a US number one."
+  },
+  {
+    "id": "five-star-silk-and-steel",
+    "title": "Silk & Steel",
+    "artist": "Five Star",
+    "releaseDate": "1986",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Five Star were an English pop and R&B group of five siblings from the Pearson family of Romford, Essex, managed by their father. Silk & Steel includes \"System Addict\", \"Can't Wait Another Minute\" and \"Rain or Shine\" and reached number one in Britain. They were among the most popular British pop acts of the mid-1980s."
   },
   {
     "id": "kate-bush-hounds-of-love",
@@ -9697,6 +9797,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Scritti Politti began as a political post-punk band led by Green Gartside before turning to glossy pop. Cupid & Psyche 85 mixes sophisticated synth-pop, funk and R&B with very polished production and clever lyrics. It includes \"Wood Beez\" and \"Perfect Way\", which Miles Davis later covered."
+  },
+  {
+    "id": "dead-or-alive-youthquake",
+    "title": "Youthquake",
+    "artist": "Dead or Alive",
+    "releaseDate": "1985",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dead or Alive were an English band from Liverpool led by the flamboyant singer Pete Burns. Youthquake was produced by Stock Aitken Waterman and includes \"You Spin Me Round (Like a Record)\", a fast, pounding dance-pop hit that reached number one in Britain. The song became one of the defining hits of the 1980s."
   },
   {
     "id": "madonna-like-a-virgin",
