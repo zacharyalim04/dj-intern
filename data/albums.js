@@ -13149,6 +13149,26 @@ window.DJ_ALBUMS = [
     "history": "Cindy Lee is the drag persona of Canadian musician Patrick Flegel, formerly of the band Women. Diamond Jubilee, a two-hour album of hazy 1960s-style pop, was first released only as a free download and on YouTube, avoiding streaming services. Critics named it among the year's best."
   },
   {
+    "id": "mannequin-pussy-i-got-heaven",
+    "title": "I Got Heaven",
+    "artist": "Mannequin Pussy",
+    "releaseDate": "2024-03-01",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mannequin Pussy are a punk band from Philadelphia led by singer and guitarist Marisa Dabice. I Got Heaven moves between screaming hardcore punk and soft, dreamy indie rock, with lyrics about desire, faith and anger. Many critics named it one of the best albums of 2024."
+  },
+  {
+    "id": "mk-gee-two-star-and-the-dream-police",
+    "title": "Two Star & the Dream Police",
+    "artist": "Mk.gee",
+    "releaseDate": "2024-02-02",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mk.gee is Michael Gordon, a singer and guitarist from New Jersey. Two Star & the Dream Police is a hazy album with a strange, muffled guitar sound inspired by 1980s pop and rock. Justin Bieber and Eric Clapton praised him, and it made him one of the most talked-about new artists of 2024."
+  },
+  {
     "id": "mitski-the-land-is-inhospitable-and-so-are-we",
     "title": "The Land Is Inhospitable and So Are We",
     "artist": "Mitski",
@@ -13157,6 +13177,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Mitski made The Land Is Inhospitable and So Are We with an orchestra and choir, drawing on American country and folk. The songs are about love and the harshness of the world. \"My Love Mine All Mine,\" a gentle ballad about wanting to leave her love behind as a gift, went viral on TikTok and became her first song to enter the Billboard Hot 100."
+  },
+  {
+    "id": "feeble-little-horse-girl-with-fish",
+    "title": "Girl with Fish",
+    "artist": "Feeble Little Horse",
+    "releaseDate": "2023-06-09",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Feeble Little Horse are a band from Pittsburgh known for mixing noisy, distorted guitars with sweet, catchy melodies sung by Lydia Slocum. Girl with Fish, released on Saddle Creek, is short and full of surprises, mixing shoegaze, pop and glitchy sounds."
+  },
+  {
+    "id": "the-lemon-twigs-everything-harmony",
+    "title": "Everything Harmony",
+    "artist": "The Lemon Twigs",
+    "releaseDate": "2023-05-05",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Lemon Twigs are brothers Brian and Michael D'Addario from Long Island, New York, who were child actors before forming the band. Everything Harmony is a gentle album inspired by 1960s and 1970s pop, like the Beach Boys and Simon & Garfunkel, full of rich harmonies."
   },
   {
     "id": "wednesday-rat-saw-god",
@@ -13179,6 +13219,16 @@ window.DJ_ALBUMS = [
     "history": "boygenius is a band of three singer-songwriters, Julien Baker, Phoebe Bridgers and Lucy Dacus, who first teamed up in 2018. The Record shows their close friendship, with each singing lead and harmonizing on others' songs. They posed for a Rolling Stone cover recreating a famous Nirvana photo. The album won three Grammys, including Best Alternative Music Album."
   },
   {
+    "id": "weyes-blood-and-in-the-darkness-hearts-aglow",
+    "title": "And in the Darkness, Hearts Aglow",
+    "artist": "Weyes Blood",
+    "releaseDate": "2022-11-18",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Weyes Blood is Natalie Mering, a singer-songwriter from California known for lush, 1970s-style soft rock. And in the Darkness, Hearts Aglow is the second part of a planned trilogy that began with Titanic Rising. It is about loneliness and connection in a troubled world."
+  },
+  {
     "id": "alvvays-blue-rev",
     "title": "Blue Rev",
     "artist": "Alvvays",
@@ -13187,6 +13237,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Alvvays are a Toronto band led by Molly Rankin, whose father was a member of the famous Canadian folk group the Rankin Family. While making Blue Rev, a thief stole a recorder holding their demos, and a flood damaged their equipment. The band recorded the songs largely in quick live takes, creating a dense, shoegaze-tinged pop record."
+  },
+  {
+    "id": "julia-jacklin-pre-pleasure",
+    "title": "Pre Pleasure",
+    "artist": "Julia Jacklin",
+    "releaseDate": "2022-08-26",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Julia Jacklin is a singer-songwriter from the Blue Mountains near Sydney, Australia. Pre Pleasure, recorded in Montreal, is about religion, sex and relationships, mixing soft folk with indie rock. It includes \"I Was Neon\" and \"Love, Try Not to Let Go.\""
   },
   {
     "id": "beabadoobee-beatopia",
@@ -13199,6 +13259,16 @@ window.DJ_ALBUMS = [
     "history": "beabadoobee is Bea Kristi, born in the Philippines and raised in London. She became known when her song \"Coffee\" was sampled in the viral hit \"Death Bed.\" Beatopia is named after an imaginary world she created when she was seven, and \"Glue Song\" became a hit on TikTok."
   },
   {
+    "id": "black-midi-hellfire",
+    "title": "Hellfire",
+    "artist": "black midi",
+    "releaseDate": "2022-07-15",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "black midi were a London band who met at the BRIT School, known for wild, complex rock mixing jazz, prog and noise. Hellfire is a concept album of dark stories narrated by strange characters, with singer Geordie Greep's dramatic voice. The band broke up in 2024."
+  },
+  {
     "id": "momma-household-name",
     "title": "Household Name",
     "artist": "Momma",
@@ -13209,6 +13279,16 @@ window.DJ_ALBUMS = [
     "history": "Momma are a band led by Etta Friedman and Allegra Weingarten, who met as teenagers in Los Angeles. Household Name, released on Polyvinyl, is fuzzy guitar rock inspired by 1990s alternative bands. Its lyrics joke about wanting to become famous rock stars."
   },
   {
+    "id": "ethel-cain-preacher-s-daughter",
+    "title": "Preacher's Daughter",
+    "artist": "Ethel Cain",
+    "releaseDate": "2022-05-12",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ethel Cain is Hayden Anhedönia, a singer from Florida raised in a Southern Baptist church. Preacher's Daughter is a long, dark concept album about a girl who runs away from her small Southern town, mixing slow rock, gospel and ambient music. It became a cult favorite online."
+  },
+  {
     "id": "wet-leg-wet-leg",
     "title": "Wet Leg",
     "artist": "Wet Leg",
@@ -13217,6 +13297,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Rhian Teasdale and Hester Chambers met at college on the Isle of Wight, and formed Wet Leg after a ride on a Ferris wheel. Their debut single \"Chaise Longue,\" full of deadpan humor and innuendo, went viral. Their self-titled album topped the UK charts and won two Grammys."
+  },
+  {
+    "id": "nilufer-yanya-painless",
+    "title": "Painless",
+    "artist": "Nilüfer Yanya",
+    "releaseDate": "2022-03-04",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Nilüfer Yanya is a London singer and guitarist of Turkish, Irish and Barbadian heritage. Painless is a moody indie rock album with tense, looping guitars and electronic beats, including \"Stabilise\" and \"Midnight Sun.\" Critics called it a big step forward from her debut."
   },
   {
     "id": "big-thief-dragon-new-warm-mountain-i-believe-in-you",
@@ -13237,6 +13327,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Black Country, New Road are a large group of friends from the Cambridge area who play rock with saxophone, violin and piano. Ants from Up There is full of references to the Concorde airplane as a symbol of something beautiful but lost. Four days before its release, singer Isaac Wood announced he was leaving the band for mental health reasons, which made the album feel like a farewell."
+  },
+  {
+    "id": "yard-act-the-overload",
+    "title": "The Overload",
+    "artist": "Yard Act",
+    "releaseDate": "2022-01-21",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Yard Act are a band from Leeds, England, whose singer James Smith half-speaks funny, sharp lyrics about British life. The Overload is a post-punk album about money, class and modern society. It reached number two in the UK and was nominated for the Mercury Prize."
   },
   {
     "id": "lomelda-hannah",
@@ -13269,6 +13369,16 @@ window.DJ_ALBUMS = [
     "history": "Wednesday are a band from Asheville, North Carolina, led by Karly Hartzman. Twin Plagues mixes loud shoegaze guitars with country twang and stories of Southern small-town life. It built the following that made their next album, Rat Saw God, a breakthrough."
   },
   {
+    "id": "pom-pom-squad-death-of-a-cheerleader",
+    "title": "Death of a Cheerleader",
+    "artist": "Pom Pom Squad",
+    "releaseDate": "2021-06-25",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pom Pom Squad is a band led by Mia Berrin from New York, who describes her music as \"quiet grrrl\" rock. Death of a Cheerleader mixes punk, grunge and 1950s and 1960s girl-group pop with lyrics about queer love and growing up. It includes a cover of \"Crimson and Clover.\""
+  },
+  {
     "id": "japanese-breakfast-jubilee",
     "title": "Jubilee",
     "artist": "Japanese Breakfast",
@@ -13277,6 +13387,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Michelle Zauner's mother died of cancer in 2014, and her first albums as Japanese Breakfast dealt with grief. After writing a bestselling memoir, Crying in H Mart, about her Korean American family, food and loss, she made Jubilee as an album about joy. It earned two Grammy nominations, including Best New Artist."
+  },
+  {
+    "id": "dry-cleaning-new-long-leg",
+    "title": "New Long Leg",
+    "artist": "Dry Cleaning",
+    "releaseDate": "2021-04-02",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Dry Cleaning are a London band whose singer, Florence Shaw, speaks her lyrics instead of singing, in a calm, deadpan voice. New Long Leg, produced by John Parish, mixes post-punk guitars with her funny, strange observations about everyday life. It reached the top five in the UK."
   },
   {
     "id": "cassandra-jenkins-an-overview-on-phenomenal-nature",
@@ -13307,6 +13427,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Black Country, New Road are a seven-piece band from London who mix post-punk, klezmer and jazz. For the First Time, their debut, has six long songs with Isaac Wood's anxious, spoken vocals. It was nominated for the Mercury Prize."
+  },
+  {
+    "id": "shame-drunk-tank-pink",
+    "title": "Drunk Tank Pink",
+    "artist": "Shame",
+    "releaseDate": "2021-01-15",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Shame are a band from South London who formed as teenagers at a pub in Brixton. Drunk Tank Pink, named after a color said to calm people down, is about the anxiety singer Charlie Steen felt after years of touring. It mixes post-punk with funk and angular guitar."
   },
   {
     "id": "taylor-swift-evermore",
@@ -13389,6 +13519,26 @@ window.DJ_ALBUMS = [
     "history": "Waxahatchee is Katie Crutchfield from Birmingham, Alabama, named after a creek near her home. She made Saint Cloud after getting sober, and it moved from her earlier punk sound to warm Americana. \"Fire\" and \"Lilacs\" became favorites, and many critics named it among the best albums of 2020."
   },
   {
+    "id": "sorry-925",
+    "title": "925",
+    "artist": "Sorry",
+    "releaseDate": "2020-03-27",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sorry are a London band led by childhood friends Asha Lorenz and Louis O'Bryen. 925, their debut album on Domino, mixes grunge, jazz and trip-hop with dry, sarcastic lyrics about city life and relationships. Critics praised its moody, unusual sound."
+  },
+  {
+    "id": "porridge-radio-every-bad",
+    "title": "Every Bad",
+    "artist": "Porridge Radio",
+    "releaseDate": "2020-03-13",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Porridge Radio are a band from Brighton, England, led by Dana Margolin, who repeats lines over and over until they become intense and emotional. Every Bad is raw indie rock about anxiety and relationships. It was nominated for the Mercury Prize."
+  },
+  {
     "id": "tame-impala-the-slow-rush",
     "title": "The Slow Rush",
     "artist": "Tame Impala",
@@ -13437,6 +13587,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Florist is a band led by Emily Sprague from upstate New York. After her mother died, Sprague moved to Los Angeles and recorded Emily Alone entirely by herself. It is a quiet folk album about grief, nature and loneliness."
+  },
+  {
+    "id": "crumb-jinx",
+    "title": "Jinx",
+    "artist": "Crumb",
+    "releaseDate": "2019-06-14",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Crumb are a band that formed at Tufts University near Boston, led by singer Lila Ramani, and later moved to Brooklyn. Jinx, their debut album, mixes psychedelic rock, jazz and dreamy pop. Their hazy sound made them popular online and on streaming services."
+  },
+  {
+    "id": "faye-webster-atlanta-millionaires-club",
+    "title": "Atlanta Millionaires Club",
+    "artist": "Faye Webster",
+    "releaseDate": "2019-05-24",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Faye Webster is a singer-songwriter and photographer from Atlanta who grew up around the city's rap scene. Atlanta Millionaires Club mixes indie folk, R&B and pedal steel guitar, including \"Kingston,\" which later went viral. Her calm, funny songs made her an indie favorite."
   },
   {
     "id": "horse-jumper-of-love-so-divine",
@@ -13557,6 +13727,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Hovvdy are Charlie Martin and Will Taylor, two drummers from Austin, Texas, who decided to start a band together where they would trade off singing and songwriting. Cranberry is a soft, warm album of hazy guitar and hushed vocals, sometimes called \"pillowcore.\" Their songs focus on friendship, home and everyday moments."
+  },
+  {
+    "id": "khruangbin-con-todo-el-mundo",
+    "title": "Con Todo el Mundo",
+    "artist": "Khruangbin",
+    "releaseDate": "2018-01-26",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Khruangbin are a trio from Houston, Texas, whose name means \"airplane\" in Thai. Their music is inspired by 1960s and 1970s Thai funk and music from around the world. Con Todo el Mundo, mostly instrumental, includes \"Maria También\" and \"Evan Finds the Third Room.\""
   },
   {
     "id": "hovvdy-heavy-lifter",
