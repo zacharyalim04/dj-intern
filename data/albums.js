@@ -5509,6 +5509,16 @@ window.DJ_ALBUMS = [
     "history": "Ice Spice is a rapper from the Bronx, New York, known for her calm flow and orange curly hair. She became famous with \"Munch (Feelin' U)\" and worked with Taylor Swift and Nicki Minaj. Y2K!, her debut album, includes \"Think U the Shit (Fart).\""
   },
   {
+    "id": "21-savage-american-dream",
+    "title": "American Dream",
+    "artist": "21 Savage",
+    "releaseDate": "2024-01-12",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "21 Savage is a rapper from Atlanta. In 2019, he was arrested by immigration officials, revealing he was born in London. American Dream, released after his immigration case was settled, is about his life story, and includes \"Redrum\" and \"Should've Wore a Bonnet.\""
+  },
+  {
     "id": "mike-burning-desire",
     "title": "Burning Desire",
     "artist": "MIKE",
@@ -5557,6 +5567,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Lil Yachty is a rapper from Atlanta known for playful, bubbly songs like \"One Night.\" Let's Start Here. shocked fans by switching to psychedelic rock inspired by Pink Floyd, with live bands and singers. Many critics who had dismissed him called it a brave reinvention."
+  },
+  {
+    "id": "metro-boomin-heroes-and-villains",
+    "title": "Heroes & Villains",
+    "artist": "Metro Boomin",
+    "releaseDate": "2022-12-02",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Metro Boomin is a producer from St. Louis known for the tag \"If Young Metro don't trust you, I'm gon' shoot you.\" Heroes & Villains features The Weeknd, 21 Savage, Future and others, including \"Creepin'\" and \"Superhero (Heroes & Villains).\" It debuted at number one."
   },
   {
     "id": "jid-the-forever-story",
@@ -5617,6 +5637,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Latto is a rapper from Atlanta who first appeared on the reality show The Rap Game as a teenager. She changed her name from Mulatto after criticism. 777 includes \"Big Energy,\" which samples Tom Tom Club's \"Genius of Love\" and became a top ten hit."
+  },
+  {
+    "id": "lil-durk-7220",
+    "title": "7220",
+    "artist": "Lil Durk",
+    "releaseDate": "2022-03-11",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lil Durk is a rapper from Chicago's South Side, known for his melodic, emotional style. 7220 is named after the address of his grandmother's house. It includes \"Broadway Girls\" with Morgan Wallen and \"Ahhh Ha,\" and was his first album to debut at number one."
   },
   {
     "id": "boldy-james-and-the-alchemist-bo-jackson",
@@ -5709,6 +5739,16 @@ window.DJ_ALBUMS = [
     "history": "Armand Hammer are New York rappers billy woods and ELUCID, whose dense, poetic lyrics deal with history, colonialism and violence. Haram, produced entirely by The Alchemist, is named after the Arabic word for forbidden, and its cover featured an image of skinned pig heads that was censored on streaming services. It was hailed as one of the best rap albums of the year."
   },
   {
+    "id": "rod-wave-soulfly",
+    "title": "SoulFly",
+    "artist": "Rod Wave",
+    "releaseDate": "2021-03-26",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rod Wave is a singer and rapper from St. Petersburg, Florida, who mixes rap with soul and blues singing about pain and struggle. SoulFly debuted at number one on the Billboard 200 and includes \"Street Runner.\""
+  },
+  {
     "id": "navy-blue-navy-s-reprise",
     "title": "Navy's Reprise",
     "artist": "Navy Blue",
@@ -5759,6 +5799,26 @@ window.DJ_ALBUMS = [
     "history": "Conway the Machine is a rapper from Buffalo, New York, and a co-founder of Griselda Records. In 2012, he was shot in the head and neck, leaving him with partial facial paralysis that affects his speech. From King to a GOD is a hard-hitting album of street rap, with guests including Method Man and Freddie Gibbs."
   },
   {
+    "id": "youngboy-never-broke-again-top",
+    "title": "Top",
+    "artist": "YoungBoy Never Broke Again",
+    "releaseDate": "2020-09-11",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "YoungBoy Never Broke Again is a rapper from Baton Rouge, Louisiana, one of the most streamed artists on YouTube. Top, his second album, debuted at number one and includes \"Kacey Talk\" and \"Callin.\" His emotional, raw songs attract a huge, loyal fanbase."
+  },
+  {
+    "id": "pop-smoke-shoot-for-the-stars-aim-for-the-moon",
+    "title": "Shoot for the Stars, Aim for the Moon",
+    "artist": "Pop Smoke",
+    "releaseDate": "2020-07-03",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pop Smoke was a rapper from Brooklyn known for his deep, gravelly voice and Brooklyn drill music. He was killed in February 2020 at age 20, and this album was finished after his death by 50 Cent and others. It includes \"For the Night\" and \"Mood Swings,\" and debuted at number one."
+  },
+  {
     "id": "r-a-p-ferreira-purple-moonlight-pages",
     "title": "Purple Moonlight Pages",
     "artist": "R.A.P. Ferreira",
@@ -5777,6 +5837,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Freddie Gibbs teamed up with producer The Alchemist for Alfredo, an album of luxurious, mellow beats and sharp, detailed rhymes. Released during the pandemic, it was nominated for the Grammy for Best Rap Album, a rare honor for an independent rap release."
+  },
+  {
+    "id": "polo-g-the-goat",
+    "title": "The Goat",
+    "artist": "Polo G",
+    "releaseDate": "2020-05-15",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Polo G is a rapper from Chicago's Old Town neighborhood known for emotional, melodic songs about loss and street life. The Goat includes \"21\" and \"Martin & Gina.\" It reached number two on the Billboard 200 and made him a star."
   },
   {
     "id": "westside-gunn-pray-for-paris",
@@ -5847,6 +5917,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Che Noir is a rapper and producer from Buffalo, New York, connected to the Griselda crew. As God Intended features Griselda's Benny the Butcher and others over gritty, soulful beats. She is known for her vivid storytelling and calm, cool flow."
+  },
+  {
+    "id": "roddy-ricch-please-excuse-me-for-being-antisocial",
+    "title": "Please Excuse Me for Being Antisocial",
+    "artist": "Roddy Ricch",
+    "releaseDate": "2019-12-06",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Roddy Ricch is a rapper from Compton, California, known for melodic flows. His debut album includes \"The Box,\" famous for its squeaking sound, which spent 11 weeks at number one on the Billboard Hot 100. He also won a Grammy for \"Racks in the Middle\" with Nipsey Hussle."
+  },
+  {
+    "id": "dababy-kirk",
+    "title": "Kirk",
+    "artist": "DaBaby",
+    "releaseDate": "2019-09-27",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "DaBaby is a rapper from Charlotte, North Carolina, known for fast, punchy flows and funny music videos. Kirk is named after his real last name and is dedicated to his father, who died before its release. It includes \"Intro\" and \"Bop,\" and debuted at number one."
   },
   {
     "id": "post-malone-hollywood-s-bleeding",
@@ -6127,6 +6217,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Lil Uzi Vert grew up in Philadelphia and was influenced by rock and emo music as well as rap. Luv Is Rage 2 is full of melodic songs about heartbreak, and \"XO Tour Llif3,\" with its hook \"push me to the edge, all my friends are dead,\" became a huge hit and a defining song of emo rap."
+  },
+  {
+    "id": "xxxtentacion-17",
+    "title": "17",
+    "artist": "XXXTentacion",
+    "releaseDate": "2017-08-25",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "XXXTentacion was a rapper from Florida who became famous on SoundCloud. 17 is a short, quiet album about depression and loneliness, very different from his loud early songs. It includes \"Jocelyn Flores\" and \"Revenge.\" He was killed in 2018 at age 20, and his violent past remains controversial."
   },
   {
     "id": "tyler-the-creator-flower-boy",
