@@ -31569,6 +31569,16 @@ window.DJ_ALBUMS = [
     "history": "Karnivool are a progressive rock and metal band from Perth, Australia. Sound Awake mixes heavy riffs with complex rhythms and Ian Kenny's melodic vocals. Songs like \"Simple Boy\" and \"New Day\" made it a big success in Australia, and fans compared them to Tool."
   },
   {
+    "id": "obscura-cosmogenesis",
+    "title": "Cosmogenesis",
+    "artist": "Obscura",
+    "releaseDate": "2009",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Obscura are a German technical death metal band led by guitarist and singer Steffen Kummerer. Cosmogenesis mixes complex death metal with progressive and jazz influences, and fretless bass played by Jeroen Paul Thesseling. Its lyrics are about the universe, science and philosophy."
+  },
+  {
     "id": "amon-amarth-twilight-of-the-thunder-god",
     "title": "Twilight of the Thunder God",
     "artist": "Amon Amarth",
@@ -31697,6 +31707,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Between the Buried and Me are a band from North Carolina. Colors is a progressive metal album that plays as one continuous piece, switching between brutal metalcore, jazz, bluegrass, polka and soft piano passages. Its ambition made it a landmark for progressive metal in the 2000s."
+  },
+  {
+    "id": "the-black-dahlia-murder-nocturnal",
+    "title": "Nocturnal",
+    "artist": "The Black Dahlia Murder",
+    "releaseDate": "2007",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Black Dahlia Murder are an American melodic death metal band from Michigan, named after a famous unsolved murder in Los Angeles. Nocturnal mixes fast, Swedish-style melodic death metal with horror lyrics. Its singer, Trevor Strnad, was beloved by fans and died in 2022."
   },
   {
     "id": "mastodon-blood-mountain",
@@ -31989,6 +32009,16 @@ window.DJ_ALBUMS = [
     "history": "Wintersun is a Finnish band led by Jari Mäenpää, the former singer and guitarist of Ensiferum. Their debut, on which Mäenpää played almost every instrument, mixes melodic death metal, power metal and folk with very fast playing. Songs like \"Beyond the Dark Sun\" made it a fan favorite."
   },
   {
+    "id": "necrophagist-epitaph",
+    "title": "Epitaph",
+    "artist": "Necrophagist",
+    "releaseDate": "2004",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Necrophagist were a German technical death metal band led by guitarist and singer Muhammed Suiçmez. Epitaph is extremely fast and precise, with neoclassical guitar solos influenced by classical music. Though the band only made two albums, it influenced many later technical death metal bands."
+  },
+  {
     "id": "linkin-park-meteora",
     "title": "Meteora",
     "artist": "Linkin Park",
@@ -32109,6 +32139,16 @@ window.DJ_ALBUMS = [
     "history": "Stone Sour are an American band from Des Moines, Iowa, led by Corey Taylor, the singer of Slipknot. Their debut mixes heavy metal with melodic hard rock. It includes \"Bother\", a soft acoustic ballad first heard in the film Spider-Man, which became a big hit on rock radio."
   },
   {
+    "id": "decapitated-nihility",
+    "title": "Nihility",
+    "artist": "Decapitated",
+    "releaseDate": "2002",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Decapitated are a Polish death metal band from Krosno whose members started the band as young teenagers. Nihility is fast, precise and technical death metal. The band's original drummer Witold \"Vitek\" Kiełtyka died after a bus crash in 2007, while guitarist Wacław \"Vogg\" Kiełtyka kept the band going."
+  },
+  {
     "id": "system-of-a-down-toxicity",
     "title": "Toxicity",
     "artist": "System of a Down",
@@ -32197,6 +32237,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "P.O.D. are a Christian nu metal band from San Diego. Satellite mixes metal with rap, reggae and hip-hop. Songs like \"Alive\" and \"Youth of the Nation\", about a school shooting, became big hits on rock radio and MTV, and the album sold millions."
+  },
+  {
+    "id": "avantasia-the-metal-opera",
+    "title": "The Metal Opera",
+    "artist": "Avantasia",
+    "releaseDate": "2001",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Avantasia is a metal opera project created by Tobias Sammet, singer of the German band Edguy. The Metal Opera tells a fantasy story about a young monk in the Middle Ages, with different singers playing each character, including Michael Kiske of Helloween. It mixes power metal with symphonic sounds."
   },
   {
     "id": "linkin-park-hybrid-theory",
@@ -32307,6 +32357,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "HIM are a Finnish band led by Ville Valo, who called their style \"love metal\". Razorblade Romance mixes gothic rock and metal with pop melodies and romantic lyrics. \"Join Me in Death\" was a hit across Europe, and the band's heartagram symbol became famous."
+  },
+  {
+    "id": "dying-fetus-destroy-the-opposition",
+    "title": "Destroy the Opposition",
+    "artist": "Dying Fetus",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dying Fetus are an American death metal band from Maryland led by guitarist and singer John Gallagher. Destroy the Opposition mixes brutal death metal with groovy, slamming breakdowns from hardcore, and lyrics about politics and society. It is a key album of brutal death metal."
   },
   {
     "id": "korn-issues",
@@ -32487,6 +32547,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Soulfly is a band led by Brazilian singer and guitarist Max Cavalera, formed after he left Sepultura. Their debut mixes groove metal and nu metal with Brazilian percussion and tribal rhythms. It was dedicated to Max's stepson Dana Wells, whose death inspired the band, and went gold in the US."
+  },
+  {
+    "id": "iced-earth-something-wicked-this-way-comes",
+    "title": "Something Wicked This Way Comes",
+    "artist": "Iced Earth",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Iced Earth are an American heavy metal band from Florida led by guitarist Jon Schaffer, with singer Matt Barlow at the time. Something Wicked This Way Comes mixes thrash and power metal with fast, galloping riffs. It ends with a trilogy of songs telling a science fiction story about the origins of humanity."
   },
   {
     "id": "deftones-around-the-fur",
@@ -32979,6 +33049,16 @@ window.DJ_ALBUMS = [
     "history": "Crowbar are an American sludge metal band from New Orleans led by singer and guitarist Kirk Windstein. Their self-titled album is slow, crushingly heavy and sad, mixing doom metal with hardcore punk. It includes a heavy cover of Led Zeppelin's \"No Quarter\"."
   },
   {
+    "id": "angra-angels-cry",
+    "title": "Angels Cry",
+    "artist": "Angra",
+    "releaseDate": "1993",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Angra are a Brazilian power metal band from São Paulo whose first singer was Andre Matos. Angels Cry mixes fast, melodic metal with classical music and Brazilian rhythms. It includes a cover of Kate Bush's \"Wuthering Heights\" and made them stars in Brazil and Japan."
+  },
+  {
     "id": "rage-against-the-machine-rage-against-the-machine",
     "title": "Rage Against the Machine",
     "artist": "Rage Against the Machine",
@@ -33409,6 +33489,36 @@ window.DJ_ALBUMS = [
     "history": "Running Wild are a German heavy metal band from Hamburg led by singer and guitarist Rolf \"Rock 'n' Rolf\" Kasparek. Port Royal is named after the famous pirate town in Jamaica and is full of fast, galloping songs about pirates and sea battles. The band helped create pirate metal."
   },
   {
+    "id": "forbidden-forbidden-evil",
+    "title": "Forbidden Evil",
+    "artist": "Forbidden",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Forbidden were a thrash metal band from the San Francisco Bay Area with singer Russ Anderson. Their debut Forbidden Evil is fast and technical, with soaring vocals and complex riffs. Drummer Paul Bostaph later joined Slayer, and the album is a cult favorite of Bay Area thrash."
+  },
+  {
+    "id": "vio-lence-eternal-nightmare",
+    "title": "Eternal Nightmare",
+    "artist": "Vio-lence",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Vio-lence were a thrash metal band from the San Francisco Bay Area known for their violent, chaotic sound and live shows. Their debut Eternal Nightmare is extremely fast and aggressive. Guitarist Robb Flynn later formed the band Machine Head."
+  },
+  {
+    "id": "crimson-glory-transcendence",
+    "title": "Transcendence",
+    "artist": "Crimson Glory",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Crimson Glory were an American heavy metal band from Florida whose members wore silver masks. Transcendence features the soaring high voice of singer Midnight and mixes power metal with progressive songwriting. Songs like \"Lost Reflection\" made it a cult classic of 1980s metal."
+  },
+  {
     "id": "napalm-death-scum",
     "title": "Scum",
     "artist": "Napalm Death",
@@ -33589,6 +33699,26 @@ window.DJ_ALBUMS = [
     "history": "Fates Warning are an American band from Connecticut who helped create progressive metal. Awaken the Guardian, the last album with singer John Arch, mixes heavy metal with long, complex songs and fantasy lyrics. Arch's soaring voice made it a cult classic."
   },
   {
+    "id": "nuclear-assault-game-over",
+    "title": "Game Over",
+    "artist": "Nuclear Assault",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Nuclear Assault were a thrash metal band from New York founded by bassist Dan Lilker, an early member of Anthrax. Their debut Game Over mixes fast thrash with hardcore punk, short joke songs and serious lyrics about nuclear war and pollution. It helped create the crossover thrash style."
+  },
+  {
+    "id": "flotsam-and-jetsam-doomsday-for-the-deceiver",
+    "title": "Doomsday for the Deceiver",
+    "artist": "Flotsam and Jetsam",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Flotsam and Jetsam are a thrash metal band from Phoenix, Arizona. Their debut Doomsday for the Deceiver is fast, melodic speed metal with high vocals. Bassist Jason Newsted wrote much of it, and soon after he left to join Metallica after the death of Cliff Burton."
+  },
+  {
     "id": "celtic-frost-to-mega-therion",
     "title": "To Mega Therion",
     "artist": "Celtic Frost",
@@ -33737,6 +33867,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Metal Church are a band from Washington state named after a house where they rehearsed. Their debut, first released on their own label, mixes heavy metal with fast thrash riffs and David Wayne's high, piercing vocals. It is considered a cult classic of American metal."
+  },
+  {
+    "id": "cirith-ungol-king-of-the-dead",
+    "title": "King of the Dead",
+    "artist": "Cirith Ungol",
+    "releaseDate": "1984",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cirith Ungol were an American heavy metal band from Ventura, California, named after a pass in J.R.R. Tolkien's Mordor. King of the Dead is slow, strange epic metal with Tim Baker's shrieking voice, and its cover uses Michael Whelan's painting of Elric. It is a cult favorite of underground metal fans."
   },
   {
     "id": "mercyful-fate-melissa",
