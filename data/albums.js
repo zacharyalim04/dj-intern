@@ -38509,6 +38509,26 @@ window.DJ_ALBUMS = [
     "history": "Serú Girán were an Argentine supergroup led by Charly García with David Lebón, Pedro Aznar and Oscar Moro. Bicicleta mixes rock, jazz and pop, and some of its songs, like \"Canción de Alicia en el País\", hid criticism of the military dictatorship in poetic lyrics."
   },
   {
+    "id": "itamar-assumpcao-beleleu-leleu-eu",
+    "title": "Beleléu, Leléu, Eu",
+    "artist": "Itamar Assumpção",
+    "releaseDate": "1980",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Itamar Assumpção was a Brazilian singer and composer from São Paulo and a leader of the Vanguarda Paulista, a scene of independent experimental musicians. His independently released debut, with his band Isca de Polícia, mixes samba, funk and reggae with odd rhythms and theatrical vocals."
+  },
+  {
+    "id": "arrigo-barnabe-clara-crocodilo",
+    "title": "Clara Crocodilo",
+    "artist": "Arrigo Barnabé",
+    "releaseDate": "1980",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Arrigo Barnabé is a Brazilian composer from Londrina and a key figure of São Paulo's Vanguarda Paulista scene. Clara Crocodilo mixes pop with atonal music inspired by modern classical composers, and tells comic-book stories about a monstrous criminal. It was released independently and became a cult classic."
+  },
+  {
     "id": "camaron-de-la-isla-la-leyenda-del-tiempo",
     "title": "La leyenda del tiempo",
     "artist": "Camarón de la Isla",
@@ -38579,6 +38599,16 @@ window.DJ_ALBUMS = [
     "history": "África Brasil was Jorge Ben's first album on electric guitar after years of playing acoustic. Its funk-heavy grooves celebrate Black heroes, football and African heritage, with songs like \"Ponta de Lança Africano (Umbabarauma).\" Its songs were later widely sampled and reached new audiences abroad."
   },
   {
+    "id": "cassiano-cuban-soul-18-kilates",
+    "title": "Cuban Soul: 18 Kilates",
+    "artist": "Cassiano",
+    "releaseDate": "1976",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cassiano was a Brazilian singer, guitarist and songwriter from Paraíba, a pioneer of Brazilian soul who wrote hits for Tim Maia. Cuban Soul: 18 Kilates mixes soul, funk and Brazilian music with his smooth falsetto. It includes \"A Lua e Eu\", which became his best-known song."
+  },
+  {
     "id": "hector-lavoe-la-voz",
     "title": "La Voz",
     "artist": "Héctor Lavoe",
@@ -38637,6 +38667,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Lole y Manuel were a duo from Seville, Spain, of singer Lole Montoya and guitarist Manuel Molina. Their debut Nuevo Día mixes flamenco with poetic lyrics and gentle, modern arrangements. Its song \"Todo Es de Color\" became a classic and helped create new flamenco."
+  },
+  {
+    "id": "lula-cortes-and-ze-ramalho-paebiru",
+    "title": "Paêbirú",
+    "artist": "Lula Côrtes & Zé Ramalho",
+    "releaseDate": "1975",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Paêbirú is a double album by Brazilian musicians Lula Côrtes and Zé Ramalho from Recife. It mixes psychedelic rock, folk and Northeastern Brazilian music, organized around the four elements of earth, air, fire and water. Most copies were destroyed in a flood, making original records extremely rare and valuable."
+  },
+  {
+    "id": "hyldon-na-rua-na-chuva-na-fazenda",
+    "title": "Na Rua, na Chuva, na Fazenda",
+    "artist": "Hyldon",
+    "releaseDate": "1975",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hyldon is a Brazilian singer and songwriter from Bahia and, with Tim Maia and Cassiano, one of the founders of Brazilian soul music. His debut mixes soul and funk with Brazilian melodies. Its title track became a classic that is still played and covered in Brazil."
   },
   {
     "id": "celia-cruz-and-johnny-pacheco-celia-and-johnny",
@@ -38759,6 +38809,26 @@ window.DJ_ALBUMS = [
     "history": "Raul Seixas was a singer from Salvador, Bahia, known as the father of Brazilian rock. Krig-ha, Bandolo!, whose title comes from the Tarzan comics, mixes rock with Brazilian music and mystical ideas. Songs like \"Ouro de tolo\" and \"Metamorfose ambulante\" became classics."
   },
   {
+    "id": "walter-franco-ou-nao",
+    "title": "Ou Não",
+    "artist": "Walter Franco",
+    "releaseDate": "1973",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Walter Franco was a Brazilian singer-songwriter from São Paulo known for his experimental approach. Ou Não mixes songs with sound effects, repetition and word games inspired by concrete poetry. It confused many listeners at the time and later became a cult classic of Brazilian avant-garde music."
+  },
+  {
+    "id": "luiz-melodia-perola-negra",
+    "title": "Pérola Negra",
+    "artist": "Luiz Melodia",
+    "releaseDate": "1973",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Luiz Melodia was a Brazilian singer-songwriter from the Estácio neighborhood of Rio de Janeiro, the birthplace of samba schools. His debut Pérola Negra mixes samba with soul, blues and rock. Its title song had first been made famous by singer Gal Costa."
+  },
+  {
     "id": "milton-nascimento-and-lo-borges-clube-da-esquina",
     "title": "Clube da Esquina",
     "artist": "Milton Nascimento & Lô Borges",
@@ -38839,6 +38909,16 @@ window.DJ_ALBUMS = [
     "history": "Jards Macalé is a Brazilian singer and guitarist from Rio de Janeiro who worked with Caetano Veloso on his album Transa. His self-titled album is a raw, intense mix of samba, rock and blues recorded with just a trio. It is now considered a hidden classic of Brazilian music."
   },
   {
+    "id": "we-all-together-we-all-together",
+    "title": "We All Together",
+    "artist": "We All Together",
+    "releaseDate": "1972",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "We All Together were a band from Lima, Peru, led by Carlos Guerrero. Their debut, sung in English, is sweet, melodic pop rock inspired by the Beatles and Badfinger, including covers of songs by Paul McCartney and Badfinger. Long forgotten, it was later reissued and found fans around the world."
+  },
+  {
     "id": "victor-jara-el-derecho-de-vivir-en-paz",
     "title": "El Derecho de Vivir en Paz",
     "artist": "Víctor Jara",
@@ -38909,6 +38989,26 @@ window.DJ_ALBUMS = [
     "history": "Erasmo Carlos was a singer from Rio de Janeiro and a leader of the Jovem Guarda, Brazil's 60s youth music scene. He wrote many hits with Roberto Carlos. Carlos, Erasmo is a more mature, soulful album mixing rock, samba and psychedelic sounds, and it later became a cult classic."
   },
   {
+    "id": "los-dug-dug-s-los-dug-dug-s",
+    "title": "Los Dug Dug's",
+    "artist": "Los Dug Dug's",
+    "releaseDate": "1971",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Los Dug Dug's were a rock band from Mexico led by guitarist and singer Armando Nava. Their debut album mixes psychedelic rock, hard rock and pop with English lyrics. They were part of Mexico's 1970s rock scene, which was soon pushed underground when the government cracked down on rock concerts."
+  },
+  {
+    "id": "vox-dei-la-biblia",
+    "title": "La Biblia",
+    "artist": "Vox Dei",
+    "releaseDate": "1971",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vox Dei were a rock band from Quilmes, Argentina. La Biblia is a concept album that retells stories from the Bible through hard rock, blues and ballads. It was one of the first rock concept albums in Spanish and is considered a landmark of Argentine rock."
+  },
+  {
     "id": "quilapayun-cantata-santa-maria-de-iquique",
     "title": "Cantata Santa María de Iquique",
     "artist": "Quilapayún",
@@ -38917,6 +39017,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Quilapayún are a Chilean folk group from the Nueva Canción movement. This cantata, composed by Luis Advis, tells the story of the 1907 massacre of striking nitrate miners and their families in the city of Iquique. After the 1973 coup, the group went into exile in France, and the work became a symbol of resistance."
+  },
+  {
+    "id": "moris-30-minutos-de-vida",
+    "title": "30 Minutos de Vida",
+    "artist": "Moris",
+    "releaseDate": "1970",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Moris is an Argentine singer-songwriter and one of the pioneers of rock sung in Spanish in Buenos Aires in the 1960s. 30 Minutos de Vida mixes rock with folk and blues and lyrics about city life. It includes \"El Oso\", a song about a bear who escapes from the circus, which became a classic of Argentine rock."
   },
   {
     "id": "mercedes-sosa-mujeres-argentinas",
