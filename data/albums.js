@@ -3669,6 +3669,16 @@ window.DJ_ALBUMS = [
     "history": "Aurora is Aurora Aksnes, a singer from Norway known for her ethereal voice and fairy-tale style. The Gods We Can Touch is inspired by Greek mythology and explores shame, desire and being human. Her song \"Runaway,\" released years earlier, later became a viral hit."
   },
   {
+    "id": "hikaru-utada-bad-mode",
+    "title": "Bad Mode",
+    "artist": "Hikaru Utada",
+    "releaseDate": "2022-01-19",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Hikaru Utada is one of the best-selling artists in Japanese history, famous since their 1999 debut First Love. Bad Mode, their eighth Japanese album, was co-produced with Floating Points and A. G. Cook. It is bilingual, mixing Japanese and English, and has a cool, minimal sound influenced by UK club music and house."
+  },
+  {
     "id": "adele-30",
     "title": "30",
     "artist": "Adele",
@@ -3777,6 +3787,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Arlo Parks is a singer and poet from London, of Nigerian, Chadian and French heritage. Collapsed in Sunbeams is a gentle album of indie pop and soul about friends, mental health and young love, including \"Hurt\" and \"Black Dog.\" It won the Mercury Prize."
+  },
+  {
+    "id": "ashnikko-demidevil",
+    "title": "Demidevil",
+    "artist": "Ashnikko",
+    "releaseDate": "2021-01-15",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Ashnikko is Ashton Casey, a blue-haired rapper and singer from North Carolina who moved to London. Demidevil is a short mixtape mixing pop-punk, trap and nursery-rhyme hooks with gleefully crude lyrics. It followed the viral success of \"Daisy\" on TikTok and features Grimes and Princess Nokia."
+  },
+  {
+    "id": "bree-runway-2000and4eva",
+    "title": "2000AND4EVA",
+    "artist": "Bree Runway",
+    "releaseDate": "2020-11-13",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bree Runway is a singer and rapper from Hackney in London. Her first mixtape mixes rap, pop, R&B and rock guitars, and she proudly calls the style \"genreless\". It features Missy Elliott on \"ATM\" and Rico Nasty on \"Damn Daniel\". Its vivid, fashion-led music videos helped build her fanbase."
   },
   {
     "id": "kylie-minogue-disco",
@@ -3909,6 +3939,16 @@ window.DJ_ALBUMS = [
     "history": "Allie X is Alexandra Hughes, a Canadian singer-songwriter based in Los Angeles. Cape God is a dark, theatrical pop album about her troubled teenage years and body image, including \"Fresh Laundry\" and \"Susie Save Your Love,\" featuring Mitski. Critics called it her best work."
   },
   {
+    "id": "okay-kaya-watch-this-liquid-pour-itself",
+    "title": "Watch This Liquid Pour Itself",
+    "artist": "Okay Kaya",
+    "releaseDate": "2020-01-24",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Okay Kaya is Kaya Wilkins, a Norwegian-American musician, actor and model based in New York. Her second album on Jagjaguwar is quiet bedroom pop with dry, darkly funny lyrics about mental health, loneliness and her own body. Its odd, deadpan humor made it a favorite among fans of indie pop."
+  },
+  {
     "id": "harry-styles-fine-line",
     "title": "Fine Line",
     "artist": "Harry Styles",
@@ -3969,6 +4009,16 @@ window.DJ_ALBUMS = [
     "history": "Lover was Taylor Swift's first album after leaving her original label, and the first whose master recordings she owned. Its bright, romantic songs came during a happy period in her life. Soon after, a public fight over the sale of her old recordings led her to start re-recording them. \"Cruel Summer\" was never an official single, but fans kept it alive, and it became a number one hit four years later during the Eras Tour."
   },
   {
+    "id": "shura-forevher",
+    "title": "Forevher",
+    "artist": "Shura",
+    "releaseDate": "2019-08-16",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Shura is the stage name of London singer-producer Aleksandra Denton. Her second album was written after she moved to New York for a long-distance relationship with a woman, and it is openly a queer love record. It swaps the 80s synth-pop of her debut for warmer, slower funk and soft-rock textures."
+  },
+  {
     "id": "dorian-electra-flamboyant",
     "title": "Flamboyant",
     "artist": "Dorian Electra",
@@ -3979,6 +4029,16 @@ window.DJ_ALBUMS = [
     "history": "Dorian Electra is a genderfluid artist from Houston who first became known for educational music videos about economics and history. Flamboyant is a theatrical hyperpop album that pokes fun at stereotypes of masculinity, from businessmen to gamers. Their wild costumes and painted-on mustache made the videos stand out online."
   },
   {
+    "id": "kim-petras-clarity",
+    "title": "Clarity",
+    "artist": "Kim Petras",
+    "releaseDate": "2019-06-28",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kim Petras is a German singer who became famous in her teens as one of the youngest people to undergo gender confirmation. She moved to Los Angeles and released a string of independent singles. Clarity collected these into a bright album of bubblegum pop songs about money, partying and heartbreak, including \"Icy\" and \"Sweet Spot\"."
+  },
+  {
     "id": "jonas-brothers-happiness-begins",
     "title": "Happiness Begins",
     "artist": "Jonas Brothers",
@@ -3987,6 +4047,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "The Jonas Brothers were teen stars on the Disney Channel before splitting in 2013. Six years later, they reunited with \"Sucker,\" which debuted at number one. Happiness Begins celebrates the brothers' reconciliation and their marriages, with its video featuring their wives."
+  },
+  {
+    "id": "jai-paul-leak-04-13-bait-ones",
+    "title": "Leak 04-13 (Bait Ones)",
+    "artist": "Jai Paul",
+    "releaseDate": "2019-06-01",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jai Paul is a reclusive London producer whose few online singles excited the music world around 2011. In 2013 an unfinished album of his demos was leaked onto Bandcamp without his permission and was praised anyway. Six years later he released it officially along with a statement explaining how much the leak had hurt him."
   },
   {
     "id": "lewis-capaldi-divinely-uninspired-to-a-hellish-extent",
@@ -4089,6 +4159,16 @@ window.DJ_ALBUMS = [
     "history": "Tirzah Mastin is a London singer who has worked with her childhood friend, composer Mica Levi, since they met as teenagers at music school. Devotion is a minimal, intimate album of love songs, with her murmured voice over slow piano and broken beats. Critics praised its simplicity, and it became a cult favorite."
   },
   {
+    "id": "superorganism-superorganism",
+    "title": "Superorganism",
+    "artist": "Superorganism",
+    "releaseDate": "2018-03-02",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Superorganism were an eight-member band from England, New Zealand, Australia, Japan and South Korea who first made music by emailing files to each other. Their lead singer, Orono Noguchi, was a Japanese teenager at a school in Maine. Their debut on Domino is playful, sample-filled pop led by \"Something for Your M.I.N.D.\"."
+  },
+  {
     "id": "camila-cabello-camila",
     "title": "Camila",
     "artist": "Camila Cabello",
@@ -4097,6 +4177,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Camila Cabello was born in Havana, Cuba, and moved to Miami as a child. After leaving the girl group Fifth Harmony, she released her debut solo album, inspired by her Cuban and Mexican heritage. \"Havana,\" with Young Thug, mixes Latin rhythms with pop and became a number one hit."
+  },
+  {
+    "id": "charli-xcx-pop-2",
+    "title": "Pop 2",
+    "artist": "Charli XCX",
+    "releaseDate": "2017-12-15",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Charli XCX released Pop 2 as a mixtape between record-label albums. Made largely with A. G. Cook and the PC Music crew, it bends pop into glitchy, futuristic shapes, with guests such as Carly Rae Jepsen, Tove Lo, Kim Petras and Caroline Polachek. Critics later called it the blueprint for hyperpop."
   },
   {
     "id": "taylor-swift-reputation",
@@ -4129,6 +4219,16 @@ window.DJ_ALBUMS = [
     "history": "Billie Eilish was 13 when she and her brother Finneas recorded \"Ocean Eyes\" for her dance teacher and uploaded it to SoundCloud, where it went viral. Don't Smile at Me, her debut EP, includes \"Bellyache\" and \"idontwannabeyouanymore,\" and introduced her whispery, moody style."
   },
   {
+    "id": "kacy-hill-like-a-woman",
+    "title": "Like a Woman",
+    "artist": "Kacy Hill",
+    "releaseDate": "2017-06-30",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kacy Hill is a singer from Phoenix who first worked as a backup dancer on Kanye West's Yeezus tour. West then signed her to his G.O.O.D. Music label. Her debut album is slow, minimal electro-pop produced with BJ Burton and others, with her soft voice set over bare beats and synths. She later left the label and went independent."
+  },
+  {
     "id": "dua-lipa-dua-lipa",
     "title": "Dua Lipa",
     "artist": "Dua Lipa",
@@ -4149,6 +4249,16 @@ window.DJ_ALBUMS = [
     "history": "Harry Styles became famous in One Direction, and his first solo album came out during the band's hiatus. He recorded much of it in Jamaica and drew on 1970s rock and the songwriting of Fleetwood Mac and David Bowie. Its first single, \"Sign of the Times,\" a nearly six-minute piano ballad, surprised fans expecting boy band pop."
   },
   {
+    "id": "tei-shi-crawl-space",
+    "title": "Crawl Space",
+    "artist": "Tei Shi",
+    "releaseDate": "2017-03-31",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tei Shi is Valerie Teicher, a singer born in Argentina who grew up in Colombia and Canada and later lived in Brooklyn. Her debut album is airy, alternative R&B-tinged pop. Her voice is soft and fluttering, and the lyrics deal with self-doubt and relationships on songs like \"Keep Running\" and \"How Far\"."
+  },
+  {
     "id": "ed-sheeran-divide",
     "title": "÷ (Divide)",
     "artist": "Ed Sheeran",
@@ -4157,6 +4267,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Before making ÷, Ed Sheeran took a year off, gave up his phone and traveled the world. The album mixes pop, folk and Irish music. \"Castle on the Hill\" is about growing up in Framlingham, a small town in Suffolk, England, and \"Galway Girl\" was inspired by Irish folk bands. \"Shape of You\" was first imagined for Rihanna, but Sheeran kept it, and it became one of the most-streamed songs in history."
+  },
+  {
+    "id": "muna-about-u",
+    "title": "About U",
+    "artist": "MUNA",
+    "releaseDate": "2017-02-03",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "MUNA are a Los Angeles trio of Katie Gavin, Josette Maskin and Naomi McPherson who met at the University of Southern California. Their major-label debut on RCA is dark, glossy synth-pop that describes itself as queer pop made for the dancefloor. \"I Know a Place\" became an anthem of LGBTQ safe spaces."
   },
   {
     "id": "bruno-mars-24k-magic",
@@ -4227,6 +4347,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Sia wrote many of the songs on This Is Acting for other pop stars, who turned them down, so she recorded them herself, imagining she was playing a role. \"Cheap Thrills\" became a number one hit after a remix with Sean Paul. She continued to perform with her face hidden."
+  },
+  {
+    "id": "chairlift-moth",
+    "title": "Moth",
+    "artist": "Chairlift",
+    "releaseDate": "2016-01-22",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Chairlift were a Brooklyn duo of Caroline Polachek and Patrick Wimberly, first known for the song \"Bruises\", used in an iPod ad. Moth, their final album, is the most polished and joyous of their work. It moves through funk, R&B and art-pop on songs like \"Ch-Ching\" and \"Romeo\", before Polachek went on to a solo career."
   },
   {
     "id": "troye-sivan-blue-neighbourhood",
@@ -4429,6 +4559,16 @@ window.DJ_ALBUMS = [
     "history": "My Everything was the album that made Ariana Grande a global star. It moved from the retro R&B of her debut toward big pop and EDM, with \"Problem\" featuring Iggy Azalea, \"Break Free\" produced by Zedd, and \"Bang Bang\" with Jessie J and Nicki Minaj. Its songs were written partly with Swedish hitmaker Max Martin."
   },
   {
+    "id": "la-roux-trouble-in-paradise",
+    "title": "Trouble in Paradise",
+    "artist": "La Roux",
+    "releaseDate": "2014-07-21",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "La Roux began as the duo of Elly Jackson and producer Ben Langmaid, whose 2009 hit \"Bulletproof\" made Jackson's red quiff famous. Langmaid left during the making of this second album. Jackson finished it with a warmer, funkier tropical sound influenced by 80s pop and disco, on songs like \"Uptight Downtown\"."
+  },
+  {
     "id": "sia-1000-forms-of-fear",
     "title": "1000 Forms of Fear",
     "artist": "Sia",
@@ -4509,6 +4649,16 @@ window.DJ_ALBUMS = [
     "history": "Katy Perry grew up in a strict Christian family in California and first released a gospel album under her real name, Katy Hudson. Prism followed her divorce from Russell Brand and includes the empowerment anthem \"Roar\" and \"Dark Horse\" with Juicy J. A lawsuit claimed \"Dark Horse\" copied a Christian rap song, but the verdict was later overturned."
   },
   {
+    "id": "jessy-lanza-pull-my-hair-back",
+    "title": "Pull My Hair Back",
+    "artist": "Jessy Lanza",
+    "releaseDate": "2013-09-17",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jessy Lanza is a singer and producer from Hamilton, Ontario. Her debut came out on Hyperdub, the London label better known for dubstep and Burial. Co-produced with Jeremy Greenspan of Junior Boys, it pairs her breathy, quiet vocals with sparse, rubbery synth-pop and late-night R&B grooves."
+  },
+  {
     "id": "ariana-grande-yours-truly",
     "title": "Yours Truly",
     "artist": "Ariana Grande",
@@ -4559,6 +4709,16 @@ window.DJ_ALBUMS = [
     "history": "Ed Sheeran grew up in Suffolk, England, and moved to London as a teenager, sleeping on friends' sofas and playing hundreds of small gigs. \"The A Team,\" the first single from his debut album, was inspired by meeting people at a homeless shelter, and tells the story of a young woman addicted to drugs. Built on acoustic guitar and loop pedal, + launched his career."
   },
   {
+    "id": "kimbra-vows",
+    "title": "Vows",
+    "artist": "Kimbra",
+    "releaseDate": "2011-08-29",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Kimbra Johnson is a singer from New Zealand who moved to Melbourne as a teenager. Her debut album combines jazz, soul, funk and electronic pop with bold, layered vocal arrangements. It came out shortly before she featured on Gotye's \"Somebody That I Used to Know\", which became a worldwide number-one hit."
+  },
+  {
     "id": "lady-gaga-born-this-way",
     "title": "Born This Way",
     "artist": "Lady Gaga",
@@ -4567,6 +4727,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Lady Gaga wrote Born This Way as an anthem of self-acceptance for LGBTQ people and outsiders, inspired by her gay fans and the culture of the clubs she grew up in. The title track was compared to Madonna's \"Express Yourself,\" which stirred debate. Mixing electro-pop, heavy metal guitars and saxophone from Clarence Clemons of the E Street Band, it sold more than a million copies in its first week."
+  },
+  {
+    "id": "austra-feel-it-break",
+    "title": "Feel It Break",
+    "artist": "Austra",
+    "releaseDate": "2011-05-16",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Austra is a Toronto band led by Katie Stelmanis, a singer trained in opera as a child. Their debut on Domino matches her powerful, vibrato voice with dark, cold synth-pop and dance beats. The album was shortlisted for Canada's Polaris Music Prize. Singles included \"Beat and the Pulse\" and \"Lose It\"."
   },
   {
     "id": "adele-21",
@@ -4649,6 +4819,16 @@ window.DJ_ALBUMS = [
     "history": "Justin Bieber was a boy from Stratford, Ontario, whose mother posted videos of him singing on YouTube. Manager Scooter Braun discovered him and introduced him to Usher. My World 2.0 includes \"Baby,\" featuring Ludacris, which made him a teen idol; its video became one of the most-watched, and most-disliked, videos on YouTube at the time."
   },
   {
+    "id": "marina-and-the-diamonds-the-family-jewels",
+    "title": "The Family Jewels",
+    "artist": "Marina and the Diamonds",
+    "releaseDate": "2010-02-15",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Marina Diamandis is a Welsh-Greek singer whose debut album reached number five in the UK. It is theatrical, quirky pop with sharp lyrics about fame, consumerism and American culture, on songs like \"Hollywood\", \"I Am Not a Robot\" and \"Oh No!\". Her dramatic vocal leaps became her trademark."
+  },
+  {
     "id": "kesha-animal",
     "title": "Animal",
     "artist": "Kesha",
@@ -4709,6 +4889,16 @@ window.DJ_ALBUMS = [
     "history": "Arthur Russell was a cellist from Iowa who became part of New York's avant-garde and disco scenes. He recorded hundreds of songs but released few, and died of AIDS-related illness in 1992. Love Is Overtaking Me collects his gentle pop, country and folk songs, showing a side of him few knew about."
   },
   {
+    "id": "ladyhawke-ladyhawke",
+    "title": "Ladyhawke",
+    "artist": "Ladyhawke",
+    "releaseDate": "2008-09-22",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Ladyhawke is Pip Brown, a singer and multi-instrumentalist from New Zealand. Her self-titled debut revives the guitars, synths and big choruses of 80s new wave and soft rock. Songs like \"My Delirium\" and \"Paris Is Burning\" were hits in Australia and the UK, and she won several New Zealand music awards for it."
+  },
+  {
     "id": "lady-gaga-the-fame",
     "title": "The Fame",
     "artist": "Lady Gaga",
@@ -4729,6 +4919,16 @@ window.DJ_ALBUMS = [
     "history": "After her gospel album failed and several label deals fell apart, Katy Perry broke through with One of the Boys. \"I Kissed a Girl\" became a number one hit and caused controversy for its playful treatment of same-sex attraction. \"Hot n Cold\" followed, making her a star."
   },
   {
+    "id": "perfume-game",
+    "title": "Game",
+    "artist": "Perfume",
+    "releaseDate": "2008-04-16",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Perfume are a Japanese trio of Ayano Omoto, Yuka Kashino and Ayaka Nishiwaki from Hiroshima. Game, produced entirely by Yasutaka Nakata of Capsule, mixes bright electro-house with heavily processed Auto-Tuned vocals. It reached number one in Japan, and the single \"Polyrhythm\" made them stars."
+  },
+  {
     "id": "adele-19",
     "title": "19",
     "artist": "Adele",
@@ -4747,6 +4947,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "OneRepublic were led by Ryan Tedder, who grew up in Colorado and Oklahoma. The band became popular on MySpace before signing with Timbaland's label. \"Apologize,\" especially Timbaland's remix, became one of the biggest songs of its year, and Tedder went on to write hits for Beyoncé and Adele."
+  },
+  {
+    "id": "girls-aloud-tangled-up",
+    "title": "Tangled Up",
+    "artist": "Girls Aloud",
+    "releaseDate": "2007-11-19",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Girls Aloud were a British group formed on the TV talent show Popstars: The Rivals in 2002. Their songs were made with the production team Xenomania, led by Brian Higgins, whose unusual song structures got them critical praise rare for a reality-TV band. Tangled Up includes \"Call the Shots\", often named one of their best singles."
   },
   {
     "id": "britney-spears-blackout",
@@ -4797,6 +5007,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "JoJo is a singer from Massachusetts who became the youngest solo artist to top a Billboard pop chart at 13 with \"Leave (Get Out).\" The High Road includes \"Too Little Too Late,\" which jumped dramatically up the Billboard Hot 100. She later fought a long legal battle with her label."
+  },
+  {
+    "id": "the-blow-paper-television",
+    "title": "Paper Television",
+    "artist": "The Blow",
+    "releaseDate": "2006-09-26",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Blow was the project of Khaela Maricich of Portland, Oregon, working here with Jona Bechtolt, who later formed YACHT. Paper Television is short, homemade electronic pop with clever, chatty lyrics about love and awkwardness. The song \"Parentheses\" became an underground indie favorite, and the album still has a devoted following."
   },
   {
     "id": "fergie-the-dutchess",
@@ -4929,6 +5149,16 @@ window.DJ_ALBUMS = [
     "history": "After her teen-pop debut, Christina Aguilera wanted to show who she really was. Stripped mixes R&B, rock and ballads with frank songs about her abusive father and her sexuality. The provocative \"Dirrty\" shocked many, but \"Beautiful,\" written by Linda Perry, became an anthem of self-acceptance, especially for LGBTQ fans."
   },
   {
+    "id": "sugababes-angels-with-dirty-faces",
+    "title": "Angels with Dirty Faces",
+    "artist": "Sugababes",
+    "releaseDate": "2002-08-26",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sugababes were a London girl group whose lineup changed several times. Angels with Dirty Faces was their first album with Heidi Range, who replaced Siobhán Donaghy. It produced three UK hits, including \"Freak like Me\", a mash-up of Adina Howard's song with Gary Numan's \"Are 'Friends' Electric?\", and \"Round Round\"."
+  },
+  {
     "id": "maroon-5-songs-about-jane",
     "title": "Songs About Jane",
     "artist": "Maroon 5",
@@ -5049,6 +5279,16 @@ window.DJ_ALBUMS = [
     "history": "Britney Spears grew up in Kentwood, Louisiana, and was a Mickey Mouse Club cast member as a child. Her debut's title song was written by Max Martin and had been turned down by TLC. Spears herself came up with the idea of dressing in a school uniform for the video. The album made her the biggest new pop star of the late 1990s."
   },
   {
+    "id": "cher-believe",
+    "title": "Believe",
+    "artist": "Cher",
+    "releaseDate": "1998-10-22",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Cher had been famous since the 1960s, and in 1998 she reinvented herself with dance-pop. The title track used Auto-Tune as a deliberate vocal effect, which was so new that the sound was nicknamed the Cher effect. \"Believe\" topped charts worldwide, and at 52 she became the oldest female solo artist to reach number one in the US at that time."
+  },
+  {
     "id": "madonna-ray-of-light",
     "title": "Ray of Light",
     "artist": "Madonna",
@@ -5117,6 +5357,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Cardigans were a Swedish band led by singer Nina Persson. First Band on the Moon includes \"Lovefool,\" a sweet, catchy song that became a worldwide hit after it was used in Baz Luhrmann's film Romeo + Juliet. The album also includes a lounge cover of Black Sabbath's \"Iron Man.\""
+  },
+  {
+    "id": "dubstar-disgraceful",
+    "title": "Disgraceful",
+    "artist": "Dubstar",
+    "releaseDate": "1995-10-02",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dubstar were a trio from Newcastle with singer Sarah Blackwood, produced by Stephen Hague, who had worked with the Pet Shop Boys. Their debut is melancholy, northern English synth-pop with dry, witty lyrics, including the hits \"Stars\" and \"Not So Manic Now\", a song based on a real local news story."
   },
   {
     "id": "bjork-debut",
@@ -5589,6 +5839,16 @@ window.DJ_ALBUMS = [
     "history": "The Dreaming was the first album Kate Bush produced herself, and it is one of her strangest. She experimented with the Fairlight synthesizer and multitrack vocals. The title song is about the destruction of Aboriginal land in Australia, and \"Pull Out the Pin\" was inspired by a documentary about the Vietnam War. It sold less than her earlier albums but is now celebrated as a bold artistic leap."
   },
   {
+    "id": "yazoo-upstairs-at-eric-s",
+    "title": "Upstairs at Eric's",
+    "artist": "Yazoo",
+    "releaseDate": "1982-08-30",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Yazoo were the duo of Vince Clarke, who had just left Depeche Mode, and singer Alison Moyet. Their debut sets Moyet's deep, bluesy voice against Clarke's bright synthesizers. \"Only You\" and \"Don't Go\" were big UK hits, and \"Situation\" became a club classic in the United States."
+  },
+  {
     "id": "the-associates-sulk",
     "title": "Sulk",
     "artist": "The Associates",
@@ -5627,6 +5887,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Japan were a British band led by David Sylvian, known for elegant, androgynous style. Tin Drum, influenced by Chinese music and culture, uses unusual rhythms and fretless bass by Mick Karn. \"Ghosts,\" a sparse, haunting song, became their biggest hit. The band broke up soon after."
+  },
+  {
+    "id": "olivia-newton-john-physical",
+    "title": "Physical",
+    "artist": "Olivia Newton-John",
+    "releaseDate": "1981-10-13",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Olivia Newton-John was a British-Australian singer famous from the film Grease. Physical was a sexier, more modern pop album. Its title track topped the US Billboard chart for ten weeks, and its aerobics-themed video fit the early-80s fitness craze. The song was banned by some radio stations for its suggestive lyrics."
   },
   {
     "id": "kim-wilde-kim-wilde",
