@@ -24649,6 +24649,16 @@ window.DJ_ALBUMS = [
     "history": "Ivan Cornejo is a singer from Riverside, California, born to Mexican parents, who began posting songs as a teenager. Dañado mixes sierreño, a style of Mexican acoustic guitar music, with sad, emo-style lyrics about heartbreak. He became a leader of the \"sad sierreño\" wave."
   },
   {
+    "id": "trueno-bien-o-mal",
+    "title": "Bien o mal",
+    "artist": "Trueno",
+    "releaseDate": "2022",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Trueno is a rapper from La Boca, Buenos Aires, who became famous in freestyle battles. Bien o mal mixes hip-hop with Argentine folk, tango and cumbia. Its song \"Tierra zanta\" celebrates Latin American identity, and the album was praised as a proud, political statement."
+  },
+  {
     "id": "rauw-alejandro-vice-versa",
     "title": "Vice Versa",
     "artist": "Rauw Alejandro",
@@ -24697,6 +24707,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Mon Laferte is a Chilean singer based in Mexico who moves easily between rock, bolero and pop. Seis was made during the pandemic and draws on traditional Mexican music such as rancheras, with brass and mariachi touches. Its title honors the Mexican singer Chavela Vargas, and it won a Latin Grammy."
+  },
+  {
+    "id": "duki-desde-el-fin-del-mundo",
+    "title": "Desde el fin del mundo",
+    "artist": "Duki",
+    "releaseDate": "2021",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Duki is an Argentine rapper who became famous through freestyle battles in Buenos Aires. Desde el fin del mundo, whose title refers to Argentina being at the end of the world, mixes trap with rock and drill. It was one of the biggest albums of the Argentine trap scene."
   },
   {
     "id": "bad-bunny-el-ultimo-tour-del-mundo",
@@ -24907,6 +24927,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Danny Ocean is a singer and producer from Caracas, Venezuela, who moved to Miami during Venezuela's crisis. His song \"Me Rehúso,\" about leaving his girlfriend behind, became a global hit and one of the most streamed Latin songs ever. 54+1 is his debut album."
+  },
+  {
+    "id": "paulo-londra-homerun",
+    "title": "Homerun",
+    "artist": "Paulo Londra",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paulo Londra is a rapper from Córdoba, Argentina, who rose through freestyle battles and YouTube. Homerun, his debut album, mixes trap and pop with romantic lyrics. Songs like \"Adán y Eva\" and \"Forever Alone\" made him one of the biggest stars of Latin trap, with billions of streams."
+  },
+  {
+    "id": "nicki-nicole-recuerdos",
+    "title": "Recuerdos",
+    "artist": "Nicki Nicole",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Nicki Nicole is a singer and rapper from Rosario, Argentina, who became famous as a teenager with \"Wapo traketero\". Her debut album mixes trap, R&B and pop, and her collaboration with Bizarrap made her one of the leading women in Latin urban music."
   },
   {
     "id": "bad-bunny-x-100pre",
@@ -25519,6 +25559,16 @@ window.DJ_ALBUMS = [
     "history": "Sin Bandera are a duo of Argentine singer Noel Schajris and Mexican singer Leonel García, whose name means \"without a flag.\" Their debut album of romantic pop ballads includes \"Entra en Mi Vida\" and \"Kilómetros.\" It won a Latin Grammy."
   },
   {
+    "id": "kinky-kinky",
+    "title": "Kinky",
+    "artist": "Kinky",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kinky are a band from Monterrey, Mexico, who mix rock and electronic dance music with Mexican cumbia and norteño accordion. Their debut album includes \"Más\", which was used in films and TV. Their energetic live shows made them popular in the United States as well as Mexico."
+  },
+  {
     "id": "celia-cruz-la-negra-tiene-tumbao",
     "title": "La Negra Tiene Tumbao",
     "artist": "Celia Cruz",
@@ -25579,6 +25629,16 @@ window.DJ_ALBUMS = [
     "history": "Susana Baca is a Peruvian singer who has worked to preserve Afro-Peruvian music, the songs and rhythms of the country's Black communities. Eco de sombras was released by David Byrne's Luaka Bop label and recorded with musicians including guitarist Marc Ribot. Her quiet, graceful singing made her known around the world, and she later became Peru's Minister of Culture."
   },
   {
+    "id": "mala-rodriguez-lujo-iberico",
+    "title": "Lujo ibérico",
+    "artist": "Mala Rodríguez",
+    "releaseDate": "2000",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mala Rodríguez is a rapper from Seville, Spain, one of the first women to succeed in Spanish hip-hop. Her debut album mixes hip-hop beats with flamenco influences, and her sharp, fast delivery and lyrics about life on the street made her a pioneer. She later won Latin Grammys."
+  },
+  {
     "id": "gustavo-cerati-bocanada",
     "title": "Bocanada",
     "artist": "Gustavo Cerati",
@@ -25619,6 +25679,16 @@ window.DJ_ALBUMS = [
     "history": "Ely Guerra is a Mexican singer-songwriter from Monterrey who was among the most respected women in Spanish-language rock. Lotofire mixes rock with electronic textures and touches of Mexican folk music, and her expressive voice sounds raw and theatrical. It is often listed among the best Mexican rock albums of its decade."
   },
   {
+    "id": "ibrahim-ferrer-buena-vista-social-club-presents-ibrahim-ferrer",
+    "title": "Buena Vista Social Club Presents Ibrahim Ferrer",
+    "artist": "Ibrahim Ferrer",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ibrahim Ferrer was a Cuban singer who had retired and was shining shoes when he was asked to join the Buena Vista Social Club project. At 72, he recorded this solo album of boleros and son with Ry Cooder and producer Nick Gold. It made him a late-life international star and won a Latin Grammy."
+  },
+  {
     "id": "shakira-donde-estan-los-ladrones",
     "title": "Dónde Están los Ladrones?",
     "artist": "Shakira",
@@ -25657,6 +25727,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Plastilina Mosh are a duo from Monterrey, Mexico, Jonás González and Alejandro Rosso, who mix rock, hip-hop, lounge and electronic music. Aquamosh, their debut album, includes \"Mr. P-Mosh\" and \"Afrodisiaco.\" It was praised for its playful, genre-blending sound."
+  },
+  {
+    "id": "ozomatli-ozomatli",
+    "title": "Ozomatli",
+    "artist": "Ozomatli",
+    "releaseDate": "1998",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ozomatli are a Los Angeles band whose members come from Mexican, African-American, Japanese and other backgrounds. Their debut mixes salsa, cumbia, hip-hop, funk and rock, with lyrics in Spanish and English. Their energetic shows and activism made them a symbol of multicultural Los Angeles."
   },
   {
     "id": "marc-anthony-contra-la-corriente",
@@ -25767,6 +25847,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Control Machete were a hip-hop group from Monterrey, Mexico. Mucho Barato, their debut album, includes \"¿Comprendes Mendes?\" and \"Sí Señor,\" which was used in the film Amores Perros. They helped make Mexican rap popular."
+  },
+  {
+    "id": "ricardo-arjona-si-el-norte-fuera-el-sur",
+    "title": "Si el norte fuera el sur",
+    "artist": "Ricardo Arjona",
+    "releaseDate": "1996",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ricardo Arjona is a singer-songwriter from Guatemala known for his story-like lyrics and social comment. Si el norte fuera el sur is a pop-rock album whose title song imagines a world where Latin America was more powerful than the United States. It sold millions across Latin America."
   },
   {
     "id": "shakira-pies-descalzos",
@@ -25919,6 +26009,16 @@ window.DJ_ALBUMS = [
     "history": "Café Tacvba are a band from Ciudad Satélite, near Mexico City, named after a famous old café in the city. Their debut album mixes punk with Mexican folk styles like norteño and son jarocho. It includes \"La Chica Banda\" and \"Las Batallas.\" They became one of the most acclaimed bands in Latin rock."
   },
   {
+    "id": "selena-entre-a-mi-mundo",
+    "title": "Entre a mi mundo",
+    "artist": "Selena",
+    "releaseDate": "1992",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Selena Quintanilla was a Mexican-American singer from Texas who became the Queen of Tejano music. Entre a mi mundo includes \"Como la flor\", which became her signature song. It was her breakthrough in Mexico and helped make her the most famous Tejano artist before she was murdered in 1995."
+  },
+  {
     "id": "luis-miguel-romance",
     "title": "Romance",
     "artist": "Luis Miguel",
@@ -25987,6 +26087,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Los Lobos are a Mexican-American band from East Los Angeles who had just had a worldwide hit with their cover of \"La Bamba\". Rather than chase more pop success, they released this short acoustic album of traditional Mexican folk songs in Spanish. It won the Grammy Award for Best Mexican-American Performance."
+  },
+  {
+    "id": "gipsy-kings-gipsy-kings",
+    "title": "Gipsy Kings",
+    "artist": "Gipsy Kings",
+    "releaseDate": "1987",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gipsy Kings are a group of Romani musicians from the south of France, mostly from two families, the Reyes and the Baliardos. Their self-titled album mixes flamenco guitar with pop and rumba rhythms. Songs like \"Bamboléo\" and \"Djobi Djoba\" became worldwide hits, and the album sold millions."
   },
   {
     "id": "soda-stereo-signos",
@@ -26099,6 +26209,16 @@ window.DJ_ALBUMS = [
     "history": "José José was a Mexican singer known as \"El Príncipe de la Canción\" for his romantic ballads. Secretos, written and produced by Spanish songwriter Manuel Alejandro, includes \"Lo Dudo\" and \"El Amor Acaba.\" It became one of the best-selling Spanish-language albums of all time."
   },
   {
+    "id": "djavan-luz",
+    "title": "Luz",
+    "artist": "Djavan",
+    "releaseDate": "1982",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Djavan is a singer and guitarist from Maceió, in northeastern Brazil, famous for his smooth, jazzy style. Luz was recorded in Los Angeles with producer Ronnie Foster, and Stevie Wonder plays harmonica on one track. It includes \"Samurai\" and \"Sina\", two of his most famous songs."
+  },
+  {
     "id": "los-jaivas-alturas-de-machu-picchu",
     "title": "Alturas de Machu Picchu",
     "artist": "Los Jaivas",
@@ -26119,6 +26239,16 @@ window.DJ_ALBUMS = [
     "history": "Joyce Moreno is a Brazilian singer, guitarist and songwriter who started her career in the late 1960s, at a time when few women in Brazil wrote their own songs. Feminina celebrates womanhood with intricate guitar playing and joyful melodies. Its song \"Aldeia de Ogum\" became a favorite of DJs in Europe, introducing her to a new audience."
   },
   {
+    "id": "camaron-de-la-isla-la-leyenda-del-tiempo",
+    "title": "La leyenda del tiempo",
+    "artist": "Camarón de la Isla",
+    "releaseDate": "1979",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Camarón de la Isla was a Romani flamenco singer from San Fernando, near Cádiz. La leyenda del tiempo mixed flamenco with rock, jazz and electric instruments, and set poems by Federico García Lorca to music. Purists hated it at first, but it is now seen as the album that modernized flamenco."
+  },
+  {
     "id": "willie-colon-and-ruben-blades-siembra",
     "title": "Siembra",
     "artist": "Willie Colón & Rubén Blades",
@@ -26127,6 +26257,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Trombonist Willie Colón and Panamanian singer-songwriter Rubén Blades made Siembra for New York's Fania Records. It brought social commentary to salsa, criticizing consumerism and calling for Latin American unity. \"Pedro Navaja\" tells the story of a street hustler, inspired by \"Mack the Knife.\" It became one of the best-selling salsa albums ever."
+  },
+  {
+    "id": "banda-black-rio-maria-fumaca",
+    "title": "Maria Fumaça",
+    "artist": "Banda Black Rio",
+    "releaseDate": "1977",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Banda Black Rio were a Rio de Janeiro band that mixed samba with American funk and soul, part of the Black Rio movement of Black Brazilian pride. Their debut is mostly instrumental, with tight horns, slap bass and samba rhythms. It was rediscovered by DJs and crate diggers decades later."
+  },
+  {
+    "id": "hermeto-pascoal-slaves-mass",
+    "title": "Slaves Mass",
+    "artist": "Hermeto Pascoal",
+    "releaseDate": "1977",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hermeto Pascoal is an albino multi-instrumentalist from northeastern Brazil, nicknamed O Bruxo, the Wizard. He makes music from anything, including teapots and animal sounds. On Slaves Mass, recorded in Los Angeles with Airto Moreira and Flora Purim, he plays piano, flute and saxophone, and includes recordings of live pigs."
   },
   {
     "id": "tom-ze-estudando-o-samba",
@@ -26267,6 +26417,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Sui Generis were an Argentine folk-rock duo of Charly García and Nito Mestre, who met at school in Buenos Aires. Confesiones de Invierno includes \"Rasguña las Piedras\" and \"Cuando Ya Me Empiece a Quedar Solo.\" García later became the biggest name in Argentine rock."
+  },
+  {
+    "id": "paco-de-lucia-fuente-y-caudal",
+    "title": "Fuente y caudal",
+    "artist": "Paco de Lucía",
+    "releaseDate": "1973",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Paco de Lucía was a Spanish flamenco guitarist from Algeciras, one of the greatest guitarists of the 20th century. Fuente y caudal includes \"Entre dos aguas\", a rumba with bongos and bass that became a surprise hit in Spain and brought flamenco to a much wider audience."
   },
   {
     "id": "milton-nascimento-and-lo-borges-clube-da-esquina",
@@ -26509,6 +26669,16 @@ window.DJ_ALBUMS = [
     "history": "Willie Colón is a trombonist from the Bronx, of Puerto Rican descent, who recorded his debut album El Malo for Fania Records at just 17. Singer Héctor Lavoe joined him, starting one of salsa's great partnerships. Their tough, street-style sound helped shape New York salsa."
   },
   {
+    "id": "antonio-carlos-jobim-wave",
+    "title": "Wave",
+    "artist": "Antônio Carlos Jobim",
+    "releaseDate": "1967",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Antônio Carlos Jobim was the Brazilian composer behind bossa nova classics like \"The Girl from Ipanema\". Wave, produced by Creed Taylor and arranged by Claus Ogerman, is mostly instrumental, with Jobim on piano and guitar over soft strings and flutes. Its title track became a jazz standard, and the album is a gentle, sunny classic."
+  },
+  {
     "id": "violeta-parra-las-ultimas-composiciones",
     "title": "Las Últimas Composiciones",
     "artist": "Violeta Parra",
@@ -26529,6 +26699,36 @@ window.DJ_ALBUMS = [
     "history": "Celia Cruz left Cuba after the revolution and built a new career in New York. This album on Tico Records, made with Tito Puente's circle of musicians, mixes Cuban son with guaguancó, a style of rumba built on drums and call-and-response singing. It shows the powerful voice that later made her known as the Queen of Salsa."
   },
   {
+    "id": "sergio-mendes-and-brasil-66-herb-alpert-presents-sergio-mendes-and-brasil-66",
+    "title": "Herb Alpert Presents Sergio Mendes & Brasil '66",
+    "artist": "Sérgio Mendes & Brasil '66",
+    "releaseDate": "1966",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sérgio Mendes is a Brazilian pianist who moved to the United States and was signed by Herb Alpert's A&M Records. This debut mixes bossa nova with American pop and soft jazz, sung by Lani Hall in English and Portuguese. Its version of Jorge Ben's \"Mas que nada\" became a worldwide hit."
+  },
+  {
+    "id": "baden-powell-and-vinicius-de-moraes-os-afro-sambas",
+    "title": "Os Afro-sambas",
+    "artist": "Baden Powell & Vinicius de Moraes",
+    "releaseDate": "1966",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Guitarist Baden Powell and poet Vinicius de Moraes wrote these songs after studying Afro-Brazilian religious music from Bahia. They mixed samba with the rhythms and chants of candomblé. The album's dark, spiritual sound was very different from bossa nova, and it is considered one of the most important Brazilian albums."
+  },
+  {
+    "id": "astrud-gilberto-the-astrud-gilberto-album",
+    "title": "The Astrud Gilberto Album",
+    "artist": "Astrud Gilberto",
+    "releaseDate": "1965",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Astrud Gilberto became famous by chance when she sang on \"The Girl from Ipanema\" with Stan Getz and her husband João Gilberto, though she was not a professional singer. Her first solo album, arranged by Marty Paich with Antônio Carlos Jobim on guitar, showcases her soft, cool voice on bossa nova songs, sung mostly in English."
+  },
+  {
     "id": "jorge-ben-samba-esquema-novo",
     "title": "Samba Esquema Novo",
     "artist": "Jorge Ben",
@@ -26537,6 +26737,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jorge Ben was a young singer and guitarist from Rio de Janeiro whose debut album mixed bossa nova with a heavier, rhythmic way of strumming. It includes the first recording of \"Mas que nada\", which Sérgio Mendes later turned into a worldwide hit. The album laid the foundation for his blend of samba, soul and funk."
+  },
+  {
+    "id": "mongo-santamaria-watermelon-man",
+    "title": "Watermelon Man!",
+    "artist": "Mongo Santamaría",
+    "releaseDate": "1963",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mongo Santamaría was a Cuban conga player who moved to New York and played with Tito Puente and Cal Tjader. His version of Herbie Hancock's \"Watermelon Man\" became a surprise top 10 hit, mixing Latin rhythms with jazz and soul. It helped create the boogaloo sound of the 1960s."
   },
   {
     "id": "joao-gilberto-chega-de-saudade",
