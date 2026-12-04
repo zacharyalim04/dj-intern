@@ -839,6 +839,16 @@ window.DJ_ALBUMS = [
     "history": "Audioslave were a supergroup of Soundgarden singer Chris Cornell with guitarist Tom Morello, bassist Tim Commerford and drummer Brad Wilk of Rage Against the Machine. Their debut includes \"Like a Stone\" and \"Cochise\". It went triple platinum."
   },
   {
+    "id": "porcupine-tree-in-absentia",
+    "title": "In Absentia",
+    "artist": "Porcupine Tree",
+    "releaseDate": "2002",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Porcupine Tree were an English band led by Steven Wilson. In Absentia mixes progressive rock with heavier, metal-influenced guitars and dark lyrics about serial killers and loneliness. Songs like \"Trains\" and \"Blackest Eyes\" made it a favorite of progressive rock fans."
+  },
+  {
     "id": "the-white-stripes-white-blood-cells",
     "title": "White Blood Cells",
     "artist": "The White Stripes",
@@ -1079,6 +1089,16 @@ window.DJ_ALBUMS = [
     "history": "Dave Matthews Band are a band from Charlottesville, Virginia, with violin and saxophone alongside guitars. Crash includes \"Crash into Me\" and \"Too Much\". It sold millions, and the band became famous for their long, jam-filled live shows and huge touring audiences."
   },
   {
+    "id": "cake-fashion-nugget",
+    "title": "Fashion Nugget",
+    "artist": "Cake",
+    "releaseDate": "1996",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cake are a band from Sacramento, California, known for their deadpan vocals, trumpet and funky bass. Fashion Nugget includes \"The Distance\", a hit about a lonely racer, and a cover of Gloria Gaynor's \"I Will Survive\". It went platinum."
+  },
+  {
     "id": "oasis-what-s-the-story-morning-glory",
     "title": "(What's the Story) Morning Glory?",
     "artist": "Oasis",
@@ -1157,6 +1177,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Alanis Morissette is a Canadian singer who had been a teen pop star. Jagged Little Pill, made with Glen Ballard, is angry and honest, with songs like \"You Oughta Know\", \"Ironic\" and \"Hand in My Pocket\". It sold over 30 million copies and won Album of the Year at the Grammys."
+  },
+  {
+    "id": "mad-season-above",
+    "title": "Above",
+    "artist": "Mad Season",
+    "releaseDate": "1995",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mad Season were a Seattle supergroup of Alice in Chains singer Layne Staley, Pearl Jam guitarist Mike McCready, Screaming Trees drummer Barrett Martin and bassist John Baker Saunders. Above is slow, bluesy and haunting, and \"River of Deceit\" became a hit. Staley and Saunders later died of overdoses."
+  },
+  {
+    "id": "silverchair-frogstomp",
+    "title": "Frogstomp",
+    "artist": "Silverchair",
+    "releaseDate": "1995",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Silverchair were a band from Newcastle, Australia, whose members were just 15 when they recorded their debut. Frogstomp is heavy grunge-influenced rock with songs like \"Tomorrow\", which became a hit in the US. It sold millions, and singer Daniel Johns later led the band in more experimental directions."
   },
   {
     "id": "nirvana-mtv-unplugged-in-new-york",
@@ -1309,6 +1349,16 @@ window.DJ_ALBUMS = [
     "history": "Hootie & the Blowfish are a band from South Carolina led by Darius Rucker, who later became a country star. Their debut includes \"Hold My Hand\", \"Let Her Cry\" and \"Only Wanna Be with You\". It sold over 20 million copies in the US, one of the best-selling debut albums ever."
   },
   {
+    "id": "nine-inch-nails-the-downward-spiral",
+    "title": "The Downward Spiral",
+    "artist": "Nine Inch Nails",
+    "releaseDate": "1994",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Nine Inch Nails is the project of Trent Reznor from Ohio. The Downward Spiral is a concept album about a man's collapse into depression and self-destruction, mixing industrial noise, metal and quiet piano. It includes \"Closer\" and \"Hurt\", which Johnny Cash later covered. It sold millions."
+  },
+  {
     "id": "pearl-jam-vs",
     "title": "Vs.",
     "artist": "Pearl Jam",
@@ -1399,6 +1449,26 @@ window.DJ_ALBUMS = [
     "history": "The Cranberries were a band from Limerick, Ireland, led by Dolores O'Riordan, known for her yodeling, Irish-accented voice. Their debut includes \"Linger\" and \"Dreams\", dreamy guitar pop songs that became worldwide hits. It sold millions."
   },
   {
+    "id": "the-afghan-whigs-gentlemen",
+    "title": "Gentlemen",
+    "artist": "The Afghan Whigs",
+    "releaseDate": "1993",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Afghan Whigs were a band from Cincinnati led by Greg Dulli. Gentlemen mixes grunge with soul and R&B influences, and its dark lyrics are about toxic relationships and male guilt. It is often named one of the best alternative rock albums of the 1990s."
+  },
+  {
+    "id": "morphine-cure-for-pain",
+    "title": "Cure for Pain",
+    "artist": "Morphine",
+    "releaseDate": "1993",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Morphine were a Boston trio of Mark Sandman on two-string slide bass, Dana Colley on baritone saxophone and a drummer, with no guitar. Cure for Pain is dark, smoky and sexy, with Sandman's deep voice. Songs like \"Buena\" made it a cult classic. Sandman died on stage in 1999."
+  },
+  {
     "id": "stone-temple-pilots-core",
     "title": "Core",
     "artist": "Stone Temple Pilots",
@@ -1447,6 +1517,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Gin Blossoms were a band from Tempe, Arizona, known for jangly, catchy guitar pop. New Miserable Experience includes \"Hey Jealousy\" and \"Found Out About You\", both written by guitarist Doug Hopkins, who was fired from the band and died by suicide in 1993 as the songs were becoming hits."
+  },
+  {
+    "id": "babes-in-toyland-fontanelle",
+    "title": "Fontanelle",
+    "artist": "Babes in Toyland",
+    "releaseDate": "1992",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Babes in Toyland were a band from Minneapolis led by Kat Bjelland, famous for her screaming vocals. Fontanelle, produced by Lee Ranaldo of Sonic Youth, is loud, angry punk rock with songs like \"Bruise Violet\". The band were a key influence on the riot grrrl movement."
+  },
+  {
+    "id": "the-lemonheads-it-s-a-shame-about-ray",
+    "title": "It's a Shame About Ray",
+    "artist": "The Lemonheads",
+    "releaseDate": "1992",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Lemonheads are a Boston band led by Evan Dando. It's a Shame About Ray is short and catchy, with jangly guitars and sweet melodies. Its title track and a cover of Simon & Garfunkel's \"Mrs. Robinson\", added later, became hits, and Dando became a heartthrob of 90s alternative rock."
   },
   {
     "id": "u2-achtung-baby",
@@ -1529,6 +1619,26 @@ window.DJ_ALBUMS = [
     "history": "The Electric Eels were a Cleveland band in the mid-1970s whose shows often ended in fights or arrests. They played only a handful of concerts and wore rat traps and safety pins before punk fashion existed. This collection of their rough recordings, released years after they split, revealed them as one of America's first punk bands."
   },
   {
+    "id": "temple-of-the-dog-temple-of-the-dog",
+    "title": "Temple of the Dog",
+    "artist": "Temple of the Dog",
+    "releaseDate": "1991",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Temple of the Dog was a Seattle project formed by Chris Cornell of Soundgarden to honor his friend Andrew Wood of Mother Love Bone, who died of an overdose. It included future members of Pearl Jam, among them Eddie Vedder. \"Hunger Strike\", a duet by Cornell and Vedder, became a classic."
+  },
+  {
+    "id": "primus-sailing-the-seas-of-cheese",
+    "title": "Sailing the Seas of Cheese",
+    "artist": "Primus",
+    "releaseDate": "1991",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Primus are a band from the San Francisco Bay Area led by bassist and singer Les Claypool, famous for his slapping, funky bass playing. Sailing the Seas of Cheese mixes funk, metal and progressive rock with odd, funny lyrics. \"Jerry Was a Race Car Driver\" became a hit."
+  },
+  {
     "id": "fugazi-repeater",
     "title": "Repeater",
     "artist": "Fugazi",
@@ -1557,6 +1667,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Social Distortion are a punk band from Orange County, California, led by Mike Ness. Their major-label album mixes punk with country and rockabilly. It includes \"Ball and Chain\", about addiction, and a cover of Johnny Cash's \"Ring of Fire\", and it went gold."
+  },
+  {
+    "id": "mother-love-bone-apple",
+    "title": "Apple",
+    "artist": "Mother Love Bone",
+    "releaseDate": "1990",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mother Love Bone were a Seattle band led by flamboyant singer Andrew Wood, with Stone Gossard and Jeff Ament, who later formed Pearl Jam. Wood died of a heroin overdose days before Apple was released. Songs like \"Stardog Champion\" and \"Crown of Thorns\" made it a key early grunge record."
   },
   {
     "id": "nirvana-bleach",
@@ -1669,6 +1789,16 @@ window.DJ_ALBUMS = [
     "history": "Bad Religion are a punk band from Los Angeles whose singer, Greg Graffin, has a PhD in zoology. Suffer mixes fast hardcore with melodic harmonies and intelligent lyrics about society and religion. It is often credited with reviving the Southern California punk scene."
   },
   {
+    "id": "fishbone-truth-and-soul",
+    "title": "Truth and Soul",
+    "artist": "Fishbone",
+    "releaseDate": "1988",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fishbone are a band from Los Angeles who mix punk, ska, funk, metal and soul. Truth and Soul includes a cover of Curtis Mayfield's \"Freddie's Dead\" and songs about racism and poverty. Their wild live shows influenced bands like No Doubt and the Red Hot Chili Peppers."
+  },
+  {
     "id": "dinosaur-jr-you-re-living-all-over-me",
     "title": "You're Living All Over Me",
     "artist": "Dinosaur Jr.",
@@ -1737,6 +1867,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Midnight Oil were an Australian band led by tall, bald singer Peter Garrett, who later became a government minister. Diesel and Dust was inspired by a tour of remote Aboriginal communities. Songs like \"Beds Are Burning\", which called for returning land to Indigenous Australians, became worldwide hits."
+  },
+  {
+    "id": "butthole-surfers-locust-abortion-technician",
+    "title": "Locust Abortion Technician",
+    "artist": "Butthole Surfers",
+    "releaseDate": "1987",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Butthole Surfers were a band from San Antonio, Texas, famous for their wild, chaotic live shows. Locust Abortion Technician mixes psychedelic rock, noise and punk with strange sound effects and distorted vocals. Its track \"Sweat Loaf\" begins with a parody of Black Sabbath's \"Sweet Leaf\"."
   },
   {
     "id": "bon-jovi-slippery-when-wet",
@@ -1837,6 +1977,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Cult are an English band led by singer Ian Astbury and guitarist Billy Duffy. Love mixes gothic rock with psychedelic and hard rock. Its single \"She Sells Sanctuary\", with Duffy's swirling guitar, became their most famous song and is still a favorite at rock clubs."
+  },
+  {
+    "id": "marillion-misplaced-childhood",
+    "title": "Misplaced Childhood",
+    "artist": "Marillion",
+    "releaseDate": "1985",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Marillion are an English progressive rock band whose singer at the time was Fish. Misplaced Childhood is a concept album about lost love and childhood. It includes \"Kayleigh\" and \"Lavender\", which were big hits in the UK, and the album reached number one."
   },
   {
     "id": "the-replacements-let-it-be",
@@ -2999,6 +3149,16 @@ window.DJ_ALBUMS = [
     "history": "Heart are a band led by sisters Ann and Nancy Wilson from Seattle, one of the first hard rock bands fronted by women. Dreamboat Annie, recorded in Vancouver, includes \"Crazy on You\" and \"Magic Man.\" Nancy's acoustic guitar playing and Ann's powerful voice became their trademark."
   },
   {
+    "id": "camel-the-snow-goose",
+    "title": "The Snow Goose",
+    "artist": "Camel",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Camel were an English progressive rock band led by guitarist Andrew Latimer. The Snow Goose is an instrumental album inspired by Paul Gallico's novella about a hunchbacked painter and a girl who nurse a wounded goose. Its gentle, melodic music made it their most successful album."
+  },
+  {
     "id": "queen-sheer-heart-attack",
     "title": "Sheer Heart Attack",
     "artist": "Queen",
@@ -3269,6 +3429,16 @@ window.DJ_ALBUMS = [
     "history": "Alice Cooper began as a band from Phoenix, named after its singer Vincent Furnier's stage persona, famous for horror-themed shows with snakes and guillotines. School's Out came in a sleeve shaped like a school desk, with the record wrapped in paper panties. Its title song became an end-of-school anthem."
   },
   {
+    "id": "gentle-giant-octopus",
+    "title": "Octopus",
+    "artist": "Gentle Giant",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gentle Giant were an English progressive rock band, formed by the Shulman brothers. Octopus mixes rock with medieval music, classical and jazz, with complex vocal harmonies and many instruments. Songs like \"Knots\" use counterpoint singing, and the band are admired for their complexity."
+  },
+  {
     "id": "david-bowie-hunky-dory",
     "title": "Hunky Dory",
     "artist": "David Bowie",
@@ -3439,6 +3609,26 @@ window.DJ_ALBUMS = [
     "history": "John Lennon recorded Imagine at his home in Ascot, England, with Phil Spector. Its title track, which asks listeners to imagine a world without countries or religion, became one of the most famous songs of all time. The album also includes \"Jealous Guy\" and \"How Do You Sleep?\", an attack on Paul McCartney."
   },
   {
+    "id": "van-der-graaf-generator-pawn-hearts",
+    "title": "Pawn Hearts",
+    "artist": "Van der Graaf Generator",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Van der Graaf Generator were an English band led by Peter Hammill, famous for his dramatic voice. Pawn Hearts includes \"A Plague of Lighthouse Keepers\", a 23-minute suite about a lighthouse keeper going mad. It was a hit in Italy and is a cult classic of progressive rock."
+  },
+  {
+    "id": "caravan-in-the-land-of-grey-and-pink",
+    "title": "In the Land of Grey and Pink",
+    "artist": "Caravan",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Caravan were an English band from Canterbury, part of the Canterbury scene with Soft Machine. In the Land of Grey and Pink mixes rock, jazz and whimsical English humor. Its second side is a 22-minute suite, \"Nine Feet Underground\", and it is their best-known album."
+  },
+  {
     "id": "led-zeppelin-led-zeppelin-iii",
     "title": "Led Zeppelin III",
     "artist": "Led Zeppelin",
@@ -3577,6 +3767,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Derek and the Dominos were a band led by Eric Clapton, joined by Duane Allman on slide guitar. The album is about Clapton's love for Pattie Boyd, wife of his friend George Harrison. Its title track, with its famous riff and piano coda, became one of the most famous rock songs."
+  },
+  {
+    "id": "emerson-lake-and-palmer-emerson-lake-and-palmer",
+    "title": "Emerson, Lake & Palmer",
+    "artist": "Emerson, Lake & Palmer",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Emerson, Lake & Palmer were an English trio of keyboardist Keith Emerson, bassist and singer Greg Lake and drummer Carl Palmer. Their debut mixes rock with classical music, with Emerson's dramatic organ and Moog playing. \"Lucky Man\", with its famous Moog solo, became a hit."
+  },
+  {
+    "id": "soft-machine-third",
+    "title": "Third",
+    "artist": "Soft Machine",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Soft Machine were an English band from Canterbury who mixed rock with jazz. Third is a double album with just four long pieces, one per side, mixing jazz improvisation, electronic tape effects and Robert Wyatt's singing on \"Moon in June\". It became their best-selling album."
   },
   {
     "id": "the-rolling-stones-let-it-bleed",
