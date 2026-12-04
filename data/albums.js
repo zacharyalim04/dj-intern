@@ -40439,6 +40439,16 @@ window.DJ_ALBUMS = [
     "history": "Interpol are an American rock band from New York City led by singer Paul Banks. El Pintor, an anagram of the band's name, was their first album after bassist Carlos Dengler left, with Banks playing bass himself. It includes \"All the Rage Back Home\"."
   },
   {
+    "id": "beck-morning-phase",
+    "title": "Morning Phase",
+    "artist": "Beck",
+    "releaseDate": "2014",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Beck is an American musician from Los Angeles. Morning Phase is a calm, beautiful album of acoustic songs with strings, seen as a companion to his earlier album Sea Change. It won the Grammy Award for Album of the Year, beating Beyoncé in a surprise result."
+  },
+  {
     "id": "lorde-pure-heroine",
     "title": "Pure Heroine",
     "artist": "Lorde",
@@ -42459,6 +42469,16 @@ window.DJ_ALBUMS = [
     "history": "Brand New were an American rock band from Long Island, New York, led by Jesse Lacey. Deja Entendu moved away from pop-punk toward darker, more thoughtful emo and alternative rock. It includes \"The Quiet Things That No One Ever Knows\" and \"Sic Transit Gloria... Glory Fades\"."
   },
   {
+    "id": "my-morning-jacket-it-still-moves",
+    "title": "It Still Moves",
+    "artist": "My Morning Jacket",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "My Morning Jacket are an American rock band from Louisville, Kentucky, led by singer Jim James, famous for his echoing voice. It Still Moves has long, sweeping Southern rock songs with lots of reverb. It includes \"One Big Holiday\", one of their most loved live songs."
+  },
+  {
     "id": "broken-social-scene-you-forgot-it-in-people",
     "title": "You Forgot It in People",
     "artist": "Broken Social Scene",
@@ -43239,6 +43259,26 @@ window.DJ_ALBUMS = [
     "history": "Manic Street Preachers are a Welsh rock band from Blackwood. This Is My Truth Tell Me Yours reached number one in the United Kingdom. It includes \"If You Tolerate This Your Children Will Be Next\", inspired by Welsh volunteers who fought in the Spanish Civil War, which also reached number one."
   },
   {
+    "id": "eels-electro-shock-blues",
+    "title": "Electro-Shock Blues",
+    "artist": "Eels",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Eels are an American rock band led by singer and songwriter Mark Oliver Everett, known as E. Electro-Shock Blues was written after his sister's suicide and his mother's battle with cancer. Its songs face grief and death with honesty, but end on a note of hope."
+  },
+  {
+    "id": "beck-mutations",
+    "title": "Mutations",
+    "artist": "Beck",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Beck is an American musician from Los Angeles known for mixing many styles. Mutations, produced by Nigel Godrich, is a quieter album of folk, country and psychedelic songs recorded quickly with his touring band. It won a Grammy Award for Best Alternative Music Performance."
+  },
+  {
     "id": "modest-mouse-the-lonesome-crowded-west",
     "title": "The Lonesome Crowded West",
     "artist": "Modest Mouse",
@@ -43487,6 +43527,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Supergrass were an English rock band from Oxford led by singer Gaz Coombes. In It for the Money, their second album, is more varied and ambitious than their cheerful debut. It includes \"Richard III\", \"Going Out\" and \"Late in the Day\"."
+  },
+  {
+    "id": "ben-folds-five-whatever-and-ever-amen",
+    "title": "Whatever and Ever Amen",
+    "artist": "Ben Folds Five",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ben Folds Five were an American trio from North Carolina led by pianist Ben Folds, playing rock without guitars. Whatever and Ever Amen mixes punchy piano rock with humor and sadness. It includes \"Brick\", a serious song about a hard teenage experience, which became their biggest hit."
+  },
+  {
+    "id": "ween-the-mollusk",
+    "title": "The Mollusk",
+    "artist": "Ween",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ween are an American rock band from New Hope, Pennsylvania, led by Dean Ween and Gene Ween. The Mollusk is a sea-themed album that mixes psychedelic rock, progressive rock, sea shanties and children's music. Its strange humor and creativity made it a favorite of their fans."
   },
   {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
@@ -43917,6 +43977,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jawbreaker were an American punk band from San Francisco led by singer and guitarist Blake Schwarzenbach. Dear You, their only major-label album, has a cleaner sound that upset some punk fans at the time. Its emotional songs later made it one of the most influential albums for emo bands."
+  },
+  {
+    "id": "teenage-fanclub-grand-prix",
+    "title": "Grand Prix",
+    "artist": "Teenage Fanclub",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Teenage Fanclub are a Scottish rock band from Bellshill near Glasgow, with three songwriters: Norman Blake, Gerard Love and Raymond McGinley. Grand Prix has jangly guitars and sweet harmonies inspired by the Byrds and Big Star. It includes \"Sparky's Dream\"."
   },
   {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
@@ -44359,6 +44429,16 @@ window.DJ_ALBUMS = [
     "history": "Juliana Hatfield is an American singer and guitarist from Boston, formerly of the Blake Babies. Become What You Are, recorded with her trio, has catchy, crunchy guitar pop with honest lyrics. It includes \"My Sister\" and \"Spin the Bottle\", which was used in the film Reality Bites."
   },
   {
+    "id": "the-lemonheads-come-on-feel-the-lemonheads",
+    "title": "Come On Feel the Lemonheads",
+    "artist": "The Lemonheads",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Lemonheads are an American rock band from Boston led by singer Evan Dando. Come On Feel the Lemonheads has catchy, laid-back guitar pop. It includes \"Into Your Arms\" and \"It's About Time\", and Dando became one of the faces of 1990s alternative rock."
+  },
+  {
     "id": "r-e-m-automatic-for-the-people",
     "title": "Automatic for the People",
     "artist": "R.E.M.",
@@ -44599,6 +44679,16 @@ window.DJ_ALBUMS = [
     "history": "Pixies were an American alternative rock band from Boston led by Black Francis. Trompe le Monde was their fourth album and the last before they broke up in 1993. It is loud and fast, with lyrics about space and science fiction, and includes a cover of the Jesus and Mary Chain's \"Head On\"."
   },
   {
+    "id": "matthew-sweet-girlfriend",
+    "title": "Girlfriend",
+    "artist": "Matthew Sweet",
+    "releaseDate": "1991",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Matthew Sweet is an American singer and songwriter from Nebraska. Girlfriend, written after his divorce, mixes power pop with fierce guitar solos from Richard Lloyd and Robert Quine. Its title track became a hit on alternative radio, and the album helped revive power pop in the 1990s."
+  },
+  {
     "id": "ride-nowhere",
     "title": "Nowhere",
     "artist": "Ride",
@@ -44749,6 +44839,16 @@ window.DJ_ALBUMS = [
     "history": "Inspiral Carpets were an English rock band from the Manchester area, famous for their swirling Farfisa organ. Life, their debut album, was part of the Madchester scene with the Stone Roses and Happy Mondays. Noel Gallagher, later of Oasis, worked as a roadie for the band."
   },
   {
+    "id": "the-breeders-pod",
+    "title": "Pod",
+    "artist": "The Breeders",
+    "releaseDate": "1990",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Breeders are an American rock band formed by Kim Deal of the Pixies and Tanya Donelly of Throwing Muses. Pod, their debut album, was recorded by Steve Albini in Edinburgh. Its dark, spare songs include a cover of the Beatles' \"Happiness Is a Warm Gun\", and Kurt Cobain called it one of his favorite albums."
+  },
+  {
     "id": "galaxie-500-on-fire",
     "title": "On Fire",
     "artist": "Galaxie 500",
@@ -44877,6 +44977,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Dinosaur Jr. are an American rock band from Amherst, Massachusetts, led by guitarist J Mascis. Bug mixes very loud, distorted guitar solos with Mascis's lazy, drawling vocals. It includes \"Freak Scene\", one of the classic songs of American indie rock."
+  },
+  {
+    "id": "they-might-be-giants-lincoln",
+    "title": "Lincoln",
+    "artist": "They Might Be Giants",
+    "releaseDate": "1988",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "They Might Be Giants are an American band formed by John Flansburgh and John Linnell, who grew up in Lincoln, Massachusetts. Lincoln is full of short, quirky, clever songs with odd instruments and witty lyrics. It includes \"Ana Ng\" and \"They'll Need a Crane\"."
   },
   {
     "id": "the-cure-kiss-me-kiss-me-kiss-me",
@@ -45027,6 +45137,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "R.E.M. were an American rock band from Athens, Georgia. Lifes Rich Pageant, produced by Don Gehman, has a louder, clearer sound than their earlier records, with Michael Stipe's vocals easier to hear. It includes \"Fall on Me\" and \"Cuyahoga\", songs with environmental and political themes."
+  },
+  {
+    "id": "the-triffids-born-sandy-devotional",
+    "title": "Born Sandy Devotional",
+    "artist": "The Triffids",
+    "releaseDate": "1986",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Triffids were an Australian rock band from Perth led by singer and songwriter David McComb. Born Sandy Devotional has sweeping, dramatic songs inspired by the empty landscapes of Western Australia. It includes \"Wide Open Road\" and is often called one of the greatest Australian albums."
+  },
+  {
+    "id": "the-feelies-the-good-earth",
+    "title": "The Good Earth",
+    "artist": "The Feelies",
+    "releaseDate": "1986",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Feelies are an American rock band from Haledon, New Jersey, known for fast, nervous strumming. The Good Earth, co-produced by Peter Buck of R.E.M., has a gentler, more pastoral sound than their debut. Its quiet, jangly songs influenced many later indie bands."
   },
   {
     "id": "the-verlaines-hallelujah-all-the-way-home",
@@ -45227,6 +45357,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bauhaus were an English rock band from Northampton led by singer Peter Murphy, one of the first gothic rock bands. In the Flat Field, their debut album, is dark, noisy and theatrical. It includes \"Double Dare\" and the title track, and helped create the sound of goth music."
+  },
+  {
+    "id": "wire-154",
+    "title": "154",
+    "artist": "Wire",
+    "releaseDate": "1979",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wire are an English rock band from London who started in the punk scene and quickly moved toward art rock. 154, their third album, named after the number of concerts they had played, has moody, atmospheric songs with keyboards and unusual structures. It influenced many post-punk bands."
   },
   {
     "id": "post-malone-f-1-trillion",
