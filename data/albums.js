@@ -24699,6 +24699,16 @@ window.DJ_ALBUMS = [
     "history": "Code Orange are a band from Pittsburgh who started as teenagers playing hardcore punk. Forever, released on Roadrunner, mixes metalcore with industrial noise and electronic glitches. Its title track was nominated for a Grammy for Best Metal Performance."
   },
   {
+    "id": "amenra-mass-vi",
+    "title": "Mass VI",
+    "artist": "Amenra",
+    "releaseDate": "2017",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Amenra are a Belgian band known for their intense, ritual-like live shows. Mass VI is part of a series of albums written during times of personal pain and loss. It moves from quiet, sorrowful passages to crushing, heavy sections with screamed vocals. They are central to the Church of Ra collective."
+  },
+  {
     "id": "khemmis-hunted",
     "title": "Hunted",
     "artist": "Khemmis",
@@ -24727,6 +24737,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Zeal & Ardor began as a solo project of Swiss-American musician Manuel Gagneux, after an online troll suggested he mix Black music with black metal. Devil Is Fine combines African-American spirituals and work songs with black metal, imagining slaves rebelling through Satanism."
+  },
+  {
+    "id": "oathbreaker-rheia",
+    "title": "Rheia",
+    "artist": "Oathbreaker",
+    "releaseDate": "2016",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Oathbreaker are a band from Ghent, Belgium, led by singer Caro Tanghe. Rheia mixes black metal and hardcore with haunting, clean singing. The opener begins with just her voice before exploding into fury. The album was praised for its emotional power and personal lyrics."
   },
   {
     "id": "baroness-purple",
@@ -24939,6 +24959,16 @@ window.DJ_ALBUMS = [
     "history": "Pallbearer formed in Little Rock, Arkansas, and play slow, mournful doom metal. Sorrow and Extinction, their debut, pairs heavy riffs with Brett Campbell's clean, melancholy singing, and was written partly about the illness and death of his mother. It surprised critics and became one of the most praised metal albums of the year."
   },
   {
+    "id": "halestorm-the-strange-case-of",
+    "title": "The Strange Case Of...",
+    "artist": "Halestorm",
+    "releaseDate": "2012",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Halestorm are a hard rock band from Pennsylvania led by singer and guitarist Lzzy Hale and her brother Arejay on drums. Their second album includes \"Love Bites (So Do I)\", which won a Grammy for Best Hard Rock/Metal Performance, making them the first female-fronted band to win that award."
+  },
+  {
     "id": "trivium-in-waves",
     "title": "In Waves",
     "artist": "Trivium",
@@ -24977,6 +25007,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Deftones' bassist Chi Cheng was badly injured in a car accident in 2008 and spent years in a semi-conscious state before dying in 2013. The band shelved a nearly finished album and made Diamond Eyes with bassist Sergio Vega, choosing to make a hopeful record. It includes \"Diamond Eyes\" and \"Sextape.\""
+  },
+  {
+    "id": "kvelertak-kvelertak",
+    "title": "Kvelertak",
+    "artist": "Kvelertak",
+    "releaseDate": "2010",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kvelertak are a band from Stavanger, Norway, who sing in Norwegian. Their debut mixes black metal, punk, hardcore and classic rock with catchy, party-like energy. Produced by Kurt Ballou of Converge, it was praised worldwide and won Norway's Spellemann awards."
   },
   {
     "id": "baroness-blue-record",
@@ -25057,6 +25097,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Torche are a band from Miami formed by Steve Brooks. Meanderthal mixes very heavy, low-tuned sludge riffs with bright, catchy pop melodies. Critics praised the surprising combination, and songs like \"Healer\" and \"Grenades\" made it a fan favorite in the stoner and sludge scenes."
+  },
+  {
+    "id": "russian-circles-station",
+    "title": "Station",
+    "artist": "Russian Circles",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Russian Circles are an instrumental trio from Chicago. Station, their second album, builds long pieces from looped guitars, heavy riffs and powerful drumming, with quiet passages that grow into crushing climaxes. It features bassist Brian Cook, formerly of Botch, and is a key post-metal record."
+  },
+  {
+    "id": "volbeat-guitar-gangsters-and-cadillac-blood",
+    "title": "Guitar Gangsters & Cadillac Blood",
+    "artist": "Volbeat",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Volbeat are a Danish band who mix heavy metal with rockabilly and punk. Singer Michael Poulsen sounds partly like Elvis Presley and partly like James Hetfield. This album was their breakthrough in Europe, and songs like \"Mary Ann's Place\" made them one of the most popular metal bands in Scandinavia."
   },
   {
     "id": "wolves-in-the-throne-room-two-hunters",
@@ -25147,6 +25207,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "DragonForce are a London power metal band famous for their extremely fast guitar solos by Herman Li and Sam Totman. Inhuman Rampage includes \"Through the Fire and Flames\", which became famous as the hardest song in the video game Guitar Hero III. The album went gold in the US."
+  },
+  {
+    "id": "breaking-benjamin-phobia",
+    "title": "Phobia",
+    "artist": "Breaking Benjamin",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Breaking Benjamin are a band from Wilkes-Barre, Pennsylvania, led by Benjamin Burnley, who has a fear of flying. Phobia mixes alternative metal with melodic choruses, and songs like \"The Diary of Jane\" became big rock radio hits. The album went platinum."
   },
   {
     "id": "bullet-for-my-valentine-the-poison",
@@ -25247,6 +25317,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "As I Lay Dying were a metalcore band from San Diego. Shadows Are Security mixes melodic Swedish-style guitar riffs with hardcore breakdowns, screams and clean choruses. Songs like \"Confined\" and \"The Darkest Nights\" made it one of the defining albums of 2000s metalcore."
+  },
+  {
+    "id": "pelican-the-fire-in-our-throats-will-beckon-the-thaw",
+    "title": "The Fire in Our Throats Will Beckon the Thaw",
+    "artist": "Pelican",
+    "releaseDate": "2005",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pelican are an instrumental band from Chicago. This album mixes slow, heavy doom riffs with soaring, melodic guitar lines, and its songs grow gradually like post-rock. Released on Hydra Head, it helped bring post-metal to fans of indie rock."
   },
   {
     "id": "isis-panopticon",
@@ -25409,6 +25489,16 @@ window.DJ_ALBUMS = [
     "history": "Nile are a death metal band from South Carolina whose songs are based on ancient Egyptian history and myths. Their music mixes extremely technical riffs with Middle Eastern scales and instruments. In Their Darkened Shrines includes a four-part suite and is often named their best album."
   },
   {
+    "id": "hatebreed-perseverance",
+    "title": "Perseverance",
+    "artist": "Hatebreed",
+    "releaseDate": "2002",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hatebreed are a hardcore band from Connecticut led by singer Jamey Jasta. Perseverance mixes hardcore punk with heavy metal riffs and breakdowns, and its lyrics are about determination and self-respect. Songs like \"I Will Be Heard\" became anthems and were used in sports and films."
+  },
+  {
     "id": "system-of-a-down-toxicity",
     "title": "Toxicity",
     "artist": "System of a Down",
@@ -25477,6 +25567,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Drowning Pool are a band from Dallas. Sinner includes \"Bodies\", with its shouted chorus \"Let the bodies hit the floor\", which became a sports-arena and wrestling anthem. Singer Dave Williams died of a heart condition on tour the following year, and the band continued with new singers."
+  },
+  {
+    "id": "arch-enemy-wages-of-sin",
+    "title": "Wages of Sin",
+    "artist": "Arch Enemy",
+    "releaseDate": "2001",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Arch Enemy are a Swedish melodic death metal band led by guitarist Michael Amott. Wages of Sin was their first album with singer Angela Gossow, whose powerful growls surprised many listeners. Songs like \"Ravenous\" made it a breakthrough, and it inspired many women to take up extreme metal singing."
   },
   {
     "id": "linkin-park-hybrid-theory",
@@ -25649,6 +25749,16 @@ window.DJ_ALBUMS = [
     "history": "Static-X were a Los Angeles band led by Wayne Static, known for his tall, upright hair. Their debut mixes industrial metal with electronic beats and dance rhythms, which they called evil disco. \"Push It\" and \"I'm with Stupid\" became hits, and the album went platinum."
   },
   {
+    "id": "marduk-panzer-division-marduk",
+    "title": "Panzer Division Marduk",
+    "artist": "Marduk",
+    "releaseDate": "1999",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Marduk are a Swedish black metal band named after a Babylonian god. Panzer Division Marduk is extremely fast and relentless, with songs about war and tanks, and a cover showing a tank. It lasts just about half an hour and is famous as one of the most aggressive black metal albums."
+  },
+  {
     "id": "korn-follow-the-leader",
     "title": "Follow the Leader",
     "artist": "Korn",
@@ -25737,6 +25847,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Strapping Young Lad was a project of Canadian musician Devin Townsend, with drummer Gene Hoglan. City is extremely loud and dense industrial metal, packed with layers of screaming vocals and guitars. Townsend later called it an expression of his anger, and many musicians see it as one of the heaviest albums of the 1990s."
+  },
+  {
+    "id": "symphony-x-the-divine-wings-of-tragedy",
+    "title": "The Divine Wings of Tragedy",
+    "artist": "Symphony X",
+    "releaseDate": "1997",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Symphony X are a progressive metal band from New Jersey led by guitarist Michael Romeo, known for his fast neoclassical playing. The Divine Wings of Tragedy includes a 20-minute title track with choirs and complex arrangements. It is often named one of the best progressive power metal albums."
   },
   {
     "id": "type-o-negative-october-rust",
@@ -25907,6 +26027,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Down are a New Orleans supergroup led by Phil Anselmo of Pantera, with members of Corrosion of Conformity, Crowbar and Eyehategod. NOLA, named after New Orleans, mixes heavy sludge and stoner riffs with Southern rock. Songs like \"Stone the Crow\" made it a classic of Southern metal."
+  },
+  {
+    "id": "meshuggah-destroy-erase-improve",
+    "title": "Destroy Erase Improve",
+    "artist": "Meshuggah",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Meshuggah are a Swedish band known for their complex, repeating rhythms that seem to fight against the beat. Destroy Erase Improve mixes thrash and death metal with jazz-like solos by Fredrik Thordendal. Its precise, mechanical style helped inspire the djent genre."
   },
   {
     "id": "korn-korn",
@@ -26639,6 +26769,16 @@ window.DJ_ALBUMS = [
     "history": "Manowar are an American band famous for songs about warriors, swords and the glory of metal, often playing in loincloths. They claimed to be the loudest band in the world. Hail to England, recorded quickly in Canada, includes \"Blood of My Enemies\" and is seen by fans as one of the purest examples of epic heavy metal."
   },
   {
+    "id": "trouble-psalm-9",
+    "title": "Psalm 9",
+    "artist": "Trouble",
+    "releaseDate": "1984",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Trouble are a band from Chicago who played slow, heavy metal with Christian lyrics, which was unusual in metal at the time. Psalm 9, their debut on Metal Blade, is seen as a founding album of doom metal, alongside Saint Vitus and Candlemass."
+  },
+  {
     "id": "mercyful-fate-melissa",
     "title": "Melissa",
     "artist": "Mercyful Fate",
@@ -26687,6 +26827,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Accept are a German band led by singer Udo Dirkschneider, known for his gritty, screeching voice. Balls to the Wall was their breakthrough in America. Its title track, with a slow, stomping riff and chanted chorus, became an anthem of 80s metal. The lyrics speak out against oppression and slavery."
+  },
+  {
+    "id": "manilla-road-crystal-logic",
+    "title": "Crystal Logic",
+    "artist": "Manilla Road",
+    "releaseDate": "1983",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Manilla Road were a band from Wichita, Kansas, led by Mark Shelton. Crystal Logic is epic heavy metal with songs about fantasy, magic and ancient history. The band never became famous, but this album became a cult classic and influenced many later epic and doom metal bands."
   },
   {
     "id": "judas-priest-screaming-for-vengeance",
