@@ -95,6 +95,7 @@
     const bin = binFor(album.popularity);
 
     const placeholder = el("div", { class: "cover" }, album.title.charAt(0).toUpperCase());
+    const sleeve = el("div", { class: "sleeve" }, el("div", { class: "vinyl", "aria-hidden": "true" }), placeholder);
     const chips = el("div", { class: "chips" },
       el("span", { class: "chip" }, album.genre || "Uncategorized"),
       el("span", { class: "chip", title: bin ? bin.range : "" }, bin ? `${bin.label} · ${bin.range}` : "Popularity unknown"),
@@ -114,6 +115,7 @@
             review.rating = review.rating === i ? 0 : i; // click the same star again to clear
             saveReview(album, review);
             drawStars();
+            if (review.rating) stars.children[review.rating - 1].classList.add("pop");
           }
         }, "★"));
       }
@@ -130,11 +132,13 @@
       review.liked = likeBox.checked;
       review.likedAt = review.liked ? new Date().toISOString() : null;
       saveReview(album, review);
+      if (review.liked) burst(likeLabel);
     });
+    const likeLabel = el("label", { class: "like" }, likeBox, el("span", { class: "heart", "aria-hidden": "true" }, "♥"), "Like");
 
-    target.append(el("article", { class: "card" },
+    target.append(el("article", { class: "card drop" },
       el("div", { class: "card-top" },
-        placeholder,
+        sleeve,
         el("div", {},
           el("h3", {}, album.title),
           el("p", { class: "artist" }, album.artist),
@@ -146,11 +150,29 @@
       el("div", { class: "review" },
         stars,
         notes,
-        el("label", { class: "like" }, likeBox, "Like")
+        likeLabel
       )
     ));
 
     loadCover(album, placeholder);
+  }
+
+  // A little burst of hearts and notes when you like an album.
+  function burst(anchor) {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const r = anchor.getBoundingClientRect();
+    const bits = ["♥", "♪", "♫", "★", "♥", "♬"];
+    for (let i = 0; i < 14; i++) {
+      const b = el("span", { class: "burst" }, bits[i % bits.length]);
+      const angle = (Math.PI * 2 * i) / 14 + Math.random() * 0.4;
+      const dist = 50 + Math.random() * 50;
+      b.style.left = `${r.left + 14}px`;
+      b.style.top = `${r.top + r.height / 2}px`;
+      b.style.setProperty("--dx", `${Math.cos(angle) * dist}px`);
+      b.style.setProperty("--dy", `${Math.sin(angle) * dist - 30}px`);
+      document.body.append(b);
+      b.addEventListener("animationend", () => b.remove());
+    }
   }
 
   function saveReview(album, review) {
@@ -241,7 +263,11 @@
 
   genreSelect.addEventListener("change", () => showRecommendation(false));
   popSelect.addEventListener("change", () => showRecommendation(false));
-  $("#new-rec").addEventListener("click", () => showRecommendation(true));
+  $("#new-rec").addEventListener("click", (e) => {
+    const btn = e.currentTarget;
+    btn.classList.remove("spinning"); void btn.offsetWidth; btn.classList.add("spinning");
+    showRecommendation(true);
+  });
 
   // ---------- Search ----------
   $("#search-form").addEventListener("submit", async (e) => {
