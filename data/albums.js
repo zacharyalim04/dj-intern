@@ -37349,6 +37349,16 @@ window.DJ_ALBUMS = [
     "history": "Morgan Wallen grew up in Sneedville, Tennessee, and first gained attention on the TV show The Voice. Dangerous, a 30-song double album, mixes heartbreak, small-town life and drinking songs with hip-hop and rock touches. Weeks after its release, a video of him using a racial slur led radio stations to drop him and his label to suspend him. Sales of the album rose anyway, and it spent ten weeks at number one."
   },
   {
+    "id": "kacey-musgraves-star-crossed",
+    "title": "Star-Crossed",
+    "artist": "Kacey Musgraves",
+    "releaseDate": "2021",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kacey Musgraves is an American country singer-songwriter from Golden, Texas. Star-Crossed, made after her divorce, is structured like a Greek tragedy in three acts. It mixes country, pop and disco sounds with sad, honest lyrics, and was released with a short film on Paramount+."
+  },
+  {
     "id": "chris-stapleton-starting-over",
     "title": "Starting Over",
     "artist": "Chris Stapleton",
@@ -37807,6 +37817,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Leonard Cohen was a Canadian singer, songwriter and poet from Montreal. You Want It Darker was released weeks before his death at 82 and was produced by his son Adam Cohen. Its deep, whispered songs about death, faith and letting go, backed by a synagogue choir, are among his most moving."
+  },
+  {
+    "id": "loretta-lynn-full-circle",
+    "title": "Full Circle",
+    "artist": "Loretta Lynn",
+    "releaseDate": "2016",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Loretta Lynn was an American country singer from Butcher Hollow, Kentucky, famous for \"Coal Miner's Daughter\". Full Circle was recorded in her eighties at the Cash Cabin studio and produced by her daughter Patsy Lynn Russell and John Carter Cash. It mixes old folk songs with new versions of her own classics."
   },
   {
     "id": "thomas-rhett-tangled-up",
@@ -38469,6 +38489,16 @@ window.DJ_ALBUMS = [
     "history": "Josh Ritter is an American singer and songwriter from Moscow, Idaho, known for literary, detailed lyrics. The Animal Years mixes folk, rock and country with songs about America, war and faith. It includes \"Girl in the War\" and the long, wordy \"Thin Blue Flame\", and critics praised it as his breakthrough."
   },
   {
+    "id": "johnny-cash-american-v-a-hundred-highways",
+    "title": "American V: A Hundred Highways",
+    "artist": "Johnny Cash",
+    "releaseDate": "2006",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Cash was an American country singer from Arkansas. American V: A Hundred Highways was released after his death in 2003, made from some of the last songs he recorded with producer Rick Rubin. It includes \"God's Gonna Cut You Down\" and debuted at number one on the Billboard 200."
+  },
+  {
     "id": "carrie-underwood-some-hearts",
     "title": "Some Hearts",
     "artist": "Carrie Underwood",
@@ -38517,6 +38547,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Shooter Jennings is an American country and rock musician, the son of Waylon Jennings and Jessi Colter. Put the \"O\" Back in Country was his debut solo album and mixes outlaw country with Southern rock, poking fun at slick Nashville pop country. It includes \"4th of July\", a song that became a radio hit."
+  },
+  {
+    "id": "john-prine-fair-and-square",
+    "title": "Fair & Square",
+    "artist": "John Prine",
+    "releaseDate": "2005",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Prine was an American singer-songwriter from Maywood, Illinois. Fair & Square was his first album of new songs in nine years, made after he recovered from cancer in his neck. It includes \"Some Humans Ain't Human\" and \"Taking a Walk\", and won the Grammy for Best Contemporary Folk Album."
+  },
+  {
+    "id": "brad-paisley-time-well-wasted",
+    "title": "Time Well Wasted",
+    "artist": "Brad Paisley",
+    "releaseDate": "2005",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Brad Paisley is an American country singer and guitarist from West Virginia. Time Well Wasted mixes funny and touching songs with his fast guitar playing. It includes \"When I Get Where I'm Going\" with Dolly Parton and won Album of the Year at the Country Music Association Awards."
   },
   {
     "id": "old-crow-medicine-show-o-c-m-s",
@@ -38889,6 +38939,16 @@ window.DJ_ALBUMS = [
     "history": "Slaid Cleaves is an American singer and songwriter from Maine who moved to Austin, Texas. Broke Down is full of plain, honest story songs about working people, hard luck and small towns. It includes \"Broke Down\" and \"Breakfast in Hell\" and became his best-known album among fans of Texas songwriting."
   },
   {
+    "id": "johnny-cash-american-iii-solitary-man",
+    "title": "American III: Solitary Man",
+    "artist": "Johnny Cash",
+    "releaseDate": "2000",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Cash was an American country singer from Arkansas known as the Man in Black. American III: Solitary Man was the third of his albums with producer Rick Rubin, recorded while his health was failing. It includes covers of Neil Diamond's \"Solitary Man\" and U2's \"One\", and won a Grammy."
+  },
+  {
     "id": "faith-hill-breathe",
     "title": "Breathe",
     "artist": "Faith Hill",
@@ -39149,6 +39209,16 @@ window.DJ_ALBUMS = [
     "history": "Alison Krauss is an American bluegrass singer and fiddler from Illinois. This collection gathered songs from her earlier albums along with new recordings, including her cover of Keith Whitley's \"When You Say Nothing at All\". It sold millions and introduced bluegrass to a huge new audience."
   },
   {
+    "id": "trisha-yearwood-thinkin-about-you",
+    "title": "Thinkin' About You",
+    "artist": "Trisha Yearwood",
+    "releaseDate": "1995",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Trisha Yearwood is an American country singer from Monticello, Georgia. Thinkin' About You was one of her most successful albums of the 1990s. Its title song and \"XXX's and OOO's (An American Girl)\", the theme song of a TV movie, both reached number one on the country chart."
+  },
+  {
     "id": "robert-earl-keen-gringo-honeymoon",
     "title": "Gringo Honeymoon",
     "artist": "Robert Earl Keen",
@@ -39327,6 +39397,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Lucinda Williams is an American singer-songwriter from Lake Charles, Louisiana. Sweet Old World mixes country, folk and rock with emotional songs about death, loss and love. Its title song was later recorded by Emmylou Harris, and it includes a cover of Nick Drake's \"Which Will\"."
+  },
+  {
+    "id": "lyle-lovett-joshua-judges-ruth",
+    "title": "Joshua Judges Ruth",
+    "artist": "Lyle Lovett",
+    "releaseDate": "1992",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lyle Lovett is an American singer-songwriter and actor from Texas who mixes country, folk, swing, gospel and jazz. Joshua Judges Ruth, named after three books of the Bible, has a more serious and soulful sound than his earlier records. It includes \"She's Already Made Up Her Mind\" and \"North Dakota\"."
   },
   {
     "id": "reba-mcentire-for-my-broken-heart",
@@ -39949,6 +40029,16 @@ window.DJ_ALBUMS = [
     "history": "Eddie Rabbitt was an American country singer from New Jersey who also wrote \"Kentucky Rain\" for Elvis Presley. Horizon mixes country with pop and rockabilly. It includes \"Drivin' My Life Away\" and \"I Love a Rainy Night\", which reached number one on both the country and pop charts."
   },
   {
+    "id": "dolly-parton-9-to-5-and-odd-jobs",
+    "title": "9 to 5 and Odd Jobs",
+    "artist": "Dolly Parton",
+    "releaseDate": "1980",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dolly Parton is an American country singer, songwriter and actress from Tennessee. 9 to 5 and Odd Jobs is a concept album about work and working people. Its title song, written for the film 9 to 5 in which she also starred, reached number one in America and won two Grammys."
+  },
+  {
     "id": "tony-rice-manzanita",
     "title": "Manzanita",
     "artist": "Tony Rice",
@@ -40159,6 +40249,16 @@ window.DJ_ALBUMS = [
     "history": "Joni Mitchell is a Canadian singer, songwriter and painter from Saskatchewan. Hejira was written during long, lonely car trips across America and is full of restless songs about travel and freedom. Jaco Pastorius's fluid fretless bass winds through many songs, including \"Coyote\" and \"Refuge of the Roads\"."
   },
   {
+    "id": "guy-clark-texas-cookin",
+    "title": "Texas Cookin'",
+    "artist": "Guy Clark",
+    "releaseDate": "1976",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Guy Clark was an American singer-songwriter from Texas who was a big influence on country and folk songwriters. Texas Cookin', his second album, has a relaxed, friendly sound with guests including Emmylou Harris, Rodney Crowell, Steve Earle and Waylon Jennings. It includes \"The Last Gunfighter Ballad\"."
+  },
+  {
     "id": "bob-dylan-blood-on-the-tracks",
     "title": "Blood on the Tracks",
     "artist": "Bob Dylan",
@@ -40287,6 +40387,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Gene Watson is an American country singer from Texas, admired by other singers for his pure, powerful traditional voice. Love in the Hot Afternoon was his breakthrough album, and its title song, a steamy story of a summer romance in New Orleans, became his first big hit. He worked as an auto-body repairman before his success."
+  },
+  {
+    "id": "emmylou-harris-elite-hotel",
+    "title": "Elite Hotel",
+    "artist": "Emmylou Harris",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Emmylou Harris is an American country and folk singer from Alabama who first sang with Gram Parsons. Elite Hotel, her third album, mixes classic country covers with live recordings and Gram Parsons songs. It includes \"Together Again\" and \"Sweet Dreams\" and won a Grammy for Best Female Country Vocal Performance."
   },
   {
     "id": "dolly-parton-jolene",
@@ -40637,6 +40747,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Joni Mitchell is a Canadian singer and songwriter famous for her personal, poetic songs. For the Roses was written after she retreated from fame to a cabin in British Columbia. It mixes piano and guitar songs with jazzy touches and includes \"You Turn Me On, I'm a Radio\", her answer to her label's request for a hit."
+  },
+  {
+    "id": "kris-kristofferson-jesus-was-a-capricorn",
+    "title": "Jesus Was a Capricorn",
+    "artist": "Kris Kristofferson",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kris Kristofferson was an American singer-songwriter and actor from Texas who wrote songs like \"Me and Bobby McGee\". Jesus Was a Capricorn was his fourth album and includes \"Why Me\", a gospel-style song that became his biggest hit as a singer, reaching number one on the country chart."
   },
   {
     "id": "dolly-parton-coat-of-many-colors",
@@ -41577,6 +41697,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Dock Boggs was an American singer and banjo player from Virginia who recorded a handful of dark, haunting songs in the late 1920s and then gave up music to work as a coal miner. Folk musician Mike Seeger found him in 1963, and this Folkways album brought his eerie style to a new audience."
+  },
+  {
+    "id": "johnny-cash-bitter-tears-ballads-of-the-american-indian",
+    "title": "Bitter Tears: Ballads of the American Indian",
+    "artist": "Johnny Cash",
+    "releaseDate": "1964",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Cash was an American country singer from Arkansas who often sang about people treated unfairly. Bitter Tears is a concept album about the mistreatment of Native Americans, with many songs written by folk singer Peter La Farge. It includes \"The Ballad of Ira Hayes\", about a Pima marine who fought at Iwo Jima."
   },
   {
     "id": "bob-dylan-the-freewheelin-bob-dylan",
