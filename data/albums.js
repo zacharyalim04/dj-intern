@@ -1169,6 +1169,16 @@ window.DJ_ALBUMS = [
     "history": "Our Lady Peace are a rock band from Toronto led by Raine Maida, known for his high, yelping voice. Clumsy was their biggest album and sold millions. It includes \"Superman's Dead\" and the title track, both big hits in Canada and on US rock radio."
   },
   {
+    "id": "u2-pop",
+    "title": "Pop",
+    "artist": "U2",
+    "releaseDate": "1997",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "U2 are an Irish rock band from Dublin. Pop mixes rock with dance music, techno and electronic effects, made with producer Flood and DJ Howie B. It was finished in a rush before their huge PopMart tour, and includes \"Discothèque\" and \"Staring at the Sun\"."
+  },
+  {
     "id": "failure-fantastic-planet",
     "title": "Fantastic Planet",
     "artist": "Failure",
@@ -1567,6 +1577,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Stone Temple Pilots are an American rock band from San Diego, led at the time by singer Scott Weiland. Purple mixes grunge with psychedelic and classic rock touches. It includes \"Interstate Love Song\", \"Vasoline\" and \"Big Empty\", and debuted at number one in America."
+  },
+  {
+    "id": "pearl-jam-vitalogy",
+    "title": "Vitalogy",
+    "artist": "Pearl Jam",
+    "releaseDate": "1994",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pearl Jam are an American rock band from Seattle led by singer Eddie Vedder. Vitalogy, their third album, was released first on vinyl and was made during their fight with Ticketmaster over concert prices. It mixes punk, ballads and strange experiments, and includes \"Better Man\" and \"Corduroy\"."
   },
   {
     "id": "pearl-jam-vs",
@@ -2619,6 +2639,16 @@ window.DJ_ALBUMS = [
     "history": "Elvis Costello is an English singer and songwriter from London, backed by the Attractions. Imperial Bedroom, produced by Geoff Emerick, who engineered many Beatles records, is lush and complex, with orchestras, piano and very wordy songs about love and betrayal. Critics hailed it as his masterpiece."
   },
   {
+    "id": "dire-straits-love-over-gold",
+    "title": "Love over Gold",
+    "artist": "Dire Straits",
+    "releaseDate": "1982",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dire Straits were an English rock band from London led by singer and guitarist Mark Knopfler. Love over Gold has only five songs, including the fourteen-minute \"Telegraph Road\" about the growth of an American town. It reached number one in the UK and also includes \"Private Investigations\"."
+  },
+  {
     "id": "journey-escape",
     "title": "Escape",
     "artist": "Journey",
@@ -2809,6 +2839,26 @@ window.DJ_ALBUMS = [
     "history": "The Police were an English rock band from London made up of Sting, Andy Summers and Stewart Copeland. Ghost in the Machine added horns and synthesizers to their reggae-influenced rock. It includes \"Every Little Thing She Does Is Magic\" and \"Spirits in the Material World\" and reached number one in the UK."
   },
   {
+    "id": "the-who-face-dances",
+    "title": "Face Dances",
+    "artist": "The Who",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Who are an English rock band from London led by Pete Townshend and Roger Daltrey. Face Dances was their first album after drummer Keith Moon's death, with Kenney Jones of the Faces on drums. It was produced by Bill Szymczyk and includes \"You Better You Bet\"."
+  },
+  {
+    "id": "van-halen-fair-warning",
+    "title": "Fair Warning",
+    "artist": "Van Halen",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Van Halen were an American rock band from Pasadena, California, with guitarist Eddie Van Halen and singer David Lee Roth. Fair Warning is their darkest and heaviest album with Roth, made during tension within the band. It includes \"Unchained\" and \"Mean Street\", famous for Eddie's tapping guitar parts."
+  },
+  {
     "id": "talking-heads-remain-in-light",
     "title": "Remain in Light",
     "artist": "Talking Heads",
@@ -2997,6 +3047,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Bruce Springsteen is an American rock singer and songwriter from New Jersey who leads the E Street Band. The River is a double album that mixes fun bar-band rock songs with sad stories about growing up and working life. It includes \"Hungry Heart\", his first top-ten single in America."
+  },
+  {
+    "id": "the-police-zenyatta-mondatta",
+    "title": "Zenyatta Mondatta",
+    "artist": "The Police",
+    "releaseDate": "1980",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Police were an English rock band from London made up of Sting, Andy Summers and Stewart Copeland. Zenyatta Mondatta, their third album, was recorded quickly in the Netherlands between tours. It includes \"Don't Stand So Close to Me\", a UK number-one hit, and \"De Do Do Do, De Da Da Da\"."
+  },
+  {
+    "id": "rush-permanent-waves",
+    "title": "Permanent Waves",
+    "artist": "Rush",
+    "releaseDate": "1980",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rush were a Canadian rock band from Toronto made up of Geddy Lee, Alex Lifeson and Neil Peart. Permanent Waves moved them from long progressive epics toward shorter, more radio-friendly songs. It includes \"The Spirit of Radio\" and \"Freewill\" and was their first top-five album in America."
   },
   {
     "id": "the-clash-london-calling",
@@ -3299,6 +3369,16 @@ window.DJ_ALBUMS = [
     "history": "Led Zeppelin were an English rock band from London. In Through the Out Door was their last studio album released before drummer John Bonham's death in 1980. Keyboardist John Paul Jones played a bigger role, using synthesizers, and it includes \"All My Love\" and \"Fool in the Rain\"."
   },
   {
+    "id": "david-bowie-lodger",
+    "title": "Lodger",
+    "artist": "David Bowie",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "David Bowie was an English singer and songwriter from London. Lodger was the last of his three albums made with Brian Eno, known as the Berlin Trilogy, though it was mostly recorded in Switzerland and New York. It mixes world-music influences with art rock and includes \"Boys Keep Swinging\" and \"DJ\"."
+  },
+  {
     "id": "cheap-trick-cheap-trick-at-budokan",
     "title": "Cheap Trick at Budokan",
     "artist": "Cheap Trick",
@@ -3577,6 +3657,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "AC/DC are an Australian rock band formed in Sydney by brothers Malcolm and Angus Young. Powerage was their first album with bassist Cliff Williams and one of their last with singer Bon Scott. Though less famous than their other albums, its tough riffs, like \"Sin City\" and \"Down Payment Blues\", are loved by many musicians."
+  },
+  {
+    "id": "queen-jazz",
+    "title": "Jazz",
+    "artist": "Queen",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Queen were an English rock band from London with singer Freddie Mercury and guitarist Brian May. Jazz, despite its name, is a rock album that mixes many styles, recorded partly in France and Switzerland. It includes \"Bicycle Race\", \"Fat Bottomed Girls\" and \"Don't Stop Me Now\", which later became one of their most loved songs."
   },
   {
     "id": "queen-news-of-the-world",
@@ -3979,6 +4069,16 @@ window.DJ_ALBUMS = [
     "history": "Led Zeppelin were an English rock band from London and among the best-selling bands of all time. Presence was recorded quickly in Munich while singer Robert Plant was recovering from a car accident. It is a raw, guitar-heavy album, opening with the ten-minute \"Achilles Last Stand\"."
   },
   {
+    "id": "the-rolling-stones-black-and-blue",
+    "title": "Black and Blue",
+    "artist": "The Rolling Stones",
+    "releaseDate": "1976",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Rolling Stones are an English rock band from London. Black and Blue was recorded partly while the band tried out guitarists to replace Mick Taylor, and Ronnie Wood eventually joined. It mixes rock with reggae, funk and soul, and includes the ballad \"Fool to Cry\" and \"Hot Stuff\"."
+  },
+  {
     "id": "patti-smith-horses",
     "title": "Horses",
     "artist": "Patti Smith",
@@ -4247,6 +4347,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "David Bowie was an English singer and songwriter from London. Diamond Dogs grew partly out of a plan to make a musical based on George Orwell's novel Nineteen Eighty-Four. Its dark vision of a ruined future city includes \"Rebel Rebel\" and \"1984\", and Bowie played much of the lead guitar himself."
+  },
+  {
+    "id": "aerosmith-get-your-wings",
+    "title": "Get Your Wings",
+    "artist": "Aerosmith",
+    "releaseDate": "1974",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Aerosmith are an American rock band from Boston led by singer Steven Tyler and guitarist Joe Perry. Get Your Wings was their second album and their first with producer Jack Douglas. It includes \"Same Old Song and Dance\", \"Lord of the Thighs\" and a cover of \"Train Kept A-Rollin'\"."
   },
   {
     "id": "the-who-quadrophenia",
@@ -5679,6 +5789,16 @@ window.DJ_ALBUMS = [
     "history": "Jeff Beck was an English guitarist who replaced Eric Clapton in the Yardbirds before forming his own group. Truth, with Rod Stewart singing and Ronnie Wood on bass, mixes heavy blues, rock and covers with wild, inventive guitar playing. It came out shortly before Led Zeppelin's debut and helped shape early heavy rock."
   },
   {
+    "id": "pink-floyd-a-saucerful-of-secrets",
+    "title": "A Saucerful of Secrets",
+    "artist": "Pink Floyd",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pink Floyd were an English rock band from London. A Saucerful of Secrets was their second album and the only one with all five members, as David Gilmour joined while founder Syd Barrett was leaving. Its long, spacey title track pointed to their later style, and it includes \"Set the Controls for the Heart of the Sun\"."
+  },
+  {
     "id": "the-jimi-hendrix-experience-axis-bold-as-love",
     "title": "Axis: Bold as Love",
     "artist": "The Jimi Hendrix Experience",
@@ -6057,6 +6177,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "The Rolling Stones are an English rock band from London, one of the most famous bands in history. Aftermath was their first album made up entirely of songs written by Mick Jagger and Keith Richards. Brian Jones added unusual instruments like sitar, marimba and dulcimer, on songs like \"Under My Thumb\" and, on the American edition, \"Paint It Black\"."
+  },
+  {
+    "id": "the-kinks-face-to-face",
+    "title": "Face to Face",
+    "artist": "The Kinks",
+    "releaseDate": "1966",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Kinks were an English rock band from London led by Ray Davies. Face to Face was their first album made up entirely of Davies's songs, with sharp, funny stories about English life and social class. It includes \"Sunny Afternoon\", which reached number one in the UK."
   },
   {
     "id": "the-beatles-rubber-soul",
