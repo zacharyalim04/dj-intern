@@ -50286,7 +50286,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "rising",
     "addedOn": "2026-12-04",
-    "history": "Luedji Luna is a Brazilian singer and songwriter from Salvador, Bahia. Bom Mesmo É Estar Debaixo d'Água mixes jazz, soul and Afro-Brazilian music with lyrics about love and Black women's lives. It was released with a visual album and was nominated for a Latin Grammy."
+    "history": "Luedji Luna is a Brazilian singer and songwriter from Salvador, Bahia. Bom Mesmo É Estar Debaixo d'Água mixes jazz, soul and Afro-Brazilian music with lyrics about love and Black women's lives. It was released together with a visual album, a film made from its songs."
   },
   {
     "id": "becky-g-mala-santa",
@@ -52626,7 +52626,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Héroes del Silencio were a Spanish rock band from Zaragoza. El Espíritu del Vino is a long, dark album with mystical lyrics and heavier guitars than their earlier records. It includes \"Nuestros Nombres\" and \"La Herida\" and was a big success in Spain, Latin America and Germany."
+    "history": "Héroes del Silencio were a Spanish rock band from Zaragoza. El Espíritu del Vino is a long, dark album with mystical lyrics and heavier guitars than their earlier records. Its powerful songs and Bunbury's dramatic voice made it a big success in Spain, Latin America and Germany."
   },
   {
     "id": "mana-donde-jugaran-los-ninos",
