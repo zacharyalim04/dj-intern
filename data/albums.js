@@ -38556,7 +38556,7 @@ window.DJ_ALBUMS = [
     "genre": "Country / Folk",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "John Prine was an American singer-songwriter from Maywood, Illinois. Fair & Square was his first album of new songs in nine years, made after he recovered from cancer in his neck. It includes \"Some Humans Ain't Human\" and \"Taking a Walk\", and won the Grammy for Best Contemporary Folk Album."
+    "history": "John Prine was an American singer-songwriter from Maywood, Illinois. Fair & Square was his first album of new songs in about ten years, made after he recovered from cancer in his neck. It includes \"Some Humans Ain't Human\" and \"Taking a Walk\", and won the Grammy for Best Contemporary Folk Album."
   },
   {
     "id": "brad-paisley-time-well-wasted",
