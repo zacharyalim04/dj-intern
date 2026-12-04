@@ -34559,6 +34559,16 @@ window.DJ_ALBUMS = [
     "history": "TV Girl are an indie pop band from San Diego led by Brad Petering. French Exit mixes dreamy pop with samples from old records and films, and lyrics about love, lust and heartbreak. Years later it became hugely popular on TikTok, and songs like \"Lovers Rock\" became streaming hits."
   },
   {
+    "id": "spoon-they-want-my-soul",
+    "title": "They Want My Soul",
+    "artist": "Spoon",
+    "releaseDate": "2014",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Spoon are an American indie rock band from Austin, Texas, led by singer Britt Daniel. They Want My Soul was co-produced by Dave Fridmann and Joe Chiccarelli and has a bright, punchy sound. It includes \"Do You\" and \"Inside Out\", and was their first album in four years."
+  },
+  {
     "id": "lorde-pure-heroine",
     "title": "Pure Heroine",
     "artist": "Lorde",
@@ -34989,6 +34999,16 @@ window.DJ_ALBUMS = [
     "history": "Arctic Monkeys are an English rock band from Sheffield led by Alex Turner. Suck It and See, their fourth album, has a lighter, jangly sound with romantic, witty lyrics. It was recorded in Los Angeles and includes \"Don't Sit Down 'Cause I've Moved Your Chair\" and \"Reckless Serenade\"."
   },
   {
+    "id": "the-decemberists-the-king-is-dead",
+    "title": "The King Is Dead",
+    "artist": "The Decemberists",
+    "releaseDate": "2011",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Decemberists are an American indie folk band from Portland, Oregon, led by Colin Meloy. The King Is Dead has a simpler country and folk-rock sound, with guests including Gillian Welch and Peter Buck of R.E.M. It debuted at number one in America and includes \"Down by the Water\"."
+  },
+  {
     "id": "women-public-strain",
     "title": "Public Strain",
     "artist": "Women",
@@ -35339,6 +35359,16 @@ window.DJ_ALBUMS = [
     "history": "Arctic Monkeys are an English rock band from Sheffield led by Alex Turner. Humbug, their third album, was partly recorded in the California desert with Josh Homme of Queens of the Stone Age. Its darker, heavier, psychedelic sound was a big change from their fast early songs, and it includes \"Crying Lightning\"."
   },
   {
+    "id": "the-flaming-lips-embryonic",
+    "title": "Embryonic",
+    "artist": "The Flaming Lips",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Flaming Lips are an American psychedelic rock band from Oklahoma City led by Wayne Coyne. Embryonic is a long, noisy double album made from loose jam sessions, darker than their earlier pop records. It features guests including Karen O of the Yeah Yeah Yeahs and the band MGMT."
+  },
+  {
     "id": "vampire-weekend-vampire-weekend",
     "title": "Vampire Weekend",
     "artist": "Vampire Weekend",
@@ -35447,6 +35477,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "TV on the Radio are an American band from Brooklyn, New York, with singers Tunde Adebimpe and Kyp Malone and producer Dave Sitek. Dear Science mixes rock, funk, soul and electronic music with horns and strings. It was named album of the year by several magazines and includes \"Golden Age\"."
+  },
+  {
+    "id": "death-cab-for-cutie-narrow-stairs",
+    "title": "Narrow Stairs",
+    "artist": "Death Cab for Cutie",
+    "releaseDate": "2008",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Death Cab for Cutie are an American indie rock band from Bellingham, Washington, led by Ben Gibbard. Narrow Stairs is darker than their earlier albums and debuted at number one in America. It includes \"I Will Possess Your Heart\", an eight-minute song with a long instrumental introduction."
   },
   {
     "id": "radiohead-in-rainbows",
@@ -35619,6 +35659,56 @@ window.DJ_ALBUMS = [
     "history": "Modest Mouse are an American indie rock band from Issaquah, Washington, led by Isaac Brock. This album featured former Smiths guitarist Johnny Marr as a band member and has a loose sea theme. It debuted at number one on the Billboard 200 and includes \"Dashboard\"."
   },
   {
+    "id": "wilco-sky-blue-sky",
+    "title": "Sky Blue Sky",
+    "artist": "Wilco",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wilco are an American rock band from Chicago led by singer and songwriter Jeff Tweedy. Sky Blue Sky was the first album with guitarist Nels Cline and has a warm, relaxed sound inspired by 1970s soft rock. It was recorded mostly live in the band's Chicago loft and includes \"Impossible Germany\", famous for Cline's guitar solo."
+  },
+  {
+    "id": "kings-of-leon-because-of-the-times",
+    "title": "Because of the Times",
+    "artist": "Kings of Leon",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kings of Leon are an American rock band from Nashville, Tennessee, made up of three brothers and their cousin from the Followill family. Because of the Times has a bigger, more atmospheric sound than their earlier garage rock. It reached number one in the UK and includes \"On Call\" and \"Charmer\"."
+  },
+  {
+    "id": "interpol-our-love-to-admire",
+    "title": "Our Love to Admire",
+    "artist": "Interpol",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Interpol are an American rock band from New York City led by singer Paul Banks. Our Love to Admire was their first album on a major label, Capitol Records, and has a bigger, more dramatic sound with keyboards. It includes \"The Heinrich Maneuver\" and \"No I in Threesome\"."
+  },
+  {
+    "id": "bright-eyes-cassadaga",
+    "title": "Cassadaga",
+    "artist": "Bright Eyes",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bright Eyes was an American indie band from Omaha, Nebraska, led by singer-songwriter Conor Oberst. Cassadaga is named after a town in Florida known for its spiritualist community and psychics. It mixes folk and country with lush orchestral arrangements and includes \"Four Winds\"."
+  },
+  {
+    "id": "animal-collective-strawberry-jam",
+    "title": "Strawberry Jam",
+    "artist": "Animal Collective",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Animal Collective are an American experimental band from Baltimore, Maryland. Strawberry Jam mixes noisy electronic sounds with catchy, joyful songs, its title inspired by the look of jam in a jar. It includes \"Fireworks\" and \"Peacebone\", and was more popular than their earlier records."
+  },
+  {
     "id": "joanna-newsom-ys",
     "title": "Ys",
     "artist": "Joanna Newsom",
@@ -35787,6 +35877,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Strokes are an American rock band from New York City led by Julian Casablancas. First Impressions of Earth, their third album, is longer and more complex than their earlier records, with bigger guitar solos. It includes \"Juicebox\" and \"You Only Live Once\"."
+  },
+  {
+    "id": "yeah-yeah-yeahs-show-your-bones",
+    "title": "Show Your Bones",
+    "artist": "Yeah Yeah Yeahs",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Yeah Yeah Yeahs are an American rock band from New York City led by singer Karen O. Show Your Bones, their second album, is more polished and emotional than their wild debut, with more acoustic guitar and piano. It includes \"Gold Lion\" and \"Cheated Hearts\"."
   },
   {
     "id": "wolf-parade-apologies-to-the-queen-mary",
@@ -37299,6 +37399,16 @@ window.DJ_ALBUMS = [
     "history": "Primal Scream are a Scottish rock band from Glasgow led by Bobby Gillespie. Vanishing Point was inspired by the 1971 road movie of the same name and mixes dub, rock and electronic music. It includes \"Kowalski\" and \"Burning Wheel\" and was the first album with bassist Mani of the Stone Roses."
   },
   {
+    "id": "oasis-be-here-now",
+    "title": "Be Here Now",
+    "artist": "Oasis",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Oasis were an English rock band from Manchester led by brothers Liam and Noel Gallagher. Be Here Now was their third album and became one of the fastest-selling albums in UK history. Its long, loud, layered songs include \"D'You Know What I Mean?\" and \"Stand by Me\"."
+  },
+  {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
     "title": "If You're Feeling Sinister",
     "artist": "Belle and Sebastian",
@@ -37697,6 +37807,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Verve were an English rock band from Wigan led by singer Richard Ashcroft. A Northern Soul, their second album, was made during a stressful time, and the band briefly broke up soon after its release. It includes \"History\" and \"On Your Own\", and its sweeping guitar sound pointed to their later success."
+  },
+  {
+    "id": "sonic-youth-washing-machine",
+    "title": "Washing Machine",
+    "artist": "Sonic Youth",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sonic Youth were an American rock band from New York City led by Thurston Moore and Kim Gordon. Washing Machine has a looser, warmer sound than their earlier records, with long guitar jams. It ends with \"The Diamond Sea\", a nearly twenty-minute song that is one of their most famous."
   },
   {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
@@ -38237,6 +38357,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ride are an English rock band from Oxford, one of the main shoegaze bands. Going Blank Again, their second album, has a brighter, more psychedelic sound than their debut. It opens with \"Leave Them All Behind\", an eight-minute song that reached the UK top ten, and includes \"Twisterella\"."
+  },
+  {
+    "id": "sonic-youth-dirty",
+    "title": "Dirty",
+    "artist": "Sonic Youth",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sonic Youth were an American rock band from New York City. Dirty was produced by Butch Vig, who had just produced Nirvana's Nevermind, and has a tighter, punchier sound. It includes \"100%\", about the murder of their friend Joe Cole, and \"Sugar Kane\", and its cover art is by artist Mike Kelley."
   },
   {
     "id": "my-bloody-valentine-loveless",
