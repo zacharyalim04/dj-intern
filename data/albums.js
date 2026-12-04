@@ -47719,6 +47719,16 @@ window.DJ_ALBUMS = [
     "history": "Trueno is a rapper from La Boca, Buenos Aires, who became famous in freestyle battles. Bien o mal mixes hip-hop with Argentine folk, tango and cumbia. Its song \"Tierra zanta\" celebrates Latin American identity, and the album was praised as a proud, political statement."
   },
   {
+    "id": "becky-g-esquemas",
+    "title": "Esquemas",
+    "artist": "Becky G",
+    "releaseDate": "2022",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Becky G is an American singer and actress of Mexican heritage from Inglewood, California. Esquemas is a reggaeton and Latin pop album with songs about love, confidence and independence. It includes \"Mamiii\" with Karol G, which became one of the biggest Latin hits of the year."
+  },
+  {
     "id": "rauw-alejandro-vice-versa",
     "title": "Vice Versa",
     "artist": "Rauw Alejandro",
@@ -47797,6 +47807,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "María Becerra is a singer from Quilmes, Argentina, who first became famous as a YouTuber. Her debut album Animal mixes reggaeton, pop and R&B with romantic and empowering lyrics. It made her one of the leading voices of the new Argentine pop and urban music scene."
+  },
+  {
+    "id": "feid-ferxxo-vol-1-m-o-r",
+    "title": "Ferxxo (Vol. 1: M.O.R)",
+    "artist": "Feid",
+    "releaseDate": "2021",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Feid is a Colombian reggaeton singer and producer from Medellín, known for his green-colored style and the nickname Ferxxo. This album mixes reggaeton with dreamy, melodic sounds and helped him become one of the biggest new stars in Latin music. It includes \"Fumeteo\"."
   },
   {
     "id": "bad-bunny-el-ultimo-tour-del-mundo",
@@ -47897,6 +47917,46 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Buscabulla are a duo from Puerto Rico of Raquel Berrios and Luis Alfredo del Valle. They moved back to the island after Hurricane María, and Regresa is about returning home. It mixes dreamy synth-pop with Caribbean rhythms and lyrics about memory and loss."
+  },
+  {
+    "id": "anuel-aa-emmanuel",
+    "title": "Emmanuel",
+    "artist": "Anuel AA",
+    "releaseDate": "2020",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Anuel AA is a Puerto Rican rapper and singer from Carolina, a leading star of Latin trap. Emmanuel, named after his real first name, is a long album mixing trap, reggaeton and other styles. It features guests including Bad Bunny, Ozuna, Karol G and Enrique Iglesias, and topped the Latin album charts in America."
+  },
+  {
+    "id": "maluma-papi-juancho",
+    "title": "Papi Juancho",
+    "artist": "Maluma",
+    "releaseDate": "2020",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Maluma is a Colombian reggaeton singer from Medellín. Papi Juancho was released as a surprise in 2020, named after a nickname he uses for his more personal side. It mixes reggaeton with pop and romantic songs, and includes \"Hawái\", one of the biggest Latin hits of that year."
+  },
+  {
+    "id": "j-balvin-colores",
+    "title": "Colores",
+    "artist": "J Balvin",
+    "releaseDate": "2020",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "J Balvin is a Colombian reggaeton singer from Medellín, known for his colorful style. Colores is a short album where every song is named after a color, such as \"Amarillo\", \"Azul\" and \"Rojo\". Its bright artwork was made with Japanese artist Takashi Murakami."
+  },
+  {
+    "id": "sech-1-of-1",
+    "title": "1 of 1",
+    "artist": "Sech",
+    "releaseDate": "2020",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sech is a Panamanian reggaeton singer from Río Abajo, Panama City, known for his smooth, melodic voice. 1 of 1, his second album, mixes reggaeton with romantic R&B sounds. It features guests including Daddy Yankee, Ozuna and J Balvin, and includes \"Relación\"."
   },
   {
     "id": "becky-g-mala-santa",
@@ -48079,6 +48139,26 @@ window.DJ_ALBUMS = [
     "history": "Manuel Turizo is a Colombian singer from Montería who first became famous as a teenager with the hit \"Una Lady Como Tú\". His debut album ADN mixes reggaeton with romantic pop and his deep, smooth voice. He later had a worldwide hit with \"La Bachata\"."
   },
   {
+    "id": "nicky-jam-intimo",
+    "title": "Íntimo",
+    "artist": "Nicky Jam",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nicky Jam is an American reggaeton singer born in Boston and raised partly in Puerto Rico and Colombia. Íntimo mixes reggaeton with romantic pop and features guests including Ozuna, Anuel AA and Romeo Santos. It includes \"Atrévete\" with Sech."
+  },
+  {
+    "id": "sebastian-yatra-fantasia",
+    "title": "Fantasía",
+    "artist": "Sebastián Yatra",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sebastián Yatra is a Colombian singer and songwriter from Medellín. Fantasía mixes romantic Latin pop and reggaeton with guests including Ricky Martin, Daddy Yankee and Natti Natasha. It includes \"Un Año\" with the band Reik and \"Runaway\" with Daddy Yankee, Natti Natasha and Jonas Brothers."
+  },
+  {
     "id": "bad-bunny-x-100pre",
     "title": "X 100PRE",
     "artist": "Bad Bunny",
@@ -48157,6 +48237,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Baco Exu do Blues is a rapper from Salvador, Bahia, in Brazil. Bluesman mixes rap with blues, soul and Brazilian music, exploring Black identity, depression and love. Its short film and powerful lyrics made it one of the most praised Brazilian albums of its year."
+  },
+  {
+    "id": "morat-balas-perdidas",
+    "title": "Balas Perdidas",
+    "artist": "Morat",
+    "releaseDate": "2018",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Morat are a Colombian pop band from Bogotá known for their folk-pop sound with banjo and acoustic guitars. Balas Perdidas, their second album, includes \"Cómo Te Atreves\" and \"Yo Más Te Adoro\". The band became very popular across Spain and Latin America with their catchy, romantic songs."
   },
   {
     "id": "ozuna-odisea",
@@ -48259,6 +48349,16 @@ window.DJ_ALBUMS = [
     "history": "Daymé Arocena is a singer from Havana with a powerful, jazz-trained voice. Cubafonía, released by Brownswood Recordings, mixes jazz and soul with Cuban rhythms like rumba, son and Afro-Cuban religious music. Her energetic voice made her a favorite of the global jazz scene."
   },
   {
+    "id": "ha-ash-30-de-febrero",
+    "title": "30 de Febrero",
+    "artist": "Ha*Ash",
+    "releaseDate": "2017",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ha*Ash are an American pop duo of sisters Hanna and Ashley Pérez from Lake Charles, Louisiana, singing mostly in Spanish. 30 de Febrero mixes Latin pop with country influences and includes \"100 Años\" with Prince Royce and \"No Pasa Nada\". It became one of their most successful albums in Mexico."
+  },
+  {
     "id": "j-balvin-energia",
     "title": "Energía",
     "artist": "J Balvin",
@@ -48357,6 +48457,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Monsieur Periné are a band from Bogotá, Colombia, led by singer Catalina García. They mix Latin rhythms with gypsy jazz in the style of Django Reinhardt, a style they call Latin swing. Caja de Música was produced by Eduardo Cabra of Calle 13 and won them a Latin Grammy for Best New Artist."
+  },
+  {
+    "id": "jesse-and-joy-un-besito-mas",
+    "title": "Un Besito Más",
+    "artist": "Jesse & Joy",
+    "releaseDate": "2015",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jesse & Joy are a Mexican pop duo from Mexico City made up of brother and sister Jesse and Joy Huerta. Un Besito Más is a romantic pop album that won a Grammy for Best Latin Pop Album. It includes \"Ecos de Amor\" and the title song with Juan Luis Guerra."
   },
   {
     "id": "ana-tijoux-vengo",
@@ -48659,6 +48769,16 @@ window.DJ_ALBUMS = [
     "history": "Calle 13 were a Puerto Rican group led by stepbrothers René Pérez, known as Residente, and Eduardo Cabra, known as Visitante. Los de Atrás Vienen Conmigo mixes hip-hop, reggaeton, cumbia and rock with sharp, funny and political lyrics. It won the Latin Grammy for Album of the Year."
   },
   {
+    "id": "daddy-yankee-talento-de-barrio",
+    "title": "Talento de Barrio",
+    "artist": "Daddy Yankee",
+    "releaseDate": "2008",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Daddy Yankee is a Puerto Rican rapper and singer from San Juan, called the King of Reggaeton. Talento de Barrio was the soundtrack to a film of the same name in which he starred. It includes \"Somos de Calle\" and the title song, and mixes reggaeton with hip-hop and other Latin styles."
+  },
+  {
     "id": "vicente-fernandez-para-siempre",
     "title": "Para Siempre",
     "artist": "Vicente Fernández",
@@ -48767,6 +48887,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Julieta Venegas is a Mexican singer and songwriter raised in Tijuana, known for playing the accordion. Limón y Sal mixes pop with Mexican and Latin influences and became one of her biggest albums. It includes the title track and \"Me Voy\", and won a Latin Grammy for Best Pop Vocal Album."
+  },
+  {
+    "id": "camila-todo-cambio",
+    "title": "Todo Cambió",
+    "artist": "Camila",
+    "releaseDate": "2006",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Camila are a Mexican pop band founded by songwriter and producer Mario Domm. Todo Cambió, their debut album, is full of romantic ballads with emotional lyrics. It includes \"Abrázame\" and \"Todo Cambió\", and became one of the best-selling albums in Mexico."
   },
   {
     "id": "wisin-and-yandel-pa-l-mundo",
