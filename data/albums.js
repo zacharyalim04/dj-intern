@@ -2959,6 +2959,26 @@ window.DJ_ALBUMS = [
     "history": "After the huge success of SOUR, Olivia Rodrigo wrote GUTS about growing up in public and the confusing years after turning 18. \"Vampire\" is about a manipulative older man, and \"Get Him Back!\" shows her funny side. Made again with Dan Nigro, the album leans more into punk and rock than her debut. She took it on a world arena tour in 2024."
   },
   {
+    "id": "jungle-volcano",
+    "title": "Volcano",
+    "artist": "Jungle",
+    "releaseDate": "2023-08-11",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jungle are a London group founded by childhood friends Josh Lloyd-Watson and Tom McFarland, known for music videos full of choreographed dancing. Volcano is funky, disco-inspired dance pop. Its song \"Back on 74\" went viral and became their biggest hit."
+  },
+  {
+    "id": "kim-petras-feed-the-beast",
+    "title": "Feed the Beast",
+    "artist": "Kim Petras",
+    "releaseDate": "2023-06-23",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kim Petras is a German singer who moved to Los Angeles to pursue pop music. Her song \"Unholy\" with Sam Smith won a Grammy, making her the first openly transgender woman to win in a major pop category. Feed the Beast was her first major-label album."
+  },
+  {
     "id": "miley-cyrus-endless-summer-vacation",
     "title": "Endless Summer Vacation",
     "artist": "Miley Cyrus",
@@ -2979,6 +2999,26 @@ window.DJ_ALBUMS = [
     "history": "Gracie Abrams is the daughter of film director J.J. Abrams. Good Riddance, produced by Aaron Dessner of the National, is a quiet, intimate album about heartbreak and self-doubt. Her career grew when she opened for Taylor Swift's Eras Tour."
   },
   {
+    "id": "caroline-polachek-desire-i-want-to-turn-into-you",
+    "title": "Desire, I Want to Turn Into You",
+    "artist": "Caroline Polachek",
+    "releaseDate": "2023-02-14",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Caroline Polachek was the singer of the indie band Chairlift before going solo. Desire, I Want to Turn Into You is a lush, adventurous pop album with bagpipes, flamenco guitar and trip-hop, including \"Welcome to My Island\" and \"Bunny Is a Rider.\" Critics named it one of the best albums of the year."
+  },
+  {
+    "id": "raye-my-21st-century-blues",
+    "title": "My 21st Century Blues",
+    "artist": "Raye",
+    "releaseDate": "2023-02-03",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Raye is a London singer-songwriter who spent years writing hits for other artists. She left her major label after it refused to release her album, then released My 21st Century Blues independently. It includes \"Escapism,\" and she won a record six Brit Awards in 2024."
+  },
+  {
     "id": "taylor-swift-midnights",
     "title": "Midnights",
     "artist": "Taylor Swift",
@@ -2989,6 +3029,16 @@ window.DJ_ALBUMS = [
     "history": "Taylor Swift described Midnights as the stories of 13 sleepless nights scattered through her life. Made with Jack Antonoff, it has a moody, synth-heavy sound. \"Anti-Hero\" is a blunt look at her own insecurities. She announced the album on stage at the MTV Video Music Awards, and on release it broke Spotify's record for the most-streamed album in a single day. It won the Grammy for Album of the Year, her record fourth win."
   },
   {
+    "id": "tove-lo-dirt-femme",
+    "title": "Dirt Femme",
+    "artist": "Tove Lo",
+    "releaseDate": "2022-10-14",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tove Lo is a Swedish singer-songwriter who wrote songs for other artists before her own hit \"Habits (Stay High).\" Dirt Femme, the first album on her own label, is about marriage, gender and self-image, and includes \"2 Die 4,\" which samples the 1970s synth hit \"Popcorn.\""
+  },
+  {
     "id": "shygirl-nymph",
     "title": "Nymph",
     "artist": "Shygirl",
@@ -2997,6 +3047,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Shygirl is Blane Muise, a London rapper and singer who co-founded the club label Nuxxe with producer Sega Bodega. Her debut album Nymph moves from hard club tracks to softer, more vulnerable pop, including \"Firefly.\" It showed a gentler side than her earlier, more aggressive EPs."
+  },
+  {
+    "id": "rina-sawayama-hold-the-girl",
+    "title": "Hold the Girl",
+    "artist": "Rina Sawayama",
+    "releaseDate": "2022-09-16",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rina Sawayama is a Japanese-British singer who studied at Cambridge before turning to music. Hold the Girl is about healing from childhood pain, mixing pop with country, rock and dance music, including \"This Hell.\" She also acted in John Wick: Chapter 4."
   },
   {
     "id": "sabrina-carpenter-emails-i-can-t-send",
@@ -3069,6 +3129,16 @@ window.DJ_ALBUMS = [
     "history": "Music of the Spheres is a concept album set in an imaginary solar system, produced by Max Martin. \"My Universe,\" a collaboration with the Korean group BTS, became Coldplay's first song to debut at number one in the US. Its tour was planned to reduce environmental impact."
   },
   {
+    "id": "remi-wolf-juno",
+    "title": "Juno",
+    "artist": "Remi Wolf",
+    "releaseDate": "2021-10-15",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Remi Wolf is a singer from the San Francisco Bay Area who appeared on American Idol as a teenager. Juno, her debut album, named after her dog, is colorful, funky pop with silly, honest lyrics. It was written after she got sober."
+  },
+  {
     "id": "magdalena-bay-mercurial-world",
     "title": "Mercurial World",
     "artist": "Magdalena Bay",
@@ -3119,6 +3189,16 @@ window.DJ_ALBUMS = [
     "history": "Justin Bieber released Justice after years of struggles with fame and mental health, and after marrying Hailey Baldwin. The album is about love, faith and personal growth, and includes the hits \"Peaches\" and \"Ghost.\" Its use of speeches by Martin Luther King Jr. was criticized by some as out of place."
   },
   {
+    "id": "arlo-parks-collapsed-in-sunbeams",
+    "title": "Collapsed in Sunbeams",
+    "artist": "Arlo Parks",
+    "releaseDate": "2021-01-29",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Arlo Parks is a singer and poet from London, of Nigerian, Chadian and French heritage. Collapsed in Sunbeams is a gentle album of indie pop and soul about friends, mental health and young love, including \"Hurt\" and \"Black Dog.\" It won the Mercury Prize."
+  },
+  {
     "id": "kylie-minogue-disco",
     "title": "Disco",
     "artist": "Kylie Minogue",
@@ -3137,6 +3217,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Ariana Grande recorded Positions at home during the COVID-19 lockdown. Its songs are playful, romantic R&B-pop about her new relationship with Dalton Gomez, whom she married the following year. The title track's video shows her as US president, and \"34+35\" is a cheeky song built on a math joke."
+  },
+  {
+    "id": "roisin-murphy-roisin-machine",
+    "title": "Róisín Machine",
+    "artist": "Róisín Murphy",
+    "releaseDate": "2020-10-02",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Róisín Murphy is an Irish singer who first found fame in the 1990s as half of the duo Moloko. Róisín Machine, made with Sheffield producer Crooked Man, is a disco and house album built for the dance floor. Critics called it the best album of her career."
   },
   {
     "id": "jessie-ware-what-s-your-pleasure",
@@ -3177,6 +3267,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "When the COVID-19 lockdown began in 2020, Charli XCX announced she would make a full album in six weeks from her home in Los Angeles. She shared her progress with fans through video calls and live streams, asking for their ideas on lyrics and cover art. The result is a raw, intimate collection of hyperpop songs about love and isolation in quarantine."
+  },
+  {
+    "id": "hayley-williams-petals-for-armor",
+    "title": "Petals for Armor",
+    "artist": "Hayley Williams",
+    "releaseDate": "2020-05-08",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hayley Williams is the singer of the rock band Paramore. Petals for Armor, her first solo album, was produced by Paramore guitarist Taylor York and deals with depression, divorce and generational trauma. It is softer and stranger than Paramore's music, mixing funk and art pop."
   },
   {
     "id": "rina-sawayama-sawayama",
@@ -3247,6 +3347,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Hot Pink mixes pop, rap and R&B, and \"Say So,\" a disco-inspired song, became a hit after a TikTok dance went viral. A remix with Nicki Minaj gave Doja Cat her first number one. Her playful, internet-savvy persona helped make her one of the biggest pop stars of the decade."
+  },
+  {
+    "id": "king-princess-cheap-queen",
+    "title": "Cheap Queen",
+    "artist": "King Princess",
+    "releaseDate": "2019-10-25",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "King Princess is Mikaela Straus, a singer from Brooklyn whose father ran a recording studio. Her song \"1950,\" a queer love song, became a hit after Harry Styles shared it. Cheap Queen, her debut album, was released on Mark Ronson's label."
   },
   {
     "id": "caroline-polachek-pang",
@@ -3549,6 +3659,16 @@ window.DJ_ALBUMS = [
     "history": "After a run of public scandals, Justin Bieber used Purpose to rebuild his image. He worked with electronic producers Skrillex and Diplo, and the album's tropical house sound produced three US number ones: \"What Do You Mean?,\" \"Sorry\" and \"Love Yourself,\" which Ed Sheeran co-wrote. Bieber said the album was about being honest about his mistakes and his faith."
   },
   {
+    "id": "grimes-art-angels",
+    "title": "Art Angels",
+    "artist": "Grimes",
+    "releaseDate": "2015-11-06",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grimes is Claire Boucher, a Canadian musician who writes, produces and records her own music. Art Angels, which she made after throwing away a whole album she didn't like, is colorful and wild pop with songs like \"Flesh Without Blood\" and \"Kill V. Maim.\""
+  },
+  {
     "id": "demi-lovato-confident",
     "title": "Confident",
     "artist": "Demi Lovato",
@@ -3567,6 +3687,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Selena Gomez starred in the Disney series Wizards of Waverly Place before focusing on music. Revival was made after her lupus diagnosis and a period away from the spotlight. \"Hands to Myself\" and \"Same Old Love,\" co-written by Charli XCX, became hits."
+  },
+  {
+    "id": "empress-of-me",
+    "title": "Me",
+    "artist": "Empress Of",
+    "releaseDate": "2015-09-11",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Empress Of is Lorely Rodriguez, a singer and producer from Los Angeles of Honduran descent. She wrote Me while staying alone in a house in Mexico, then produced it herself. It is a bold electronic pop album about independence and personal struggles."
   },
   {
     "id": "halsey-badlands",
@@ -3597,6 +3727,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Handwritten, Shawn Mendes's debut, came out when he was 16, after he became famous covering songs on Vine. \"Stitches,\" a song about heartbreak, became a worldwide hit. The album debuted at number one in the US."
+  },
+  {
+    "id": "marina-froot",
+    "title": "Froot",
+    "artist": "Marina",
+    "releaseDate": "2015-03-13",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Marina Diamandis is a Welsh singer of Greek heritage who performed as Marina and the Diamonds. Froot was the first album she wrote entirely by herself, with fruit and nature as themes. It includes \"Froot,\" \"Blue\" and \"I'm a Ruin.\""
   },
   {
     "id": "jessica-pratt-on-your-own-love-again",
@@ -3727,6 +3867,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "One Direction were formed in 2010 on the British TV talent show The X Factor, where five boys who had auditioned as solo singers were grouped into a band. Midnight Memories has a rockier sound, influenced by 1980s bands like Def Leppard. \"Story of My Life\" and \"Best Song Ever\" were hits, and it became the best-selling album worldwide in 2013."
+  },
+  {
+    "id": "sky-ferreira-night-time-my-time",
+    "title": "Night Time, My Time",
+    "artist": "Sky Ferreira",
+    "releaseDate": "2013-10-29",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sky Ferreira is a singer from Los Angeles who signed a record deal as a teenager after posting songs on MySpace. Night Time, My Time is a mix of 1980s synth-pop and grungy rock, including \"You're Not the One.\" Its cover photo was taken by film director Gaspar Noé."
   },
   {
     "id": "katy-perry-prism",
