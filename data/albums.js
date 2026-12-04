@@ -24149,6 +24149,16 @@ window.DJ_ALBUMS = [
     "history": "Coil were a duo of John Balance and Peter Christopherson, who had been a member of Throbbing Gristle. Horse Rotorvator is dark and ritualistic, mixing industrial sounds with orchestral samples. It includes a slow, sad cover of \"Who by Fire\" by Leonard Cohen and songs about the AIDS crisis."
   },
   {
+    "id": "gigi-masin-wind",
+    "title": "Wind",
+    "artist": "Gigi Masin",
+    "releaseDate": "1986",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gigi Masin is an Italian musician from Venice who made gentle ambient music on synthesizers and piano. Wind was self-released in a small pressing and almost forgotten. Decades later his music was rediscovered and reissued by the Dutch label Music From Memory, and new fans fell in love with its calm, sad melodies."
+  },
+  {
     "id": "yello-stella",
     "title": "Stella",
     "artist": "Yello",
@@ -24177,6 +24187,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Manuel Göttsching was a German guitarist who led the krautrock band Ash Ra Tempel. E2-E4 is a single hour-long piece of repeating electronic patterns and gentle guitar improvisation, recorded in one take in 1981 to listen to on a train journey. It later became hugely influential on house and techno, and was sampled by Sueño Latino."
+  },
+  {
+    "id": "steve-roach-structures-from-silence",
+    "title": "Structures from Silence",
+    "artist": "Steve Roach",
+    "releaseDate": "1984",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Steve Roach is an American ambient musician from California who later explored desert and tribal sounds. Structures from Silence is made of three long, slow pieces of soft, breathing synthesizer sounds. It is considered a landmark of American ambient music."
   },
   {
     "id": "new-order-power-corruption-and-lies",
@@ -24219,6 +24239,16 @@ window.DJ_ALBUMS = [
     "history": "Apollo was made by Brian Eno with his brother Roger and Daniel Lanois for a documentary about the Apollo Moon missions. It mixes ambient textures with country-style pedal steel guitar, inspired by astronauts who took country music to space. \"An Ending (Ascent)\" has been used in many films and TV shows."
   },
   {
+    "id": "inoyama-land-danzindan-pojidon",
+    "title": "Danzindan-Pojidon",
+    "artist": "Inoyama Land",
+    "releaseDate": "1983",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Inoyama Land are a Japanese duo of Makoto Inoue and Yasushi Yamashita. Their debut, produced by Haruomi Hosono of Yellow Magic Orchestra, is playful ambient music with bubbly synthesizers and gentle melodies. It was rediscovered online decades later as part of a wave of Japanese ambient music."
+  },
+  {
     "id": "suzanne-ciani-seven-waves",
     "title": "Seven Waves",
     "artist": "Suzanne Ciani",
@@ -24237,6 +24267,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Hiroshi Yoshimura was a Japanese composer who pioneered ambient music in Japan, inspired by Erik Satie and Brian Eno. Music for Nine Post Cards was designed to be played in the Hara Museum of Contemporary Art in Tokyo. Decades later, YouTube's algorithm spread it to millions of listeners around the world."
+  },
+  {
+    "id": "satoshi-ashikawa-still-way-wave-notation-2",
+    "title": "Still Way (Wave Notation 2)",
+    "artist": "Satoshi Ashikawa",
+    "releaseDate": "1982",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Satoshi Ashikawa was a Japanese musician who founded the label Sound Process, which released the Wave Notation series of environmental music, including Hiroshi Yoshimura's Music for Nine Postcards. Still Way is quiet, sparse music for piano, flute and vibraphone. He died in an accident in 1983."
   },
   {
     "id": "kraftwerk-computer-world",
@@ -24329,6 +24369,26 @@ window.DJ_ALBUMS = [
     "history": "Ultravox were a London band who reinvented themselves with new singer Midge Ure. Vienna mixes synthesizers with rock guitars and classical touches. Its slow, dramatic title track, with its piano solo and haunting video, became one of the most famous songs of the New Romantic era."
   },
   {
+    "id": "jon-hassell-and-brian-eno-fourth-world-vol-1-possible-musics",
+    "title": "Fourth World, Vol. 1: Possible Musics",
+    "artist": "Jon Hassell & Brian Eno",
+    "releaseDate": "1980",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jon Hassell was an American trumpeter who processed his trumpet with electronics so it sounded like a voice or an animal call. With Brian Eno, he made Possible Musics, which mixes electronic sounds with rhythms from around the world. Hassell called this idea Fourth World music."
+  },
+  {
+    "id": "laraaji-day-of-radiance",
+    "title": "Day of Radiance",
+    "artist": "Laraaji",
+    "releaseDate": "1980",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Laraaji is an American musician who was playing his electric zither in Washington Square Park in New York when Brian Eno heard him and invited him to record. Day of Radiance, produced by Eno as part of his Ambient series, is full of shimmering, hammered zither patterns."
+  },
+  {
     "id": "yellow-magic-orchestra-solid-state-survivor",
     "title": "Solid State Survivor",
     "artist": "Yellow Magic Orchestra",
@@ -24389,6 +24449,16 @@ window.DJ_ALBUMS = [
     "history": "Jean-Michel Jarre is a French composer, son of film composer Maurice Jarre. Équinoxe was the follow-up to his hit Oxygène, again made with synthesizers in his home studio. In 1979, he performed a free concert for a crowd of about a million people in Paris, setting a concert attendance record."
   },
   {
+    "id": "michael-hoenig-departure-from-the-northern-wasteland",
+    "title": "Departure from the Northern Wasteland",
+    "artist": "Michael Hoenig",
+    "releaseDate": "1978",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Michael Hoenig is a German composer who played in Agitation Free and toured with Tangerine Dream. Departure from the Northern Wasteland is built on shimmering, repeating sequencer patterns and slow synthesizer textures. It became a cult classic of the Berlin School of electronic music."
+  },
+  {
     "id": "kraftwerk-trans-europe-express",
     "title": "Trans-Europe Express",
     "artist": "Kraftwerk",
@@ -24437,6 +24507,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Suicide were a New York duo of singer Alan Vega and keyboardist Martin Rev. Their debut uses only a cheap drum machine, a battered organ and Vega's dramatic, Elvis-inspired vocals. Songs like \"Ghost Rider\" and \"Frankie Teardrop\" influenced punk, synth-pop and industrial music."
+  },
+  {
+    "id": "space-magic-fly",
+    "title": "Magic Fly",
+    "artist": "Space",
+    "releaseDate": "1977",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Space were a French electronic group led by Didier Marouani, who performed in astronaut costumes and helmets. Magic Fly mixes disco rhythms with spacey synthesizer melodies. Its title track became a big hit across Europe and helped launch space disco."
   },
   {
     "id": "jean-michel-jarre-oxygene",
@@ -24529,6 +24609,16 @@ window.DJ_ALBUMS = [
     "history": "Isao Tomita was a Japanese composer who turned piano pieces by Claude Debussy into lush synthesizer arrangements using a Moog. He spent months programming sounds that imitated whistles, bells and voices. Snowflakes Are Dancing was nominated for four Grammy Awards and became a bestseller in the United States."
   },
   {
+    "id": "edgar-froese-aqua",
+    "title": "Aqua",
+    "artist": "Edgar Froese",
+    "releaseDate": "1974",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Edgar Froese was a German musician and the founder of Tangerine Dream. Aqua, his first solo album, is slow, flowing synthesizer music with water sounds. Some of it was recorded with an artificial head microphone, which creates a three-dimensional sound on headphones."
+  },
+  {
     "id": "tonto-s-expanding-head-band-zero-time",
     "title": "Zero Time",
     "artist": "Tonto's Expanding Head Band",
@@ -24567,6 +24657,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Terry Riley is an American composer from California and a pioneer of minimalism. On A Rainbow in Curved Air he plays electric organ and other instruments with tape-delay loops, building shimmering, repeating patterns. It influenced The Who's \"Baba O'Riley\", partly named after him, and many electronic musicians."
+  },
+  {
+    "id": "gershon-kingsley-music-to-moog-by",
+    "title": "Music to Moog By",
+    "artist": "Gershon Kingsley",
+    "releaseDate": "1969",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gershon Kingsley was a German-born composer who moved to the US and became a pioneer of the Moog synthesizer. Music to Moog By plays Beatles songs and other pop tunes on the Moog, along with his own pieces. It includes the first version of \"Popcorn\", which became a worldwide hit when Hot Butter covered it."
   },
   {
     "id": "wendy-carlos-switched-on-bach",
