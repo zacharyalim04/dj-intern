@@ -9429,6 +9429,26 @@ window.DJ_ALBUMS = [
     "history": "Young Marble Giants were brothers Stuart and Philip Moxham and singer Alison Statton from Cardiff, Wales. Their only album, Colossal Youth, uses just a few sounds: a bass guitar, an electric organ, a simple drum machine and Statton's calm voice. Its minimalism stood out in the loud post-punk era, and Courtney Love's band Hole later covered one of its songs."
   },
   {
+    "id": "post-malone-f-1-trillion",
+    "title": "F-1 Trillion",
+    "artist": "Post Malone",
+    "releaseDate": "2024-08-16",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Post Malone grew up in Grapevine, Texas, listening to country music. F-1 Trillion is his full turn to country, with collaborations with stars including Morgan Wallen, Luke Combs, Dolly Parton and Chris Stapleton. \"I Had Some Help\" with Wallen became a number one hit."
+  },
+  {
+    "id": "zach-bryan-the-great-american-bar-scene",
+    "title": "The Great American Bar Scene",
+    "artist": "Zach Bryan",
+    "releaseDate": "2024-07-04",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Zach Bryan grew up in Oklahoma and served eight years in the US Navy, recording his first songs on his phone in an Airbnb with friends. The Great American Bar Scene, released on Independence Day, is a set of Springsteen-inspired songs about America and ordinary people, featuring Bruce Springsteen himself on \"Sandpaper.\""
+  },
+  {
     "id": "shaboozey-where-i-ve-been-isn-t-where-i-m-going",
     "title": "Where I've Been, Isn't Where I'm Going",
     "artist": "Shaboozey",
@@ -9477,6 +9497,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Zach Bryan's self-titled album debuted at number one and included \"I Remember Everything,\" a duet with Kacey Musgraves about a lost love, which also reached number one on the Billboard Hot 100. Bryan wrote a short poem for the album's opening. He continued to reject Nashville's polished sound in favor of raw, folk-influenced country."
+  },
+  {
+    "id": "jelly-roll-whitsitt-chapel",
+    "title": "Whitsitt Chapel",
+    "artist": "Jelly Roll",
+    "releaseDate": "2023-06-02",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jelly Roll is Jason DeFord from Antioch, Tennessee, who spent years in and out of jail as a young man before becoming a rapper and then a country singer. Whitsitt Chapel is named after a church near his childhood home. \"Need a Favor\" became a hit, and he became an advocate for addiction recovery and prison reform."
   },
   {
     "id": "luke-combs-gettin-old",
@@ -9529,6 +9559,16 @@ window.DJ_ALBUMS = [
     "history": "Zach Bryan grew up in Oklahoma, joined the US Navy, and started posting raw songs online, filmed on his phone. American Heartbreak, his major-label debut, has 34 songs about love, loss and restlessness. \"Something in the Orange\" became a hit, and his honest, rough-around-the-edges style made him one of the biggest new names in country."
   },
   {
+    "id": "molly-tuttle-and-golden-highway-crooked-tree",
+    "title": "Crooked Tree",
+    "artist": "Molly Tuttle & Golden Highway",
+    "releaseDate": "2022-04-01",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Molly Tuttle grew up in Palo Alto, California, and learned bluegrass from her father. She has alopecia, which causes her to lose her hair, and often performs in colorful wigs. Crooked Tree, a celebration of bluegrass with guests like Billy Strings and Dan Tyminski, won the Grammy for Best Bluegrass Album."
+  },
+  {
     "id": "morgan-wallen-dangerous-the-double-album",
     "title": "Dangerous: The Double Album",
     "artist": "Morgan Wallen",
@@ -9567,6 +9607,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ian Noe grew up in Beattyville, Kentucky, in the heart of Appalachia. His debut album, produced by Dave Cobb, tells stories of people in his region struggling with poverty, drugs and hard luck, in the tradition of John Prine. Critics praised his vivid songwriting, though he remains little known outside Americana circles."
+  },
+  {
+    "id": "gregory-alan-isakov-evening-machines",
+    "title": "Evening Machines",
+    "artist": "Gregory Alan Isakov",
+    "releaseDate": "2018-10-05",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gregory Alan Isakov was born in Johannesburg, South Africa, and moved to the US as a child. He runs a farm in Colorado, where he grows vegetables and records music in a barn. Evening Machines was made mostly at night, and its gentle folk songs were nominated for a Grammy."
   },
   {
     "id": "morgan-wallen-if-i-know-me",
@@ -9629,6 +9679,26 @@ window.DJ_ALBUMS = [
     "history": "Colter Wall grew up in Saskatchewan, Canada, and his deep, weathered baritone sounds far older than his age. His self-titled debut was produced by Dave Cobb and features cowboy ballads and dark story songs. \"Sleeping on the Blacktop\" was used in the film Hell or High Water, introducing him to a wider audience."
   },
   {
+    "id": "chris-stapleton-from-a-room-volume-1",
+    "title": "From A Room: Volume 1",
+    "artist": "Chris Stapleton",
+    "releaseDate": "2017-05-05",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chris Stapleton was a Nashville songwriter who wrote hits for Kenny Chesney and George Strait before going solo. From A Room: Volume 1 was recorded at RCA Studio A in Nashville, a historic room saved from demolition. It includes \"Broken Halos,\" which won a Grammy, and a cover of Willie Nelson's \"Last Thing I Needed First Thing This Morning.\""
+  },
+  {
+    "id": "maren-morris-hero",
+    "title": "Hero",
+    "artist": "Maren Morris",
+    "releaseDate": "2016-06-03",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Maren Morris grew up in Arlington, Texas, and played at her parents' hair salon and at local bars as a child. Hero, her major-label debut, mixes country with pop and R&B, and \"My Church,\" about finding faith through music in her car, won a Grammy. She later became an outspoken critic of racism and sexism in country music."
+  },
+  {
     "id": "margo-price-midwest-farmer-s-daughter",
     "title": "Midwest Farmer's Daughter",
     "artist": "Margo Price",
@@ -9679,6 +9749,16 @@ window.DJ_ALBUMS = [
     "history": "Sturgill Simpson's title nods to Ray Charles's 1962 album Modern Sounds in Country and Western Music. He sang in a deep, classic country voice but wrote about psychedelics, reincarnation and Buddhism. \"Turtles All the Way Down\" became a cult favorite. The album made him a leader of a new outlaw country movement."
   },
   {
+    "id": "luke-bryan-crash-my-party",
+    "title": "Crash My Party",
+    "artist": "Luke Bryan",
+    "releaseDate": "2013-08-13",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Luke Bryan grew up on a farm in Leesburg, Georgia, and delayed his move to Nashville after his older brother died in a car accident. He became a star of party-themed country music. Crash My Party includes \"Play It Again\" and \"Drink a Beer,\" a ballad about grief, and it sold over half a million copies in its first week."
+  },
+  {
     "id": "jason-isbell-southeastern",
     "title": "Southeastern",
     "artist": "Jason Isbell",
@@ -9719,6 +9799,36 @@ window.DJ_ALBUMS = [
     "history": "The Lumineers began after Jeremiah Fraites' brother Josh died of an overdose, and his best friend Wesley Schultz started writing songs with him to cope. They moved from New Jersey to Denver for cheaper rent. Their debut album's stomping, sing-along folk, led by \"Ho Hey,\" became a surprise hit."
   },
   {
+    "id": "eric-church-chief",
+    "title": "Chief",
+    "artist": "Eric Church",
+    "releaseDate": "2011-07-26",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Eric Church grew up in Granite Falls, North Carolina, and was famously fired from a tour with Rascal Flatts for playing too long and too loud. Chief, named after his nickname, includes \"Springsteen,\" a song about how music brings back memories of young love. It won the CMA award for Album of the Year."
+  },
+  {
+    "id": "fleet-foxes-helplessness-blues",
+    "title": "Helplessness Blues",
+    "artist": "Fleet Foxes",
+    "releaseDate": "2011-05-03",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fleet Foxes were a Seattle band led by Robin Pecknold, known for close harmonies inspired by Crosby, Stills & Nash. Helplessness Blues is about growing older and searching for purpose. The title song asks whether one should be unique or simply useful. Drummer Josh Tillman left soon after and became Father John Misty."
+  },
+  {
+    "id": "jason-aldean-my-kinda-party",
+    "title": "My Kinda Party",
+    "artist": "Jason Aldean",
+    "releaseDate": "2010-11-02",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Jason Aldean grew up in Macon, Georgia, and mixed country with hard rock and hip-hop influences. My Kinda Party includes \"Dirt Road Anthem,\" which features him rapping, and \"Don't You Wanna Stay,\" a duet with Kelly Clarkson. In 2017, a gunman opened fire during his set at a Las Vegas festival, killing 60 people."
+  },
+  {
     "id": "lady-antebellum-need-you-now",
     "title": "Need You Now",
     "artist": "Lady Antebellum",
@@ -9737,6 +9847,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Mumford & Sons came out of a small folk scene in West London. Their debut, Sigh No More, takes its title from Shakespeare's Much Ado About Nothing and is driven by banjo, stomping kick drums and huge choruses. \"Little Lion Man\" became a hit, and the band helped spark a wave of folk rock in the early 2010s."
+  },
+  {
+    "id": "miranda-lambert-revolution",
+    "title": "Revolution",
+    "artist": "Miranda Lambert",
+    "releaseDate": "2009-09-29",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Miranda Lambert grew up in Lindale, Texas, and competed on the talent show Nashville Star. Revolution, her third album, includes \"The House That Built Me,\" a song about returning to a childhood home, which won a Grammy. Her mix of tough attitude and tender ballads made her one of the most respected country songwriters of her generation."
+  },
+  {
+    "id": "connie-converse-how-sad-how-lovely",
+    "title": "How Sad, How Lovely",
+    "artist": "Connie Converse",
+    "releaseDate": "2009-03-24",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Connie Converse was a singer-songwriter who recorded haunting, intelligent folk songs in New York in the 1950s, decades before the singer-songwriter boom. Her music got little attention, and in 1974 she wrote farewell letters and drove away, never to be seen again. This collection, released in 2009, made her a cult figure."
   },
   {
     "id": "taylor-swift-fearless",
@@ -9799,6 +9929,16 @@ window.DJ_ALBUMS = [
     "history": "Carrie Underwood grew up on a farm in Checotah, Oklahoma, and was a college student when she won the fourth season of American Idol. Her debut, Some Hearts, includes the gospel-tinged \"Jesus, Take the Wheel\" and the revenge anthem \"Before He Cheats.\" It became the best-selling debut by a solo female country artist, and she won the Grammy for Best New Artist."
   },
   {
+    "id": "old-crow-medicine-show-o-c-m-s",
+    "title": "O.C.M.S.",
+    "artist": "Old Crow Medicine Show",
+    "releaseDate": "2004-09-21",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Old Crow Medicine Show began as buskers in North Carolina and New York and were discovered by Doc Watson. O.C.M.S. includes \"Wagon Wheel,\" built on an unfinished Bob Dylan sketch. Darius Rucker's 2013 cover made it a country hit, and it became one of the most played bar songs in America."
+  },
+  {
     "id": "johnny-cash-american-iv-the-man-comes-around",
     "title": "American IV: The Man Comes Around",
     "artist": "Johnny Cash",
@@ -9817,6 +9957,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sam Beam was a film professor in Miami who recorded quiet, whispered folk songs at home on a four-track recorder. He sent demos to Sub Pop, which released them almost untouched as his debut. The intimate sound, built on banjo and layered vocals, made Iron & Wine a key part of the 2000s indie folk revival."
+  },
+  {
+    "id": "drive-by-truckers-southern-rock-opera",
+    "title": "Southern Rock Opera",
+    "artist": "Drive-By Truckers",
+    "releaseDate": "2001-09-12",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Drive-By Truckers were a band from Athens, Georgia, with roots in Alabama. Southern Rock Opera is a double album exploring Southern identity through the story of Lynyrd Skynyrd and its 1977 plane crash. Patterson Hood called it an attempt to understand the \"duality of the Southern thing.\" Jason Isbell joined the band soon after."
   },
   {
     "id": "gillian-welch-time-the-revelator",
@@ -9839,6 +9989,16 @@ window.DJ_ALBUMS = [
     "history": "Emmylou Harris began her career singing with Gram Parsons, and after his death she carried on his vision of country rock. For decades she mostly sang other people's songs, but Red Dirt Girl was her first album of mostly original songs since The Ballad of Sally Rose in 1985. The title song tells the story of a girl from a poor Alabama town whose life goes wrong. It won a Grammy."
   },
   {
+    "id": "lucinda-williams-car-wheels-on-a-gravel-road",
+    "title": "Car Wheels on a Gravel Road",
+    "artist": "Lucinda Williams",
+    "releaseDate": "1998-06-30",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lucinda Williams grew up in Louisiana and around the South, the daughter of the poet Miller Williams. She spent six years making Car Wheels on a Gravel Road, re-recording it several times in search of the right sound. Its songs are vivid stories about places in the South and lost love. It won a Grammy."
+  },
+  {
     "id": "dixie-chicks-wide-open-spaces",
     "title": "Wide Open Spaces",
     "artist": "Dixie Chicks",
@@ -9859,6 +10019,26 @@ window.DJ_ALBUMS = [
     "history": "Shania Twain grew up poor in Timmins, Ontario, and after her parents died in a car crash, she supported her younger siblings by singing at a resort. With her husband, producer Mutt Lange, she made Come On Over, mixing country with pop and rock. Songs like \"Man! I Feel Like a Woman!\" and \"You're Still the One\" made it the best-selling country album by a woman ever."
   },
   {
+    "id": "whiskeytown-strangers-almanac",
+    "title": "Strangers Almanac",
+    "artist": "Whiskeytown",
+    "releaseDate": "1997-07-01",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Whiskeytown were a band from Raleigh, North Carolina, led by Ryan Adams, then a troubled 22-year-old. Strangers Almanac blends country and rock with songs about drinking and heartbreak. The band was chaotic and broke up soon after, and Adams went on to a solo career."
+  },
+  {
+    "id": "tim-mcgraw-everywhere",
+    "title": "Everywhere",
+    "artist": "Tim McGraw",
+    "releaseDate": "1997-06-03",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tim McGraw grew up in Louisiana and only learned as a boy that his father was baseball pitcher Tug McGraw. Everywhere includes \"It's Your Love,\" a duet with Faith Hill, whom he married the year before the album came out. The couple became one of country music's most famous partnerships."
+  },
+  {
     "id": "emmylou-harris-wrecking-ball",
     "title": "Wrecking Ball",
     "artist": "Emmylou Harris",
@@ -9869,6 +10049,36 @@ window.DJ_ALBUMS = [
     "history": "For Wrecking Ball, Emmylou Harris worked with producer Daniel Lanois, known for his work with U2 and Bob Dylan, who surrounded her voice with echoing, atmospheric sounds. She covered songs by Neil Young, Bob Dylan and Jimi Hendrix. It shocked country fans but won the Grammy for Best Contemporary Folk Album and revived her career."
   },
   {
+    "id": "shania-twain-the-woman-in-me",
+    "title": "The Woman in Me",
+    "artist": "Shania Twain",
+    "releaseDate": "1995-02-07",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Shania Twain grew up poor in Timmins, Ontario, and after her parents died in a car crash, she supported her younger siblings by singing at a resort. The Woman in Me was made with her then-husband, rock producer Robert \"Mutt\" Lange. Its pop-rock sound and confident attitude made her a superstar and paved the way for Come On Over."
+  },
+  {
+    "id": "garth-brooks-ropin-the-wind",
+    "title": "Ropin' the Wind",
+    "artist": "Garth Brooks",
+    "releaseDate": "1991-09-10",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Garth Brooks grew up in Oklahoma, the son of a former singer, and studied advertising in college on a track scholarship. He brought rock-concert energy to country music, flying over crowds on wires. Ropin' the Wind became the first country album to debut at number one on the Billboard 200, and Brooks became one of the best-selling artists in US history."
+  },
+  {
+    "id": "alan-jackson-don-t-rock-the-jukebox",
+    "title": "Don't Rock the Jukebox",
+    "artist": "Alan Jackson",
+    "releaseDate": "1991-05-14",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alan Jackson grew up in Newnan, Georgia, and worked in the mailroom at The Nashville Network while trying to break into music. His wife met Glen Campbell at an airport and asked for help, which led to his first record deal. Don't Rock the Jukebox is pure traditional country, a reaction against pop crossover."
+  },
+  {
     "id": "garth-brooks-no-fences",
     "title": "No Fences",
     "artist": "Garth Brooks",
@@ -9877,6 +10087,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Garth Brooks brought rock-concert energy to country music, flying on wires over arena crowds. His second album No Fences includes \"Friends in Low Places,\" a rowdy song about showing up at an ex's fancy party, and \"The Thunder Rolls,\" whose video about domestic violence was banned by some country channels. It sold more than 17 million copies in the US."
+  },
+  {
+    "id": "uncle-tupelo-no-depression",
+    "title": "No Depression",
+    "artist": "Uncle Tupelo",
+    "releaseDate": "1990-06-21",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Uncle Tupelo were a trio from Belleville, Illinois, led by Jay Farrar and Jeff Tweedy, who mixed punk energy with country and folk. Their debut, named after a Carter Family song, gave its name to a magazine and to the entire alt-country movement. After they split, Farrar formed Son Volt and Tweedy formed Wilco."
   },
   {
     "id": "blaze-foley-live-at-the-austin-outhouse",
@@ -9899,6 +10119,26 @@ window.DJ_ALBUMS = [
     "history": "Dolly Parton, Linda Ronstadt and Emmylou Harris were friends who had tried to record together for a decade, but busy schedules and label disputes kept getting in the way. When Trio finally came out, their close three-part harmonies on old folk and country songs made it a big success. It won a Grammy, and they released a second album years later."
   },
   {
+    "id": "randy-travis-storms-of-life",
+    "title": "Storms of Life",
+    "artist": "Randy Travis",
+    "releaseDate": "1986-06-02",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Randy Travis had a troubled youth in North Carolina, with arrests for theft and drunk driving, before a nightclub owner, Lib Hatcher, took him under her wing; they later married. Storms of Life, with \"On the Other Hand\" and \"Diggin' Up Bones,\" revived traditional country in the 1980s. He suffered a stroke in 2013 that took away most of his ability to speak."
+  },
+  {
+    "id": "steve-earle-guitar-town",
+    "title": "Guitar Town",
+    "artist": "Steve Earle",
+    "releaseDate": "1986-03-05",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Steve Earle grew up in Texas, ran away from home as a teen to follow Townes Van Zandt, and spent years as a Nashville songwriter. Guitar Town brought rock and roll energy and working-class stories to country, and it became an early landmark of what was later called Americana."
+  },
+  {
     "id": "emmylou-harris-the-ballad-of-sally-rose",
     "title": "The Ballad of Sally Rose",
     "artist": "Emmylou Harris",
@@ -9907,6 +10147,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "The Ballad of Sally Rose is a concept album about a singer who falls in love with an older musician who dies, loosely based on Emmylou Harris's own relationship with Gram Parsons. It was the first album she wrote herself, co-writing songs with her husband Paul Kennerley. It sold poorly but is admired as a personal, ambitious work."
+  },
+  {
+    "id": "kenny-rogers-the-gambler",
+    "title": "The Gambler",
+    "artist": "Kenny Rogers",
+    "releaseDate": "1978",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kenny Rogers had played in jazz and psychedelic rock bands before becoming a country star. The title song, written by Don Schlitz, tells of a card player sharing life advice with a stranger on a train. It became Rogers's signature song and inspired a series of TV movies in which he played the gambler."
+  },
+  {
+    "id": "willie-nelson-stardust",
+    "title": "Stardust",
+    "artist": "Willie Nelson",
+    "releaseDate": "1978",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "After his outlaw country success, Willie Nelson surprised his label by recording Stardust, an album of old pop standards like \"Georgia on My Mind\" and \"Blue Skies.\" Producer Booker T. Jones, his neighbor in Malibu, arranged the songs. Executives expected it to fail, but it stayed on the country charts for about ten years."
   },
   {
     "id": "townes-van-zandt-live-at-the-old-quarter-houston-texas",
@@ -9969,6 +10229,36 @@ window.DJ_ALBUMS = [
     "history": "Gram Parsons wanted to blend country with rock and soul, a style he called \"Cosmic American Music.\" Grievous Angel features harmonies with Emmylou Harris, whom he had discovered singing in a club. Parsons died of an overdose in 1973 near Joshua Tree, before the album came out. His friend and road manager then stole his body and burned it in the desert, as Parsons had wished."
   },
   {
+    "id": "gordon-lightfoot-sundown",
+    "title": "Sundown",
+    "artist": "Gordon Lightfoot",
+    "releaseDate": "1974",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gordon Lightfoot was a Canadian folk singer from Orillia, Ontario, whose songs were recorded by Bob Dylan and Elvis Presley. Sundown, with its title song about a jealous lover, became his only US number one album. He later wrote \"The Wreck of the Edmund Fitzgerald,\" about a real ship that sank on Lake Superior."
+  },
+  {
+    "id": "richard-and-linda-thompson-i-want-to-see-the-bright-lights-tonight",
+    "title": "I Want to See the Bright Lights Tonight",
+    "artist": "Richard and Linda Thompson",
+    "releaseDate": "1974",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Richard Thompson was the guitarist of Fairport Convention, and he made this album with his wife, singer Linda Thompson. It mixes English folk with rock, and the songs are bleak and witty, about working people and nights out. It sold poorly but became one of the most acclaimed British folk-rock albums."
+  },
+  {
+    "id": "waylon-jennings-honky-tonk-heroes",
+    "title": "Honky Tonk Heroes",
+    "artist": "Waylon Jennings",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Waylon Jennings had been Buddy Holly's bassist and gave up his seat on the plane that crashed and killed Holly in 1959. Fighting Nashville's controlling producers, he won the right to record with his own band. Honky Tonk Heroes, almost entirely written by songwriter Billy Joe Shaver, became a landmark of outlaw country."
+  },
+  {
     "id": "nick-drake-pink-moon",
     "title": "Pink Moon",
     "artist": "Nick Drake",
@@ -9987,6 +10277,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lal Waterson and her brother Mike were members of the Watersons, a famous family group from Hull who sang traditional English songs unaccompanied. On Bright Phoebus, they wrote their own strange, poetic songs and recorded them with folk rock musicians like Richard Thompson. It sold little and confused traditional folk fans, but it was later reissued and celebrated."
+  },
+  {
+    "id": "jim-croce-you-don-t-mess-around-with-jim",
+    "title": "You Don't Mess Around with Jim",
+    "artist": "Jim Croce",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jim Croce worked as a truck driver and construction worker while struggling to make it in music. You Don't Mess Around with Jim, with its title story song and \"Operator,\" finally brought him success. Just over a year later, in 1973, he died in a plane crash at 30, and his songs topped the charts after his death."
   },
   {
     "id": "dolly-parton-coat-of-many-colors",
@@ -10069,6 +10369,26 @@ window.DJ_ALBUMS = [
     "history": "Judee Sill had a troubled youth that included reform school and heroin addiction before she turned to music. She was the first artist signed to David Geffen's new Asylum Records. Her debut blends folk, gospel and classical influences with mystical Christian imagery; \"Jesus Was a Cross Maker\" is about a heartbreak. She died in 1979, and her music was rediscovered decades later."
   },
   {
+    "id": "john-denver-poems-prayers-and-promises",
+    "title": "Poems, Prayers & Promises",
+    "artist": "John Denver",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "John Denver, born Henry John Deutschendorf Jr., took his stage name from the capital of Colorado, the state he loved. Poems, Prayers & Promises includes \"Take Me Home, Country Roads,\" written with Bill Danoff and Taffy Nivert about a drive in Maryland. It became an anthem of West Virginia and his biggest hit."
+  },
+  {
+    "id": "cat-stevens-tea-for-the-tillerman",
+    "title": "Tea for the Tillerman",
+    "artist": "Cat Stevens",
+    "releaseDate": "1970-11-23",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Cat Stevens was a London pop star who nearly died of tuberculosis in 1969 and spent months recovering, writing gentle, spiritual songs. Tea for the Tillerman includes \"Wild World\" and \"Father and Son.\" In 1977, he converted to Islam, changed his name to Yusuf Islam, and stopped making pop music for many years."
+  },
+  {
     "id": "simon-and-garfunkel-bridge-over-troubled-water",
     "title": "Bridge over Troubled Water",
     "artist": "Simon & Garfunkel",
@@ -10129,6 +10449,16 @@ window.DJ_ALBUMS = [
     "history": "Nick Drake was a shy student at Cambridge University when he recorded his debut album. Its title comes from a message printed in packets of cigarette rolling papers. With string arrangements by his friend Robert Kirby, the album is gentle and melancholy. It sold very few copies, and Drake grew more withdrawn until his death in 1974."
   },
   {
+    "id": "johnny-cash-at-san-quentin",
+    "title": "At San Quentin",
+    "artist": "Johnny Cash",
+    "releaseDate": "1969-06-04",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "After the success of At Folsom Prison, Johnny Cash performed at San Quentin State Prison in California, and the concert was filmed for television. He premiered \"A Boy Named Sue,\" a comic song written by poet Shel Silverstein, which became one of his biggest hits. Inmates cheered so loudly that guards became nervous."
+  },
+  {
     "id": "fairport-convention-liege-and-lief",
     "title": "Liege & Lief",
     "artist": "Fairport Convention",
@@ -10147,6 +10477,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Mickey Newbury was a Nashville songwriter whose songs were recorded by Elvis Presley, Kenny Rogers and Ray Charles. On Looks Like Rain, sounds of rain, thunder and wind chimes connect the songs, creating a lonely, dreamlike mood. It sold little, but it influenced later country songwriters, and Newbury later arranged \"An American Trilogy,\" made famous by Elvis."
+  },
+  {
+    "id": "pentangle-basket-of-light",
+    "title": "Basket of Light",
+    "artist": "Pentangle",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Pentangle were a British band with guitarists Bert Jansch and John Renbourn and singer Jacqui McShee, mixing folk, jazz and blues. Basket of Light was their most successful album, helped by \"Light Flight,\" which was used as the theme to a TV drama. They became one of the defining bands of British folk."
   },
   {
     "id": "glen-campbell-wichita-lineman",
@@ -10199,6 +10539,16 @@ window.DJ_ALBUMS = [
     "history": "Bobbie Gentry grew up in rural Mississippi and wrote and produced much of her own music, rare for a woman at the time. The title song is a mysterious tale told over a family dinner about a boy who jumped off the Tallahatchie Bridge, and listeners endlessly debated what had been thrown off the bridge. The album knocked the Beatles' Sgt. Pepper's off number one in the US."
   },
   {
+    "id": "the-incredible-string-band-the-5000-spirits-or-the-layers-of-the-onion",
+    "title": "The 5000 Spirits or the Layers of the Onion",
+    "artist": "The Incredible String Band",
+    "releaseDate": "1967",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Incredible String Band were a Scottish duo, Robin Williamson and Mike Heron, who played a mix of folk, Indian, Middle Eastern and psychedelic music on instruments like the sitar and gimbri. The 5000 Spirits was admired by Paul McCartney and Robert Plant, and its colorful cover became a symbol of the psychedelic era."
+  },
+  {
     "id": "bert-jansch-bert-jansch",
     "title": "Bert Jansch",
     "artist": "Bert Jansch",
@@ -10219,6 +10569,36 @@ window.DJ_ALBUMS = [
     "history": "As a boy in Buffalo, New York, Jackson C. Frank survived a school fire that killed many of his classmates. He used insurance money from his injuries to travel to England, where Paul Simon produced his only album. It includes \"Blues Run the Game,\" later covered by many folk musicians. Frank struggled with mental illness and homelessness for the rest of his life."
   },
   {
+    "id": "hazel-dickens-and-alice-gerrard-who-s-that-knocking",
+    "title": "Who's That Knocking?",
+    "artist": "Hazel Dickens & Alice Gerrard",
+    "releaseDate": "1965",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hazel Dickens grew up in a poor coal mining family in West Virginia, and Alice Gerrard was a college-educated folk enthusiast. Together, they became one of the first female duos in bluegrass, a male-dominated genre. Their raw harmonies influenced singers like Emmylou Harris and Naomi Judd."
+  },
+  {
+    "id": "john-fahey-the-transfiguration-of-blind-joe-death",
+    "title": "The Transfiguration of Blind Joe Death",
+    "artist": "John Fahey",
+    "releaseDate": "1965",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "John Fahey was a guitarist from Maryland who mixed old country blues with classical music and dissonance, creating a style called American Primitive guitar. He invented a fictional bluesman, Blind Joe Death, and released his own records on his label, Takoma. He also helped rediscover blues legends like Skip James."
+  },
+  {
+    "id": "shirley-collins-and-davy-graham-folk-roots-new-routes",
+    "title": "Folk Roots, New Routes",
+    "artist": "Shirley Collins & Davy Graham",
+    "releaseDate": "1964",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Shirley Collins was an English traditional singer who had traveled to America with folklorist Alan Lomax to collect songs. Davy Graham was a guitarist known for his instrumental \"Anji\" and for blending folk with blues, jazz and Arabic music. Their album together combined pure English singing with exotic guitar and was a major influence on folk rock."
+  },
+  {
     "id": "bob-dylan-the-freewheelin-bob-dylan",
     "title": "The Freewheelin' Bob Dylan",
     "artist": "Bob Dylan",
@@ -10237,6 +10617,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "In 1961 Patsy Cline was nearly killed in a head-on car crash, and she recorded \"Crazy,\" written by a young Willie Nelson, while still recovering, on crutches. Producer Owen Bradley surrounded her powerful voice with smooth strings and backing singers in the new Nashville Sound. Showcase also includes \"I Fall to Pieces.\" Cline died in a plane crash in 1963 at age 30."
+  },
+  {
+    "id": "joan-baez-joan-baez",
+    "title": "Joan Baez",
+    "artist": "Joan Baez",
+    "releaseDate": "1960",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Joan Baez was 19 when she recorded her debut album of traditional ballads, accompanied only by her guitar and a second guitarist. Her pure soprano voice made her a star of the folk revival. She later introduced a young Bob Dylan to wider audiences and became known for her activism in the civil rights and anti-war movements."
+  },
+  {
+    "id": "elizabeth-cotten-folksongs-and-instrumentals-with-guitar",
+    "title": "Folksongs and Instrumentals with Guitar",
+    "artist": "Elizabeth Cotten",
+    "releaseDate": "1958",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Elizabeth Cotten was left-handed and taught herself guitar as a child, playing it upside down. She wrote \"Freight Train\" at around age 12. She stopped playing for decades and worked as a housekeeper for the Seeger family, who discovered her talent. She recorded this album in her sixties, and it influenced the folk revival."
   },
   {
     "id": "woody-guthrie-dust-bowl-ballads",
