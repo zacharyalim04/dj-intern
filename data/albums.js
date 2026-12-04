@@ -29009,6 +29009,16 @@ window.DJ_ALBUMS = [
     "history": "The Prodigy are an English electronic band from Braintree, Essex. The Day Is My Enemy, their sixth album, is loud, angry and violent, inspired by a fear of the dark and the night. It was their last album with singer Keith Flint before his death in 2019, and it reached number one in the UK."
   },
   {
+    "id": "leftfield-alternative-light-source",
+    "title": "Alternative Light Source",
+    "artist": "Leftfield",
+    "releaseDate": "2015",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Leftfield are an English electronic act led by Neil Barnes, known for their influential 1990s albums Leftism and Rhythm and Stealth. Alternative Light Source was their first album in sixteen years, made without original partner Paul Daley. It features guest singers including Jason Williamson of Sleaford Mods."
+  },
+  {
     "id": "calvin-harris-motion",
     "title": "Motion",
     "artist": "Calvin Harris",
@@ -30349,6 +30359,16 @@ window.DJ_ALBUMS = [
     "history": "Boards of Canada are a Scottish electronic duo made up of brothers Michael Sandison and Marcus Eoin. The Campfire Headphase adds more acoustic guitar to their dreamy, nostalgic electronic sound. Its warm, faded textures sound like old films and memories, and it includes \"Dayvan Cowboy\"."
   },
   {
+    "id": "depeche-mode-playing-the-angel",
+    "title": "Playing the Angel",
+    "artist": "Depeche Mode",
+    "releaseDate": "2005",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Depeche Mode are an English electronic band from Basildon, Essex. Playing the Angel, produced by Ben Hillier, has a harder, darker sound with analog synthesizers. It was the first album with songs written by singer Dave Gahan, and it includes \"Precious\" and \"Suffer Well\"."
+  },
+  {
     "id": "air-talkie-walkie",
     "title": "Talkie Walkie",
     "artist": "Air",
@@ -30517,6 +30537,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Basement Jaxx are an English electronic duo from London made up of Felix Buxton and Simon Ratcliffe. Kish Kash mixes house music with punk, funk and pop, with guests including Siouxsie Sioux, Dizzee Rascal and Me'shell Ndegéocello. It won the first Grammy for Best Electronic/Dance Album."
+  },
+  {
+    "id": "kraftwerk-tour-de-france-soundtracks",
+    "title": "Tour de France Soundtracks",
+    "artist": "Kraftwerk",
+    "releaseDate": "2003",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kraftwerk were a German electronic band from Düsseldorf who helped invent electronic pop. Tour de France Soundtracks was their first album of new music in seventeen years. Inspired by the famous bicycle race and member Ralf Hütter's love of cycling, it reached number one in Germany."
   },
   {
     "id": "moby-18",
@@ -30767,6 +30797,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Air are a French electronic duo from Versailles, famous for their dreamy, retro sound. 10 000 Hz Legend is stranger and darker than their debut, mixing electronic pop with progressive rock and odd vocal effects. It includes guest appearances by Beck and divided critics at first."
+  },
+  {
+    "id": "orbital-the-altogether",
+    "title": "The Altogether",
+    "artist": "Orbital",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Orbital are an English electronic duo made up of brothers Phil and Paul Hartnoll. The Altogether is a playful, varied album with guest vocals and samples. It includes \"Funny Break (One Is Enough)\" and a new version of the Doctor Who theme, which the brothers often played live."
+  },
+  {
+    "id": "new-order-get-ready",
+    "title": "Get Ready",
+    "artist": "New Order",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "New Order are an English band from Manchester. Get Ready was their first album in eight years and has a louder, more guitar-driven rock sound. It includes \"Crystal\" and features guests Billy Corgan of the Smashing Pumpkins and Bobby Gillespie of Primal Scream."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -31999,6 +32049,16 @@ window.DJ_ALBUMS = [
     "history": "Pet Shop Boys are an English synth-pop duo from London made up of Neil Tennant and Chris Lowe. Very was their first and only number-one album in the UK and came in a famous orange case with a bumpy surface. It includes \"Can You Forgive Her?\" and a big, colorful cover of the Village People's \"Go West\"."
   },
   {
+    "id": "new-order-republic",
+    "title": "Republic",
+    "artist": "New Order",
+    "releaseDate": "1993",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "New Order are an English band from Manchester formed by former members of Joy Division. Republic was made during a difficult time, as their label Factory Records went bankrupt. It includes \"Regret\" and \"World (The Price of Love)\" and reached number one in the UK."
+  },
+  {
     "id": "aphex-twin-selected-ambient-works-85-92",
     "title": "Selected Ambient Works 85–92",
     "artist": "Aphex Twin",
@@ -32369,6 +32429,26 @@ window.DJ_ALBUMS = [
     "history": "Kraftwerk were a German electronic band from Düsseldorf who helped invent electronic pop. Electric Café, later renamed Techno Pop, took years to make as they rebuilt their studio with digital equipment. It includes \"The Telephone Call\", sung by Karl Bartos, and \"Musique Non-Stop\"."
   },
   {
+    "id": "jean-michel-jarre-rendez-vous",
+    "title": "Rendez-Vous",
+    "artist": "Jean-Michel Jarre",
+    "releaseDate": "1986",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jean-Michel Jarre is a French electronic musician from Lyon, famous for giant outdoor concerts. Rendez-Vous was performed at a huge concert in Houston celebrating NASA's twenty-fifth anniversary. Astronaut Ron McNair was going to play saxophone on one part from space, but he died in the Challenger disaster, and the piece was dedicated to him."
+  },
+  {
+    "id": "erasure-wonderland",
+    "title": "Wonderland",
+    "artist": "Erasure",
+    "releaseDate": "1986",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Erasure are an English synth-pop duo made up of singer Andy Bell and keyboardist Vince Clarke, formerly of Depeche Mode and Yazoo. Wonderland was their debut album and includes \"Oh L'amour\" and \"Who Needs Love Like That\". It was not a big hit at first, but the duo soon became one of the most successful British pop acts."
+  },
+  {
     "id": "yello-stella",
     "title": "Stella",
     "artist": "Yello",
@@ -32497,6 +32577,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cabaret Voltaire were an English electronic band from Sheffield who began making experimental tape-loop music in the 1970s. The Crackdown moved them toward a darker, more danceable sound, with heavy electronic grooves and treated vocals. It is seen as an important link between industrial music and electronic dance music."
+  },
+  {
+    "id": "depeche-mode-construction-time-again",
+    "title": "Construction Time Again",
+    "artist": "Depeche Mode",
+    "releaseDate": "1983",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Depeche Mode are an English electronic band from Basildon, Essex. Construction Time Again was the first album with Alan Wilder, and it used sampled sounds of metal and everyday objects to make industrial-style rhythms. Its lyrics deal with politics and the environment, and it includes \"Everything Counts\"."
+  },
+  {
+    "id": "eurythmics-touch",
+    "title": "Touch",
+    "artist": "Eurythmics",
+    "releaseDate": "1983",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Eurythmics are an English duo made up of singer Annie Lennox and musician Dave Stewart. Touch mixes synth-pop with Caribbean steel drums, strings and soul. It includes \"Here Comes the Rain Again\", \"Who's That Girl?\" and \"Right by Your Side\" and reached number one in the UK."
   },
   {
     "id": "suzanne-ciani-seven-waves",
@@ -32809,6 +32909,26 @@ window.DJ_ALBUMS = [
     "history": "The Human League are an English synth-pop band from Sheffield. Reproduction was their debut album, made by the original lineup with Martyn Ware and Ian Craig Marsh, who later formed Heaven 17. It uses only synthesizers and vocals and is darker and colder than the band's later pop hits."
   },
   {
+    "id": "tangerine-dream-force-majeure",
+    "title": "Force Majeure",
+    "artist": "Tangerine Dream",
+    "releaseDate": "1979",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tangerine Dream were a German electronic band from West Berlin led by Edgar Froese. Force Majeure mixes synthesizers with rock guitar, cello and drums in three long instrumental pieces. Parts of it were later used in films, including Michael Mann's movie Thief and the film Risky Business."
+  },
+  {
+    "id": "vangelis-china",
+    "title": "China",
+    "artist": "Vangelis",
+    "releaseDate": "1979",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vangelis was a Greek composer and keyboard player who later scored films like Chariots of Fire and Blade Runner. China is a concept album inspired by Chinese culture and music, played on synthesizers and Asian instruments. It includes \"Chung Kuo\" and \"The Little Fete\"."
+  },
+  {
     "id": "kraftwerk-the-man-machine",
     "title": "The Man-Machine",
     "artist": "Kraftwerk",
@@ -32987,6 +33107,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Tangerine Dream were a German electronic band from West Berlin led by Edgar Froese. Stratosfear added acoustic guitar, harpsichord and more melody to their long, flowing synthesizer pieces. It was made by the classic lineup of Froese, Christopher Franke and Peter Baumann."
+  },
+  {
+    "id": "klaus-schulze-moondawn",
+    "title": "Moondawn",
+    "artist": "Klaus Schulze",
+    "releaseDate": "1976",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Klaus Schulze was a German electronic musician from Berlin who was briefly a member of Tangerine Dream. Moondawn has two long, flowing synthesizer pieces, \"Floating\" and \"Mindphaser\", with drums by Harald Großkopf. It was one of the first albums he made using the Moog synthesizer and is a classic of the Berlin School style."
   },
   {
     "id": "kraftwerk-radio-activity",
