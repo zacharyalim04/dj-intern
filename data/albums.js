@@ -2979,6 +2979,26 @@ window.DJ_ALBUMS = [
     "history": "Joe Jackson is an English singer, pianist and songwriter who trained in classical music before joining the new wave scene. Look Sharp! was his debut album, full of punchy, witty songs driven by bass and piano. It includes \"Is She Really Going Out with Him?\", a hit in Britain and America."
   },
   {
+    "id": "the-skids-days-in-europa",
+    "title": "Days in Europa",
+    "artist": "The Skids",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Skids were a Scottish punk and new wave band from Dunfermline, led by singer Richard Jobson and guitarist Stuart Adamson, who later formed Big Country. Days in Europa mixes punk energy with big, ringing guitars and dramatic lyrics about Europe and history. Adamson's bagpipe-like guitar sound became famous."
+  },
+  {
+    "id": "the-ruts-the-crack",
+    "title": "The Crack",
+    "artist": "The Ruts",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Ruts were an English punk band from London who mixed punk with reggae and dub, linked to the Rock Against Racism movement. The Crack was their only album with singer Malcolm Owen, who died in 1980. It includes \"Babylon's Burning\", a fierce hit single about riots and tension in Britain."
+  },
+  {
     "id": "cheap-trick-cheap-trick-at-budokan",
     "title": "Cheap Trick at Budokan",
     "artist": "Cheap Trick",
@@ -3157,6 +3177,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Nick Lowe is an English singer, songwriter and producer who worked for Stiff Records, producing Elvis Costello's early albums. Jesus of Cool, his debut solo album, is full of catchy, clever pop songs, including \"I Love the Sound of Breaking Glass\". It was released in the United States as Pure Pop for Now People."
+  },
+  {
+    "id": "generation-x-generation-x",
+    "title": "Generation X",
+    "artist": "Generation X",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Generation X were an English punk band from London, fronted by Billy Idol, who later became a solo star. Their debut album mixes punk energy with catchy pop melodies and includes \"Ready Steady Go\" and \"Your Generation\". Its bright, tuneful sound set them apart from angrier punk bands of the time."
   },
   {
     "id": "queen-news-of-the-world",
@@ -3529,6 +3559,16 @@ window.DJ_ALBUMS = [
     "history": "Be-Bop Deluxe were an English band led by guitarist and singer Bill Nelson. Sunburst Finish mixes glam rock with progressive rock and science-fiction themes, and is full of Nelson's flashy guitar playing. It includes \"Ships in the Night\", which became their biggest hit."
   },
   {
+    "id": "eddie-and-the-hot-rods-teenage-depression",
+    "title": "Teenage Depression",
+    "artist": "Eddie and the Hot Rods",
+    "releaseDate": "1976",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Eddie and the Hot Rods were an English rock band from Southend-on-Sea in Essex, part of the pub rock scene that led into punk. Teenage Depression was their debut album, full of fast, energetic rock songs and covers. They are best remembered for the later single \"Do Anything You Wanna Do\", a British hit."
+  },
+  {
     "id": "patti-smith-horses",
     "title": "Horses",
     "artist": "Patti Smith",
@@ -3637,6 +3677,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Dictators were a band from New York led by Handsome Dick Manitoba and songwriter Andy Shernoff. Go Girl Crazy! mixes loud rock and roll with jokes about junk food, wrestling and TV, and covers of \"I Got You Babe\" and \"California Sun\". It sold poorly but is now seen as one of the first punk albums."
+  },
+  {
+    "id": "dr-feelgood-down-by-the-jetty",
+    "title": "Down by the Jetty",
+    "artist": "Dr. Feelgood",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dr. Feelgood were an English rhythm and blues band from Canvey Island in Essex, famous for the choppy, jerky guitar playing of Wilko Johnson and the menacing vocals of Lee Brilleaux. Down by the Jetty was their debut album, recorded in mono. Its raw, stripped-back sound inspired the punk bands who came soon after."
   },
   {
     "id": "queen-sheer-heart-attack",
@@ -3937,6 +3987,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Little Feat were an American rock band from Los Angeles led by singer and slide guitarist Lowell George, who had played with Frank Zappa. Dixie Chicken added New Orleans funk rhythms and piano to their mix of rock, blues and country. Its loose, swampy groove made it a favorite of musicians and fans."
+  },
+  {
+    "id": "the-sensational-alex-harvey-band-next",
+    "title": "Next",
+    "artist": "The Sensational Alex Harvey Band",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Sensational Alex Harvey Band were a Scottish rock band from Glasgow, led by the theatrical singer Alex Harvey. Next mixes hard rock, glam and cabaret, and its title track is a dramatic cover of a Jacques Brel song about soldiers. Their wild live shows made them one of Britain's most exciting bands of the 1970s."
   },
   {
     "id": "lou-reed-transformer",
@@ -4569,6 +4629,16 @@ window.DJ_ALBUMS = [
     "history": "Spirit were an American rock band from Los Angeles, featuring guitarist Randy California and his stepfather Ed Cassidy on drums. Twelve Dreams of Dr. Sardonicus mixes psychedelic rock, jazz, folk and early environmental themes, with careful studio production. It includes \"Nature's Way\" and is seen as their best album."
   },
   {
+    "id": "atomic-rooster-death-walks-behind-you",
+    "title": "Death Walks Behind You",
+    "artist": "Atomic Rooster",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Atomic Rooster were an English rock band led by organist Vincent Crane, who had played with the Crazy World of Arthur Brown. Death Walks Behind You mixes heavy organ riffs, dark moods and blues-rock guitar. Its cover uses a painting by the poet William Blake, and it includes \"Tomorrow Night\", a British hit."
+  },
+  {
     "id": "the-rolling-stones-let-it-bleed",
     "title": "Let It Bleed",
     "artist": "The Rolling Stones",
@@ -5137,6 +5207,46 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Procol Harum were an English rock band from London, led by singer and pianist Gary Brooker with lyricist Keith Reid. Their debut album mixes rock, blues and classical influences, with organ and piano at the center. The American edition includes \"A Whiter Shade of Pale\", one of the best-selling singles of all time."
+  },
+  {
+    "id": "the-turtles-happy-together",
+    "title": "Happy Together",
+    "artist": "The Turtles",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Turtles were an American pop rock band from Los Angeles, led by singers Howard Kaylan and Mark Volman, who later sang with Frank Zappa. Happy Together includes the title song, a sunny love song with a big, swelling chorus that knocked the Beatles' \"Penny Lane\" from number one. It remains one of the most played songs of the 1960s."
+  },
+  {
+    "id": "the-easybeats-friday-on-my-mind",
+    "title": "Friday on My Mind",
+    "artist": "The Easybeats",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Easybeats were a rock band formed in Sydney, Australia, by young immigrants from Britain and the Netherlands. Their guitarists Harry Vanda and George Young, older brother of AC/DC's Malcolm and Angus Young, wrote \"Friday on My Mind\", a jittery song about waiting for the weekend that became an international hit."
+  },
+  {
+    "id": "the-young-rascals-groovin",
+    "title": "Groovin'",
+    "artist": "The Young Rascals",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Young Rascals were an American rock band from New Jersey and New York, known for blue-eyed soul built around Felix Cavaliere's Hammond organ and voice. Groovin' includes the title song, a relaxed, sunny tune about a lazy Sunday afternoon that became a number-one hit, and \"A Girl Like You\"."
+  },
+  {
+    "id": "vanilla-fudge-vanilla-fudge",
+    "title": "Vanilla Fudge",
+    "artist": "Vanilla Fudge",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vanilla Fudge were an American rock band from Long Island, New York, known for slowing down other people's songs into heavy, dramatic, organ-drenched versions. Their debut album is made of covers, including a long, psychedelic take on the Supremes' \"You Keep Me Hangin' On\", which became a hit. They influenced early heavy metal."
   },
   {
     "id": "the-beatles-revolver",
