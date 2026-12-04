@@ -24259,6 +24259,16 @@ window.DJ_ALBUMS = [
     "history": "One Thing at a Time is a 36-song album that Morgan Wallen said reflected on his mistakes and his attempts at sobriety and growth. Its title comes from a lesson he says he learned about taking life one step at a time. \"Last Night,\" a song about a fight with a lover, spent 16 weeks at number one on the Billboard Hot 100. The album topped the Billboard 200 for 19 weeks."
   },
   {
+    "id": "lankum-false-lankum",
+    "title": "False Lankum",
+    "artist": "Lankum",
+    "releaseDate": "2023",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lankum are a folk band from Dublin who play traditional Irish songs in a dark, droning style with uilleann pipes, concertinas and harmonium. False Lankum is heavy and haunting, almost like doom metal at times. It was shortlisted for the Mercury Prize."
+  },
+  {
     "id": "lainey-wilson-bell-bottom-country",
     "title": "Bell Bottom Country",
     "artist": "Lainey Wilson",
@@ -24527,6 +24537,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Kelsey Waldon grew up in Monkey's Eyebrow, Kentucky. She was the first new artist signed to John Prine's label, Oh Boy Records, in about 15 years. White Noise/White Lines is a traditional country album about her home, family and the struggles of rural life."
+  },
+  {
+    "id": "our-native-daughters-songs-of-our-native-daughters",
+    "title": "Songs of Our Native Daughters",
+    "artist": "Our Native Daughters",
+    "releaseDate": "2019",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Our Native Daughters are a group of four Black women banjo players: Rhiannon Giddens, Amythyst Kiah, Leyla McCalla and Allison Russell. Their album, released by Smithsonian Folkways, tells stories of slavery and resistance from the point of view of Black women. It was widely praised."
+  },
+  {
+    "id": "caamp-by-and-by",
+    "title": "By and By",
+    "artist": "Caamp",
+    "releaseDate": "2019",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Caamp are a folk band from Athens, Ohio, led by Taylor Meier. By and By is warm, banjo-driven folk rock about love and friendship. Songs like \"Peach Fuzz\" and \"Officer of Love\" made them popular with young fans of indie folk."
   },
   {
     "id": "kane-brown-experiment",
@@ -24909,6 +24939,16 @@ window.DJ_ALBUMS = [
     "history": "Sturgill Simpson's title nods to Ray Charles's 1962 album Modern Sounds in Country and Western Music. He sang in a deep, classic country voice but wrote about psychedelics, reincarnation and Buddhism. \"Turtles All the Way Down\" became a cult favorite. The album made him a leader of a new outlaw country movement."
   },
   {
+    "id": "leyla-mccalla-vari-colored-songs",
+    "title": "Vari-Colored Songs",
+    "artist": "Leyla McCalla",
+    "releaseDate": "2014",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Leyla McCalla is a cellist and singer from New York of Haitian heritage who played in the Carolina Chocolate Drops. Vari-Colored Songs sets poems by Langston Hughes to music and includes Haitian folk songs in Creole. Its gentle, thoughtful style made it a favorite of folk fans."
+  },
+  {
     "id": "luke-bryan-crash-my-party",
     "title": "Crash My Party",
     "artist": "Luke Bryan",
@@ -25069,6 +25109,26 @@ window.DJ_ALBUMS = [
     "history": "Ben Howard is an English singer-songwriter from Devon, known for his percussive acoustic guitar playing. Every Kingdom includes \"Old Pine\" and \"Keep Your Head Up\", and it won Brit Awards for British Male Solo Artist and Breakthrough Act. Its folk songs are full of images of the sea and nature."
   },
   {
+    "id": "of-monsters-and-men-my-head-is-an-animal",
+    "title": "My Head Is an Animal",
+    "artist": "Of Monsters and Men",
+    "releaseDate": "2011",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Of Monsters and Men are a band from Iceland with two singers, Nanna Bryndís Hilmarsdóttir and Ragnar Þórhallsson. Their debut is joyful indie folk with horns and shouted group choruses. \"Little Talks\" became a worldwide hit, and the album sold millions."
+  },
+  {
+    "id": "the-head-and-the-heart-the-head-and-the-heart",
+    "title": "The Head and the Heart",
+    "artist": "The Head and the Heart",
+    "releaseDate": "2011",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Head and the Heart are a band from Seattle who met at an open mic. Their debut, first self-released, mixes folk, pop and Americana with piano, violin and group harmonies. Songs like \"Lost in My Mind\" and \"Rivers and Roads\" made them popular, and Sub Pop reissued it."
+  },
+  {
     "id": "jason-aldean-my-kinda-party",
     "title": "My Kinda Party",
     "artist": "Jason Aldean",
@@ -25117,6 +25177,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Band Perry were siblings Kimberly, Reid and Neil Perry from Mississippi. Their debut includes \"If I Die Young\", a gentle, haunting song that became a big crossover hit and won the Country Music Association award for Song of the Year."
+  },
+  {
+    "id": "carolina-chocolate-drops-genuine-negro-jig",
+    "title": "Genuine Negro Jig",
+    "artist": "Carolina Chocolate Drops",
+    "releaseDate": "2010",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Carolina Chocolate Drops were a string band from North Carolina led by Rhiannon Giddens, who played the fiddle and banjo music of Black Southern musicians. Genuine Negro Jig, produced by Joe Henry, mixes old songs with a cover of Blu Cantrell's R&B hit \"Hit 'Em Up Style\". It won a Grammy."
   },
   {
     "id": "mumford-and-sons-sigh-no-more",
@@ -25199,6 +25269,16 @@ window.DJ_ALBUMS = [
     "history": "Jamey Johnson is a singer from Alabama who co-wrote Trace Adkins's \"Honky Tonk Badonkadonk\". After his divorce and the loss of his record deal, he made this dark, outlaw country album. \"In Color\", about a grandfather showing old photos, won song of the year awards, and the album was praised."
   },
   {
+    "id": "hayes-carll-trouble-in-mind",
+    "title": "Trouble in Mind",
+    "artist": "Hayes Carll",
+    "releaseDate": "2008",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hayes Carll is a singer-songwriter from Texas known for his funny, sharp lyrics. Trouble in Mind includes \"She Left Me for Jesus\", a comic song that became a fan favorite and won the Americana Music Association's Song of the Year. His style follows Texas songwriters like Townes Van Zandt."
+  },
+  {
     "id": "carrie-underwood-carnival-ride",
     "title": "Carnival Ride",
     "artist": "Carrie Underwood",
@@ -25267,6 +25347,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Carrie Underwood grew up on a farm in Checotah, Oklahoma, and was a college student when she won the fourth season of American Idol. Her debut, Some Hearts, includes the gospel-tinged \"Jesus, Take the Wheel\" and the revenge anthem \"Before He Cheats.\" It became the best-selling debut by a solo female country artist, and she won the Grammy for Best New Artist."
+  },
+  {
+    "id": "james-mcmurtry-childish-things",
+    "title": "Childish Things",
+    "artist": "James McMurtry",
+    "releaseDate": "2005",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "James McMurtry is a singer-songwriter from Texas and the son of novelist Larry McMurtry. Childish Things includes \"We Can't Make It Here\", an angry song about lost jobs, poverty and the Iraq War, which won the Americana Music Association's Song of the Year. His detailed story songs are widely admired."
   },
   {
     "id": "old-crow-medicine-show-o-c-m-s",
@@ -26929,6 +27019,16 @@ window.DJ_ALBUMS = [
     "history": "Davy Graham was an English guitarist who developed the DADGAD tuning and mixed British folk with blues, jazz and Middle Eastern music. Folk, Blues and Beyond covers songs from many traditions. His playing influenced Bert Jansch, John Renbourn and Jimmy Page, and he is a key figure of the British folk revival."
   },
   {
+    "id": "martin-carthy-martin-carthy",
+    "title": "Martin Carthy",
+    "artist": "Martin Carthy",
+    "releaseDate": "1965",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Martin Carthy is an English folk singer and guitarist. His debut, with fiddler Dave Swarbrick, includes his arrangement of \"Scarborough Fair\", which Paul Simon learned from him and later used for Simon & Garfunkel's famous version. Carthy is a key figure of the English folk revival."
+  },
+  {
     "id": "shirley-collins-and-davy-graham-folk-roots-new-routes",
     "title": "Folk Roots, New Routes",
     "artist": "Shirley Collins & Davy Graham",
@@ -27059,6 +27159,16 @@ window.DJ_ALBUMS = [
     "history": "Marty Robbins was a country singer from Arizona who loved Western films. This album retold Old West stories in songs about cowboys, outlaws and gunfights. \"El Paso\", about a cowboy who dies for the love of a Mexican girl, became a number-one pop and country hit and won the first Grammy for a country song."
   },
   {
+    "id": "the-louvin-brothers-satan-is-real",
+    "title": "Satan Is Real",
+    "artist": "The Louvin Brothers",
+    "releaseDate": "1959",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Louvin Brothers were Ira and Charlie Louvin from Alabama, famous for their close, high harmonies. Satan Is Real is an album of gospel songs warning against sin. Its cover, showing the brothers in white suits in front of a plywood devil and burning tires, became one of the most famous album covers ever."
+  },
+  {
     "id": "elizabeth-cotten-folksongs-and-instrumentals-with-guitar",
     "title": "Folksongs and Instrumentals with Guitar",
     "artist": "Elizabeth Cotten",
@@ -27077,6 +27187,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Kingston Trio were a folk group from California. Their debut includes \"Tom Dooley\", an old murder ballad from North Carolina, which topped the US chart and won a Grammy. Their clean-cut style and success helped start the folk revival of the late 1950s and 1960s."
+  },
+  {
+    "id": "the-everly-brothers-songs-our-daddy-taught-us",
+    "title": "Songs Our Daddy Taught Us",
+    "artist": "The Everly Brothers",
+    "releaseDate": "1958",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Everly Brothers were Don and Phil Everly from Kentucky, famous for rock and roll hits like \"Bye Bye Love\". This album is a quiet set of old folk and country songs their father taught them, sung with just guitars and their perfect harmonies. It influenced Simon & Garfunkel and the Beatles."
   },
   {
     "id": "johnny-cash-johnny-cash-with-his-hot-and-blue-guitar",
