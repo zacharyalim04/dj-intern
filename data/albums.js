@@ -24009,6 +24009,16 @@ window.DJ_ALBUMS = [
     "history": "Kevin Parker, who writes and records all of Tame Impala's music himself, spent five years making The Slow Rush. It is about time passing, memory and change, and it blends psychedelic rock with disco and R&B. His home studio in Malibu was nearly destroyed by wildfires during the album's making."
   },
   {
+    "id": "boy-pablo-wachito-rico",
+    "title": "Wachito Rico",
+    "artist": "Boy Pablo",
+    "releaseDate": "2020",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Boy Pablo is Nicolás Muñoz, a musician from Bergen, Norway, whose parents are from Chile. He became known when his song \"Everytime\" went viral on YouTube. His debut album Wachito Rico is sunny, jangly bedroom pop about a shy boy falling in and out of love."
+  },
+  {
     "id": "alex-g-house-of-sugar",
     "title": "House of Sugar",
     "artist": "Alex G",
@@ -24237,6 +24247,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Hovvdy are Charlie Martin and Will Taylor, a duo from Austin, Texas, who both sing and play drums and guitar. Heavy Lifter is soft, cozy indie rock about friendship and growing up. Their gentle sound is sometimes called \"pillow-core.\""
+  },
+  {
+    "id": "dayglow-fuzzybrain",
+    "title": "Fuzzybrain",
+    "artist": "Dayglow",
+    "releaseDate": "2018",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dayglow is Sloan Struble, a musician from Aledo, Texas, who recorded his debut alone in his bedroom while still a student. Fuzzybrain is sunny, upbeat bedroom pop with bright synthesizers and guitars. Its song \"Can I Call You Tonight?\" became a viral hit."
+  },
+  {
+    "id": "molchat-doma-etazhi",
+    "title": "Etazhi",
+    "artist": "Molchat Doma",
+    "releaseDate": "2018",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Molchat Doma are a post-punk band from Minsk, Belarus, whose name means The Houses Are Silent. Etazhi is cold and gloomy, with drum machines, synthesizers and Russian lyrics inspired by 1980s Soviet new wave. Its song \"Sudno (Boris Ryzhy)\" went viral on TikTok and made them famous worldwide."
   },
   {
     "id": "phoebe-bridgers-stranger-in-the-alps",
@@ -24609,6 +24639,16 @@ window.DJ_ALBUMS = [
     "history": "The Hotelier are a band from Worcester, Massachusetts, led by Christian Holden. Their second album deals with depression, suicide and toxic relationships. Its raw, emotional songs made it one of the defining albums of the emo revival of the 2010s."
   },
   {
+    "id": "tv-girl-french-exit",
+    "title": "French Exit",
+    "artist": "TV Girl",
+    "releaseDate": "2014",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "TV Girl are an indie pop band from San Diego led by Brad Petering. French Exit mixes dreamy pop with samples from old records and films, and lyrics about love, lust and heartbreak. Years later it became hugely popular on TikTok, and songs like \"Lovers Rock\" became streaming hits."
+  },
+  {
     "id": "lorde-pure-heroine",
     "title": "Pure Heroine",
     "artist": "Lorde",
@@ -24687,6 +24727,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Mutual Benefit is the project of Jordan Lee, who recorded Love's Crushing Diamond in several cities while moving around the country, with friends adding violin, banjo and voices. The album is gentle, orchestral folk about hope and kindness in hard times. It spread through blogs and word of mouth and became a small indie success."
+  },
+  {
+    "id": "daughter-if-you-leave",
+    "title": "If You Leave",
+    "artist": "Daughter",
+    "releaseDate": "2013",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Daughter are an English band from London led by singer Elena Tonra. Their debut If You Leave, released on 4AD, is quiet and sad, with echoing guitars, slow building drums and her soft, fragile voice. Songs like \"Youth\" made them favorites of fans of moody indie folk."
+  },
+  {
+    "id": "london-grammar-if-you-wait",
+    "title": "If You Wait",
+    "artist": "London Grammar",
+    "releaseDate": "2013",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "London Grammar are an English trio who met at university in Nottingham, led by singer Hannah Reid with her powerful, clear voice. If You Wait is slow, spacious and atmospheric. It includes \"Strong\" and \"Wasting My Young Years\" and a cover of Kavinsky's \"Nightcall\"."
+  },
+  {
+    "id": "bastille-bad-blood",
+    "title": "Bad Blood",
+    "artist": "Bastille",
+    "releaseDate": "2013",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bastille are an English band from London led by singer Dan Smith, named after Bastille Day, his birthday. Their debut Bad Blood mixes indie rock with big pop choruses and electronic sounds. It reached number one in the UK and includes \"Pompeii\", a worldwide hit with chanting vocals."
   },
   {
     "id": "mac-demarco-2",
@@ -24907,6 +24977,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Grouplove are a band from Los Angeles whose members met at an artists' residency in Crete. Their debut is loud, joyful indie pop with shouted group vocals. Its single \"Tongue Tied\" became a hit after it was used in an Apple iPod commercial."
+  },
+  {
+    "id": "the-vaccines-what-did-you-expect-from-the-vaccines",
+    "title": "What Did You Expect from The Vaccines?",
+    "artist": "The Vaccines",
+    "releaseDate": "2011",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Vaccines are an English band from London led by singer Justin Young. Their debut is short, fast and catchy, mixing garage rock, punk and 1950s and 1960s pop. Songs like \"If You Wanna\" and \"Post Break-Up Sex\" made them one of Britain's most hyped new bands."
   },
   {
     "id": "women-public-strain",
@@ -25219,6 +25299,16 @@ window.DJ_ALBUMS = [
     "history": "Edward Sharpe and the Magnetic Zeros were a large band from Los Angeles led by Alex Ebert, who invented the character Edward Sharpe. Up from Below mixes folk, gospel and 1960s psychedelic pop. Its single \"Home\", a whistling duet with Jade Castrinos, became a widely used hit."
   },
   {
+    "id": "manchester-orchestra-mean-everything-to-nothing",
+    "title": "Mean Everything to Nothing",
+    "artist": "Manchester Orchestra",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Manchester Orchestra are an American band from Atlanta led by singer and songwriter Andy Hull. Mean Everything to Nothing mixes indie rock with loud, emotional outbursts, and lyrics about faith, guilt and family. Songs like \"I've Got Friends\" made it their breakthrough."
+  },
+  {
     "id": "vampire-weekend-vampire-weekend",
     "title": "Vampire Weekend",
     "artist": "Vampire Weekend",
@@ -25297,6 +25387,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Friendly Fires are an English band from St Albans led by singer Ed Macfarlane, known for his wild dancing. Their debut mixes indie rock with house, disco and samba rhythms. It includes \"Paris\" and \"Jump in the Pool\", and was nominated for the Mercury Prize."
+  },
+  {
+    "id": "noah-and-the-whale-peaceful-the-world-lays-me-down",
+    "title": "Peaceful, the World Lays Me Down",
+    "artist": "Noah and the Whale",
+    "releaseDate": "2008",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Noah and the Whale were an English folk-pop band from Twickenham led by Charlie Fink, with Laura Marling singing on their debut. It mixes folk instruments like ukulele and violin with cheerful pop. Its song \"5 Years Time\", with whistling and handclaps, became a UK hit."
+  },
+  {
+    "id": "glasvegas-glasvegas",
+    "title": "Glasvegas",
+    "artist": "Glasvegas",
+    "releaseDate": "2008",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Glasvegas are a Scottish band from Glasgow led by singer James Allan, who sings in a strong Glaswegian accent. Their debut mixes 1950s rock and roll and girl-group sounds with huge walls of guitar noise, and sad songs about poverty and family. It was nominated for the Mercury Prize."
   },
   {
     "id": "radiohead-in-rainbows",
@@ -25427,6 +25537,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Cribs are an English band of three brothers, Gary, Ryan and Ross Jarman, from Wakefield. Their third album was produced by Alex Kapranos of Franz Ferdinand and is scrappy, catchy indie rock. It includes \"Men's Needs\" and \"Moving Pictures\", and was their breakthrough."
+  },
+  {
+    "id": "the-twilight-sad-fourteen-autumns-and-fifteen-winters",
+    "title": "Fourteen Autumns & Fifteen Winters",
+    "artist": "The Twilight Sad",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Twilight Sad are a Scottish band from Kilsyth led by singer James Graham, who sings in his thick Scottish accent. Their debut mixes loud, noisy guitars and accordion with dark, poetic lyrics about childhood and family. It was praised as a powerful new voice in Scottish indie rock."
   },
   {
     "id": "joanna-newsom-ys",
