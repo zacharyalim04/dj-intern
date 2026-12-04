@@ -99,6 +99,26 @@ window.DJ_ALBUMS = [
     "history": "For their fourth album, Coldplay wanted to reinvent themselves and worked with producer Brian Eno, who pushed them to experiment. The title comes from a painting by Mexican artist Frida Kahlo, and the cover is Eugène Delacroix's painting Liberty Leading the People, celebrating the French Revolution of 1830. The title track, sung from the point of view of a fallen king, is built on strings and timpani instead of guitars. It won the Grammy for Song of the Year."
   },
   {
+    "id": "paramore-riot",
+    "title": "Riot!",
+    "artist": "Paramore",
+    "releaseDate": "2007-06-12",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Hayley Williams moved to Franklin, Tennessee, as a teenager and was signed to a label at 14, but she insisted on forming a band rather than going solo. Riot!, Paramore's second album, includes \"Misery Business\" and made them one of the biggest pop punk bands. Williams later stopped performing \"Misery Business\" for a time because of lyrics she regretted."
+  },
+  {
+    "id": "my-chemical-romance-the-black-parade",
+    "title": "The Black Parade",
+    "artist": "My Chemical Romance",
+    "releaseDate": "2006-10-23",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Gerard Way started My Chemical Romance after witnessing the September 11 attacks in New York. The Black Parade is a concept album about a man dying of cancer, called the Patient, who imagines death arriving as a parade. With its Queen-like theatrics and marching band uniforms, \"Welcome to the Black Parade\" became an anthem for emo fans."
+  },
+  {
     "id": "muse-black-holes-and-revelations",
     "title": "Black Holes and Revelations",
     "artist": "Muse",
@@ -109,6 +129,16 @@ window.DJ_ALBUMS = [
     "history": "Muse's fourth album reflects singer Matt Bellamy's interest in politics, conspiracy theories and space. It mixes their bombastic rock with dance beats, Italian Western soundtracks and funk. \"Knights of Cydonia\" is named after a region of Mars, and \"Supermassive Black Hole\" became famous after it appeared in the film Twilight. \"Starlight\" turned into one of the band's most loved sing-alongs."
   },
   {
+    "id": "fall-out-boy-from-under-the-cork-tree",
+    "title": "From Under the Cork Tree",
+    "artist": "Fall Out Boy",
+    "releaseDate": "2005-05-03",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Fall Out Boy formed in the Chicago suburbs from the hardcore punk scene. Bassist Pete Wentz wrote most of the lyrics, with long, witty song titles, while Patrick Stump wrote the melodies. From Under the Cork Tree, named after a line in the children's book The Story of Ferdinand, includes \"Sugar, We're Goin Down\" and made them stars."
+  },
+  {
     "id": "green-day-american-idiot",
     "title": "American Idiot",
     "artist": "Green Day",
@@ -117,6 +147,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Green Day had been working on a different album when the master tapes were stolen from the studio. Instead of re-recording, they started over and made a punk rock opera. American Idiot follows the \"Jesus of Suburbia,\" a young man fleeing his small town, against the backdrop of the Iraq War and the Bush era, which the title track openly mocks. Inspired by The Who's rock operas, the band wrote long multi-part songs like \"Jesus of Suburbia.\" The album revived their career, won a Grammy, and was adapted into a Broadway musical in 2010."
+  },
+  {
+    "id": "comets-on-fire-blue-cathedral",
+    "title": "Blue Cathedral",
+    "artist": "Comets on Fire",
+    "releaseDate": "2004-08-17",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Comets on Fire were a Santa Cruz band who played loud, explosive psychedelic rock, with singer Ethan Miller's voice fed through an Echoplex tape delay. Blue Cathedral, released on Sub Pop, combines heavy jams with moments of beauty. Guitarist Ben Chasny also leads the folk project Six Organs of Admittance."
   },
   {
     "id": "the-white-stripes-elephant",
@@ -209,6 +249,16 @@ window.DJ_ALBUMS = [
     "history": "Before Californication, the Red Hot Chili Peppers were struggling, and guitarist John Frusciante had nearly died from heroin addiction after leaving the band in 1992. Once he got clean, he returned, and his melodic, restrained playing changed the band's sound. Working with producer Rick Rubin, singer Anthony Kiedis wrote about addiction and recovery in \"Scar Tissue\" and \"Otherside,\" while the title track criticizes Hollywood's influence on the world. The album became the band's biggest seller, though fans later criticized how loud and compressed it was mastered."
   },
   {
+    "id": "blink-182-enema-of-the-state",
+    "title": "Enema of the State",
+    "artist": "blink-182",
+    "releaseDate": "1999-06-01",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "blink-182 formed in the suburbs of San Diego and were known for juvenile humor and catchy pop punk. Enema of the State was their first album with drummer Travis Barker. The video for \"All the Small Things\" parodied boy bands and pop stars, and \"What's My Age Again?\" showed them running naked through the streets."
+  },
+  {
     "id": "foo-fighters-the-colour-and-the-shape",
     "title": "The Colour and the Shape",
     "artist": "Foo Fighters",
@@ -227,6 +277,46 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Brothers Noel and Liam Gallagher grew up on a council estate in Manchester, and Oasis made their working-class confidence part of the act. Noel wrote the songs, including \"Wonderwall,\" named after George Harrison's 1968 album Wonderwall Music, and \"Don't Look Back in Anger.\" The album arrived in the middle of the media-fueled \"Battle of Britpop\" with rivals Blur, and the cover shows a street in London's Soho. In 1996 Oasis played to around 250,000 people over two nights at Knebworth."
+  },
+  {
+    "id": "foo-fighters-foo-fighters",
+    "title": "Foo Fighters",
+    "artist": "Foo Fighters",
+    "releaseDate": "1995-07-04",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "After Kurt Cobain's death, Nirvana drummer Dave Grohl recorded a set of songs alone in a week in Seattle, playing almost every instrument himself. He released them under the name Foo Fighters, borrowed from a World War II term for UFOs. The tape got so much attention that he formed a full band and became one of rock's biggest stars."
+  },
+  {
+    "id": "yo-la-tengo-electr-o-pura",
+    "title": "Electr-O-Pura",
+    "artist": "Yo La Tengo",
+    "releaseDate": "1995-05-02",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Yo La Tengo were formed in Hoboken, New Jersey, by the married couple Ira Kaplan and Georgia Hubley, later joined by bassist James McNew. Their name means \"I've got it\" in Spanish, from a baseball story. Electr-O-Pura mixes gentle pop songs with noisy guitar jams. The band became beloved for their decades-long consistency."
+  },
+  {
+    "id": "nirvana-mtv-unplugged-in-new-york",
+    "title": "MTV Unplugged in New York",
+    "artist": "Nirvana",
+    "releaseDate": "1994-11-01",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Nirvana recorded an acoustic concert for MTV in November 1993, on a stage decorated with lilies and black candles that made it look like a funeral. Instead of playing their hits, they performed lesser-known songs and covers, ending with a haunting version of Lead Belly's \"Where Did You Sleep Last Night.\" It was released after Cobain's death."
+  },
+  {
+    "id": "the-offspring-smash",
+    "title": "Smash",
+    "artist": "The Offspring",
+    "releaseDate": "1994-04-08",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Offspring formed in Orange County, California. Smash, released on the independent label Epitaph, became one of the best-selling independent albums of all time, with hits like \"Come Out and Play\" and \"Self Esteem.\" Singer Dexter Holland was a graduate student in molecular biology and later earned a PhD."
   },
   {
     "id": "soundgarden-superunknown",
@@ -249,6 +339,16 @@ window.DJ_ALBUMS = [
     "history": "Green Day came out of the East Bay punk scene around the all-ages club 924 Gilman Street, and when they signed to a major label for Dookie, many old fans called them sellouts. The album was full of bratty, catchy songs about boredom and anxiety: \"Longview\" is about lazing around with nothing to do, and \"Basket Case\" is about Billie Joe Armstrong's panic attacks. A mud fight with the crowd at Woodstock '94 became a famous TV moment. Dookie sold millions and helped bring pop punk to the mainstream."
   },
   {
+    "id": "nirvana-in-utero",
+    "title": "In Utero",
+    "artist": "Nirvana",
+    "releaseDate": "1993-09-21",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "After the huge success of Nevermind, Nirvana chose Steve Albini, known for raw, abrasive recordings, to produce In Utero. Their label worried it was too harsh, and some songs were remixed. Songs like \"Heart-Shaped Box\" and \"Serve the Servants\" deal with fame, family and illness. It was Kurt Cobain's last studio album before his death in 1994."
+  },
+  {
     "id": "stone-temple-pilots-core",
     "title": "Core",
     "artist": "Stone Temple Pilots",
@@ -269,6 +369,16 @@ window.DJ_ALBUMS = [
     "history": "Dirt is one of the darkest albums of the grunge era. Singer Layne Staley was addicted to heroin, and many songs, like \"Junkhead\" and \"God Smack,\" describe it bluntly. Guitarist Jerry Cantrell wrote \"Rooster\" about his father, who served in the Vietnam War and was nicknamed Rooster as a boy. The heavy, harmonized vocals of Staley and Cantrell made the band's sound unmistakable. Staley died of an overdose in 2002."
   },
   {
+    "id": "u2-achtung-baby",
+    "title": "Achtung Baby",
+    "artist": "U2",
+    "releaseDate": "1991-11-18",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "U2 went to Berlin to record at Hansa Studios just after the fall of the Berlin Wall, but the sessions were tense and the band nearly broke up. The song \"One\" emerged from a jam and helped bring them back together. Achtung Baby replaced their earnest image with irony, distorted guitars and dance beats."
+  },
+  {
     "id": "nirvana-nevermind",
     "title": "Nevermind",
     "artist": "Nirvana",
@@ -279,6 +389,26 @@ window.DJ_ALBUMS = [
     "history": "Nirvana came from the logging town of Aberdeen, Washington, and Nevermind was their first major-label album, recorded with producer Butch Vig and new drummer Dave Grohl. The title \"Smells Like Teen Spirit\" came from a phrase that musician Kathleen Hanna spray-painted on Kurt Cobain's wall, unaware it was the name of a deodorant his girlfriend wore. Expected to sell modestly, the album exploded thanks to MTV and in January 1992 knocked Michael Jackson off the top of the charts. It pulled grunge and alternative rock into the mainstream, a fame Cobain struggled with until his death in 1994."
   },
   {
+    "id": "red-hot-chili-peppers-blood-sugar-sex-magik",
+    "title": "Blood Sugar Sex Magik",
+    "artist": "Red Hot Chili Peppers",
+    "releaseDate": "1991-09-24",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Red Hot Chili Peppers recorded Blood Sugar Sex Magik with producer Rick Rubin in a Los Angeles mansion said to be haunted, with some members living there during recording. \"Under the Bridge,\" a poem about Anthony Kiedis's loneliness and drug addiction, became their biggest hit. Guitarist John Frusciante quit during the tour that followed."
+  },
+  {
+    "id": "talk-talk-laughing-stock",
+    "title": "Laughing Stock",
+    "artist": "Talk Talk",
+    "releaseDate": "1991-09-16",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Laughing Stock, Talk Talk's last album, was recorded at Wessex Studios in London under strict conditions: the windows were blacked out and musicians played in darkness, lit only by oil lamps. Hours of improvisation were edited down to six songs full of silence and space. Mark Hollis made one solo album and then retired from music entirely."
+  },
+  {
     "id": "pearl-jam-ten",
     "title": "Ten",
     "artist": "Pearl Jam",
@@ -287,6 +417,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Pearl Jam grew out of the death of Andrew Wood, singer of Seattle band Mother Love Bone. His bandmates Stone Gossard and Jeff Ament sent instrumental demos to Eddie Vedder, a San Diego surfer working at a gas station, who wrote lyrics and flew up to join them. \"Alive\" turns Vedder's discovery that his father was really his stepfather into song, and \"Jeremy\" tells the true story of a Texas teenager's suicide in his classroom."
+  },
+  {
+    "id": "the-electric-eels-god-says-fuck-you",
+    "title": "God Says Fuck You",
+    "artist": "The Electric Eels",
+    "releaseDate": "1991",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Electric Eels were a Cleveland band in the mid-1970s whose shows often ended in fights or arrests. They played only a handful of concerts and wore rat traps and safety pins before punk fashion existed. This collection of their rough recordings, released years after they split, revealed them as one of America's first punk bands."
+  },
+  {
+    "id": "fugazi-repeater",
+    "title": "Repeater",
+    "artist": "Fugazi",
+    "releaseDate": "1990-04-19",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fugazi were a band from Washington, D.C., led by Ian MacKaye, who had founded the hardcore band Minor Threat and the label Dischord. They charged only five dollars for shows, insisted on all-ages concerts, and refused to sell merchandise. Repeater, their first full album, mixes tense, angular guitars with lyrics criticizing consumerism and violence."
+  },
+  {
+    "id": "the-gories-i-know-you-fine-but-how-you-doin",
+    "title": "I Know You Fine, But How You Doin'",
+    "artist": "The Gories",
+    "releaseDate": "1990",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Gories were a Detroit garage rock trio with no bass player, led by Mick Collins. They played raw, primitive rhythm and blues with cheap equipment. Though they had little success, Jack White of the White Stripes was a fan, and their stripped-down style helped inspire the garage rock revival of the early 2000s."
   },
   {
     "id": "tom-petty-full-moon-fever",
@@ -309,6 +469,16 @@ window.DJ_ALBUMS = [
     "history": "Simply Saucer came from Hamilton, Ontario, and in the mid-1970s played a mix of space rock and proto-punk, influenced by the Velvet Underground and the Stooges. They could barely find gigs and never released an album while active. In 1989, a small label released their old studio and live recordings as Cyborgs Revisited, and the band was rediscovered as Canadian punk pioneers."
   },
   {
+    "id": "talk-talk-spirit-of-eden",
+    "title": "Spirit of Eden",
+    "artist": "Talk Talk",
+    "releaseDate": "1988-09-12",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Talk Talk began as a synth-pop band with hits like \"It's My Life,\" but by Spirit of Eden, Mark Hollis wanted to make something completely different. They spent months improvising with dozens of musicians in a darkened church studio and edited the results into slow, quiet pieces. The label was horrified and sued the band, but it later became a foundation of post-rock."
+  },
+  {
     "id": "dead-moon-in-the-graveyard",
     "title": "In the Graveyard",
     "artist": "Dead Moon",
@@ -317,6 +487,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Dead Moon were Fred and Toody Cole, a married couple from Portland, Oregon, with drummer Andrew Loomis. They ran everything themselves, recording on old equipment and cutting their own records on a lathe that had once been used to master the Kingsmen's \"Louie Louie.\" Their raw garage punk and fierce independence made them heroes of the underground."
+  },
+  {
+    "id": "dinosaur-jr-you-re-living-all-over-me",
+    "title": "You're Living All Over Me",
+    "artist": "Dinosaur Jr.",
+    "releaseDate": "1987-12-14",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dinosaur Jr. formed in Amherst, Massachusetts, led by guitarist J Mascis, who mixed loud, distorted guitar solos with lazy, mumbled vocals. You're Living All Over Me, released by SST Records, combined hardcore noise with classic rock melodies and influenced the grunge and alternative bands of the 1990s."
   },
   {
     "id": "def-leppard-hysteria",
@@ -429,6 +609,16 @@ window.DJ_ALBUMS = [
     "history": "The Police were barely speaking to each other while making Synchronicity, recording their parts in separate rooms on the Caribbean island of Montserrat. The title comes from psychologist Carl Jung's idea of meaningful coincidences. \"Every Breath You Take,\" which sounds like a love song, was written by Sting during the breakdown of his marriage and is really about obsession and control. It was the band's last studio album."
   },
   {
+    "id": "bruce-springsteen-nebraska",
+    "title": "Nebraska",
+    "artist": "Bruce Springsteen",
+    "releaseDate": "1982-09-30",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bruce Springsteen recorded demos for Nebraska alone in his bedroom on a four-track cassette recorder. When he tried recording the songs with the E Street Band, he felt they lost their power, so he released the home recordings. The songs are bleak stories about killers, desperate workers and broken families in America."
+  },
+  {
     "id": "the-clash-combat-rock",
     "title": "Combat Rock",
     "artist": "The Clash",
@@ -447,6 +637,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Toto were top Los Angeles session musicians who had played on records by stars like Boz Scaggs and Steely Dan. Toto IV was their comeback after two disappointing albums. Keyboardist David Paich wrote \"Africa\" about a man romanticizing a place he had never visited, inspired by documentaries he had seen. \"Rosanna\" was a hit too, and the album won the Grammy for Album of the Year. \"Africa\" later became a beloved internet meme and a staple of karaoke nights."
+  },
+  {
+    "id": "bad-brains-bad-brains",
+    "title": "Bad Brains",
+    "artist": "Bad Brains",
+    "releaseDate": "1982-02-05",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bad Brains started as a jazz fusion band in Washington, D.C., before discovering punk and becoming one of the fastest bands in the world. They also played reggae, inspired by their Rastafarian faith. After being banned from many D.C. clubs, they wrote \"Banned in D.C.\" Their debut album was first released only on cassette and became a hardcore landmark."
+  },
+  {
+    "id": "mission-of-burma-vs",
+    "title": "Vs.",
+    "artist": "Mission of Burma",
+    "releaseDate": "1982",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mission of Burma were a Boston post-punk band known for incredibly loud concerts and complex songs, with tape loops manipulated live by their sound engineer. Vs. was their only full studio album of their first era. Guitarist Roger Miller developed severe tinnitus from the volume, which forced the band to break up in 1983. They reunited in 2002."
   },
   {
     "id": "journey-escape",
@@ -479,6 +689,16 @@ window.DJ_ALBUMS = [
     "history": "The Gun Club's singer Jeffrey Lee Pierce was a Los Angeles punk who was also obsessed with Delta blues and reggae. Fire of Love mixes punk speed with dark blues stories of voodoo and murder, including a version of Robert Johnson's \"Preaching the Blues.\" The album influenced later bands like the White Stripes. Pierce died in 1996 at age 37."
   },
   {
+    "id": "black-flag-damaged",
+    "title": "Damaged",
+    "artist": "Black Flag",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Black Flag were a hardcore punk band from Hermosa Beach, California, led by guitarist Greg Ginn. Damaged was their first album with singer Henry Rollins, a former ice cream shop manager from Washington, D.C. The distributor MCA refused to release it, calling it \"anti-parent,\" which led to legal trouble for the band's label, SST."
+  },
+  {
     "id": "talking-heads-remain-in-light",
     "title": "Remain in Light",
     "artist": "Talking Heads",
@@ -489,6 +709,16 @@ window.DJ_ALBUMS = [
     "history": "For Remain in Light, Talking Heads and producer Brian Eno built songs from long jams and looped grooves, inspired by Nigerian Afrobeat musician Fela Kuti. David Byrne improvised his vocals over the music, and for \"Once in a Lifetime\" he drew on the rhythm of radio preachers. The album expanded the band to include extra musicians, and its polyrhythmic sound influenced decades of indie and dance music."
   },
   {
+    "id": "dead-kennedys-fresh-fruit-for-rotting-vegetables",
+    "title": "Fresh Fruit for Rotting Vegetables",
+    "artist": "Dead Kennedys",
+    "releaseDate": "1980-09-02",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dead Kennedys were a San Francisco punk band led by Jello Biafra, who ran for mayor of San Francisco in 1979 and finished fourth. Fresh Fruit for Rotting Vegetables is full of sharp political satire, including \"California Über Alles,\" which mocks Governor Jerry Brown, and \"Holiday in Cambodia,\" about privileged Westerners."
+  },
+  {
     "id": "ac-dc-back-in-black",
     "title": "Back in Black",
     "artist": "AC/DC",
@@ -497,6 +727,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "In February 1980, AC/DC singer Bon Scott died after a night of heavy drinking in London, and the band nearly quit. Encouraged by Scott's family to keep going, they hired Brian Johnson, a working-class singer from Newcastle, and flew to Compass Point Studios in the Bahamas to record with producer Mutt Lange. The all-black cover was a sign of mourning, and the album opens with the tolling of a bell in \"Hells Bells.\" Made just months after the loss, it became a celebration of Scott's spirit and one of the best-selling albums in history."
+  },
+  {
+    "id": "joy-division-closer",
+    "title": "Closer",
+    "artist": "Joy Division",
+    "releaseDate": "1980-07-18",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joy Division recorded Closer in London in early 1980. Two months before its release, singer Ian Curtis died by suicide on the eve of the band's first American tour. Its funereal cover, a photo of a tomb in an Italian cemetery chosen before his death, took on a painful meaning. The remaining members went on to form New Order."
   },
   {
     "id": "queen-the-game",
@@ -569,6 +809,16 @@ window.DJ_ALBUMS = [
     "history": "When their label was sold, Tom Petty refused to be treated like property and declared bankruptcy to fight his contract. The battle shaped Damn the Torpedoes, named after a quote attributed to Admiral David Farragut, meaning push ahead whatever the danger. Songs like \"Refugee\" and \"Even the Losers\" have the defiance of someone with nothing to lose. It became the band's breakthrough."
   },
   {
+    "id": "gang-of-four-entertainment",
+    "title": "Entertainment!",
+    "artist": "Gang of Four",
+    "releaseDate": "1979-09-25",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gang of Four formed at the University of Leeds, and their lyrics were influenced by Marxist theory and critiques of consumer culture. Entertainment! combines jagged, choppy guitar with funky bass and drums. It influenced bands from Red Hot Chili Peppers to Franz Ferdinand, and Kurt Cobain listed it among his favorite albums."
+  },
+  {
     "id": "ac-dc-highway-to-hell",
     "title": "Highway to Hell",
     "artist": "AC/DC",
@@ -589,6 +839,16 @@ window.DJ_ALBUMS = [
     "history": "Rust Never Sleeps splits into a quiet acoustic side and a roaring electric side with Crazy Horse. The title came from a slogan for a rust-proofing product, suggested by the art-punk band Devo, and Young took it as a warning about artists growing stale. \"Hey Hey, My My\" mentions Johnny Rotten of the Sex Pistols, whose punk energy Young admired. Its line \"it's better to burn out than to fade away\" was later quoted in Kurt Cobain's suicide note."
   },
   {
+    "id": "joy-division-unknown-pleasures",
+    "title": "Unknown Pleasures",
+    "artist": "Joy Division",
+    "releaseDate": "1979-06-15",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Joy Division formed in Salford, near Manchester, after seeing the Sex Pistols. Producer Martin Hannett gave Unknown Pleasures a cold, spacious sound. Its cover, designed by Peter Saville, shows radio waves from a pulsar, taken from an astronomy encyclopedia, and became one of the most famous images in rock. Singer Ian Curtis suffered from epilepsy and depression."
+  },
+  {
     "id": "swell-maps-a-trip-to-marineville",
     "title": "A Trip to Marineville",
     "artist": "Swell Maps",
@@ -597,6 +857,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Swell Maps were a group of friends from Solihull, near Birmingham, including brothers Nikki Sudden and Epic Soundtracks. They recorded noisy, playful post-punk at home and in cheap studios, mixing pop songs with long experimental pieces. A Trip to Marineville was praised by critics but sold little. It later influenced bands like Sonic Youth and Pavement."
+  },
+  {
+    "id": "chrome-half-machine-lip-moves",
+    "title": "Half Machine Lip Moves",
+    "artist": "Chrome",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Chrome were a San Francisco band led by Damon Edge and guitarist Helios Creed. Half Machine Lip Moves mixes distorted punk guitars with sci-fi tape effects, radio static and electronics. It sounds like rock music from a broken spaceship, and it influenced industrial music and noise rock, although the band stayed largely unknown."
+  },
+  {
+    "id": "the-who-who-are-you",
+    "title": "Who Are You",
+    "artist": "The Who",
+    "releaseDate": "1978-08-18",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Who Are You was the last album the Who made with drummer Keith Moon, who died of an overdose less than a month after its release. On the cover, he sits in a chair marked \"Not to Be Taken Away.\" The title track was inspired by Pete Townshend's night out with members of the Sex Pistols, and it later became the theme of the TV show CSI."
   },
   {
     "id": "van-halen-van-halen",
@@ -669,6 +949,16 @@ window.DJ_ALBUMS = [
     "history": "Steely Dan's Walter Becker and Donald Fagen stopped touring and treated the studio as their band, hiring top jazz and session players. They would record the same song with different musicians until it was perfect. The title track features drummer Steve Gadd and saxophonist Wayne Shorter. Aja's smooth, jazz-influenced sound made it the band's best-selling album and a favorite of audiophiles."
   },
   {
+    "id": "dead-boys-young-loud-and-snotty",
+    "title": "Young, Loud and Snotty",
+    "artist": "Dead Boys",
+    "releaseDate": "1977-08-27",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Dead Boys formed in Cleveland from the remains of Rocket from the Tombs, then moved to New York to play at CBGB. Singer Stiv Bators was known for wild, dangerous stage antics. Their debut includes \"Sonic Reducer,\" a punk anthem later covered by Pearl Jam and Guns N' Roses."
+  },
+  {
     "id": "television-marquee-moon",
     "title": "Marquee Moon",
     "artist": "Television",
@@ -689,6 +979,26 @@ window.DJ_ALBUMS = [
     "history": "Rumours was made while the band was falling apart. John and Christine McVie were divorcing, Lindsey Buckingham and Stevie Nicks were ending their relationship, and Mick Fleetwood's own marriage was collapsing. The group recorded mostly at the Record Plant in Sausalito, and the songs turned into open letters between bandmates who still had to share a studio. Buckingham's \"Go Your Own Way\" is aimed at Nicks, while her \"Dreams\" works as a calmer reply. Despite the heartbreak, the album became one of the best-selling records ever made and won the Grammy for Album of the Year."
   },
   {
+    "id": "pink-floyd-animals",
+    "title": "Animals",
+    "artist": "Pink Floyd",
+    "releaseDate": "1977-01-23",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Roger Waters based Animals loosely on George Orwell's Animal Farm, dividing society into dogs, pigs and sheep. For the cover photo, the band flew a giant inflatable pig over Battersea Power Station in London, but it broke loose and drifted into the flight path of Heathrow Airport, causing a scare."
+  },
+  {
+    "id": "david-bowie-low",
+    "title": "Low",
+    "artist": "David Bowie",
+    "releaseDate": "1977-01-14",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "After a period of heavy cocaine use in Los Angeles, David Bowie moved to Europe to recover. Low, made with Brian Eno and producer Tony Visconti, has short, fragmented songs on one side and moody electronic instrumentals on the other. It was the first of his \"Berlin Trilogy\" and influenced post-punk and electronic music."
+  },
+  {
     "id": "the-saints-i-m-stranded",
     "title": "(I'm) Stranded",
     "artist": "The Saints",
@@ -697,6 +1007,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "The Saints came from Brisbane, Australia, and recorded their raw debut single \"(I'm) Stranded\" in 1976, around the same time as the Sex Pistols' first record. They released it on their own label, and a British magazine called it the single of the week, which got them a record deal. The album has a furious, distorted sound and captures their sense of being stuck in a conservative, isolated city."
+  },
+  {
+    "id": "wire-pink-flag",
+    "title": "Pink Flag",
+    "artist": "Wire",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wire were art school students in London who joined the punk scene but stripped it down even further. Pink Flag has 21 songs in about 35 minutes, some lasting less than a minute and ending abruptly. Its minimal, clever approach influenced hardcore punk and indie rock, with bands like Minor Threat and R.E.M. covering their songs."
   },
   {
     "id": "eagles-hotel-california",
@@ -717,6 +1037,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Tom Scholz was an MIT-trained engineer working at Polaroid who spent years recording songs in his basement studio. Those demos, polished with homemade gear, became most of Boston's debut album. Singer Brad Delp's soaring voice and Scholz's layered guitars made \"More Than a Feeling\" a classic rock radio staple. At the time it was the best-selling debut album in American history, though Scholz's perfectionism meant fans had to wait years for each follow-up."
+  },
+  {
+    "id": "aerosmith-rocks",
+    "title": "Rocks",
+    "artist": "Aerosmith",
+    "releaseDate": "1976-05-03",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Aerosmith recorded Rocks at a warehouse in Waltham, Massachusetts, at the peak of their success and their drug use. It is raw, heavy and swaggering, with \"Back in the Saddle\" and \"Last Child.\" Slash of Guns N' Roses and Kurt Cobain later named it one of the albums that shaped them."
   },
   {
     "id": "ramones-ramones",
@@ -779,6 +1109,16 @@ window.DJ_ALBUMS = [
     "history": "Queen were broke despite having hits, and they poured everything into A Night at the Opera, named after a Marx Brothers film. At the time it was reported to be the most expensive album ever made. The opening song, \"Death on Two Legs,\" is a furious attack on the band's former manager. The centerpiece, \"Bohemian Rhapsody,\" stitched together a ballad, a mock opera section built from layers of overdubbed vocals, and a hard rock finale. Executives doubted a six-minute single could work, but DJ Kenny Everett played it repeatedly on the radio and it topped the UK charts for nine weeks."
   },
   {
+    "id": "pink-floyd-wish-you-were-here",
+    "title": "Wish You Were Here",
+    "artist": "Pink Floyd",
+    "releaseDate": "1975-09-12",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Wish You Were Here is a tribute to Syd Barrett, Pink Floyd's founding member, who left the band in 1968 after a mental breakdown. During the recording of \"Shine On You Crazy Diamond,\" a song about him, Barrett unexpectedly appeared at the studio, so changed that the band did not recognize him at first. The album also criticizes the music industry."
+  },
+  {
     "id": "bruce-springsteen-born-to-run",
     "title": "Born to Run",
     "artist": "Bruce Springsteen",
@@ -797,6 +1137,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Toys in the Attic was Aerosmith's breakthrough, written by a band from Boston that partied as hard as it rocked. The band named \"Walk This Way\" after a gag in Mel Brooks' film Young Frankenstein, which they had seen during the sessions. Steven Tyler wrote the lyrics on a stairwell wall after losing his first draft. In 1986, Run-DMC remade the song with Aerosmith, revived the band's career and helped bring hip-hop to rock radio."
+  },
+  {
+    "id": "led-zeppelin-physical-graffiti",
+    "title": "Physical Graffiti",
+    "artist": "Led Zeppelin",
+    "releaseDate": "1975-02-24",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Physical Graffiti is a double album combining new songs recorded at Headley Grange, an old house in England, with leftover tracks from earlier sessions. It includes \"Kashmir,\" which Robert Plant wrote while driving through the Moroccan desert. The cover shows a New York apartment building with cut-out windows that reveal different pictures."
   },
   {
     "id": "king-crimson-red",
@@ -859,6 +1209,16 @@ window.DJ_ALBUMS = [
     "history": "Roger Waters built The Dark Side of the Moon around the pressures that drive people mad: time, money, conflict and death. The theme was personal, since founding member Syd Barrett had left the band after a mental breakdown. To add real voices, Waters asked studio staff and roadies questions written on cards, and their answers are scattered through the record. Session singer Clare Torry improvised the wordless wail on \"The Great Gig in the Sky\" in a single evening. With its famous prism cover, the album stayed on the Billboard 200 for more than 900 weeks."
   },
   {
+    "id": "faust-faust-iv",
+    "title": "Faust IV",
+    "artist": "Faust",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Faust were a German band signed to Polydor with a large budget and given a converted schoolhouse in Wümme to live and record in. Faust IV, recorded in England, includes \"Krautrock,\" a 12-minute track named after the term the British press used for German experimental bands. Faust were known for chaotic concerts using pinball machines and jackhammers."
+  },
+  {
     "id": "lou-reed-transformer",
     "title": "Transformer",
     "artist": "Lou Reed",
@@ -917,6 +1277,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Big Star formed in Memphis around Alex Chilton, who had sung the hit \"The Letter\" as a teenager with the Box Tops, and songwriter Chris Bell. Inspired by the Beatles, they made a record of bright guitar pop. Despite great reviews, poor distribution by Stax Records meant almost no one could buy it. Bell left the band soon after. Decades later, bands like R.E.M. and the Replacements helped make Big Star a cult legend."
+  },
+  {
+    "id": "neu-neu",
+    "title": "Neu!",
+    "artist": "Neu!",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Michael Rother and Klaus Dinger had briefly played in an early version of Kraftwerk before forming Neu! in Düsseldorf. Their debut album is built on Dinger's steady, driving drumbeat, later called \"motorik,\" which feels like driving endlessly down a highway. They had little success at the time, but David Bowie, Brian Eno and countless post-punk bands cited them as an influence."
+  },
+  {
+    "id": "can-ege-bamyasi",
+    "title": "Ege Bamyasi",
+    "artist": "Can",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ege Bamyasi, named after a can of Turkish okra, is Can's most accessible album. Its tight, funky grooves were partly shaped by drummer Jaki Liebezeit's precise rhythms. \"Spoon\" was used as the theme for a German TV thriller and became a hit in Germany, bringing the band unexpected money. Kanye West later sampled \"Sing Swan Song.\""
   },
   {
     "id": "david-bowie-hunky-dory",
@@ -999,6 +1379,26 @@ window.DJ_ALBUMS = [
     "history": "Ian Anderson, Jethro Tull's flute-playing frontman, built Aqualung around two themes: the lives of the poor, and organized religion, which he felt had lost touch with God. The title character, a homeless man, was inspired by photos Anderson's wife Jennie took of people sleeping rough along London's Thames Embankment. The album's riff-driven title track and \"Locomotive Breath\" became classic rock staples."
   },
   {
+    "id": "can-tago-mago",
+    "title": "Tago Mago",
+    "artist": "Can",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Can were a band from Cologne whose members had studied with avant-garde composer Karlheinz Stockhausen. Their singer Damo Suzuki was a Japanese traveler they found busking on the street in Munich and invited to sing that night. Tago Mago, recorded in a castle, mixes hypnotic grooves with long, wild experiments, and it became a cornerstone of krautrock."
+  },
+  {
+    "id": "flower-travellin-band-satori",
+    "title": "Satori",
+    "artist": "Flower Travellin' Band",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Flower Travellin' Band were a Japanese hard rock band featuring singer Joe Yamanaka. Satori, meaning \"enlightenment\" in Zen Buddhism, mixes heavy Black Sabbath-style riffs with Middle Eastern and Indian scales. The band spent time in Canada trying to break into the Western market. Satori is now considered a classic of Japanese rock."
+  },
+  {
     "id": "santana-abraxas",
     "title": "Abraxas",
     "artist": "Santana",
@@ -1029,6 +1429,16 @@ window.DJ_ALBUMS = [
     "history": "The Stooges came from Ann Arbor, Michigan, and singer Iggy Pop was famous for throwing himself into crowds and cutting himself onstage. For Fun House, producer Don Gallucci set the band up to play live in the studio, just as they did in concert. Saxophonist Steve Mackay adds free-jazz chaos to the final tracks. It flopped on release, but its raw energy became a major influence on punk."
   },
   {
+    "id": "the-beatles-let-it-be",
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "releaseDate": "1970-05-08",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Let It Be began in early 1969 as a back-to-basics project filmed for a documentary, but tensions in the band were high. The sessions ended with their famous final concert on the rooftop of their Apple office in London. Producer Phil Spector later added strings and choirs, which annoyed Paul McCartney. It came out after McCartney announced he had left the band."
+  },
+  {
     "id": "sir-lord-baltimore-kingdom-come",
     "title": "Kingdom Come",
     "artist": "Sir Lord Baltimore",
@@ -1037,6 +1447,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Sir Lord Baltimore were a trio from Brooklyn whose debut is one of the earliest records to be called \"heavy metal\" in print, in a 1971 review in Creem magazine. Kingdom Come features drummer John Garner singing and pounding at the same time, with fuzzed-out, chaotic guitars. The band never found a wide audience, but collectors of early hard rock rediscovered them decades later."
+  },
+  {
+    "id": "the-rolling-stones-let-it-bleed",
+    "title": "Let It Bleed",
+    "artist": "The Rolling Stones",
+    "releaseDate": "1969-12-05",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "During the making of Let It Bleed, the Rolling Stones fired founding guitarist Brian Jones, who drowned in his swimming pool weeks later. Mick Taylor replaced him. \"Gimme Shelter\" features a searing guest vocal by gospel singer Merry Clayton, whose voice cracks during the song. The title parodies the Beatles' upcoming Let It Be."
   },
   {
     "id": "pink-floyd-ummagumma",
@@ -1089,6 +1509,16 @@ window.DJ_ALBUMS = [
     "history": "Don Van Vliet, known as Captain Beefheart, was a childhood friend of Frank Zappa, who produced this album. Beefheart wrote the songs on piano, which he could not really play, and drilled the band in a small house for months, sometimes in cult-like conditions. The result is a clashing mix of blues, free jazz and surreal poetry that baffles and fascinates listeners."
   },
   {
+    "id": "the-who-tommy",
+    "title": "Tommy",
+    "artist": "The Who",
+    "releaseDate": "1969-05-23",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pete Townshend wrote Tommy as a \"rock opera\" about a boy who becomes deaf, mute and blind after witnessing a murder, then becomes a pinball champion and a religious leader. Townshend was inspired by the teachings of the Indian spiritual master Meher Baba. Tommy was later adapted into a 1975 film and a Broadway musical."
+  },
+  {
     "id": "skip-spence-oar",
     "title": "Oar",
     "artist": "Skip Spence",
@@ -1107,6 +1537,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The MC5 were Detroit's loudest band, linked to the radical White Panther Party led by their manager John Sinclair. Their debut was recorded live at Detroit's Grande Ballroom. The title track's swear-word opening led a Detroit department store to refuse to stock it, and the band took out a newspaper ad insulting the store, which got them dropped by their label. Its raw energy made it a key influence on punk."
+  },
+  {
+    "id": "led-zeppelin-led-zeppelin",
+    "title": "Led Zeppelin",
+    "artist": "Led Zeppelin",
+    "releaseDate": "1969-01-12",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Guitarist Jimmy Page formed Led Zeppelin after the Yardbirds split, recruiting singer Robert Plant, drummer John Bonham and bassist John Paul Jones. Their name came from a joke that the band would go down like a \"lead balloon.\" The debut album was recorded in about 36 hours of studio time, and its heavy blues sound helped lay the foundations of hard rock."
   },
   {
     "id": "the-shaggs-philosophy-of-the-world",
@@ -1139,6 +1579,16 @@ window.DJ_ALBUMS = [
     "history": "Most of the White Album was written in Rishikesh, India, where the Beatles went to study meditation with the Maharishi Mahesh Yogi. \"Dear Prudence\" was written for Mia Farrow's sister Prudence, who would not come out of her room. Back in London, the sessions were tense: the band often recorded separately, and Ringo Starr briefly quit. The result is a sprawling double album that jumps from folk to hard rock to avant-garde sound collage. Artist Richard Hamilton designed the plain white cover, with early copies individually numbered like limited art prints."
   },
   {
+    "id": "the-kinks-the-kinks-are-the-village-green-preservation-society",
+    "title": "The Kinks Are the Village Green Preservation Society",
+    "artist": "The Kinks",
+    "releaseDate": "1968-11-22",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ray Davies wrote the songs on this album as gentle, nostalgic portraits of a disappearing English village life, with steam trains, old friends and photograph albums. Released the same day as the Beatles' White Album, it sold poorly and was out of step with psychedelic rock. It is now seen as one of the Kinks' finest works."
+  },
+  {
     "id": "the-jimi-hendrix-experience-electric-ladyland",
     "title": "Electric Ladyland",
     "artist": "The Jimi Hendrix Experience",
@@ -1147,6 +1597,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Electric Ladyland was the last album by the Jimi Hendrix Experience and the first Hendrix produced himself. He often filled the studio with friends and guests, and long jams turned into tracks like the 15-minute \"Voodoo Chile.\" His version of Bob Dylan's \"All Along the Watchtower\" was so powerful that Dylan began playing the song Hendrix's way. Recording took months and frustrated bassist Noel Redding, who soon left."
+  },
+  {
+    "id": "the-byrds-sweetheart-of-the-rodeo",
+    "title": "Sweetheart of the Rodeo",
+    "artist": "The Byrds",
+    "releaseDate": "1968-08-30",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Byrds were famous for folk rock when new member Gram Parsons steered them toward traditional country music. Sweetheart of the Rodeo was recorded partly in Nashville, and when the band played the Grand Ole Opry, the conservative audience jeered them as long-haired hippies. Parsons left soon after, but the album helped invent country rock."
   },
   {
     "id": "the-zombies-odessey-and-oracle",
@@ -1287,6 +1747,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "The Monks were five American soldiers stationed in West Germany who stayed after their service and reinvented their beat band as something strange. They shaved monk-style tonsures, wore black habits with nooses as ties, and played repetitive, pounding songs with a banjo and feedback-heavy organ. Black Monk Time flopped at the time, but its minimal, abrasive sound is now seen as a forerunner of punk and krautrock."
+  },
+  {
+    "id": "the-beatles-rubber-soul",
+    "title": "Rubber Soul",
+    "artist": "The Beatles",
+    "releaseDate": "1965-12-03",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Rubber Soul marked the Beatles' move from pop hits toward more personal, adventurous songwriting, influenced by Bob Dylan and folk rock. George Harrison played sitar on \"Norwegian Wood,\" one of the first uses of the instrument in Western pop. The title is a pun on \"plastic soul,\" a phrase used to mock white British singers imitating American soul music."
   },
   {
     "id": "the-sonics-here-are-the-sonics",
@@ -1449,6 +1919,16 @@ window.DJ_ALBUMS = [
     "history": "In 2021, Sabrina Carpenter was pulled into tabloid speculation about a love triangle, and her song \"Skin\" led to harassment online. Emails I Can't Send was her response: songs written as letters she never sent. \"Because I Liked a Boy\" is about the death threats she received. \"Nonsense,\" with its improvised rhyming outros, became a live favorite."
   },
   {
+    "id": "muna-muna",
+    "title": "MUNA",
+    "artist": "MUNA",
+    "releaseDate": "2022-06-24",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "MUNA are a trio of queer musicians who met as students at the University of Southern California. After being dropped by a major label, they signed with Phoebe Bridgers's label, Saddest Factory. Their self-titled album includes \"Silk Chiffon,\" a joyful queer love song featuring Bridgers, which became a hit on social media."
+  },
+  {
     "id": "harry-styles-harry-s-house",
     "title": "Harry's House",
     "artist": "Harry Styles",
@@ -1507,6 +1987,26 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Olivia Rodrigo was a Disney actor when she released \"drivers license,\" a ballad about heartbreak written as she learned to drive, and it broke Spotify's records for daily streams. SOUR, made with producer Dan Nigro, mixes pop-punk anger with piano ballads about first love and jealousy. Her love of Taylor Swift and Paramore shows: songwriting credits were later added for both. She won three Grammys, including Best New Artist."
+  },
+  {
+    "id": "justin-bieber-justice",
+    "title": "Justice",
+    "artist": "Justin Bieber",
+    "releaseDate": "2021-03-19",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Justin Bieber released Justice after years of struggles with fame and mental health, and after marrying Hailey Baldwin. The album is about love, faith and personal growth, and includes the hits \"Peaches\" and \"Ghost.\" Its use of speeches by Martin Luther King Jr. was criticized by some as out of place."
+  },
+  {
+    "id": "ariana-grande-positions",
+    "title": "Positions",
+    "artist": "Ariana Grande",
+    "releaseDate": "2020-10-30",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Ariana Grande recorded Positions at home during the COVID-19 lockdown. Its songs are playful, romantic R&B-pop about her new relationship with Dalton Gomez, whom she married the following year. The title track's video shows her as US president, and \"34+35\" is a cheeky song built on a math joke."
   },
   {
     "id": "jessie-ware-what-s-your-pleasure",
@@ -1619,6 +2119,16 @@ window.DJ_ALBUMS = [
     "history": "Lewis Capaldi grew up in Bathgate, Scotland, and became known as much for his self-mocking humor online as for his huge voice. His debut includes \"Someone You Loved,\" a piano ballad that became one of the most-streamed songs in the world. The album was the UK's best-selling album of both 2019 and 2020. He later revealed he had Tourette's syndrome."
   },
   {
+    "id": "carly-rae-jepsen-dedicated",
+    "title": "Dedicated",
+    "artist": "Carly Rae Jepsen",
+    "releaseDate": "2019-05-17",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "After \"Call Me Maybe\" made her famous and Emotion made her a critics' favorite, Carly Rae Jepsen wrote around 200 songs for Dedicated. The album is softer and more disco-inspired, about falling in and out of love. Her devoted fan base, especially among LGBTQ listeners, made her a cult pop icon."
+  },
+  {
     "id": "billie-eilish-when-we-all-fall-asleep-where-do-we-go",
     "title": "When We All Fall Asleep, Where Do We Go?",
     "artist": "Billie Eilish",
@@ -1659,6 +2169,16 @@ window.DJ_ALBUMS = [
     "history": "Sweetener was Ariana Grande's first album after the Manchester bombing, and she has described it as being about healing and finding light after darkness. She worked with Pharrell Williams on several quirky, minimalist songs. \"No Tears Left to Cry\" was her first single after the attack. The album won the Grammy for Best Pop Vocal Album."
   },
   {
+    "id": "tirzah-devotion",
+    "title": "Devotion",
+    "artist": "Tirzah",
+    "releaseDate": "2018-08-10",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Tirzah Mastin is a London singer who has worked with her childhood friend, composer Mica Levi, since they met as teenagers at music school. Devotion is a minimal, intimate album of love songs, with her murmured voice over slow piano and broken beats. Critics praised its simplicity, and it became a cult favorite."
+  },
+  {
     "id": "camila-cabello-camila",
     "title": "Camila",
     "artist": "Camila Cabello",
@@ -1677,6 +2197,26 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "After a public feud with Kanye West and Kim Kardashian in 2016, Taylor Swift was mocked online with snake emojis and disappeared from public view. She returned with reputation, a dark, electronic album that turned the snake into a symbol of her comeback. She gave no interviews to promote it, letting the songs speak, and its love songs hinted at a new private relationship."
+  },
+  {
+    "id": "dua-lipa-dua-lipa",
+    "title": "Dua Lipa",
+    "artist": "Dua Lipa",
+    "releaseDate": "2017-06-02",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Dua Lipa was born in London to Kosovar Albanian parents who had fled the war in Yugoslavia. Her family returned to Kosovo, but at 15 she moved back to London alone to pursue music. Her debut album includes \"New Rules,\" a breakup song about rules for avoiding an ex, which became a global hit. She won the Grammy for Best New Artist."
+  },
+  {
+    "id": "harry-styles-harry-styles",
+    "title": "Harry Styles",
+    "artist": "Harry Styles",
+    "releaseDate": "2017-05-12",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Harry Styles became famous in One Direction, and his first solo album came out during the band's hiatus. He recorded much of it in Jamaica and drew on 1970s rock and the songwriting of Fleetwood Mac and David Bowie. Its first single, \"Sign of the Times,\" a nearly six-minute piano ballad, surprised fans expecting boy band pop."
   },
   {
     "id": "ed-sheeran-divide",
@@ -1707,6 +2247,36 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Kero Kero Bonito formed in London when producers Gus Lobban and Jamie Bulled met Sarah Midori Perry through an online ad for Japanese speakers. Perry, who is half-Japanese, raps and sings in English and Japanese. Bonito Generation is bright, playful pop inspired by video game music and J-pop, with lyrics about everyday life like graduating and waking up."
+  },
+  {
+    "id": "shawn-mendes-illuminate",
+    "title": "Illuminate",
+    "artist": "Shawn Mendes",
+    "releaseDate": "2016-09-23",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Shawn Mendes grew up in Pickering, Ontario, and became famous at 15 by posting short cover songs on the app Vine. Illuminate, his second album, has a more mature, guitar-driven sound inspired by John Mayer. \"Treat You Better\" and \"Mercy\" became hits, and he became one of the most popular young singers of the decade."
+  },
+  {
+    "id": "ariana-grande-dangerous-woman",
+    "title": "Dangerous Woman",
+    "artist": "Ariana Grande",
+    "releaseDate": "2016-05-20",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Ariana Grande began as an actress on Nickelodeon before becoming a pop star with a huge vocal range. Dangerous Woman, with its cover of her in a black latex bunny mask, was more mature and confident, with hits like \"Side to Side\" featuring Nicki Minaj. In 2017, a bombing at her concert in Manchester killed 22 people, and she organized the One Love Manchester benefit concert weeks later."
+  },
+  {
+    "id": "troye-sivan-blue-neighbourhood",
+    "title": "Blue Neighbourhood",
+    "artist": "Troye Sivan",
+    "releaseDate": "2015-12-04",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Troye Sivan was born in South Africa and grew up in Perth, Australia, first finding fame as a child actor and YouTuber. He came out as gay in a YouTube video in 2013. Blue Neighbourhood includes \"Youth,\" and a trilogy of music videos told the story of a romance between two boys, one of whom faces rejection from his family."
   },
   {
     "id": "adele-25",
@@ -1749,6 +2319,16 @@ window.DJ_ALBUMS = [
     "history": "1989 was Taylor Swift's official move from country to pop. Named after the year she was born, it was inspired by the synth-pop of the late 1980s and made with producers Max Martin and Shellback. Swift had just moved to New York City, celebrated in \"Welcome to New York.\" \"Shake It Off\" answers media gossip about her love life, and \"Blank Space\" mocks her portrayal as a serial dater. It won the Grammy for Album of the Year."
   },
   {
+    "id": "ariana-grande-my-everything",
+    "title": "My Everything",
+    "artist": "Ariana Grande",
+    "releaseDate": "2014-08-22",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "My Everything was the album that made Ariana Grande a global star. It moved from the retro R&B of her debut toward big pop and EDM, with \"Problem\" featuring Iggy Azalea, \"Break Free\" produced by Zedd, and \"Bang Bang\" with Jessie J and Nicki Minaj. Its songs were written partly with Swedish hitmaker Max Martin."
+  },
+  {
     "id": "sia-1000-forms-of-fear",
     "title": "1000 Forms of Fear",
     "artist": "Sia",
@@ -1767,6 +2347,26 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Ed Sheeran's second album, pronounced \"multiply,\" was made with producers including Rick Rubin and Pharrell Williams, who worked on the funky \"Sing.\" \"Thinking Out Loud,\" a slow wedding-dance favorite, won the Grammy for Song of the Year. \"Photograph\" was written about long-distance love while touring. The album made him one of the biggest stars in the world."
+  },
+  {
+    "id": "one-direction-midnight-memories",
+    "title": "Midnight Memories",
+    "artist": "One Direction",
+    "releaseDate": "2013-11-25",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "One Direction were formed in 2010 on the British TV talent show The X Factor, where five boys who had auditioned as solo singers were grouped into a band. Midnight Memories has a rockier sound, influenced by 1980s bands like Def Leppard. \"Story of My Life\" and \"Best Song Ever\" were hits, and it became the best-selling album worldwide in 2013."
+  },
+  {
+    "id": "katy-perry-prism",
+    "title": "Prism",
+    "artist": "Katy Perry",
+    "releaseDate": "2013-10-18",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Katy Perry grew up in a strict Christian family in California and first released a gospel album under her real name, Katy Hudson. Prism followed her divorce from Russell Brand and includes the empowerment anthem \"Roar\" and \"Dark Horse\" with Juicy J. A lawsuit claimed \"Dark Horse\" copied a Christian rap song, but the verdict was later overturned."
   },
   {
     "id": "ed-sheeran",
@@ -1799,6 +2399,16 @@ window.DJ_ALBUMS = [
     "history": "Adele named her albums after her age, and 21 was written after a painful breakup. She walked into the studio angry, and \"Rolling in the Deep,\" made with producer Paul Epworth, poured out in an afternoon. \"Someone Like You,\" written with Dan Wilson, became the heartbreak ballad of a generation. Months after release, she needed surgery on her vocal cords. 21 won six Grammys and became one of the best-selling albums of the century."
   },
   {
+    "id": "shintaro-sakamoto-how-to-live-with-a-phantom",
+    "title": "How to Live with a Phantom",
+    "artist": "Shintaro Sakamoto",
+    "releaseDate": "2011",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Shintaro Sakamoto was the singer of the Japanese psychedelic band Yura Yura Teikoku, which broke up in 2010. His first solo album, How to Live with a Phantom, is mellow, funny and strange, with soft bass grooves, steel guitar and falsetto vocals. He released it on his own label, zelone records."
+  },
+  {
     "id": "robyn-body-talk",
     "title": "Body Talk",
     "artist": "Robyn",
@@ -1807,6 +2417,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Swedish singer Robyn had been a teen pop star in the 1990s before starting her own label to make the music she wanted. Body Talk was first released in three parts across 2010, then collected into one album. \"Dancing On My Own,\" about watching the person you love with someone else on the dance floor, became one of the most beloved sad dance songs ever."
+  },
+  {
+    "id": "rihanna-loud",
+    "title": "Loud",
+    "artist": "Rihanna",
+    "releaseDate": "2010-11-12",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Rihanna's previous album, Rated R, was dark, made after she was assaulted by her boyfriend Chris Brown. With Loud, she wanted to return to fun, colorful pop, dyeing her hair bright red. The album includes \"Only Girl (In the World),\" \"What's My Name?\" with Drake, and \"S&M,\" whose provocative video was banned in several countries."
   },
   {
     "id": "taylor-swift-speak-now",
@@ -1837,6 +2457,56 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Katy Perry grew up singing gospel music in a strict Christian household before switching to pop. Teenage Dream was a candy-colored celebration of youth and fun, packed with hits like \"California Gurls\" with Snoop Dogg and \"Firework.\" It became the first album by a woman to produce five number one singles on the Billboard Hot 100, matching Michael Jackson's Bad."
+  },
+  {
+    "id": "justin-bieber-my-world-2-0",
+    "title": "My World 2.0",
+    "artist": "Justin Bieber",
+    "releaseDate": "2010-03-19",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Justin Bieber was a boy from Stratford, Ontario, whose mother posted videos of him singing on YouTube. Manager Scooter Braun discovered him and introduced him to Usher. My World 2.0 includes \"Baby,\" featuring Ludacris, which made him a teen idol; its video became one of the most-watched, and most-disliked, videos on YouTube at the time."
+  },
+  {
+    "id": "kesha-animal",
+    "title": "Animal",
+    "artist": "Kesha",
+    "releaseDate": "2010-01-01",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Kesha grew up in Nashville, the daughter of songwriter Pebe Sebert. Her debut, Animal, made her famous for brash, glittery party anthems, especially \"TiK ToK,\" with her name spelled with a dollar sign. Years later, she sued her producer Dr. Luke, accusing him of abuse, and her legal fight became a major story in the music industry."
+  },
+  {
+    "id": "lady-gaga-the-fame-monster",
+    "title": "The Fame Monster",
+    "artist": "Lady Gaga",
+    "releaseDate": "2009-11-18",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Fame Monster was first planned as a reissue of Lady Gaga's debut, but became its own set of eight new songs, each about a different fear, from love to death. \"Bad Romance\" and \"Telephone,\" with Beyoncé, were huge hits with elaborate videos. Her outrageous fashion, including a famous meat dress, made her the most talked-about star of the era."
+  },
+  {
+    "id": "beyonce-i-am-sasha-fierce",
+    "title": "I Am... Sasha Fierce",
+    "artist": "Beyoncé",
+    "releaseDate": "2008-11-12",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Beyoncé split I Am... Sasha Fierce into two halves: ballads showing her private self, and upbeat songs performed by her fierce stage alter ego, Sasha Fierce. \"Single Ladies (Put a Ring on It)\" became a phenomenon with its simple black-and-white dance video. At the 2009 VMAs, Kanye West interrupted Taylor Swift to say that video deserved the award."
+  },
+  {
+    "id": "arthur-russell-love-is-overtaking-me",
+    "title": "Love Is Overtaking Me",
+    "artist": "Arthur Russell",
+    "releaseDate": "2008-10-21",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Arthur Russell was a cellist from Iowa who became part of New York's avant-garde and disco scenes. He recorded hundreds of songs but released few, and died of AIDS-related illness in 1992. Love Is Overtaking Me collects his gentle pop, country and folk songs, showing a side of him few knew about."
   },
   {
     "id": "lady-gaga-the-fame",
@@ -1879,6 +2549,26 @@ window.DJ_ALBUMS = [
     "history": "Rihanna grew up in Barbados and was signed by Jay-Z as a teenager. For Good Girl Gone Bad, she cut her hair short and took on an edgier image. \"Umbrella,\" written by The-Dream and Tricky Stewart and reportedly offered first to Britney Spears, topped charts worldwide and won a Grammy. The album made her a global superstar."
   },
   {
+    "id": "kelly-clarkson-breakaway",
+    "title": "Breakaway",
+    "artist": "Kelly Clarkson",
+    "releaseDate": "2004-11-30",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Kelly Clarkson won the first season of American Idol in 2002. On Breakaway she pushed toward pop-rock, and \"Since U Been Gone,\" produced by Max Martin and Dr. Luke, became a defining song of the decade. The album won two Grammys and proved that a talent show winner could have a lasting career."
+  },
+  {
+    "id": "gwen-stefani-love-angel-music-baby",
+    "title": "Love. Angel. Music. Baby.",
+    "artist": "Gwen Stefani",
+    "releaseDate": "2004-11-12",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gwen Stefani was the singer of the ska-punk band No Doubt before making her first solo album, a tribute to 1980s pop and dance music. \"Hollaback Girl,\" produced by the Neptunes, became the first song to sell a million digital downloads in the US. Her use of four Japanese dancers called the Harajuku Girls drew criticism."
+  },
+  {
     "id": "christina-aguilera-stripped",
     "title": "Stripped",
     "artist": "Christina Aguilera",
@@ -1897,6 +2587,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Maroon 5 grew out of Kara's Flowers, a teenage band from Los Angeles that had flopped. Singer Adam Levine wrote Songs About Jane about his breakup with an ex-girlfriend named Jane. The album sold slowly for two years before \"This Love\" and \"She Will Be Loved\" made it a huge hit and won them the Grammy for Best New Artist."
+  },
+  {
+    "id": "avril-lavigne-let-go",
+    "title": "Let Go",
+    "artist": "Avril Lavigne",
+    "releaseDate": "2002-06-04",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Avril Lavigne grew up in Napanee, a small town in Ontario, and was signed to a record deal at 16. Let Go mixed pop with punk-rock attitude, and her skater style of baggy pants and neckties became iconic. \"Complicated\" and \"Sk8er Boi\" became huge hits, making her a voice for teenagers who did not fit in."
   },
   {
     "id": "shakira-laundry-service",
@@ -1919,6 +2619,26 @@ window.DJ_ALBUMS = [
     "history": "Kylie Minogue began as an actress on the Australian soap opera Neighbours before becoming a pop star. Fever is a sleek, disco-influenced album that includes \"Can't Get You Out of My Head,\" whose hypnotic \"la la la\" hook made it one of the biggest songs of the 2000s. It became her first album to chart high in the US."
   },
   {
+    "id": "nsync-no-strings-attached",
+    "title": "No Strings Attached",
+    "artist": "*NSYNC",
+    "releaseDate": "2000-03-21",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "*NSYNC, featuring Justin Timberlake, fought a legal battle to escape their manager Lou Pearlman, who was later convicted of fraud. The album's title and puppet-string cover refer to their newfound freedom. It sold 2.4 million copies in its first week in the US, a record that stood for 15 years until Adele's 25."
+  },
+  {
+    "id": "backstreet-boys-millennium",
+    "title": "Millennium",
+    "artist": "Backstreet Boys",
+    "releaseDate": "1999-05-18",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Backstreet Boys formed in Orlando, Florida, in 1993. Millennium includes \"I Want It That Way,\" written by Swedish songwriters Max Martin and Andreas Carlsson, whose lyrics famously don't quite make sense, partly because English was not their first language. It sold over a million copies in its first week in the US."
+  },
+  {
     "id": "britney-spears-baby-one-more-time",
     "title": "...Baby One More Time",
     "artist": "Britney Spears",
@@ -1937,6 +2657,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ray of Light was Madonna's first album after the birth of her daughter Lourdes, and she was studying Kabbalah, yoga and Eastern spirituality. Working with electronic producer William Orbit, she made a reflective album of trance, ambient and techno. Her voice had grown stronger after vocal training for the film Evita. It won four Grammys and is often called her best work."
+  },
+  {
+    "id": "pizzicato-five-happy-end-of-the-world",
+    "title": "Happy End of the World",
+    "artist": "Pizzicato Five",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Pizzicato Five were a Tokyo group led by songwriter Yasuharu Konishi and singer Maki Nomiya. They were leaders of Shibuya-kei, a style that mixed 1960s lounge, French pop, bossa nova and samples. Happy End of the World was released in the US by Matador Records, and their stylish retro look made them cult figures abroad."
+  },
+  {
+    "id": "cornelius-fantasma",
+    "title": "Fantasma",
+    "artist": "Cornelius",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Cornelius is Keigo Oyamada, a Tokyo musician named after a character from the film Planet of the Apes. Fantasma is a playful collage of pop, rock, noise and samples, built with endless studio tricks. Its US release introduced Shibuya-kei to new fans, and Oyamada later remixed Beck and composed music for TV and games."
+  },
+  {
+    "id": "spice-girls-spice",
+    "title": "Spice",
+    "artist": "Spice Girls",
+    "releaseDate": "1996-11-04",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Spice Girls were brought together through an advertisement in a British entertainment newspaper seeking singers for a girl group. They broke away from their original managers and became huge on their own terms, each with a nickname such as Posh, Scary and Baby. Their debut single \"Wannabe\" reached number one in dozens of countries."
   },
   {
     "id": "saint-etienne-foxbase-alpha",
@@ -1959,6 +2709,26 @@ window.DJ_ALBUMS = [
     "history": "The Blue Nile were three Glasgow friends whose first records were released by Linn, a Scottish company that made expensive hi-fi equipment. They worked famously slowly, taking five years to make Hats. Its seven songs are late-night city ballads built on synthesizers and Paul Buchanan's aching voice. They became a quiet influence on many later songwriters."
   },
   {
+    "id": "the-go-betweens-16-lovers-lane",
+    "title": "16 Lovers Lane",
+    "artist": "The Go-Betweens",
+    "releaseDate": "1988-08-29",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Go-Betweens were formed in Brisbane, Australia, by songwriters Robert Forster and Grant McLennan. 16 Lovers Lane is their most melodic album, with gentle love songs like \"Streets of Your Town.\" Despite critical acclaim, it did not sell well and the band split soon after. A bridge in Brisbane was later named after them."
+  },
+  {
+    "id": "george-michael-faith",
+    "title": "Faith",
+    "artist": "George Michael",
+    "releaseDate": "1987-10-30",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "George Michael had been half of the pop duo Wham!, and Faith was his first solo album. He wrote, arranged and produced it himself, mixing pop, funk and soul. \"I Want Your Sex\" was banned by many radio stations, while \"Faith\" and \"Father Figure\" became hits. It won the Grammy for Album of the Year."
+  },
+  {
     "id": "michael-jackson-bad",
     "title": "Bad",
     "artist": "Michael Jackson",
@@ -1969,6 +2739,16 @@ window.DJ_ALBUMS = [
     "history": "Following Thriller was an impossible task, and Michael Jackson spent years working on Bad, his last album with Quincy Jones. The video for the title track was directed by Martin Scorsese. \"Man in the Mirror\" became an anthem of personal change. Bad was the first album to produce five US number one singles, and its world tour was the biggest of its time."
   },
   {
+    "id": "xtc-skylarking",
+    "title": "Skylarking",
+    "artist": "XTC",
+    "releaseDate": "1986-10-27",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "XTC were a band from Swindon, England, whose leader Andy Partridge stopped touring because of stage fright. For Skylarking, their label paired them with producer Todd Rundgren, and the sessions were full of clashes. The album flows like a single day, from morning to night. \"Dear God,\" a song questioning religion, was first a B-side but became a hit on American college radio."
+  },
+  {
     "id": "paul-simon-graceland",
     "title": "Graceland",
     "artist": "Paul Simon",
@@ -1977,6 +2757,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "After his career stalled, Paul Simon became fascinated by a cassette of South African township music and traveled to Johannesburg to record with local musicians, including the choir Ladysmith Black Mambazo. Because he broke a cultural boycott against apartheid South Africa, he was heavily criticized. But Graceland introduced the world to South African music, sold millions and won the Grammy for Album of the Year."
+  },
+  {
+    "id": "madonna-true-blue",
+    "title": "True Blue",
+    "artist": "Madonna",
+    "releaseDate": "1986-06-30",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Madonna dedicated True Blue to her new husband, actor Sean Penn. \"Papa Don't Preach,\" about a pregnant teenager who decides to keep her baby, sparked debate between anti-abortion groups and family planning advocates. \"La Isla Bonita\" added Latin influences to her pop, and the album topped charts in many countries."
   },
   {
     "id": "kate-bush-hounds-of-love",
@@ -1999,6 +2789,16 @@ window.DJ_ALBUMS = [
     "history": "Prefab Sprout came from County Durham, England, led by songwriter Paddy McAloon. Steve McQueen, produced by Thomas Dolby, is full of clever, romantic pop songs with jazz chords. In the US it had to be renamed Two Wheels Good after the actor's estate objected. It became a cult classic of sophisticated 1980s pop."
   },
   {
+    "id": "whitney-houston-whitney-houston",
+    "title": "Whitney Houston",
+    "artist": "Whitney Houston",
+    "releaseDate": "1985-02-14",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Whitney Houston grew up in New Jersey, the daughter of gospel singer Cissy Houston and cousin of Dionne Warwick. Label boss Clive Davis spent two years carefully developing her debut. It includes \"Saving All My Love for You\" and \"Greatest Love of All,\" and it became the best-selling debut album by a female artist at the time."
+  },
+  {
     "id": "madonna-like-a-virgin",
     "title": "Like a Virgin",
     "artist": "Madonna",
@@ -2007,6 +2807,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "For her second album, Madonna worked with Nile Rodgers of Chic, who gave it a sleek dance-pop sound. The title track was written by songwriters Billy Steinberg and Tom Kelly. Madonna's performance of it at the first MTV Video Music Awards, rolling on the stage in a wedding dress, shocked viewers and made her a star. \"Material Girl\" became an anthem of 1980s excess."
+  },
+  {
+    "id": "lloyd-cole-and-the-commotions-rattlesnakes",
+    "title": "Rattlesnakes",
+    "artist": "Lloyd Cole and the Commotions",
+    "releaseDate": "1984-10-12",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Lloyd Cole formed the Commotions while studying at the University of Glasgow. Rattlesnakes is full of literary references, name-checking writers like Simone de Beauvoir and Norman Mailer and film stars like Eva Marie Saint. Its jangly guitar pop and witty lyrics made it a favorite among students and influenced later indie pop."
+  },
+  {
+    "id": "alphaville-forever-young",
+    "title": "Forever Young",
+    "artist": "Alphaville",
+    "releaseDate": "1984-09-27",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alphaville were a German synth-pop band from Münster, named after a film by Jean-Luc Godard. Their debut album includes \"Big in Japan\" and the title song \"Forever Young,\" a wistful ballad about living for the moment under the threat of nuclear war. The song became a prom and graduation favorite and has been covered many times."
   },
   {
     "id": "prince-and-the-revolution-purple-rain",
@@ -2039,6 +2859,26 @@ window.DJ_ALBUMS = [
     "history": "Anri is a Japanese singer who became known for the theme song of the anime Cat's Eye. Timely!!, produced with songwriter Toshiki Kadomatsu, is full of sunny, glossy songs about summer love and city life. It was one of her best-selling albums and is one of the defining records of city pop."
   },
   {
+    "id": "cyndi-lauper-she-s-so-unusual",
+    "title": "She's So Unusual",
+    "artist": "Cyndi Lauper",
+    "releaseDate": "1983-10-14",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Cyndi Lauper grew up in Queens, New York, and was known for her colorful thrift-store style and unusual voice. \"Girls Just Want to Have Fun\" was originally written by Robert Hazard from a man's point of view; Lauper rewrote it as a feminist anthem about women's freedom. She became the first woman to have four top-five hits from a debut album."
+  },
+  {
+    "id": "lewis-l-amour",
+    "title": "L'Amour",
+    "artist": "Lewis",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lewis was a mysterious singer who released a privately pressed album of hushed, romantic synth ballads in 1983. Decades later, a record collector found a copy at a flea market in Edmonton, and Light in the Attic reissued it in 2014. The search for the singer, Randall Wulff, became a story in itself before he was found living in Canada."
+  },
+  {
     "id": "michael-jackson-thriller",
     "title": "Thriller",
     "artist": "Michael Jackson",
@@ -2057,6 +2897,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Dreaming was the first album Kate Bush produced herself, and it is one of her strangest. She experimented with the Fairlight synthesizer and multitrack vocals. The title song is about the destruction of Aboriginal land in Australia, and \"Pull Out the Pin\" was inspired by a documentary about the Vietnam War. It sold less than her earlier albums but is now celebrated as a bold artistic leap."
+  },
+  {
+    "id": "the-associates-sulk",
+    "title": "Sulk",
+    "artist": "The Associates",
+    "releaseDate": "1982-05-14",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Associates were a Scottish duo, singer Billy Mackenzie and multi-instrumentalist Alan Rankine. Mackenzie had a dramatic, operatic voice, and Sulk is a lush, strange synth-pop album full of odd sounds. Mackenzie turned down major-label opportunities and struggled with depression. He died in 1997."
   },
   {
     "id": "tatsuro-yamashita-for-you",
@@ -2109,6 +2959,26 @@ window.DJ_ALBUMS = [
     "history": "Taeko Onuki was a member of the Japanese band Sugar Babe with Tatsuro Yamashita. Sunshower, her second solo album, features arrangements by Ryuichi Sakamoto, who later co-founded Yellow Magic Orchestra. It mixes pop with jazz fusion and funk, and is now considered a classic of Japanese city pop."
   },
   {
+    "id": "abba-arrival",
+    "title": "Arrival",
+    "artist": "ABBA",
+    "releaseDate": "1976-10-11",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "ABBA were two Swedish couples: Agnetha Fältskog and Björn Ulvaeus, and Benny Andersson and Anni-Frid Lyngstad. They became famous by winning the 1974 Eurovision Song Contest with \"Waterloo.\" Arrival includes \"Dancing Queen,\" their only US number one, and \"Knowing Me, Knowing You.\" The cover shows the band in a helicopter."
+  },
+  {
+    "id": "sparks-kimono-my-house",
+    "title": "Kimono My House",
+    "artist": "Sparks",
+    "releaseDate": "1974-05-01",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sparks are brothers Ron and Russell Mael from Los Angeles, who found more success after moving to Britain. Ron writes witty, strange songs on keyboards with a stern face, while Russell sings in a soaring falsetto. \"This Town Ain't Big Enough for Both of Us\" became a big UK hit, and their quirky style influenced new wave and synth-pop."
+  },
+  {
     "id": "elton-john-goodbye-yellow-brick-road",
     "title": "Goodbye Yellow Brick Road",
     "artist": "Elton John",
@@ -2119,6 +2989,16 @@ window.DJ_ALBUMS = [
     "history": "Elton John and lyricist Bernie Taupin planned to record in Jamaica, but problems at the studio sent them to the Château d'Hérouville in France. There, Elton wrote music at a rapid pace for Taupin's lyrics, inspired by old movies and childhood memories. \"Candle in the Wind\" is about Marilyn Monroe, and \"Bennie and the Jets\" became a surprise hit on Black radio stations. The double album remains his best-selling studio record."
   },
   {
+    "id": "haruomi-hosono-hosono-house",
+    "title": "Hosono House",
+    "artist": "Haruomi Hosono",
+    "releaseDate": "1973",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Haruomi Hosono was the bassist of the Japanese folk rock band Happy End and later co-founded Yellow Magic Orchestra. His first solo album, Hosono House, was recorded in his own wooden house in Sayama, outside Tokyo, giving it a relaxed, homemade feel. Inspired by American artists like James Taylor, it became a cornerstone of Japanese pop."
+  },
+  {
     "id": "todd-rundgren-something-anything",
     "title": "Something/Anything?",
     "artist": "Todd Rundgren",
@@ -2127,6 +3007,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Todd Rundgren played every instrument and sang every part on three of the four sides of this double album, then recorded the last side live in the studio with a band. Songs like \"I Saw the Light\" and \"Hello It's Me\" became hits. In one track he talks directly to listeners about studio sounds. It made him a pioneer of the one-man studio album."
+  },
+  {
+    "id": "serge-gainsbourg-histoire-de-melody-nelson",
+    "title": "Histoire de Melody Nelson",
+    "artist": "Serge Gainsbourg",
+    "releaseDate": "1971-03-24",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Serge Gainsbourg was a provocative French songwriter. Histoire de Melody Nelson is a short concept album about a middle-aged man who crashes his Rolls-Royce into a teenage girl on a bicycle and falls in love with her. Arranger Jean-Claude Vannier added lush strings and choirs. His partner, actress Jane Birkin, appears on the cover."
   },
   {
     "id": "carole-king-tapestry",
@@ -2159,6 +3049,16 @@ window.DJ_ALBUMS = [
     "history": "Colin Blunstone was the singer of the Zombies, but after the band broke up he left music and worked in an insurance office. He returned with One Year, a gentle album with string quartet arrangements and songs about the end of a relationship. \"Say You Don't Mind\" became a hit in the UK."
   },
   {
+    "id": "francoise-hardy-la-question",
+    "title": "La question",
+    "artist": "Françoise Hardy",
+    "releaseDate": "1971",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Françoise Hardy became a star in France at 18 with her shy, melancholy pop songs, and Mick Jagger and Bob Dylan were admirers. La question, made with Brazilian guitarist and composer Tuca, is a quiet, intimate album built on acoustic guitar, strings and her soft voice. It sold modestly but is now considered her masterpiece."
+  },
+  {
     "id": "emitt-rhodes-emitt-rhodes",
     "title": "Emitt Rhodes",
     "artist": "Emitt Rhodes",
@@ -2177,6 +3077,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Scott Walker had been a teen idol with the Walker Brothers, but he turned to dark, orchestral songs inspired by Jacques Brel and European art films. Scott 4 opens with a song based on Ingmar Bergman's film The Seventh Seal. He released it under his birth name, Noel Scott Engel, and it failed to chart. It later became a cult favorite and influenced artists like David Bowie and Radiohead."
+  },
+  {
+    "id": "dusty-springfield-dusty-in-memphis",
+    "title": "Dusty in Memphis",
+    "artist": "Dusty Springfield",
+    "releaseDate": "1969",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dusty Springfield was a British pop star who loved American soul music. She went to Memphis to record with Atlantic Records producers and session musicians, though she was so intimidated that she recorded her vocals later in New York. \"Son of a Preacher Man\" became a hit, but the album sold poorly at first and is now considered a classic."
+  },
+  {
+    "id": "jane-birkin-and-serge-gainsbourg-jane-birkin-serge-gainsbourg",
+    "title": "Jane Birkin/Serge Gainsbourg",
+    "artist": "Jane Birkin & Serge Gainsbourg",
+    "releaseDate": "1969",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Serge Gainsbourg originally recorded \"Je t'aime... moi non plus\" with Brigitte Bardot, but she asked him not to release it. He re-recorded it with his new partner, British actress Jane Birkin. The song's heavy breathing caused a scandal: it was banned in several countries and criticized by the Vatican's newspaper, yet it became a number one hit in the UK."
   },
   {
     "id": "margo-guryan-take-a-picture",
