@@ -29679,6 +29679,16 @@ window.DJ_ALBUMS = [
     "history": "Brandy Clark is a songwriter from Washington state who wrote hits for Miranda Lambert and the Band Perry. 12 Stories is her debut, with darkly funny and sad story songs about small-town life, drugs and cheating. It was nominated for Grammys and praised as one of the best country albums of its year."
   },
   {
+    "id": "molly-drake-molly-drake",
+    "title": "Molly Drake",
+    "artist": "Molly Drake",
+    "releaseDate": "2013",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Molly Drake was an English poet and songwriter and the mother of the singer Nick Drake. She recorded these quiet, wistful songs at her piano at home in the 1950s, never meaning to release them. They were finally released in 2013, and listeners heard where her son's gentle, melancholy style came from."
+  },
+  {
     "id": "florida-georgia-line-here-s-to-the-good-times",
     "title": "Here's to the Good Times",
     "artist": "Florida Georgia Line",
@@ -30047,6 +30057,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "James McMurtry is a singer-songwriter from Texas and the son of novelist Larry McMurtry. Childish Things includes \"We Can't Make It Here\", an angry song about lost jobs, poverty and the Iraq War, which won the Americana Music Association's Song of the Year. His detailed story songs are widely admired."
+  },
+  {
+    "id": "jack-rose-kensington-blues",
+    "title": "Kensington Blues",
+    "artist": "Jack Rose",
+    "releaseDate": "2005",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jack Rose was an American guitarist from Virginia who lived in the Kensington neighborhood of Philadelphia. Kensington Blues is an album of instrumental acoustic guitar and slide guitar inspired by John Fahey, country blues and Indian ragas. It made him a leader of a new generation of American Primitive guitarists. He died in 2009."
   },
   {
     "id": "old-crow-medicine-show-o-c-m-s",
@@ -30929,6 +30949,16 @@ window.DJ_ALBUMS = [
     "history": "Alabama were a band of cousins from Fort Payne, Alabama, who played in bars for years before becoming famous. Mountain Music mixes country with Southern rock and pop. Its title track and \"Close Enough to Perfect\" were number-one country hits, and Alabama became the most successful country band of the 1980s."
   },
   {
+    "id": "kath-bloom-and-loren-connors-sing-the-children-over",
+    "title": "Sing the Children Over",
+    "artist": "Kath Bloom & Loren Connors",
+    "releaseDate": "1982",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kath Bloom is an American singer-songwriter from Connecticut who made several small-label records with experimental guitarist Loren Connors. Sing the Children Over is quiet, raw folk with her fragile voice and his bluesy guitar. One of their songs, \"Come Here\", was later used in the film Before Sunrise."
+  },
+  {
     "id": "ricky-skaggs-waitin-for-the-sun-to-shine",
     "title": "Waitin' for the Sun to Shine",
     "artist": "Ricky Skaggs",
@@ -31789,6 +31819,16 @@ window.DJ_ALBUMS = [
     "history": "Trees were an English folk rock band from London with singer Celia Humphris. On the Shore mixes traditional English folk songs with long, electric guitar jams, and its strange cover was designed by Hipgnosis. Little known at the time, it was later rediscovered and reissued, winning many new fans."
   },
   {
+    "id": "simon-finn-pass-the-distance",
+    "title": "Pass the Distance",
+    "artist": "Simon Finn",
+    "releaseDate": "1970",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Simon Finn is an English-born singer-songwriter who later lived in Canada. Pass the Distance, recorded with experimental musician David Toop, mixes intense acoustic folk with wild, unhinged vocals and strange sounds. It was barely noticed but was later reissued after being championed by David Tibet of Current 93."
+  },
+  {
     "id": "nick-drake-five-leaves-left",
     "title": "Five Leaves Left",
     "artist": "Nick Drake",
@@ -31919,6 +31959,36 @@ window.DJ_ALBUMS = [
     "history": "Bridget St John is an English singer-songwriter from London with a low, calm voice often compared to Nico. Her debut was released on Dandelion, the label started by DJ John Peel, who also produced it. Its gentle acoustic songs made it a cult favorite of British folk fans."
   },
   {
+    "id": "jim-sullivan-u-f-o",
+    "title": "U.F.O.",
+    "artist": "Jim Sullivan",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jim Sullivan was an American singer-songwriter from California. U.F.O., made with members of the Wrecking Crew session band, mixes folk, country and orchestral pop. In 1975 he disappeared in the New Mexico desert and was never found. The album was reissued in 2010 and became a cult favorite."
+  },
+  {
+    "id": "robbie-basho-venus-in-cancer",
+    "title": "Venus in Cancer",
+    "artist": "Robbie Basho",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Robbie Basho was an American guitarist and singer who mixed folk with Indian ragas and played a 12-string steel guitar. Venus in Cancer features his dramatic, operatic voice and flowing guitar playing. He was part of the American Primitive guitar movement with John Fahey."
+  },
+  {
+    "id": "leo-kottke-6-and-12-string-guitar",
+    "title": "6- and 12-String Guitar",
+    "artist": "Leo Kottke",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Leo Kottke is an American acoustic guitarist from Georgia who grew up partly in Minnesota. 6- and 12-String Guitar, released on John Fahey's Takoma label, is an instrumental album of fast, complex fingerpicking, known as the armadillo album for its cover. It became one of Takoma's best-selling records."
+  },
+  {
     "id": "glen-campbell-wichita-lineman",
     "title": "Wichita Lineman",
     "artist": "Glen Campbell",
@@ -31977,6 +32047,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Dillard & Clark were a duo of banjo player Doug Dillard of the Dillards and Gene Clark of the Byrds. Their debut mixes bluegrass with country rock and Clark's sad, poetic songs. It includes \"Train Leaves Here This Morning\", co-written with Bernie Leadon, which the Eagles later recorded."
+  },
+  {
+    "id": "elyse-weinberg-elyse",
+    "title": "Elyse",
+    "artist": "Elyse Weinberg",
+    "releaseDate": "1968",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Elyse Weinberg is a singer-songwriter who was part of the folk scenes of Toronto and Los Angeles in the 1960s. Her debut Elyse is moody, dark folk rock with her husky voice. It sold poorly when the label folded, but it was later reissued and found an audience of folk collectors."
   },
   {
     "id": "leonard-cohen-songs-of-leonard-cohen",
@@ -32257,6 +32337,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ray Price was an American country singer from Texas who created the shuffle rhythm heard in many honky-tonk songs, sometimes called the Ray Price beat. Night Life is a concept album about lonely nights in bars, built around the title song written by a young Willie Nelson, who played in Price's band."
+  },
+  {
+    "id": "sandy-bull-fantasias-for-guitar-and-banjo",
+    "title": "Fantasias for Guitar and Banjo",
+    "artist": "Sandy Bull",
+    "releaseDate": "1963",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sandy Bull was an American guitarist and banjo player who mixed folk with music from India, the Middle East and Europe. Fantasias for Guitar and Banjo includes \"Blend\", a long improvisation with jazz drummer Billy Higgins, and a banjo version of music from Carmina Burana. It helped inspire psychedelic and world music."
   },
   {
     "id": "peter-paul-and-mary-peter-paul-and-mary",
