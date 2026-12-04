@@ -18499,6 +18499,26 @@ window.DJ_ALBUMS = [
     "history": "Bob James is a pianist and arranger from Missouri. His first album for Creed Taylor's CTI label mixes jazz with funk and classical music. It includes \"Nautilus\", a moody track with an electric piano riff that became one of the most sampled songs in hip-hop, used by Run-DMC, Ghostface Killah and many others."
   },
   {
+    "id": "clifford-jordan-glass-bead-games",
+    "title": "Glass Bead Games",
+    "artist": "Clifford Jordan",
+    "releaseDate": "1974",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Clifford Jordan was an American tenor saxophonist from Chicago who played with Max Roach and Charles Mingus. Glass Bead Games, named after the novel by Hermann Hesse, is a double album with two different quartets, released by the musician-run label Strata-East. It is a cult favorite of spiritual jazz fans."
+  },
+  {
+    "id": "bennie-maupin-the-jewel-in-the-lotus",
+    "title": "The Jewel in the Lotus",
+    "artist": "Bennie Maupin",
+    "releaseDate": "1974",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bennie Maupin is an American saxophonist and bass clarinetist from Detroit who played on Miles Davis's Bitches Brew and Herbie Hancock's Headhunters. The Jewel in the Lotus, released by ECM, is quiet and meditative, with bells, flutes and soft percussion. Herbie Hancock plays piano on it."
+  },
+  {
     "id": "herbie-hancock-head-hunters",
     "title": "Head Hunters",
     "artist": "Herbie Hancock",
@@ -18579,6 +18599,16 @@ window.DJ_ALBUMS = [
     "history": "Joe Pass was an American jazz guitarist from New Jersey who overcame drug addiction to become one of the most admired guitarists in jazz. Virtuoso, made for Norman Granz's Pablo label, is a solo album on which he plays melody, chords and bass lines at the same time on jazz standards."
   },
   {
+    "id": "billy-harper-capra-black",
+    "title": "Capra Black",
+    "artist": "Billy Harper",
+    "releaseDate": "1973",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Billy Harper is an American tenor saxophonist from Texas who played with Gil Evans and Art Blakey's Jazz Messengers. Capra Black, released by Strata-East, mixes powerful modal jazz with gospel influences and a choir. It is a key record of 1970s spiritual jazz."
+  },
+  {
     "id": "mulatu-astatke-mulatu-of-ethiopia",
     "title": "Mulatu of Ethiopia",
     "artist": "Mulatu Astatke",
@@ -18617,6 +18647,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Hugh Masekela was a trumpeter from South Africa who went into exile because of apartheid. This album, recorded in London with South African musicians including saxophonist Dudu Pukwana, mixes jazz with South African township music. Its warm, emotional sound is about longing for home."
+  },
+  {
+    "id": "julius-hemphill-dogon-a-d",
+    "title": "Dogon A.D.",
+    "artist": "Julius Hemphill",
+    "releaseDate": "1972",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Julius Hemphill was an American saxophonist and composer from Fort Worth, Texas, who later co-founded the World Saxophone Quartet. Dogon A.D., first released on his own label, mixes free jazz with Texas blues and funk, with Abdul Wadud's cello in place of a bass. It became an influential cult record."
   },
   {
     "id": "alice-coltrane-journey-in-satchidananda",
@@ -18839,6 +18879,16 @@ window.DJ_ALBUMS = [
     "history": "Charles Earland was an American organist from Philadelphia, nicknamed The Mighty Burner, who played funky soul-jazz on the Hammond B-3. Black Talk!, released by Prestige, includes long, groovy versions of pop songs like \"Aquarius\" and \"More Today Than Yesterday\". It was a big seller."
   },
   {
+    "id": "horace-tapscott-the-giant-is-awakened",
+    "title": "The Giant Is Awakened",
+    "artist": "Horace Tapscott",
+    "releaseDate": "1969",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Horace Tapscott was an American pianist and composer from Los Angeles who founded the Pan Afrikan Peoples Arkestra to keep music alive in his community. The Giant Is Awakened, his debut, is heavy, spiritual jazz with two basses. It was the first recording of saxophonist Arthur Blythe."
+  },
+  {
     "id": "louis-armstrong-what-a-wonderful-world",
     "title": "What a Wonderful World",
     "artist": "Louis Armstrong",
@@ -18907,6 +18957,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Rahsaan Roland Kirk was a blind multi-instrumentalist who could play three saxophones at once, along with flute and whistles. The Inflated Tear's title track is about the eye injury that blinded him as a baby. The album mixes jazz, blues and gospel, and it shows his emotional, playful style."
+  },
+  {
+    "id": "muhal-richard-abrams-levels-and-degrees-of-light",
+    "title": "Levels and Degrees of Light",
+    "artist": "Muhal Richard Abrams",
+    "releaseDate": "1968",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Muhal Richard Abrams was an American pianist and composer from Chicago who co-founded the AACM in 1965, a collective that changed experimental jazz. His debut, released by Delmark, mixes free jazz, poetry and wordless vocals, with Anthony Braxton and violinist Leroy Jenkins."
   },
   {
     "id": "miles-davis-miles-smiles",
@@ -19077,6 +19137,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Krzysztof Komeda was a Polish pianist and composer who wrote the music for Roman Polański's films, including Rosemary's Baby. Astigmatic, recorded with Tomasz Stańko and others, is long, moody and modern. It is often called the greatest Polish jazz album, and it helped Polish jazz find its own voice."
+  },
+  {
+    "id": "roscoe-mitchell-sound",
+    "title": "Sound",
+    "artist": "Roscoe Mitchell",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Roscoe Mitchell is an American saxophonist from Chicago and a founder of the Art Ensemble of Chicago. Sound, released by Delmark, was the first album by a member of the AACM, the Chicago collective of experimental Black musicians. With trumpeter Lester Bowie, it uses silence, small instruments and free improvisation."
   },
   {
     "id": "herbie-hancock-maiden-voyage",
@@ -19487,6 +19557,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Big John Patton was an American organist from Kansas City who played the Hammond B-3 with Lou Donaldson. Along Came John was his first album for Blue Note, with guitarist Grant Green and two tenor saxophones. It is greasy, funky soul jazz full of blues grooves."
+  },
+  {
+    "id": "jimmy-giuffre-3-free-fall",
+    "title": "Free Fall",
+    "artist": "Jimmy Giuffre 3",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jimmy Giuffre was an American clarinetist and saxophonist. His trio with pianist Paul Bley and bassist Steve Swallow played quiet, abstract free improvisation with no drums. Free Fall, recorded for Columbia, was a commercial failure and the trio broke up, but it is now seen as a landmark of chamber jazz."
+  },
+  {
+    "id": "paul-bley-footloose",
+    "title": "Footloose!",
+    "artist": "Paul Bley",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Paul Bley was a Canadian jazz pianist from Montreal who played with Ornette Coleman and Charles Mingus. Footloose!, a trio album with bassist Steve Swallow and drummer Pete LaRoca, features several tunes by Carla Bley. Its open, floating style influenced Keith Jarrett and other pianists."
   },
   {
     "id": "bill-evans-trio-waltz-for-debby",
@@ -20079,6 +20169,16 @@ window.DJ_ALBUMS = [
     "history": "Lambert, Hendricks & Ross were a vocal trio of Dave Lambert, Jon Hendricks and Annie Ross. On Sing a Song of Basie, they sang arrangements of Count Basie's big band music, with words to every instrumental part, using overdubbing to sound like a whole band. It made vocalese famous."
   },
   {
+    "id": "steve-lacy-reflections",
+    "title": "Reflections",
+    "artist": "Steve Lacy",
+    "releaseDate": "1958",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Steve Lacy was an American jazz musician who brought the soprano saxophone back into modern jazz. Reflections is an album made up entirely of tunes by Thelonious Monk, which few musicians played at the time. Pianist Mal Waldron and drummer Elvin Jones play with him."
+  },
+  {
     "id": "the-miles-davis-quintet-round-about-midnight",
     "title": "'Round About Midnight",
     "artist": "The Miles Davis Quintet",
@@ -20277,6 +20377,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Modern Jazz Quartet were pianist John Lewis, vibraphonist Milt Jackson, bassist Percy Heath and drummer Kenny Clarke (later Connie Kay). They played in suits and mixed jazz with the structures of classical music. The title piece is a tribute to the Belgian Romani guitarist Django Reinhardt, and it became a jazz standard."
+  },
+  {
+    "id": "herbie-nichols-the-herbie-nichols-trio",
+    "title": "The Herbie Nichols Trio",
+    "artist": "Herbie Nichols",
+    "releaseDate": "1956",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Herbie Nichols was an American jazz pianist and composer from New York who wrote the music for \"Lady Sings the Blues\", made famous by Billie Holiday. He spent most of his life playing Dixieland gigs and was barely recognized. This Blue Note trio record with Art Blakey shows off his quirky, original tunes. He died in 1963."
   },
   {
     "id": "frank-sinatra-in-the-wee-small-hours",
