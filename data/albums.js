@@ -22199,6 +22199,16 @@ window.DJ_ALBUMS = [
     "history": "After the bright summer of Un Verano Sin Ti, Bad Bunny returned to the hard Latin trap of his early days with Nadie Sabe Lo Que Va a Pasar Mañana (\"Nobody Knows What Will Happen Tomorrow\"). Many songs push back at critics and gossip about his fame and his personal life. It features old-school collaborators like Arcángel and Mora."
   },
   {
+    "id": "feid-mor-no-le-temas-a-la-oscuridad",
+    "title": "Mor, No le Temas a la Oscuridad",
+    "artist": "Feid",
+    "releaseDate": "2023-09-29",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Feid is Salomón Villada, a singer and producer from Medellín, Colombia, known for wearing green. This album is a mix of reggaeton, trap and moody, mellow romantic songs, and it continued his run of global streaming hits. It features ATL Jacob, Young Miko and others, and it topped the Billboard Latin albums chart."
+  },
+  {
     "id": "tainy-data",
     "title": "DATA",
     "artist": "Tainy",
@@ -22239,6 +22249,16 @@ window.DJ_ALBUMS = [
     "history": "Eslabon Armado are a young group from Patterson, California, led by singer Pedro Tovar, playing regional Mexican music with guitars, requinto and bass. Their collaboration with Peso Pluma, \"Ella Baila Sola,\" became the first regional Mexican song to reach the top five of the Billboard Hot 100 and topped Spotify's global chart."
   },
   {
+    "id": "eladio-carrion-3men2-kbrn",
+    "title": "3MEN2 KBRN",
+    "artist": "Eladio Carrión",
+    "releaseDate": "2023-03-17",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Eladio Carrión is a Puerto Rican rapper who was a competitive swimmer before turning to music. 3MEN2 KBRN is a long Latin trap album with hard beats and confident bars. It features artists such as Bad Bunny, Quavo, Future, Myke Towers and Rauw Alejandro, and it reached number one on the Billboard Latin rap albums chart."
+  },
+  {
     "id": "fuerza-regida-pa-las-baby-s-y-belikeada",
     "title": "Pa Las Baby's y Belikeada",
     "artist": "Fuerza Regida",
@@ -22277,6 +22297,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Quevedo is a rapper and singer from the Canary Islands, Spain, who became a global star after his session with Argentine producer Bizarrap, \"Quédate,\" went to number one around the world. Donde Quiero Estar, his debut album, mixes reggaeton and trap with his deep, relaxed voice."
+  },
+  {
+    "id": "carin-leon-colmillo-de-leche",
+    "title": "Colmillo de leche",
+    "artist": "Carin León",
+    "releaseDate": "2023",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Carin León is a singer from Hermosillo, Sonora, who became one of the biggest stars of regional Mexican music. Colmillo de leche mixes norteño, banda and ranchera with a touch of country, and his warm, rough voice brought fans of other genres to Mexican music. He later collaborated with American country singers such as Kacey Musgraves."
   },
   {
     "id": "rauw-alejandro-saturno",
@@ -22337,6 +22367,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Un Verano Sin Ti (\"A Summer Without You\") is Bad Bunny's beach album, mixing reggaeton, dembow, bachata, indie pop and Caribbean rhythms into a soundtrack for a Puerto Rican summer. Songs move between partying and heartbreak, and \"El Apagón\" protests power outages and gentrification on the island. It was the most-streamed album in the world on Spotify in both 2022 and 2023, and the first all-Spanish album nominated for the Grammy for Album of the Year."
+  },
+  {
+    "id": "anitta-versions-of-me",
+    "title": "Versions of Me",
+    "artist": "Anitta",
+    "releaseDate": "2022-04-12",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Anitta is a singer from the outskirts of Rio de Janeiro who rose through baile funk to become Brazil's biggest pop star. Versions of Me was made to break her worldwide, singing in English, Spanish and Portuguese. Its single \"Envolver\" made her the first Brazilian solo artist to reach number one on Spotify's global chart."
   },
   {
     "id": "daddy-yankee-legendaddy",
@@ -22437,6 +22477,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "C. Tangana is Antón Álvarez Alfaro, a rapper from Madrid who reinvented himself by mixing flamenco, rumba, bolero and Latin American folk with modern production. El Madrileño features legends like Jorge Drexler, Gipsy Kings and Toquinho. Its acclaimed Tiny Desk concert featured a dinner-table performance."
+  },
+  {
+    "id": "mon-laferte-seis",
+    "title": "Seis",
+    "artist": "Mon Laferte",
+    "releaseDate": "2021",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mon Laferte is a Chilean singer based in Mexico who moves easily between rock, bolero and pop. Seis was made during the pandemic and draws on traditional Mexican music such as rancheras, with brass and mariachi touches. Its title honors the Mexican singer Chavela Vargas, and it won a Latin Grammy."
   },
   {
     "id": "bad-bunny-el-ultimo-tour-del-mundo",
@@ -22969,6 +23019,16 @@ window.DJ_ALBUMS = [
     "history": "Jesse & Joy are siblings Jesse and Joy Huerta from Mexico City, born to a Mexican father and an American mother. Their third album, whose title means \"Who gets the dog?\", includes \"¡Corre!,\" a breakup song that became a huge hit and won Latin Grammys for Song and Record of the Year."
   },
   {
+    "id": "romeo-santos-formula-vol-1",
+    "title": "Fórmula, Vol. 1",
+    "artist": "Romeo Santos",
+    "releaseDate": "2011",
+    "genre": "Latin",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Romeo Santos, from the Bronx, was the lead singer of the bachata group Aventura. His first solo album keeps the guitar-led Dominican bachata sound and adds big guests such as Usher, Lil Wayne and Mario Domm. \"Promise\" and \"You\" were huge hits, and in 2014 he played two sold-out shows at Yankee Stadium."
+  },
+  {
     "id": "calle-13-entren-los-que-quieran",
     "title": "Entren Los Que Quieran",
     "artist": "Calle 13",
@@ -23047,6 +23107,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Mercedes Sosa was an Argentine folk singer known as \"La Negra\" and \"the voice of Latin America.\" Cantora is a two-part duets album, and the first volume features artists including Shakira, Joan Manuel Serrat and Caetano Veloso. It was her last album; she died in October 2009."
+  },
+  {
+    "id": "quantic-and-his-combo-barbaro-tradition-in-transition",
+    "title": "Tradition in Transition",
+    "artist": "Quantic and His Combo Bárbaro",
+    "releaseDate": "2009",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Quantic is Will Holland, an English producer and multi-instrumentalist who moved to Cali, Colombia. With his Combo Bárbaro he recorded with local musicians, mixing salsa, cumbia, Cuban descarga and Afro-Colombian music with soul and funk. The album was released on the British label Tru Thoughts."
+  },
+  {
+    "id": "ximena-sarinana-mediocre",
+    "title": "Mediocre",
+    "artist": "Ximena Sariñana",
+    "releaseDate": "2008",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Ximena Sariñana is a Mexican singer and actor from Guadalajara who had appeared in telenovelas as a child. Her debut album is jazzy, sophisticated pop with piano and keyboards, influenced by 70s songwriters. It was nominated for Latin Grammy awards, and singles like \"Vidas paralelas\" became radio favorites in Mexico."
   },
   {
     "id": "vicente-fernandez-para-siempre",
@@ -23159,6 +23239,16 @@ window.DJ_ALBUMS = [
     "history": "Bebe is a Spanish singer from Extremadura. Pafuera Telarañas mixes pop, flamenco and folk, and includes \"Malo,\" a powerful song about domestic violence. She won the Latin Grammy for Best New Artist in 2005."
   },
   {
+    "id": "jorge-drexler-eco",
+    "title": "Eco",
+    "artist": "Jorge Drexler",
+    "releaseDate": "2004",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jorge Drexler is a Uruguayan singer-songwriter who trained as a doctor before moving to Madrid. Eco mixes folk guitar and gentle electronic textures with thoughtful lyrics. It includes \"Al otro lado del río\", written for The Motorcycle Diaries, which won the Academy Award for Best Original Song, the first Spanish-language song to win."
+  },
+  {
     "id": "julieta-venegas-si",
     "title": "Sí",
     "artist": "Julieta Venegas",
@@ -23167,6 +23257,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Julieta Venegas grew up in Tijuana, Mexico, and plays the accordion, an instrument rarely associated with pop. Sí, produced by Cachorro López, is a bright, sweet pop album that made her a star across Latin America, with \"Andar Conmigo\" and \"Lento.\""
+  },
+  {
+    "id": "ivy-queen-diva",
+    "title": "Diva",
+    "artist": "Ivy Queen",
+    "releaseDate": "2003",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ivy Queen, from Puerto Rico, is known as the Queen of Reggaeton and was one of the first women to break into the male-dominated genre. Diva includes \"Quiero bailar\", a hit in which she sings that agreeing to dance with a man doesn't mean agreeing to anything more. The album helped carry reggaeton beyond Puerto Rico."
   },
   {
     "id": "juanes-un-dia-normal",
@@ -23259,6 +23359,16 @@ window.DJ_ALBUMS = [
     "history": "Paulina Rubio is a Mexican singer who started as a child in the pop group Timbiriche. Paulina, her first album with Universal, mixes pop, dance and Latin rhythms, including \"Y Yo Sigo Aquí\" and \"Lo Haré por Ti.\" It made her one of the biggest Latin pop stars of the 2000s."
   },
   {
+    "id": "susana-baca-eco-de-sombras",
+    "title": "Eco de sombras",
+    "artist": "Susana Baca",
+    "releaseDate": "2000",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Susana Baca is a Peruvian singer who has worked to preserve Afro-Peruvian music, the songs and rhythms of the country's Black communities. Eco de sombras was released by David Byrne's Luaka Bop label and recorded with musicians including guitarist Marc Ribot. Her quiet, graceful singing made her known around the world, and she later became Peru's Minister of Culture."
+  },
+  {
     "id": "gustavo-cerati-bocanada",
     "title": "Bocanada",
     "artist": "Gustavo Cerati",
@@ -23287,6 +23397,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Andrés Calamaro is an Argentine singer-songwriter who played in Los Abuelos de la Nada and Los Rodríguez. Honestidad Brutal is a sprawling double album of 37 songs, recorded after a painful breakup. It is considered a cult classic of Spanish-language rock."
+  },
+  {
+    "id": "ely-guerra-lotofire",
+    "title": "Lotofire",
+    "artist": "Ely Guerra",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ely Guerra is a Mexican singer-songwriter from Monterrey who was among the most respected women in Spanish-language rock. Lotofire mixes rock with electronic textures and touches of Mexican folk music, and her expressive voice sounds raw and theatrical. It is often listed among the best Mexican rock albums of its decade."
   },
   {
     "id": "shakira-donde-estan-los-ladrones",
@@ -23469,6 +23589,16 @@ window.DJ_ALBUMS = [
     "history": "Carlos Vives was a Colombian TV actor who played the vallenato singer Rafael Escalona in a TV series. On La Tierra del Olvido, he mixed vallenato, the accordion-driven music of Colombia's Caribbean coast, with rock and pop. It helped make vallenato popular across Latin America."
   },
   {
+    "id": "enrique-iglesias-enrique-iglesias",
+    "title": "Enrique Iglesias",
+    "artist": "Enrique Iglesias",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Enrique Iglesias is the son of Spanish singer Julio Iglesias. He first recorded under a fake name so he would not be judged by his father's fame. His self-titled debut of romantic Spanish-language ballads sold millions, with hits such as \"Si tú te vas\", and it won him the Grammy for Best Latin Pop Performance."
+  },
+  {
     "id": "selena-amor-prohibido",
     "title": "Amor Prohibido",
     "artist": "Selena",
@@ -23589,6 +23719,16 @@ window.DJ_ALBUMS = [
     "history": "Luis Miguel was already a teen idol in Mexico when he decided to record classic boleros, the romantic ballads of his parents' generation, produced with composer Armando Manzanero. Many feared young fans would not care, but Romance became a phenomenon and revived the bolero for a new generation. It sold millions of copies and began a series of bolero albums."
   },
   {
+    "id": "marisa-monte-mais",
+    "title": "Mais",
+    "artist": "Marisa Monte",
+    "releaseDate": "1991",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Marisa Monte is a Brazilian singer from Rio de Janeiro who trained in opera before turning to popular music. Her second album was produced by Arto Lindsay, with Ryuichi Sakamoto and John Zorn among the guests. It mixes samba and MPB with soft pop and experimental touches, and it made her one of Brazil's most respected singers."
+  },
+  {
     "id": "juan-luis-guerra-y-440-bachata-rosa",
     "title": "Bachata Rosa",
     "artist": "Juan Luis Guerra y 440",
@@ -23629,6 +23769,16 @@ window.DJ_ALBUMS = [
     "history": "Mano Negra were a band from Paris led by Manu Chao, who later became a solo star. Puta's Fever mixes punk, rockabilly, reggae, flamenco and Latin music, with lyrics in French, Spanish, English and Arabic. Its wild mix of styles inspired many bands across Latin America."
   },
   {
+    "id": "los-lobos-la-pistola-y-el-corazon",
+    "title": "La pistola y el corazón",
+    "artist": "Los Lobos",
+    "releaseDate": "1988",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Los Lobos are a Mexican-American band from East Los Angeles who had just had a worldwide hit with their cover of \"La Bamba\". Rather than chase more pop success, they released this short acoustic album of traditional Mexican folk songs in Spanish. It won the Grammy Award for Best Mexican-American Performance."
+  },
+  {
     "id": "soda-stereo-signos",
     "title": "Signos",
     "artist": "Soda Stereo",
@@ -23657,6 +23807,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Mecano were a Spanish synth-pop trio from Madrid: singer Ana Torroja and brothers Nacho and José María Cano. Entre el Cielo y el Suelo includes \"Hijo de la Luna\" and \"Me Cuesta Tanto Olvidarte.\" They were the best-selling Spanish pop group of their time."
+  },
+  {
+    "id": "los-prisioneros-pateando-piedras",
+    "title": "Pateando piedras",
+    "artist": "Los Prisioneros",
+    "releaseDate": "1986",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Prisioneros were a trio from San Miguel, a working-class district of Santiago, Chile. Their second album uses simple synth-pop and new-wave sounds, but its lyrics attacked inequality and the Pinochet dictatorship. \"El baile de los que sobran\" became an anthem for young Chileans with no future, and the song is still sung at protests."
   },
   {
     "id": "hombres-g-hombres-g",
@@ -23849,6 +24009,16 @@ window.DJ_ALBUMS = [
     "history": "Cartola was a samba composer from Rio de Janeiro and a founder of the samba school Mangueira. He spent years in obscurity, working as a car washer, until he was rediscovered and recorded his first album at 66. Its songs, like \"Alvorada,\" are considered among the greatest in samba."
   },
   {
+    "id": "sui-generis-pequenas-anecdotas-sobre-las-instituciones",
+    "title": "Pequeñas anécdotas sobre las instituciones",
+    "artist": "Sui Generis",
+    "releaseDate": "1974",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sui Generis were the Argentine duo of Charly García and Nito Mestre. Their third album is ambitious progressive folk rock with full-band arrangements. Its lyrics took aim at the military, the church and the police, and some songs had to be cut or changed because of censorship. García later became the biggest name in Argentine rock."
+  },
+  {
     "id": "pescado-rabioso-artaud",
     "title": "Artaud",
     "artist": "Pescado Rabioso",
@@ -23999,6 +24169,26 @@ window.DJ_ALBUMS = [
     "history": "Eddie Palmieri is a pianist from New York, of Puerto Rican descent, known for adding jazz harmonies and long improvisations to salsa. Vámonos Pa'l Monte features his brother Charlie on organ, an unusual sound in salsa. Palmieri became the first Latino to win a Grammy for a Latin recording."
   },
   {
+    "id": "gal-costa-fa-tal-gal-a-todo-vapor",
+    "title": "Fa-Tal – Gal a Todo Vapor",
+    "artist": "Gal Costa",
+    "releaseDate": "1971",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gal Costa was a Brazilian singer and a key voice of Tropicália. This double live album was recorded in Rio de Janeiro while Caetano Veloso and Gilberto Gil were in exile. It moves from quiet acoustic songs to wild, distorted rock and was a defiant statement during Brazil's military dictatorship."
+  },
+  {
+    "id": "eddie-palmieri-harlem-river-drive",
+    "title": "Harlem River Drive",
+    "artist": "Eddie Palmieri",
+    "releaseDate": "1971",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pianist Eddie Palmieri was one of the boldest bandleaders in New York salsa. Harlem River Drive was a side project that mixed Latin rhythms with funk, soul and jazz, and the lyrics spoke about poverty and racism in the city. It sold poorly at first, but it later became a sought-after record for crate diggers and DJs."
+  },
+  {
     "id": "mercedes-sosa-mujeres-argentinas",
     "title": "Mujeres Argentinas",
     "artist": "Mercedes Sosa",
@@ -24027,6 +24217,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Gal Costa was a Brazilian singer who rose to fame with the Tropicália movement alongside Caetano Veloso and Gilberto Gil. Her first solo album mixes bossa nova with psychedelic rock and sweet pop. While Veloso and Gil were in exile, she became the face of Tropicália in Brazil. She died in 2022."
+  },
+  {
+    "id": "victor-jara-pongo-en-tus-manos-abiertas",
+    "title": "Pongo en tus manos abiertas",
+    "artist": "Víctor Jara",
+    "releaseDate": "1969",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Víctor Jara was a Chilean singer, theatre director and leading figure of the Nueva Canción movement, which mixed folk music with political lyrics. This album includes \"Te recuerdo Amanda\", a tender song about a factory worker and his sweetheart. Jara was murdered by the military after the 1973 coup, and he remains a symbol of resistance."
+  },
+  {
+    "id": "willie-colon-cosa-nuestra",
+    "title": "Cosa Nuestra",
+    "artist": "Willie Colón",
+    "releaseDate": "1969",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Trombonist Willie Colón was still a teenager when he recorded this album for Fania with singer Héctor Lavoe. Its cover shows the band dumping a body into a river, playing up their gangster image. Its rough, horn-heavy sound helped define New York salsa, and it was one of the duo's first big successes."
   },
   {
     "id": "various-artists-tropicalia-ou-panis-et-circencis",
@@ -24099,6 +24309,26 @@ window.DJ_ALBUMS = [
     "history": "Violeta Parra traveled across Chile collecting folk songs and was a key figure in the Nueva Canción movement. Las Últimas Composiciones, her final album, includes \"Gracias a la Vida,\" a song of gratitude that became famous across Latin America, especially through Mercedes Sosa's version. Parra took her own life the following year."
   },
   {
+    "id": "celia-cruz-son-con-guaguanco",
+    "title": "Son con Guaguancó",
+    "artist": "Celia Cruz",
+    "releaseDate": "1966",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Celia Cruz left Cuba after the revolution and built a new career in New York. This album on Tico Records, made with Tito Puente's circle of musicians, mixes Cuban son with guaguancó, a style of rumba built on drums and call-and-response singing. It shows the powerful voice that later made her known as the Queen of Salsa."
+  },
+  {
+    "id": "jorge-ben-samba-esquema-novo",
+    "title": "Samba Esquema Novo",
+    "artist": "Jorge Ben",
+    "releaseDate": "1963",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jorge Ben was a young singer and guitarist from Rio de Janeiro whose debut album mixed bossa nova with a heavier, rhythmic way of strumming. It includes the first recording of \"Mas que nada\", which Sérgio Mendes later turned into a worldwide hit. The album laid the foundation for his blend of samba, soul and funk."
+  },
+  {
     "id": "joao-gilberto-chega-de-saudade",
     "title": "Chega de Saudade",
     "artist": "João Gilberto",
@@ -24117,5 +24347,15 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Tito Puente was a New York-born timbales player of Puerto Rican descent who became the \"King of Mambo\" at the Palladium Ballroom, where dancers of all backgrounds came together. Dance Mania captured his big band at its peak, with fiery rhythms and brass. It is one of the best-selling Latin albums of the 1950s."
+  },
+  {
+    "id": "perez-prado-havana-3-a-m",
+    "title": "Havana 3 A.M.",
+    "artist": "Pérez Prado",
+    "releaseDate": "1956",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dámaso Pérez Prado was a Cuban bandleader and pianist known as the King of the Mambo. He worked mainly from Mexico City, and his big band's shouts, punchy brass and fast rhythms made mambo a craze in the United States in the 1950s. This LP for RCA Victor shows that exotic, swinging sound."
   }
 ];
