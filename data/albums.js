@@ -18539,6 +18539,16 @@ window.DJ_ALBUMS = [
     "history": "Ghost is led by Swedish musician Tobias Forge, who performs as a series of satanic popes and keeps the rest of the band anonymous behind masks. Skeletá introduced a new character, Papa V Perpetua, and leans into the big hooks and keyboards of 1980s arena rock. Forge described it as a more introspective record. The band's tour that year banned phones in the audience."
   },
   {
+    "id": "falling-in-reverse-popular-monster",
+    "title": "Popular Monster",
+    "artist": "Falling in Reverse",
+    "releaseDate": "2024-08-16",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Falling in Reverse are a band from Las Vegas led by Ronnie Radke, known for mixing metalcore, rap and pop. Popular Monster collects songs released over several years, including the title track and \"Watch the World Burn,\" which went viral. Radke's songs often deal with addiction and his own controversies."
+  },
+  {
     "id": "knocked-loose-you-won-t-go-before-you-re-supposed-to",
     "title": "You Won't Go Before You're Supposed To",
     "artist": "Knocked Loose",
@@ -18609,6 +18619,16 @@ window.DJ_ALBUMS = [
     "history": "Chat Pile are a band from Oklahoma City who mix sludge metal, noise rock and grunge. God's Country is an angry, disturbing album about homelessness, poverty, violence and the meat industry, with singer Raygun Busch screaming and ranting. It became a surprise favorite of critics."
   },
   {
+    "id": "motionless-in-white-scoring-the-end-of-the-world",
+    "title": "Scoring the End of the World",
+    "artist": "Motionless in White",
+    "releaseDate": "2022-06-10",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Motionless in White are a band from Scranton, Pennsylvania, led by Chris \"Motionless\" Cerulli, mixing metalcore with industrial and gothic sounds. Scoring the End of the World includes guests like Bryan Garris of Knocked Loose and Caleb Shomo of Beartooth. Its themes include horror films and the apocalypse."
+  },
+  {
     "id": "ghost-impera",
     "title": "Impera",
     "artist": "Ghost",
@@ -18637,6 +18657,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Undeath are a death metal band from Rochester, New York, known for catchy riffs and gory, horror-movie lyrics with a sense of humor. Their second album, It's Time...to Rise from the Grave, was praised for making old-school death metal fun again."
+  },
+  {
+    "id": "archspire-bleed-the-future",
+    "title": "Bleed the Future",
+    "artist": "Archspire",
+    "releaseDate": "2021-10-29",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Archspire are a technical death metal band from Vancouver, Canada, famous for playing incredibly fast. Singer Oliver Rae Aleron raps his growled vocals at machine-gun speed. Bleed the Future is just over 30 minutes long and packed with extreme playing."
   },
   {
     "id": "spiritbox-eternal-blue",
@@ -18697,6 +18727,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ulcerate are a death metal trio from Auckland, New Zealand, known for complex, dissonant music and powerful drumming by Jamie Saint Merat. Stare into Death and Be Still is darker and more melodic than their earlier albums. Critics praised it as one of the year's best metal albums."
+  },
+  {
+    "id": "igorrr-spirituality-and-distortion",
+    "title": "Spirituality and Distortion",
+    "artist": "Igorrr",
+    "releaseDate": "2020-03-27",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Igorrr is Gautier Serre, a French musician who mixes death metal with baroque music, opera, breakcore electronic music and Balkan folk. Spirituality and Distortion is a wild, unpredictable album featuring guests on instruments like accordion and harpsichord."
   },
   {
     "id": "loathe-i-let-it-in-and-it-took-everything",
@@ -18789,6 +18829,16 @@ window.DJ_ALBUMS = [
     "history": "Architects are a metalcore band from Brighton, England. In 2016, guitarist and main songwriter Tom Searle died of cancer at age 28, and Holy Hell was the band's first album without him. It deals with grief and loss, including \"Doomsday,\" a song Tom had started writing."
   },
   {
+    "id": "ice-nine-kills-the-silver-scream",
+    "title": "The Silver Scream",
+    "artist": "Ice Nine Kills",
+    "releaseDate": "2018-10-05",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ice Nine Kills are a band from Boston led by Spencer Charnas, known for theatrical, horror-themed metalcore. On The Silver Scream, each song is based on a classic horror film, such as Halloween, A Nightmare on Elm Street and The Shining. Their music videos re-create the films."
+  },
+  {
     "id": "sumac-love-in-shadow",
     "title": "Love in Shadow",
     "artist": "Sumac",
@@ -18797,6 +18847,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Sumac are a band led by Aaron Turner, formerly of the influential post-metal band Isis, with drummer Nick Yacyshyn and bassist Brian Cook. Love in Shadow has just four long songs mixing crushing heavy riffs with free improvisation. It explores the many forms of love."
+  },
+  {
+    "id": "rivers-of-nihil-where-owls-know-my-name",
+    "title": "Where Owls Know My Name",
+    "artist": "Rivers of Nihil",
+    "releaseDate": "2018-03-16",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Rivers of Nihil are a band from Reading, Pennsylvania, who planned four albums around the four seasons. Where Owls Know My Name is their autumn album, mixing technical death metal with saxophone, jazz and prog rock. Critics named it one of the best metal albums of the year."
   },
   {
     "id": "bell-witch-mirror-reaper",
@@ -18817,6 +18877,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Primitive Man are a Denver band who play extremely heavy, slow sludge and doom metal. Caustic is over 75 minutes of crushing noise and despair, with lyrics about addiction, poverty and violence. Their singer and guitarist, Ethan Lee McCarthy, is known for his terrifying growls."
+  },
+  {
+    "id": "wage-war-deadweight",
+    "title": "Deadweight",
+    "artist": "Wage War",
+    "releaseDate": "2017-08-04",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Wage War are a metalcore band from Ocala, Florida. Deadweight, their second album, mixes brutal breakdowns with melodic choruses, including \"Stitch\" and \"Witness.\" It debuted in the top 30 of the Billboard 200."
+  },
+  {
+    "id": "fit-for-an-autopsy-the-great-collapse",
+    "title": "The Great Collapse",
+    "artist": "Fit for an Autopsy",
+    "releaseDate": "2017-03-24",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fit for an Autopsy are a deathcore band from New Jersey whose guitarist, Will Putney, is also a well-known metal producer. The Great Collapse mixes crushing breakdowns with melodic guitars and lyrics about environmental destruction, greed and politics."
   },
   {
     "id": "power-trip-nightmare-logic",
@@ -18879,6 +18959,16 @@ window.DJ_ALBUMS = [
     "history": "Baroness are a band from Savannah, Georgia. In 2012, their tour bus crashed off a viaduct in England, seriously injuring the band. Purple was their comeback album, full of energy and catchy riffs. Its song \"Shock Me\" was nominated for a Grammy."
   },
   {
+    "id": "parkway-drive-ire",
+    "title": "Ire",
+    "artist": "Parkway Drive",
+    "releaseDate": "2015-09-25",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Parkway Drive are a band from Byron Bay, Australia, who started out playing metalcore at local surf towns. Ire moved toward a bigger, classic heavy metal sound with songs like \"Crushed\" and \"Vice Grip.\" It became their highest-charting album and made them festival headliners."
+  },
+  {
     "id": "bring-me-the-horizon-that-s-the-spirit",
     "title": "That's the Spirit",
     "artist": "Bring Me the Horizon",
@@ -18909,6 +18999,16 @@ window.DJ_ALBUMS = [
     "history": "Meliora, Latin for \"the pursuit of something better,\" was Ghost's third album and imagines a futuristic city without God. Tobias Forge performed as Papa Emeritus III in skeleton face paint. \"Cirice\" won the Grammy for Best Metal Performance, a breakthrough for the anonymous Swedish band. Its 1970s-influenced hooks made Ghost one of metal's most popular acts."
   },
   {
+    "id": "northlane-node",
+    "title": "Node",
+    "artist": "Northlane",
+    "releaseDate": "2015-07-24",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Northlane are a progressive metalcore band from Sydney, Australia. Node was their first album with singer Marcus Bridge, chosen after an online search to replace their original singer. It mixes heavy riffs with atmospheric sounds and lyrics about the environment and society."
+  },
+  {
     "id": "powerwolf-blessed-and-possessed",
     "title": "Blessed & Possessed",
     "artist": "Powerwolf",
@@ -18917,6 +19017,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Powerwolf are a German power metal band who perform in corpse paint and religious costumes, singing about werewolves and the church. Blessed & Possessed includes \"Army of the Night\" and \"Armata Strigoi.\" Their bombastic, organ-heavy sound made them stars in Europe."
+  },
+  {
+    "id": "thy-art-is-murder-holy-war",
+    "title": "Holy War",
+    "artist": "Thy Art Is Murder",
+    "releaseDate": "2015-06-26",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Thy Art Is Murder are a deathcore band from Sydney, Australia, known for brutal breakdowns and singer CJ McMahon's deep growls. Holy War is about religion, war and violence. It reached the top five of the Australian album chart, rare for such extreme music."
   },
   {
     "id": "yob-clearing-the-path-to-ascend",
@@ -18929,6 +19039,16 @@ window.DJ_ALBUMS = [
     "history": "Yob are a doom metal band from Eugene, Oregon, led by Mike Scheidt. Clearing the Path to Ascend has only four long songs, ending with the 19-minute \"Marrow,\" an emotional, uplifting track. Scheidt later survived a life-threatening illness, which inspired their next album."
   },
   {
+    "id": "fallujah-the-flesh-prevails",
+    "title": "The Flesh Prevails",
+    "artist": "Fallujah",
+    "releaseDate": "2014-07-22",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fallujah are a band from the San Francisco Bay Area who mix brutal technical death metal with dreamy, atmospheric guitar sounds and female vocals. The Flesh Prevails was praised for its spacey, emotional take on extreme metal."
+  },
+  {
     "id": "animals-as-leaders-the-joy-of-motion",
     "title": "The Joy of Motion",
     "artist": "Animals as Leaders",
@@ -18937,6 +19057,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Animals as Leaders are an instrumental trio from Washington, D.C., led by guitarist Tosin Abasi, who plays an eight-string guitar. The Joy of Motion mixes progressive metal with jazz and electronic music. It is known for its complex rhythms and dazzling playing."
+  },
+  {
+    "id": "of-mice-and-men-restoring-force",
+    "title": "Restoring Force",
+    "artist": "Of Mice & Men",
+    "releaseDate": "2014-01-28",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Of Mice & Men are a metalcore band from Orange County, California. Restoring Force mixes heavy metalcore with nu metal and big, catchy choruses, including \"Would You Still Be There\" and \"You're Not Alone.\" Original singer Austin Carlile left the band in 2016 due to health problems."
   },
   {
     "id": "avatar-hail-the-apocalypse",
@@ -19589,6 +19719,16 @@ window.DJ_ALBUMS = [
     "history": "Children of Bodom were from Espoo, Finland, named after a notorious unsolved 1960 triple murder at Lake Bodom. Alexi Laiho's shredding guitar and keyboard duels with Janne Wirman defined their sound. Laiho died in 2020 at 41."
   },
   {
+    "id": "immortal-at-the-heart-of-winter",
+    "title": "At the Heart of Winter",
+    "artist": "Immortal",
+    "releaseDate": "1999",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Immortal are a black metal band from Bergen, Norway, famous for their corpse paint and snowy, icy imagery. At the Heart of Winter moved toward a slower, more epic sound inspired by thrash and classic heavy metal. It is considered one of their best albums."
+  },
+  {
     "id": "korn-follow-the-leader",
     "title": "Follow the Leader",
     "artist": "Korn",
@@ -19687,6 +19827,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ænima is dedicated to comedian Bill Hicks, whom the band admired and who died of cancer in 1994. The title is a pun combining Carl Jung's idea of the anima with an enema. The title track imagines Los Angeles being washed into the ocean in a disaster. The album won the band a Grammy for Best Metal Performance for \"Ænema.\""
+  },
+  {
+    "id": "satyricon-nemesis-divina",
+    "title": "Nemesis Divina",
+    "artist": "Satyricon",
+    "releaseDate": "1996",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Satyricon are a black metal band from Oslo, Norway, led by Satyr and drummer Frost. Nemesis Divina includes \"Mother North,\" one of the most famous black metal songs, whose music video was filmed in a forest. It is considered a classic of Norwegian black metal."
   },
   {
     "id": "dark-tranquillity-the-gallery",
@@ -19817,6 +19967,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Darkthrone were part of the early 1990s Norwegian black metal scene. By Transilvanian Hunger, the band had shrunk to a duo, and drummer Fenriz played all the instruments. Its hypnotic, deliberately raw sound, recorded on a home four-track, became a model for black metal. The album's original sleeve carried an anti-Semitic phrase that the band later apologized for."
+  },
+  {
+    "id": "amorphis-tales-from-the-thousand-lakes",
+    "title": "Tales from the Thousand Lakes",
+    "artist": "Amorphis",
+    "releaseDate": "1994",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Amorphis are a band from Helsinki, Finland. Tales from the Thousand Lakes is based on the Kalevala, Finland's national epic poem, mixing death metal growls with keyboards, clean singing and Finnish folk melodies. It helped shape melodic and folk metal."
   },
   {
     "id": "sepultura-chaos-a-d",
