@@ -59,6 +59,16 @@ window.DJ_ALBUMS = [
     "history": "Geese are a band from Brooklyn who formed in high school. 3D Country is a wild, theatrical album mixing classic rock, country and glam, with singer Cameron Winter shouting and crooning. Critics praised it as one of the most fun rock albums of the year."
   },
   {
+    "id": "militarie-gun-life-under-the-gun",
+    "title": "Life Under the Gun",
+    "artist": "Militarie Gun",
+    "releaseDate": "2023-06-23",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Militarie Gun are a Los Angeles band led by Ian Shelton, who started the project alone during the pandemic. Life Under the Gun mixes hardcore punk energy with catchy, 1990s-style alternative rock. It includes \"Do It Faster\" and was released on Loma Vista."
+  },
+  {
     "id": "water-from-your-eyes-everyone-s-crushed",
     "title": "Everyone's Crushed",
     "artist": "Water From Your Eyes",
@@ -89,6 +99,26 @@ window.DJ_ALBUMS = [
     "history": "Horsegirl are a trio from Chicago who formed as teenagers. Their debut album Versions of Modern Performance, released on Matador, is fuzzy, noisy guitar rock inspired by Sonic Youth and 1990s indie rock. It was recorded with producer John Agnello."
   },
   {
+    "id": "soul-glo-diaspora-problems",
+    "title": "Diaspora Problems",
+    "artist": "Soul Glo",
+    "releaseDate": "2022-03-25",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Soul Glo are a hardcore punk band from Philadelphia whose singer, Pierce Jordan, screams fast, furious lyrics about racism, mental health and money. Diaspora Problems mixes punk with rap and noise. Released on Epitaph, it was named one of the best albums of the year by many critics."
+  },
+  {
+    "id": "drug-church-hygiene",
+    "title": "Hygiene",
+    "artist": "Drug Church",
+    "releaseDate": "2022-03-11",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Drug Church are a band from Albany, New York, led by Patrick Kindlon, known for sarcastic, funny lyrics about everyday life. Hygiene mixes hardcore punk with catchy 1990s alternative rock. It includes \"Million Miles of Fun\" and \"Detective Lieutenant.\""
+  },
+  {
     "id": "turnstile-glow-on",
     "title": "Glow On",
     "artist": "Turnstile",
@@ -117,6 +147,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Squid are a band from Brighton, England, whose drummer, Ollie Judge, is also their lead singer. Bright Green Field, their debut album on Warp Records, is jittery post-punk about cities, technology and modern life. It was produced by Dan Carey."
+  },
+  {
+    "id": "fiddlehead-between-the-richness",
+    "title": "Between the Richness",
+    "artist": "Fiddlehead",
+    "releaseDate": "2021-04-23",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fiddlehead are a band from Boston led by Pat Flynn, formerly the singer of hardcore band Have Heart, who is also a history teacher. Between the Richness is emotional post-hardcore about grief after his father's death. Critics called it one of the best rock albums of the year."
   },
   {
     "id": "fontaines-d-c-dogrel",
@@ -207,6 +247,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "In 2010, Josh Homme nearly died from complications during knee surgery and was bedridden for months, falling into depression. ...Like Clockwork is a darker, more personal album about mortality, with guests including Elton John, Dave Grohl and Trent Reznor. It became the band's first number one album in the US."
+  },
+  {
+    "id": "title-fight-floral-green",
+    "title": "Floral Green",
+    "artist": "Title Fight",
+    "releaseDate": "2012-09-18",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Title Fight were a band from Kingston, Pennsylvania, who started as teenagers playing pop punk. Floral Green moved them toward shoegaze and post-hardcore, with songs like \"Secret Society\" and \"Head in the Ceiling Fan.\" It became a cult favorite and inspired many younger bands."
   },
   {
     "id": "imagine-dragons-night-visions",
