@@ -21369,6 +21369,16 @@ window.DJ_ALBUMS = [
     "history": "Shakira made El Dorado after the birth of her second son with Spanish footballer Gerard Piqué. The album mixes reggaeton, pop and Colombian rhythms, with \"Chantaje\" featuring Maluma and \"La Bicicleta\" with Carlos Vives. It won the Grammy for Best Latin Pop Album."
   },
   {
+    "id": "natalia-lafourcade-musas",
+    "title": "Musas",
+    "artist": "Natalia Lafourcade",
+    "releaseDate": "2017-05-12",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Musas is Natalia Lafourcade's tribute to the Latin American folk songs she grew up with, recorded with the guitar duo Los Macorinos, who played with Chavela Vargas. It mixes classic songs with her own originals in a warm, acoustic style. It won a Latin Grammy."
+  },
+  {
     "id": "juana-molina-halo",
     "title": "Halo",
     "artist": "Juana Molina",
@@ -21739,6 +21749,16 @@ window.DJ_ALBUMS = [
     "history": "Fijación Oral, Vol. 1 was Shakira's Spanish-language half of a two-album project, with the English Oral Fixation, Vol. 2 following months later. It includes \"La Tortura,\" with Alejandro Sanz, which became a huge hit. It won the Grammy for Best Latin Rock/Alternative Album."
   },
   {
+    "id": "rbd-rebelde",
+    "title": "Rebelde",
+    "artist": "RBD",
+    "releaseDate": "2004-11-30",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "RBD were a Mexican pop group formed from the cast of the telenovela Rebelde, about students at an elite private school. Their debut album includes \"Rebelde\" and \"Sólo Quédate en Silencio.\" The group became a massive hit across Latin America and reunited in 2023 for a sold-out tour."
+  },
+  {
     "id": "juanes-mi-sangre",
     "title": "Mi Sangre",
     "artist": "Juanes",
@@ -21809,6 +21829,16 @@ window.DJ_ALBUMS = [
     "history": "Tego Calderón is an Afro-Puerto Rican rapper from Santurce. El Abayarde mixes reggaeton with salsa, bomba and hip-hop, with lyrics about race and Black pride. It was hugely influential in reggaeton's early days and he later acted in Fast & Furious films."
   },
   {
+    "id": "sin-bandera-sin-bandera",
+    "title": "Sin Bandera",
+    "artist": "Sin Bandera",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sin Bandera are a duo of Argentine singer Noel Schajris and Mexican singer Leonel García, whose name means \"without a flag.\" Their debut album of romantic pop ballads includes \"Entra en Mi Vida\" and \"Kilómetros.\" It won a Latin Grammy."
+  },
+  {
     "id": "celia-cruz-la-negra-tiene-tumbao",
     "title": "La Negra Tiene Tumbao",
     "artist": "Celia Cruz",
@@ -21819,6 +21849,26 @@ window.DJ_ALBUMS = [
     "history": "Celia Cruz was a Cuban singer known as \"the Queen of Salsa,\" famous for shouting \"¡Azúcar!\" on stage. La Negra Tiene Tumbao mixes salsa with hip-hop and reggae, and its title track was a big hit. It won a Grammy for Best Salsa Album."
   },
   {
+    "id": "babasonicos-jessico",
+    "title": "Jessico",
+    "artist": "Babasónicos",
+    "releaseDate": "2001",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Babasónicos are a band from Buenos Aires, led by Adrián Dárgelos, known for stylish, ironic rock. Jessico includes \"El Loco\" and \"Los Calientes,\" and it made them one of Argentina's most popular bands of the 2000s."
+  },
+  {
+    "id": "la-oreja-de-van-gogh-el-viaje-de-copperpot",
+    "title": "El Viaje de Copperpot",
+    "artist": "La Oreja de Van Gogh",
+    "releaseDate": "2000-09-11",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "La Oreja de Van Gogh are a pop band from San Sebastián, Spain, originally led by singer Amaia Montero. El Viaje de Copperpot, named after a character in The Goonies, includes \"Cuídate\" and \"La Playa.\" It became one of the best-selling albums in Spain."
+  },
+  {
     "id": "bebel-gilberto-tanto-tempo",
     "title": "Tanto Tempo",
     "artist": "Bebel Gilberto",
@@ -21827,6 +21877,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bebel Gilberto is the daughter of João Gilberto and singer Miúcha. Tanto Tempo blends bossa nova with gentle electronic beats, produced with Suba, a Serbian producer living in Brazil who died in a fire shortly before the album was released. It became one of the best-selling Brazilian albums in the US."
+  },
+  {
+    "id": "paulina-rubio-paulina",
+    "title": "Paulina",
+    "artist": "Paulina Rubio",
+    "releaseDate": "2000",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Paulina Rubio is a Mexican singer who started as a child in the pop group Timbiriche. Paulina, her first album with Universal, mixes pop, dance and Latin rhythms, including \"Y Yo Sigo Aquí\" and \"Lo Haré por Ti.\" It made her one of the biggest Latin pop stars of the 2000s."
   },
   {
     "id": "gustavo-cerati-bocanada",
@@ -21847,6 +21907,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ricky Martin was a member of the Puerto Rican boy band Menudo as a teenager. His performance of \"La Copa de la Vida\" at the 1999 Grammys made him a sensation. His first English-language album includes \"Livin' la Vida Loca,\" which became a worldwide number one and helped start a Latin pop boom."
+  },
+  {
+    "id": "andres-calamaro-honestidad-brutal",
+    "title": "Honestidad Brutal",
+    "artist": "Andrés Calamaro",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Andrés Calamaro is an Argentine singer-songwriter who played in Los Abuelos de la Nada and Los Rodríguez. Honestidad Brutal is a sprawling double album of 37 songs, recorded after a painful breakup. It is considered a cult classic of Spanish-language rock."
   },
   {
     "id": "shakira-donde-estan-los-ladrones",
@@ -21877,6 +21947,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "After his band Mano Negra broke up, French-Spanish singer Manu Chao traveled through Latin America with a portable recording setup. Clandestino was built from those recordings, sung in Spanish, French, English and Portuguese. Its songs are about migrants and people living without papers. Despite little promotion, it became a word-of-mouth hit around the world."
+  },
+  {
+    "id": "plastilina-mosh-aquamosh",
+    "title": "Aquamosh",
+    "artist": "Plastilina Mosh",
+    "releaseDate": "1998",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Plastilina Mosh are a duo from Monterrey, Mexico, Jonás González and Alejandro Rosso, who mix rock, hip-hop, lounge and electronic music. Aquamosh, their debut album, includes \"Mr. P-Mosh\" and \"Afrodisiaco.\" It was praised for its playful, genre-blending sound."
   },
   {
     "id": "marc-anthony-contra-la-corriente",
@@ -21949,6 +22029,16 @@ window.DJ_ALBUMS = [
     "history": "Los Tigres del Norte are a norteño band from Sinaloa, Mexico, who moved to San Jose, California, as teenagers. Jefe de Jefes is a double album of corridos telling stories of drug lords, immigrants and politics. Its title track is about a powerful cartel boss."
   },
   {
+    "id": "alejandro-fernandez-me-estoy-enamorando",
+    "title": "Me Estoy Enamorando",
+    "artist": "Alejandro Fernández",
+    "releaseDate": "1997",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Alejandro Fernández is a Mexican singer and the son of ranchera legend Vicente Fernández. Me Estoy Enamorando, produced by Emilio Estefan, was his first pop album after years of singing mariachi music. Its success made him a pan-Latin pop star."
+  },
+  {
     "id": "aterciopelados-la-pipa-de-la-paz",
     "title": "La Pipa de la Paz",
     "artist": "Aterciopelados",
@@ -21967,6 +22057,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jarabe de Palo were a band from Barcelona led by singer Pau Donés. La Flaca, their debut album, mixes rock, pop and Cuban rhythms. Its title track became a huge hit across Spain and Latin America. Donés died of cancer in 2020."
+  },
+  {
+    "id": "control-machete-mucho-barato",
+    "title": "Mucho Barato",
+    "artist": "Control Machete",
+    "releaseDate": "1996",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Control Machete were a hip-hop group from Monterrey, Mexico. Mucho Barato, their debut album, includes \"¿Comprendes Mendes?\" and \"Sí Señor,\" which was used in the film Amores Perros. They helped make Mexican rap popular."
   },
   {
     "id": "shakira-pies-descalzos",
@@ -22139,6 +22239,16 @@ window.DJ_ALBUMS = [
     "history": "Soda Stereo were the biggest band in Latin American rock, led by Argentine singer and guitarist Gustavo Cerati. Canción Animal was a turn toward heavier, guitar-driven rock inspired by 1970s classic rock. \"De Música Ligera\" became one of the most famous Spanish-language rock songs ever. Cerati fell into a coma in 2010 after a stroke and died in 2014."
   },
   {
+    "id": "heroes-del-silencio-senderos-de-traicion",
+    "title": "Senderos de Traición",
+    "artist": "Héroes del Silencio",
+    "releaseDate": "1990",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Héroes del Silencio were a rock band from Zaragoza, Spain, led by singer Enrique Bunbury. Senderos de Traición includes \"Entre Dos Tierras\" and \"Maldito Duende,\" and became a huge success in Spain, Latin America and Germany."
+  },
+  {
     "id": "mano-negra-puta-s-fever",
     "title": "Puta's Fever",
     "artist": "Mano Negra",
@@ -22169,6 +22279,26 @@ window.DJ_ALBUMS = [
     "history": "Astor Piazzolla was an Argentine bandoneon player who grew up partly in New York, where he heard jazz and classical music. He revolutionized tango, adding classical and jazz elements, and traditionalists attacked him for it. Tango: Zero Hour, with his quintet, was considered by Piazzolla himself to be the best record he ever made."
   },
   {
+    "id": "mecano-entre-el-cielo-y-el-suelo",
+    "title": "Entre el Cielo y el Suelo",
+    "artist": "Mecano",
+    "releaseDate": "1986",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mecano were a Spanish synth-pop trio from Madrid: singer Ana Torroja and brothers Nacho and José María Cano. Entre el Cielo y el Suelo includes \"Hijo de la Luna\" and \"Me Cuesta Tanto Olvidarte.\" They were the best-selling Spanish pop group of their time."
+  },
+  {
+    "id": "hombres-g-hombres-g",
+    "title": "Hombres G",
+    "artist": "Hombres G",
+    "releaseDate": "1985",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hombres G are a pop-rock band from Madrid. Their debut album includes \"Devuélveme a Mi Chica,\" famous for its chorus \"sufre mamón,\" and \"Venecia.\" Their fun, catchy songs made them one of the most popular Spanish bands of the 1980s."
+  },
+  {
     "id": "ruben-blades-y-seis-del-solar-buscando-america",
     "title": "Buscando América",
     "artist": "Rubén Blades y Seis del Solar",
@@ -22189,6 +22319,26 @@ window.DJ_ALBUMS = [
     "history": "Juan Gabriel grew up in poverty in Ciudad Juárez, Mexico, spending part of his childhood in an orphanage. He became one of the most important songwriters in Latin music, writing hundreds of songs. Recuerdos II includes \"Querida,\" which spent a year at number one in Mexico, and \"Caray.\" He died in 2016."
   },
   {
+    "id": "juan-gabriel-recuerdos-vol-ii",
+    "title": "Recuerdos, Vol. II",
+    "artist": "Juan Gabriel",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Juan Gabriel was a Mexican singer-songwriter from Michoacán, known as \"El Divo de Juárez,\" who wrote over 1,500 songs. Recuerdos, Vol. II includes \"Querida\" and \"Hasta Que Te Conocí,\" and became one of the best-selling albums in Mexican history."
+  },
+  {
+    "id": "los-prisioneros-la-voz-de-los-80",
+    "title": "La Voz de los '80",
+    "artist": "Los Prisioneros",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Los Prisioneros were a band from San Miguel, Santiago, Chile, led by Jorge González. Their debut album mixed new wave and punk with sharp lyrics about class and politics, released during Pinochet's dictatorship. They became one of the most important bands in Chilean history."
+  },
+  {
     "id": "charly-garcia-clics-modernos",
     "title": "Clics Modernos",
     "artist": "Charly García",
@@ -22197,6 +22347,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Charly García was the leading figure of Argentine rock and had already led the bands Sui Generis and Serú Girán. He recorded Clics Modernos in New York just as Argentina's military dictatorship ended. It moves into synth-pop and funk, and \"Los Dinosaurios\" refers to the thousands of people who disappeared under the regime."
+  },
+  {
+    "id": "jose-jose-secretos",
+    "title": "Secretos",
+    "artist": "José José",
+    "releaseDate": "1983",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "José José was a Mexican singer known as \"El Príncipe de la Canción\" for his romantic ballads. Secretos, written and produced by Spanish songwriter Manuel Alejandro, includes \"Lo Dudo\" and \"El Amor Acaba.\" It became one of the best-selling Spanish-language albums of all time."
   },
   {
     "id": "los-jaivas-alturas-de-machu-picchu",
@@ -22347,6 +22507,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Secos & Molhados were a Brazilian rock band who wore face paint, years before Kiss made it famous. Singer Ney Matogrosso had a powerful, high voice and an androgynous style that challenged Brazil's military dictatorship. Their debut album sold over a million copies in Brazil, setting a record at the time."
+  },
+  {
+    "id": "sui-generis-confesiones-de-invierno",
+    "title": "Confesiones de Invierno",
+    "artist": "Sui Generis",
+    "releaseDate": "1973",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Sui Generis were an Argentine folk-rock duo of Charly García and Nito Mestre, who met at school in Buenos Aires. Confesiones de Invierno includes \"Rasguña las Piedras\" and \"Cuando Ya Me Empiece a Quedar Solo.\" García later became the biggest name in Argentine rock."
   },
   {
     "id": "milton-nascimento-and-lo-borges-clube-da-esquina",
