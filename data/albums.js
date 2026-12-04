@@ -43129,6 +43129,16 @@ window.DJ_ALBUMS = [
     "history": "Neurosis are an American band from Oakland, California, who began as a hardcore punk band and helped create post-metal. Times of Grace was recorded by Steve Albini and is huge, slow and heavy, with tribal drums, strings and bagpipes. It was designed to be played together with Grace, a separate ambient album by their side project Tribes of Neurot."
   },
   {
+    "id": "opeth-still-life",
+    "title": "Still Life",
+    "artist": "Opeth",
+    "releaseDate": "1999",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Opeth are a Swedish progressive metal band from Stockholm led by Mikael Åkerfeldt. Still Life is a concept album about a man who returns to his village and his lost love after being exiled. It mixes death metal growls with clean singing and acoustic passages, and was their first album with bassist Martin Méndez."
+  },
+  {
     "id": "korn-follow-the-leader",
     "title": "Follow the Leader",
     "artist": "Korn",
@@ -43509,6 +43519,16 @@ window.DJ_ALBUMS = [
     "history": "Hypocrisy are a Swedish death metal band led by Peter Tägtgren, who also became a famous metal producer. Abducted is a concept album about alien abduction and UFOs, mixing heavy death metal with slower, atmospheric and melodic parts. It marked their turn toward the science-fiction themes they became known for."
   },
   {
+    "id": "pantera-the-great-southern-trendkill",
+    "title": "The Great Southern Trendkill",
+    "artist": "Pantera",
+    "releaseDate": "1996",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pantera were an American heavy metal band from Arlington, Texas, with singer Phil Anselmo and guitarist Dimebag Darrell. The Great Southern Trendkill is one of their heaviest and angriest albums. It includes the long, sad ballad \"Floods\", famous for Dimebag's guitar solo."
+  },
+  {
     "id": "dark-tranquillity-the-gallery",
     "title": "The Gallery",
     "artist": "Dark Tranquillity",
@@ -43787,6 +43807,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Thergothon were a band from Espoo, Finland, inspired by the horror stories of H.P. Lovecraft. Stream from the Heavens, their only album, is extremely slow, with deep growls, droning keyboards and mournful guitars. It is credited as one of the first albums of funeral doom metal."
+  },
+  {
+    "id": "megadeth-youthanasia",
+    "title": "Youthanasia",
+    "artist": "Megadeth",
+    "releaseDate": "1994",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Megadeth are an American thrash metal band from Los Angeles led by Dave Mustaine, formerly of Metallica. Youthanasia has a slower, more melodic sound than their early thrash records and reached the top five in America. It includes \"A Tout le Monde\" and \"Train of Consequences\"."
   },
   {
     "id": "sepultura-chaos-a-d",
@@ -44189,6 +44219,16 @@ window.DJ_ALBUMS = [
     "history": "Sepultura are a Brazilian metal band from Belo Horizonte, led at the time by brothers Max and Igor Cavalera. Arise mixes fast thrash and death metal with tight, punishing riffs and some hints of the tribal rhythms they used later. It brought them worldwide fame and is often named their best album."
   },
   {
+    "id": "death-human",
+    "title": "Human",
+    "artist": "Death",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Death were an American metal band from Florida led by singer and guitarist Chuck Schuldiner. Human moved them toward a more technical and progressive style, with Cynic members Paul Masvidal and Sean Reinert and bassist Steve DiGiorgio. It includes \"Lack of Comprehension\"."
+  },
+  {
     "id": "slayer-seasons-in-the-abyss",
     "title": "Seasons in the Abyss",
     "artist": "Slayer",
@@ -44317,6 +44357,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Anthrax are an American thrash metal band from New York, one of the Big Four of thrash with Metallica, Megadeth and Slayer. Persistence of Time is darker and more serious than their earlier, jokier albums, with long, heavy songs about time and frustration. It includes a hit cover of Joe Jackson's \"Got the Time\"."
+  },
+  {
+    "id": "queensryche-empire",
+    "title": "Empire",
+    "artist": "Queensrÿche",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Queensrÿche are an American progressive metal band from Bellevue, Washington. Empire was their most commercially successful album, selling millions of copies. It includes the ballad \"Silent Lucidity\", which became a top-ten hit in America and was nominated for Grammy awards."
   },
   {
     "id": "godflesh-streetcleaner",
@@ -44919,6 +44969,26 @@ window.DJ_ALBUMS = [
     "history": "Exumer are a German thrash metal band from Wiesbaden. Possessed by Fire was their debut album, full of fast, aggressive thrash influenced by Slayer and early German bands. It became a cult classic of Teutonic thrash, and the band later reunited to play it for new generations of fans."
   },
   {
+    "id": "iron-maiden-somewhere-in-time",
+    "title": "Somewhere in Time",
+    "artist": "Iron Maiden",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Iron Maiden are an English heavy metal band from London. Somewhere in Time was the first album where they used guitar synthesizers, giving their sound a more futuristic feel to match its time-travel cover art. It includes \"Wasted Years\", written by Adrian Smith, and \"Stranger in a Strange Land\"."
+  },
+  {
+    "id": "motorhead-orgasmatron",
+    "title": "Orgasmatron",
+    "artist": "Motörhead",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Motörhead were an English rock band led by Lemmy Kilmister. Orgasmatron was recorded with a new lineup that included two guitarists, Phil Campbell and Würzel. Its slow, heavy title track, attacking religion, politics and war, was later covered by Sepultura."
+  },
+  {
     "id": "celtic-frost-to-mega-therion",
     "title": "To Mega Therion",
     "artist": "Celtic Frost",
@@ -44987,6 +45057,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Agent Steel were an American speed metal band from Los Angeles led by singer John Cyriis, famous for his very high screams. Skeptics Apocalypse mixes fast thrash riffs with melodic guitar harmonies and lyrics about aliens and the end of the world. It is a cult classic of 1980s speed metal."
+  },
+  {
+    "id": "slayer-hell-awaits",
+    "title": "Hell Awaits",
+    "artist": "Slayer",
+    "releaseDate": "1985",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Slayer were an American thrash metal band from Huntington Park, California. Hell Awaits was their second album, with longer, more complex songs and dark, satanic themes. Its fast, aggressive playing by guitarists Kerry King and Jeff Hanneman influenced early death metal and black metal."
   },
   {
     "id": "mercyful-fate-don-t-break-the-oath",
@@ -45319,6 +45399,26 @@ window.DJ_ALBUMS = [
     "history": "Girlschool are an English all-female heavy metal band from London who were close friends of Motörhead and recorded the St. Valentine's Day Massacre EP with them. Hit and Run is fast, punky heavy metal and reached the top five in the UK. It includes a heavy cover of ZZ Top's \"Tush\"."
   },
   {
+    "id": "iron-maiden-killers",
+    "title": "Killers",
+    "artist": "Iron Maiden",
+    "releaseDate": "1981",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Iron Maiden are an English heavy metal band from London led by bassist Steve Harris. Killers was their second album and the last with singer Paul Di'Anno before Bruce Dickinson joined. It was the first with guitarist Adrian Smith and includes \"Wrathchild\" and the instrumental \"The Ides of March\"."
+  },
+  {
+    "id": "black-sabbath-mob-rules",
+    "title": "Mob Rules",
+    "artist": "Black Sabbath",
+    "releaseDate": "1981",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Black Sabbath were an English heavy metal band from Birmingham. Mob Rules was their second album with American singer Ronnie James Dio and the first with drummer Vinny Appice. Its title track was first recorded for the animated film Heavy Metal, and the album also includes \"The Sign of the Southern Cross\"."
+  },
+  {
     "id": "motorhead-ace-of-spades",
     "title": "Ace of Spades",
     "artist": "Motörhead",
@@ -45399,6 +45499,26 @@ window.DJ_ALBUMS = [
     "history": "Angel Witch were a London band, part of the New Wave of British Heavy Metal, led by guitarist and singer Kevin Heybourne. Their debut, with occult themes and catchy, fast riffs, includes the title song, which became an anthem of the scene. It has a cover painting by John Martin."
   },
   {
+    "id": "motorhead-overkill",
+    "title": "Overkill",
+    "artist": "Motörhead",
+    "releaseDate": "1979",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Motörhead were an English rock band led by singer and bassist Lemmy Kilmister. Overkill was their second studio album and their first to reach the UK top forty. Its title track, with its pounding double bass drums by Phil \"Philthy Animal\" Taylor, influenced later thrash and speed metal bands."
+  },
+  {
+    "id": "motorhead-bomber",
+    "title": "Bomber",
+    "artist": "Motörhead",
+    "releaseDate": "1979",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Motörhead were an English rock band led by Lemmy Kilmister, with guitarist \"Fast\" Eddie Clarke and drummer Phil Taylor. Bomber was their second album of 1979, released only months after Overkill. On tour, its title track was played under a giant lighting rig shaped like a bomber plane."
+  },
+  {
     "id": "judas-priest-stained-class",
     "title": "Stained Class",
     "artist": "Judas Priest",
@@ -45417,6 +45537,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Rainbow were formed by guitarist Ritchie Blackmore after he left Deep Purple, with singer Ronnie James Dio. Rising has only six songs, including \"Stargazer\", an epic with the Munich Philharmonic Orchestra about a wizard building a tower to the stars. Its fantasy themes and neoclassical guitar helped shape later power metal."
+  },
+  {
+    "id": "black-sabbath-technical-ecstasy",
+    "title": "Technical Ecstasy",
+    "artist": "Black Sabbath",
+    "releaseDate": "1976",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Black Sabbath were an English heavy metal band from Birmingham who helped invent the genre. Technical Ecstasy added keyboards and a more polished sound, and drummer Bill Ward sings lead on the song \"It's Alright\". It was one of the last albums with singer Ozzy Osbourne in the original lineup."
   },
   {
     "id": "black-sabbath-sabotage",
