@@ -16899,6 +16899,16 @@ window.DJ_ALBUMS = [
     "history": "Wayfarer are a Denver band who play black metal themed around the American West, cowboys, railroads and the violence of frontier history. American Gothic mixes blast beats with country and western guitar sounds. Critics praised their unique take on black metal."
   },
   {
+    "id": "chat-pile-god-s-country",
+    "title": "God's Country",
+    "artist": "Chat Pile",
+    "releaseDate": "2022-07-29",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Chat Pile are a band from Oklahoma City who mix sludge metal, noise rock and grunge. God's Country is an angry, disturbing album about homelessness, poverty, violence and the meat industry, with singer Raygun Busch screaming and ranting. It became a surprise favorite of critics."
+  },
+  {
     "id": "ghost-impera",
     "title": "Impera",
     "artist": "Ghost",
@@ -16939,6 +16949,16 @@ window.DJ_ALBUMS = [
     "history": "Spiritbox were formed in Victoria, British Columbia, by married couple Courtney LaPlante and Mike Stringer after their previous band ended. LaPlante switches between soaring clean singing and brutal screams. Their debut album Eternal Blue mixes heavy riffs with dreamy atmosphere, and its success during the pandemic, built mainly online, made them one of metal's fastest-rising bands."
   },
   {
+    "id": "lingua-ignota-sinner-get-ready",
+    "title": "Sinner Get Ready",
+    "artist": "Lingua Ignota",
+    "releaseDate": "2021-08-06",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lingua Ignota is Kristin Hayter, a classically trained singer known for intense music about surviving abuse. Sinner Get Ready is inspired by the religious traditions of rural Pennsylvania, using Appalachian instruments like banjo and dulcimer. It is dark, beautiful and haunting."
+  },
+  {
     "id": "gojira-fortitude",
     "title": "Fortitude",
     "artist": "Gojira",
@@ -16949,6 +16969,26 @@ window.DJ_ALBUMS = [
     "history": "Gojira are a French band led by brothers Joe and Mario Duplantier, known for songs about the environment. Fortitude includes \"Amazonia,\" about deforestation, which they used to raise money for Indigenous rights in Brazil. In 2024, they performed at the opening ceremony of the Paris Olympics."
   },
   {
+    "id": "frozen-soul-crypt-of-ice",
+    "title": "Crypt of Ice",
+    "artist": "Frozen Soul",
+    "releaseDate": "2021",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Frozen Soul are a death metal band from Fort Worth, Texas, whose songs are about winter, ice and freezing to death. Crypt of Ice, their debut album on Century Media, is slow and crushing, inspired by bands like Bolt Thrower. They became known for heavy, mosh-friendly riffs."
+  },
+  {
+    "id": "ulcerate-stare-into-death-and-be-still",
+    "title": "Stare into Death and Be Still",
+    "artist": "Ulcerate",
+    "releaseDate": "2020-04-24",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ulcerate are a death metal trio from Auckland, New Zealand, known for complex, dissonant music and powerful drumming by Jamie Saint Merat. Stare into Death and Be Still is darker and more melodic than their earlier albums. Critics praised it as one of the year's best metal albums."
+  },
+  {
     "id": "blood-incantation-hidden-history-of-the-human-race",
     "title": "Hidden History of the Human Race",
     "artist": "Blood Incantation",
@@ -16957,6 +16997,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Blood Incantation are a death metal band from Denver whose songs are about aliens, ancient civilizations and space. Hidden History of the Human Race has just four songs, ending with an 18-minute epic, and its cover is a painting by sci-fi artist Bruce Pennington. Many critics called it the metal album of the year."
+  },
+  {
+    "id": "cult-of-luna-a-dawn-to-fear",
+    "title": "A Dawn to Fear",
+    "artist": "Cult of Luna",
+    "releaseDate": "2019-09-20",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cult of Luna are a post-metal band from Umeå, Sweden, known for long, slow-building songs that mix crushing riffs with atmosphere. A Dawn to Fear is over 70 minutes long and was praised for its emotional power. They are leaders of the post-metal genre."
   },
   {
     "id": "inter-arma-sulphur-english",
@@ -17039,6 +17089,16 @@ window.DJ_ALBUMS = [
     "history": "Power Trip were a thrash metal band from Dallas, Texas, mixing hardcore punk with 1980s thrash. Nightmare Logic includes \"Executioner's Tax (Swing of the Axe),\" whose live version was later nominated for a Grammy. Singer Riley Gale died in 2020 at age 34."
   },
   {
+    "id": "code-orange-forever",
+    "title": "Forever",
+    "artist": "Code Orange",
+    "releaseDate": "2017-01-13",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Code Orange are a band from Pittsburgh who started as teenagers playing hardcore punk. Forever, released on Roadrunner, mixes metalcore with industrial noise and electronic glitches. Its title track was nominated for a Grammy for Best Metal Performance."
+  },
+  {
     "id": "khemmis-hunted",
     "title": "Hunted",
     "artist": "Khemmis",
@@ -17067,6 +17127,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Zeal & Ardor began as a solo project of Swiss-American musician Manuel Gagneux, after an online troll suggested he mix Black music with black metal. Devil Is Fine combines African-American spirituals and work songs with black metal, imagining slaves rebelling through Satanism."
+  },
+  {
+    "id": "baroness-purple",
+    "title": "Purple",
+    "artist": "Baroness",
+    "releaseDate": "2015-12-18",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Baroness are a band from Savannah, Georgia. In 2012, their tour bus crashed off a viaduct in England, seriously injuring the band. Purple was their comeback album, full of energy and catchy riffs. Its song \"Shock Me\" was nominated for a Grammy."
   },
   {
     "id": "bring-me-the-horizon-that-s-the-spirit",
@@ -17177,6 +17247,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Pallbearer formed in Little Rock, Arkansas, and play slow, mournful doom metal. Sorrow and Extinction, their debut, pairs heavy riffs with Brett Campbell's clean, melancholy singing, and was written partly about the illness and death of his mother. It surprised critics and became one of the most praised metal albums of the year."
+  },
+  {
+    "id": "ghost-opus-eponymous",
+    "title": "Opus Eponymous",
+    "artist": "Ghost",
+    "releaseDate": "2010-10-18",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ghost are a Swedish band whose singer, Tobias Forge, performed in skeleton face paint as the anti-pope Papa Emeritus, backed by masked musicians called Nameless Ghouls. Opus Eponymous mixes catchy 1970s and 1980s rock with satanic lyrics. It includes \"Ritual.\""
   },
   {
     "id": "avenged-sevenfold-nightmare",
