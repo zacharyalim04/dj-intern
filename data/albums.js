@@ -43229,6 +43229,16 @@ window.DJ_ALBUMS = [
     "history": "Sleep are an American stoner metal band from San Jose, California, famous for their very slow, very heavy riffs about marijuana. The Sciences was released as a surprise on April 20, 2018, their first album in many years. Its fuzzy, monstrous riffs showed they had lost none of their power."
   },
   {
+    "id": "judas-priest-firepower",
+    "title": "Firepower",
+    "artist": "Judas Priest",
+    "releaseDate": "2018",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Judas Priest are an English heavy metal band from Birmingham led by singer Rob Halford. Firepower was co-produced by Tom Allom, who worked on their classic 1980s records, and Andy Sneap. Its fast, powerful sound was praised as a return to form, and it became their highest-charting album in America."
+  },
+  {
     "id": "bell-witch-mirror-reaper",
     "title": "Mirror Reaper",
     "artist": "Bell Witch",
@@ -43329,6 +43339,16 @@ window.DJ_ALBUMS = [
     "history": "Leprous are a progressive metal band from Norway led by singer Einar Solberg. Malina is less heavy than their earlier albums and focuses on emotional songs with Solberg's powerful voice. \"From the Flame\" and \"Stuck\" made it popular with fans of progressive music."
   },
   {
+    "id": "mastodon-emperor-of-sand",
+    "title": "Emperor of Sand",
+    "artist": "Mastodon",
+    "releaseDate": "2017",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mastodon are an American heavy metal band from Atlanta, Georgia. Emperor of Sand is a concept album about a man sentenced to death wandering the desert, written as the band dealt with cancer in their families. It includes \"Sultan's Curse\", which won the Grammy for Best Metal Performance."
+  },
+  {
     "id": "khemmis-hunted",
     "title": "Hunted",
     "artist": "Khemmis",
@@ -43377,6 +43397,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Nails are a hardcore and grindcore band from California led by Todd Jones. You Will Never Be One of Us is short, extremely fast and violent, with heavy distortion and powerful drumming. Its songs are mostly under two minutes, and it was praised as one of the heaviest records of its year."
+  },
+  {
+    "id": "metallica-hardwired-to-self-destruct",
+    "title": "Hardwired... to Self-Destruct",
+    "artist": "Metallica",
+    "releaseDate": "2016",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Metallica are an American heavy metal band from Los Angeles led by James Hetfield and Lars Ulrich. Hardwired... to Self-Destruct was their first studio album in eight years and returned to a heavier, thrash-influenced sound. It debuted at number one in America and includes \"Moth into Flame\" and \"Spit Out the Bone\"."
+  },
+  {
+    "id": "megadeth-dystopia",
+    "title": "Dystopia",
+    "artist": "Megadeth",
+    "releaseDate": "2016",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Megadeth are an American thrash metal band from Los Angeles led by Dave Mustaine. Dystopia introduced Brazilian guitarist Kiko Loureiro and drummer Chris Adler of Lamb of God. Its title track won the Grammy for Best Metal Performance, the band's first Grammy win after many nominations."
   },
   {
     "id": "baroness-purple",
@@ -43467,6 +43507,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Elder are a band from Massachusetts who mix stoner rock with progressive rock and psychedelia. Lore has long songs that move through heavy riffs, melodic guitar solos and calm passages. It was praised as one of the best stoner rock albums of the 2010s."
+  },
+  {
+    "id": "iron-maiden-the-book-of-souls",
+    "title": "The Book of Souls",
+    "artist": "Iron Maiden",
+    "releaseDate": "2015",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Iron Maiden are an English heavy metal band from London. The Book of Souls is their first double studio album, inspired partly by the ancient Maya civilization. It ends with \"Empire of the Clouds\", an eighteen-minute song about an airship disaster written by singer Bruce Dickinson on piano."
   },
   {
     "id": "yob-clearing-the-path-to-ascend",
@@ -43577,6 +43627,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Haken are a progressive metal band from London. The Mountain is an ambitious album about struggle and self-discovery, mixing complex metal with a cappella singing, jazz and gentle passages. Songs like \"Cockroach King\" made it a favorite of progressive metal fans."
+  },
+  {
+    "id": "black-sabbath-13",
+    "title": "13",
+    "artist": "Black Sabbath",
+    "releaseDate": "2013",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Black Sabbath were an English heavy metal band from Birmingham. 13 was their first studio album with Ozzy Osbourne in thirty-five years, produced by Rick Rubin. It was recorded with Rage Against the Machine drummer Brad Wilk instead of Bill Ward. It reached number one in the UK and America, and \"God Is Dead?\" won a Grammy."
   },
   {
     "id": "om-advaitic-songs",
@@ -43719,6 +43779,36 @@ window.DJ_ALBUMS = [
     "history": "Vektor were an American thrash metal band from Arizona, later based in Philadelphia, known for science-fiction themes. Their sound mixes fast, technical thrash with progressive song structures and shrieking vocals, drawing comparisons to Voivod. Outer Isolation was their second album and won wide praise."
   },
   {
+    "id": "anthrax-worship-music",
+    "title": "Worship Music",
+    "artist": "Anthrax",
+    "releaseDate": "2011",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Anthrax are an American thrash metal band from New York City. Worship Music marked the return of singer Joey Belladonna after many years away, following a long and troubled recording process. It includes \"In the End\", a tribute to Ronnie James Dio and Dimebag Darrell, and \"Fight 'Em 'Til You Can't\"."
+  },
+  {
+    "id": "opeth-heritage",
+    "title": "Heritage",
+    "artist": "Opeth",
+    "releaseDate": "2011",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Opeth are a Swedish progressive metal band from Stockholm led by Mikael Åkerfeldt. Heritage dropped death metal growls completely and moved toward 1970s progressive rock and jazz. It was their last album with keyboardist Per Wiberg and includes \"The Devil's Orchard\"."
+  },
+  {
+    "id": "mastodon-the-hunter",
+    "title": "The Hunter",
+    "artist": "Mastodon",
+    "releaseDate": "2011",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mastodon are an American heavy metal band from Atlanta, Georgia. The Hunter, named in memory of guitarist Brent Hinds's brother who died while hunting, has shorter, catchier songs than their earlier concept albums. It includes \"Curl of the Burl\" and \"Blasteroid\"."
+  },
+  {
     "id": "ghost-opus-eponymous",
     "title": "Opus Eponymous",
     "artist": "Ghost",
@@ -43857,6 +43947,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Obscura are a German technical death metal band led by guitarist and singer Steffen Kummerer. Cosmogenesis mixes complex death metal with progressive and jazz influences, and fretless bass played by Jeroen Paul Thesseling. Its lyrics are about the universe, science and philosophy."
+  },
+  {
+    "id": "megadeth-endgame",
+    "title": "Endgame",
+    "artist": "Megadeth",
+    "releaseDate": "2009",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Megadeth are an American thrash metal band from Los Angeles led by Dave Mustaine. Endgame was the first album with guitarist Chris Broderick and returned to fast, technical thrash metal. It includes \"Head Crusher\", which was nominated for a Grammy, and \"1,320\"."
   },
   {
     "id": "amon-amarth-twilight-of-the-thunder-god",
@@ -44197,6 +44297,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Agalloch were an American metal band from Portland, Oregon, who mixed black metal, doom, folk and post-rock. Ashes Against the Grain has long, atmospheric songs with layered guitars, clean and harsh vocals and themes of nature and loss. It is seen as a key album of atmospheric metal in America."
+  },
+  {
+    "id": "iron-maiden-a-matter-of-life-and-death",
+    "title": "A Matter of Life and Death",
+    "artist": "Iron Maiden",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Iron Maiden are an English heavy metal band from London led by bassist Steve Harris. A Matter of Life and Death is a dark album with many songs about war and religion, recorded mostly live in the studio. The band played the whole album in concert on its tour, and it includes \"The Reincarnation of Benjamin Breeg\"."
   },
   {
     "id": "bullet-for-my-valentine-the-poison",
@@ -45117,6 +45227,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Opeth are a Swedish progressive metal band from Stockholm led by Mikael Åkerfeldt. Still Life is a concept album about a man who returns to his village and his lost love after being exiled. It mixes death metal growls with clean singing and acoustic passages, and was their first album with bassist Martin Méndez."
+  },
+  {
+    "id": "testament-the-gathering",
+    "title": "The Gathering",
+    "artist": "Testament",
+    "releaseDate": "1999",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Testament are an American thrash metal band from the San Francisco Bay Area with singer Chuck Billy and guitarist Eric Peterson. The Gathering mixes thrash with death metal and features drummer Dave Lombardo of Slayer and bassist Steve DiGiorgio. It is often called one of their heaviest albums."
   },
   {
     "id": "korn-follow-the-leader",
@@ -47367,6 +47487,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Slayer were an American thrash metal band from Huntington Park, California. Show No Mercy, their debut album, was released by Metal Blade Records and paid for partly by the band's own savings. Its fast, raw songs about Satan and evil influenced early thrash, death and black metal bands."
+  },
+  {
+    "id": "ozzy-osbourne-bark-at-the-moon",
+    "title": "Bark at the Moon",
+    "artist": "Ozzy Osbourne",
+    "releaseDate": "1983",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ozzy Osbourne was an English singer from Birmingham, famous as the voice of Black Sabbath. Bark at the Moon was his first album with guitarist Jake E. Lee, who joined after the death of Randy Rhoads. It includes the title track, with its werewolf-themed video, and \"So Tired\"."
   },
   {
     "id": "judas-priest-screaming-for-vengeance",
