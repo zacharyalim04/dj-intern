@@ -52106,7 +52106,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "rising",
     "addedOn": "2026-12-04",
-    "history": "J Balvin is a Colombian reggaeton singer from Medellín, known for his colorful style. Rayo, meaning \"lightning\", returned to classic reggaeton sounds after several years of experimenting. It features guests including Feid and Bad Bunny's producer collaborators, and continued his long career as a Latin music star."
+    "history": "J Balvin is a Colombian reggaeton singer from Medellín, known for his colorful style. Rayo, meaning \"lightning\", returned to classic reggaeton sounds after several years of experimenting. It includes collaborations with other Latin stars and continued his long career as one of the leaders of global reggaeton."
   },
   {
     "id": "bad-bunny-nadie-sabe-lo-que-va-a-pasar-manana",
@@ -52886,7 +52886,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Ozuna is a Puerto Rican reggaeton singer from San Juan, known for his smooth, melodic voice. Nibiru, named after a mythical planet, mixes reggaeton with romantic pop and trap. It features guests including Daddy Yankee, Anuel AA, Snoop Dogg and Diplo."
+    "history": "Ozuna is a Puerto Rican reggaeton singer from San Juan, known for his smooth, melodic voice. Nibiru, named after a mythical planet, mixes reggaeton with romantic pop and trap. It features many guests from reggaeton and beyond, including Daddy Yankee and Anuel AA."
   },
   {
     "id": "lunay-epico",
@@ -53736,7 +53736,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Héctor el Father is a Puerto Rican reggaeton singer who was one of the genre's biggest stars in the 2000s before leaving music to become a preacher. The Bad Boy was his debut solo album, with hard, street-style reggaeton. It includes \"Sola\", which became one of his best-known songs."
+    "history": "Héctor el Father is a Puerto Rican reggaeton singer who was one of the genre's biggest stars in the 2000s before leaving music to become a preacher. The Bad Boy was his debut solo album, with hard, street-style reggaeton. Its raw, energetic sound made him one of the most popular voices of reggaeton's golden era."
   },
   {
     "id": "wisin-and-yandel-pa-l-mundo",
