@@ -25689,6 +25689,16 @@ window.DJ_ALBUMS = [
     "history": "Jason Moran is an American jazz pianist from Houston who became a leading Blue Note artist in the late 1990s. Black Stars features his trio, the Bandwagon, together with the veteran saxophonist and flutist Sam Rivers. It mixes free playing, blues and stride piano, linking old and new jazz."
   },
   {
+    "id": "dianne-reeves-the-calling",
+    "title": "The Calling",
+    "artist": "Dianne Reeves",
+    "releaseDate": "2001",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dianne Reeves is an American jazz singer from Detroit, raised in Denver. The Calling is a tribute to Sarah Vaughan, with big orchestral arrangements of songs Vaughan sang. It won the Grammy for Best Jazz Vocal Album."
+  },
+  {
     "id": "bill-frisell-good-dog-happy-man",
     "title": "Good Dog, Happy Man",
     "artist": "Bill Frisell",
@@ -25777,6 +25787,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Roy Hargrove was an American trumpeter from Texas who rose to fame as a teenager in the late 1980s. Crisol was his Latin jazz group, formed after a trip to Cuba, with pianist Chucho Valdés among the players. Habana mixes bebop and Afro-Cuban rhythms and won a Grammy for Latin jazz."
+  },
+  {
+    "id": "kurt-elling-the-messenger",
+    "title": "The Messenger",
+    "artist": "Kurt Elling",
+    "releaseDate": "1997",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kurt Elling is an American jazz singer from Chicago known for his rich baritone voice and vocalese, singing words to famous jazz solos. The Messenger was his second album and was nominated for a Grammy. It includes his version of \"Nature Boy\"."
   },
   {
     "id": "medeski-martin-and-wood-shack-man",
@@ -25969,6 +25989,16 @@ window.DJ_ALBUMS = [
     "history": "Miles Davis was an American trumpeter who kept changing jazz for over forty years. Tutu, named after South African archbishop Desmond Tutu, was his first album for Warner Bros. It was mostly written and produced by bassist Marcus Miller, who played many of the instruments using synthesizers and drum machines."
   },
   {
+    "id": "bobby-mcferrin-spontaneous-inventions",
+    "title": "Spontaneous Inventions",
+    "artist": "Bobby McFerrin",
+    "releaseDate": "1986",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bobby McFerrin is an American singer from New York famous for using his voice as an instrument. Spontaneous Inventions is mostly improvised and was recorded with guests including Herbie Hancock, Wayne Shorter and comedian Robin Williams. It won a Grammy for Best Male Jazz Vocal Performance."
+  },
+  {
     "id": "hailu-mergia-hailu-mergia-and-his-classical-instrument",
     "title": "Hailu Mergia & His Classical Instrument",
     "artist": "Hailu Mergia",
@@ -26017,6 +26047,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pat Metheny is an American jazz guitarist from Missouri who leads the Pat Metheny Group with keyboardist Lyle Mays. Offramp mixes jazz, Brazilian music and atmospheric textures, with Metheny playing a guitar synthesizer. It includes \"Are You Going with Me?\" and won a Grammy."
+  },
+  {
+    "id": "sarah-vaughan-crazy-and-mixed-up",
+    "title": "Crazy and Mixed Up",
+    "artist": "Sarah Vaughan",
+    "releaseDate": "1982",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sarah Vaughan was an American jazz singer from Newark, New Jersey, known as Sassy and the Divine One. Crazy and Mixed Up was recorded with a small group, including guitarist Joe Pass and pianist Roland Hanna. She produced it herself, and it includes \"Autumn Leaves\", where she sings without words."
   },
   {
     "id": "al-jarreau-breakin-away",
@@ -26157,6 +26197,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Sadao Watanabe is a Japanese alto saxophonist who played bebop in Tokyo in the 1950s and later studied in Boston. California Shower was recorded in Los Angeles with Dave Grusin and Lee Ritenour and has a bright, breezy fusion sound. It became one of the best-selling jazz albums ever released in Japan."
+  },
+  {
+    "id": "bob-james-touchdown",
+    "title": "Touchdown",
+    "artist": "Bob James",
+    "releaseDate": "1978",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bob James is an American jazz keyboardist and producer from Missouri, a pioneer of smooth jazz. Touchdown includes \"Angela\", which became famous as the theme song of the TV comedy Taxi. Its smooth, soft sound made it one of his most popular albums."
   },
   {
     "id": "weather-report-heavy-weather",
@@ -28329,6 +28379,26 @@ window.DJ_ALBUMS = [
     "history": "Art Blakey was an American jazz drummer from Pittsburgh. Ugetsu was recorded live at Birdland in New York by his sextet with Freddie Hubbard, Wayne Shorter, Curtis Fuller and Cedar Walton. Its title, from a Japanese word, reflected Blakey's popularity in Japan."
   },
   {
+    "id": "miles-davis-quiet-nights",
+    "title": "Quiet Nights",
+    "artist": "Miles Davis",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter and bandleader from Illinois. Quiet Nights was his last album with arranger Gil Evans and features gentle bossa nova and Brazilian-inspired pieces. Davis was unhappy with it because it was released unfinished, but it includes a soft version of \"Corcovado\"."
+  },
+  {
+    "id": "john-coltrane-dakar",
+    "title": "Dakar",
+    "artist": "John Coltrane",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina. Dakar was recorded in 1957 for Prestige with two baritone saxophonists, Pepper Adams and Cecil Payne, giving it a deep, heavy sound. It was released years later, after Coltrane had become famous."
+  },
+  {
     "id": "bill-evans-trio-waltz-for-debby",
     "title": "Waltz for Debby",
     "artist": "Bill Evans Trio",
@@ -28527,6 +28597,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "John Coltrane was an American saxophonist from North Carolina. Coltrane was the first studio album by his classic quartet with McCoy Tyner, Jimmy Garrison and Elvin Jones. It includes a long, hypnotic version of \"Out of This World\" and the gentle ballad \"Soul Eyes\" by Mal Waldron."
+  },
+  {
+    "id": "miles-davis-miles-davis-at-carnegie-hall",
+    "title": "Miles Davis at Carnegie Hall",
+    "artist": "Miles Davis",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter from Illinois. At Carnegie Hall was recorded at a 1961 benefit concert in New York, where his quintet played alongside Gil Evans's orchestra. It includes a famous moment when activist Max Roach walked onto the stage in protest during the show."
+  },
+  {
+    "id": "stanley-turrentine-that-s-where-it-s-at",
+    "title": "That's Where It's At",
+    "artist": "Stanley Turrentine",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Stanley Turrentine was an American tenor saxophonist from Pittsburgh, known for his big, soulful tone. That's Where It's At was recorded for Blue Note with pianist Les McCann. It mixes soul jazz and blues, and includes \"Light Blue\" and \"Smile, Stacey\"."
+  },
+  {
+    "id": "carmen-mcrae-carmen-mcrae-sings-lover-man",
+    "title": "Carmen McRae Sings Lover Man",
+    "artist": "Carmen McRae",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Carmen McRae was an American jazz singer and pianist from Harlem, New York. Carmen McRae Sings Lover Man is a tribute to Billie Holiday, who was one of her biggest influences and a friend. It includes songs Holiday made famous, like \"Lover Man\" and \"Them There Eyes\"."
   },
   {
     "id": "miles-davis-someday-my-prince-will-come",
@@ -29369,6 +29469,16 @@ window.DJ_ALBUMS = [
     "history": "Sonny Rollins is an American tenor saxophonist from New York City, nicknamed Newk. Newk's Time was recorded for Blue Note in 1957 with Wynton Kelly, Doug Watkins and Philly Joe Jones. It includes a famous duet with drummer Philly Joe Jones on \"Surrey with the Fringe on Top\"."
   },
   {
+    "id": "cannonball-adderley-cannonball-takes-charge",
+    "title": "Cannonball Takes Charge",
+    "artist": "Cannonball Adderley",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cannonball Adderley was an American alto saxophonist from Tampa, Florida. Cannonball Takes Charge is a quartet album recorded for Riverside with pianist Wynton Kelly and bassist Paul Chambers. It shows his warm, bluesy tone on standards like \"If This Isn't Love\" and \"I've Told Ev'ry Little Star\"."
+  },
+  {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
     "title": "Moanin'",
     "artist": "Art Blakey and the Jazz Messengers",
@@ -29719,6 +29829,16 @@ window.DJ_ALBUMS = [
     "history": "Thelonious Monk was an American jazz pianist and composer known for his unusual harmonies and rhythms. Thelonious Himself is an album of solo piano recordings for Riverside Records. It includes a long version of his ballad \"'Round Midnight\" and a trio version of \"Monk's Mood\" with John Coltrane and bassist Wilbur Ware."
   },
   {
+    "id": "ella-fitzgerald-ella-fitzgerald-sings-the-duke-ellington-song-book",
+    "title": "Ella Fitzgerald Sings the Duke Ellington Song Book",
+    "artist": "Ella Fitzgerald",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ella Fitzgerald was an American jazz singer from Virginia, called the First Lady of Song. This album was part of her famous series of songbooks and features Duke Ellington and his orchestra playing with her. It includes \"Take the 'A' Train\" and \"Satin Doll\"."
+  },
+  {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
     "title": "Ella and Louis",
     "artist": "Ella Fitzgerald & Louis Armstrong",
@@ -29827,6 +29947,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Charles Mingus was an American jazz bassist and composer from Arizona, raised in Los Angeles. Pithecanthropus Erectus is named after an early human ancestor, and its long title piece tells a story about the rise and fall of humankind. It also includes \"A Foggy Day\", with sound effects imitating busy San Francisco streets."
+  },
+  {
+    "id": "billie-holiday-lady-sings-the-blues",
+    "title": "Lady Sings the Blues",
+    "artist": "Billie Holiday",
+    "releaseDate": "1956",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Billie Holiday was an American jazz singer from Philadelphia, raised in Baltimore. Lady Sings the Blues was released alongside her autobiography of the same name. It includes new versions of her famous songs \"Strange Fruit\" and \"God Bless the Child\", sung with a worn, emotional voice."
   },
   {
     "id": "frank-sinatra-in-the-wee-small-hours",
