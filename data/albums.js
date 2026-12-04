@@ -20569,6 +20569,16 @@ window.DJ_ALBUMS = [
     "history": "Noisia were a Dutch trio from Groningen who made intense drum and bass. Outer Edges is a concept album with heavy, detailed bass sounds and sci-fi atmosphere. Their precise production made them famous among producers, and they also made music for video games like DmC: Devil May Cry."
   },
   {
+    "id": "the-midnight-endless-summer",
+    "title": "Endless Summer",
+    "artist": "The Midnight",
+    "releaseDate": "2016",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Midnight are a duo from Los Angeles of American singer Tyler Lyle and Danish producer Tim McEwan. Endless Summer is synthwave, music inspired by the sounds of the 1980s, with glowing synthesizers, saxophone solos and nostalgic lyrics. It made them one of the most popular synthwave acts."
+  },
+  {
     "id": "oneohtrix-point-never-garden-of-delete",
     "title": "Garden of Delete",
     "artist": "Oneohtrix Point Never",
@@ -20717,6 +20727,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Objekt is TJ Hertz, a British producer based in Berlin who worked as a software engineer before making music full-time. Flatland, his debut album on the PAN label, is precise, twisting techno and electro full of strange sounds. He is also admired as one of the most skilled DJs in club music."
+  },
+  {
+    "id": "chet-faker-built-on-glass",
+    "title": "Built on Glass",
+    "artist": "Chet Faker",
+    "releaseDate": "2014",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chet Faker is the former stage name of Nick Murphy, a producer and singer from Melbourne, Australia, who became known for a slow cover of \"No Diggity\". Built on Glass mixes electronic beats with soul and his smoky voice. It reached number one in Australia and includes \"Talk Is Cheap\" and \"Gold\"."
+  },
+  {
+    "id": "perturbator-dangerous-days",
+    "title": "Dangerous Days",
+    "artist": "Perturbator",
+    "releaseDate": "2014",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Perturbator is James Kent, a French producer from Paris whose music is inspired by 1980s horror and cyberpunk films. Dangerous Days is dark, heavy synthwave with pounding drums and dramatic synthesizers. His music was used in the video game Hotline Miami, which made him popular."
   },
   {
     "id": "gesaffelstein-aleph",
@@ -20957,6 +20987,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Chromatics are a band from Portland, Oregon, led by producer Johnny Jewel, with singer Ruth Radelet. Kill for Love is long, dreamy and moody synth-pop with Italo disco influences. It opens with a cover of Neil Young's \"Hey Hey, My My\", and its songs were later used in Twin Peaks."
+  },
+  {
+    "id": "nina-kraviz-nina-kraviz",
+    "title": "Nina Kraviz",
+    "artist": "Nina Kraviz",
+    "releaseDate": "2012",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nina Kraviz is a DJ and producer from Irkutsk in Siberia who trained as a dentist before turning to music. Her debut, released on the label Rekids, mixes deep house and techno with her own whispered vocals. Tracks like \"Ghetto Kraviz\" made her one of the most famous DJs in techno."
   },
   {
     "id": "oneohtrix-point-never-replica",
@@ -21289,6 +21329,16 @@ window.DJ_ALBUMS = [
     "history": "Nosaj Thing is Jason Chung, a producer from Los Angeles who was part of the Low End Theory club scene. Drift mixes hip-hop beats with dreamy, glitchy electronic sounds. He later produced tracks for Kendrick Lamar and Kid Cudi."
   },
   {
+    "id": "dan-deacon-bromst",
+    "title": "Bromst",
+    "artist": "Dan Deacon",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dan Deacon is an American composer and electronic musician from Baltimore, famous for leading crowd games and dance contests at his shows. Bromst mixes noisy, joyful electronic music with live drums, xylophones and choirs. It is a dense, euphoric record that builds and repeats like minimalist classical music."
+  },
+  {
     "id": "deadmau5-random-album-title",
     "title": "Random Album Title",
     "artist": "deadmau5",
@@ -21377,6 +21427,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Zomby is an anonymous English producer who wears a mask in public. Where Were U in '92? is a tribute to the early British rave and jungle scene of 1992, using old breakbeats and piano riffs. It was released on Werk Discs and won praise as a loving recreation of rave history."
+  },
+  {
+    "id": "the-presets-apocalypso",
+    "title": "Apocalypso",
+    "artist": "The Presets",
+    "releaseDate": "2008",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Presets are an Australian electronic duo of Julian Hamilton and Kim Moyes from Sydney. Apocalypso mixes electro, techno and dark synth-pop with big, singable choruses. It includes \"My People\" and \"This Boy's in Love\", and won the ARIA Award for Album of the Year."
   },
   {
     "id": "daft-punk-alive-2007",
@@ -21497,6 +21557,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Boys Noize is Alexander Ridha, a German DJ and producer from Hamburg who runs the label Boysnoize Records. His debut Oi Oi Oi is loud, distorted electro house with acid and techno influences. It made him a leading name in the late-2000s electro scene."
+  },
+  {
+    "id": "modeselektor-happy-birthday",
+    "title": "Happy Birthday!",
+    "artist": "Modeselektor",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Modeselektor are a German duo from Berlin, Gernot Bronsert and Sebastian Szary, who mix techno, hip-hop, electro and dubstep. Happy Birthday! is loud, playful and full of guests, including Thom Yorke of Radiohead on \"The White Flash\" and the French rap group TTC. It made them festival favorites."
+  },
+  {
+    "id": "gui-boratto-chromophobia",
+    "title": "Chromophobia",
+    "artist": "Gui Boratto",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gui Boratto is a Brazilian producer from São Paulo who studied architecture before turning to music. Chromophobia, released on the German label Kompakt, is warm, melodic minimal techno. It includes \"Beautiful Life\", sung by his wife Luciana Villanova, which became a festival anthem."
+  },
+  {
+    "id": "matthew-dear-asa-breed",
+    "title": "Asa Breed",
+    "artist": "Matthew Dear",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Matthew Dear is an American producer and singer who co-founded the label Ghostly International in Michigan. Asa Breed mixes minimal techno with pop songs, guitars and his deep, crooning voice. Songs like \"Deserter\" made it a key crossover between club music and indie rock."
   },
   {
     "id": "hot-chip-the-warning",
@@ -21707,6 +21797,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Benny Benassi is an Italian DJ and producer. Hypnotica includes \"Satisfaction\", a hit built on a buzzing, distorted synth line and a robotic voice. Its sound influenced the electro house style of the 2000s, and its video featured models using power tools."
+  },
+  {
+    "id": "ellen-allien-berlinette",
+    "title": "Berlinette",
+    "artist": "Ellen Allien",
+    "releaseDate": "2003",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ellen Allien is a German DJ and producer from Berlin who founded the label BPitch Control. Berlinette is a love letter to her city, mixing electro and techno with her own cool, half-spoken vocals. It captured the spirit of Berlin's club scene after the fall of the Wall."
   },
   {
     "id": "moby-18",
