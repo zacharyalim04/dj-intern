@@ -27846,7 +27846,7 @@ window.DJ_ALBUMS = [
     "genre": "Jazz",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "Danilo Pérez is a jazz pianist and composer from Panama who played with Dizzy Gillespie and Wayne Shorter. Motherland explores the music of Panama and the Americas, mixing jazz with folk rhythms. It features guests including singer Luciana Souza."
+    "history": "Danilo Pérez is a jazz pianist and composer from Panama who played with Dizzy Gillespie and Wayne Shorter. Motherland explores the music of Panama and the Americas, mixing jazz with folk rhythms and the sounds of his homeland."
   },
   {
     "id": "bill-frisell-good-dog-happy-man",
@@ -27996,7 +27996,7 @@ window.DJ_ALBUMS = [
     "genre": "Jazz",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Arturo Sandoval is a Cuban trumpeter who defected to the United States in 1990 and became a protégé of Dizzy Gillespie. Danzón mixes Latin jazz with Cuban styles including the danzón, an elegant dance music. It won a Grammy Award."
+    "history": "Arturo Sandoval is a Cuban trumpeter who defected to the United States in 1990 and became a protégé of Dizzy Gillespie. Danzón mixes Latin jazz with Cuban styles including the danzón, an elegant dance music, with bright, virtuoso trumpet playing."
   },
   {
     "id": "eddie-palmieri-palmas",
