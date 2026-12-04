@@ -52029,6 +52029,16 @@ window.DJ_ALBUMS = [
     "history": "Debí Tirar Más Fotos (\"I Should Have Taken More Photos\") is Bad Bunny's love letter to Puerto Rico. He mixes reggaeton with traditional island styles like salsa, plena and bomba, and works with young local musicians. The album deals with nostalgia and loss, both personal and national, including gentrification, displacement and Puerto Rico's colonial status. \"Lo Que Le Pasó a Hawaii\" warns that the island could follow Hawaii's path. It came with a short film starring the veteran Puerto Rican filmmaker Jacobo Morales and was followed in 2025 by a long residency of shows in San Juan."
   },
   {
+    "id": "karol-g-tropicoqueta",
+    "title": "Tropicoqueta",
+    "artist": "Karol G",
+    "releaseDate": "2025",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Karol G is a Colombian singer from Medellín, one of the biggest stars of reggaeton and Latin pop. Tropicoqueta is a colorful tribute to classic Latin American music, mixing reggaeton with styles like salsa, merengue, cumbia and bachata. It continued her run of hugely successful albums."
+  },
+  {
     "id": "mabe-fratti-sentir-que-no-sabes",
     "title": "Sentir que no sabes",
     "artist": "Mabe Fratti",
@@ -52087,6 +52097,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Liniker is a Brazilian singer from Araraquara, São Paulo, who became the first transgender artist to win a Latin Grammy. Caju is a long, rich album mixing MPB, soul, samba and pop, with lush horns and strings. Critics called it one of the best Brazilian albums of the year."
+  },
+  {
+    "id": "j-balvin-rayo",
+    "title": "Rayo",
+    "artist": "J Balvin",
+    "releaseDate": "2024",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "J Balvin is a Colombian reggaeton singer from Medellín, known for his colorful style. Rayo, meaning \"lightning\", returned to classic reggaeton sounds after several years of experimenting. It features guests including Feid and Bad Bunny's producer collaborators, and continued his long career as a Latin music star."
   },
   {
     "id": "bad-bunny-nadie-sabe-lo-que-va-a-pasar-manana",
@@ -52207,6 +52227,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Carin León is a singer from Hermosillo, Sonora, who became one of the biggest stars of regional Mexican music. Colmillo de leche mixes norteño, banda and ranchera with a touch of country, and his warm, rough voice brought fans of other genres to Mexican music. He later collaborated with American country singers such as Kacey Musgraves."
+  },
+  {
+    "id": "myke-towers-la-vida-es-una",
+    "title": "La Vida Es Una",
+    "artist": "Myke Towers",
+    "releaseDate": "2023",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Myke Towers is a Puerto Rican rapper and singer from San Juan known for his smooth flow. La Vida Es Una, meaning \"you only live once\", mixes reggaeton, trap and pop. It includes \"Lala\", which became one of the biggest Latin hits of 2023."
   },
   {
     "id": "rauw-alejandro-saturno",
@@ -52459,6 +52489,16 @@ window.DJ_ALBUMS = [
     "history": "Feid is a Colombian reggaeton singer and producer from Medellín, known for his green-colored style and the nickname Ferxxo. This album mixes reggaeton with dreamy, melodic sounds and helped him become one of the biggest new stars in Latin music. It includes \"Fumeteo\"."
   },
   {
+    "id": "farruko-la-167",
+    "title": "La 167",
+    "artist": "Farruko",
+    "releaseDate": "2021",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Farruko is a Puerto Rican reggaeton singer from Bayamón. La 167, named after the road where he grew up, mixes reggaeton, dembow and dancehall. It includes \"Pepas\", a huge party anthem that topped Latin charts and was nominated for Latin Grammys."
+  },
+  {
     "id": "bad-bunny-el-ultimo-tour-del-mundo",
     "title": "El Último Tour del Mundo",
     "artist": "Bad Bunny",
@@ -52607,6 +52647,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Luedji Luna is a Brazilian singer and songwriter from Salvador, Bahia. Bom Mesmo É Estar Debaixo d'Água mixes jazz, soul and Afro-Brazilian music with lyrics about love and Black women's lives. It was released together with a visual album, a film made from its songs."
+  },
+  {
+    "id": "bad-bunny-las-que-no-iban-a-salir",
+    "title": "Las Que No Iban a Salir",
+    "artist": "Bad Bunny",
+    "releaseDate": "2020",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bad Bunny is a Puerto Rican rapper and singer from Vega Baja who became one of the most streamed artists in the world. Las Que No Iban a Salir, meaning \"the ones that weren't going to come out\", is a surprise collection of unreleased songs put out during the pandemic. It includes \"Yo Visto Así\"."
+  },
+  {
+    "id": "rauw-alejandro-afrodisiaco",
+    "title": "Afrodisíaco",
+    "artist": "Rauw Alejandro",
+    "releaseDate": "2020",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rauw Alejandro is a Puerto Rican singer and dancer from San Juan, known for mixing reggaeton with R&B and electronic sounds. Afrodisíaco, his debut album, has smooth, sensual songs with futuristic production. It includes \"Tattoo\", which became a hit across Latin America and Spain."
   },
   {
     "id": "becky-g-mala-santa",
@@ -52817,6 +52877,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Romeo Santos is an American singer from the Bronx, New York, known as the King of Bachata and formerly the leader of the group Aventura. Utopía is a tribute to bachata music, with collaborations with older bachata stars like Frank Reyes, Raulín Rodríguez and Zacarías Ferreira, and a reunion with Aventura."
+  },
+  {
+    "id": "ozuna-nibiru",
+    "title": "Nibiru",
+    "artist": "Ozuna",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ozuna is a Puerto Rican reggaeton singer from San Juan, known for his smooth, melodic voice. Nibiru, named after a mythical planet, mixes reggaeton with romantic pop and trap. It features guests including Daddy Yankee, Anuel AA, Snoop Dogg and Diplo."
+  },
+  {
+    "id": "lunay-epico",
+    "title": "Épico",
+    "artist": "Lunay",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Lunay is a Puerto Rican reggaeton singer from Corozal who became famous as a teenager. Épico, his debut album, mixes reggaeton, trap and pop. It includes \"Soltera\", whose remix with Daddy Yankee and Bad Bunny became a big hit across Latin America."
   },
   {
     "id": "bad-bunny-x-100pre",
@@ -53189,6 +53269,26 @@ window.DJ_ALBUMS = [
     "history": "La Santa Cecilia are a band from Los Angeles led by singer La Marisoul, who mix cumbia, bossa nova, rock and Mexican music. Treinta Días includes \"Ice El Hielo,\" about immigration raids. It won the Grammy for Best Latin Rock, Urban or Alternative Album."
   },
   {
+    "id": "j-balvin-la-familia",
+    "title": "La Familia",
+    "artist": "J Balvin",
+    "releaseDate": "2013",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "J Balvin is a Colombian reggaeton singer from Medellín. La Familia was his first major-label album and helped bring Colombian reggaeton to a wider audience. It includes \"6 AM\" with Farruko and \"Ay Vamos\", which became big hits across Latin America."
+  },
+  {
+    "id": "arcangel-sentimiento-elegancia-y-maldad",
+    "title": "Sentimiento, Elegancia y Maldad",
+    "artist": "Arcángel",
+    "releaseDate": "2013",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Arcángel is an American reggaeton singer born in New York and raised in Puerto Rico, known as La Maravilla. Sentimiento, Elegancia y Maldad, named after the three parts of his personality, was his first solo studio album. It mixes reggaeton, R&B and Latin trap with romantic and boastful songs."
+  },
+  {
     "id": "carla-morrison-dejenme-llorar",
     "title": "Déjenme llorar",
     "artist": "Carla Morrison",
@@ -53367,6 +53467,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Shakira is a Colombian singer and songwriter from Barranquilla. Sale el Sol mixes romantic ballads, rock and dance music, sung mostly in Spanish. It includes \"Loca\" and \"Rabiosa\" and was a big success across Latin America and Europe, winning a Latin Grammy."
+  },
+  {
+    "id": "plan-b-house-of-pleasure",
+    "title": "House of Pleasure",
+    "artist": "Plan B",
+    "releaseDate": "2010",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Plan B are a Puerto Rican reggaeton duo made up of cousins Chencho Corleone and Maldy. House of Pleasure is full of romantic and sensual reggaeton songs. It includes \"Es un Secreto\" and helped make the duo one of the most popular acts in the genre."
   },
   {
     "id": "ana-tijoux-1977",
@@ -53549,6 +53659,16 @@ window.DJ_ALBUMS = [
     "history": "Juanes is a Colombian singer and guitarist from Medellín. La Vida... Es un Ratico mixes rock with Colombian rhythms and was a big success across Latin America and Europe. It includes \"Me Enamora\", one of his biggest hits, and won several Latin Grammy awards."
   },
   {
+    "id": "wisin-and-yandel-los-extraterrestres",
+    "title": "Los Extraterrestres",
+    "artist": "Wisin & Yandel",
+    "releaseDate": "2007",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wisin & Yandel are a Puerto Rican reggaeton duo, one of the most successful in the genre's history. Los Extraterrestres has a futuristic theme and mixes reggaeton with electronic sounds. It includes \"Sexy Movimiento\" and \"Ahora Es\", and won a Grammy for Best Latin Urban Album."
+  },
+  {
     "id": "don-omar-king-of-kings",
     "title": "King of Kings",
     "artist": "Don Omar",
@@ -53607,6 +53727,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Camila are a Mexican pop band founded by songwriter and producer Mario Domm. Todo Cambió, their debut album, is full of romantic ballads with emotional lyrics. It includes \"Abrázame\" and \"Todo Cambió\", and became one of the best-selling albums in Mexico."
+  },
+  {
+    "id": "hector-el-father-the-bad-boy",
+    "title": "The Bad Boy",
+    "artist": "Héctor el Father",
+    "releaseDate": "2006",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Héctor el Father is a Puerto Rican reggaeton singer who was one of the genre's biggest stars in the 2000s before leaving music to become a preacher. The Bad Boy was his debut solo album, with hard, street-style reggaeton. It includes \"Sola\", which became one of his best-known songs."
   },
   {
     "id": "wisin-and-yandel-pa-l-mundo",
