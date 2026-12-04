@@ -2719,6 +2719,26 @@ window.DJ_ALBUMS = [
     "history": "The Rolling Stones are an English rock band from London. Undercover is a dark, edgy album mixing rock with dance, reggae and hip-hop influences, with lyrics about violence and politics. It includes \"Undercover of the Night\", whose violent video was banned by some TV stations, and \"She Was Hot\"."
   },
   {
+    "id": "journey-frontiers",
+    "title": "Frontiers",
+    "artist": "Journey",
+    "releaseDate": "1983",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Journey are an American rock band from San Francisco, with singer Steve Perry and guitarist Neal Schon. Frontiers followed their huge album Escape and has a heavier, keyboard-driven sound. It includes \"Separate Ways (Worlds Apart)\" and \"Faithfully\"."
+  },
+  {
+    "id": "talking-heads-speaking-in-tongues",
+    "title": "Speaking in Tongues",
+    "artist": "Talking Heads",
+    "releaseDate": "1983",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Talking Heads were an American rock band from New York City led by David Byrne. Speaking in Tongues mixes art rock with funk and dance rhythms. It includes \"Burning Down the House\", their only top-ten hit in America, and \"This Must Be the Place (Naive Melody)\"."
+  },
+  {
     "id": "mission-of-burma-vs",
     "title": "Vs.",
     "artist": "Mission of Burma",
@@ -3959,6 +3979,16 @@ window.DJ_ALBUMS = [
     "history": "The Police were an English rock band from London made up of Sting, Andy Summers and Stewart Copeland. Outlandos d'Amour was their debut album and mixes punk energy with reggae rhythms. It includes \"Roxanne\", \"Can't Stand Losing You\" and \"So Lonely\"."
   },
   {
+    "id": "cheap-trick-heaven-tonight",
+    "title": "Heaven Tonight",
+    "artist": "Cheap Trick",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cheap Trick are an American rock band from Rockford, Illinois, with singer Robin Zander and guitarist Rick Nielsen. Heaven Tonight mixes power pop with hard rock. It includes \"Surrender\", one of their best-known songs, about a teenager whose parents turn out to be wilder than he thought."
+  },
+  {
     "id": "queen-news-of-the-world",
     "title": "News of the World",
     "artist": "Queen",
@@ -4719,6 +4749,16 @@ window.DJ_ALBUMS = [
     "history": "Aerosmith are an American rock band from Boston led by singer Steven Tyler and guitarist Joe Perry. Get Your Wings was their second album and their first with producer Jack Douglas. It includes \"Same Old Song and Dance\", \"Lord of the Thighs\" and a cover of \"Train Kept A-Rollin'\"."
   },
   {
+    "id": "lynyrd-skynyrd-second-helping",
+    "title": "Second Helping",
+    "artist": "Lynyrd Skynyrd",
+    "releaseDate": "1974",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Lynyrd Skynyrd were an American Southern rock band from Jacksonville, Florida, led by singer Ronnie Van Zant. Second Helping was produced by Al Kooper and includes \"Sweet Home Alabama\", a reply to Neil Young's songs criticizing the South. It also includes \"The Ballad of Curtis Loew\"."
+  },
+  {
     "id": "the-who-quadrophenia",
     "title": "Quadrophenia",
     "artist": "The Who",
@@ -4959,6 +4999,46 @@ window.DJ_ALBUMS = [
     "history": "The Rolling Stones are an English rock band from London. Goats Head Soup was mostly recorded in Kingston, Jamaica, and has a darker, more relaxed mood than their previous albums. It includes the ballad \"Angie\", a number-one hit in America, and \"Doo Doo Doo Doo Doo (Heartbreaker)\"."
   },
   {
+    "id": "the-allman-brothers-band-brothers-and-sisters",
+    "title": "Brothers and Sisters",
+    "artist": "The Allman Brothers Band",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Allman Brothers Band were an American Southern rock band from Macon, Georgia. Brothers and Sisters was their first album after the deaths of Duane Allman and bassist Berry Oakley. It includes \"Ramblin' Man\", their biggest hit, and the instrumental \"Jessica\", and reached number one in America."
+  },
+  {
+    "id": "zz-top-tres-hombres",
+    "title": "Tres Hombres",
+    "artist": "ZZ Top",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "ZZ Top are an American rock band from Houston, Texas, famous for their long beards and blues-rock. Tres Hombres was their breakthrough album, produced by Bill Ham. It includes \"La Grange\", with its famous boogie guitar riff, and \"Waitin' for the Bus\"."
+  },
+  {
+    "id": "bruce-springsteen-greetings-from-asbury-park-n-j",
+    "title": "Greetings from Asbury Park, N.J.",
+    "artist": "Bruce Springsteen",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bruce Springsteen is an American rock singer and songwriter from New Jersey. Greetings from Asbury Park, N.J. was his debut album, full of long, wordy songs influenced by Bob Dylan. It includes \"Blinded by the Light\", later a number-one hit for Manfred Mann's Earth Band, and \"Growin' Up\"."
+  },
+  {
+    "id": "bruce-springsteen-the-wild-the-innocent-and-the-e-street-shuffle",
+    "title": "The Wild, the Innocent & the E Street Shuffle",
+    "artist": "Bruce Springsteen",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bruce Springsteen is an American rock singer from New Jersey. His second album has long, jazzy, soulful songs about city life and young love, played with his E Street Band. It includes \"Rosalita (Come Out Tonight)\" and \"4th of July, Asbury Park (Sandy)\"."
+  },
+  {
     "id": "lou-reed-transformer",
     "title": "Transformer",
     "artist": "Lou Reed",
@@ -5127,6 +5207,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Edgar Winter Group was led by Edgar Winter, an American keyboardist and saxophonist from Texas and the brother of blues guitarist Johnny Winter. They Only Come Out at Night includes \"Frankenstein\", an instrumental with synthesizer that reached number one in the US, and \"Free Ride\"."
+  },
+  {
+    "id": "the-allman-brothers-band-eat-a-peach",
+    "title": "Eat a Peach",
+    "artist": "The Allman Brothers Band",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Allman Brothers Band were an American Southern rock band from Macon, Georgia. Eat a Peach was released after guitarist Duane Allman died in a motorcycle accident, mixing studio songs with live recordings. It includes \"Melissa\", \"Blue Sky\" and the long live jam \"Mountain Jam\"."
   },
   {
     "id": "david-bowie-hunky-dory",
@@ -5709,6 +5799,16 @@ window.DJ_ALBUMS = [
     "history": "The Band were a Canadian-American rock group who first backed Bob Dylan. Stage Fright was recorded on a stage in Woodstock, New York, and has songs about fame and stage nerves. It includes the title song and \"The Shape I'm In\", both sung by Rick Danko and Richard Manuel."
   },
   {
+    "id": "the-kinks-lola-versus-powerman-and-the-moneygoround-part-one",
+    "title": "Lola Versus Powerman and the Moneygoround, Part One",
+    "artist": "The Kinks",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Kinks were an English rock band from London led by Ray Davies. This concept album pokes fun at the music business, including managers, publishers and unions. It includes \"Lola\", a hit about a romantic encounter in a London club, and \"Apeman\"."
+  },
+  {
     "id": "the-rolling-stones-let-it-bleed",
     "title": "Let It Bleed",
     "artist": "The Rolling Stones",
@@ -5989,6 +6089,16 @@ window.DJ_ALBUMS = [
     "history": "Creedence Clearwater Revival were an American rock band from El Cerrito, California, led by John Fogerty. Bayou Country, their second album, has a swampy, Southern rock sound, although the band came from California. It includes \"Proud Mary\" and \"Born on the Bayou\"."
   },
   {
+    "id": "grateful-dead-live-dead",
+    "title": "Live/Dead",
+    "artist": "Grateful Dead",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grateful Dead were an American rock band from San Francisco led by guitarist Jerry Garcia. Live/Dead was recorded at concerts in San Francisco and captures their long, improvised jams. It opens with a twenty-three-minute version of \"Dark Star\", one of their most famous live pieces."
+  },
+  {
     "id": "the-rolling-stones-beggars-banquet",
     "title": "Beggars Banquet",
     "artist": "The Rolling Stones",
@@ -6257,6 +6367,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Cream were an English rock trio made up of Eric Clapton, Jack Bruce and Ginger Baker. Wheels of Fire is a double album with one studio disc and one live disc, and was the first double album to go platinum. It includes \"White Room\" and a live version of Robert Johnson's \"Crossroads\"."
+  },
+  {
+    "id": "the-doors-waiting-for-the-sun",
+    "title": "Waiting for the Sun",
+    "artist": "The Doors",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Doors were an American rock band from Los Angeles led by singer Jim Morrison. Waiting for the Sun, their third album, was their only number-one album in America. It includes \"Hello, I Love You\", a number-one single, and the anti-war song \"The Unknown Soldier\"."
   },
   {
     "id": "the-jimi-hendrix-experience-axis-bold-as-love",
@@ -6687,6 +6807,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cream were an English rock trio and one of the first supergroups, made up of Eric Clapton, Jack Bruce and Ginger Baker. Fresh Cream, their debut, mixes blues covers with original songs. It includes \"I Feel Free\" on some versions and \"Toad\", one of the first recorded rock drum solos."
+  },
+  {
+    "id": "the-who-a-quick-one",
+    "title": "A Quick One",
+    "artist": "The Who",
+    "releaseDate": "1966",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Who are an English rock band from London. A Quick One, their second album, has songs written by all four members. Its title track, \"A Quick One, While He's Away\", is a nine-minute mini-opera made of short song sections, an early step toward their rock opera Tommy."
   },
   {
     "id": "the-beatles-rubber-soul",
