@@ -46389,6 +46389,16 @@ window.DJ_ALBUMS = [
     "history": "Iron Monkey were an English sludge metal band from Nottingham, known for very slow, heavy and nasty riffs and screamed vocals. Our Problem was their second and final album with singer Johnny Morrow, who died in 2002. It was released by Earache Records and is now seen as a classic of British sludge metal."
   },
   {
+    "id": "metallica-garage-inc",
+    "title": "Garage Inc.",
+    "artist": "Metallica",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Metallica are an American heavy metal band from Los Angeles. Garage Inc. is a double album of cover songs, with one disc of new recordings and one collecting older covers they had released on EPs and B-sides. It includes their versions of \"Turn the Page\" by Bob Seger and \"Whiskey in the Jar\", which won a Grammy."
+  },
+  {
     "id": "deftones-around-the-fur",
     "title": "Around the Fur",
     "artist": "Deftones",
@@ -46839,6 +46849,26 @@ window.DJ_ALBUMS = [
     "history": "Vader are a Polish death metal band from Olsztyn, one of the first Eastern European metal bands to find success in the West. De Profundis has fast, precise riffs, pounding drums and a dark, heavy sound. It helped make them leaders of the strong Polish death metal scene alongside Behemoth and Decapitated."
   },
   {
+    "id": "iron-maiden-the-x-factor",
+    "title": "The X Factor",
+    "artist": "Iron Maiden",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Iron Maiden are an English heavy metal band from London led by bassist Steve Harris. The X Factor was their first album with singer Blaze Bayley, who replaced Bruce Dickinson. It has a dark, gloomy mood, partly reflecting Harris's divorce, and opens with the eleven-minute \"Sign of the Cross\"."
+  },
+  {
+    "id": "ozzy-osbourne-ozzmosis",
+    "title": "Ozzmosis",
+    "artist": "Ozzy Osbourne",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ozzy Osbourne was an English singer from Birmingham. Ozzmosis was made with guitarist Zakk Wylde and bassist Geezer Butler, his old bandmate from Black Sabbath. It reached the top five in America and includes \"Perry Mason\" and \"I Just Want You\"."
+  },
+  {
     "id": "korn-korn",
     "title": "Korn",
     "artist": "Korn",
@@ -47217,6 +47247,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Demigod are a Finnish death metal band from Salo, part of the early 1990s Finnish scene alongside bands like Amorphis and Convulse. Slumber of Sullen Eyes was their debut album, with heavy, doomy riffs, deep growls and dark melodies. It is considered one of the best Finnish death metal records."
+  },
+  {
+    "id": "black-sabbath-dehumanizer",
+    "title": "Dehumanizer",
+    "artist": "Black Sabbath",
+    "releaseDate": "1992",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Black Sabbath were an English heavy metal band from Birmingham. Dehumanizer reunited guitarist Tony Iommi with singer Ronnie James Dio, bassist Geezer Butler and drummer Vinny Appice, the lineup from Mob Rules. Its heavy, dark sound includes \"TV Crimes\", about corrupt television preachers."
   },
   {
     "id": "ozzy-osbourne-no-more-tears",
@@ -47989,6 +48029,16 @@ window.DJ_ALBUMS = [
     "history": "Kreator are a German thrash metal band from Essen and one of the big names of Teutonic thrash alongside Sodom and Destruction. Terrible Certainty was their third album and is tighter and more technical than their earlier records, while keeping their fast, ferocious sound. It includes \"Toxic Trace\" and \"Behind the Mirror\"."
   },
   {
+    "id": "overkill-taking-over",
+    "title": "Taking Over",
+    "artist": "Overkill",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Overkill are an American thrash metal band from New Jersey with singer Bobby \"Blitz\" Ellsworth and bassist D.D. Verni. Taking Over was their second album and their first for the major label Atlantic Records. Its fast, punk-influenced thrash includes \"Wrecking Crew\" and \"In Union We Stand\"."
+  },
+  {
     "id": "slayer-reign-in-blood",
     "title": "Reign in Blood",
     "artist": "Slayer",
@@ -48167,6 +48217,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Judas Priest are an English heavy metal band from Birmingham led by singer Rob Halford. Turbo added guitar synthesizers and a glossy, radio-friendly sound influenced by 1980s pop metal. It includes \"Turbo Lover\" and \"Parental Guidance\" and went platinum in America."
+  },
+  {
+    "id": "ozzy-osbourne-the-ultimate-sin",
+    "title": "The Ultimate Sin",
+    "artist": "Ozzy Osbourne",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ozzy Osbourne was an English singer from Birmingham, famous as the voice of Black Sabbath. The Ultimate Sin, his fourth solo album, has a polished, glossy 1980s metal sound with guitarist Jake E. Lee. It includes \"Shot in the Dark\", one of his biggest hits in America."
   },
   {
     "id": "celtic-frost-to-mega-therion",
@@ -48399,6 +48459,16 @@ window.DJ_ALBUMS = [
     "history": "Dio was the heavy metal band of singer Ronnie James Dio, who earlier sang with Rainbow and Black Sabbath. The Last in Line was their second album and includes the title song and \"We Rock\", with fantasy-themed lyrics and his powerful voice. It went platinum in America."
   },
   {
+    "id": "scorpions-love-at-first-sting",
+    "title": "Love at First Sting",
+    "artist": "Scorpions",
+    "releaseDate": "1984",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Scorpions are a German hard rock band from Hanover led by guitarist Rudolf Schenker and singer Klaus Meine. Love at First Sting became their biggest album in America. It includes \"Rock You Like a Hurricane\" and the ballad \"Still Loving You\"."
+  },
+  {
     "id": "mercyful-fate-melissa",
     "title": "Melissa",
     "artist": "Mercyful Fate",
@@ -48529,6 +48599,16 @@ window.DJ_ALBUMS = [
     "history": "Ozzy Osbourne was an English singer from Birmingham, famous as the voice of Black Sabbath. Bark at the Moon was his first album with guitarist Jake E. Lee, who joined after the death of Randy Rhoads. It includes the title track, with its werewolf-themed video, and \"So Tired\"."
   },
   {
+    "id": "def-leppard-pyromania",
+    "title": "Pyromania",
+    "artist": "Def Leppard",
+    "releaseDate": "1983",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Def Leppard are an English rock band from Sheffield. Pyromania was produced by Robert John \"Mutt\" Lange, who gave it a huge, polished sound with layered vocals. It includes \"Photograph\" and \"Rock of Ages\" and sold millions of copies in America."
+  },
+  {
     "id": "judas-priest-screaming-for-vengeance",
     "title": "Screaming for Vengeance",
     "artist": "Judas Priest",
@@ -48647,6 +48727,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Black Sabbath were an English heavy metal band from Birmingham. Mob Rules was their second album with American singer Ronnie James Dio and the first with drummer Vinny Appice. Its title track was first recorded for the animated film Heavy Metal, and the album also includes \"The Sign of the Southern Cross\"."
+  },
+  {
+    "id": "judas-priest-point-of-entry",
+    "title": "Point of Entry",
+    "artist": "Judas Priest",
+    "releaseDate": "1981",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Judas Priest are an English heavy metal band from Birmingham. Point of Entry was recorded in Ibiza and has a lighter, more radio-friendly hard rock sound than their previous album, British Steel. It includes \"Heading Out to the Highway\" and \"Hot Rockin'\"."
   },
   {
     "id": "motorhead-ace-of-spades",
@@ -48769,6 +48859,16 @@ window.DJ_ALBUMS = [
     "history": "Black Sabbath were an English heavy metal band from Birmingham. Never Say Die! was the last album by the original lineup before Ozzy Osbourne was fired. It mixes heavy riffs with jazzy, experimental moments and horns, and its title track reached the UK top thirty."
   },
   {
+    "id": "rainbow-long-live-rock-n-roll",
+    "title": "Long Live Rock 'n' Roll",
+    "artist": "Rainbow",
+    "releaseDate": "1978",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rainbow were a hard rock band led by guitarist Ritchie Blackmore, formerly of Deep Purple. Long Live Rock 'n' Roll was the last album with singer Ronnie James Dio. It includes the title song and \"Gates of Babylon\", which mixes heavy metal with Middle Eastern melodies and orchestra."
+  },
+  {
     "id": "judas-priest-sin-after-sin",
     "title": "Sin After Sin",
     "artist": "Judas Priest",
@@ -48817,6 +48917,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Black Sabbath are an English band from Birmingham who helped create heavy metal. Sabotage was recorded during legal fights with their former management, and that anger fills its heavy songs. It includes \"Symptom of the Universe\", with a riff often called an early thrash riff, and \"Hole in the Sky\"."
+  },
+  {
+    "id": "judas-priest-rocka-rolla",
+    "title": "Rocka Rolla",
+    "artist": "Judas Priest",
+    "releaseDate": "1974",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Judas Priest are an English heavy metal band from Birmingham. Rocka Rolla was their debut album, released on the small label Gull Records, and has a bluesy, psychedelic hard rock sound. It was produced by Rodger Bain, who had also produced Black Sabbath's first albums."
+  },
+  {
+    "id": "deep-purple-burn",
+    "title": "Burn",
+    "artist": "Deep Purple",
+    "releaseDate": "1974",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Deep Purple are an English rock band from Hertford. Burn was the first album with singer David Coverdale and bassist-singer Glenn Hughes, who added soul and funk influences. Its title track, with fast organ and guitar solos, is one of their best-known songs."
   },
   {
     "id": "black-sabbath-sabbath-bloody-sabbath",
@@ -48917,6 +49037,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Black Sabbath's debut was recorded in a single day and released on Friday the 13th. The band took their name from a Boris Karloff horror film, reasoning that if people paid to be scared at the movies, they might pay for scary music. The title track opens with rain, a church bell and a slow, menacing riff built on the tritone, a musical interval once called \"the devil's interval.\" It is often called the first heavy metal album."
+  },
+  {
+    "id": "deep-purple-deep-purple-in-rock",
+    "title": "Deep Purple in Rock",
+    "artist": "Deep Purple",
+    "releaseDate": "1970",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Deep Purple are an English rock band from Hertford, one of the pioneers of heavy metal. In Rock was their first album with singer Ian Gillan and bassist Roger Glover, and it introduced their loud, heavy sound. It includes \"Child in Time\", with Gillan's famous screams, and \"Speed King\"."
   },
   {
     "id": "blue-cheer-vincebus-eruptum",
