@@ -37909,6 +37909,16 @@ window.DJ_ALBUMS = [
     "history": "The Sword are a heavy metal band from Austin, Texas. Their debut Age of Winters mixes Black Sabbath-style doom riffs with fantasy lyrics about Norse gods and witches. Its song \"Freya\" appeared in the video game Guitar Hero II, which brought them many young fans."
   },
   {
+    "id": "ahab-the-call-of-the-wretched-sea",
+    "title": "The Call of the Wretched Sea",
+    "artist": "Ahab",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ahab are a German funeral doom band named after the captain in Herman Melville's novel Moby-Dick. The Call of the Wretched Sea is a concept album based on the book, with extremely slow, crushing riffs, deep growls and haunting clean singing. Its sense of vast, dark ocean depths made it a modern funeral doom classic."
+  },
+  {
     "id": "bullet-for-my-valentine-the-poison",
     "title": "The Poison",
     "artist": "Bullet for My Valentine",
@@ -38047,6 +38057,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Moonsorrow are a Finnish folk and black metal band from Helsinki, sung in Finnish, led by cousins Ville and Henri Sorvali. Verisäkeet, meaning blood verses, has five very long songs mixing black metal, folk melodies, choirs and nature sounds. Fans see it as one of the greatest pagan metal albums."
+  },
+  {
+    "id": "swallow-the-sun-ghosts-of-loss",
+    "title": "Ghosts of Loss",
+    "artist": "Swallow the Sun",
+    "releaseDate": "2005",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Swallow the Sun are a Finnish melodic doom metal band from Jyväskylä. Ghosts of Loss was their second album, mixing slow, sorrowful doom with death metal growls, soft clean singing and beautiful, mournful melodies. Its sad, wintry atmosphere made it one of the most praised doom albums of the 2000s."
   },
   {
     "id": "isis-panopticon",
@@ -38277,6 +38297,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Korpiklaani are a Finnish folk metal band from Lahti whose name means clan of the forest. Spirit of the Forest was their debut album, mixing metal guitars with accordion, fiddle and joik-style singing. They became famous for cheerful drinking songs and for bringing folk dance music into heavy metal."
+  },
+  {
+    "id": "epica-the-phantom-agony",
+    "title": "The Phantom Agony",
+    "artist": "Epica",
+    "releaseDate": "2003",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Epica are a Dutch symphonic metal band founded by guitarist Mark Jansen after he left After Forever. The Phantom Agony was their debut album, with singer Simone Simons, a full choir and orchestral arrangements alongside heavy guitars and growls. The band grew into one of the biggest names in symphonic metal."
   },
   {
     "id": "agalloch-the-mantle",
@@ -38739,6 +38769,16 @@ window.DJ_ALBUMS = [
     "history": "Acid King are an American stoner metal band from San Francisco, led by guitarist and singer Lori S. Busse Woods is named after a forest preserve in Illinois near where she grew up. The album has slow, heavy, fuzzy riffs and dreamy vocals and became a favorite of stoner and doom metal fans."
   },
   {
+    "id": "tristania-beyond-the-veil",
+    "title": "Beyond the Veil",
+    "artist": "Tristania",
+    "releaseDate": "1999",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tristania were a Norwegian gothic metal band from Stavanger who mixed operatic female vocals, growls and choirs with symphonic keyboards and heavy guitars. Beyond the Veil was their second album and is often seen as their best, with dramatic, layered songs that helped shape the symphonic gothic metal style."
+  },
+  {
     "id": "korn-follow-the-leader",
     "title": "Follow the Leader",
     "artist": "Korn",
@@ -39089,6 +39129,16 @@ window.DJ_ALBUMS = [
     "history": "Dark Funeral are a Swedish black metal band from Stockholm, known for extremely fast, relentless playing. The Secrets of the Black Arts was their debut album, full of blast-beat drumming and cold, buzzing guitar melodies. It became a classic of Swedish black metal and a model for very fast, aggressive bands."
   },
   {
+    "id": "theatre-of-tragedy-velvet-darkness-they-fear",
+    "title": "Velvet Darkness They Fear",
+    "artist": "Theatre of Tragedy",
+    "releaseDate": "1996",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Theatre of Tragedy were a Norwegian gothic metal band from Stavanger, known for contrasting a soft female voice with deep male growls, a style called beauty and the beast. Velvet Darkness They Fear has lyrics written in an old-fashioned style of English and slow, romantic and gloomy songs."
+  },
+  {
     "id": "dark-tranquillity-the-gallery",
     "title": "The Gallery",
     "artist": "Dark Tranquillity",
@@ -39207,6 +39257,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ved Buens Ende were a Norwegian band from Oslo with members who also played in Dodheimsgard and Aura Noir. Written in Waters, their only album, mixes black metal with jazz-like dissonant chords, clean vocals and odd rhythms. It became a key influence on avant-garde black metal."
+  },
+  {
+    "id": "skepticism-stormcrowfleet",
+    "title": "Stormcrowfleet",
+    "artist": "Skepticism",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Skepticism are a Finnish band from Riihimäki, often credited as one of the creators of funeral doom, the slowest style of doom metal. Stormcrowfleet was their debut album, with a church-like organ, very slow drums and deep, distant growls. Its solemn, mournful sound influenced many later bands."
+  },
+  {
+    "id": "the-gathering-mandylion",
+    "title": "Mandylion",
+    "artist": "The Gathering",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Gathering are a Dutch band from Oss who began as a death and doom metal band. Mandylion was their first album with singer Anneke van Giersbergen, whose clear, powerful voice changed their sound. It mixes heavy, atmospheric metal with dreamy moods and includes \"Strange Machines\", one of their best-known songs."
+  },
+  {
+    "id": "sentenced-amok",
+    "title": "Amok",
+    "artist": "Sentenced",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sentenced were a Finnish metal band from Oulu who began playing death metal and later turned to gloomy, melodic gothic rock. Amok was the last album with bassist and singer Taneli Jarva and mixes melodic death metal with catchy, rock-influenced riffs. It marked the turning point between their two styles."
   },
   {
     "id": "korn-korn",
