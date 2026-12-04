@@ -6909,6 +6909,16 @@ window.DJ_ALBUMS = [
     "history": "Jung Kook is a South Korean singer and the youngest member of BTS. Golden, his first solo album, is sung in English and mixes dance-pop with R&B. It includes \"Seven\" with Latto and \"Standing Next to You\", and made him one of the most-streamed solo K-pop artists."
   },
   {
+    "id": "lana-del-rey-did-you-know-that-there-s-a-tunnel-under-ocean-blvd",
+    "title": "Did You Know That There's a Tunnel Under Ocean Blvd",
+    "artist": "Lana Del Rey",
+    "releaseDate": "2023",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lana Del Rey is an American singer-songwriter from New York known for her dreamy, nostalgic style. This long album mixes piano ballads, gospel and hip-hop with personal lyrics about family, faith and legacy. It includes \"A&W\" and the title song, and features Jon Batiste and Father John Misty."
+  },
+  {
     "id": "taylor-swift-midnights",
     "title": "Midnights",
     "artist": "Taylor Swift",
@@ -8109,6 +8119,16 @@ window.DJ_ALBUMS = [
     "history": "Jess Glynne is an English singer from London who became famous singing on Clean Bandit's \"Rather Be\". Her debut album I Cry When I Laugh reached number one in the UK and includes \"Hold My Hand\" and \"Don't Be So Hard on Yourself\"."
   },
   {
+    "id": "florence-the-machine-how-big-how-blue-how-beautiful",
+    "title": "How Big, How Blue, How Beautiful",
+    "artist": "Florence + the Machine",
+    "releaseDate": "2015",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Florence + the Machine are an English band from London led by singer Florence Welch. How Big, How Blue, How Beautiful is a personal album about heartbreak, chaos and recovery, produced mostly by Markus Dravs. It includes \"Ship to Wreck\" and \"What Kind of Man\" and reached number one in the UK and America."
+  },
+  {
     "id": "charli-xcx-sucker",
     "title": "Sucker",
     "artist": "Charli XCX",
@@ -8589,6 +8609,16 @@ window.DJ_ALBUMS = [
     "history": "Zaz is a French singer from Tours with a raspy voice who sang in the streets of Montmartre in Paris. Her debut mixes French chanson with jazz, gypsy swing and pop. It includes \"Je veux\", a joyful song about wanting love and joy rather than money, which became a hit across Europe."
   },
   {
+    "id": "kylie-minogue-aphrodite",
+    "title": "Aphrodite",
+    "artist": "Kylie Minogue",
+    "releaseDate": "2010",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kylie Minogue is an Australian singer and actress from Melbourne. Aphrodite, made with executive producer Stuart Price, is a bright dance-pop album about love and joy. It includes \"All the Lovers\" and \"Get Outta My Way\" and reached number one in the UK."
+  },
+  {
     "id": "rihanna-rated-r",
     "title": "Rated R",
     "artist": "Rihanna",
@@ -8627,6 +8657,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Owl City is Adam Young, a musician from Owatonna, Minnesota, who made music in his parents' basement at night while working in a warehouse. Ocean Eyes includes \"Fireflies\", a dreamy electronic pop song that became a surprise number one in the US. Its innocent, sugary style made him popular online."
+  },
+  {
+    "id": "lily-allen-it-s-not-me-it-s-you",
+    "title": "It's Not Me, It's You",
+    "artist": "Lily Allen",
+    "releaseDate": "2009",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lily Allen is an English singer-songwriter from London. It's Not Me, It's You, her second album, moved from ska and reggae toward electro-pop, made with producer Greg Kurstin. It includes \"The Fear\", a UK number-one hit about fame and money, and \"Not Fair\"."
   },
   {
     "id": "beyonce-i-am-sasha-fierce",
@@ -9159,6 +9199,16 @@ window.DJ_ALBUMS = [
     "history": "Delta Goodrem is an Australian singer and actress from Sydney who first became known on the soap opera Neighbours. Innocent Eyes was her debut album and includes \"Born to Try\" and \"Lost Without You\". It spent many weeks at number one in Australia. Soon after its release she was diagnosed with cancer, from which she recovered."
   },
   {
+    "id": "amy-winehouse-frank",
+    "title": "Frank",
+    "artist": "Amy Winehouse",
+    "releaseDate": "2003",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Amy Winehouse was an English singer and songwriter from London, famous for her powerful, jazzy voice. Frank, her debut album, mixes jazz, soul and hip-hop with frank, witty lyrics about relationships. It includes \"Stronger Than Me\", which won an Ivor Novello Award, and \"In My Bed\"."
+  },
+  {
     "id": "justin-timberlake-justified",
     "title": "Justified",
     "artist": "Justin Timberlake",
@@ -9217,6 +9267,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Vanessa Carlton is a singer and pianist from Pennsylvania who studied ballet. Her debut album includes \"A Thousand Miles\", with its bright piano riff and a video of her playing piano while being pushed through the streets. The song was nominated for Grammys and later became famous again thanks to the comedy film White Chicks."
+  },
+  {
+    "id": "robbie-williams-escapology",
+    "title": "Escapology",
+    "artist": "Robbie Williams",
+    "releaseDate": "2002",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Robbie Williams is an English singer from Stoke-on-Trent, formerly a member of Take That. Escapology was recorded mostly in Los Angeles after he signed a very large record deal with EMI. It includes \"Feel\", one of his best-known songs, and reached number one in the UK."
   },
   {
     "id": "shakira-laundry-service",
@@ -10099,6 +10159,16 @@ window.DJ_ALBUMS = [
     "history": "Belinda Carlisle is an American singer from California who first found fame as the singer of the punk-pop band the Go-Go's. Runaway Horses includes \"Leave a Light On\", with slide guitar by George Harrison, and \"Summer Rain\". It was especially popular in Britain and Europe, where it produced several hit singles."
   },
   {
+    "id": "phil-collins-but-seriously",
+    "title": "...But Seriously",
+    "artist": "Phil Collins",
+    "releaseDate": "1989",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Phil Collins is an English singer, songwriter and drummer from London. ...But Seriously has more serious songs about social problems than his earlier pop albums. It includes \"Another Day in Paradise\", about homelessness, which won the Grammy for Record of the Year, and spent many weeks at number one in the UK."
+  },
+  {
     "id": "roxette-look-sharp",
     "title": "Look Sharp!",
     "artist": "Roxette",
@@ -10519,6 +10589,16 @@ window.DJ_ALBUMS = [
     "history": "Five Star were an English pop and R&B group of five siblings from the Pearson family of Romford, Essex, managed by their father. Silk & Steel includes \"System Addict\", \"Can't Wait Another Minute\" and \"Rain or Shine\" and reached number one in Britain. They were among the most popular British pop acts of the mid-1980s."
   },
   {
+    "id": "lionel-richie-dancing-on-the-ceiling",
+    "title": "Dancing on the Ceiling",
+    "artist": "Lionel Richie",
+    "releaseDate": "1986",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Lionel Richie is an American singer and songwriter from Tuskegee, Alabama, formerly of the Commodores. Dancing on the Ceiling followed his huge album Can't Slow Down. Its title song had a famous video where the dancers seem to dance on the ceiling, and it also includes \"Say You, Say Me\"."
+  },
+  {
     "id": "kate-bush-hounds-of-love",
     "title": "Hounds of Love",
     "artist": "Kate Bush",
@@ -10919,6 +10999,16 @@ window.DJ_ALBUMS = [
     "history": "Duran Duran are an English pop band from Birmingham, famous for their stylish music videos and the New Romantic look. Seven and the Ragged Tiger was their third album and includes \"The Reflex\", which reached number one in both Britain and America, and \"Union of the Snake\"."
   },
   {
+    "id": "billy-joel-an-innocent-man",
+    "title": "An Innocent Man",
+    "artist": "Billy Joel",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Billy Joel is an American singer and pianist from New York. An Innocent Man is a tribute to the doo-wop, soul and early rock music he loved as a teenager. It includes \"Uptown Girl\", inspired by model Christie Brinkley, and \"Tell Her About It\", a number-one hit in America."
+  },
+  {
     "id": "michael-jackson-thriller",
     "title": "Thriller",
     "artist": "Michael Jackson",
@@ -11259,6 +11349,16 @@ window.DJ_ALBUMS = [
     "history": "ABBA were a Swedish pop group from Stockholm, one of the best-selling acts in history. The Visitors was their last album before their long break, made as both couples in the band had divorced. It is darker and more serious than their earlier hits, with songs like \"One of Us\" and \"When All Is Said and Done\"."
   },
   {
+    "id": "phil-collins-face-value",
+    "title": "Face Value",
+    "artist": "Phil Collins",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Phil Collins is an English singer and drummer from London, also known as the drummer and singer of Genesis. Face Value, his first solo album, was written during his divorce. It includes \"In the Air Tonight\", famous for its huge drum break, and reached number one in the UK."
+  },
+  {
     "id": "miki-matsubara-pocket-park",
     "title": "Pocket Park",
     "artist": "Miki Matsubara",
@@ -11549,6 +11649,16 @@ window.DJ_ALBUMS = [
     "history": "Starbuck were an American pop band from Atlanta, Georgia. Their debut album includes the title song, a breezy, flirty love song that became a big hit. It is famous for having a marimba solo, which is very unusual in a pop hit. The song has stayed a favorite of soft-rock fans."
   },
   {
+    "id": "billy-joel-turnstiles",
+    "title": "Turnstiles",
+    "artist": "Billy Joel",
+    "releaseDate": "1976",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Billy Joel is an American singer, songwriter and pianist from New York. Turnstiles was made after he moved back to New York from Los Angeles, and many songs are about that return. It includes \"New York State of Mind\", \"Say Goodbye to Hollywood\" and \"Summer, Highland Falls\"."
+  },
+  {
     "id": "10cc-the-original-soundtrack",
     "title": "The Original Soundtrack",
     "artist": "10cc",
@@ -11627,6 +11737,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Barry Manilow is an American singer, songwriter and pianist from Brooklyn, who earlier wrote advertising jingles and worked as Bette Midler's piano player. Barry Manilow II includes \"Mandy\", a dramatic ballad that became his first number-one hit and launched his career as one of the biggest stars of 1970s soft pop."
+  },
+  {
+    "id": "elton-john-caribou",
+    "title": "Caribou",
+    "artist": "Elton John",
+    "releaseDate": "1974",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Elton John is an English singer and pianist from Pinner, Middlesex. Caribou was named after the Caribou Ranch studio in Colorado where it was recorded quickly between tours. It includes \"Don't Let the Sun Go Down on Me\", with backing vocals by members of the Beach Boys, and \"The Bitch Is Back\"."
   },
   {
     "id": "elton-john-goodbye-yellow-brick-road",
@@ -11877,6 +11997,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Dawn was an American pop group fronted by singer Tony Orlando, first formed in the studio with session singers. Candida includes the title song, a breezy hit about a girl with a dream, and \"Knock Three Times\", which became a number-one hit. The group later became Tony Orlando and Dawn and had their own TV show."
+  },
+  {
+    "id": "elton-john-tumbleweed-connection",
+    "title": "Tumbleweed Connection",
+    "artist": "Elton John",
+    "releaseDate": "1970",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Elton John is an English singer, pianist and composer who writes songs with lyricist Bernie Taupin. Tumbleweed Connection is a concept album inspired by the American Old West and Southern rock. It has no hit singles but is loved by fans for songs like \"Burn Down the Mission\" and \"Amoreena\"."
   },
   {
     "id": "scott-walker-scott-4",
