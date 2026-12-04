@@ -40436,7 +40436,7 @@ window.DJ_ALBUMS = [
     "genre": "Indie / Alternative",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "The House of Love were an English rock band from London led by singer Guy Chadwick. Their debut album was released on Creation Records and has a dreamy, jangling guitar sound. It includes \"Christine\" and \"Destroy the Heart\", and influenced later shoegaze and Britpop bands."
+    "history": "The House of Love were an English rock band from London led by singer Guy Chadwick. Their debut album was released on Creation Records and has a dreamy, jangling guitar sound. It includes \"Christine\" and \"Road\", and influenced later shoegaze and Britpop bands."
   },
   {
     "id": "the-cure-kiss-me-kiss-me-kiss-me",
@@ -40776,7 +40776,7 @@ window.DJ_ALBUMS = [
     "genre": "Indie / Alternative",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Bauhaus were an English rock band from Northampton led by singer Peter Murphy, one of the first gothic rock bands. In the Flat Field, their debut album, is dark, noisy and theatrical. It includes \"Double Dare\" and \"Dark Entries\", and helped create the sound of goth music."
+    "history": "Bauhaus were an English rock band from Northampton led by singer Peter Murphy, one of the first gothic rock bands. In the Flat Field, their debut album, is dark, noisy and theatrical. It includes \"Double Dare\" and the title track, and helped create the sound of goth music."
   },
   {
     "id": "post-malone-f-1-trillion",
