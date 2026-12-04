@@ -38569,6 +38569,16 @@ window.DJ_ALBUMS = [
     "history": "Lucy Dacus is an American singer and songwriter from Richmond, Virginia, and a member of boygenius. Home Video looks back on her childhood and teenage years, including church camp and first loves. It includes \"Hot & Heavy\" and \"VBS\", and was praised for its vivid, honest storytelling."
   },
   {
+    "id": "still-woozy-if-this-isn-t-nice-i-don-t-know-what-is",
+    "title": "If This Isn't Nice, I Don't Know What Is",
+    "artist": "Still Woozy",
+    "releaseDate": "2021",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Still Woozy is the project of Sven Gamsky, an American musician from Oakland, California, who first released songs online from his garage studio. His debut album mixes indie pop, funk and R&B with warm, playful sounds. It includes \"Pool\" and \"Rocky\"."
+  },
+  {
     "id": "taylor-swift-evermore",
     "title": "evermore",
     "artist": "Taylor Swift",
@@ -39257,6 +39267,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Julien Baker is an American singer and songwriter from Memphis, Tennessee. Turn Out the Lights, her second album, uses piano, guitar and strings to support very honest songs about mental health, faith and addiction. Its quiet power made it one of the most praised indie albums of its year."
+  },
+  {
+    "id": "phoenix-ti-amo",
+    "title": "Ti Amo",
+    "artist": "Phoenix",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Phoenix are a French indie pop band from Versailles led by singer Thomas Mars. Ti Amo has bright, romantic songs inspired by Italian disco and summer nights in Italy. It includes the title track and \"J-Boy\", and mixes English with lines in French and Italian."
+  },
+  {
+    "id": "alvvays-antisocialites",
+    "title": "Antisocialites",
+    "artist": "Alvvays",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Alvvays are a Canadian indie pop band from Toronto led by singer Molly Rankin. Antisocialites has dreamy, jangly guitar pop with sweet melodies and witty lyrics about love and loneliness. It includes \"In Undertow\" and \"Dreams Tonite\" and was praised as one of the best indie albums of its year."
   },
   {
     "id": "bon-iver-22-a-million",
@@ -40217,6 +40247,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "MGMT are an American band formed by Andrew VanWyngarden and Ben Goldwasser at Wesleyan University. After their hit debut, Congratulations surprised fans with strange, psychedelic songs and no obvious singles. It includes \"Siberian Breaks\", a twelve-minute song in many parts."
+  },
+  {
+    "id": "tame-impala-innerspeaker",
+    "title": "Innerspeaker",
+    "artist": "Tame Impala",
+    "releaseDate": "2010",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tame Impala is the project of Kevin Parker, an Australian musician from Perth who writes, plays and records most of the music himself. Innerspeaker, the debut album, was recorded at a remote beach house in Western Australia. Its fuzzy, psychedelic rock includes \"Solitude Is Bliss\"."
   },
   {
     "id": "the-xx-xx",
@@ -41579,6 +41619,16 @@ window.DJ_ALBUMS = [
     "history": "Cat Power is the stage name of Chan Marshall, an American singer and songwriter from Georgia. You Are Free has spare, haunting songs built on piano and guitar, with guests including Eddie Vedder and Dave Grohl. It includes \"He War\" and \"Good Woman\"."
   },
   {
+    "id": "brand-new-deja-entendu",
+    "title": "Deja Entendu",
+    "artist": "Brand New",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Brand New were an American rock band from Long Island, New York, led by Jesse Lacey. Deja Entendu moved away from pop-punk toward darker, more thoughtful emo and alternative rock. It includes \"The Quiet Things That No One Ever Knows\" and \"Sic Transit Gloria... Glory Fades\"."
+  },
+  {
     "id": "broken-social-scene-you-forgot-it-in-people",
     "title": "You Forgot It in People",
     "artist": "Broken Social Scene",
@@ -41909,6 +41959,16 @@ window.DJ_ALBUMS = [
     "history": "Starsailor are an English rock band from Wigan led by singer James Walsh, named after an album by Tim Buckley. Love Is Here, their debut album, has emotional songs led by piano and acoustic guitar. It includes \"Alcoholic\" and \"Good Souls\" and reached the British top five."
   },
   {
+    "id": "weezer-weezer-green-album",
+    "title": "Weezer (Green Album)",
+    "artist": "Weezer",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Weezer are an American rock band from Los Angeles led by Rivers Cuomo. Their third album, known as the Green Album, came after a long break and has short, catchy power-pop songs. It includes \"Hash Pipe\" and \"Island in the Sun\", which became one of their best-loved songs."
+  },
+  {
     "id": "radiohead-kid-a",
     "title": "Kid A",
     "artist": "Radiohead",
@@ -42137,6 +42197,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pavement were an American indie rock band from Stockton, California, led by Stephen Malkmus. Terror Twilight, their last album, was produced by Nigel Godrich, known for his work with Radiohead. Its smoother, more polished sound includes \"Spit on a Stranger\" and \"Carrot Rope\"."
+  },
+  {
+    "id": "the-get-up-kids-something-to-write-home-about",
+    "title": "Something to Write Home About",
+    "artist": "The Get Up Kids",
+    "releaseDate": "1999",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Get Up Kids are an American rock band from Kansas City. Something to Write Home About mixes punk energy with keyboards and heartfelt lyrics about love and growing up. It became one of the defining albums of late-1990s emo."
+  },
+  {
+    "id": "jimmy-eat-world-clarity",
+    "title": "Clarity",
+    "artist": "Jimmy Eat World",
+    "releaseDate": "1999",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jimmy Eat World are an American rock band from Mesa, Arizona. Clarity mixes emo and pop-punk with strings, electronic beats and long, dreamy songs. It sold poorly at first and the band was dropped by its label, but it grew into one of the most loved emo albums, ending with the sixteen-minute \"Goodbye Sky Harbor\"."
   },
   {
     "id": "silver-jews-american-water",
@@ -42999,6 +43079,16 @@ window.DJ_ALBUMS = [
     "history": "Guided by Voices are an American indie rock band from Dayton, Ohio, led by songwriter Robert Pollard. Alien Lanes packs twenty-eight short songs into about forty minutes, recorded cheaply at home. Its catchy, fuzzy lo-fi songs, including \"Motor Away\", made it a classic of 1990s indie rock."
   },
   {
+    "id": "jawbreaker-dear-you",
+    "title": "Dear You",
+    "artist": "Jawbreaker",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jawbreaker were an American punk band from San Francisco led by singer and guitarist Blake Schwarzenbach. Dear You, their only major-label album, has a cleaner sound that upset some punk fans at the time. Its emotional songs later made it one of the most influential albums for emo bands."
+  },
+  {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
     "title": "There's Nothing Wrong with Love",
     "artist": "Built to Spill",
@@ -43209,6 +43299,16 @@ window.DJ_ALBUMS = [
     "history": "Suede are an English band from London led by singer Brett Anderson. Dog Man Star is a dark, dramatic and romantic album, with lush, orchestral songs, made as guitarist Bernard Butler left the band. It includes \"The Wild Ones\" and \"Still Life\" and is seen by many as their masterpiece."
   },
   {
+    "id": "liz-phair-whip-smart",
+    "title": "Whip-Smart",
+    "artist": "Liz Phair",
+    "releaseDate": "1994",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Liz Phair is an American singer and songwriter from the Chicago area. Whip-Smart followed her acclaimed debut Exile in Guyville and has a cleaner, more polished sound. It includes \"Supernova\", which became her first hit on the American charts and earned a Grammy nomination."
+  },
+  {
     "id": "mazzy-star-so-tonight-that-i-might-see",
     "title": "So Tonight That I Might See",
     "artist": "Mazzy Star",
@@ -43417,6 +43517,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "James are an English rock band from Manchester led by singer Tim Booth. Laid was produced by Brian Eno and has a quieter, more acoustic sound. Its title song became their biggest hit in America and was later used in the American Pie films."
+  },
+  {
+    "id": "the-juliana-hatfield-three-become-what-you-are",
+    "title": "Become What You Are",
+    "artist": "The Juliana Hatfield Three",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Juliana Hatfield is an American singer and guitarist from Boston, formerly of the Blake Babies. Become What You Are, recorded with her trio, has catchy, crunchy guitar pop with honest lyrics. It includes \"My Sister\" and \"Spin the Bottle\", which was used in the film Reality Bites."
   },
   {
     "id": "r-e-m-automatic-for-the-people",
@@ -43929,6 +44039,16 @@ window.DJ_ALBUMS = [
     "history": "The House of Love were an English rock band from London led by singer Guy Chadwick. Their debut album was released on Creation Records and has a dreamy, jangling guitar sound. It includes \"Christine\" and \"Road\", and influenced later shoegaze and Britpop bands."
   },
   {
+    "id": "dinosaur-jr-bug",
+    "title": "Bug",
+    "artist": "Dinosaur Jr.",
+    "releaseDate": "1988",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dinosaur Jr. are an American rock band from Amherst, Massachusetts, led by guitarist J Mascis. Bug mixes very loud, distorted guitar solos with Mascis's lazy, drawling vocals. It includes \"Freak Scene\", one of the classic songs of American indie rock."
+  },
+  {
     "id": "the-cure-kiss-me-kiss-me-kiss-me",
     "title": "Kiss Me, Kiss Me, Kiss Me",
     "artist": "The Cure",
@@ -44027,6 +44147,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Sisters of Mercy are an English gothic rock band from Leeds led by singer Andrew Eldritch. Floodland was made after the band split, with Eldritch working with Patricia Morrison and producer Jim Steinman. It includes \"This Corrosion\", with a huge choir, and \"Lucretia My Reflection\"."
+  },
+  {
+    "id": "the-replacements-pleased-to-meet-me",
+    "title": "Pleased to Meet Me",
+    "artist": "The Replacements",
+    "releaseDate": "1987",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Replacements were an American rock band from Minneapolis led by singer and songwriter Paul Westerberg. Pleased to Meet Me was recorded in Memphis with producer Jim Dickinson. It includes \"Alex Chilton\", a tribute to the Big Star singer, and \"Can't Hardly Wait\", with horns and strings."
   },
   {
     "id": "the-smiths-the-queen-is-dead",
