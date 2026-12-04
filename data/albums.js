@@ -46669,6 +46669,16 @@ window.DJ_ALBUMS = [
     "history": "Steve Earle is an American singer-songwriter from Texas who mixes country, rock and folk. El Corazón was one of the albums made after his comeback from addiction and prison in the mid-1990s. It moves between bluegrass, rock and folk, and features guests including Emmylou Harris and the Del McCoury Band."
   },
   {
+    "id": "ricky-skaggs-bluegrass-rules",
+    "title": "Bluegrass Rules!",
+    "artist": "Ricky Skaggs",
+    "releaseDate": "1997",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ricky Skaggs is an American singer and mandolin player from Kentucky who was a country star in the 1980s. Bluegrass Rules! marked his return to bluegrass music with his band Kentucky Thunder. It has classic bluegrass songs played with great speed and skill and won a Grammy Award."
+  },
+  {
     "id": "leann-rimes-blue",
     "title": "Blue",
     "artist": "LeAnn Rimes",
@@ -46707,6 +46717,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Johnny Cash was an American country singer from Arkansas known as the Man in Black. Unchained was his second album with producer Rick Rubin, recorded with Tom Petty and the Heartbreakers as his backing band. It includes covers of Soundgarden's \"Rusty Cage\" and Beck's \"Rowboat\" and won a Grammy."
+  },
+  {
+    "id": "del-mccoury-the-cold-hard-facts",
+    "title": "The Cold Hard Facts",
+    "artist": "Del McCoury",
+    "releaseDate": "1996",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Del McCoury is an American bluegrass singer and guitarist who once played with Bill Monroe. The Cold Hard Facts features his band with his sons Ronnie on mandolin and Rob on banjo. His high, lonesome voice makes it a favorite of bluegrass fans."
   },
   {
     "id": "emmylou-harris-wrecking-ball",
@@ -46847,6 +46867,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lyle Lovett is an American singer-songwriter from Klein, Texas. I Love Everybody is made up mostly of songs he wrote years earlier, before his first record deal. Its witty, odd and sometimes dark songs include \"Fat Babies\" and \"Penguins\"."
+  },
+  {
+    "id": "ali-farka-toure-and-ry-cooder-talking-timbuktu",
+    "title": "Talking Timbuktu",
+    "artist": "Ali Farka Touré & Ry Cooder",
+    "releaseDate": "1994",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ali Farka Touré was a guitarist and singer from Mali whose music showed the links between West African music and American blues. Talking Timbuktu was recorded with American guitarist Ry Cooder in Los Angeles. Its gentle, hypnotic songs won a Grammy Award and introduced many listeners to Malian music."
   },
   {
     "id": "nanci-griffith-other-voices-other-rooms",
@@ -47349,6 +47379,16 @@ window.DJ_ALBUMS = [
     "history": "Lyle Lovett is an American singer-songwriter and actor from Texas. Lyle Lovett and His Large Band mixes country with big-band jazz, swing and blues. It won a Grammy and includes his playful cover of Tammy Wynette's \"Stand by Your Man\" and the jazzy \"Here I Am\"."
   },
   {
+    "id": "oumou-sangare-moussolou",
+    "title": "Moussolou",
+    "artist": "Oumou Sangaré",
+    "releaseDate": "1989",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Oumou Sangaré is a singer from Mali known as the Songbird of Wassoulou, a region in the south of the country. Moussolou, her debut album, mixes traditional Wassoulou music with modern sounds. Its songs speak out for women's rights and against forced marriage."
+  },
+  {
     "id": "k-d-lang-shadowland",
     "title": "Shadowland",
     "artist": "k.d. lang",
@@ -47427,6 +47467,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Leonard Cohen was a Canadian singer, songwriter and poet from Montreal, famous for his deep voice. I'm Your Man surprised fans with cheap synthesizers and drum machines, mixed with his dry humor. It includes \"First We Take Manhattan\", \"Everybody Knows\" and \"Tower of Song\", and revived his career."
+  },
+  {
+    "id": "toumani-diabate-kaira",
+    "title": "Kaira",
+    "artist": "Toumani Diabaté",
+    "releaseDate": "1988",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Toumani Diabaté is a musician from Mali who plays the kora, a West African harp with twenty-one strings. He comes from a long family line of griots, traditional musicians and storytellers. Kaira, his first solo album, is made of solo kora pieces of great beauty and skill."
   },
   {
     "id": "dolly-parton-linda-ronstadt-and-emmylou-harris-trio",
@@ -48089,6 +48139,16 @@ window.DJ_ALBUMS = [
     "history": "Jackson Browne is an American singer-songwriter born in Germany and raised in Los Angeles. The Pretender was made after the suicide of his wife, Phyllis Major, and is full of sad, thoughtful songs. It was produced by Jon Landau and includes \"Here Come Those Tears Again\" and the title song."
   },
   {
+    "id": "norman-blake-whiskey-before-breakfast",
+    "title": "Whiskey Before Breakfast",
+    "artist": "Norman Blake",
+    "releaseDate": "1976",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Norman Blake is an American guitarist and singer from Georgia who played with Johnny Cash, Bob Dylan and John Hartford. Whiskey Before Breakfast has old-time fiddle tunes and folk songs played on acoustic guitar. Its clean, flowing style made it a favorite of acoustic guitar players."
+  },
+  {
     "id": "bob-dylan-blood-on-the-tracks",
     "title": "Blood on the Tracks",
     "artist": "Bob Dylan",
@@ -48507,6 +48567,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jackson Browne is an American singer-songwriter raised in Los Angeles. For Everyman, his second album, includes his own version of \"Take It Easy\", a song he co-wrote with Glenn Frey that became the Eagles' first hit. It also includes \"These Days\" and features guests like David Crosby and Joni Mitchell."
+  },
+  {
+    "id": "dolly-parton-my-tennessee-mountain-home",
+    "title": "My Tennessee Mountain Home",
+    "artist": "Dolly Parton",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dolly Parton is an American singer, songwriter and actor from the Smoky Mountains of Tennessee. My Tennessee Mountain Home is a concept album about her childhood in a large, poor family in the mountains. It opens with a letter she wrote home after moving to Nashville."
   },
   {
     "id": "nick-drake-pink-moon",
@@ -48937,6 +49007,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Townes Van Zandt was an American singer-songwriter from Fort Worth, Texas, admired by many other songwriters. Delta Momma Blues is a quiet, sparse album recorded in New York. It includes \"Brand New Companion\" and \"Rake\", one of his darkest and most haunting songs."
+  },
+  {
+    "id": "kris-kristofferson-the-silver-tongued-devil-and-i",
+    "title": "The Silver Tongued Devil and I",
+    "artist": "Kris Kristofferson",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kris Kristofferson was an American singer, songwriter and actor from Texas, and a former Rhodes Scholar and Army pilot. The Silver Tongued Devil and I has thoughtful, poetic country songs. It includes \"Loving Her Was Easier (Than Anything I'll Ever Do Again)\", one of his most beautiful love songs."
+  },
+  {
+    "id": "john-hartford-aereo-plain",
+    "title": "Aereo-Plain",
+    "artist": "John Hartford",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "John Hartford was an American singer, songwriter, banjo player and fiddler who wrote \"Gentle on My Mind\". Aereo-Plain, made with musicians including Vassar Clements and Norman Blake, mixes old-time bluegrass with hippie humor and loose jams. It helped start the newgrass movement."
   },
   {
     "id": "cat-stevens-tea-for-the-tillerman",
@@ -49399,6 +49489,16 @@ window.DJ_ALBUMS = [
     "history": "Loretta Lynn was an American country singer from Butcher Hollow, Kentucky. Fist City is built around its title song, a bold warning to another woman to stay away from her husband. The song reached number one on the country chart, and the album shows her tough, honest songwriting."
   },
   {
+    "id": "tammy-wynette-d-i-v-o-r-c-e",
+    "title": "D-I-V-O-R-C-E",
+    "artist": "Tammy Wynette",
+    "releaseDate": "1968",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tammy Wynette was an American country singer from Mississippi known as the First Lady of Country Music. D-I-V-O-R-C-E includes its title song, in which a mother spells out words so her young son will not understand that his parents are splitting up. It was a number-one country hit."
+  },
+  {
     "id": "leonard-cohen-songs-of-leonard-cohen",
     "title": "Songs of Leonard Cohen",
     "artist": "Leonard Cohen",
@@ -49497,6 +49597,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Merle Haggard was an American country singer from Oildale, California, who spent time in San Quentin prison as a young man. Branded Man includes its title song, about an ex-convict who cannot escape his past, and \"I Threw Away the Rose\". Its raw, twangy sound helped create the Bakersfield style."
+  },
+  {
+    "id": "loretta-lynn-don-t-come-home-a-drinkin-with-lovin-on-your-mind",
+    "title": "Don't Come Home A-Drinkin' (With Lovin' on Your Mind)",
+    "artist": "Loretta Lynn",
+    "releaseDate": "1967",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Loretta Lynn was an American country singer from Butcher Hollow, Kentucky, a coal miner's daughter. This album's title song is a bold warning to a husband who comes home drunk. It became her first number-one country hit, and the album was a big success for a woman in country music."
   },
   {
     "id": "fred-neil-fred-neil",
@@ -49677,6 +49787,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jody Miller was an American singer, raised in Oklahoma, who moved between folk, pop and country. Queen of the House includes the title song, a playful answer to Roger Miller's hit \"King of the Road\", told from the view of a busy housewife. It became a hit and won her a Grammy for best female country vocal."
+  },
+  {
+    "id": "bill-monroe-bluegrass-instrumentals",
+    "title": "Bluegrass Instrumentals",
+    "artist": "Bill Monroe",
+    "releaseDate": "1965",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bill Monroe was an American mandolin player and singer from Kentucky, known as the Father of Bluegrass. His band the Blue Grass Boys gave the style its name. Bluegrass Instrumentals collects fast, exciting tunes without vocals, showing off mandolin, fiddle and banjo."
   },
   {
     "id": "shirley-collins-and-davy-graham-folk-roots-new-routes",
@@ -49907,6 +50027,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Jim Reeves was a singer from Texas known as Gentleman Jim for his smooth, velvety voice. The title song of this album, in which a man asks his girlfriend to send away the other man she's with, became a huge pop and country hit. His soft Nashville Sound made him popular around the world, especially in South Africa, Norway and Ireland."
+  },
+  {
+    "id": "johnny-cash-ride-this-train",
+    "title": "Ride This Train",
+    "artist": "Johnny Cash",
+    "releaseDate": "1960",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Cash was an American country singer from Arkansas. Ride This Train is a concept album that takes the listener on a train journey across America. Between songs, Cash tells stories about the people and places of different regions, including lumberjacks, miners and outlaws."
   },
   {
     "id": "marty-robbins-gunfighter-ballads-and-trail-songs",
