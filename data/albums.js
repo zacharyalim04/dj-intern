@@ -8929,6 +8929,16 @@ window.DJ_ALBUMS = [
     "history": "Dexys Midnight Runners were a band from Birmingham, England, led by Kevin Rowland. Too-Rye-Ay mixes soul with Irish folk fiddles and banjos. Its single \"Come On Eileen\" became a worldwide number one and is still played at parties and weddings."
   },
   {
+    "id": "hiroshi-sato-awakening",
+    "title": "Awakening",
+    "artist": "Hiroshi Sato",
+    "releaseDate": "1982",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hiroshi Sato was a Japanese keyboardist, singer and producer who played on many city pop records. Awakening is smooth, polished city pop with synthesizers, funk grooves and jazzy chords, and features vocals by Wendy Matthews. It became a cult favorite when city pop was rediscovered online."
+  },
+  {
     "id": "japan-tin-drum",
     "title": "Tin Drum",
     "artist": "Japan",
@@ -9007,6 +9017,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Men at Work were an Australian band led by Colin Hay. Their debut includes \"Down Under\", a funny, flute-filled song about Australians abroad, and \"Who Can It Be Now?\". Both topped the US chart, and the album spent 15 weeks at number one in America."
+  },
+  {
+    "id": "eiichi-ohtaki-a-long-vacation",
+    "title": "A Long Vacation",
+    "artist": "Eiichi Ohtaki",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Eiichi Ohtaki was a Japanese singer, songwriter and producer who was a member of the band Happy End. A Long Vacation mixes Phil Spector's wall of sound with American oldies and Japanese pop, and its cover shows a painting by Hiroshi Nagai. It became one of the most loved albums in Japanese pop history."
   },
   {
     "id": "miki-matsubara-pocket-park",
@@ -9109,6 +9129,16 @@ window.DJ_ALBUMS = [
     "history": "Boz Scaggs is a singer from Ohio who played with the Steve Miller Band. Silk Degrees mixes soft rock with soul and disco, backed by musicians who later formed Toto. Songs like \"Lowdown\" and \"Lido Shuffle\" made it a big hit, and it is a key album of what later came to be called yacht rock."
   },
   {
+    "id": "akiko-yano-japanese-girl",
+    "title": "Japanese Girl",
+    "artist": "Akiko Yano",
+    "releaseDate": "1976",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Akiko Yano is a Japanese singer and pianist who later worked with Yellow Magic Orchestra. Her debut Japanese Girl mixes Japanese folk melodies with pop, jazz and funk. Half of it was recorded in Los Angeles with members of the American band Little Feat."
+  },
+  {
     "id": "sparks-kimono-my-house",
     "title": "Kimono My House",
     "artist": "Sparks",
@@ -9147,6 +9177,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Haruomi Hosono was the bassist of the Japanese folk rock band Happy End and later co-founded Yellow Magic Orchestra. His first solo album, Hosono House, was recorded in his own wooden house in Sayama, outside Tokyo, giving it a relaxed, homemade feel. Inspired by American artists like James Taylor, it became a cornerstone of Japanese pop."
+  },
+  {
+    "id": "yumi-arai-hikoki-gumo",
+    "title": "Hikōki-gumo",
+    "artist": "Yumi Arai",
+    "releaseDate": "1973",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Yumi Arai, later known as Yumi Matsutoya or Yuming, is a Japanese singer-songwriter who began writing songs as a teenager. Her debut Hikōki-gumo was backed by the band Tin Pan Alley with Haruomi Hosono. Its title song, about a friend who died young, was later used in Studio Ghibli's film The Wind Rises."
   },
   {
     "id": "carpenters-a-song-for-you",
@@ -9299,6 +9339,36 @@ window.DJ_ALBUMS = [
     "history": "Margo Guryan studied jazz and classical music, and became a songwriter after hearing the Beach Boys' \"God Only Knows.\" Take a Picture is a delicate album of sunshine pop with soft vocals and baroque arrangements. She disliked performing and did not tour, so it sold little, but it was rediscovered decades later by collectors and indie musicians."
   },
   {
+    "id": "sagittarius-present-tense",
+    "title": "Present Tense",
+    "artist": "Sagittarius",
+    "releaseDate": "1968",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sagittarius was a studio project of producer Gary Usher, who worked with the Beach Boys, and singer-producer Curt Boettcher. Present Tense is lush sunshine pop with soft harmonies and psychedelic studio effects. Its single \"My World Fell Down\" features Glen Campbell and Bruce Johnston on vocals."
+  },
+  {
+    "id": "the-millennium-begin",
+    "title": "Begin",
+    "artist": "The Millennium",
+    "releaseDate": "1968",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Millennium were an American group led by producer Curt Boettcher. Begin, full of soft harmonies, studio tricks and sunshine pop melodies, was said to be the most expensive album Columbia Records had made at the time. It flopped, but it later became a cult classic."
+  },
+  {
+    "id": "van-dyke-parks-song-cycle",
+    "title": "Song Cycle",
+    "artist": "Van Dyke Parks",
+    "releaseDate": "1968",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Van Dyke Parks is an American composer and arranger who wrote lyrics for the Beach Boys' unfinished album Smile. Song Cycle, his first album, mixes American folk songs, show tunes and orchestral music with dense studio effects. It cost a lot to make and sold poorly, but is now seen as a masterpiece of baroque pop."
+  },
+  {
     "id": "the-free-design-kites-are-fun",
     "title": "Kites Are Fun",
     "artist": "The Free Design",
@@ -9307,6 +9377,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Free Design were siblings from the Dedrick family in New York who sang intricate jazz-influenced harmonies over sunny pop arrangements. Kites Are Fun, their debut, celebrates simple joys. They never had a hit, but their music was rediscovered in the 1990s by bands like Stereolab and was sampled by hip-hop and electronic artists."
+  },
+  {
+    "id": "the-left-banke-walk-away-renee-pretty-ballerina",
+    "title": "Walk Away Renée/Pretty Ballerina",
+    "artist": "The Left Banke",
+    "releaseDate": "1967",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Left Banke were a band from New York led by teenage keyboardist Michael Brown. Their debut mixes pop with harpsichord, strings and classical melodies, a style called baroque pop. \"Walk Away Renée\", written about a bandmate's girlfriend, became a hit and has been covered many times."
   },
   {
     "id": "the-beach-boys-pet-sounds",
@@ -9337,6 +9417,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Monkees were a band put together for a TV comedy show about a young rock group. Their first album, with songs by writers like Tommy Boyce and Bobby Hart, includes \"Last Train to Clarksville\". It topped the US chart for many weeks, and the band later fought to play their own instruments."
+  },
+  {
+    "id": "nancy-sinatra-boots",
+    "title": "Boots",
+    "artist": "Nancy Sinatra",
+    "releaseDate": "1966",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nancy Sinatra is an American singer and the daughter of Frank Sinatra. Boots was produced by Lee Hazlewood and includes \"These Boots Are Made for Walkin'\", with its sliding bass line, which reached number one in the US and UK. It made her a symbol of 1960s style."
   },
   {
     "id": "petula-clark-downtown",
@@ -9377,6 +9467,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Ronettes were a New York girl group led by Veronica Bennett, later Ronnie Spector. This album collects singles made with producer Phil Spector, using his \"Wall of Sound\" of many instruments recorded together. \"Be My Baby\", with its famous drum intro, is one of the most loved pop songs of the 1960s."
+  },
+  {
+    "id": "dionne-warwick-make-way-for-dionne-warwick",
+    "title": "Make Way for Dionne Warwick",
+    "artist": "Dionne Warwick",
+    "releaseDate": "1964",
+    "genre": "Pop",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Dionne Warwick is an American singer from New Jersey who began singing in church. Her partnership with songwriters Burt Bacharach and Hal David produced dozens of hits. Make Way for Dionne Warwick includes \"Walk On By\" and \"Reach Out for Me\", elegant pop songs with unusual chords and rhythms."
+  },
+  {
+    "id": "roy-orbison-in-dreams",
+    "title": "In Dreams",
+    "artist": "Roy Orbison",
+    "releaseDate": "1963",
+    "genre": "Pop",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Roy Orbison was an American singer from Texas famous for his dark sunglasses and his huge, operatic voice. In Dreams includes its dreamlike title track, which builds through many sections without repeating a chorus, and \"Blue Bayou\". His dramatic ballads influenced Bruce Springsteen and many others."
   },
   {
     "id": "clipse-let-god-sort-em-out",
