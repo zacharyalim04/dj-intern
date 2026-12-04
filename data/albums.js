@@ -43479,6 +43479,16 @@ window.DJ_ALBUMS = [
     "history": "Dolly Parton is an American country singer, songwriter and actress from Tennessee. Little Sparrow was the second of her bluegrass albums for the Sugar Hill label, mixing mountain music with her own songs. It includes a bluegrass cover of Collective Soul's \"Shine\", which won a Grammy."
   },
   {
+    "id": "rodney-crowell-the-houston-kid",
+    "title": "The Houston Kid",
+    "artist": "Rodney Crowell",
+    "releaseDate": "2001",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rodney Crowell is an American singer-songwriter from Houston, Texas. The Houston Kid is a personal album about growing up poor in Houston, with songs about his parents, violence and his brother. It includes \"I Walk the Line (Revisited)\" with Johnny Cash and \"Wandering Boy\"."
+  },
+  {
     "id": "emmylou-harris-red-dirt-girl",
     "title": "Red Dirt Girl",
     "artist": "Emmylou Harris",
@@ -43829,6 +43839,16 @@ window.DJ_ALBUMS = [
     "history": "Trisha Yearwood is an American country singer from Monticello, Georgia. Thinkin' About You was one of her most successful albums of the 1990s. Its title song and \"XXX's and OOO's (An American Girl)\", the theme song of a TV movie, both reached number one on the country chart."
   },
   {
+    "id": "steve-earle-train-a-comin",
+    "title": "Train a Comin'",
+    "artist": "Steve Earle",
+    "releaseDate": "1995",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Steve Earle is an American singer-songwriter from Texas. Train a Comin' was his comeback album after prison and addiction, recorded with acoustic bluegrass musicians including Peter Rowan and Norman Blake. It was nominated for a Grammy and includes \"Goodbye\" and a cover of the Beatles' \"I'm Looking Through You\"."
+  },
+  {
     "id": "robert-earl-keen-gringo-honeymoon",
     "title": "Gringo Honeymoon",
     "artist": "Robert Earl Keen",
@@ -43887,6 +43907,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Tim McGraw is an American country singer from Louisiana. Not a Moment Too Soon was his breakthrough album and the best-selling country album of 1994. It includes \"Don't Take the Girl\", a sad, emotional story song, and \"Down on the Farm\"."
+  },
+  {
+    "id": "lyle-lovett-i-love-everybody",
+    "title": "I Love Everybody",
+    "artist": "Lyle Lovett",
+    "releaseDate": "1994",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lyle Lovett is an American singer-songwriter from Klein, Texas. I Love Everybody is made up mostly of songs he wrote years earlier, before his first record deal. Its witty, odd and sometimes dark songs include \"Fat Babies\" and \"Penguins\"."
   },
   {
     "id": "nanci-griffith-other-voices-other-rooms",
@@ -44057,6 +44087,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Garth Brooks is an American country singer from Oklahoma and one of the best-selling solo artists in American history. The Chase mixes country with rock and gospel and has more serious songs about social issues. It includes \"We Shall Be Free\", about tolerance, and \"Somewhere Other Than the Night\", and debuted at number one."
+  },
+  {
+    "id": "guy-clark-boats-to-build",
+    "title": "Boats to Build",
+    "artist": "Guy Clark",
+    "releaseDate": "1992",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Guy Clark was an American singer-songwriter from Texas known for his carefully crafted songs. Boats to Build was his first album for Asylum Records and has a warm, acoustic sound. It includes the title song, about starting over, and \"Picasso's Mandolin\"."
   },
   {
     "id": "reba-mcentire-for-my-broken-heart",
@@ -44309,6 +44349,16 @@ window.DJ_ALBUMS = [
     "history": "James McMurtry is an American singer and songwriter from Texas, the son of novelist Larry McMurtry. Too Long in the Wasteland was his debut album, produced by John Mellencamp, who heard his tapes through a film project with his father. Its dark, detailed songs about small-town life won strong praise."
   },
   {
+    "id": "lyle-lovett-lyle-lovett-and-his-large-band",
+    "title": "Lyle Lovett and His Large Band",
+    "artist": "Lyle Lovett",
+    "releaseDate": "1989",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lyle Lovett is an American singer-songwriter and actor from Texas. Lyle Lovett and His Large Band mixes country with big-band jazz, swing and blues. It won a Grammy and includes his playful cover of Tammy Wynette's \"Stand by Your Man\" and the jazzy \"Here I Am\"."
+  },
+  {
     "id": "k-d-lang-shadowland",
     "title": "Shadowland",
     "artist": "k.d. lang",
@@ -44467,6 +44517,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Randy Travis is an American country singer from North Carolina with a deep, rich baritone that helped bring back traditional country. Always & Forever includes \"Forever and Ever, Amen\", a sweet love song that became a number-one hit and won awards. The album spent many weeks at the top of the country chart."
+  },
+  {
+    "id": "nanci-griffith-lone-star-state-of-mind",
+    "title": "Lone Star State of Mind",
+    "artist": "Nanci Griffith",
+    "releaseDate": "1987",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nanci Griffith was an American folk and country singer-songwriter from Texas. Lone Star State of Mind was her first major-label album and had a more polished country sound. It includes her version of Julie Gold's \"From a Distance\", later a huge hit for Bette Midler, and the title song."
   },
   {
     "id": "randy-travis-storms-of-life",
@@ -45199,6 +45259,16 @@ window.DJ_ALBUMS = [
     "history": "Waylon Jennings was an American country singer and guitarist from Littlefield, Texas, a leader of the outlaw country movement. Dreaming My Dreams was produced by Jack Clement and includes \"Are You Sure Hank Done It This Way\", a song questioning the Nashville music industry."
   },
   {
+    "id": "asleep-at-the-wheel-texas-gold",
+    "title": "Texas Gold",
+    "artist": "Asleep at the Wheel",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Asleep at the Wheel are an American western swing band led by Ray Benson, based in Austin, Texas. Texas Gold helped bring back the swinging country dance music of Bob Wills. It includes \"The Letter That Johnny Walker Read\", their biggest hit."
+  },
+  {
     "id": "dolly-parton-jolene",
     "title": "Jolene",
     "artist": "Dolly Parton",
@@ -45589,6 +45659,16 @@ window.DJ_ALBUMS = [
     "history": "Paul Simon is an American singer-songwriter from New Jersey, raised in Queens, New York, formerly of Simon & Garfunkel. His first solo album after the duo split mixes folk with reggae, jazz and Latin music. It includes \"Mother and Child Reunion\", recorded in Jamaica, and \"Me and Julio Down by the Schoolyard\"."
   },
   {
+    "id": "the-nitty-gritty-dirt-band-will-the-circle-be-unbroken",
+    "title": "Will the Circle Be Unbroken",
+    "artist": "The Nitty Gritty Dirt Band",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Nitty Gritty Dirt Band are an American country-folk band from California. Will the Circle Be Unbroken is a triple album recorded in Nashville with older country and bluegrass legends like Maybelle Carter, Roy Acuff, Doc Watson and Earl Scruggs. It helped connect young rock fans with traditional country music."
+  },
+  {
     "id": "dolly-parton-coat-of-many-colors",
     "title": "Coat of Many Colors",
     "artist": "Dolly Parton",
@@ -45849,6 +45929,16 @@ window.DJ_ALBUMS = [
     "history": "Carole King is an American singer-songwriter from New York who wrote many hits in the 1960s. Music was her follow-up to the huge album Tapestry and also reached number one in America. It includes \"Sweet Seasons\" and \"It's Going to Take Some Time\", and has a warm, relaxed soft rock sound."
   },
   {
+    "id": "townes-van-zandt-delta-momma-blues",
+    "title": "Delta Momma Blues",
+    "artist": "Townes Van Zandt",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Townes Van Zandt was an American singer-songwriter from Fort Worth, Texas, admired by many other songwriters. Delta Momma Blues is a quiet, sparse album recorded in New York. It includes \"Brand New Companion\" and \"Rake\", one of his darkest and most haunting songs."
+  },
+  {
     "id": "cat-stevens-tea-for-the-tillerman",
     "title": "Tea for the Tillerman",
     "artist": "Cat Stevens",
@@ -46007,6 +46097,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Anne Murray is a Canadian singer from Springhill, Nova Scotia, famous for her warm, low voice. Snowbird includes its title song, written by Canadian songwriter Gene MacLellan, which became a top-ten hit in America. The single made her the first Canadian solo woman to earn a gold record in America."
+  },
+  {
+    "id": "david-allan-coe-penitentiary-blues",
+    "title": "Penitentiary Blues",
+    "artist": "David Allan Coe",
+    "releaseDate": "1970",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "David Allan Coe is an American country singer from Akron, Ohio, part of the outlaw country movement. Penitentiary Blues was his debut album, a raw blues record based on his years in prison. It was released on a small label and shows the rough voice he later brought to country music."
   },
   {
     "id": "nick-drake-five-leaves-left",
