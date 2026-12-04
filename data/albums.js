@@ -13209,6 +13209,16 @@ window.DJ_ALBUMS = [
     "history": "Travis Scott is an American rapper and producer from Houston, Texas. Utopia was his first album in five years and features a long list of guests, including Drake, Beyoncé, The Weeknd and SZA. It debuted at number one in America and includes \"Meltdown\" and \"FE!N\" with Playboi Carti."
   },
   {
+    "id": "killer-mike-michael",
+    "title": "Michael",
+    "artist": "Killer Mike",
+    "releaseDate": "2023",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Killer Mike is an American rapper from Atlanta, Georgia, and one half of the duo Run the Jewels. Michael is a personal album about his life, faith and family. It won the Grammy for Best Rap Album, and includes \"Scientists & Engineers\" with André 3000 and Future, which also won a Grammy."
+  },
+  {
     "id": "metro-boomin-heroes-and-villains",
     "title": "Heroes & Villains",
     "artist": "Metro Boomin",
@@ -13307,6 +13317,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Jack Harlow is a rapper from Louisville, Kentucky, known for his relaxed, charming style. Come Home the Kids Miss You includes \"First Class\", built on a sample of Fergie's \"Glamorous\", which went straight to number one in the US. It features Drake, Pharrell and Justin Timberlake."
+  },
+  {
+    "id": "gunna-ds4ever",
+    "title": "DS4Ever",
+    "artist": "Gunna",
+    "releaseDate": "2022",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gunna is an American rapper from College Park, Georgia, known for his smooth, melodic flow. DS4Ever is the fourth part of his Drip Season series and debuted at number one in America. It includes \"Pushin P\" with Future and Young Thug, which made the phrase \"Pushin' P\" popular online."
   },
   {
     "id": "boldy-james-and-the-alchemist-bo-jackson",
@@ -13447,6 +13467,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Kanye West is an American rapper and producer from Chicago. Donda is named after his late mother, Donda West, and is a long, gospel-influenced album about faith, grief and family. It was previewed at listening events in huge stadiums and includes \"Hurricane\" with The Weeknd and Lil Baby."
+  },
+  {
+    "id": "polo-g-hall-of-fame",
+    "title": "Hall of Fame",
+    "artist": "Polo G",
+    "releaseDate": "2021",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Polo G is an American rapper from Chicago known for his emotional, storytelling lyrics. Hall of Fame, his third album, debuted at number one in America. It includes \"Rapstar\", his first number-one single, which also topped the Billboard Hot 100."
   },
   {
     "id": "playboi-carti-whole-lotta-red",
@@ -13687,6 +13717,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Lil Uzi Vert is an American rapper from Philadelphia known for colorful, energetic songs. Eternal Atake was delayed for years before its release and has a sci-fi theme about being abducted by aliens. It debuted at number one in America and includes \"Futsal Shuffle 2020\"."
+  },
+  {
+    "id": "benny-the-butcher-burden-of-proof",
+    "title": "Burden of Proof",
+    "artist": "Benny the Butcher",
+    "releaseDate": "2020",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Benny the Butcher is an American rapper from Buffalo, New York, and a member of the Griselda collective. Burden of Proof was produced entirely by Hit-Boy and is full of tough, detailed stories about his life in the drug trade. It includes \"Where Would I Be\" and features guests like Lil Wayne and Rick Ross."
   },
   {
     "id": "roddy-ricch-please-excuse-me-for-being-antisocial",
@@ -14039,6 +14079,26 @@ window.DJ_ALBUMS = [
     "history": "Black Thought is an American rapper from Philadelphia, the lead MC of the Roots. Streams of Thought, Vol. 1 is a short EP produced by 9th Wonder and the Soul Council. It was his first solo release, made after his famous ten-minute freestyle on the radio show Funkmaster Flex."
   },
   {
+    "id": "meek-mill-championships",
+    "title": "Championships",
+    "artist": "Meek Mill",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Meek Mill is an American rapper from Philadelphia. Championships was released shortly after he was freed from prison, where he had been sent for a probation violation that sparked a national debate about criminal justice. It includes \"Going Bad\" with Drake and debuted at number one in America."
+  },
+  {
+    "id": "lil-baby-harder-than-ever",
+    "title": "Harder Than Ever",
+    "artist": "Lil Baby",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lil Baby is an American rapper from Atlanta, Georgia. Harder Than Ever, his debut studio album, made him one of the biggest new stars in rap. It includes \"Yes Indeed\" with Drake and \"Drip Too Hard\" with Gunna, and debuted at number three in America."
+  },
+  {
     "id": "rapsody-laila-s-wisdom",
     "title": "Laila's Wisdom",
     "artist": "Rapsody",
@@ -14207,6 +14267,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Joey Bada$$ is an American rapper from Brooklyn, New York, who started the collective Pro Era. All-Amerikkkan Bada$$ is a political album about racism, police violence and America, released during the early Trump presidency. It includes \"Land of the Free\" and \"Temptation\"."
+  },
+  {
+    "id": "future-future",
+    "title": "Future",
+    "artist": "Future",
+    "releaseDate": "2017",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Future is an American rapper and singer from Atlanta, Georgia, known for his melodic, Auto-Tuned style. His self-titled fifth album was released one week before another album, HNDRXX, and both debuted at number one. It includes \"Mask Off\", built around a flute sample, which became one of his biggest hits."
+  },
+  {
+    "id": "big-k-r-i-t-4eva-is-a-mighty-long-time",
+    "title": "4eva Is a Mighty Long Time",
+    "artist": "Big K.R.I.T.",
+    "releaseDate": "2017",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Big K.R.I.T. is an American rapper and producer from Meridian, Mississippi. 4eva Is a Mighty Long Time is a double album divided into two sides of his personality: Big K.R.I.T., the confident rapper, and Justin Scott, the person behind him. It mixes Southern hip-hop with soul, gospel and jazz."
   },
   {
     "id": "danny-brown-atrocity-exhibition",
@@ -14389,6 +14469,16 @@ window.DJ_ALBUMS = [
     "history": "ScHoolboy Q is an American rapper from Los Angeles and a member of the group Black Hippy with Kendrick Lamar. Blank Face LP is a dark, gritty album about gang life in South Central Los Angeles. It features guests including Kanye West, Jadakiss, Vince Staples and Anderson .Paak."
   },
   {
+    "id": "post-malone-stoney",
+    "title": "Stoney",
+    "artist": "Post Malone",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Post Malone is an American rapper and singer from Syracuse, New York, raised in Texas. Stoney, his debut album, mixes hip-hop, R&B and pop with a laid-back, melancholy mood. It includes \"White Iverson\" and \"Congratulations\" with Quavo, and stayed on the Billboard 200 for years."
+  },
+  {
     "id": "travis-scott-rodeo",
     "title": "Rodeo",
     "artist": "Travis Scott",
@@ -14537,6 +14627,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Mac Miller was an American rapper from Pittsburgh. GO:OD AM was his first album for a major label, Warner Bros., and has a clearer, more focused sound. Its title refers to waking up early and starting fresh, and it includes \"Weekend\" with Miguel and \"100 Grandkids\"."
+  },
+  {
+    "id": "a-ap-rocky-at-long-last-a-ap",
+    "title": "At.Long.Last.A$AP",
+    "artist": "A$AP Rocky",
+    "releaseDate": "2015",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "A$AP Rocky is an American rapper from Harlem, New York, a member of the A$AP Mob collective. At.Long.Last.A$AP is a psychedelic album made partly in memory of his mentor A$AP Yams, who died before its release. It debuted at number one in America and includes \"L$D\" and \"Everyday\" with Rod Stewart and Miguel."
   },
   {
     "id": "j-cole-2014-forest-hills-drive",
@@ -14879,6 +14979,16 @@ window.DJ_ALBUMS = [
     "history": "Nas is an American rapper from Queensbridge, New York. Life Is Good is a mature, reflective album made after his divorce from singer Kelis, whose green wedding dress appears on the cover. Produced largely by No I.D. and Salaam Remi, it includes \"Daughters\" and a song with Amy Winehouse."
   },
   {
+    "id": "rick-ross-god-forgives-i-don-t",
+    "title": "God Forgives, I Don't",
+    "artist": "Rick Ross",
+    "releaseDate": "2012",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rick Ross is an American rapper from Miami, Florida, and the founder of Maybach Music Group. God Forgives, I Don't is a grand, luxurious album with guests like Jay-Z, Dr. Dre, Andre 3000 and Usher. It debuted at number one in America and includes \"Hold Me Back\"."
+  },
+  {
     "id": "drake-take-care",
     "title": "Take Care",
     "artist": "Drake",
@@ -14967,6 +15077,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Tyler, the Creator is an American rapper and producer from Los Angeles. Goblin, his first album for a label, is framed as a series of therapy sessions. It includes \"Yonkers\", whose famous black-and-white video shows him eating a cockroach, and it made Odd Future famous around the world."
+  },
+  {
+    "id": "wale-ambition",
+    "title": "Ambition",
+    "artist": "Wale",
+    "releaseDate": "2011",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wale is an American rapper from Washington, D.C., of Nigerian heritage. Ambition was his first album with Rick Ross's label Maybach Music Group. It includes \"Lotus Flower Bomb\" with Miguel, which was nominated for a Grammy, and \"Bad Girls Club\"."
   },
   {
     "id": "kanye-west-my-beautiful-dark-twisted-fantasy",
@@ -15077,6 +15197,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Waka Flocka Flame is a rapper from Atlanta who was signed to Gucci Mane's label. Flockaveli is loud and aggressive, with booming beats mostly made by producer Lex Luger. Songs like \"Hard in da Paint\" and \"No Hands\" made it a huge influence on trap music."
+  },
+  {
+    "id": "kid-cudi-man-on-the-moon-ii-the-legend-of-mr-rager",
+    "title": "Man on the Moon II: The Legend of Mr. Rager",
+    "artist": "Kid Cudi",
+    "releaseDate": "2010",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kid Cudi is an American rapper, singer and actor from Cleveland, Ohio. Man on the Moon II is a darker sequel to his debut, with songs about depression, drugs and loneliness. It includes \"Erase Me\" with Kanye West and \"Mr. Rager\"."
   },
   {
     "id": "gucci-mane-the-state-vs-radric-davis",
