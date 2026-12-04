@@ -29516,7 +29516,7 @@ window.DJ_ALBUMS = [
     "genre": "Indie / Alternative",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "Gruff Rhys is a Welsh singer and songwriter from Bethesda, the leader of Super Furry Animals. Candylion was his second solo album and is gentle, playful and folk-pop, with songs in English, Welsh and Spanish. It includes the fourteen-minute \"Skylon!\", a story song about stopping a hijacked plane."
+    "history": "Gruff Rhys is a Welsh singer and songwriter from Bethesda, the leader of Super Furry Animals. Candylion was his second solo album and is gentle, playful and folk-pop, with songs in English, Welsh and Spanish. It includes the fourteen-minute \"Skylon!\", a story song about a passenger who stops a bomb on a plane."
   },
   {
     "id": "joanna-newsom-ys",
@@ -30156,7 +30156,7 @@ window.DJ_ALBUMS = [
     "genre": "Indie / Alternative",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "British Sea Power are an English rock band from Brighton, originally from Cumbria and Kendal, known for stages decorated with birds and branches. Their debut album mixes noisy post-punk with grand, romantic songs about nature, history and Britain. Critics praised its odd humor and big, soaring guitar sound."
+    "history": "British Sea Power are an English rock band based in Brighton, formed by friends from Kendal in Cumbria, known for stages decorated with birds and branches. Their debut album mixes noisy post-punk with grand, romantic songs about nature, history and Britain. Critics praised its odd humor and big, soaring guitar sound."
   },
   {
     "id": "broken-social-scene-you-forgot-it-in-people",
