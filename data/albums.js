@@ -22609,6 +22609,16 @@ window.DJ_ALBUMS = [
     "history": "Johnny Gill was a singer from Washington, D.C., with a powerful, gospel-trained voice. He had just joined New Edition when he released this solo album, produced by Jimmy Jam and Terry Lewis and by L.A. Reid and Babyface. \"Rub You the Right Way\" and \"My, My, My\" made it a success."
   },
   {
+    "id": "ralph-tresvant-ralph-tresvant",
+    "title": "Ralph Tresvant",
+    "artist": "Ralph Tresvant",
+    "releaseDate": "1990",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ralph Tresvant is an American R&B singer from Boston and a lead singer of New Edition. His debut solo album was produced largely by Jimmy Jam and Terry Lewis. It includes \"Sensitivity\", a smooth new jack swing song that reached number one on the R&B charts."
+  },
+  {
     "id": "janet-jackson-rhythm-nation-1814",
     "title": "Rhythm Nation 1814",
     "artist": "Janet Jackson",
@@ -22647,6 +22657,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "John Lee Hooker was an American blues singer and guitarist from Mississippi who became famous in Detroit with his hypnotic boogie style. The Healer was a comeback album late in his life, with guests including Carlos Santana, Bonnie Raitt and Robert Cray. His duet with Raitt, \"I'm in the Mood\", won a Grammy."
+  },
+  {
+    "id": "regina-belle-stay-with-me",
+    "title": "Stay with Me",
+    "artist": "Regina Belle",
+    "releaseDate": "1989",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Regina Belle is an American R&B singer from New Jersey with a powerful, jazz-influenced voice. Stay with Me, her second album, includes \"Baby Come to Me\" and \"Make It Like It Was\", both number-one R&B hits, and it made her one of the leading soul singers of her time."
   },
   {
     "id": "new-edition-heart-break",
@@ -22779,6 +22799,26 @@ window.DJ_ALBUMS = [
     "history": "Stevie Wonder is an American singer, songwriter and multi-instrumentalist from Michigan, blind since infancy. Characters was made with synthesizers and drum machines in his own studio. It includes \"Skeletons\" and \"Get It\", a duet with Michael Jackson, and reached number one on the R&B album chart."
   },
   {
+    "id": "angela-winbush-sharp",
+    "title": "Sharp",
+    "artist": "Angela Winbush",
+    "releaseDate": "1987",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Angela Winbush is an American singer, songwriter and producer from St. Louis who first became known in the duo René & Angela. Sharp, her debut solo album, which she wrote and produced herself, includes the ballad \"Angel\", a number-one R&B hit."
+  },
+  {
+    "id": "pebbles-pebbles",
+    "title": "Pebbles",
+    "artist": "Pebbles",
+    "releaseDate": "1987",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pebbles is an American R&B singer from Oakland, California. Her debut album mixes R&B with pop and new jack swing beats. It includes \"Girlfriend\", produced by L.A. Reid and Babyface, and \"Mercedes Boy\", both big hits on the pop and R&B charts."
+  },
+  {
     "id": "anita-baker-rapture",
     "title": "Rapture",
     "artist": "Anita Baker",
@@ -22849,6 +22889,16 @@ window.DJ_ALBUMS = [
     "history": "Prince was an American singer and multi-instrumentalist from Minneapolis. Parade was the soundtrack to Under the Cherry Moon, a black-and-white film he directed and starred in. It was the last album credited with his band the Revolution and includes \"Kiss\", a number-one hit in America."
   },
   {
+    "id": "phyllis-hyman-living-all-alone",
+    "title": "Living All Alone",
+    "artist": "Phyllis Hyman",
+    "releaseDate": "1986",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Phyllis Hyman was an American soul and jazz singer from Philadelphia with a rich, deep voice. Living All Alone was recorded for Philadelphia International Records and has smooth, emotional ballads. Its title track and \"Old Friend\" are among her most loved songs."
+  },
+  {
     "id": "freddie-jackson-rock-me-tonight",
     "title": "Rock Me Tonight",
     "artist": "Freddie Jackson",
@@ -22907,6 +22957,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Morris Day is an American singer from Minneapolis, the leader of the band the Time, made famous in Prince's film Purple Rain. Color of Success was his first solo album after leaving the Time. It includes \"The Oak Tree\", a funky dance song in his playful, cocky style."
+  },
+  {
+    "id": "cherrelle-high-priority",
+    "title": "High Priority",
+    "artist": "Cherrelle",
+    "releaseDate": "1985",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cherrelle is an American R&B singer from Los Angeles. High Priority was produced by Jimmy Jam and Terry Lewis, known for their work with Janet Jackson. It includes \"Saturday Love\", a duet with Alexander O'Neal that became one of her best-known songs."
   },
   {
     "id": "chaka-khan-i-feel-for-you",
@@ -23307,6 +23367,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Kool & the Gang are an American funk band from Jersey City, New Jersey. Celebrate! was produced by Eumir Deodato and features singer James \"J.T.\" Taylor. It includes \"Celebration\", a number-one hit in America that became one of the most famous party songs ever."
+  },
+  {
+    "id": "george-benson-give-me-the-night",
+    "title": "Give Me the Night",
+    "artist": "George Benson",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "George Benson is an American jazz guitarist and singer from Pittsburgh. Give Me the Night was produced by Quincy Jones and mixes smooth jazz, soul and disco. Its title track became one of his biggest hits, and the album won several Grammy Awards."
   },
   {
     "id": "sister-sledge-we-are-family",
@@ -24309,6 +24379,16 @@ window.DJ_ALBUMS = [
     "history": "The O'Jays are an American soul group from Canton, Ohio. Ship Ahoy was produced by Kenny Gamble and Leon Huff in Philadelphia. It includes \"For the Love of Money\", with its famous bass line, and \"Put Your Hands Together\", while its title track describes the horror of slave ships."
   },
   {
+    "id": "gladys-knight-and-the-pips-neither-one-of-us",
+    "title": "Neither One of Us",
+    "artist": "Gladys Knight & the Pips",
+    "releaseDate": "1973",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gladys Knight & the Pips were an American soul group from Atlanta led by Gladys Knight. Neither One of Us was their last album for Motown before they moved to Buddah Records. Its title track, \"Neither One of Us (Wants to Be the First to Say Goodbye)\", was a big hit."
+  },
+  {
     "id": "stevie-wonder-talking-book",
     "title": "Talking Book",
     "artist": "Stevie Wonder",
@@ -24929,6 +25009,16 @@ window.DJ_ALBUMS = [
     "history": "The Jackson 5 were an American family band from Gary, Indiana, led by young Michael Jackson. Third Album was released in the same year as their first two albums. It includes \"I'll Be There\", a gentle ballad that became one of Motown's biggest hits, and \"Mama's Pearl\"."
   },
   {
+    "id": "the-temptations-psychedelic-shack",
+    "title": "Psychedelic Shack",
+    "artist": "The Temptations",
+    "releaseDate": "1970",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Temptations are an American vocal group from Detroit who recorded for Motown. Psychedelic Shack, produced by Norman Whitfield, mixes their smooth harmonies with rock guitars and funky, trippy sounds. It includes the title track and the protest song \"War\", later a hit for Edwin Starr."
+  },
+  {
     "id": "roberta-flack-first-take",
     "title": "First Take",
     "artist": "Roberta Flack",
@@ -25117,6 +25207,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Stevie Wonder is an American singer from Michigan who became a Motown star as a child. For Once in My Life shows him growing as a songwriter at eighteen. It includes his joyful version of the title song and \"My Cherie Amour\", which he co-wrote."
+  },
+  {
+    "id": "otis-redding-the-dock-of-the-bay",
+    "title": "The Dock of the Bay",
+    "artist": "Otis Redding",
+    "releaseDate": "1968",
+    "genre": "R&B / Soul",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Otis Redding was an American soul singer from Georgia with a raw, passionate voice. The Dock of the Bay was released after he died in a plane crash in December 1967. Its title song, \"(Sittin' On) The Dock of the Bay\", recorded just days before his death, became his only number-one hit in America."
+  },
+  {
+    "id": "etta-james-tell-mama",
+    "title": "Tell Mama",
+    "artist": "Etta James",
+    "releaseDate": "1968",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Etta James was an American blues and soul singer from Los Angeles with a powerful, gritty voice. Tell Mama was recorded at FAME Studios in Muscle Shoals, Alabama, giving her a tougher Southern soul sound. It includes the title track and \"I'd Rather Go Blind\", one of her most famous ballads."
   },
   {
     "id": "aretha-franklin-i-never-loved-a-man-the-way-i-love-you",
@@ -25359,6 +25469,16 @@ window.DJ_ALBUMS = [
     "history": "Otis Redding was an American soul singer from Georgia who recorded for Stax Records in Memphis. Complete & Unbelievable: The Otis Redding Dictionary of Soul was the last studio album released in his lifetime. It includes his intense version of \"Try a Little Tenderness\" and \"Fa-Fa-Fa-Fa-Fa (Sad Song)\"."
   },
   {
+    "id": "ike-and-tina-turner-river-deep-mountain-high",
+    "title": "River Deep – Mountain High",
+    "artist": "Ike & Tina Turner",
+    "releaseDate": "1966",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ike & Tina Turner were an American R&B duo known for their explosive live shows. The title track was produced by Phil Spector with his huge Wall of Sound. It was a big hit in the United Kingdom but surprisingly flopped in America, and it is now seen as a classic."
+  },
+  {
     "id": "otis-redding-otis-blue-otis-redding-sings-soul",
     "title": "Otis Blue: Otis Redding Sings Soul",
     "artist": "Otis Redding",
@@ -25499,6 +25619,16 @@ window.DJ_ALBUMS = [
     "history": "The Drifters were an American vocal group from New York whose lineup changed many times, featuring singers like Clyde McPhatter and Ben E. King. Under the Boardwalk includes the title song, a breezy summer song about romance at the beach, and \"On Broadway\". It is one of the classic soul-pop records of the 1960s."
   },
   {
+    "id": "otis-redding-pain-in-my-heart",
+    "title": "Pain in My Heart",
+    "artist": "Otis Redding",
+    "releaseDate": "1964",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Otis Redding was an American soul singer from Macon, Georgia, who recorded for Stax and Volt Records in Memphis. Pain in My Heart was his debut album. It includes \"These Arms of Mine\", the slow, pleading ballad that first made him known."
+  },
+  {
     "id": "sam-cooke-night-beat",
     "title": "Night Beat",
     "artist": "Sam Cooke",
@@ -25637,6 +25767,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Howlin' Wolf was a blues singer from Mississippi famous for his huge size and powerful, growling voice. Moanin' in the Moonlight collects singles from Chess Records, including \"Smokestack Lightnin'\" and \"Evil\". His raw sound influenced the Rolling Stones, Led Zeppelin and many others."
+  },
+  {
+    "id": "ray-charles-the-genius-of-ray-charles",
+    "title": "The Genius of Ray Charles",
+    "artist": "Ray Charles",
+    "releaseDate": "1959",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ray Charles was an American singer and pianist from Georgia who helped create soul music. The Genius of Ray Charles has one side with a swinging big band and one side of ballads with strings. It includes \"Let the Good Times Roll\" and showed he could sing any style."
   },
   {
     "id": "ray-charles-ray-charles",
