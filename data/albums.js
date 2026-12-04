@@ -31549,6 +31549,56 @@ window.DJ_ALBUMS = [
     "history": "Eels are an American rock band from Los Angeles led by Mark Oliver Everett, known as E. Beautiful Freak was their debut album, mixing sad, personal lyrics with hip-hop beats, samples and catchy melodies. Its single \"Novocaine for the Soul\" became an alternative radio hit and a bigger hit in Britain."
   },
   {
+    "id": "ash-1977",
+    "title": "1977",
+    "artist": "Ash",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ash are a rock band from Downpatrick, Northern Ireland, who became famous while still teenagers. 1977, named after the year two of them were born and the year Star Wars came out, is full of loud, catchy power-pop songs like \"Girl from Mars\", \"Kung Fu\" and \"Goldfinger\". It went to number one in Britain."
+  },
+  {
+    "id": "the-brian-jonestown-massacre-take-it-from-the-man",
+    "title": "Take It from the Man!",
+    "artist": "The Brian Jonestown Massacre",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Brian Jonestown Massacre are an American psychedelic rock band from San Francisco led by the unpredictable Anton Newcombe. Take It from the Man! is a tribute to 1960s British rock, especially the Rolling Stones. The band was later the subject of the documentary Dig!, which showed their chaotic rivalry with the Dandy Warhols."
+  },
+  {
+    "id": "ocean-colour-scene-moseley-shoals",
+    "title": "Moseley Shoals",
+    "artist": "Ocean Colour Scene",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ocean Colour Scene are an English rock band from Birmingham, with a classic 1960s-influenced sound. Moseley Shoals, named after an area of Birmingham and the famous Muscle Shoals studios, includes \"The Riverboat Song\" and \"The Day We Caught the Train\". It was a huge success in Britain during the Britpop era."
+  },
+  {
+    "id": "the-bluetones-expecting-to-fly",
+    "title": "Expecting to Fly",
+    "artist": "The Bluetones",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Bluetones were an English indie band from Hounslow in west London, known for jangly guitars and laid-back, witty songs. Expecting to Fly was their debut album and includes \"Slight Return\", a big hit. The album reached number one in Britain, briefly knocking Oasis from the top during the height of Britpop."
+  },
+  {
+    "id": "placebo-placebo",
+    "title": "Placebo",
+    "artist": "Placebo",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Placebo are a rock band formed in London by singer Brian Molko and bassist Stefan Olsdal. Their debut album mixes loud, glam-influenced guitar rock with dark, edgy lyrics about sex, drugs and identity. It includes \"Nancy Boy\" and \"Teenage Angst\", and David Bowie became an early supporter of the band."
+  },
+  {
     "id": "pulp-different-class",
     "title": "Different Class",
     "artist": "Pulp",
@@ -31637,6 +31687,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Flying Saucer Attack were a band from Bristol, England, led by David Pearce, who called their style rural psychedelia. Further mixes soft folk songs with clouds of guitar feedback and drone, recorded at home on simple equipment. It is a cult favorite of lo-fi and drone fans."
+  },
+  {
+    "id": "gene-olympian",
+    "title": "Olympian",
+    "artist": "Gene",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gene were an English band from London led by singer Martin Rossiter, often compared to the Smiths for their jangly guitars and dramatic, romantic lyrics. Olympian was their debut album and includes the title track and \"Sleep Well Tonight\". It won them the Brit Award for best newcomer and a loyal fan base."
   },
   {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
@@ -31809,6 +31869,16 @@ window.DJ_ALBUMS = [
     "history": "Disco Inferno were an English band from Essex who connected their guitars and drums to samplers, so each note could trigger sounds like breaking glass, running water or crowds. D.I. Go Pop, released by Rough Trade, sounds like a wall of collapsing noise over sad pop songs. It was ignored at the time and is now seen as a post-rock landmark."
   },
   {
+    "id": "echobelly-everyone-s-got-one",
+    "title": "Everyone's Got One",
+    "artist": "Echobelly",
+    "releaseDate": "1994",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Echobelly were an English band from London, led by singer Sonya Madan, who was born in India. Everyone's Got One was their debut album, mixing bright, punchy guitar pop with lyrics about racism, feminism and identity. Its first letters spell out EGO. Morrissey was an early fan of the band."
+  },
+  {
     "id": "mazzy-star-so-tonight-that-i-might-see",
     "title": "So Tonight That I Might See",
     "artist": "Mazzy Star",
@@ -31969,6 +32039,26 @@ window.DJ_ALBUMS = [
     "history": "Swirlies were a band from Boston who mixed shoegaze with noisy, lo-fi indie rock. Blonder Tongue Audio Baton is full of warped guitars, sweet boy-girl vocals and strange tape experiments. It became a cult favorite of American shoegaze."
   },
   {
+    "id": "the-boo-radleys-giant-steps",
+    "title": "Giant Steps",
+    "artist": "The Boo Radleys",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Boo Radleys were an English band from Liverpool, named after a character in To Kill a Mockingbird, led by songwriter Martin Carr. Giant Steps mixes shoegaze noise with Beatles-style pop, dub, horns and strings, jumping between styles from song to song. Critics praised it widely, and it is seen as their masterpiece."
+  },
+  {
+    "id": "the-auteurs-new-wave",
+    "title": "New Wave",
+    "artist": "The Auteurs",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Auteurs were an English band from London led by Luke Haines, a sharp, sarcastic songwriter. New Wave was their debut album, with jangling guitars, cello and witty, bitter songs about fame and failure. It was nominated for the Mercury Prize and is seen as an early influence on Britpop, though Haines disliked the movement."
+  },
+  {
     "id": "r-e-m-automatic-for-the-people",
     "title": "Automatic for the People",
     "artist": "R.E.M.",
@@ -32067,6 +32157,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Catherine Wheel were an English rock band from Great Yarmouth, led by singer Rob Dickinson, a cousin of Iron Maiden's Bruce Dickinson. Ferment was their debut album and mixes shoegaze guitar layers with strong, emotional vocals. Its singles \"Black Metallic\" and \"I Want to Touch You\" found an audience in America."
+  },
+  {
+    "id": "lilys-in-the-presence-of-nothing",
+    "title": "In the Presence of Nothing",
+    "artist": "Lilys",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lilys were an American indie rock band led by Kurt Heasley, with a changing lineup over many years. In the Presence of Nothing was their debut album and is a loud, dreamy shoegaze record strongly inspired by My Bloody Valentine. Heasley later changed styles completely to 1960s-style pop, but this album stays a shoegaze favorite."
   },
   {
     "id": "my-bloody-valentine-loveless",
