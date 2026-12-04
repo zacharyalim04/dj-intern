@@ -16119,6 +16119,16 @@ window.DJ_ALBUMS = [
     "history": "Barker is Sam Barker, a British producer based in Berlin who co-runs the label Leisure System. Utility, released on Ostgut Ton, the label of the famous Berghain club, is techno without kick drums. He wanted to make euphoric dance music without the usual pounding beat."
   },
   {
+    "id": "100-gecs-1000-gecs",
+    "title": "1000 gecs",
+    "artist": "100 gecs",
+    "releaseDate": "2019",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "100 gecs are the duo of Dylan Brady and Laura Les from St. Louis, who made their debut by sending files to each other. 1000 gecs is a short, chaotic album mixing pop, ska, dubstep, emo and nightcore with Auto-Tuned vocals. It became a key album of hyperpop, and \"money machine\" went viral."
+  },
+  {
     "id": "alan-walker-different-world",
     "title": "Different World",
     "artist": "Alan Walker",
@@ -16347,6 +16357,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Huerco S. is Brian Leeds, a producer from Kansas City who later moved to New York. This album is quiet, foggy ambient music made of looping, crackling sounds. It became a favorite of critics and helped start a new wave of ambient music in the 2010s."
+  },
+  {
+    "id": "noisia-outer-edges",
+    "title": "Outer Edges",
+    "artist": "Noisia",
+    "releaseDate": "2016",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Noisia were a Dutch trio from Groningen who made intense drum and bass. Outer Edges is a concept album with heavy, detailed bass sounds and sci-fi atmosphere. Their precise production made them famous among producers, and they also made music for video games like DmC: Devil May Cry."
   },
   {
     "id": "oneohtrix-point-never-garden-of-delete",
@@ -16609,6 +16629,26 @@ window.DJ_ALBUMS = [
     "history": "After years of making music from samples, Daft Punk wanted to honor the live musicians behind the records they loved. Random Access Memories was recorded with session players and guests including Nile Rodgers of Chic, Pharrell Williams and Giorgio Moroder, who tells his life story on \"Giorgio by Moroder.\" \"Get Lucky\" became a global hit, and the album won the Grammy for Album of the Year. It was the duo's last album before they split in 2021."
   },
   {
+    "id": "kavinsky-outrun",
+    "title": "OutRun",
+    "artist": "Kavinsky",
+    "releaseDate": "2013",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kavinsky is Vincent Belorgey, a French producer whose music tells the story of a zombie who drives a Ferrari. His debut album includes \"Nightcall\", which became famous as the opening song of the film Drive. Its retro, 80s-inspired synth sound helped create the synthwave genre."
+  },
+  {
+    "id": "rudimental-home",
+    "title": "Home",
+    "artist": "Rudimental",
+    "releaseDate": "2013",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rudimental are a band from Hackney, London, who mix drum and bass with soul and pop. Their debut album includes \"Feel the Love\", with John Newman, which reached number one in the UK, and \"Waiting All Night\", with Ella Eyre. It topped the UK chart and was nominated for the Mercury Prize."
+  },
+  {
     "id": "flume-flume",
     "title": "Flume",
     "artist": "Flume",
@@ -16697,6 +16737,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Daphni is the dance-music project of Dan Snaith, also known as Caribou. Jiaolong, made for DJ sets, is built from loops of African, Turkish and Latin funk records combined with raw, quirky house rhythms. \"Ye Ye\" became a favorite of DJs, and the album showed a more playful side of Snaith."
+  },
+  {
+    "id": "purity-ring-shrines",
+    "title": "Shrines",
+    "artist": "Purity Ring",
+    "releaseDate": "2012",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Purity Ring are a Canadian duo of singer Megan James and producer Corin Roddick. Shrines mixes sweet, childlike vocals with heavy, slow hip-hop beats and shimmering synths. Its lyrics are full of strange body imagery, and songs like \"Fineshrine\" made it a favorite of the blog era."
+  },
+  {
+    "id": "chromatics-kill-for-love",
+    "title": "Kill for Love",
+    "artist": "Chromatics",
+    "releaseDate": "2012",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Chromatics are a band from Portland, Oregon, led by producer Johnny Jewel, with singer Ruth Radelet. Kill for Love is long, dreamy and moody synth-pop with Italo disco influences. It opens with a cover of Neil Young's \"Hey Hey, My My\", and its songs were later used in Twin Peaks."
   },
   {
     "id": "oneohtrix-point-never-replica",
@@ -16819,6 +16879,16 @@ window.DJ_ALBUMS = [
     "history": "Tycho is Scott Hansen, a designer and producer from San Francisco who also makes the art for his albums. Dive mixes soft synthesizers, guitar and gentle beats in a sunny, nostalgic style. It was praised for its warm, relaxing sound and became popular for studying and working."
   },
   {
+    "id": "rustie-glass-swords",
+    "title": "Glass Swords",
+    "artist": "Rustie",
+    "releaseDate": "2011",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Rustie is Russell Whyte, a producer from Glasgow. Glass Swords is a colorful, maximalist album full of bright synths, guitar solos and hip-hop beats, inspired by video games and 80s rock. It was praised as one of the best electronic albums of 2011 and helped shape the sound of the early 2010s."
+  },
+  {
     "id": "deadmau5-4x4-12",
     "title": "4x4=12",
     "artist": "deadmau5",
@@ -16919,6 +16989,26 @@ window.DJ_ALBUMS = [
     "history": "Pantha du Prince is Hendrik Weber, a German producer. Black Noise was inspired by a trip to a Swiss mountain valley that was later destroyed by a landslide. It mixes minimal techno with field recordings and the sounds of bells. Panda Bear of Animal Collective sings on \"Stick to My Side\"."
   },
   {
+    "id": "toro-y-moi-causers-of-this",
+    "title": "Causers of This",
+    "artist": "Toro y Moi",
+    "releaseDate": "2010",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Toro y Moi is Chaz Bear (formerly Chaz Bundick) from Columbia, South Carolina. His debut mixes hazy, filtered synths with chopped-up samples and soft vocals. It was a key album of the chillwave style, along with Washed Out and Neon Indian, and he later moved toward funk and house."
+  },
+  {
+    "id": "gold-panda-lucky-shiner",
+    "title": "Lucky Shiner",
+    "artist": "Gold Panda",
+    "releaseDate": "2010",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gold Panda is Derwin Dicker, a producer from Essex who spent time living in Japan. Lucky Shiner, named after his grandmother's nickname, mixes chopped samples, gentle melodies and house beats. Tracks like \"You\" made him popular, and the album won the Guardian First Album Award."
+  },
+  {
     "id": "deadmau5-for-lack-of-a-better-name",
     "title": "For Lack of a Better Name",
     "artist": "deadmau5",
@@ -16927,6 +17017,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "deadmau5 is Joel Zimmerman, a Canadian producer from Niagara Falls known for wearing a giant glowing mouse head on stage. For Lack of a Better Name includes \"Ghosts 'n' Stuff\" and \"Strobe,\" a ten-minute progressive house track considered one of his best."
+  },
+  {
+    "id": "hudson-mohawke-butter",
+    "title": "Butter",
+    "artist": "Hudson Mohawke",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hudson Mohawke is Ross Birchard, a producer from Glasgow who was a DJ champion as a teenager. Butter, released on Warp, mixes hip-hop, R&B and video-game sounds into bright, bouncy tracks. He later worked with Kanye West and was half of the duo TNGHT."
+  },
+  {
+    "id": "neon-indian-psychic-chasms",
+    "title": "Psychic Chasms",
+    "artist": "Neon Indian",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Neon Indian is Alan Palomo, a Mexican-American musician from Denton, Texas. Psychic Chasms is made of warped synths, old samples and hazy vocals, sounding like a worn-out cassette tape. Songs like \"Deadbeat Summer\" made it a key album of chillwave."
+  },
+  {
+    "id": "bibio-ambivalence-avenue",
+    "title": "Ambivalence Avenue",
+    "artist": "Bibio",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bibio is Stephen Wilkinson, a producer from the English Midlands. Ambivalence Avenue, his first album on Warp, mixes folk guitar, soul, hip-hop beats and hazy electronic textures. Its warm, nostalgic sound, like faded home movies, made it a favorite of fans of Boards of Canada."
   },
   {
     "id": "deadmau5-random-album-title",
@@ -17279,6 +17399,16 @@ window.DJ_ALBUMS = [
     "history": "Lemon Jelly are Fred Deakin and Nick Franglen, two London friends who made playful, sample-based electronic music with colorful artwork. Lost Horizons includes \"Nice Weather for Ducks\" and \"Space Walk.\" It was nominated for the Mercury Prize."
   },
   {
+    "id": "rjd2-deadringer",
+    "title": "Deadringer",
+    "artist": "RJD2",
+    "releaseDate": "2002",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "RJD2 is Ramble Jon Krohn, a producer from Philadelphia who grew up in Columbus, Ohio. His debut album on Definitive Jux is built from samples of old soul, funk and rock records. Its track \"Ghostwriter\" became famous, and \"A Beautiful Mine\", from a later album, was used as the theme for the TV show Mad Men."
+  },
+  {
     "id": "aphex-twin-drukqs",
     "title": "Drukqs",
     "artist": "Aphex Twin",
@@ -17327,6 +17457,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Herbert is the English producer Matthew Herbert, who builds music from unusual recorded sounds such as body noises, household objects and food. Bodily Functions mixes deep house with jazz piano and the voice of singer Dani Siciliano. Its warm, intimate songs show how experimental methods can make music that is still easy to enjoy."
+  },
+  {
+    "id": "prefuse-73-vocal-studies-uprock-narratives",
+    "title": "Vocal Studies + Uprock Narratives",
+    "artist": "Prefuse 73",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Prefuse 73 is Scott Herren, a producer from Atlanta. His debut album on Warp chops rap vocals into tiny pieces and rearranges them over hip-hop beats and glitchy electronic sounds. This technique was widely copied and influenced many producers of instrumental hip-hop."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -17709,6 +17849,16 @@ window.DJ_ALBUMS = [
     "history": "µ-Ziq is Mike Paradinas, an English producer who founded the Planet Mu label. Lunatic Harness mixes sweet, catchy melodies with fast, chopped-up drum and bass rhythms in a style called drill 'n' bass. Tracks like \"Brace Yourself Jason\" made it one of his most-loved albums."
   },
   {
+    "id": "delerium-karma",
+    "title": "Karma",
+    "artist": "Delerium",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Delerium are a Canadian electronic project of Bill Leeb and Rhys Fulber, who also made harsh industrial music as Front Line Assembly. Karma is lush, atmospheric music mixing world music, chants and trip-hop. Its song \"Silence\", sung by Sarah McLachlan, became a trance hit after a remix by Tiësto."
+  },
+  {
     "id": "aphex-twin-richard-d-james-album",
     "title": "Richard D. James Album",
     "artist": "Aphex Twin",
@@ -17877,6 +18027,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "DJ Krush is a Japanese DJ and producer from Tokyo who was inspired to make hip-hop after seeing the film Wild Style. Meiso, which means meditation, is slow, dark instrumental hip-hop with jazz samples, scratching and moody atmospheres. Guest rappers include Black Thought and Malik B. of the Roots, and Mos Def appears on a later track."
+  },
+  {
+    "id": "nightmares-on-wax-smokers-delight",
+    "title": "Smokers Delight",
+    "artist": "Nightmares on Wax",
+    "releaseDate": "1995",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nightmares on Wax is the project of George Evelyn from Leeds, one of the first artists on Warp Records. Smokers Delight is slow, warm instrumental music mixing hip-hop beats with soul, funk and dub samples. Its laid-back mood made it a classic of downtempo and chill-out music."
   },
   {
     "id": "massive-attack-protection",
