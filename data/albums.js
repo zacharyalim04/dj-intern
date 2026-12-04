@@ -23549,6 +23549,16 @@ window.DJ_ALBUMS = [
     "history": "Gene Ammons was an American tenor saxophonist from Chicago known as \"Jug\", famous for his big, warm, bluesy sound. The Boss Is Back! was his first album after years in prison and was recorded for Prestige. Its soulful ballads and blues grooves showed he had lost none of his power."
   },
   {
+    "id": "don-cherry-mu",
+    "title": "Mu",
+    "artist": "Don Cherry",
+    "releaseDate": "1969",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Don Cherry was an American trumpeter from Oklahoma who played with Ornette Coleman and later explored music from around the world. Mu is a duo album with drummer Ed Blackwell, recorded in Paris, and mixes free jazz with African, Asian and folk influences. It is an early classic of world jazz."
+  },
+  {
     "id": "louis-armstrong-what-a-wonderful-world",
     "title": "What a Wonderful World",
     "artist": "Louis Armstrong",
@@ -23859,6 +23869,16 @@ window.DJ_ALBUMS = [
     "history": "Lee Morgan was an American jazz trumpeter from Philadelphia, famous for The Sidewinder. Search for the New Land was recorded in 1964 but released two years later, and is more ambitious and spiritual than his hit album. It features Wayne Shorter, Herbie Hancock and Grant Green, with long, searching compositions."
   },
   {
+    "id": "nina-simone-wild-is-the-wind",
+    "title": "Wild Is the Wind",
+    "artist": "Nina Simone",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nina Simone was an American singer, pianist and civil rights activist from North Carolina who trained as a classical pianist. Wild Is the Wind gathers songs from her Philips years, including the title song, \"Lilac Wine\" and \"Four Women\", a powerful song about four Black women's lives. It shows her deep, dramatic voice."
+  },
+  {
     "id": "herbie-hancock-maiden-voyage",
     "title": "Maiden Voyage",
     "artist": "Herbie Hancock",
@@ -24027,6 +24047,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Duke Pearson was an American jazz pianist, composer and producer from Atlanta who later worked as a producer for Blue Note. Wahoo! is a hard-bop album with a strong lineup, including Donald Byrd and Joe Henderson. Its catchy, Latin-tinged tunes show his gift for writing melodies."
+  },
+  {
+    "id": "archie-shepp-fire-music",
+    "title": "Fire Music",
+    "artist": "Archie Shepp",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Archie Shepp is an American tenor saxophonist from Florida, raised in Philadelphia, a leading voice of the 1960s free-jazz movement. Fire Music was released by Impulse! and mixes fiery free playing with blues and ballads. It includes \"Malcolm, Malcolm, Semper Malcolm\", a tribute to Malcolm X."
   },
   {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
@@ -24769,6 +24799,26 @@ window.DJ_ALBUMS = [
     "history": "Bill Evans was an American jazz pianist from New Jersey, famous for his gentle, impressionist touch. Explorations was recorded with bassist Scott LaFaro and drummer Paul Motian, a trio famous for its close, conversational interplay. It was their second studio album, made a few months before LaFaro's death in a car crash."
   },
   {
+    "id": "eric-dolphy-at-the-five-spot-vol-1",
+    "title": "At the Five Spot, Vol. 1",
+    "artist": "Eric Dolphy",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Eric Dolphy was an American multi-instrumentalist from Los Angeles who played alto saxophone, bass clarinet and flute with wild, leaping lines. At the Five Spot was recorded live in New York with the young trumpeter Booker Little, who died a few months later. Its intense, searching performances are classics of the early 1960s."
+  },
+  {
+    "id": "thelonious-monk-thelonious-monk-with-john-coltrane",
+    "title": "Thelonious Monk with John Coltrane",
+    "artist": "Thelonious Monk",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Thelonious Monk was an American jazz pianist and composer from North Carolina, famous for his odd, angular melodies. This album collects recordings from 1957, when John Coltrane played in his quartet and learned a great deal from him. It includes \"Ruby, My Dear\" and \"Trinkle, Tinkle\"."
+  },
+  {
     "id": "miles-davis-sketches-of-spain",
     "title": "Sketches of Spain",
     "artist": "Miles Davis",
@@ -25017,6 +25067,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Charles Mingus was an American bassist and composer from Arizona, raised in Los Angeles, famous for his fiery temper and powerful music. Blues & Roots was made to answer critics who said his music did not swing. It is full of shouting, gospel-style horns and raw blues, with \"Wednesday Night Prayer Meeting\" as a highlight."
+  },
+  {
+    "id": "ella-fitzgerald-ella-in-berlin",
+    "title": "Ella in Berlin",
+    "artist": "Ella Fitzgerald",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Ella Fitzgerald was an American jazz singer from Virginia, raised in New York, known as the First Lady of Song. Ella in Berlin was recorded live in Berlin in 1960. It is famous for her version of \"Mack the Knife\", where she forgets the lyrics and brilliantly makes up new ones on the spot, which won her a Grammy."
+  },
+  {
+    "id": "max-roach-we-insist-freedom-now-suite",
+    "title": "We Insist! Freedom Now Suite",
+    "artist": "Max Roach",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Max Roach was an American jazz drummer from North Carolina, raised in Brooklyn, a pioneer of bebop. We Insist! is a civil rights album written with lyricist Oscar Brown Jr. and featuring singer Abbey Lincoln. Its pieces about slavery and freedom include \"Triptych\", where Lincoln moves from quiet prayer to screaming protest."
   },
   {
     "id": "the-dave-brubeck-quartet-time-out",
@@ -25697,6 +25767,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Trumpeter Clifford Brown and drummer Max Roach led one of the great hard bop groups of the 1950s. Brown was known for his warm tone and for avoiding the drugs that ruined many of his peers. This album includes his tune \"Joy Spring.\" In 1956, Brown was killed in a car crash at age 25, and his death shocked the jazz world."
+  },
+  {
+    "id": "louis-armstrong-louis-armstrong-plays-w-c-handy",
+    "title": "Louis Armstrong Plays W.C. Handy",
+    "artist": "Louis Armstrong",
+    "releaseDate": "1954",
+    "genre": "Jazz",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Louis Armstrong was an American trumpeter and singer from New Orleans, one of the most important figures in jazz history. This album features his All Stars playing songs by W.C. Handy, the composer known as the Father of the Blues, including \"St. Louis Blues\". Many critics name it among his finest later records."
+  },
+  {
+    "id": "dizzy-gillespie-afro",
+    "title": "Afro",
+    "artist": "Dizzy Gillespie",
+    "releaseDate": "1954",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dizzy Gillespie was an American trumpeter from South Carolina, a creator of bebop and a pioneer of Latin jazz. Afro mixes jazz with Afro-Cuban rhythms and features a big band and Cuban percussionists. Its \"Manteca Suite\", arranged by Chico O'Farrill, is a landmark of Afro-Cuban jazz."
   },
   {
     "id": "the-quintet-jazz-at-massey-hall",
