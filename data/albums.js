@@ -46336,7 +46336,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Enrique Iglesias is a Spanish singer from Madrid, the son of Julio Iglesias, who became a Latin pop superstar in his own right. Vivir was his second album and includes \"Enamorado por Primera Vez\" and \"Experiencia Religiosa\". It sold millions of copies and set up his later English-language success."
+    "history": "Enrique Iglesias is a Spanish singer from Madrid, the son of Julio Iglesias, who became a Latin pop superstar in his own right. Vivir was his second album and includes \"Enamorado por Primera Vez\", one of his biggest Spanish-language hits. It sold millions of copies and set up his later English-language success."
   },
   {
     "id": "aterciopelados-la-pipa-de-la-paz",
@@ -46446,7 +46446,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Café Tacvba are a Mexican rock band from Ciudad Satélite, near Mexico City, famous for mixing rock with Mexican folk styles. Avalancha de Éxitos, meaning avalanche of hits, is an album of cover versions of songs by other Latin artists. It includes \"Chilanga Banda\" and their famous version of \"Las Flores\"."
+    "history": "Café Tacvba are a Mexican rock band from Ciudad Satélite, near Mexico City, famous for mixing rock with Mexican folk styles. Avalancha de Éxitos, meaning avalanche of hits, is an album of cover versions of songs by other Latin artists. It includes \"Chilanga Banda\" and a cover of Juan Luis Guerra's \"Ojalá Que Llueva Café\"."
   },
   {
     "id": "shakira-pies-descalzos",
