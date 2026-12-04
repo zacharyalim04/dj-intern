@@ -3286,7 +3286,7 @@ window.DJ_ALBUMS = [
     "genre": "Rock",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "Penetration were an English punk band from County Durham, led by singer Pauline Murray, one of the strongest female voices of early punk. Moving Targets was their debut album and mixes punk energy with more complex, melodic songs. It includes a cover of Patti Smith's \"Free Money\" and their own \"Don't Dictate\"."
+    "history": "Penetration were an English punk band from County Durham, led by singer Pauline Murray, one of the strongest female voices of early punk. Moving Targets was their debut album and mixes punk energy with more complex, melodic songs. It includes a cover of Patti Smith's \"Free Money\"."
   },
   {
     "id": "queen-news-of-the-world",
