@@ -28949,6 +28949,36 @@ window.DJ_ALBUMS = [
     "history": "The Wrens were a band from New Jersey whose career stalled for years after they refused a deal from their label. The Meadowlands, recorded slowly over several years, is about getting older, failing and staying loyal to music. It became a much-loved cult indie rock album."
   },
   {
+    "id": "xiu-xiu-a-promise",
+    "title": "A Promise",
+    "artist": "Xiu Xiu",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Xiu Xiu is an American experimental band from San Jose, California, led by singer Jamie Stewart. A Promise is a raw, intense album that mixes quiet whispers, sudden noise, electronics and odd percussion with very personal lyrics. It includes a stark, unsettling cover of Tears for Fears' \"Mad World\"."
+  },
+  {
+    "id": "fountains-of-wayne-welcome-interstate-managers",
+    "title": "Welcome Interstate Managers",
+    "artist": "Fountains of Wayne",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fountains of Wayne were an American power-pop band from New Jersey and New York, led by songwriters Chris Collingwood and Adam Schlesinger. Welcome Interstate Managers is full of catchy, funny songs about everyday suburban life. Its single \"Stacy's Mom\", with a famous music video, became a huge hit."
+  },
+  {
+    "id": "the-raveonettes-chain-gang-of-love",
+    "title": "Chain Gang of Love",
+    "artist": "The Raveonettes",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Raveonettes are a Danish rock duo from Copenhagen, made up of Sune Rose Wagner and Sharin Foo. Chain Gang of Love mixes 1950s and 1960s pop melodies and close harmonies with loud, fuzzy noise in the style of the Jesus and Mary Chain. Every song on it was written in the key of B-flat major."
+  },
+  {
     "id": "broken-social-scene-you-forgot-it-in-people",
     "title": "You Forgot It in People",
     "artist": "Broken Social Scene",
@@ -29017,6 +29047,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Spoon are a band from Austin, Texas, led by Britt Daniel. Kill the Moonlight is minimal and rhythmic, with piano, handclaps and lots of space between the instruments. Songs like \"The Way We Get By\" made it their breakthrough, and critics praised its sharp, spare style."
+  },
+  {
+    "id": "idlewild-the-remote-part",
+    "title": "The Remote Part",
+    "artist": "Idlewild",
+    "releaseDate": "2002",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Idlewild are a Scottish rock band from Edinburgh, led by singer Roddy Woomble. They started out with noisy, punky songs and grew more melodic and literary over time. The Remote Part was their most successful album, with singles like \"American English\", and it ends with a poem read by the Scottish poet Edwin Morgan."
   },
   {
     "id": "the-microphones-the-glow-pt-2",
@@ -29217,6 +29257,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Doves are a Manchester band formed by Jimi Goodwin and twin brothers Jez and Andy Williams, who had been dance music producers as Sub Sub. Their debut album is slow, atmospheric rock with layered guitars. It was nominated for the Mercury Prize and became a cult favorite."
+  },
+  {
+    "id": "the-dandy-warhols-thirteen-tales-from-urban-bohemia",
+    "title": "Thirteen Tales from Urban Bohemia",
+    "artist": "The Dandy Warhols",
+    "releaseDate": "2000",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Dandy Warhols are an American rock band from Portland, Oregon, led by singer Courtney Taylor-Taylor. Thirteen Tales from Urban Bohemia mixes psychedelic rock, garage rock and country. Its song \"Bohemian Like You\" became a big hit in Britain after it was used in a mobile phone advert."
   },
   {
     "id": "american-football-american-football",
@@ -29647,6 +29697,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Texas Is the Reason were a band from New York whose members came from the hardcore punk scene. Their only album, produced by J. Robbins, mixes emotional lyrics with powerful, melodic guitars. It became one of the most loved albums of 1990s emo, though the band broke up soon after."
+  },
+  {
+    "id": "eels-beautiful-freak",
+    "title": "Beautiful Freak",
+    "artist": "Eels",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Eels are an American rock band from Los Angeles led by Mark Oliver Everett, known as E. Beautiful Freak was their debut album, mixing sad, personal lyrics with hip-hop beats, samples and catchy melodies. Its single \"Novocaine for the Soul\" became an alternative radio hit and a bigger hit in Britain."
   },
   {
     "id": "pulp-different-class",
@@ -30219,6 +30279,16 @@ window.DJ_ALBUMS = [
     "history": "Chapterhouse were an English shoegaze band from Reading. Their debut Whirlpool mixes dreamy guitars with dance-influenced rhythms and soft vocals. It includes \"Pearl\", featuring Rachel Goswell of Slowdive, which became a hit in the UK indie charts."
   },
   {
+    "id": "throwing-muses-the-real-ramona",
+    "title": "The Real Ramona",
+    "artist": "Throwing Muses",
+    "releaseDate": "1991",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Throwing Muses were an American band from Rhode Island led by Kristin Hersh, with her stepsister Tanya Donelly also writing songs. They were the first American band signed to the British label 4AD. The Real Ramona has some of their catchiest songs, and was Tanya Donelly's last album before she formed Belly."
+  },
+  {
     "id": "ride-nowhere",
     "title": "Nowhere",
     "artist": "Ride",
@@ -30497,6 +30567,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Verlaines were a band from Dunedin, New Zealand, led by Graeme Downes, who later became a music professor. Their debut album, released on Flying Nun, mixes jangly guitar pop with complex, classical-influenced song structures and literary lyrics. It is a cult classic of New Zealand indie."
+  },
+  {
+    "id": "camper-van-beethoven-telephone-free-landslide-victory",
+    "title": "Telephone Free Landslide Victory",
+    "artist": "Camper Van Beethoven",
+    "releaseDate": "1985",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Camper Van Beethoven were an American band from California, led by singer David Lowery, who later formed Cracker. Their debut album mixes punk with ska, folk, Middle Eastern sounds and silly humor. It includes \"Take the Skinheads Bowling\", a college-radio favorite that made them heroes of early indie rock."
   },
   {
     "id": "cocteau-twins-treasure",
