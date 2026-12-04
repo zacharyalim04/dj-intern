@@ -20569,6 +20569,16 @@ window.DJ_ALBUMS = [
     "history": "Fontella Bass was an American soul singer from St. Louis who began singing gospel as a child with her mother. The New Look includes \"Rescue Me\", a powerful, driving hit with a famous bass line and her shouted \"umm-hmm\" ad-libs. It became one of the classic soul records of the 1960s."
   },
   {
+    "id": "bobby-hebb-sunny",
+    "title": "Sunny",
+    "artist": "Bobby Hebb",
+    "releaseDate": "1966",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bobby Hebb was an American singer and songwriter from Nashville who performed as a child on the Grand Ole Opry. He wrote \"Sunny\" after his brother was killed, and the bright, jazzy song became a big hit around the world. It is one of the most recorded songs ever, covered by hundreds of artists."
+  },
+  {
     "id": "otis-redding-otis-blue-otis-redding-sings-soul",
     "title": "Otis Blue: Otis Redding Sings Soul",
     "artist": "Otis Redding",
@@ -20659,6 +20669,16 @@ window.DJ_ALBUMS = [
     "history": "Joe Tex was an American soul singer from Texas known for his preaching, half-spoken style and his rivalry with James Brown. The title song of Hold What You've Got, a talking song of advice to lovers, became his first big hit and one of the first Southern soul records to break into the pop top ten."
   },
   {
+    "id": "don-covay-mercy",
+    "title": "Mercy!",
+    "artist": "Don Covay",
+    "releaseDate": "1965",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Don Covay was an American soul singer and songwriter from South Carolina, raised in Washington, D.C., who wrote songs for Aretha Franklin and many others. Mercy! includes \"Mercy, Mercy\", a hit with guitar by a young Jimi Hendrix, according to many accounts. The Rolling Stones later covered the song."
+  },
+  {
     "id": "sam-cooke-ain-t-that-good-news",
     "title": "Ain't That Good News",
     "artist": "Sam Cooke",
@@ -20667,6 +20687,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Sam Cooke was a gospel star who crossed over to pop. Inspired by Bob Dylan's \"Blowin' in the Wind\" and by being turned away from a whites-only motel in Louisiana, he wrote \"A Change Is Gonna Come,\" which became an anthem of the civil rights movement. He was shot dead in December 1964, months after this album's release."
+  },
+  {
+    "id": "solomon-burke-rock-n-soul",
+    "title": "Rock 'n Soul",
+    "artist": "Solomon Burke",
+    "releaseDate": "1964",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Solomon Burke was an American soul singer from Philadelphia, a former boy preacher known as the King of Rock and Soul. Rock 'n Soul gathers his early Atlantic Records sides, mixing gospel fire with country and R&B. His big voice and preaching style influenced the Rolling Stones and many British bands."
+  },
+  {
+    "id": "major-lance-um-um-um-um-um-um",
+    "title": "Um, Um, Um, Um, Um, Um",
+    "artist": "Major Lance",
+    "releaseDate": "1964",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Major Lance was an American soul singer from Chicago who grew up with Curtis Mayfield, who wrote many of his hits. This album includes the title song, about a man who hums in sorrow, and \"The Monkey Time\", which launched a dance craze. He later became a big star on the British Northern Soul scene."
+  },
+  {
+    "id": "the-drifters-under-the-boardwalk",
+    "title": "Under the Boardwalk",
+    "artist": "The Drifters",
+    "releaseDate": "1964",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Drifters were an American vocal group from New York whose lineup changed many times, featuring singers like Clyde McPhatter and Ben E. King. Under the Boardwalk includes the title song, a breezy summer song about romance at the beach, and \"On Broadway\". It is one of the classic soul-pop records of the 1960s."
   },
   {
     "id": "sam-cooke-night-beat",
@@ -20727,6 +20777,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ben E. King was the lead singer of the Drifters before going solo. Don't Play That Song! includes \"Stand by Me\", which he co-wrote with Jerry Leiber and Mike Stoller, with its famous bass line, and \"Spanish Harlem\". \"Stand by Me\" became one of the most covered and loved songs of all time."
+  },
+  {
+    "id": "gene-chandler-the-duke-of-earl",
+    "title": "The Duke of Earl",
+    "artist": "Gene Chandler",
+    "releaseDate": "1962",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gene Chandler is an American singer from Chicago. The title song of The Duke of Earl, with its famous \"duke, duke, duke\" vocal opening, became a number-one hit in America. He embraced the role, performing in a cape, top hat and monocle, and later had more hits produced by Curtis Mayfield."
+  },
+  {
+    "id": "arthur-alexander-you-better-move-on",
+    "title": "You Better Move On",
+    "artist": "Arthur Alexander",
+    "releaseDate": "1962",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Arthur Alexander was an American singer and songwriter from Alabama whose songs were covered by the Beatles, the Rolling Stones and Bob Dylan. His debut album includes \"You Better Move On\", one of the first hits recorded in Muscle Shoals, and \"Anna (Go to Him)\", which the Beatles covered on their first album."
   },
   {
     "id": "bobby-blue-bland-two-steps-from-the-blues",
@@ -20797,6 +20867,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Big Joe Turner was an American blues shouter from Kansas City whose 1954 hit \"Shake, Rattle and Roll\" helped create rock and roll. The Boss of the Blues reunites him with boogie-woogie pianist Pete Johnson, his partner from the 1930s, and a band of jazz musicians. His huge voice rolls through classic blues songs."
+  },
+  {
+    "id": "little-willie-john-fever",
+    "title": "Fever",
+    "artist": "Little Willie John",
+    "releaseDate": "1956",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Little Willie John was an American R&B singer from Arkansas, raised in Detroit, admired by James Brown and many soul singers. His debut album includes his original version of \"Fever\", later made famous by Peggy Lee. He died in prison in 1968, and he was later inducted into the Rock and Roll Hall of Fame."
   },
   {
     "id": "laufey-a-matter-of-time",
