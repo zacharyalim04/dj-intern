@@ -50026,7 +50026,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Juanes is a Colombian singer and guitarist from Medellín. La Vida... Es un Ratico mixes rock with Colombian rhythms and was a big success across Latin America and Europe. It includes \"Me Enamora\", one of his biggest hits, and won a Latin Grammy for Album of the Year."
+    "history": "Juanes is a Colombian singer and guitarist from Medellín. La Vida... Es un Ratico mixes rock with Colombian rhythms and was a big success across Latin America and Europe. It includes \"Me Enamora\", one of his biggest hits, and won several Latin Grammy awards."
   },
   {
     "id": "don-omar-king-of-kings",
@@ -52506,7 +52506,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "The Fania All-Stars were a supergroup of salsa musicians from the New York label Fania Records. Live at Yankee Stadium was recorded at a huge 1973 concert with stars like Celia Cruz, Héctor Lavoe, Rubén Blades and Ray Barretto. It helped spread salsa music to audiences around the world."
+    "history": "The Fania All-Stars were a supergroup of salsa musicians from the New York label Fania Records. Live at Yankee Stadium was recorded at a huge 1973 concert with stars like Celia Cruz, Héctor Lavoe, Johnny Pacheco and Ray Barretto. It helped spread salsa music to audiences around the world."
   },
   {
     "id": "celia-cruz-and-johnny-pacheco-celia-and-johnny",
