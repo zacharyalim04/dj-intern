@@ -26049,6 +26049,16 @@ window.DJ_ALBUMS = [
     "history": "Swedish House Mafia are Axwell, Steve Angello and Sebastian Ingrosso, who became huge with \"Don't You Worry Child\" before splitting in 2013. Paradise Again, their first proper studio album, came out after their reunion. It includes collaborations with The Weeknd and Sting, and a darker sound than their earlier hits."
   },
   {
+    "id": "fred-again-actual-life-3-january-1-september-9-2022",
+    "title": "Actual Life 3 (January 1 – September 9 2022)",
+    "artist": "Fred again..",
+    "releaseDate": "2022",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fred again.. is the alias of Fred Gibson, an English producer from London who worked with Ed Sheeran and Brian Eno before going solo. Actual Life 3 builds dance tracks from voice memos, clips of friends and samples found online. It includes \"Delilah (Pull Me Out of This)\" and topped the British chart."
+  },
+  {
     "id": "porter-robinson-nurture",
     "title": "Nurture",
     "artist": "Porter Robinson",
@@ -26069,6 +26079,16 @@ window.DJ_ALBUMS = [
     "history": "During the COVID-19 lockdowns, British producer Fred Gibson, known as Fred again.., built songs from voice memos, video clips and voices of friends and strangers. Actual Life became a diary of 2020, full of emotion and longing for the dance floor. Gibson had been mentored by Brian Eno. The album started a series that made him one of the most popular live electronic acts in the world."
   },
   {
+    "id": "bicep-isles",
+    "title": "Isles",
+    "artist": "Bicep",
+    "releaseDate": "2021",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bicep are a Northern Irish electronic duo from Belfast, made up of Matt McBriar and Andy Ferguson, who first became known through their music blog. Isles mixes warm, nostalgic rave sounds with samples of singers from around the world. It includes \"Atlas\" and \"Apricots\" and reached the top three in Britain."
+  },
+  {
     "id": "the-avalanches-we-will-always-love-you",
     "title": "We Will Always Love You",
     "artist": "The Avalanches",
@@ -26087,6 +26107,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "DJ Python is Brian Piñeyro, a producer from Queens, New York, of Argentinian and Ecuadorian heritage. He calls his style \"deep reggaeton,\" mixing reggaeton rhythms with dreamy ambient and house. Mas Amable, meaning \"kinder,\" is soft, hazy music for late nights."
+  },
+  {
+    "id": "four-tet-sixteen-oceans",
+    "title": "Sixteen Oceans",
+    "artist": "Four Tet",
+    "releaseDate": "2020",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Four Tet is the alias of Kieran Hebden, an English electronic producer from London. Sixteen Oceans mixes soft, glowing ambient pieces with bright, melodic dance tracks built from chopped samples, harps and field recordings. It includes \"Baby\", with vocals from Ellie Goulding, and was released just as the pandemic began."
   },
   {
     "id": "madeon-good-faith",
@@ -26447,6 +26477,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Midnight are a duo from Los Angeles of American singer Tyler Lyle and Danish producer Tim McEwan. Endless Summer is synthwave, music inspired by the sounds of the 1980s, with glowing synthesizers, saxophone solos and nostalgic lyrics. It made them one of the most popular synthwave acts."
+  },
+  {
+    "id": "the-avalanches-wildflower",
+    "title": "Wildflower",
+    "artist": "The Avalanches",
+    "releaseDate": "2016",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Avalanches are an Australian electronic group from Melbourne who build songs out of hundreds of samples from old records. Wildflower was their second album, released sixteen years after their classic debut. It features guests including Danny Brown, MF Doom and Father John Misty, and sounds like a sunny road trip."
   },
   {
     "id": "oneohtrix-point-never-garden-of-delete",
@@ -26889,6 +26929,16 @@ window.DJ_ALBUMS = [
     "history": "Lorn is the alias of Marcos Ortega, an American electronic producer from Illinois. Ask the Dust was released by the British label Ninja Tune and is full of heavy, slow beats, distorted bass and dark, gloomy moods. His music later turned up in video games and trailers, and fans of dark beat music love it."
   },
   {
+    "id": "hot-chip-in-our-heads",
+    "title": "In Our Heads",
+    "artist": "Hot Chip",
+    "releaseDate": "2012",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hot Chip are an English electronic band from London known for mixing dance music with heartfelt pop songs. In Our Heads is warm, joyful and full of grooves inspired by disco, R&B and house music. It includes \"Night and Day\" and \"Flutes\", and critics praised it as one of their best albums."
+  },
+  {
     "id": "oneohtrix-point-never-replica",
     "title": "Replica",
     "artist": "Oneohtrix Point Never",
@@ -27037,6 +27087,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Machinedrum is the alias of Travis Stewart, an American producer from North Carolina. Room(s) was released on the British label Planet Mu and mixes fast Chicago footwork rhythms with jungle, R&B samples and dreamy synths. Critics praised it, and it helped bring footwork ideas to new listeners."
+  },
+  {
+    "id": "justice-audio-video-disco",
+    "title": "Audio, Video, Disco",
+    "artist": "Justice",
+    "releaseDate": "2011",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Justice are a French electronic duo from Paris made up of Gaspard Augé and Xavier de Rosnay, signed to Ed Banger Records. Audio, Video, Disco was their second album and moved from harsh, distorted electro toward 1970s progressive rock, with big riffs, organs and vocals. It divided fans but showed their ambition."
   },
   {
     "id": "deadmau5-4x4-12",
@@ -27377,6 +27437,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Presets are an Australian electronic duo of Julian Hamilton and Kim Moyes from Sydney. Apocalypso mixes electro, techno and dark synth-pop with big, singable choruses. It includes \"My People\" and \"This Boy's in Love\", and won the ARIA Award for Album of the Year."
+  },
+  {
+    "id": "hot-chip-made-in-the-dark",
+    "title": "Made in the Dark",
+    "artist": "Hot Chip",
+    "releaseDate": "2008",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hot Chip are an English electronic pop band from London, led by singers Alexis Taylor and Joe Goddard. Made in the Dark mixes catchy dance tracks with soft, emotional ballads. It includes \"Ready for the Floor\", a bouncy hit, and \"Made in the Dark\", a gentle piano song."
   },
   {
     "id": "daft-punk-alive-2007",
@@ -27759,6 +27829,16 @@ window.DJ_ALBUMS = [
     "history": "Squarepusher is the alias of Tom Jenkinson, an English electronic musician from Essex and a virtuoso bass guitarist. Ultravisitor is a long, sprawling album mixing frantic drum and bass programming, live jazz-fusion bass playing, quiet acoustic pieces and recordings from live shows. Many fans see it as his masterpiece."
   },
   {
+    "id": "zero-7-when-it-falls",
+    "title": "When It Falls",
+    "artist": "Zero 7",
+    "releaseDate": "2004",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Zero 7 are an English electronic duo from London made up of Henry Binns and Sam Hardaker, known for soft, soulful downtempo music. When It Falls was their second album, with guest singers including Sia and Mozez. Its smooth, warm grooves made it a favorite for relaxed, late-night listening."
+  },
+  {
     "id": "four-tet-rounds",
     "title": "Rounds",
     "artist": "Four Tet",
@@ -27959,6 +28039,16 @@ window.DJ_ALBUMS = [
     "history": "Michael Mayer is a German DJ and producer from Cologne, a co-founder of the label Kompakt. Immer is a DJ mix album that blends minimal techno, house and pop-influenced tracks into one smooth, emotional journey. It became one of the most praised mix CDs of the 2000s and helped define the Kompakt sound."
   },
   {
+    "id": "dj-shadow-the-private-press",
+    "title": "The Private Press",
+    "artist": "DJ Shadow",
+    "releaseDate": "2002",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "DJ Shadow is the alias of Josh Davis, an American producer from Davis, California, who built his music entirely from old vinyl samples. The Private Press, named after self-released records he loved to collect, mixes dark, cinematic beats, funk and pop. It includes \"Six Days\" and \"You Can't Go Home Again\"."
+  },
+  {
     "id": "aphex-twin-drukqs",
     "title": "Drukqs",
     "artist": "Aphex Twin",
@@ -28077,6 +28167,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Basement Jaxx are an English dance duo from Brixton, London, made up of Felix Buxton and Simon Ratcliffe. Rooty mixes house, funk, punk and pop into a wild, colorful party sound. It includes \"Romeo\", \"Where's Your Head At\" and \"Jus 1 Kiss\", and was one of the most celebrated dance albums of its year."
+  },
+  {
+    "id": "air-10-000-hz-legend",
+    "title": "10 000 Hz Legend",
+    "artist": "Air",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Air are a French electronic duo from Versailles, famous for their dreamy, retro sound. 10 000 Hz Legend is stranger and darker than their debut, mixing electronic pop with progressive rock and odd vocal effects. It includes guest appearances by Beck and divided critics at first."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -28257,6 +28357,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Luomo is an alias of Sasu Ripatti, a Finnish producer also known as Vladislav Delay. Vocalcity mixes deep, dubby house music with soft, chopped-up vocals into long, slowly shifting tracks. It is often named one of the best house albums of its time and a key record of the microhouse sound."
+  },
+  {
+    "id": "air-the-virgin-suicides",
+    "title": "The Virgin Suicides",
+    "artist": "Air",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Air are a French electronic duo from Versailles made up of Nicolas Godin and Jean-Benoît Dunckel. The Virgin Suicides is their soundtrack for Sofia Coppola's first film, with dreamy, haunting, 1970s-style music for organ, synths and soft guitars. It includes \"Playground Love\", sung by Gordon Tracks."
   },
   {
     "id": "the-chemical-brothers-surrender",
@@ -29017,6 +29127,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "KMFDM are a German industrial band founded by Sascha Konietzko, later based in the United States. Nihil mixes heavy metal guitars with electronic beats and chanted vocals. It includes \"Juke Joint Jezebel\", which appeared on film soundtracks and became their best-known song."
+  },
+  {
+    "id": "st-germain-boulevard",
+    "title": "Boulevard",
+    "artist": "St Germain",
+    "releaseDate": "1995",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "St Germain is the alias of Ludovic Navarre, a French producer from Paris. Boulevard was his debut album and mixes deep house with jazz, blues and soul samples, using live instruments over steady house beats. It helped start the French house scene and later the jazz-house sound of his album Tourist."
   },
   {
     "id": "massive-attack-protection",
