@@ -40159,6 +40159,16 @@ window.DJ_ALBUMS = [
     "history": "Esoteric are an English funeral doom band from Birmingham, the home city of Black Sabbath. Funeral doom is the slowest and heaviest style of doom metal. The Maniacal Vale is a double album of very long, crushing songs, with deep growled vocals and psychedelic guitar layers. Fans see it as one of the best albums of the style."
   },
   {
+    "id": "metallica-death-magnetic",
+    "title": "Death Magnetic",
+    "artist": "Metallica",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Metallica are an American heavy metal band from Los Angeles, later based in San Francisco, and among the best-selling bands in history. Death Magnetic, produced by Rick Rubin, returned to the long, complex thrash songs and guitar solos of their 1980s albums. Fans welcomed the comeback, though its very loud mastering drew complaints."
+  },
+  {
     "id": "wolves-in-the-throne-room-two-hunters",
     "title": "Two Hunters",
     "artist": "Wolves in the Throne Room",
@@ -40237,6 +40247,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Turisas are a Finnish folk metal band from Hämeenlinna, known for wearing war paint and fur on stage. The Varangian Way is a concept album following Viking travelers on a journey from Scandinavia toward Constantinople. It mixes metal with orchestras, choirs, accordion and violin, and sounds like a film soundtrack."
+  },
+  {
+    "id": "machine-head-the-blackening",
+    "title": "The Blackening",
+    "artist": "Machine Head",
+    "releaseDate": "2007",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Machine Head are an American metal band from Oakland, California, led by singer and guitarist Robb Flynn. The Blackening has long, complex songs mixing thrash with groove metal and anger at war and religion. It won wide praise and was named album of the year by several metal magazines."
   },
   {
     "id": "mastodon-blood-mountain",
@@ -41087,6 +41107,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Krisiun are a Brazilian death metal band from Rio Grande do Sul, made up of three brothers. Conquerors of Armageddon is relentlessly fast and brutal, with blasting drums and furious riffs. It helped bring the strong Brazilian extreme metal scene to wider international attention after Sepultura."
+  },
+  {
+    "id": "iron-maiden-brave-new-world",
+    "title": "Brave New World",
+    "artist": "Iron Maiden",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Iron Maiden are an English heavy metal band from London and one of the most famous metal bands in the world. Brave New World marked the return of singer Bruce Dickinson and guitarist Adrian Smith, making the band a three-guitar lineup. Its long, epic songs were seen as a strong comeback after a difficult decade."
   },
   {
     "id": "korn-issues",
@@ -42229,6 +42259,26 @@ window.DJ_ALBUMS = [
     "history": "Grave are a Swedish death metal band from the island of Gotland. Into the Grave was their debut album, with heavy, buzzsaw guitar tones and deep, guttural vocals that matched the classic Swedish death metal sound. Fans see it as one of the foundational albums of the early Swedish scene."
   },
   {
+    "id": "overkill-horrorscope",
+    "title": "Horrorscope",
+    "artist": "Overkill",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Overkill are an American thrash metal band from New Jersey, led by singer Bobby \"Blitz\" Ellsworth and bassist D.D. Verni. Horrorscope is heavy and grooving, with fast thrash mixed with slower, crushing parts. It includes a cover of Edgar Winter's \"Frankenstein\" and is often named their best album."
+  },
+  {
+    "id": "sepultura-arise",
+    "title": "Arise",
+    "artist": "Sepultura",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sepultura are a Brazilian metal band from Belo Horizonte, led at the time by brothers Max and Igor Cavalera. Arise mixes fast thrash and death metal with tight, punishing riffs and some hints of the tribal rhythms they used later. It brought them worldwide fame and is often named their best album."
+  },
+  {
     "id": "slayer-seasons-in-the-abyss",
     "title": "Seasons in the Abyss",
     "artist": "Slayer",
@@ -42347,6 +42397,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Carnage were a Swedish death metal band from Stockholm whose members went on to bigger bands. Guitarist Michael Amott later joined Carcass and founded Arch Enemy, and others went on to Dismember. Dark Recollections was their only album, with heavy, chainsaw-toned riffs typical of the early Swedish scene."
+  },
+  {
+    "id": "anthrax-persistence-of-time",
+    "title": "Persistence of Time",
+    "artist": "Anthrax",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Anthrax are an American thrash metal band from New York, one of the Big Four of thrash with Metallica, Megadeth and Slayer. Persistence of Time is darker and more serious than their earlier, jokier albums, with long, heavy songs about time and frustration. It includes a hit cover of Joe Jackson's \"Got the Time\"."
   },
   {
     "id": "godflesh-streetcleaner",
@@ -42487,6 +42547,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Terrorizer were a band from Los Angeles whose members included drummer Pete Sandoval, later of Morbid Angel, and guitarist Jesse Pintado, later of Napalm Death. World Downfall, released by Earache, is short, fast and furious grindcore with political lyrics. It is a key album of the genre."
+  },
+  {
+    "id": "testament-practice-what-you-preach",
+    "title": "Practice What You Preach",
+    "artist": "Testament",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Testament are an American thrash metal band from the San Francisco Bay Area, featuring singer Chuck Billy and guitarist Alex Skolnick. Practice What You Preach has sharper, more political lyrics about society, greed and corruption, alongside tight, melodic thrash riffs. It became one of their best-selling albums."
+  },
+  {
+    "id": "exodus-fabulous-disaster",
+    "title": "Fabulous Disaster",
+    "artist": "Exodus",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Exodus are an American thrash metal band from the San Francisco Bay Area, an important early band in which Kirk Hammett played before joining Metallica. Fabulous Disaster has fast, aggressive riffs and humorous, violent lyrics, and includes \"The Toxic Waltz\", a song about moshing that became a thrash anthem."
   },
   {
     "id": "bathory-blood-fire-death",
@@ -43109,6 +43189,26 @@ window.DJ_ALBUMS = [
     "history": "Hellhammer were a Swiss metal band from near Zurich, led by Tom G. Warrior before he formed Celtic Frost. Apocalyptic Raids was their only official release, a short record of crude, heavy and dark songs. It was mocked at the time but later inspired many black metal, death metal and doom bands."
   },
   {
+    "id": "judas-priest-defenders-of-the-faith",
+    "title": "Defenders of the Faith",
+    "artist": "Judas Priest",
+    "releaseDate": "1984",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Judas Priest are an English heavy metal band from Birmingham who helped define metal's sound and leather-and-studs look. Defenders of the Faith followed their big breakthrough Screaming for Vengeance and includes \"Freewheel Burning\", \"Some Heads Are Gonna Roll\" and \"The Sentinel\". It sold strongly in America."
+  },
+  {
+    "id": "dio-the-last-in-line",
+    "title": "The Last in Line",
+    "artist": "Dio",
+    "releaseDate": "1984",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dio was the heavy metal band of singer Ronnie James Dio, who earlier sang with Rainbow and Black Sabbath. The Last in Line was their second album and includes the title song and \"We Rock\", with fantasy-themed lyrics and his powerful voice. It went platinum in America."
+  },
+  {
     "id": "mercyful-fate-melissa",
     "title": "Melissa",
     "artist": "Mercyful Fate",
@@ -43389,6 +43489,16 @@ window.DJ_ALBUMS = [
     "history": "Angel Witch were a London band, part of the New Wave of British Heavy Metal, led by guitarist and singer Kevin Heybourne. Their debut, with occult themes and catchy, fast riffs, includes the title song, which became an anthem of the scene. It has a cover painting by John Martin."
   },
   {
+    "id": "judas-priest-stained-class",
+    "title": "Stained Class",
+    "artist": "Judas Priest",
+    "releaseDate": "1978",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Judas Priest are an English heavy metal band from Birmingham, famous for their twin guitars and singer Rob Halford's high voice. Stained Class is fast and sharp, pointing toward speed metal. It includes their cover of Spooky Tooth's \"Better by You, Better Than Me\", which was later the subject of a well-known court case."
+  },
+  {
     "id": "rainbow-rising",
     "title": "Rising",
     "artist": "Rainbow",
@@ -43397,6 +43507,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Rainbow were formed by guitarist Ritchie Blackmore after he left Deep Purple, with singer Ronnie James Dio. Rising has only six songs, including \"Stargazer\", an epic with the Munich Philharmonic Orchestra about a wizard building a tower to the stars. Its fantasy themes and neoclassical guitar helped shape later power metal."
+  },
+  {
+    "id": "black-sabbath-sabotage",
+    "title": "Sabotage",
+    "artist": "Black Sabbath",
+    "releaseDate": "1975",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Black Sabbath are an English band from Birmingham who helped create heavy metal. Sabotage was recorded during legal fights with their former management, and that anger fills its heavy songs. It includes \"Symptom of the Universe\", with a riff often called an early thrash riff, and \"Hole in the Sky\"."
   },
   {
     "id": "black-sabbath-sabbath-bloody-sabbath",
