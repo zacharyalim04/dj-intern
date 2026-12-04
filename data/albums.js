@@ -11959,6 +11959,16 @@ window.DJ_ALBUMS = [
     "history": "Flume is Harley Streten, an Australian producer from Sydney known for warped, glitchy electronic music. Palaces was made after he moved back to Australia from Los Angeles to live closer to nature. It features Damon Albarn, Caroline Polachek and May-a."
   },
   {
+    "id": "martin-garrix-sentio",
+    "title": "Sentio",
+    "artist": "Martin Garrix",
+    "releaseDate": "2022-04-29",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Martin Garrix is a Dutch DJ and producer who became famous at 17 with \"Animals,\" which became a worldwide hit. Sentio, his debut studio album, mixes big-room EDM with pop collaborations featuring Bono and The Edge, Lloyiso and others. He has been named the world's number one DJ several times."
+  },
+  {
     "id": "swedish-house-mafia-paradise-again",
     "title": "Paradise Again",
     "artist": "Swedish House Mafia",
@@ -12027,6 +12037,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Sam Shepherd, known as Floating Points, has a PhD in neuroscience and is known for dazzling DJ sets. He made Crush quickly after touring with the xx, using a Buchla modular synthesizer. The album swings between gentle melodies and jagged, energetic club tracks, reflecting the political anxiety he felt at the time."
+  },
+  {
+    "id": "illenium-ascend",
+    "title": "Ascend",
+    "artist": "Illenium",
+    "releaseDate": "2019-08-16",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Illenium is Nick Miller, a producer from Denver known for emotional, melodic bass music. Ascend features singers and bands including Jon Bellion, X Ambassadors and Bring Me the Horizon. He began making music while recovering from addiction."
   },
   {
     "id": "avicii-tim",
@@ -12169,6 +12189,16 @@ window.DJ_ALBUMS = [
     "history": "Bicep are Andy Ferguson and Matt McBriar, friends from Belfast who started a blog sharing old house and disco records. Their self-titled debut is full of nostalgia for 1990s rave culture. \"Glue,\" with its pulsing breakbeat and melancholy chords, became an anthem for people who missed out on those early raves."
   },
   {
+    "id": "rezz-mass-manipulation",
+    "title": "Mass Manipulation",
+    "artist": "Rezz",
+    "releaseDate": "2017-08-04",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Rezz is Isabelle Rezazadeh, a producer from Niagara Falls, Ontario, known for her glowing spiral goggles. Mass Manipulation, her debut album on deadmau5's label mau5trap, is dark, slow and heavy electronic music she calls \"mid-tempo.\" She became one of the most popular DJs in bass music."
+  },
+  {
     "id": "calvin-harris-funk-wav-bounces-vol-1",
     "title": "Funk Wav Bounces Vol. 1",
     "artist": "Calvin Harris",
@@ -12257,6 +12287,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Louis Kevin Celestin, known as Kaytranada, grew up in Montreal with Haitian parents and started making beats as a teenager. Shortly before his debut album, he came out publicly as gay. 99.9% blends house, hip-hop and R&B with guests like Anderson .Paak and Craig David. It won Canada's Polaris Music Prize."
+  },
+  {
+    "id": "eric-prydz-opus",
+    "title": "Opus",
+    "artist": "Eric Prydz",
+    "releaseDate": "2016-02-05",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Eric Prydz is a Swedish DJ and producer known for \"Call on Me\" and his huge HOLO live shows. Opus, his debut album, is a two-disc set of progressive house and techno, ending with the epic 9-minute title track. He also records techno as Cirez D."
   },
   {
     "id": "marshmello-joytime",
@@ -12639,6 +12679,16 @@ window.DJ_ALBUMS = [
     "history": "SBTRKT is the London producer Aaron Jerome, who performed wearing a tribal mask to keep the focus on the music. His debut mixes UK garage, house and R&B, with vocals by Sampha on many tracks. \"Wildfire\" was later remixed by Drake."
   },
   {
+    "id": "above-and-beyond-group-therapy",
+    "title": "Group Therapy",
+    "artist": "Above & Beyond",
+    "releaseDate": "2011-06-06",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Above & Beyond are a London trio, Jono Grant, Tony McGuinness and Paavo Siljamäki, who are leaders of trance music. Group Therapy mixes emotional trance with pop vocals, including \"Sun & Moon\" and \"Thing Called Love.\" Their radio show of the same name is one of the most popular in dance music."
+  },
+  {
     "id": "metronomy-the-english-riviera",
     "title": "The English Riviera",
     "artist": "Metronomy",
@@ -12759,6 +12809,16 @@ window.DJ_ALBUMS = [
     "history": "Kieran Hebden, known as Four Tet, grew up in London and played in the post-rock band Fridge. There Is Love in You was inspired by DJing at the London club Plastic People, where he heard how his music worked on a dance floor. It mixes warm, organic samples with house rhythms, and \"Love Cry\" became a favorite of DJs everywhere."
   },
   {
+    "id": "deadmau5-for-lack-of-a-better-name",
+    "title": "For Lack of a Better Name",
+    "artist": "deadmau5",
+    "releaseDate": "2009-09-22",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "deadmau5 is Joel Zimmerman, a Canadian producer from Niagara Falls known for wearing a giant glowing mouse head on stage. For Lack of a Better Name includes \"Ghosts 'n' Stuff\" and \"Strobe,\" a ten-minute progressive house track considered one of his best."
+  },
+  {
     "id": "deadmau5-random-album-title",
     "title": "Random Album Title",
     "artist": "deadmau5",
@@ -12777,6 +12837,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Third came 11 years after Portishead's previous studio album. It abandoned their trip-hop sound for harsh, experimental music influenced by krautrock and electronic noise. \"Machine Gun\" is built on a pounding, mechanical drum pattern. It was widely acclaimed as a bold reinvention."
+  },
+  {
+    "id": "armin-van-buuren-imagine",
+    "title": "Imagine",
+    "artist": "Armin van Buuren",
+    "releaseDate": "2008-04-18",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Armin van Buuren is a Dutch DJ and producer who has been named the world's number one DJ multiple times. Imagine includes \"In and Out of Love,\" with Sharon den Adel of Within Temptation, which became one of his most popular songs. He hosts the long-running radio show A State of Trance."
   },
   {
     "id": "crystal-castles-crystal-castles",
@@ -13019,6 +13089,16 @@ window.DJ_ALBUMS = [
     "history": "The Avalanches were a band from Melbourne, Australia, who built their debut almost entirely from samples, reportedly around 3,500 of them, taken from old records found in thrift stores. Clearing the rights to the samples took years. The result plays like a dreamy trip around the world. Fans waited 16 years for their second album."
   },
   {
+    "id": "fatboy-slim-halfway-between-the-gutter-and-the-stars",
+    "title": "Halfway Between the Gutter and the Stars",
+    "artist": "Fatboy Slim",
+    "releaseDate": "2000-11-06",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fatboy Slim is Norman Cook, an English DJ from Brighton who was the bassist of The Housemartins. Halfway Between the Gutter and the Stars includes \"Weapon of Choice,\" whose music video shows actor Christopher Walken dancing through a hotel. The video won several awards."
+  },
+  {
     "id": "gas-pop",
     "title": "Pop",
     "artist": "Gas",
@@ -13227,6 +13307,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Underworld were Karl Hyde and Rick Smith, with DJ Darren Emerson, from Romford, England. Second Toughest in the Infants includes long, evolving tracks like the 16-minute \"Juanita/Kiteless/To Dream of Love.\" Their song \"Born Slippy .NUXX,\" from the film Trainspotting, became a huge hit the same year, though it was not on the original album."
+  },
+  {
+    "id": "faithless-reverence",
+    "title": "Reverence",
+    "artist": "Faithless",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Faithless were a London group led by producer Rollo, singer and rapper Maxi Jazz, and Sister Bliss. Reverence, their debut album, includes \"Insomnia\" and \"Salva Mea,\" two of the biggest dance anthems of the 1990s. Maxi Jazz died in 2022."
   },
   {
     "id": "autechre-tri-repetae",
