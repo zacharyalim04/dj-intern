@@ -32579,6 +32579,16 @@ window.DJ_ALBUMS = [
     "history": "The Chemical Brothers are an English electronic duo from Manchester made up of Tom Rowlands and Ed Simons. No Geography was made using old analog equipment from their early days and has a playful, energetic sound. It won the Grammy for Best Dance/Electronic Album and includes \"Got to Keep On\"."
   },
   {
+    "id": "gryffin-gravity",
+    "title": "Gravity",
+    "artist": "Gryffin",
+    "releaseDate": "2019",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Gryffin is an American DJ and producer from San Francisco known for melodic dance music that mixes guitar and piano with electronic beats. Gravity, his debut album, includes \"Tie Me Down\" with Elley Duhé and features many guest singers."
+  },
+  {
     "id": "alan-walker-different-world",
     "title": "Different World",
     "artist": "Alan Walker",
@@ -32817,6 +32827,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Depeche Mode are an English electronic band from Basildon, Essex. Spirit, produced by James Ford of Simian Mobile Disco, is one of their most political albums, with songs about social problems and a call for change. It includes \"Where's the Revolution\"."
+  },
+  {
+    "id": "camo-and-krooked-mosaik",
+    "title": "Mosaik",
+    "artist": "Camo & Krooked",
+    "releaseDate": "2017",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Camo & Krooked are an Austrian drum-and-bass duo from Vienna. Mosaik mixes drum and bass with house, techno and pop influences, using a wider range of tempos than their earlier albums. Its polished production made them one of the leading drum-and-bass acts in Europe."
   },
   {
     "id": "flume-skin",
@@ -33059,6 +33079,16 @@ window.DJ_ALBUMS = [
     "history": "Galantis are a Swedish electronic duo, Christian Karlsson and Linus Eklöw, both successful pop producers. Pharmacy, their debut album, mixes bright EDM with pitched-up vocal hooks. It includes \"Runaway (U & I)\" and \"Peanut Butter Jelly\"."
   },
   {
+    "id": "hardwell-united-we-are",
+    "title": "United We Are",
+    "artist": "Hardwell",
+    "releaseDate": "2015",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Hardwell is a Dutch DJ and producer from Breda who was voted the world's number one DJ in 2013 and 2014. United We Are, his debut album, mixes big-room EDM with pop songs and guest singers. It shows the festival sound that made him famous."
+  },
+  {
     "id": "calvin-harris-motion",
     "title": "Motion",
     "artist": "Calvin Harris",
@@ -33207,6 +33237,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Gorgon City are an English electronic duo from London, Kye Gibbon and Matt Robson-Scott. Sirens, their debut album, mixes deep house with soulful vocals from guest singers. It includes \"Ready for Your Love\" with MNEK, a top-five hit in the United Kingdom."
+  },
+  {
+    "id": "jungle-jungle",
+    "title": "Jungle",
+    "artist": "Jungle",
+    "releaseDate": "2014",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Jungle are an English band from London, led by Josh Lloyd-Watson and Tom McFarland, known for falsetto vocals and funky grooves. Their debut album mixes soul, funk and electronic music. It includes \"Busy Earnin'\" and \"Time\" and was nominated for the Mercury Prize."
+  },
+  {
+    "id": "afrojack-forget-the-world",
+    "title": "Forget the World",
+    "artist": "Afrojack",
+    "releaseDate": "2014",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Afrojack is a Dutch DJ and producer from Spijkenisse known for loud, bouncy electro house. Forget the World, his debut album, includes guests such as Wrabel, Snoop Dogg and Sting. It mixes festival dance music with pop songs."
   },
   {
     "id": "gesaffelstein-aleph",
@@ -33519,6 +33569,16 @@ window.DJ_ALBUMS = [
     "history": "Orbital are an English electronic duo made up of brothers Phil and Paul Hartnoll. Wonky was their first album after reuniting and was produced with Flood. It includes \"New France\" with singer Zola Jesus and the title track with rapper Lady Leshurr."
   },
   {
+    "id": "polica-give-you-the-ghost",
+    "title": "Give You the Ghost",
+    "artist": "Poliça",
+    "releaseDate": "2012",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Poliça are an American band from Minneapolis with singer Channy Leaneagh. Give You the Ghost, their debut album, mixes synth-pop with R&B, using two drummers and heavily processed vocals. Justin Vernon of Bon Iver praised them, helping the album find a wider audience."
+  },
+  {
     "id": "oneohtrix-point-never-replica",
     "title": "Replica",
     "artist": "Oneohtrix Point Never",
@@ -33687,6 +33747,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cut Copy are an Australian electronic band from Melbourne led by Dan Whitford. Zonoscope mixes synth-pop, dance music and psychedelic rock. Its cover is a collage by Japanese artist Tsunehisa Kimura, and it includes \"Need You Now\" and \"Take Me Over\"."
+  },
+  {
+    "id": "little-dragon-ritual-union",
+    "title": "Ritual Union",
+    "artist": "Little Dragon",
+    "releaseDate": "2011",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Little Dragon are a Swedish electronic band from Gothenburg with singer Yukimi Nagano. Ritual Union mixes synth-pop with soul and R&B grooves. Its title track and \"Shuffle a Dream\" show their cool, minimal sound and Nagano's soft, expressive voice."
   },
   {
     "id": "deadmau5-4x4-12",
@@ -34037,6 +34107,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "David Guetta is a French DJ and producer from Paris who helped bring dance music into mainstream pop. One Love mixes house with pop and R&B singers. It includes \"When Love Takes Over\" with Kelly Rowland, \"Gettin' Over You\" and \"Memories\" with Kid Cudi."
+  },
+  {
+    "id": "fever-ray-fever-ray",
+    "title": "Fever Ray",
+    "artist": "Fever Ray",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fever Ray is the solo project of Karin Dreijer, a Swedish singer from the electronic duo the Knife. Fever Ray, the debut album, has slow, dark, haunting electronic songs with pitch-shifted vocals. It includes \"If I Had a Heart\", later used as the theme song for the television series Vikings."
   },
   {
     "id": "deadmau5-random-album-title",
@@ -34849,6 +34929,16 @@ window.DJ_ALBUMS = [
     "history": "Armin van Buuren is a Dutch trance DJ and producer from Leiden, known for his radio show A State of Trance. 76 was his debut album, named after the year he was born. It includes \"Burned with Desire\" with singer Justine Suissa and mixes uplifting trance with vocal songs."
   },
   {
+    "id": "london-elektricity-pull-the-plug",
+    "title": "Pull the Plug",
+    "artist": "London Elektricity",
+    "releaseDate": "2003",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "London Elektricity is the project of Tony Colman, an English producer who co-founded the drum-and-bass label Hospital Records. Pull the Plug mixes fast drum and bass with jazz, soul and funk. Its smooth, musical style helped define the liquid side of drum and bass."
+  },
+  {
     "id": "moby-18",
     "title": "18",
     "artist": "Moby",
@@ -35537,6 +35627,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lamb are an English duo from Manchester made up of singer Lou Rhodes and producer Andy Barlow. Fear of Fours, their second album, mixes trip-hop, drum and bass and jazz with Rhodes's emotional vocals. It includes \"B Line\" and \"Softly\" and was more experimental than their debut."
+  },
+  {
+    "id": "source-direct-exorcise-the-demons",
+    "title": "Exorcise the Demons",
+    "artist": "Source Direct",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Source Direct were an English drum-and-bass duo from St Albans, Jim Baker and Phil Aslett. Exorcise the Demons, their only full album, has dark, cinematic beats, deep bass and eerie atmospheres. It is admired by fans for its careful, detailed sound design."
   },
   {
     "id": "fatboy-slim-you-ve-come-a-long-way-baby",
@@ -36729,6 +36829,16 @@ window.DJ_ALBUMS = [
     "history": "Black Box were an Italian house music project of producers Daniele Davoli, Mirko Limoni and Valerio Semplici. Dreamland includes \"Ride on Time\", the best-selling UK single of 1989, built on a sample of Loleatta Holloway's voice, and \"Everybody Everybody\". Their model, Katrin Quinol, mimed the vocals in videos."
   },
   {
+    "id": "skinny-puppy-too-dark-park",
+    "title": "Too Dark Park",
+    "artist": "Skinny Puppy",
+    "releaseDate": "1990",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Skinny Puppy are a Canadian industrial band from Vancouver. Too Dark Park has harsh electronic beats, noise and distorted vocals, with lyrics about pollution and environmental destruction. It is often named one of their best and most intense albums."
+  },
+  {
     "id": "808-state-90",
     "title": "90",
     "artist": "808 State",
@@ -36777,6 +36887,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "New Order are an English band from Manchester formed by former members of Joy Division. Technique was partly recorded in Ibiza and is influenced by acid house and Balearic dance music. It reached number one in the UK and includes \"Fine Time\" and \"Vanishing Point\"."
+  },
+  {
+    "id": "nine-inch-nails-pretty-hate-machine",
+    "title": "Pretty Hate Machine",
+    "artist": "Nine Inch Nails",
+    "releaseDate": "1989",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nine Inch Nails is the project of Trent Reznor, an American musician from Pennsylvania. Pretty Hate Machine, the debut album, mixes synth-pop with harsh industrial sounds and angry, personal lyrics. It includes \"Head Like a Hole\" and \"Down in It\", and it brought industrial music to a wider audience."
   },
   {
     "id": "front-242-front-by-front",
@@ -36847,6 +36967,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Erasure are an English synth-pop duo made up of singer Andy Bell and keyboardist Vince Clarke. The Circus, their second album, includes the hits \"Sometimes\" and \"Victim of Love\". It mixes catchy dance-pop with more serious lyrics and helped make them one of the biggest British pop acts of the late 1980s."
+  },
+  {
+    "id": "depeche-mode-music-for-the-masses",
+    "title": "Music for the Masses",
+    "artist": "Depeche Mode",
+    "releaseDate": "1987",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Depeche Mode are an English synth-pop band from Basildon, Essex. Music for the Masses has darker, bigger synthesizer sounds and includes \"Never Let Me Down Again\" and \"Strangelove\". Its tour ended with a huge concert at the Rose Bowl in Pasadena, filmed for the documentary 101."
   },
   {
     "id": "beverly-glenn-copeland-keyboard-fantasies",
@@ -36927,6 +37057,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Erasure are an English synth-pop duo made up of singer Andy Bell and keyboardist Vince Clarke, formerly of Depeche Mode and Yazoo. Wonderland was their debut album and includes \"Oh L'amour\" and \"Who Needs Love Like That\". It was not a big hit at first, but the duo soon became one of the most successful British pop acts."
+  },
+  {
+    "id": "new-order-brotherhood",
+    "title": "Brotherhood",
+    "artist": "New Order",
+    "releaseDate": "1986",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "New Order are an English band from Manchester formed by members of Joy Division. Brotherhood has one side of guitar-driven rock songs and one side of electronic dance songs. It includes \"Bizarre Love Triangle\", one of their most loved singles."
   },
   {
     "id": "yello-stella",
