@@ -18639,6 +18639,16 @@ window.DJ_ALBUMS = [
     "history": "Mary Halvorson is a guitarist known for her distinctive, warped tone, made with a delay pedal that bends notes. She received a MacArthur \"genius\" grant in 2019. Amaryllis, released on Nonesuch, features her sextet and a string quartet. It was praised as one of the best jazz albums of its year."
   },
   {
+    "id": "tyshawn-sorey-mesmerism",
+    "title": "Mesmerism",
+    "artist": "Tyshawn Sorey",
+    "releaseDate": "2022",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tyshawn Sorey is an American drummer and composer from Newark, New Jersey, known for avant-garde music and later a Pulitzer Prize for composition. Mesmerism is a piano-trio album with Aaron Diehl and Matt Brewer, playing slow, patient versions of jazz standards. Critics praised it widely."
+  },
+  {
     "id": "nala-sinephro-space-1-8",
     "title": "Space 1.8",
     "artist": "Nala Sinephro",
@@ -18867,6 +18877,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Comet Is Coming are a London trio led by saxophonist Shabaka Hutchings, with keyboardist Dan Leavers and drummer Max Hallett. This album, released on Impulse!, mixes cosmic jazz with electronic and dance music. It was nominated for the Mercury Prize."
+  },
+  {
+    "id": "kris-davis-diatom-ribbons",
+    "title": "Diatom Ribbons",
+    "artist": "Kris Davis",
+    "releaseDate": "2019",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kris Davis is a Canadian jazz pianist from Vancouver who became an important figure in the New York avant-garde scene. Diatom Ribbons brings together players including Terri Lyne Carrington, Val Jeanty and the guitarists Marc Ribot and Nels Cline. It mixes free jazz, turntables and spoken samples."
   },
   {
     "id": "makaya-mccraven-universal-beings",
@@ -19329,6 +19349,16 @@ window.DJ_ALBUMS = [
     "history": "Tord Gustavsen is a Norwegian jazz pianist. Changing Places, his trio's first album for the ECM label, is slow, quiet and melodic, influenced by gospel, Scandinavian folk and Caribbean music. Its gentle, peaceful sound became unusually popular for a jazz record."
   },
   {
+    "id": "hiromi-another-mind",
+    "title": "Another Mind",
+    "artist": "Hiromi",
+    "releaseDate": "2003",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Hiromi Uehara is a Japanese jazz pianist from Hamamatsu who studied at Berklee in Boston, where Ahmad Jamal became her mentor. Another Mind was her debut album, recorded with bass and drums, and mixes jazz, rock and classical ideas with very fast, showy playing. It sold strongly in Japan."
+  },
+  {
     "id": "norah-jones-come-away-with-me",
     "title": "Come Away with Me",
     "artist": "Norah Jones",
@@ -19369,6 +19399,16 @@ window.DJ_ALBUMS = [
     "history": "Diana Krall is a pianist and singer from Nanaimo, British Columbia, who studied at Berklee College of Music. The Look of Love features lush arrangements by Claus Ogerman, who had worked with Frank Sinatra. It became one of the best-selling jazz albums of its time. She later married Elvis Costello."
   },
   {
+    "id": "jason-moran-black-stars",
+    "title": "Black Stars",
+    "artist": "Jason Moran",
+    "releaseDate": "2001",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jason Moran is an American jazz pianist from Houston who became a leading Blue Note artist in the late 1990s. Black Stars features his trio, the Bandwagon, together with the veteran saxophonist and flutist Sam Rivers. It mixes free playing, blues and stride piano, linking old and new jazz."
+  },
+  {
     "id": "bill-frisell-good-dog-happy-man",
     "title": "Good Dog, Happy Man",
     "artist": "Bill Frisell",
@@ -19397,6 +19437,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Erik Truffaz is a French-Swiss trumpeter whose soft, airy tone is often compared to Miles Davis. The Dawn, released on the Blue Note label, mixes jazz with drum and bass and hip-hop grooves, with a rapper on some tracks. It made him a leading name in European electronic jazz."
+  },
+  {
+    "id": "brian-blade-fellowship-brian-blade-fellowship",
+    "title": "Brian Blade Fellowship",
+    "artist": "Brian Blade Fellowship",
+    "releaseDate": "1998",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Brian Blade is an American jazz drummer from Shreveport, Louisiana, who grew up playing in church and later toured with Joni Mitchell and Wayne Shorter. His band the Fellowship mixes jazz with gospel, folk and Americana. This debut, released on Blue Note, has long, calm, hymn-like pieces."
+  },
+  {
+    "id": "joe-lovano-trio-fascination-edition-one",
+    "title": "Trio Fascination: Edition One",
+    "artist": "Joe Lovano",
+    "releaseDate": "1998",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Joe Lovano is an American tenor saxophonist from Cleveland who became one of Blue Note's main artists in the 1990s. Trio Fascination is a trio album with bassist Dave Holland and drummer Elvin Jones, with no piano. Its open space lets his big, warm sound take the lead on every piece."
   },
   {
     "id": "nils-petter-molv-r-khmer",
@@ -19429,6 +19489,16 @@ window.DJ_ALBUMS = [
     "history": "Tomasz Stańko was a Polish trumpeter famous for his dark, smoky tone. As a young man he played with pianist and film composer Krzysztof Komeda. On Litania, recorded for ECM with Bobo Stenson and others, he plays Komeda's music, including the theme from Rosemary's Baby."
   },
   {
+    "id": "roy-hargrove-s-crisol-habana",
+    "title": "Habana",
+    "artist": "Roy Hargrove's Crisol",
+    "releaseDate": "1997",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Roy Hargrove was an American trumpeter from Texas who rose to fame as a teenager in the late 1980s. Crisol was his Latin jazz group, formed after a trip to Cuba, with pianist Chucho Valdés among the players. Habana mixes bebop and Afro-Cuban rhythms and won a Grammy for Latin jazz."
+  },
+  {
     "id": "medeski-martin-and-wood-shack-man",
     "title": "Shack-man",
     "artist": "Medeski Martin & Wood",
@@ -19447,6 +19517,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Bugge Wesseltoft is a Norwegian pianist and keyboardist who founded the record label Jazzland. New Conception of Jazz mixes jazz improvisation with house and electronic beats, samples and loops. It helped start the Nordic future jazz sound of the late 1990s."
+  },
+  {
+    "id": "christian-mcbride-gettin-to-it",
+    "title": "Gettin' to It",
+    "artist": "Christian McBride",
+    "releaseDate": "1995",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Christian McBride is an American jazz bassist from Philadelphia who became one of the busiest players in jazz while still in his early twenties. Gettin' to It was his debut album as a leader, with guests including Roy Hargrove and Joshua Redman, and it shows off his big sound and swing."
   },
   {
     "id": "jan-garbarek-and-the-hilliard-ensemble-officium",
@@ -19489,6 +19569,16 @@ window.DJ_ALBUMS = [
     "history": "Us3 were an English group from London created by producers Geoff Wilkinson and Mel Simpson, who were allowed to sample the Blue Note Records catalog. Hand on the Torch mixes hip-hop with classic jazz samples and live playing. Its single \"Cantaloop (Flip Fantasia)\", built on Herbie Hancock's \"Cantaloupe Island\", became a worldwide hit."
   },
   {
+    "id": "henry-threadgill-too-much-sugar-for-a-dime",
+    "title": "Too Much Sugar for a Dime",
+    "artist": "Henry Threadgill",
+    "releaseDate": "1993",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Henry Threadgill is an American saxophonist and composer from Chicago who came out of the AACM and later won a Pulitzer Prize for music. Too Much Sugar for a Dime features his band Very Very Circus, with two tubas and two electric guitars, playing tangled, funky and unpredictable pieces."
+  },
+  {
     "id": "kenny-g-breathless",
     "title": "Breathless",
     "artist": "Kenny G",
@@ -19519,6 +19609,16 @@ window.DJ_ALBUMS = [
     "history": "John Zorn is a saxophonist and composer from New York's downtown avant-garde scene. Naked City, named after his band, jumps between jazz, surf rock, film music, country and very fast grindcore, sometimes within seconds. It includes covers of film themes, and the band featured Bill Frisell on guitar."
   },
   {
+    "id": "gonzalo-rubalcaba-discovery-live-at-montreux",
+    "title": "Discovery: Live at Montreux",
+    "artist": "Gonzalo Rubalcaba",
+    "releaseDate": "1990",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gonzalo Rubalcaba is a Cuban jazz pianist from Havana, praised for his speed and his mix of Cuban music and jazz. Discovery was recorded at the Montreux Jazz Festival with bassist Charlie Haden and drummer Paul Motian. It introduced him to many listeners outside Cuba and led to his Blue Note career."
+  },
+  {
     "id": "harry-connick-jr-when-harry-met-sally",
     "title": "When Harry Met Sally...",
     "artist": "Harry Connick Jr.",
@@ -19527,6 +19627,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Harry Connick Jr. is a pianist and singer from New Orleans who was taught by James Booker and Ellis Marsalis. Director Rob Reiner chose him to record the standards for the film When Harry Met Sally... The soundtrack made him a star and won him his first Grammy."
+  },
+  {
+    "id": "branford-marsalis-trio-jeepy",
+    "title": "Trio Jeepy",
+    "artist": "Branford Marsalis",
+    "releaseDate": "1989",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Branford Marsalis is an American saxophonist from New Orleans, the older brother of Wynton Marsalis, who also played with Sting and led The Tonight Show band. Trio Jeepy is a relaxed trio album with the veteran bassist Milt Hinton and drummer Jeff Watts, playing standards and blues."
   },
   {
     "id": "bobby-mcferrin-simple-pleasures",
@@ -19587,6 +19697,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Manhattan Transfer are a vocal group from New York. Vocalese is an album of jazz instrumentals with words added by Jon Hendricks, a style also called vocalese. It features guests like Count Basie's orchestra, Dizzy Gillespie and McCoy Tyner, and it won several Grammys."
+  },
+  {
+    "id": "steve-coleman-motherland-pulse",
+    "title": "Motherland Pulse",
+    "artist": "Steve Coleman",
+    "releaseDate": "1985",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Steve Coleman is an American alto saxophonist from Chicago who led the M-Base movement in Brooklyn in the 1980s. Motherland Pulse was his debut album, recorded for the German label JMT, with Geri Allen on piano. Its twisting rhythms and odd meters influenced many younger jazz musicians."
   },
   {
     "id": "al-jarreau-breakin-away",
@@ -19697,6 +19817,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Woody Shaw was an American trumpeter known for his advanced harmonies and powerful playing, who worked with Horace Silver and Art Blakey. Rosewood, his first album for Columbia Records, is a big, ambitious post-bop record. It earned him Grammy nominations and was named album of the year by DownBeat readers."
+  },
+  {
+    "id": "sadao-watanabe-california-shower",
+    "title": "California Shower",
+    "artist": "Sadao Watanabe",
+    "releaseDate": "1978",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sadao Watanabe is a Japanese alto saxophonist who played bebop in Tokyo in the 1950s and later studied in Boston. California Shower was recorded in Los Angeles with Dave Grusin and Lee Ritenour and has a bright, breezy fusion sound. It became one of the best-selling jazz albums ever released in Japan."
   },
   {
     "id": "weather-report-heavy-weather",
@@ -19969,6 +20099,16 @@ window.DJ_ALBUMS = [
     "history": "Azar Lawrence is an American saxophonist from Los Angeles who played in McCoy Tyner's band. Bridge into the New Age, released by Prestige, is spiritual jazz with powerful saxophone, voices and cosmic themes, influenced by John Coltrane. It became a favorite of collectors and DJs."
   },
   {
+    "id": "toshiko-akiyoshi-lew-tabackin-big-band-kogun",
+    "title": "Kogun",
+    "artist": "Toshiko Akiyoshi-Lew Tabackin Big Band",
+    "releaseDate": "1974",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Toshiko Akiyoshi is a Japanese jazz pianist and composer who moved to the United States in the 1950s and studied at Berklee. She led a big band in Los Angeles with her husband, saxophonist Lew Tabackin. Kogun was its first album, and its title piece mixes big-band jazz with traditional Japanese sounds."
+  },
+  {
     "id": "herbie-hancock-head-hunters",
     "title": "Head Hunters",
     "artist": "Herbie Hancock",
@@ -20057,6 +20197,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Billy Harper is an American tenor saxophonist from Texas who played with Gil Evans and Art Blakey's Jazz Messengers. Capra Black, released by Strata-East, mixes powerful modal jazz with gospel influences and a choir. It is a key record of 1970s spiritual jazz."
+  },
+  {
+    "id": "kenny-barron-sunset-to-dawn",
+    "title": "Sunset to Dawn",
+    "artist": "Kenny Barron",
+    "releaseDate": "1973",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kenny Barron is an American jazz pianist from Philadelphia who played with Dizzy Gillespie as a young man and later became one of the most respected pianists in jazz. Sunset to Dawn was his first album as a leader, recorded for the Muse label, and mixes modal jazz with touches of soul and electric keyboard."
   },
   {
     "id": "mulatu-astatke-mulatu-of-ethiopia",
