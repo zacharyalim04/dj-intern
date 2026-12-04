@@ -13716,7 +13716,7 @@ window.DJ_ALBUMS = [
     "genre": "Pop",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Little River Band are an Australian soft rock band from Melbourne known for smooth vocal harmonies. Sleeper Catcher was their most successful album in America. It includes \"Reminiscing\", a nostalgic song about an old romance, and \"Lady\"."
+    "history": "Little River Band are an Australian soft rock band from Melbourne known for smooth vocal harmonies. Sleeper Catcher was a big success in America. It includes \"Reminiscing\", a nostalgic song about an old romance, and \"Lady\"."
   },
   {
     "id": "billy-joel-the-stranger",
