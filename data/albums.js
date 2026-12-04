@@ -40129,6 +40129,16 @@ window.DJ_ALBUMS = [
     "history": "Arrigo Barnabé is a Brazilian composer from Londrina and a key figure of São Paulo's Vanguarda Paulista scene. Clara Crocodilo mixes pop with atonal music inspired by modern classical composers, and tells comic-book stories about a monstrous criminal. It was released independently and became a cult classic."
   },
   {
+    "id": "toninho-horta-terra-dos-passaros",
+    "title": "Terra dos Pássaros",
+    "artist": "Toninho Horta",
+    "releaseDate": "1980",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Toninho Horta is a Brazilian guitarist and composer from Belo Horizonte and a member of the Clube da Esquina group. Terra dos Pássaros, his first solo album, mixes jazz harmonies with Brazilian songs and soft vocals. His unique chords have influenced guitarists like Pat Metheny."
+  },
+  {
     "id": "camaron-de-la-isla-la-leyenda-del-tiempo",
     "title": "La leyenda del tiempo",
     "artist": "Camarón de la Isla",
@@ -40179,6 +40189,16 @@ window.DJ_ALBUMS = [
     "history": "Hermeto Pascoal is an albino multi-instrumentalist from northeastern Brazil, nicknamed O Bruxo, the Wizard. He makes music from anything, including teapots and animal sounds. On Slaves Mass, recorded in Los Angeles with Airto Moreira and Flora Purim, he plays piano, flute and saxophone, and includes recordings of live pigs."
   },
   {
+    "id": "beto-guedes-a-pagina-do-relampago-eletrico",
+    "title": "A Página do Relâmpago Elétrico",
+    "artist": "Beto Guedes",
+    "releaseDate": "1977",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Beto Guedes is a Brazilian singer and guitarist from Minas Gerais and a member of the Clube da Esquina group with Milton Nascimento and Lô Borges. His first solo album mixes Beatles-influenced pop and rock with the folk music of Minas Gerais. It is a cult favorite of Brazilian music collectors."
+  },
+  {
     "id": "tom-ze-estudando-o-samba",
     "title": "Estudando o Samba",
     "artist": "Tom Zé",
@@ -40207,6 +40227,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Cassiano was a Brazilian singer, guitarist and songwriter from Paraíba, a pioneer of Brazilian soul who wrote hits for Tim Maia. Cuban Soul: 18 Kilates mixes soul, funk and Brazilian music with his smooth falsetto. It includes \"A Lua e Eu\", which became his best-known song."
+  },
+  {
+    "id": "belchior-alucinacao",
+    "title": "Alucinação",
+    "artist": "Belchior",
+    "releaseDate": "1976",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Belchior was a Brazilian singer-songwriter from Ceará in the Northeast, known for his poetic lyrics and thick mustache. Alucinação mixes folk rock with Brazilian music and lyrics about youth, politics and life under the dictatorship. It includes \"Como Nossos Pais\", made famous by Elis Regina."
   },
   {
     "id": "hector-lavoe-la-voz",
@@ -40289,6 +40319,16 @@ window.DJ_ALBUMS = [
     "history": "Hyldon is a Brazilian singer and songwriter from Bahia and, with Tim Maia and Cassiano, one of the founders of Brazilian soul music. His debut mixes soul and funk with Brazilian melodies. Its title track became a classic that is still played and covered in Brazil."
   },
   {
+    "id": "di-melo-di-melo",
+    "title": "Di Melo",
+    "artist": "Di Melo",
+    "releaseDate": "1975",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Di Melo is a Brazilian singer and songwriter from Recife who moved to São Paulo. His only album for decades mixes samba, soul and funk with joyful energy. It sold little at the time, and rumors said he had died, but DJs rediscovered songs like \"Kilariô\" and he returned to the stage."
+  },
+  {
     "id": "celia-cruz-and-johnny-pacheco-celia-and-johnny",
     "title": "Celia & Johnny",
     "artist": "Celia Cruz & Johnny Pacheco",
@@ -40347,6 +40387,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Clara Nunes was a samba singer from Minas Gerais, Brazil, famous for her powerful voice and for celebrating Afro-Brazilian religion and culture. Alvorecer includes \"Conto de areia\" and became one of the best-selling records by a female singer in Brazil at that time."
+  },
+  {
+    "id": "arnaldo-baptista-loki",
+    "title": "Lóki?",
+    "artist": "Arnaldo Baptista",
+    "releaseDate": "1974",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Arnaldo Baptista is a Brazilian musician and a founder of the band Os Mutantes. Lóki? was made after he left the band and split up with singer Rita Lee. Built around his piano, it is emotional, raw and psychedelic. It is now considered one of the great cult albums of Brazilian rock."
   },
   {
     "id": "pescado-rabioso-artaud",
@@ -40527,6 +40577,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "We All Together were a band from Lima, Peru, led by Carlos Guerrero. Their debut, sung in English, is sweet, melodic pop rock inspired by the Beatles and Badfinger. Long forgotten, it was later reissued and found fans around the world."
+  },
+  {
+    "id": "eduardo-mateo-mateo-solo-bien-se-lame",
+    "title": "Mateo Solo Bien Se Lame",
+    "artist": "Eduardo Mateo",
+    "releaseDate": "1972",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Eduardo Mateo was a Uruguayan singer, guitarist and composer from Montevideo, a pioneer of mixing candombe, the drum music of Afro-Uruguayans, with rock and bossa nova. His first solo album is gentle, strange and beautiful. He was famously unpredictable, but he is now seen as a genius of Uruguayan music."
   },
   {
     "id": "victor-jara-el-derecho-de-vivir-en-paz",
@@ -40719,6 +40779,16 @@ window.DJ_ALBUMS = [
     "history": "Almendra were an Argentine band led by Luis Alberto Spinetta, who was still a teenager. Their debut album mixes rock with jazz, tango and poetic lyrics in Spanish. Its song \"Muchacha (ojos de papel)\" became a classic, and the album is seen as a founding record of Argentine rock."
   },
   {
+    "id": "traffic-sound-virgin",
+    "title": "Virgin",
+    "artist": "Traffic Sound",
+    "releaseDate": "1969",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Traffic Sound were a rock band from Lima, Peru, who sang in English. Virgin mixes psychedelic rock with Andean melodies and Latin rhythms. Songs like \"Meshkalina\" made it a key album of Peruvian rock, which was later suppressed by the military government."
+  },
+  {
     "id": "various-artists-tropicalia-ou-panis-et-circencis",
     "title": "Tropicália ou Panis et Circencis",
     "artist": "Various Artists",
@@ -40767,6 +40837,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Caetano Veloso is a Brazilian singer-songwriter from Bahia who co-founded the Tropicália movement. His 1968 debut solo album includes \"Tropicália\" and \"Alegria, Alegria,\" and it mixes Brazilian music with rock and psychedelia. Months later, he was arrested by the military government and exiled to London."
+  },
+  {
+    "id": "los-shakers-la-conferencia-secreta-del-toto-s-bar",
+    "title": "La Conferencia Secreta del Toto's Bar",
+    "artist": "Los Shakers",
+    "releaseDate": "1968",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Los Shakers were a band from Montevideo, Uruguay, led by brothers Hugo and Osvaldo Fattoruso, who began by imitating the Beatles and singing in English. La Conferencia Secreta del Toto's Bar is their psychedelic masterpiece, mixing Beatles-style pop with tango and candombe."
   },
   {
     "id": "willie-colon-el-malo",
