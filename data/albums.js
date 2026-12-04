@@ -7729,6 +7729,16 @@ window.DJ_ALBUMS = [
     "history": "The Script are an Irish pop rock band from Dublin led by singer Danny O'Donoghue. Their debut reached number one in the UK and Ireland. It includes \"The Man Who Can't Be Moved\", about a man who waits on a street corner for his lost love, and \"Breakeven\", which became a hit in the US."
   },
   {
+    "id": "gabriella-cilmi-lessons-to-be-learned",
+    "title": "Lessons to Be Learned",
+    "artist": "Gabriella Cilmi",
+    "releaseDate": "2008",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gabriella Cilmi is an Australian singer from Melbourne of Italian background, who was discovered as a teenager singing at a local festival. Lessons to Be Learned was her debut album, recorded in London, with a soulful, retro sound. Its single \"Sweet About Me\" became a big hit across Europe and Australia."
+  },
+  {
     "id": "onerepublic-dreaming-out-loud",
     "title": "Dreaming Out Loud",
     "artist": "OneRepublic",
@@ -7839,6 +7849,26 @@ window.DJ_ALBUMS = [
     "history": "Amy Macdonald is a Scottish singer-songwriter from near Glasgow who taught herself guitar as a teenager. Her debut This Is the Life reached number one in the UK and sold millions across Europe. Its title track and \"Mr. Rock & Roll\" became big hits."
   },
   {
+    "id": "mandy-moore-wild-hope",
+    "title": "Wild Hope",
+    "artist": "Mandy Moore",
+    "releaseDate": "2007",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mandy Moore is an American singer and actress who became a teen pop star in 1999 with \"Candy\". Wild Hope was a big change, a gentle, grown-up singer-songwriter album she co-wrote with artists like Lori McKenna and the Weepies. Critics praised it as the first album that really sounded like her."
+  },
+  {
+    "id": "aly-and-aj-insomniatic",
+    "title": "Insomniatic",
+    "artist": "Aly & AJ",
+    "releaseDate": "2007",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Aly & AJ are an American pop duo of sisters, Alyson and Amanda Michalka, who were also Disney Channel actresses. Insomniatic includes \"Potential Breakup Song\", a sassy, synth-heavy pop song that became a big hit. Years later the song went viral again, and they re-recorded it with an explicit version."
+  },
+  {
     "id": "taylor-swift-taylor-swift",
     "title": "Taylor Swift",
     "artist": "Taylor Swift",
@@ -7939,6 +7969,16 @@ window.DJ_ALBUMS = [
     "history": "The Pussycat Dolls began as a burlesque dance troupe in Los Angeles and became a pop group led by Nicole Scherzinger. Their debut includes \"Don't Cha\", with Busta Rhymes, and \"Buttons\", with Snoop Dogg. It sold millions, and the group's sexy image and dance routines made them a big draw on TV."
   },
   {
+    "id": "the-veronicas-the-secret-life-of",
+    "title": "The Secret Life Of...",
+    "artist": "The Veronicas",
+    "releaseDate": "2005",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Veronicas are an Australian pop duo made up of twin sisters Jessica and Lisa Origliasso from Brisbane. Their debut album mixes pop and pop-punk with catchy, punchy hooks and includes \"4ever\" and \"Everything I'm Not\". It became a big hit in Australia and made them stars of the mid-2000s."
+  },
+  {
     "id": "kelly-clarkson-breakaway",
     "title": "Breakaway",
     "artist": "Kelly Clarkson",
@@ -8029,6 +8069,16 @@ window.DJ_ALBUMS = [
     "history": "Scissor Sisters are a band from New York led by Jake Shears and Ana Matronic, who mixed glam rock, disco and 1970s pop. Their debut became the best-selling album of 2004 in the UK. It includes \"Take Your Mama\" and a disco cover of Pink Floyd's \"Comfortably Numb\"."
   },
   {
+    "id": "jojo-jojo",
+    "title": "JoJo",
+    "artist": "JoJo",
+    "releaseDate": "2004",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "JoJo is an American singer from Massachusetts who became famous as a child on TV talent shows. Her debut album includes \"Leave (Get Out)\", which made her, at 13, the youngest solo artist to top the Billboard Pop Songs chart. Her strong, soulful voice impressed listeners who expected a typical teen-pop singer."
+  },
+  {
     "id": "mandy-moore-coverage",
     "title": "Coverage",
     "artist": "Mandy Moore",
@@ -8057,6 +8107,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Katie Melua is a singer born in Georgia who moved to Northern Ireland and then England as a child. Her debut, produced by Mike Batt, mixes pop with jazz and blues. It reached number one in the UK and includes \"The Closest Thing to Crazy\"."
+  },
+  {
+    "id": "delta-goodrem-innocent-eyes",
+    "title": "Innocent Eyes",
+    "artist": "Delta Goodrem",
+    "releaseDate": "2003",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Delta Goodrem is an Australian singer and actress from Sydney who first became known on the soap opera Neighbours. Innocent Eyes was her debut album and includes \"Born to Try\" and \"Lost Without You\". It spent many weeks at number one in Australia, while she was being treated for cancer, which she later recovered from."
   },
   {
     "id": "justin-timberlake-justified",
@@ -8699,6 +8759,16 @@ window.DJ_ALBUMS = [
     "history": "Vanessa Paradis is a French singer and actress who became famous at 14 with \"Joe le taxi\". Her first English-language album was written and produced by Lenny Kravitz, mixing pop with 1960s soul and rock. It includes \"Be My Baby\", which became a hit in the UK and across Europe."
   },
   {
+    "id": "sophie-b-hawkins-tongues-and-tails",
+    "title": "Tongues and Tails",
+    "artist": "Sophie B. Hawkins",
+    "releaseDate": "1992",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sophie B. Hawkins is an American singer and songwriter from New York who once played percussion for Bryan Ferry. Tongues and Tails was her debut album and includes \"Damn I Wish I Was Your Lover\", a bold, passionate song that became a big hit. Its daring lyrics and her strong voice made her stand out."
+  },
+  {
     "id": "michael-jackson-dangerous",
     "title": "Dangerous",
     "artist": "Michael Jackson",
@@ -8727,6 +8797,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Simply Red are a band from Manchester led by singer Mick Hucknall, known for his red hair. Stars mixes soul, pop and jazz. Songs like \"Something Got Me Started\" and \"For Your Babies\" made it the best-selling album in the UK in both 1991 and 1992."
+  },
+  {
+    "id": "paula-abdul-spellbound",
+    "title": "Spellbound",
+    "artist": "Paula Abdul",
+    "releaseDate": "1991",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paula Abdul is an American singer and dancer from California who started as a cheerleader for the Los Angeles Lakers and a choreographer for Janet Jackson. Spellbound was her second album and includes \"Rush Rush\", a slow ballad whose video starred Keanu Reeves, and \"The Promise of a New Day\". Both songs reached number one."
+  },
+  {
+    "id": "roxette-joyride",
+    "title": "Joyride",
+    "artist": "Roxette",
+    "releaseDate": "1991",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Roxette were a Swedish pop duo made up of Per Gessle and Marie Fredriksson. Joyride was their third album and became a worldwide best-seller. Its title song, with a whistled hook, reached number one in America and many other countries, and the album also includes \"Fading Like a Flower\"."
   },
   {
     "id": "george-michael-listen-without-prejudice-vol-1",
@@ -9109,6 +9199,16 @@ window.DJ_ALBUMS = [
     "history": "Wet Wet Wet are a Scottish band from Clydebank led by singer Marti Pellow, known for his big smile. Their debut mixes pop with soul influences and reached number one in the UK. It includes \"Wishing I Was Lucky\", \"Sweet Little Mystery\" and \"Angel Eyes\"."
   },
   {
+    "id": "basia-time-and-tide",
+    "title": "Time and Tide",
+    "artist": "Basia",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Basia Trzetrzelewska is a Polish singer who moved to Britain and sang with the jazzy pop band Matt Bianco before going solo. Time and Tide was her debut solo album, mixing pop with bossa nova, jazz and soft rhythms, much of it written with keyboardist Danny White. It sold well in America and Japan."
+  },
+  {
     "id": "xtc-skylarking",
     "title": "Skylarking",
     "artist": "XTC",
@@ -9407,6 +9507,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Alison Moyet is an English singer from Basildon with a deep, bluesy voice who was half of the synth-pop duo Yazoo. Her solo debut Alf, named after her nickname, reached number one in the UK. It includes \"Love Resurrection\" and \"All Cried Out\"."
+  },
+  {
+    "id": "matt-bianco-whose-side-are-you-on",
+    "title": "Whose Side Are You On?",
+    "artist": "Matt Bianco",
+    "releaseDate": "1984",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Matt Bianco were an English pop band from London, named after an imaginary spy, who mixed pop with jazz, Latin and bossa nova. Whose Side Are You On? was their debut album, with singer Mark Reilly and the Polish singer Basia. Its stylish, jazzy sound made it popular in Europe and Japan."
   },
   {
     "id": "anri-timely",
