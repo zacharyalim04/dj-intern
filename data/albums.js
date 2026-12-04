@@ -9759,6 +9759,16 @@ window.DJ_ALBUMS = [
     "history": "Erykah Badu grew up in Dallas and became the face of neo-soul with Baduizm. New Amerykah Part One is a dark, political album about poverty, drugs, religion and racism, made largely on her laptop with producers including Madlib and Sa-Ra. Its crowded cover art was drawn by the artist Emek."
   },
   {
+    "id": "lalah-hathaway-self-portrait",
+    "title": "Self Portrait",
+    "artist": "Lalah Hathaway",
+    "releaseDate": "2008",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lalah Hathaway is the daughter of soul singer Donny Hathaway and famous for her rich, low voice and ability to sing two notes at once. Self Portrait was her first album on Stax and features songs she co-wrote about family, love and her own identity. Her career kept growing, and she later won several Grammys."
+  },
+  {
     "id": "sharon-jones-and-the-dap-kings-100-days-100-nights",
     "title": "100 Days, 100 Nights",
     "artist": "Sharon Jones & The Dap-Kings",
@@ -9859,6 +9869,16 @@ window.DJ_ALBUMS = [
     "history": "Confessions came out as Usher's relationship with Chilli of TLC was ending, and many fans read its songs about cheating as autobiography. Producer Jermaine Dupri later said some of the story came from his own life. \"Yeah!,\" with Lil Jon and Ludacris, mixed crunk with R&B and spent 12 weeks at number one. Confessions became one of the best-selling R&B albums ever."
   },
   {
+    "id": "teedra-moses-complex-simplicity",
+    "title": "Complex Simplicity",
+    "artist": "Teedra Moses",
+    "releaseDate": "2004",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Teedra Moses is a singer-songwriter from New Orleans who wrote for other artists before releasing her own album. Complex Simplicity mixes soul, hip-hop and 70s-style R&B, with honest songs about relationships. It sold poorly, but singles like \"Be Your Lady\" made it a cult classic, and she later worked with Raphael Saadiq and Rick Ross."
+  },
+  {
     "id": "alicia-keys-the-diary-of-alicia-keys",
     "title": "The Diary of Alicia Keys",
     "artist": "Alicia Keys",
@@ -9889,6 +9909,16 @@ window.DJ_ALBUMS = [
     "history": "Beyoncé's first solo album came while Destiny's Child was on a break. \"Crazy in Love,\" featuring Jay-Z, is built on a horn sample from the Chi-Lites, and became one of the defining songs of the decade. The album also includes \"Baby Boy\" and \"Naughty Girl,\" and won five Grammys, proving she was a superstar on her own."
   },
   {
+    "id": "dwele-subject",
+    "title": "Subject",
+    "artist": "Dwele",
+    "releaseDate": "2003-05-20",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dwele is a singer, trumpeter and producer from Detroit who first got attention by singing on records by Slum Village. His debut album is warm neo-soul with jazzy chords, horns and laid-back beats. The single \"Find a Way\" made him a favourite with neo-soul fans, and he later sang on Kanye West's \"Flashing Lights\"."
+  },
+  {
     "id": "brandy-full-moon",
     "title": "Full Moon",
     "artist": "Brandy",
@@ -9907,6 +9937,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Floetry were a London duo of singer Marsha Ambrosius and poet Natalie Stewart who moved to Philadelphia. Floetic mixes neo-soul singing with spoken-word poetry, including \"Say Yes\" and \"Floetic.\" Ambrosius also wrote \"Butterflies\" for Michael Jackson."
+  },
+  {
+    "id": "glenn-lewis-world-outside-my-window",
+    "title": "World Outside My Window",
+    "artist": "Glenn Lewis",
+    "releaseDate": "2002",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Glenn Lewis is a Toronto singer whose high, agile voice was often compared to Stevie Wonder's. His debut album on Epic includes \"Don't You Forget It\", a hit that reached the top 20 in the US. It is smooth, polished R&B, and fans still talk about it as an overlooked neo-soul record of its era."
+  },
+  {
+    "id": "donnie-the-colored-section",
+    "title": "The Colored Section",
+    "artist": "Donnie",
+    "releaseDate": "2002",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Donnie Johnson is a singer from Atlanta whose debut album is passionate neo-soul about Black American history, identity and faith. Songs like \"Cloud 9\" and \"Big Black Buck\" address racism directly. The album received little promotion, but it has a devoted following and is often listed among the most overlooked neo-soul records."
   },
   {
     "id": "usher-8701",
@@ -9969,6 +10019,16 @@ window.DJ_ALBUMS = [
     "history": "Jaheim is an R&B singer from New Jersey, discovered by Kay Gee of Naughty by Nature. Ghetto Love, his debut album, mixes classic soul singing with hip-hop beats, including \"Could It Be\" and \"Just in Case.\" His deep voice drew comparisons to Luther Vandross."
   },
   {
+    "id": "res-how-i-do",
+    "title": "How I Do",
+    "artist": "Res",
+    "releaseDate": "2001",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Res is a singer from Philadelphia whose debut album was written and produced largely with Santi White, later known as Santigold. It mixes R&B with rock guitars and pop hooks in a way that was unusual at the time. It flopped commercially, but its single \"Golden Boys\" and its genre-blending style later earned it cult status."
+  },
+  {
     "id": "erykah-badu-mama-s-gun",
     "title": "Mama's Gun",
     "artist": "Erykah Badu",
@@ -9987,6 +10047,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Musiq Soulchild is from Philadelphia and performed at local open-mic nights before signing to Def Jam. His debut, whose title is a phonetic spelling of \"I just want to sing,\" includes \"Just Friends (Sunny)\" and \"Love.\" It was part of the neo-soul wave of the early 2000s."
+  },
+  {
+    "id": "tamia-a-nu-day",
+    "title": "A Nu Day",
+    "artist": "Tamia",
+    "releaseDate": "2000-10-24",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tamia Washington is a Canadian singer from Windsor, Ontario, first discovered by Quincy Jones. Her second album was produced largely by Missy Elliott and Jermaine Dupri. Its single \"Stranger in My House\", a dramatic ballad about a failing relationship, became her biggest hit and was nominated for a Grammy."
   },
   {
     "id": "jill-scott-who-is-jill-scott-words-and-sounds-vol-1",
@@ -10019,6 +10089,16 @@ window.DJ_ALBUMS = [
     "history": "D'Angelo recorded Voodoo over several years in long jam sessions at Electric Lady Studios in New York, the studio built by Jimi Hendrix, with drummer Questlove and others. Inspired by J Dilla, the grooves feel loose and slightly behind the beat. The video for \"Untitled (How Does It Feel)\" showed him shirtless, and the attention to his body made him so uncomfortable that he largely disappeared from music for 14 years."
   },
   {
+    "id": "joe-my-name-is-joe",
+    "title": "My Name Is Joe",
+    "artist": "Joe",
+    "releaseDate": "2000",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Joe Thomas is a singer and songwriter from Georgia who began singing in his father's church. My Name Is Joe was his biggest album, selling millions. It includes \"I Wanna Know\", which became one of the longest-charting songs on the Billboard Hot 100, and \"Stutter\", a number one with rapper Mystikal."
+  },
+  {
     "id": "meshell-ndegeocello-bitter",
     "title": "Bitter",
     "artist": "Meshell Ndegeocello",
@@ -10037,6 +10117,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Destiny's Child formed in Houston, with Beyoncé Knowles at the center and her father as manager. The Writing's on the Wall features rapid-fire vocals on hits like \"Bills, Bills, Bills\" and \"Say My Name.\" During its success, two members left the group in a public dispute, and the lineup changed. It became their breakout album."
+  },
+  {
+    "id": "angie-stone-black-diamond",
+    "title": "Black Diamond",
+    "artist": "Angie Stone",
+    "releaseDate": "1999",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Angie Stone began her career in the 70s hip-hop group The Sequence and later worked with D'Angelo, with whom she had a son. Black Diamond, her solo debut, is classic neo-soul with warm, earthy vocals. The single \"No More Rain (In This Cloud)\" was a big R&B hit, built on a sample of Gladys Knight's \"Neither One of Us\"."
   },
   {
     "id": "lauryn-hill-the-miseducation-of-lauryn-hill",
@@ -10097,6 +10187,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ginuwine grew up in Washington, D.C., and performed as a Michael Jackson impersonator before signing a record deal. His debut, produced by Timbaland, includes \"Pony,\" built on burping, croaking synthesizer sounds. The song became a classic and later gained new fame in the film Magic Mike."
+  },
+  {
+    "id": "blackstreet-another-level",
+    "title": "Another Level",
+    "artist": "Blackstreet",
+    "releaseDate": "1996-09-10",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Blackstreet were formed by producer Teddy Riley, the inventor of new jack swing. Their second album sold millions. Its biggest hit, \"No Diggity\", with Dr. Dre and Queen Pen, built a slow, swaggering groove on a piano sample from Bill Withers' \"Grandma's Hands\". It topped the US charts and won a Grammy."
   },
   {
     "id": "aaliyah-one-in-a-million",
@@ -10189,6 +10289,26 @@ window.DJ_ALBUMS = [
     "history": "Boyz II Men met at a performing arts high school in Philadelphia. II includes \"I'll Make Love to You\" and \"On Bended Knee,\" which both topped the charts for weeks. \"I'll Make Love to You\" spent 14 weeks at number one, tying Whitney Houston's record at the time. The group's four-part harmonies defined 1990s R&B ballads."
   },
   {
+    "id": "zhane-pronounced-jah-nay",
+    "title": "Pronounced Jah-Nay",
+    "artist": "Zhané",
+    "releaseDate": "1994-03-22",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Zhané were the duo of Renée Neufville and Jean Norris from Philadelphia. Their debut mixes smooth R&B harmonies with jazzy hip-hop beats. \"Hey Mr. DJ\", produced by Naughty by Nature's Kay Gee, became a summer anthem. Its relaxed, sunny groove still sounds fresh, and it's often played at block parties."
+  },
+  {
+    "id": "changing-faces-changing-faces",
+    "title": "Changing Faces",
+    "artist": "Changing Faces",
+    "releaseDate": "1994",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Changing Faces were the duo of Charisse Rose and Cassandra Lucas from Brooklyn. Their debut was overseen by R. Kelly, who wrote and produced their breakout hit \"Stroke You Up\". The single \"Foolin' Around\" also did well. Their sweet harmonies placed them among the many female R&B groups of the mid-90s."
+  },
+  {
     "id": "jodeci-diary-of-a-mad-band",
     "title": "Diary of a Mad Band",
     "artist": "Jodeci",
@@ -10207,6 +10327,46 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Meshell Ndegeocello is a bassist and singer who grew up in Washington, D.C., in the go-go music scene. She was the first artist signed to Madonna's label Maverick. Plantation Lullabies mixes funk, soul and hip-hop with lyrics about race and sexuality. She has been open about being bisexual since early in her career."
+  },
+  {
+    "id": "xscape-hummin-comin-at-cha",
+    "title": "Hummin' Comin' at 'Cha",
+    "artist": "Xscape",
+    "releaseDate": "1993-10-12",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Xscape were a vocal group from Atlanta, including sisters LaTocha and Tamika Scott, Kandi Burruss and Tameka \"Tiny\" Cottle. Their debut was produced by Jermaine Dupri for his So So Def label. \"Just Kickin' It\" and \"Understanding\" were both number-one R&B hits, and the album went platinum."
+  },
+  {
+    "id": "tony-toni-tone-sons-of-soul",
+    "title": "Sons of Soul",
+    "artist": "Tony! Toni! Toné!",
+    "releaseDate": "1993-06-22",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tony! Toni! Toné! were an Oakland band led by Raphael Saadiq with his brother D'wayne Wiggins and cousin Timothy Christian Riley. Sons of Soul mixed new jack swing with live-band soul and funk from the 60s and 70s. Hits like \"If I Had No Loot\" and \"Anniversary\" made it their most successful album."
+  },
+  {
+    "id": "mint-condition-from-the-mint-factory",
+    "title": "From the Mint Factory",
+    "artist": "Mint Condition",
+    "releaseDate": "1993",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mint Condition are a Minneapolis band, discovered by producers Jimmy Jam and Terry Lewis. Unlike most R&B acts of their time, they played their own instruments, including steel drums, and their live shows were famous. Their second album includes \"U Send Me Swingin'\", and it built on the success of their slow jam \"Breakin' My Heart (Pretty Brown Eyes)\"."
+  },
+  {
+    "id": "toni-braxton-toni-braxton",
+    "title": "Toni Braxton",
+    "artist": "Toni Braxton",
+    "releaseDate": "1993",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Toni Braxton is a singer from Maryland famous for her deep, smoky voice. Her debut was produced by L.A. Reid and Babyface for their LaFace label. Songs like \"Another Sad Love Song\" and \"Breathe Again\" made it a worldwide hit, and she won the Grammy for Best New Artist."
   },
   {
     "id": "whitney-houston-the-bodyguard-original-soundtrack-album",
@@ -10269,6 +10429,26 @@ window.DJ_ALBUMS = [
     "history": "Soul II Soul are a London collective led by Jazzie B, who started as a sound system playing parties. Club Classics Vol. One, with singer Caron Wheeler, includes \"Back to Life\" and \"Keep On Movin'.\" Its laid-back beat influenced R&B and dance music worldwide."
   },
   {
+    "id": "new-edition-heart-break",
+    "title": "Heart Break",
+    "artist": "New Edition",
+    "releaseDate": "1988",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "New Edition were a Boston group whose members included Bobby Brown and Ralph Tresvant. Brown had just left, and Johnny Gill joined for this album, produced by Jimmy Jam and Terry Lewis. Hits like \"If It Isn't Love\" brought them into the new jack swing era. Three members later formed Bell Biv DeVoe."
+  },
+  {
+    "id": "bobby-brown-don-t-be-cruel",
+    "title": "Don't Be Cruel",
+    "artist": "Bobby Brown",
+    "releaseDate": "1988",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Bobby Brown left New Edition for a solo career and became one of the biggest stars of the late 80s. Don't Be Cruel was produced partly by Teddy Riley and L.A. Reid with Babyface. With hits like \"My Prerogative\" and \"Every Little Step\", it was the best-selling album of 1989 in the United States."
+  },
+  {
     "id": "prince-sign-o-the-times",
     "title": "Sign o' the Times",
     "artist": "Prince",
@@ -10277,6 +10457,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Prince made Sign o' the Times after breaking up his band the Revolution, combining songs from several abandoned projects. He sometimes sang in a sped-up voice as an alter ego named Camille. The double album covers everything from AIDS and drugs to love and faith, and it is often called his masterpiece."
+  },
+  {
+    "id": "keith-sweat-make-it-last-forever",
+    "title": "Make It Last Forever",
+    "artist": "Keith Sweat",
+    "releaseDate": "1987",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Keith Sweat was a former Wall Street worker from Harlem. His debut album was co-produced with Teddy Riley and helped invent the new jack swing sound, a mix of R&B and hip-hop beats. The pleading ballad \"I Want Her\" was a big hit, and its romantic, whiny vocal style became his trademark."
   },
   {
     "id": "anita-baker-rapture",
@@ -10429,6 +10619,16 @@ window.DJ_ALBUMS = [
     "history": "Eddie Hinton was a session guitarist at Muscle Shoals, Alabama, playing on records by Aretha Franklin, Wilson Pickett and others. A white Southerner whose gritty singing recalled Otis Redding, he released Very Extremely Dangerous on Capricorn Records, but it sold poorly. He struggled with mental illness and died in 1995."
   },
   {
+    "id": "bobby-caldwell-bobby-caldwell",
+    "title": "Bobby Caldwell",
+    "artist": "Bobby Caldwell",
+    "releaseDate": "1978",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bobby Caldwell was a white singer from Miami, and his label put no photo of him on the cover so that Black radio stations would play his songs. His debut mixes soul, jazz and soft rock, and its single \"What You Won't Do for Love\" became a hit. It has since been sampled by many hip-hop artists, including 2Pac."
+  },
+  {
     "id": "ann-sexton-the-beginning",
     "title": "The Beginning",
     "artist": "Ann Sexton",
@@ -10437,6 +10637,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ann Sexton was a soul singer from South Carolina who recorded for small labels in the 1970s. The Beginning mixes Southern soul with early disco. She never broke through nationally, but her records became prized among Northern soul collectors in Britain."
+  },
+  {
+    "id": "teddy-pendergrass-teddy-pendergrass",
+    "title": "Teddy Pendergrass",
+    "artist": "Teddy Pendergrass",
+    "releaseDate": "1977",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Teddy Pendergrass was the lead singer of Harold Melvin & the Blue Notes before going solo. His self-titled debut on Philadelphia International shows off his powerful baritone. Songs like \"I Don't Love You Anymore\" made him a sex symbol, and his concerts for women only became famous."
   },
   {
     "id": "stevie-wonder-songs-in-the-key-of-life",
@@ -10717,6 +10927,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Bill Withers spent nine years in the Navy and worked in an aircraft factory making toilets for planes before his music career. Still Bill, his second album, includes \"Lean on Me,\" inspired by the community spirit of his West Virginia coal-mining hometown, and \"Use Me.\" \"Lean on Me\" became a number one hit."
+  },
+  {
+    "id": "the-o-jays-back-stabbers",
+    "title": "Back Stabbers",
+    "artist": "The O'Jays",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The O'Jays were a vocal group from Canton, Ohio. Back Stabbers was their first album for Philadelphia International, the label of producers Kenny Gamble and Leon Huff. It introduced the lush strings and grooves of the Philly soul sound and includes \"Love Train\", which topped the charts, and the paranoid title track."
+  },
+  {
+    "id": "lyn-collins-think-about-it",
+    "title": "Think (About It)",
+    "artist": "Lyn Collins",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lyn Collins was a Texas singer who sang backup for James Brown and recorded for his People label. The title track, written and produced by Brown, became one of the most sampled songs in history. Its drum break and shouted \"Woo! Yeah!\" were used on Rob Base and DJ E-Z Rock's \"It Takes Two\" and countless other records."
+  },
+  {
+    "id": "esther-phillips-from-a-whisper-to-a-scream",
+    "title": "From a Whisper to a Scream",
+    "artist": "Esther Phillips",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Esther Phillips had a hit when she was just 14, but she struggled with heroin addiction for years. This album for Kudu shows her raw, nasal voice in front of a jazz-funk band. It includes Gil Scott-Heron's \"Home Is Where the Hatred Is\", about addiction, and was nominated for a Grammy."
   },
   {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
