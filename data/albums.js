@@ -16049,6 +16049,16 @@ window.DJ_ALBUMS = [
     "history": "Sleep Token are an anonymous British band whose members wear masks and claim to worship an ancient deity called Sleep. Their leader, known only as Vessel, sings songs that mix metal with R&B, pop and electronic music. Take Me Back to Eden spread rapidly on TikTok and made them one of the fastest-rising bands in rock."
   },
   {
+    "id": "wayfarer-american-gothic",
+    "title": "American Gothic",
+    "artist": "Wayfarer",
+    "releaseDate": "2023",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Wayfarer are a Denver band who play black metal themed around the American West, cowboys, railroads and the violence of frontier history. American Gothic mixes blast beats with country and western guitar sounds. Critics praised their unique take on black metal."
+  },
+  {
     "id": "ghost-impera",
     "title": "Impera",
     "artist": "Ghost",
@@ -16067,6 +16077,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Bad Omens are a band from Richmond, Virginia, led by singer Noah Sebastian. The Death of Peace of Mind blends metalcore with electronic music and R&B. Its title track went viral on TikTok months after release, turning the band into stars and introducing many young listeners to heavy music."
+  },
+  {
+    "id": "undeath-it-s-time-to-rise-from-the-grave",
+    "title": "It's Time...to Rise from the Grave",
+    "artist": "Undeath",
+    "releaseDate": "2022",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Undeath are a death metal band from Rochester, New York, known for catchy riffs and gory, horror-movie lyrics with a sense of humor. Their second album, It's Time...to Rise from the Grave, was praised for making old-school death metal fun again."
   },
   {
     "id": "spiritbox-eternal-blue",
@@ -16089,6 +16109,66 @@ window.DJ_ALBUMS = [
     "history": "Gojira are a French band led by brothers Joe and Mario Duplantier, known for songs about the environment. Fortitude includes \"Amazonia,\" about deforestation, which they used to raise money for Indigenous rights in Brazil. In 2024, they performed at the opening ceremony of the Paris Olympics."
   },
   {
+    "id": "blood-incantation-hidden-history-of-the-human-race",
+    "title": "Hidden History of the Human Race",
+    "artist": "Blood Incantation",
+    "releaseDate": "2019-11-22",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Blood Incantation are a death metal band from Denver whose songs are about aliens, ancient civilizations and space. Hidden History of the Human Race has just four songs, ending with an 18-minute epic, and its cover is a painting by sci-fi artist Bruce Pennington. Many critics called it the metal album of the year."
+  },
+  {
+    "id": "inter-arma-sulphur-english",
+    "title": "Sulphur English",
+    "artist": "Inter Arma",
+    "releaseDate": "2019-04-12",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Inter Arma are a band from Richmond, Virginia, who mix doom, sludge, black metal and psychedelic rock. Sulphur English is a long, dark album of slow, crushing songs. Drummer T.J. Childers is known as one of the most powerful drummers in heavy music."
+  },
+  {
+    "id": "spirit-adrift-enlightened-in-eternity",
+    "title": "Enlightened in Eternity",
+    "artist": "Spirit Adrift",
+    "releaseDate": "2019",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Spirit Adrift began as a solo project of Nate Garrett from Phoenix, Arizona, who started it after getting sober. Enlightened in Eternity is an upbeat, classic heavy metal album with big riffs and guitar solos, inspired by bands like Metallica and Black Sabbath."
+  },
+  {
+    "id": "tomb-mold-planetary-clairvoyance",
+    "title": "Planetary Clairvoyance",
+    "artist": "Tomb Mold",
+    "releaseDate": "2019",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tomb Mold are a death metal band from Toronto whose drummer, Max Klebanoff, also sings. Planetary Clairvoyance, released on 20 Buck Spin, has sci-fi themes and twisting, technical riffs inspired by old-school death metal. It made them one of the most respected young bands in the genre."
+  },
+  {
+    "id": "gatecreeper-deserted",
+    "title": "Deserted",
+    "artist": "Gatecreeper",
+    "releaseDate": "2019",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gatecreeper are a death metal band from Arizona whose heavy, groovy riffs are inspired by Swedish death metal. Deserted, their second album, was released on Relapse Records. The title and artwork reflect the band's desert home, and it earned praise for its crushing, catchy songs."
+  },
+  {
+    "id": "sumac-love-in-shadow",
+    "title": "Love in Shadow",
+    "artist": "Sumac",
+    "releaseDate": "2018-09-21",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sumac are a band led by Aaron Turner, formerly of the influential post-metal band Isis, with drummer Nick Yacyshyn and bassist Brian Cook. Love in Shadow has just four long songs mixing crushing heavy riffs with free improvisation. It explores the many forms of love."
+  },
+  {
     "id": "bell-witch-mirror-reaper",
     "title": "Mirror Reaper",
     "artist": "Bell Witch",
@@ -16109,6 +16189,26 @@ window.DJ_ALBUMS = [
     "history": "Primitive Man are a Denver band who play extremely heavy, slow sludge and doom metal. Caustic is over 75 minutes of crushing noise and despair, with lyrics about addiction, poverty and violence. Their singer and guitarist, Ethan Lee McCarthy, is known for his terrifying growls."
   },
   {
+    "id": "power-trip-nightmare-logic",
+    "title": "Nightmare Logic",
+    "artist": "Power Trip",
+    "releaseDate": "2017-02-24",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Power Trip were a thrash metal band from Dallas, Texas, mixing hardcore punk with 1980s thrash. Nightmare Logic includes \"Executioner's Tax (Swing of the Axe),\" whose live version was later nominated for a Grammy. Singer Riley Gale died in 2020 at age 34."
+  },
+  {
+    "id": "khemmis-hunted",
+    "title": "Hunted",
+    "artist": "Khemmis",
+    "releaseDate": "2016-10-21",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Khemmis are a doom metal band from Denver, Colorado, known for heavy, slow riffs mixed with clean, mournful singing and twin guitar harmonies. Hunted, their second album, ends with a 13-minute title track. Decibel magazine named it the best album of 2016."
+  },
+  {
     "id": "gojira-magma",
     "title": "Magma",
     "artist": "Gojira",
@@ -16117,6 +16217,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Gojira are a French band from the Basque coast, led by brothers Joe and Mario Duplantier, known for environmental themes. Magma was written after the death of the brothers' mother, and it is shorter and more emotional than their earlier albums. In 2024, Gojira performed at the opening ceremony of the Paris Olympics."
+  },
+  {
+    "id": "zeal-and-ardor-devil-is-fine",
+    "title": "Devil Is Fine",
+    "artist": "Zeal & Ardor",
+    "releaseDate": "2016",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Zeal & Ardor began as a solo project of Swiss-American musician Manuel Gagneux, after an online troll suggested he mix Black music with black metal. Devil Is Fine combines African-American spirituals and work songs with black metal, imagining slaves rebelling through Satanism."
   },
   {
     "id": "bring-me-the-horizon-that-s-the-spirit",
