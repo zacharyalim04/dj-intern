@@ -17399,6 +17399,16 @@ window.DJ_ALBUMS = [
     "history": "KC and the Sunshine Band are a funk and disco band from Miami led by Harry Wayne Casey, released by the local label TK Records. Their self-titled album includes \"Get Down Tonight\" and \"That's the Way (I Like It)\", both US number ones, with bright horns and party chants."
   },
   {
+    "id": "smokey-robinson-a-quiet-storm",
+    "title": "A Quiet Storm",
+    "artist": "Smokey Robinson",
+    "releaseDate": "1975",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Smokey Robinson is an American singer and songwriter from Detroit who led the Miracles and wrote many Motown hits. A Quiet Storm is slow, smooth and romantic, with long, gentle songs and soft production. Its title track gave its name to quiet storm, a late-night radio format of soft R&B."
+  },
+  {
     "id": "labelle-nightbirds",
     "title": "Nightbirds",
     "artist": "Labelle",
@@ -17939,6 +17949,16 @@ window.DJ_ALBUMS = [
     "history": "Margie Joseph is an American soul singer from Mississippi who recorded for Stax's Volt label. Her debut album mixes deep Southern soul with her powerful, churchy voice. It includes a slow, dramatic version of the Supremes' \"Stop! In the Name of Love\"."
   },
   {
+    "id": "billy-preston-i-wrote-a-simple-song",
+    "title": "I Wrote a Simple Song",
+    "artist": "Billy Preston",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Billy Preston was an American keyboardist and singer from Houston, known as the Fifth Beatle for his playing on the Beatles' \"Get Back\". I Wrote a Simple Song mixes gospel, soul and funk, with George Harrison on guitar. It includes \"Outa-Space\", a funky organ instrumental that became a hit and won a Grammy."
+  },
+  {
     "id": "minnie-riperton-come-to-my-garden",
     "title": "Come to My Garden",
     "artist": "Minnie Riperton",
@@ -18019,6 +18039,16 @@ window.DJ_ALBUMS = [
     "history": "Funkadelic were George Clinton's rock-leaning funk band from Detroit. Their second album was famously recorded in a single day, reportedly under the influence of LSD. Its title track is a ten-minute psychedelic jam full of distorted guitar and echo."
   },
   {
+    "id": "edwin-starr-war-and-peace",
+    "title": "War & Peace",
+    "artist": "Edwin Starr",
+    "releaseDate": "1970",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Edwin Starr was an American soul singer from Nashville who grew up in Cleveland and recorded for Motown. War & Peace includes \"War\", written by Norman Whitfield and Barrett Strong, with its shouted line \"War! What is it good for? Absolutely nothing!\" It became a number-one protest song during the Vietnam War."
+  },
+  {
     "id": "roberta-flack-first-take",
     "title": "First Take",
     "artist": "Roberta Flack",
@@ -18067,6 +18097,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Mavis Staples is an American singer from Chicago and the lead voice of her family's gospel and soul group, the Staple Singers. Her first solo album, released by Stax's Volt label, shows off her deep, warm voice on soul songs and ballads. She went on to a long solo career and won several Grammys."
+  },
+  {
+    "id": "rare-earth-get-ready",
+    "title": "Get Ready",
+    "artist": "Rare Earth",
+    "releaseDate": "1969",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rare Earth were a rock and soul band from Detroit, one of the first white bands signed to Motown, which named its new rock label after them. Get Ready includes a 21-minute version of the Temptations' song, with long jams and a drum solo. A shortened version became a big hit."
   },
   {
     "id": "aretha-franklin-lady-soul",
@@ -18217,6 +18257,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Howard Tate was an American soul singer from Georgia who grew up in Philadelphia. Get It While You Can, produced by songwriter Jerry Ragovoy, shows off his high, gospel-trained voice. Its title song was later covered by Janis Joplin. Tate disappeared from music for decades before being rediscovered in 2001."
+  },
+  {
+    "id": "the-marvelettes-the-marvelettes",
+    "title": "The Marvelettes",
+    "artist": "The Marvelettes",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Marvelettes were a girl group from Inkster, Michigan, who gave Motown its first number-one hit with \"Please Mr. Postman\" in 1961. This 1967 album, known as the Pink Album, includes \"The Hunter Gets Captured by the Game\", written by Smokey Robinson. It is a favorite of Motown fans."
   },
   {
     "id": "sam-and-dave-hold-on-i-m-comin",
@@ -18407,6 +18457,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bobby \"Blue\" Bland was a singer from Tennessee who mixed blues with gospel and soul. Two Steps from the Blues collects singles recorded for Duke Records with big band arrangements. Songs like \"I Pity the Fool\" and \"Cry Cry Cry\" made it a classic, and many call it the greatest blues album."
+  },
+  {
+    "id": "mary-wells-bye-bye-baby-i-don-t-want-to-take-a-chance",
+    "title": "Bye Bye Baby I Don't Want to Take a Chance",
+    "artist": "Mary Wells",
+    "releaseDate": "1961",
+    "genre": "R&B / Soul",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Mary Wells was an American singer from Detroit and Motown's first big female star. Her debut album came out when she was a teenager and includes \"Bye Bye Baby\", a song she wrote herself and first offered to Jackie Wilson. She later had a number-one hit with \"My Guy\", written by Smokey Robinson."
   },
   {
     "id": "etta-james-at-last",
