@@ -24019,6 +24019,16 @@ window.DJ_ALBUMS = [
     "history": "Alice Deejay were a Dutch dance project with singer Judith Pronk. Their only album, Who Needs Guitars Anyway?, is bright, catchy Eurodance and trance. It includes \"Better Off Alone\", a huge hit across Europe that was later sampled in many songs."
   },
   {
+    "id": "two-lone-swordsmen-tiny-reminders",
+    "title": "Tiny Reminders",
+    "artist": "Two Lone Swordsmen",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Two Lone Swordsmen were a duo of Andrew Weatherall and Keith Tenniswood. Tiny Reminders, released by Warp, mixes electro, dub and techno with dark, twitchy beats and moody atmospheres. It is a cult favorite of fans of experimental British dance music."
+  },
+  {
     "id": "the-chemical-brothers-surrender",
     "title": "Surrender",
     "artist": "The Chemical Brothers",
@@ -24139,6 +24149,16 @@ window.DJ_ALBUMS = [
     "history": "Mr. Scruff is an English DJ and producer from Manchester known for his funny cartoon fish drawings and very long DJ sets. Keep It Unreal, on Ninja Tune, mixes funk, jazz, hip-hop and old samples. Its track \"Get a Move On!\" became well known from TV commercials."
   },
   {
+    "id": "nitin-sawhney-beyond-skin",
+    "title": "Beyond Skin",
+    "artist": "Nitin Sawhney",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nitin Sawhney is an English musician and composer from Kent with Indian parents. Beyond Skin mixes flamenco guitar, Indian music, drum and bass, jazz and spoken word, and its lyrics explore identity and nuclear tests in India. It was nominated for the Mercury Prize."
+  },
+  {
     "id": "fatboy-slim-you-ve-come-a-long-way-baby",
     "title": "You've Come a Long Way, Baby",
     "artist": "Fatboy Slim",
@@ -24247,6 +24267,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Armand Van Helden is an American DJ and producer from Boston known for his remixes and speed garage sound. 2 Future 4 U mixes house with hip-hop beats and samples. It includes \"U Don't Know Me\", sung by Duane Harden, which became a UK number one in 1999."
+  },
+  {
+    "id": "talvin-singh-ok",
+    "title": "OK",
+    "artist": "Talvin Singh",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Talvin Singh is an English tabla player and producer from London, a leader of the Asian Underground scene. OK mixes Indian classical music with drum and bass, ambient electronica and orchestral sounds, recorded partly in India and Japan. It won the Mercury Prize."
+  },
+  {
+    "id": "asian-dub-foundation-rafi-s-revenge",
+    "title": "Rafi's Revenge",
+    "artist": "Asian Dub Foundation",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Asian Dub Foundation are a band from London of British Asian musicians who mix punk, jungle, dub and bhangra with political lyrics about racism and injustice. Rafi's Revenge, named after the Bollywood singer Mohammed Rafi, was nominated for the Mercury Prize."
   },
   {
     "id": "the-prodigy-the-fat-of-the-land",
@@ -24639,6 +24679,16 @@ window.DJ_ALBUMS = [
     "history": "Oval is the project of Markus Popp, a German musician from Berlin. To make 94diskont he scratched and painted on CDs so that they skipped and glitched, then turned the sounds into soft, shimmering pieces. It became a key album of glitch music, a style built from digital errors."
   },
   {
+    "id": "banco-de-gaia-last-train-to-lhasa",
+    "title": "Last Train to Lhasa",
+    "artist": "Banco de Gaia",
+    "releaseDate": "1995",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Banco de Gaia is the project of English producer Toby Marks. Last Train to Lhasa mixes ambient dub and dance beats with Tibetan and Asian sounds, and was made partly in protest against China's rule of Tibet. Its long title track, built around train sounds, is a classic of 1990s chill-out."
+  },
+  {
     "id": "massive-attack-protection",
     "title": "Protection",
     "artist": "Massive Attack",
@@ -24739,6 +24789,16 @@ window.DJ_ALBUMS = [
     "history": "The Future Sound of London are the Manchester duo of Garry Cobain and Brian Dougans, who had a rave hit with \"Papua New Guinea\". Lifeforms is a long, flowing ambient album built from samples, nature sounds and drifting synths. The Cocteau Twins' Elizabeth Fraser sings on \"Lifeforms\", and it is one of the key ambient albums of the 90s."
   },
   {
+    "id": "the-sabres-of-paradise-haunted-dancehall",
+    "title": "Haunted Dancehall",
+    "artist": "The Sabres of Paradise",
+    "releaseDate": "1994",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Sabres of Paradise were an English group led by DJ and producer Andrew Weatherall, who had produced Primal Scream's Screamadelica. Haunted Dancehall, released on Warp, mixes dub, breakbeats and dark atmospheres like the soundtrack to an imaginary film about London at night."
+  },
+  {
     "id": "orbital-orbital-2",
     "title": "Orbital 2",
     "artist": "Orbital",
@@ -24777,6 +24837,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Culture Beat were a German Eurodance group created by producer Torsten Fenslau, with singer Tania Evans and rapper Jay Supreme. Serenity includes \"Mr. Vain\", which reached number one across Europe. Fenslau died in a car crash soon after the album's success."
+  },
+  {
+    "id": "transglobal-underground-dream-of-100-nations",
+    "title": "Dream of 100 Nations",
+    "artist": "Transglobal Underground",
+    "releaseDate": "1993",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Transglobal Underground are an English group from London who mix dance music with sounds from India, the Middle East and Africa. Dream of 100 Nations features singer Natacha Atlas, who sings in Arabic and later had a solo career. It was a key album of the British world-fusion dance scene."
   },
   {
     "id": "aphex-twin-selected-ambient-works-85-92",
@@ -24867,6 +24937,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Primal Scream are a Glasgow band led by Bobby Gillespie. Screamadelica, produced largely by DJ Andrew Weatherall, mixed rock with acid house, gospel and dub. Songs like \"Loaded\" and \"Movin' On Up\" captured the spirit of Britain's rave culture, and it won the first Mercury Prize."
+  },
+  {
+    "id": "ultramarine-every-man-and-woman-is-a-star",
+    "title": "Every Man and Woman Is a Star",
+    "artist": "Ultramarine",
+    "releaseDate": "1991",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ultramarine are an English duo from Essex of Ian Cooper and Paul Hammond. Every Man and Woman Is a Star mixes ambient house beats with folk-like melodies, violin and harmonica, creating a gentle, pastoral sound. Tracks like \"Saratoga\" made it a key album of early 1990s chill-out music."
   },
   {
     "id": "depeche-mode-violator",
