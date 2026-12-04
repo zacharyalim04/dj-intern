@@ -14539,6 +14539,16 @@ window.DJ_ALBUMS = [
     "history": "Jake Xerxes Fussell grew up in Georgia, the son of a folklorist who documented Southern traditions. He reinterprets old folk and blues songs found in archives, giving them gentle, modern arrangements. Good and Green Again is his most expansive album, with strings and a calm, reflective mood."
   },
   {
+    "id": "adeem-the-artist-white-trash-revelry",
+    "title": "White Trash Revelry",
+    "artist": "Adeem the Artist",
+    "releaseDate": "2022",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Adeem the Artist is a nonbinary country singer from Tennessee. White Trash Revelry is a funny and sharp album that criticizes racism, guns and politics in the American South while showing love for the people who live there. Critics named it one of the best country albums of 2022."
+  },
+  {
     "id": "morgan-wallen-dangerous-the-double-album",
     "title": "Dangerous: The Double Album",
     "artist": "Morgan Wallen",
@@ -14549,6 +14559,16 @@ window.DJ_ALBUMS = [
     "history": "Morgan Wallen grew up in Sneedville, Tennessee, and first gained attention on the TV show The Voice. Dangerous, a 30-song double album, mixes heartbreak, small-town life and drinking songs with hip-hop and rock touches. Weeks after its release, a video of him using a racial slur led radio stations to drop him and his label to suspend him. Sales of the album rose anyway, and it spent ten weeks at number one."
   },
   {
+    "id": "courtney-marie-andrews-old-flowers",
+    "title": "Old Flowers",
+    "artist": "Courtney Marie Andrews",
+    "releaseDate": "2020-07-24",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Courtney Marie Andrews is a singer-songwriter from Phoenix, Arizona, who sang backup for Jimmy Eat World before going solo. Old Flowers is about the end of her nine-year relationship, recorded with just a few musicians. It was nominated for a Grammy for Best Americana Album."
+  },
+  {
     "id": "sarah-jarosz-world-on-the-ground",
     "title": "World on the Ground",
     "artist": "Sarah Jarosz",
@@ -14557,6 +14577,46 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Sarah Jarosz grew up in Wimberley, Texas, and was a mandolin prodigy who signed a record deal in high school. World on the Ground, produced by John Leventhal, tells stories of people from a small town like hers. It won the Grammy for Best Americana Album."
+  },
+  {
+    "id": "jaime-wyatt-neon-cross",
+    "title": "Neon Cross",
+    "artist": "Jaime Wyatt",
+    "releaseDate": "2020-05-29",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jaime Wyatt is a California country singer who served time in jail in her early twenties after robbing her drug dealer. Neon Cross, produced by Shooter Jennings, is about sobriety, family and coming out as gay. It features a duet with Jessi Colter, Shooter's mother."
+  },
+  {
+    "id": "american-aquarium-lamentations",
+    "title": "Lamentations",
+    "artist": "American Aquarium",
+    "releaseDate": "2020-05-01",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "American Aquarium are a band from Raleigh, North Carolina, led by singer BJ Barham. Lamentations looks at life in the struggling small towns of the American South, with politics, family and faith. Barham rebuilt the band after the rest of the members left in 2017."
+  },
+  {
+    "id": "colter-wall-western-swing-and-waltzes-and-other-punchy-songs",
+    "title": "Western Swing & Waltzes and Other Punchy Songs",
+    "artist": "Colter Wall",
+    "releaseDate": "2020",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Colter Wall is a singer-songwriter from Saskatchewan, Canada, known for his deep, booming baritone voice. This album of cowboy songs, western swing and waltzes reflects his real life working on ranches. It was praised for bringing back the sound of old western music."
+  },
+  {
+    "id": "s-g-goodman-old-time-feeling",
+    "title": "Old Time Feeling",
+    "artist": "S.G. Goodman",
+    "releaseDate": "2020",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "S.G. Goodman is a singer from Hickman, Kentucky, a small farming town on the Mississippi River. Old Time Feeling, produced by Jim James of My Morning Jacket, mixes country, folk and rock with songs about rural poverty, queerness and the South."
   },
   {
     "id": "luke-combs-what-you-see-is-what-you-get",
@@ -14607,6 +14667,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Mandolin Orange were Andrew Marlin and Emily Frantz from North Carolina, a couple whose quiet harmonies recalled old-time duets. Tides of a Teardrop is a gentle album about grief and family. The band later changed its name to Watchhouse."
+  },
+  {
+    "id": "kelsey-waldon-white-noise-white-lines",
+    "title": "White Noise/White Lines",
+    "artist": "Kelsey Waldon",
+    "releaseDate": "2019",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kelsey Waldon grew up in Monkey's Eyebrow, Kentucky. She was the first new artist signed to John Prine's label, Oh Boy Records, in about 15 years. White Noise/White Lines is a traditional country album about her home, family and the struggles of rural life."
   },
   {
     "id": "gregory-alan-isakov-evening-machines",
@@ -15089,6 +15159,16 @@ window.DJ_ALBUMS = [
     "history": "Sam Beam was a film professor in Miami who recorded quiet, whispered folk songs at home on a four-track recorder. He sent demos to Sub Pop, which released them almost untouched as his debut. The intimate sound, built on banjo and layered vocals, made Iron & Wine a key part of the 2000s indie folk revival."
   },
   {
+    "id": "nickel-creek-this-side",
+    "title": "This Side",
+    "artist": "Nickel Creek",
+    "releaseDate": "2002-08-13",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Nickel Creek were mandolinist Chris Thile and siblings Sara and Sean Watkins, who started playing bluegrass together as children in California. This Side, produced by Alison Krauss, mixes bluegrass with pop and rock. It won the Grammy for Best Contemporary Folk Album."
+  },
+  {
     "id": "toby-keith-unleashed",
     "title": "Unleashed",
     "artist": "Toby Keith",
@@ -15237,6 +15317,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Shania Twain grew up poor in Timmins, Ontario, and after her parents died in a car crash, she supported her younger siblings by singing at a resort. The Woman in Me was made with her then-husband, rock producer Robert \"Mutt\" Lange. Its pop-rock sound and confident attitude made her a superstar and paved the way for Come On Over."
+  },
+  {
+    "id": "robert-earl-keen-gringo-honeymoon",
+    "title": "Gringo Honeymoon",
+    "artist": "Robert Earl Keen",
+    "releaseDate": "1994",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Robert Earl Keen is a Texas singer-songwriter who went to college with Lyle Lovett. Gringo Honeymoon includes \"Merry Christmas from the Family,\" a funny song about a chaotic Texas holiday gathering that became a cult classic. He became a hero of Texas country music."
   },
   {
     "id": "nanci-griffith-other-voices-other-rooms",
