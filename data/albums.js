@@ -27836,7 +27836,7 @@ window.DJ_ALBUMS = [
     "genre": "Electronic",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Underworld are an English electronic band led by Karl Hyde and Rick Smith, famous for \"Born Slippy\". Beaucoup Fish was their last album with Darren Emerson and mixes long techno tracks with Hyde's stream-of-consciousness lyrics. It includes \"Push Upstairs\", \"King of Snake\" and \"Cowgirl\"."
+    "history": "Underworld are an English electronic band led by Karl Hyde and Rick Smith, famous for \"Born Slippy\". Beaucoup Fish was their last album with Darren Emerson and mixes long techno tracks with Hyde's stream-of-consciousness lyrics. It includes \"Push Upstairs\", \"King of Snake\" and \"Jumbo\"."
   },
   {
     "id": "fatboy-slim-you-ve-come-a-long-way-baby",
