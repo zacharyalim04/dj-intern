@@ -10569,6 +10569,16 @@ window.DJ_ALBUMS = [
     "history": "Laura Nyro was an American singer-songwriter and pianist from the Bronx who mixed pop, soul, jazz and Broadway. Eli and the Thirteenth Confession is a passionate song cycle about growing up and love. Other artists had hits with her songs, including the 5th Dimension's \"Stoned Soul Picnic\" and Three Dog Night's \"Eli's Coming\"."
   },
   {
+    "id": "tommy-james-and-the-shondells-crimson-and-clover",
+    "title": "Crimson & Clover",
+    "artist": "Tommy James and the Shondells",
+    "releaseDate": "1968",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tommy James and the Shondells were an American pop rock band from Michigan with many hits in the 1960s. Crimson & Clover includes the title song, a slow, dreamy psychedelic hit with a famous wobbly vocal effect, which reached number one. It also includes \"Crystal Blue Persuasion\", another big hit."
+  },
+  {
     "id": "the-free-design-kites-are-fun",
     "title": "Kites Are Fun",
     "artist": "The Free Design",
@@ -10607,6 +10617,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Cowsills were an American family band from Newport, Rhode Island, made up of brothers, their younger sister and their mother. Their debut album includes \"The Rain, the Park & Other Things\", a dreamy hit about meeting a flower girl. Their story helped inspire the TV show The Partridge Family."
+  },
+  {
+    "id": "the-buckinghams-kind-of-a-drag",
+    "title": "Kind of a Drag",
+    "artist": "The Buckinghams",
+    "releaseDate": "1967",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Buckinghams were an American pop rock band from Chicago with a sunny, horn-driven sound. Kind of a Drag includes the title song, a catchy, upbeat song about a breakup, which became a number-one hit in America. They followed it with more hits like \"Don't You Care\" and \"Mercy, Mercy, Mercy\"."
+  },
+  {
+    "id": "harpers-bizarre-feelin-groovy",
+    "title": "Feelin' Groovy",
+    "artist": "Harpers Bizarre",
+    "releaseDate": "1967",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Harpers Bizarre were an American sunshine-pop group from Santa Cruz, California, known for soft vocal harmonies and lush arrangements. Feelin' Groovy was their debut album, with arrangements by Leon Russell and Van Dyke Parks. It includes their hit version of Paul Simon's \"The 59th Street Bridge Song (Feelin' Groovy)\"."
   },
   {
     "id": "the-beach-boys-pet-sounds",
@@ -10659,6 +10689,16 @@ window.DJ_ALBUMS = [
     "history": "The Association were an American pop group from Los Angeles, known for rich, layered vocal harmonies. Their debut album includes \"Along Comes Mary\", a bright, jangly hit, and \"Cherish\", a tender ballad that reached number one. They later opened the famous Monterey Pop Festival in 1967."
   },
   {
+    "id": "lou-christie-lightnin-strikes",
+    "title": "Lightnin' Strikes",
+    "artist": "Lou Christie",
+    "releaseDate": "1966",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lou Christie is an American singer from Pennsylvania, known for his soaring falsetto voice. Lightnin' Strikes includes the title song, a dramatic, pounding song about a young man's struggle with temptation, which became a number-one hit in America. Its mix of falsetto, choirs and big production was very distinctive."
+  },
+  {
     "id": "petula-clark-downtown",
     "title": "Downtown",
     "artist": "Petula Clark",
@@ -10687,6 +10727,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Tom Jones is a Welsh singer from Pontypridd, famous for his powerful voice and energetic stage shows. Along Came Jones was his debut album and includes \"It's Not Unusual\", a brassy, swinging song that topped the British charts and made him an international star. He went on to a career lasting more than six decades."
+  },
+  {
+    "id": "the-lovin-spoonful-do-you-believe-in-magic",
+    "title": "Do You Believe in Magic",
+    "artist": "The Lovin' Spoonful",
+    "releaseDate": "1965",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Lovin' Spoonful were an American rock and pop band from New York, led by singer and songwriter John Sebastian. Their debut album mixes folk, jug-band music, blues and pop. Its title song, a cheerful celebration of the joy of music, became a big hit and one of the defining songs of the mid-1960s."
+  },
+  {
+    "id": "sonny-and-cher-look-at-us",
+    "title": "Look at Us",
+    "artist": "Sonny & Cher",
+    "releaseDate": "1965",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sonny & Cher were an American pop duo made up of Sonny Bono and Cher, who were a couple at the time. Look at Us was their debut album and includes \"I Got You Babe\", a sweet, folky love song that became a number-one hit in America and Britain. They later hosted a popular TV variety show."
+  },
+  {
+    "id": "gary-lewis-and-the-playboys-this-diamond-ring",
+    "title": "This Diamond Ring",
+    "artist": "Gary Lewis & the Playboys",
+    "releaseDate": "1965",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gary Lewis & the Playboys were an American pop band from Los Angeles led by Gary Lewis, the son of comedian Jerry Lewis. This Diamond Ring was their debut album, and its title song, co-written by Al Kooper, became a number-one hit. They had a string of hits in the mid-1960s."
   },
   {
     "id": "the-supremes-where-did-our-love-go",
@@ -10749,6 +10819,16 @@ window.DJ_ALBUMS = [
     "history": "Lesley Gore was an American singer from New Jersey who became a star while still in high school. Her debut album was produced by Quincy Jones and includes \"It's My Party\", a number-one hit about a girl whose boyfriend leaves her party with another girl. She later recorded \"You Don't Own Me\", an early feminist anthem."
   },
   {
+    "id": "bobby-vinton-blue-velvet",
+    "title": "Blue Velvet",
+    "artist": "Bobby Vinton",
+    "releaseDate": "1963",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bobby Vinton was an American singer from Pennsylvania, known as the Polish Prince, who had many romantic hits in the 1960s. Blue Velvet includes his version of the title song, a dreamy ballad that reached number one. Decades later, David Lynch used the song for his 1986 film Blue Velvet, giving it new fame."
+  },
+  {
     "id": "the-four-seasons-sherry-and-11-others",
     "title": "Sherry & 11 Others",
     "artist": "The Four Seasons",
@@ -10767,6 +10847,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Andy Williams was an American singer from Iowa with a smooth, gentle voice, who hosted a popular TV variety show. This album of film songs includes \"Moon River\" from Breakfast at Tiffany's, which became his signature song and the theme of his TV show. It was one of the best-selling albums of the early 1960s."
+  },
+  {
+    "id": "del-shannon-runaway-with-del-shannon",
+    "title": "Runaway with Del Shannon",
+    "artist": "Del Shannon",
+    "releaseDate": "1961",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Del Shannon was an American singer from Michigan, known for his piercing falsetto. His debut album includes \"Runaway\", a number-one hit around the world, with a famous solo by Max Crook on the Musitron, an early homemade electronic keyboard. Its moody, minor-key sound was unusual for pop at the time."
+  },
+  {
+    "id": "dion-runaround-sue",
+    "title": "Runaround Sue",
+    "artist": "Dion",
+    "releaseDate": "1961",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dion DiMucci is an American singer from the Bronx who first sang with the doo-wop group Dion and the Belmonts. Runaround Sue was his first big solo album, and its title song, a warning about an unfaithful girl, became a number-one hit. It also includes \"The Wanderer\", another of his most famous songs."
+  },
+  {
+    "id": "bobby-vee-take-good-care-of-my-baby",
+    "title": "Take Good Care of My Baby",
+    "artist": "Bobby Vee",
+    "releaseDate": "1961",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bobby Vee was an American singer from North Dakota whose career began in 1959 when he and his band filled in for Buddy Holly, who had died in a plane crash on the way to their town. Take Good Care of My Baby includes the title song, written by Gerry Goffin and Carole King, which became a number-one hit."
   },
   {
     "id": "bobby-darin-that-s-all",
