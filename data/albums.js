@@ -49909,6 +49909,16 @@ window.DJ_ALBUMS = [
     "history": "Jenni Rivera was a singer from Long Beach, California, known as La Diva de la Banda. La gran señora mixes banda and mariachi with emotional songs about love and strength. Its title track was a big hit. Her honesty about her difficult life made her beloved, and she died in a plane crash in 2012."
   },
   {
+    "id": "mercedes-sosa-cantora",
+    "title": "Cantora",
+    "artist": "Mercedes Sosa",
+    "releaseDate": "2009",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mercedes Sosa was an Argentine folk singer from Tucumán, called the voice of Latin America. Cantora is a double album of duets with singers like Shakira, Joan Manuel Serrat, Caetano Veloso and Gustavo Cerati. It was her last album, released shortly before her death in 2009, and won Latin Grammys."
+  },
+  {
     "id": "ximena-sarinana-mediocre",
     "title": "Mediocre",
     "artist": "Ximena Sariñana",
@@ -50007,6 +50017,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Calle 13 are a Puerto Rican group made up of stepbrothers René Pérez (Residente) and Eduardo Cabra (Visitante). Their second album mixes reggaeton and hip-hop with Latin American folk music and political lyrics. It includes \"La Cumbia de los Aburridos\" and won a Latin Grammy for Best Urban Music Album."
+  },
+  {
+    "id": "juanes-la-vida-es-un-ratico",
+    "title": "La Vida... Es un Ratico",
+    "artist": "Juanes",
+    "releaseDate": "2007",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Juanes is a Colombian singer and guitarist from Medellín. La Vida... Es un Ratico mixes rock with Colombian rhythms and was a big success across Latin America and Europe. It includes \"Me Enamora\", one of his biggest hits, and won a Latin Grammy for Album of the Year."
   },
   {
     "id": "don-omar-king-of-kings",
@@ -50289,6 +50309,26 @@ window.DJ_ALBUMS = [
     "history": "Café Tacvba are a Mexican band from Ciudad Satélite, near Mexico City. Cuatro Caminos, made with producers Dave Fridmann and Gustavo Santaolalla, has a louder rock sound than their earlier records, with a real drummer for the first time. It includes \"Eres\" and won a Grammy."
   },
   {
+    "id": "molotov-dance-and-dense-denso",
+    "title": "Dance and Dense Denso",
+    "artist": "Molotov",
+    "releaseDate": "2003",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Molotov are a Mexican rock band from Mexico City known for mixing Spanish and English and for their angry, political lyrics. Dance and Dense Denso mixes rap-rock, funk and punk with humor and social commentary. It includes \"Hit Me\" and \"Frijolero\", a song about relations between Mexico and the United States."
+  },
+  {
+    "id": "ibrahim-ferrer-buenos-hermanos",
+    "title": "Buenos Hermanos",
+    "artist": "Ibrahim Ferrer",
+    "releaseDate": "2003",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ibrahim Ferrer was a Cuban singer from Santiago de Cuba who became famous late in life with the Buena Vista Social Club. Buenos Hermanos, produced by Ry Cooder, mixes Cuban son and bolero with gospel and blues. It won a Grammy for Best Traditional Tropical Latin Album."
+  },
+  {
     "id": "juanes-un-dia-normal",
     "title": "Un Día Normal",
     "artist": "Juanes",
@@ -50407,6 +50447,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Gustavo Cerati was an Argentine singer and guitarist from Buenos Aires, famous as the leader of Soda Stereo. Siempre Es Hoy, his third solo album, mixes rock with electronic sounds and many different moods. It includes \"Artefacto\" and \"Karaoke\" and features guest musicians from Argentina and abroad."
+  },
+  {
+    "id": "mana-revolucion-de-amor",
+    "title": "Revolución de Amor",
+    "artist": "Maná",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Maná are a Mexican rock band from Guadalajara. Revolución de Amor has a harder rock sound and features guitarist Carlos Santana on one song. It includes \"Ángel de Amor\" and \"Mariposa Traicionera\" and won a Grammy for Best Latin Rock/Alternative Album."
   },
   {
     "id": "celia-cruz-la-negra-tiene-tumbao",
@@ -51149,6 +51199,16 @@ window.DJ_ALBUMS = [
     "history": "Los Fabulosos Cadillacs are an Argentine band from Buenos Aires who mix ska, reggae, punk and Latin music. Rey Azúcar was recorded with producer K.C. Porter and features guests like Mick Jones of the Clash and Debbie Harry of Blondie. It includes \"Mal Bicho\", a big Latin American hit."
   },
   {
+    "id": "mana-cuando-los-angeles-lloran",
+    "title": "Cuando los Ángeles Lloran",
+    "artist": "Maná",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Maná are a Mexican rock band from Guadalajara led by singer Fher Olvera. Cuando los Ángeles Lloran mixes rock with Latin rhythms and songs about the environment and social problems. Its title song is a tribute to Chico Mendes, a Brazilian activist who fought to protect the Amazon rainforest."
+  },
+  {
     "id": "selena-amor-prohibido",
     "title": "Amor Prohibido",
     "artist": "Selena",
@@ -51439,6 +51499,26 @@ window.DJ_ALBUMS = [
     "history": "Adriana Calcanhotto is a Brazilian singer and songwriter from Porto Alegre known for her cool, poetic style and her mix of MPB, pop and art. Senhas was her second album and includes \"Mentiras\", which became one of her best-known songs. Her clever, gentle songs made her a leading voice of 1990s MPB."
   },
   {
+    "id": "enanitos-verdes-igual-que-ayer",
+    "title": "Igual Que Ayer",
+    "artist": "Enanitos Verdes",
+    "releaseDate": "1992",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Enanitos Verdes are an Argentine rock band from Mendoza led by singer Marciano Cantero. Igual Que Ayer includes \"Lamento Boliviano\", which became one of the most famous rock songs in Latin America. Its catchy, emotional pop rock made the band popular far beyond Argentina."
+  },
+  {
+    "id": "soda-stereo-dynamo",
+    "title": "Dynamo",
+    "artist": "Soda Stereo",
+    "releaseDate": "1992",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Soda Stereo were an Argentine rock band from Buenos Aires. Dynamo was strongly influenced by British shoegaze and has noisy, layered guitars and electronic sounds. It was not a big seller at first but is now considered one of their most daring albums, and includes \"Primavera 0\"."
+  },
+  {
     "id": "luis-miguel-romance",
     "title": "Romance",
     "artist": "Luis Miguel",
@@ -51597,6 +51677,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "El Último de la Fila were a Spanish rock band from Barcelona made up of singer Manolo García and guitarist Quimi Portet. Como la Cabeza al Sombrero mixes rock with Mediterranean folk, flamenco touches and poetic, surreal lyrics. It became one of their most successful albums and a classic of Spanish rock."
+  },
+  {
+    "id": "soda-stereo-doble-vida",
+    "title": "Doble Vida",
+    "artist": "Soda Stereo",
+    "releaseDate": "1988",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Soda Stereo were an Argentine rock band from Buenos Aires led by Gustavo Cerati. Doble Vida was recorded in New York with producer Carlos Alomar, a guitarist who had worked with David Bowie. It adds funk and dance rhythms to their new wave sound and includes \"En la Ciudad de la Furia\"."
+  },
+  {
+    "id": "mecano-descanso-dominical",
+    "title": "Descanso Dominical",
+    "artist": "Mecano",
+    "releaseDate": "1988",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mecano were a Spanish pop band from Madrid made up of singer Ana Torroja and brothers Nacho and José María Cano. Descanso Dominical was one of the best-selling albums in Spain and includes \"Hijo de la Luna\", a dark fairy tale song, and \"Mujer Contra Mujer\", about a love between two women."
   },
   {
     "id": "gipsy-kings-gipsy-kings",
@@ -52399,6 +52499,16 @@ window.DJ_ALBUMS = [
     "history": "Milton Nascimento is a Brazilian singer and songwriter from Minas Gerais, famous for his soaring voice and the Clube da Esquina movement. Minas, named after his home state, mixes folk, jazz, rock and choral music into rich, emotional songs. It includes \"Fé Cega, Faca Amolada\" and is one of his most loved albums."
   },
   {
+    "id": "fania-all-stars-live-at-yankee-stadium",
+    "title": "Live at Yankee Stadium",
+    "artist": "Fania All-Stars",
+    "releaseDate": "1975",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Fania All-Stars were a supergroup of salsa musicians from the New York label Fania Records. Live at Yankee Stadium was recorded at a huge 1973 concert with stars like Celia Cruz, Héctor Lavoe, Rubén Blades and Ray Barretto. It helped spread salsa music to audiences around the world."
+  },
+  {
     "id": "celia-cruz-and-johnny-pacheco-celia-and-johnny",
     "title": "Celia & Johnny",
     "artist": "Celia Cruz & Johnny Pacheco",
@@ -52587,6 +52697,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "João Gilberto was a Brazilian singer and guitarist from Bahia, the creator of the bossa nova guitar style. This self-titled album, often called the white album, features only his whispering voice, guitar and light percussion. Its quiet, minimal beauty makes it a favorite of many musicians and critics."
+  },
+  {
+    "id": "willie-colon-lo-mato",
+    "title": "Lo Mato",
+    "artist": "Willie Colón",
+    "releaseDate": "1973",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Willie Colón is an American trombonist and bandleader of Puerto Rican heritage from the Bronx, New York, one of the stars of the Fania label. Lo Mato features singer Héctor Lavoe and a famous cover showing Colón holding a gun. It includes \"Calle Luna Calle Sol\" and \"El Día de Mi Suerte\"."
   },
   {
     "id": "milton-nascimento-and-lo-borges-clube-da-esquina",
