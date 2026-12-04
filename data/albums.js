@@ -20519,6 +20519,46 @@ window.DJ_ALBUMS = [
     "history": "Muni Long is an American singer and songwriter from Florida who wrote songs for stars like Rihanna and Mariah Carey under the name Priscilla Renea. Her song \"Hrs and Hrs\" went viral on TikTok and won a Grammy. This album collects it with other romantic R&B songs."
   },
   {
+    "id": "rema-rave-and-roses",
+    "title": "Rave & Roses",
+    "artist": "Rema",
+    "releaseDate": "2022",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rema is a Nigerian singer from Benin City known for mixing Afrobeats with Arabic and Indian melodies. Rave & Roses was his debut album. It includes \"Calm Down\", which became one of the most-streamed African songs ever, especially after a remix with Selena Gomez."
+  },
+  {
+    "id": "asake-mr-money-with-the-vibe",
+    "title": "Mr. Money with the Vibe",
+    "artist": "Asake",
+    "releaseDate": "2022",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Asake is a Nigerian singer from Lagos who mixes Afrobeats with amapiano, the South African house style, and Yoruba fuji music. Mr. Money with the Vibe, his debut album, has big choirs and log-drum bass lines. It includes \"Terminator\" and \"Joha\"."
+  },
+  {
+    "id": "black-sherif-the-villain-i-never-was",
+    "title": "The Villain I Never Was",
+    "artist": "Black Sherif",
+    "releaseDate": "2022",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Black Sherif is a Ghanaian singer and rapper from Konongo who mixes Afrobeats with highlife and drill. The Villain I Never Was, his debut album, has emotional songs about struggle and hope. It includes \"Kwaku the Traveller\" and \"Second Sermon\"."
+  },
+  {
+    "id": "omah-lay-boy-alone",
+    "title": "Boy Alone",
+    "artist": "Omah Lay",
+    "releaseDate": "2022",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Omah Lay is a Nigerian singer from Port Harcourt known for soft, moody Afrobeats. Boy Alone, his debut album, is about loneliness, fame and mental health. It includes \"Understand\" and \"Soso\" and mixes Afrobeats with R&B, giving it a darker, more personal feel."
+  },
+  {
     "id": "silk-sonic-an-evening-with-silk-sonic",
     "title": "An Evening with Silk Sonic",
     "artist": "Silk Sonic",
@@ -20607,6 +20647,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Summer Walker is an American R&B singer from Atlanta, Georgia. Still Over It is a personal album about a painful breakup and being a new mother. It broke streaming records for a female R&B singer, debuted at number one in America and includes \"No Love\" with SZA and \"Ex for a Reason\"."
+  },
+  {
+    "id": "ayra-starr-19-and-dangerous",
+    "title": "19 & Dangerous",
+    "artist": "Ayra Starr",
+    "releaseDate": "2021",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Ayra Starr is a Nigerian singer born in Benin and raised partly in Nigeria, signed to the label Mavin Records. 19 & Dangerous, her debut album, mixes Afrobeats with R&B and pop. It includes \"Bloody Samaritan\", and a later version added \"Rush\", one of her biggest hits."
   },
   {
     "id": "amaarae-the-angel-you-don-t-know",
@@ -20707,6 +20757,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kehlani is an American R&B singer and songwriter from Oakland, California. It Was Good Until It Wasn't, her second studio album, is a soft and moody record about the ups and downs of a relationship. It includes \"Toxic\" and \"Everybody Business\", and features guests like Jhené Aiko and James Blake."
+  },
+  {
+    "id": "burna-boy-twice-as-tall",
+    "title": "Twice as Tall",
+    "artist": "Burna Boy",
+    "releaseDate": "2020",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Burna Boy is a Nigerian singer known for Afro-fusion music. Twice as Tall was executive produced by Sean \"Diddy\" Combs and features guests including Chris Martin of Coldplay and Youssou N'Dour. It won the Grammy Award for Best Global Music Album."
+  },
+  {
+    "id": "wizkid-made-in-lagos",
+    "title": "Made in Lagos",
+    "artist": "Wizkid",
+    "releaseDate": "2020",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wizkid is a Nigerian singer from Lagos and one of the biggest stars of Afrobeats. Made in Lagos has smooth, relaxed songs mixing Afrobeats, R&B and reggae. It includes \"Essence\" with Tems, which became a hit in America and helped spread Afrobeats around the world."
+  },
+  {
+    "id": "tiwa-savage-celia",
+    "title": "Celia",
+    "artist": "Tiwa Savage",
+    "releaseDate": "2020",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Tiwa Savage is a Nigerian singer and songwriter often called the Queen of Afrobeats. Celia, named after her mother, mixes Afrobeats with R&B and pop. It includes guests such as Sam Smith and Davido and includes \"Koroba\", one of her best-known songs."
   },
   {
     "id": "fka-twigs-magdalene",
@@ -20907,6 +20987,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Daniel Caesar is a Canadian singer and songwriter from Oshawa, Ontario. Case Study 01, his second album, mixes R&B with gospel and soul and has lyrics about love, science and faith. It includes \"Cyanide\" and \"Love Again\" with Brandy, and features guests including John Mayer and Pharrell Williams."
+  },
+  {
+    "id": "burna-boy-african-giant",
+    "title": "African Giant",
+    "artist": "Burna Boy",
+    "releaseDate": "2019",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Burna Boy is a Nigerian singer from Port Harcourt who calls his music Afro-fusion, mixing Afrobeats with reggae, dancehall and hip-hop. African Giant celebrates African pride and was nominated for a Grammy Award. It includes \"Anybody\" and \"On the Low\"."
   },
   {
     "id": "georgia-anne-muldrow-overload",
@@ -22489,6 +22579,16 @@ window.DJ_ALBUMS = [
     "history": "Usher is an American R&B singer from Dallas, Texas, raised in Chattanooga, Tennessee, and Atlanta. My Way, his second album, was mostly produced by Jermaine Dupri and Babyface and made him a star. It includes \"You Make Me Wanna...\" and \"Nice & Slow\", his first number-one hit in America."
   },
   {
+    "id": "brenda-fassie-memeza",
+    "title": "Memeza",
+    "artist": "Brenda Fassie",
+    "releaseDate": "1997",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Brenda Fassie was a South African pop singer from Cape Town, nicknamed the Madonna of the Townships. Memeza was her big comeback album and became one of the best-selling albums in South African history. It includes \"Vulindlela\", a joyful song that became her signature hit."
+  },
+  {
     "id": "ginuwine-ginuwine-the-bachelor",
     "title": "Ginuwine...the Bachelor",
     "artist": "Ginuwine",
@@ -22987,6 +23087,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Jodeci were an American R&B group from Charlotte, North Carolina, made up of two pairs of brothers, K-Ci and JoJo Hailey and DeVante Swing and Mr. Dalvin. Forever My Lady, their debut album, mixes gospel-style singing with hip-hop attitude. It includes \"Come and Talk to Me\" and \"Stay\"."
+  },
+  {
+    "id": "angelique-kidjo-logozo",
+    "title": "Logozo",
+    "artist": "Angélique Kidjo",
+    "releaseDate": "1991",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Angélique Kidjo is a singer from Benin in West Africa, known for her powerful voice and joyful mix of styles. Logozo, her first international album, mixes African rhythms with funk, jazz and pop. It features jazz musicians such as Branford Marsalis and made her known worldwide."
   },
   {
     "id": "bell-biv-devoe-poison",
@@ -23547,6 +23657,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Marvin Gaye was an American soul singer from Washington, D.C., who became a star at Motown. Midnight Love was his first album after leaving Motown for Columbia Records, made while he was living in Belgium. It used drum machines and synthesizers and includes \"Sexual Healing\", which won him his first Grammys."
+  },
+  {
+    "id": "king-sunny-ade-juju-music",
+    "title": "Juju Music",
+    "artist": "King Sunny Adé",
+    "releaseDate": "1982",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "King Sunny Adé is a Nigerian singer and guitarist known as the King of jùjú music, a Yoruba style with talking drums and many guitars. Juju Music, released by Island Records, introduced his music to audiences in Europe and America. It even uses pedal steel guitar."
   },
   {
     "id": "luther-vandross-never-too-much",
@@ -24247,6 +24367,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Earth, Wind & Fire are an American band from Chicago led by Maurice White. Spirit was dedicated to producer and arranger Charles Stepney, who died during its making. It includes \"Getaway\" and \"Saturday Nite\", and its cover shows the band in shining white costumes in front of pyramids."
+  },
+  {
+    "id": "fela-kuti-zombie",
+    "title": "Zombie",
+    "artist": "Fela Kuti",
+    "releaseDate": "1976",
+    "genre": "R&B / Soul",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Fela Kuti was a Nigerian musician from Abeokuta who created Afrobeat, a mix of funk, jazz and West African music. Zombie, recorded with his band Africa 70, mocks Nigerian soldiers who follow orders without thinking. The song angered the military government, and soldiers later attacked his home and compound."
   },
   {
     "id": "parliament-mothership-connection",
