@@ -20706,7 +20706,7 @@ window.DJ_ALBUMS = [
     "genre": "R&B / Soul",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Major Lance was an American soul singer from Chicago who grew up with Curtis Mayfield, who wrote many of his hits. This album includes the title song, about a man who hums in sorrow, and \"The Monkey Time\", which launched a dance craze. He later became a big star on the British Northern Soul scene."
+    "history": "Major Lance was an American soul singer from Chicago who grew up with Curtis Mayfield, who wrote many of his hits. This album includes the catchy, humming title song and \"The Monkey Time\", which launched a dance craze. He later became a big star on the British Northern Soul scene."
   },
   {
     "id": "the-drifters-under-the-boardwalk",
