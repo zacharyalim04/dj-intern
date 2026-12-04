@@ -27959,6 +27959,16 @@ window.DJ_ALBUMS = [
     "history": "GoGo Penguin are a trio from Manchester, England, of piano, double bass and drums, who play jazz inspired by electronic music like Aphex Twin. Man Made Object was their first album on Blue Note. Their earlier album v2.0 was nominated for the Mercury Prize."
   },
   {
+    "id": "terrace-martin-velvet-portraits",
+    "title": "Velvet Portraits",
+    "artist": "Terrace Martin",
+    "releaseDate": "2016",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Terrace Martin is an American saxophonist, producer and singer from Los Angeles who worked on Kendrick Lamar's To Pimp a Butterfly. Velvet Portraits mixes jazz, funk, R&B and hip-hop with smooth grooves and soulful vocals, featuring many Los Angeles musicians."
+  },
+  {
     "id": "kamasi-washington-the-epic",
     "title": "The Epic",
     "artist": "Kamasi Washington",
@@ -28389,6 +28399,16 @@ window.DJ_ALBUMS = [
     "history": "Bill Frisell is a guitarist known for mixing jazz with American folk, country and blues. Good Dog, Happy Man features pedal steel guitarist Greg Leisz and includes a cover of the folk song \"Shenandoah\". Its slow, dreamy, open sound is very different from bebop and is loved by listeners who usually don't like jazz."
   },
   {
+    "id": "keith-jarrett-the-melody-at-night-with-you",
+    "title": "The Melody at Night, with You",
+    "artist": "Keith Jarrett",
+    "releaseDate": "1999",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Keith Jarrett is an American jazz pianist. The Melody at Night, with You was recorded at his home studio while he was recovering from chronic fatigue syndrome, and he made it as a gift for his wife. Its simple, tender versions of standards are among his most gentle recordings."
+  },
+  {
     "id": "john-scofield-a-go-go",
     "title": "A Go Go",
     "artist": "John Scofield",
@@ -28477,6 +28497,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kurt Elling is an American jazz singer from Chicago known for his rich baritone voice and vocalese, singing words to famous jazz solos. The Messenger was his second album and was nominated for a Grammy, showing his bold mix of jazz singing, poetry and improvisation."
+  },
+  {
+    "id": "charlie-haden-and-pat-metheny-beyond-the-missouri-sky",
+    "title": "Beyond the Missouri Sky",
+    "artist": "Charlie Haden & Pat Metheny",
+    "releaseDate": "1997",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Charlie Haden was an American jazz bassist from Iowa, and Pat Metheny is an American guitarist from Missouri. On Beyond the Missouri Sky they play gentle duets inspired by their Midwestern childhoods. The calm, beautiful album won a Grammy Award."
+  },
+  {
+    "id": "tomasz-stanko-litania",
+    "title": "Litania",
+    "artist": "Tomasz Stańko",
+    "releaseDate": "1997",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tomasz Stańko was a Polish jazz trumpeter from Rzeszów. Litania is a tribute to Krzysztof Komeda, the Polish jazz composer who wrote film music for Roman Polanski. Recorded for ECM Records, it features dark, beautiful versions of Komeda's music."
   },
   {
     "id": "medeski-martin-and-wood-shack-man",
@@ -28639,6 +28679,16 @@ window.DJ_ALBUMS = [
     "history": "Gonzalo Rubalcaba is a Cuban jazz pianist from Havana, praised for his speed and his mix of Cuban music and jazz. Discovery was recorded at the Montreux Jazz Festival with bassist Charlie Haden and drummer Paul Motian. It introduced him to many listeners outside Cuba and led to his Blue Note career."
   },
   {
+    "id": "dave-holland-extensions",
+    "title": "Extensions",
+    "artist": "Dave Holland",
+    "releaseDate": "1990",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dave Holland is an English jazz bassist who played with Miles Davis. Extensions features guitarist Kevin Eubanks, saxophonist Steve Coleman and drummer Marvin \"Smitty\" Smith. Its complex, grooving modern jazz was named album of the year by DownBeat magazine."
+  },
+  {
     "id": "harry-connick-jr-when-harry-met-sally",
     "title": "When Harry Met Sally...",
     "artist": "Harry Connick Jr.",
@@ -28677,6 +28727,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Michael Brecker was an American tenor saxophonist who played on hundreds of pop and rock records and with his brother Randy in the Brecker Brothers. This was his first album under his own name, made at age 38 with guitarist Pat Metheny, bassist Charlie Haden and drummer Jack DeJohnette."
+  },
+  {
+    "id": "pat-metheny-group-still-life-talking",
+    "title": "Still Life (Talking)",
+    "artist": "Pat Metheny Group",
+    "releaseDate": "1987",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Pat Metheny Group is an American jazz band led by guitarist Pat Metheny and keyboardist Lyle Mays. Still Life (Talking) mixes jazz with Brazilian rhythms and wordless vocals. It includes \"Last Train Home\" and won a Grammy Award."
   },
   {
     "id": "courtney-pine-journey-to-the-urge-within",
@@ -28757,6 +28817,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Michel Camilo is a pianist and composer from the Dominican Republic known for his fast, powerful playing. Why Not? mixes jazz with Caribbean rhythms. Its title piece was later recorded by the Manhattan Transfer, whose version won a Grammy Award."
+  },
+  {
+    "id": "keith-jarrett-standards-vol-1",
+    "title": "Standards, Vol. 1",
+    "artist": "Keith Jarrett",
+    "releaseDate": "1983",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Keith Jarrett is an American jazz pianist. Standards, Vol. 1 was the first album by his trio with bassist Gary Peacock and drummer Jack DeJohnette, playing well-known jazz songs. The trio stayed together for more than twenty-five years and became one of the most admired groups in jazz."
   },
   {
     "id": "pat-metheny-group-offramp",
@@ -28859,6 +28929,16 @@ window.DJ_ALBUMS = [
     "history": "George Duke was an American keyboardist, singer and producer from California. Brazilian Love Affair was recorded partly in Rio de Janeiro with Brazilian musicians including Milton Nascimento, Flora Purim and Airto Moreira. It mixes jazz fusion, funk and Brazilian music."
   },
   {
+    "id": "abdullah-ibrahim-african-marketplace",
+    "title": "African Marketplace",
+    "artist": "Abdullah Ibrahim",
+    "releaseDate": "1980",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Abdullah Ibrahim, once known as Dollar Brand, is a South African pianist and composer from Cape Town. African Marketplace mixes jazz with the rhythms and melodies of South African music. Its warm, joyful sound celebrates his homeland, which he had left during apartheid."
+  },
+  {
     "id": "spyro-gyra-morning-dance",
     "title": "Morning Dance",
     "artist": "Spyro Gyra",
@@ -28949,6 +29029,16 @@ window.DJ_ALBUMS = [
     "history": "Joe Sample was an American pianist and composer from Houston, a founding member of the Crusaders. Rainbow Seeker, his solo album, has smooth, melodic jazz-funk with electric and acoustic piano. Its gentle, catchy tunes made it a favorite of smooth jazz fans."
   },
   {
+    "id": "brecker-brothers-heavy-metal-be-bop",
+    "title": "Heavy Metal Be-Bop",
+    "artist": "Brecker Brothers",
+    "releaseDate": "1978",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Brecker Brothers were an American jazz-funk band led by trumpeter Randy Brecker and saxophonist Michael Brecker. Heavy Metal Be-Bop, mostly recorded live, has loud, fast jazz-rock with electronic effects on the horns. It is admired for its energy and technical skill."
+  },
+  {
     "id": "weather-report-heavy-weather",
     "title": "Heavy Weather",
     "artist": "Weather Report",
@@ -28997,6 +29087,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jean-Luc Ponty is a French jazz violinist who played with Frank Zappa and the Mahavishnu Orchestra. Enigmatic Ocean is jazz fusion with electric violin, keyboards and the guitars of Allan Holdsworth and Daryl Stuermer. Its flowing, cosmic suites made it one of his most successful albums."
+  },
+  {
+    "id": "keith-jarrett-the-survivors-suite",
+    "title": "The Survivors' Suite",
+    "artist": "Keith Jarrett",
+    "releaseDate": "1977",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Keith Jarrett is an American jazz pianist from Allentown, Pennsylvania. The Survivors' Suite is one long composition in two parts, played by his American Quartet with saxophonist Dewey Redman, bassist Charlie Haden and drummer Paul Motian. It moves from quiet, mysterious passages to powerful climaxes."
   },
   {
     "id": "george-benson-breezin",
@@ -29097,6 +29197,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Return to Forever were a jazz fusion band led by pianist Chick Corea, with bassist Stanley Clarke, drummer Lenny White and guitarist Al Di Meola. Romantic Warrior has a medieval theme and mixes jazz with progressive rock. It became their best-selling album and includes \"Medieval Overture\"."
+  },
+  {
+    "id": "shakti-shakti-with-john-mclaughlin",
+    "title": "Shakti with John McLaughlin",
+    "artist": "Shakti",
+    "releaseDate": "1976",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Shakti was a band led by English guitarist John McLaughlin with Indian musicians, including violinist L. Shankar and tabla player Zakir Hussain. Their debut, recorded live, mixes jazz with Indian classical music. It was one of the first important fusions of Western jazz and Indian music."
   },
   {
     "id": "keith-jarrett-the-koln-concert",
@@ -29207,6 +29317,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Wayne Shorter was an American saxophonist and composer from Newark, New Jersey. Native Dancer was made with Brazilian singer and songwriter Milton Nascimento and mixes jazz with Brazilian music. Herbie Hancock also plays on it, and it includes \"Ponta de Areia\" and \"Beauty and the Beast\"."
+  },
+  {
+    "id": "terje-rypdal-odyssey",
+    "title": "Odyssey",
+    "artist": "Terje Rypdal",
+    "releaseDate": "1975",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Terje Rypdal is a Norwegian guitarist and composer known for his long, singing guitar tone. Odyssey, a double album for ECM Records, mixes jazz with rock and ambient moods. Its slow, atmospheric pieces sound like cold northern landscapes."
   },
   {
     "id": "idris-muhammad-promise-of-the-sun",
@@ -29759,6 +29879,16 @@ window.DJ_ALBUMS = [
     "history": "Hubert Laws is an American jazz flutist from Houston, Texas, trained in both jazz and classical music. On The Rite of Spring, made for CTI Records, he plays pieces by Stravinsky, Bach and Debussy with jazz musicians including Ron Carter and Jack DeJohnette."
   },
   {
+    "id": "john-mclaughlin-my-goal-s-beyond",
+    "title": "My Goal's Beyond",
+    "artist": "John McLaughlin",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "John McLaughlin is an English jazz guitarist from Yorkshire who played with Miles Davis. My Goal's Beyond is mostly acoustic, with one side of solo guitar versions of jazz pieces and one side of spiritual music influenced by India. It was made just before he formed the Mahavishnu Orchestra."
+  },
+  {
     "id": "miles-davis-bitches-brew",
     "title": "Bitches Brew",
     "artist": "Miles Davis",
@@ -29917,6 +30047,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Antônio Carlos Jobim was a Brazilian composer and one of the creators of bossa nova. Stone Flower was produced by Creed Taylor and arranged by Eumir Deodato. It mixes bossa nova with darker, earthier Brazilian rhythms and includes the song \"Brazil\"."
+  },
+  {
+    "id": "jan-garbarek-afric-pepperbird",
+    "title": "Afric Pepperbird",
+    "artist": "Jan Garbarek",
+    "releaseDate": "1970",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jan Garbarek is a Norwegian saxophonist known for his cool, haunting tone. Afric Pepperbird, recorded in Oslo for ECM Records, features guitarist Terje Rypdal and mixes free jazz with Nordic moods. It helped create the spacious ECM sound."
   },
   {
     "id": "miles-davis-in-a-silent-way",
