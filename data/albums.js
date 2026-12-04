@@ -50039,6 +50039,16 @@ window.DJ_ALBUMS = [
     "history": "Becky G is an American singer and actress of Mexican heritage from Inglewood, California. Esquemas is a reggaeton and Latin pop album with songs about love, confidence and independence. It includes \"Mamiii\" with Karol G, which became one of the biggest Latin hits of the year."
   },
   {
+    "id": "maria-becerra-la-nena-de-argentina",
+    "title": "La Nena de Argentina",
+    "artist": "María Becerra",
+    "releaseDate": "2022",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "María Becerra is an Argentine singer from Quilmes who first became known as a YouTuber. La Nena de Argentina, her second album, mixes reggaeton, pop and cumbia. Its title refers to her nickname, and it helped make her one of the biggest new stars of Argentine pop."
+  },
+  {
     "id": "rauw-alejandro-vice-versa",
     "title": "Vice Versa",
     "artist": "Rauw Alejandro",
@@ -50267,6 +50277,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Sech is a Panamanian reggaeton singer from Río Abajo, Panama City, known for his smooth, melodic voice. 1 of 1, his second album, mixes reggaeton with romantic R&B sounds. It includes \"Relación\", whose remix became a worldwide hit."
+  },
+  {
+    "id": "luedji-luna-bom-mesmo-e-estar-debaixo-d-agua",
+    "title": "Bom Mesmo É Estar Debaixo d'Água",
+    "artist": "Luedji Luna",
+    "releaseDate": "2020",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Luedji Luna is a Brazilian singer and songwriter from Salvador, Bahia. Bom Mesmo É Estar Debaixo d'Água mixes jazz, soul and Afro-Brazilian music with lyrics about love and Black women's lives. It was released with a visual album and was nominated for a Latin Grammy."
   },
   {
     "id": "becky-g-mala-santa",
@@ -50919,6 +50939,16 @@ window.DJ_ALBUMS = [
     "history": "Pablo Alborán is a Spanish singer-songwriter from Málaga who became known through videos he posted on YouTube. His debut is full of romantic ballads with flamenco influences. Its single \"Solamente Tú\" became a huge hit, and the album topped the Spanish chart for many weeks."
   },
   {
+    "id": "vetusta-morla-mapas",
+    "title": "Mapas",
+    "artist": "Vetusta Morla",
+    "releaseDate": "2011",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vetusta Morla are a Spanish indie rock band from Tres Cantos, near Madrid, named after a turtle in the novel The NeverEnding Story. Mapas, their second album, has big, emotional songs with layered guitars and percussion. It reached number one in Spain and includes \"Los Días Raros\"."
+  },
+  {
     "id": "calle-13-entren-los-que-quieran",
     "title": "Entren Los Que Quieran",
     "artist": "Calle 13",
@@ -51057,6 +51087,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Mercedes Sosa was an Argentine folk singer from Tucumán, called the voice of Latin America. Cantora is a double album of duets with singers like Shakira, Joan Manuel Serrat, Caetano Veloso and Gustavo Cerati. It was her last album, released shortly before her death in 2009, and won Latin Grammys."
+  },
+  {
+    "id": "love-of-lesbian-1999-o-como-generar-incendios-de-nieve-con-una-lupa-enfocando-la",
+    "title": "1999 (o Cómo Generar Incendios de Nieve con una Lupa Enfocando la Luna)",
+    "artist": "Love of Lesbian",
+    "releaseDate": "2009",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Love of Lesbian are a Spanish indie pop band from Barcelona led by singer Santi Balmes. This concept album, often just called 1999, tells the story of a man who thinks back on his life and lost love. It made them one of the most popular indie bands in Spain and includes \"Club de Fans de John Boy\"."
   },
   {
     "id": "ximena-sarinana-mediocre",
@@ -51669,6 +51709,16 @@ window.DJ_ALBUMS = [
     "history": "Los Hermanos were a band from Rio de Janeiro led by Marcelo Camelo and Rodrigo Amarante. Bloco do Eu Sozinho mixes rock with samba, marchinha and horns. Their label expected a pop hit, but the band made a more ambitious record, which became one of the most loved Brazilian rock albums."
   },
   {
+    "id": "manu-chao-proxima-estacion-esperanza",
+    "title": "Próxima Estación: Esperanza",
+    "artist": "Manu Chao",
+    "releaseDate": "2001",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Manu Chao is a French singer of Spanish heritage, formerly the leader of the band Mano Negra. Próxima Estación: Esperanza mixes reggae, ska, Latin music and samples, with lyrics in Spanish, French, English and Portuguese. It includes \"Me Gustas Tú\", whose catchy chorus became famous around the world."
+  },
+  {
     "id": "la-oreja-de-van-gogh-el-viaje-de-copperpot",
     "title": "El Viaje de Copperpot",
     "artist": "La Oreja de Van Gogh",
@@ -51857,6 +51907,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "O Rappa are a Brazilian band from Rio de Janeiro who mix rock, reggae, dub, hip-hop and samba with lyrics about poverty and social injustice. Lado B Lado A includes \"Minha Alma (A Paz Que Eu Não Quero)\", whose powerful video about violence in Rio's favelas won wide acclaim. It became one of their biggest albums."
+  },
+  {
+    "id": "enrique-bunbury-pequeno",
+    "title": "Pequeño",
+    "artist": "Enrique Bunbury",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Enrique Bunbury is a Spanish singer from Zaragoza, formerly the leader of Héroes del Silencio. Pequeño mixes rock with Mediterranean, Arabic, tango and cabaret influences. It was recorded with a new group of musicians and includes \"Sólo Si Me Perdonas\" and \"Lady Blue\"."
   },
   {
     "id": "shakira-donde-estan-los-ladrones",
@@ -52109,6 +52169,16 @@ window.DJ_ALBUMS = [
     "history": "Los Fabulosos Cadillacs are an Argentine band from Buenos Aires led by singer Vicentico. Fabulosos Calavera is one of their darkest and most experimental albums, mixing ska with jazz, punk, salsa and tango. It includes \"El Muerto\" and is often listed among the best Latin rock albums."
   },
   {
+    "id": "caetano-veloso-livro",
+    "title": "Livro",
+    "artist": "Caetano Veloso",
+    "releaseDate": "1997",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Caetano Veloso is a Brazilian singer and songwriter from Bahia. Livro mixes Brazilian rhythms with orchestral arrangements by Jaques Morelenbaum and drums inspired by the Bahian group Olodum. It won a Grammy for Best World Music Album and includes \"Livros\" and \"Não Enche\"."
+  },
+  {
     "id": "aterciopelados-la-pipa-de-la-paz",
     "title": "La Pipa de la Paz",
     "artist": "Aterciopelados",
@@ -52349,6 +52419,16 @@ window.DJ_ALBUMS = [
     "history": "Maná are a Mexican rock band from Guadalajara led by singer Fher Olvera. Cuando los Ángeles Lloran mixes rock with Latin rhythms and songs about the environment and social problems. Its title song is a tribute to Chico Mendes, a Brazilian activist who fought to protect the Amazon rainforest."
   },
   {
+    "id": "heroes-del-silencio-avalancha",
+    "title": "Avalancha",
+    "artist": "Héroes del Silencio",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Héroes del Silencio were a Spanish rock band from Zaragoza led by singer Enrique Bunbury. Avalancha, their last studio album, was produced by Bob Ezrin, known for his work with Pink Floyd and Alice Cooper. It has a heavier, darker rock sound and includes \"Iberia Sumergida\" and \"La Chispa Adecuada\"."
+  },
+  {
     "id": "selena-amor-prohibido",
     "title": "Amor Prohibido",
     "artist": "Selena",
@@ -52537,6 +52617,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Luis Miguel is a Mexican singer born in Puerto Rico, often called El Sol de México. Aries, produced with Kiko Cibrian, is a pop and R&B album with modern dance songs and ballads. It includes \"Hasta Que Me Olvides\", written by Juan Luis Guerra, and won a Grammy for Best Latin Pop Album."
+  },
+  {
+    "id": "heroes-del-silencio-el-espiritu-del-vino",
+    "title": "El Espíritu del Vino",
+    "artist": "Héroes del Silencio",
+    "releaseDate": "1993",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Héroes del Silencio were a Spanish rock band from Zaragoza. El Espíritu del Vino is a long, dark album with mystical lyrics and heavier guitars than their earlier records. It includes \"Nuestros Nombres\" and \"La Herida\" and was a big success in Spain, Latin America and Germany."
   },
   {
     "id": "mana-donde-jugaran-los-ninos",
@@ -53359,6 +53449,16 @@ window.DJ_ALBUMS = [
     "history": "Caetano Veloso is a Brazilian singer and songwriter from Bahia, a founder of Tropicália. Cinema Transcendental is gentle and warm, mixing MPB, reggae, frevo and pop. It includes \"Lua de São Jorge\", \"Oração ao Tempo\" and \"Beleza Pura\", and is seen as one of his most beautiful albums."
   },
   {
+    "id": "gilberto-gil-realce",
+    "title": "Realce",
+    "artist": "Gilberto Gil",
+    "releaseDate": "1979",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gilberto Gil is a Brazilian singer, songwriter and guitarist from Bahia who later served as Brazil's Minister of Culture. Realce was partly recorded in Los Angeles and mixes Brazilian music with disco, funk and reggae. It includes the title song and a Portuguese version of Bob Marley's \"No Woman, No Cry\"."
+  },
+  {
     "id": "willie-colon-and-ruben-blades-siembra",
     "title": "Siembra",
     "artist": "Willie Colón & Rubén Blades",
@@ -53437,6 +53537,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Rocío Dúrcal was a Spanish singer and actress from Madrid who became beloved in Mexico for singing ranchera music. Canta a Juan Gabriel was the first of her albums of songs written by Juan Gabriel and backed by mariachi. Its success made their partnership one of the most famous in Latin music."
+  },
+  {
+    "id": "ivan-lins-somos-todos-iguais-nesta-noite",
+    "title": "Somos Todos Iguais Nesta Noite",
+    "artist": "Ivan Lins",
+    "releaseDate": "1977",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ivan Lins is a Brazilian singer, songwriter and pianist from Rio de Janeiro whose songs have been recorded by jazz and pop stars. Somos Todos Iguais Nesta Noite was made with lyricist Vítor Martins during Brazil's military dictatorship. Its songs mix romantic ballads with hidden political messages."
   },
   {
     "id": "tom-ze-estudando-o-samba",
@@ -53847,6 +53957,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Willie Colón is an American trombonist and bandleader of Puerto Rican heritage from the Bronx, New York, one of the stars of the Fania label. Lo Mato features singer Héctor Lavoe and a famous cover showing Colón holding a gun. It includes \"Calle Luna Calle Sol\" and \"El Día de Mi Suerte\"."
+  },
+  {
+    "id": "caetano-veloso-araca-azul",
+    "title": "Araçá Azul",
+    "artist": "Caetano Veloso",
+    "releaseDate": "1973",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Caetano Veloso is a Brazilian singer and songwriter from Bahia, a leader of the Tropicália movement. Araçá Azul is his most experimental album, mixing sound collages, spoken word and avant-garde ideas. It was so unusual that many fans returned their copies, but it later became a cult favorite."
+  },
+  {
+    "id": "milton-nascimento-milagre-dos-peixes",
+    "title": "Milagre dos Peixes",
+    "artist": "Milton Nascimento",
+    "releaseDate": "1973",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Milton Nascimento is a Brazilian singer and songwriter from Minas Gerais, famous for his soaring voice. Milagre dos Peixes was made during Brazil's military dictatorship, and censors banned many of its lyrics. Nascimento recorded the songs with wordless singing and vocal sounds instead, making the album strange and haunting."
   },
   {
     "id": "milton-nascimento-and-lo-borges-clube-da-esquina",
