@@ -32199,6 +32199,36 @@ window.DJ_ALBUMS = [
     "history": "Maxïmo Park are an English band from Newcastle led by singer Paul Smith, known for his bowler hat and energetic stage moves. Their debut, released on the electronic label Warp, is jerky, catchy indie rock. It includes \"Apply Some Pressure\" and earned a Mercury Prize nomination."
   },
   {
+    "id": "spoon-gimme-fiction",
+    "title": "Gimme Fiction",
+    "artist": "Spoon",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Spoon are an American indie rock band from Austin, Texas, led by singer and guitarist Britt Daniel, known for tight, minimal and catchy rock songs. Gimme Fiction is a bit darker and moodier than their earlier records and includes \"I Turn My Camera On\", a funky, falsetto-sung song that became one of their best-known tracks."
+  },
+  {
+    "id": "the-national-alligator",
+    "title": "Alligator",
+    "artist": "The National",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The National are an American indie rock band from Cincinnati, Ohio, based in Brooklyn, led by baritone singer Matt Berninger and two sets of brothers. Alligator mixes tense, dark rock with lyrics about anxiety, love and adult life. It includes \"Mr. November\" and \"Abel\" and was their critical breakthrough."
+  },
+  {
+    "id": "animal-collective-feels",
+    "title": "Feels",
+    "artist": "Animal Collective",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Animal Collective are an American experimental pop band from Baltimore, known for joyful, strange songs built from layered vocals and swirling sounds. Feels is warm, dreamy and full of chiming guitars and piano, with songs like \"Grass\" and \"Purple Bottle\". It brought them a wider audience before their later hit Merriweather Post Pavilion."
+  },
+  {
     "id": "interpol-antics",
     "title": "Antics",
     "artist": "Interpol",
@@ -32337,6 +32367,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Blonde Redhead are a band from New York with Japanese singer Kazu Makino and Italian twin brothers Amedeo and Simone Pace. Misery Is a Butterfly, their first album for 4AD, mixes dreamy rock with strings, waltz rhythms and dark fairy-tale moods. It was made after Makino recovered from a serious horse-riding accident."
+  },
+  {
+    "id": "wilco-a-ghost-is-born",
+    "title": "A Ghost Is Born",
+    "artist": "Wilco",
+    "releaseDate": "2004",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wilco are an American rock band from Chicago led by Jeff Tweedy. A Ghost Is Born mixes quiet, fragile songs with long, noisy guitar jams and krautrock-style grooves, including the long \"Spiders (Kidsmoke)\". It won two Grammy Awards and was recorded during a hard time for Tweedy."
   },
   {
     "id": "sun-kil-moon-ghosts-of-the-great-highway",
@@ -32517,6 +32557,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "British Sea Power are an English rock band based in Brighton, formed by friends from Kendal in Cumbria, known for stages decorated with birds and branches. Their debut album mixes noisy post-punk with grand, romantic songs about nature, history and Britain. Critics praised its odd humor and big, soaring guitar sound."
+  },
+  {
+    "id": "radiohead-hail-to-the-thief",
+    "title": "Hail to the Thief",
+    "artist": "Radiohead",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Radiohead are an English rock band from Oxfordshire, famous for always changing their sound. Hail to the Thief mixes the guitars of their earlier records with the electronics of Kid A, with anxious songs reflecting politics and war in the early 2000s. It includes \"There There\" and \"2 + 2 = 5\"."
   },
   {
     "id": "broken-social-scene-you-forgot-it-in-people",
@@ -32807,6 +32857,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The American Analog Set were an American indie band from Austin, Texas, known for gentle, hypnotic songs built from soft repeating guitar, organ and vibraphone patterns. Know by Heart mixes whispered vocals with warm, looping grooves. Fans see it as their most beautiful and polished album."
+  },
+  {
+    "id": "radiohead-amnesiac",
+    "title": "Amnesiac",
+    "artist": "Radiohead",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Radiohead are an English rock band from Abingdon, Oxfordshire, led by singer Thom Yorke. Amnesiac was recorded in the same sessions as Kid A and continues its experimental, electronic and jazzy direction. It includes \"Pyramid Song\", with its strange, floating rhythm, and \"Knives Out\", and reached number one in Britain."
   },
   {
     "id": "radiohead-kid-a",
@@ -33369,6 +33429,16 @@ window.DJ_ALBUMS = [
     "history": "Travis are a Scottish band from Glasgow, led by singer Fran Healy. Good Feeling was their debut album and is louder and more rock-focused than their later gentle hits. It includes \"U16 Girls\" and \"All I Want to Do Is Rock\". Their next album, The Man Who, made them one of Britain's biggest bands."
   },
   {
+    "id": "pavement-brighten-the-corners",
+    "title": "Brighten the Corners",
+    "artist": "Pavement",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pavement were an American indie rock band from Stockton, California, led by Stephen Malkmus, and one of the defining bands of 1990s indie rock. Brighten the Corners is calmer and more polished than their early records, with witty, laid-back songs like \"Stereo\" and \"Shady Lane\". Fans praise its relaxed charm."
+  },
+  {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
     "title": "If You're Feeling Sinister",
     "artist": "Belle and Sebastian",
@@ -33567,6 +33637,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Chavez were an American indie rock band from New York, led by singer and guitarist Matt Sweeney, known for heavy, catchy guitar riffs. Ride the Fader was their second album and mixes big, crunchy rock with melodic songwriting. It became a cult favorite of 1990s guitar fans."
+  },
+  {
+    "id": "wilco-being-there",
+    "title": "Being There",
+    "artist": "Wilco",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wilco are an American rock band from Chicago led by Jeff Tweedy, formed after the breakup of Uncle Tupelo. Being There is a double album that moves beyond alt-country into classic rock, soul, power pop and noisy experiments. It includes \"Misunderstood\" and \"Outtasite (Outta Mind)\" and marked their creative leap forward."
   },
   {
     "id": "pulp-different-class",
