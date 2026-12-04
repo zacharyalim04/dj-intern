@@ -31799,6 +31799,16 @@ window.DJ_ALBUMS = [
     "history": "Disclosure are an English electronic duo made up of brothers Guy and Howard Lawrence from Reigate, Surrey. Energy is a bright, upbeat house album with guests including Kelis, Common, Aminé and Channel Tres. The album was nominated for a Grammy for Best Dance/Electronic Album."
   },
   {
+    "id": "duke-dumont-duality",
+    "title": "Duality",
+    "artist": "Duke Dumont",
+    "releaseDate": "2020",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Duke Dumont is an English DJ and producer from London known for house music with catchy vocals. Duality, his debut album, mixes house and pop. It includes \"Ocean Drive\", a breezy song that became a big hit across Europe."
+  },
+  {
     "id": "madeon-good-faith",
     "title": "Good Faith",
     "artist": "Madeon",
@@ -32369,6 +32379,16 @@ window.DJ_ALBUMS = [
     "history": "Arca is a Venezuelan producer and singer who has worked with Björk and Kanye West. Mutant, her second album, is a wild, shifting collection of short pieces full of strange, twisted electronic sounds. It mixes beauty and harshness, and it was praised for its daring and originality."
   },
   {
+    "id": "galantis-pharmacy",
+    "title": "Pharmacy",
+    "artist": "Galantis",
+    "releaseDate": "2015",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Galantis are a Swedish electronic duo, Christian Karlsson and Linus Eklöw, both successful pop producers. Pharmacy, their debut album, mixes bright EDM with pitched-up vocal hooks. It includes \"Runaway (U & I)\" and \"Peanut Butter Jelly\"."
+  },
+  {
     "id": "calvin-harris-motion",
     "title": "Motion",
     "artist": "Calvin Harris",
@@ -32497,6 +32517,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Tycho is the music project of Scott Hansen, an American producer and designer from San Francisco. Awake was recorded as a full band, with live guitar, bass and drums mixed with synthesizers. Its warm, sunny instrumental music is calm but driving, like a drive along the coast."
+  },
+  {
+    "id": "robin-schulz-prayer",
+    "title": "Prayer",
+    "artist": "Robin Schulz",
+    "releaseDate": "2014",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Robin Schulz is a German DJ and producer from Osnabrück. Prayer, his debut album, has gentle, melodic deep house. It includes his remixes of \"Waves\" by Mr Probz and \"Prayer in C\" by Lilly Wood and the Prick, both number-one hits across Europe."
+  },
+  {
+    "id": "gorgon-city-sirens",
+    "title": "Sirens",
+    "artist": "Gorgon City",
+    "releaseDate": "2014",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Gorgon City are an English electronic duo from London, Kye Gibbon and Matt Robson-Scott. Sirens, their debut album, mixes deep house with soulful vocals from guest singers. It includes \"Ready for Your Love\" with MNEK, a top-five hit in the United Kingdom."
   },
   {
     "id": "gesaffelstein-aleph",
@@ -33169,6 +33209,16 @@ window.DJ_ALBUMS = [
     "history": "Daft Punk were a French electronic duo from Paris made up of Thomas Bangalter and Guy-Manuel de Homem-Christo. Tron: Legacy is their soundtrack for the Disney science-fiction film, mixing synthesizers with a large orchestra. The duo also appear briefly in the film as DJs, and it includes \"Derezzed\"."
   },
   {
+    "id": "noisia-split-the-atom",
+    "title": "Split the Atom",
+    "artist": "Noisia",
+    "releaseDate": "2010",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Noisia were a Dutch electronic trio from Groningen known for very detailed, heavy drum-and-bass production. Split the Atom, their debut album, mixes drum and bass with dubstep, electro and house. Its powerful sound design made it a favorite of bass music fans and producers."
+  },
+  {
     "id": "deadmau5-for-lack-of-a-better-name",
     "title": "For Lack of a Better Name",
     "artist": "deadmau5",
@@ -33309,6 +33359,16 @@ window.DJ_ALBUMS = [
     "history": "Basement Jaxx are an English electronic duo from London made up of Felix Buxton and Simon Ratcliffe. Scars mixes house music with pop and features many guest singers, including Yoko Ono, Santigold, Kelis and Lightspeed Champion. It includes \"Raindrops\"."
   },
   {
+    "id": "david-guetta-one-love",
+    "title": "One Love",
+    "artist": "David Guetta",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "David Guetta is a French DJ and producer from Paris who helped bring dance music into mainstream pop. One Love mixes house with pop and R&B singers. It includes \"When Love Takes Over\" with Kelly Rowland, \"Gettin' Over You\" and \"Memories\" with Kid Cudi."
+  },
+  {
     "id": "deadmau5-random-album-title",
     "title": "Random Album Title",
     "artist": "deadmau5",
@@ -33447,6 +33507,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "M83 is a French electronic band led by Anthony Gonzalez from Antibes. Saturdays = Youth is a dreamy album inspired by 1980s teen movies and shoegaze music, with singer Morgan Kibby. It includes \"Kim & Jessie\" and \"Graveyard Girl\"."
+  },
+  {
+    "id": "kaskade-strobelite-seduction",
+    "title": "Strobelite Seduction",
+    "artist": "Kaskade",
+    "releaseDate": "2008",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kaskade is an American DJ and producer from Chicago known for warm, emotional house music. Strobelite Seduction mixes vocal house with dreamy melodies. It includes \"Move for Me\", made with Deadmau5, which became one of the best-known dance songs of its year."
   },
   {
     "id": "daft-punk-alive-2007",
@@ -33629,6 +33699,16 @@ window.DJ_ALBUMS = [
     "history": "Underworld are an English electronic group made up of Karl Hyde and Rick Smith. Oblivion with Bells mixes moody ambient pieces with driving dance tracks. It includes \"Crocodile\" and \"Beautiful Burnout\", and has Karl Hyde's usual poetic, half-spoken lyrics."
   },
   {
+    "id": "high-contrast-tough-guys-don-t-dance",
+    "title": "Tough Guys Don't Dance",
+    "artist": "High Contrast",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "High Contrast is a Welsh drum-and-bass producer from Cardiff, signed to Hospital Records. Tough Guys Don't Dance has smooth, melodic liquid drum and bass. It includes \"If We Ever\" and shows his style of mixing fast beats with emotional, soulful melodies."
+  },
+  {
     "id": "hot-chip-the-warning",
     "title": "The Warning",
     "artist": "Hot Chip",
@@ -33747,6 +33827,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Skream is an English producer from Croydon in south London, one of the founders of dubstep. Skream! was his debut album and one of the first full-length dubstep albums. Its deep, wobbling bass lines, sparse beats and dark moods helped spread the style beyond London clubs."
+  },
+  {
+    "id": "bob-sinclar-western-dream",
+    "title": "Western Dream",
+    "artist": "Bob Sinclar",
+    "releaseDate": "2006",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bob Sinclar is a French DJ and producer from Paris known for upbeat, sunny house music. Western Dream includes \"Love Generation\", with its famous whistling hook, and \"World, Hold On (Children of the Sky)\". Both became big hits across Europe."
   },
   {
     "id": "pendulum-hold-your-colour",
@@ -33869,6 +33959,16 @@ window.DJ_ALBUMS = [
     "history": "Depeche Mode are an English electronic band from Basildon, Essex. Playing the Angel, produced by Ben Hillier, has a harder, darker sound with analog synthesizers. It was the first album with songs written by singer Dave Gahan, and it includes \"Precious\" and \"Suffer Well\"."
   },
   {
+    "id": "moby-hotel",
+    "title": "Hotel",
+    "artist": "Moby",
+    "releaseDate": "2005",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Moby is an American electronic musician from New York. Hotel followed his huge albums Play and 18 but uses no vocal samples, with Moby and singer Laura Dawn singing instead. It mixes electronic music with rock guitars and includes \"Lift Me Up\" and a cover of New Order's \"Temptation\"."
+  },
+  {
     "id": "air-talkie-walkie",
     "title": "Talkie Walkie",
     "artist": "Air",
@@ -33937,6 +34037,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Fatboy Slim is the stage name of English DJ Norman Cook, formerly of the Housemartins. Palookaville mixes big beat with funk, pop and more songs with vocals than his earlier albums. It includes \"Wonderful Night\" with Lateef the Truthspeaker and a cover of the Steve Miller Band's \"The Joker\" with Bootsy Collins."
+  },
+  {
+    "id": "diplo-florida",
+    "title": "Florida",
+    "artist": "Diplo",
+    "releaseDate": "2004",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Diplo is an American DJ and producer from Mississippi, later known for Major Lazer and many pop hits. Florida, his debut album, mixes hip-hop beats, samples and downtempo moods. It shows his early style before he became one of the biggest names in dance music."
   },
   {
     "id": "four-tet-rounds",
@@ -34387,6 +34497,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Tiësto is a Dutch DJ and producer from Breda, one of the most famous trance artists in the world. In My Memory was his debut album. It includes the title track and \"Urban Train\", and its uplifting trance sound helped him become one of the biggest DJs of the 2000s."
+  },
+  {
+    "id": "modjo-modjo",
+    "title": "Modjo",
+    "artist": "Modjo",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Modjo were a French house duo from Paris, Romain Tranchart and Yann Destagnol. Their only album includes \"Lady (Hear Me Tonight)\", built on a guitar sample from Chic's \"Soup for One\". It was a number-one hit in the United Kingdom and a classic of French house."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -34917,6 +35037,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Goldie is a British drum-and-bass producer and DJ from Wolverhampton. Saturnz Return was a huge, ambitious double album. It opens with \"Mother\", a piece over an hour long, and features guests including David Bowie on \"Truth\" and Noel Gallagher of Oasis on \"Temper Temper\"."
+  },
+  {
+    "id": "ed-rush-and-optical-wormhole",
+    "title": "Wormhole",
+    "artist": "Ed Rush & Optical",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ed Rush and Optical are English drum-and-bass producers from London. Wormhole, released on their own label Virus Recordings, has dark, futuristic beats and twisted bass lines. It helped create neurofunk, a darker, technical style of drum and bass."
   },
   {
     "id": "the-prodigy-the-fat-of-the-land",
