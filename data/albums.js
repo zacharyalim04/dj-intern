@@ -11959,6 +11959,16 @@ window.DJ_ALBUMS = [
     "history": "Harmonia was a supergroup of Cluster's Roedelius and Moebius with Michael Rother of Neu!, formed in the farmhouse in Forst. Musik von Harmonia blends gentle guitars, drum machines and synthesizers. Brian Eno called them the most important rock band in the world at the time."
   },
   {
+    "id": "cindy-lee-diamond-jubilee",
+    "title": "Diamond Jubilee",
+    "artist": "Cindy Lee",
+    "releaseDate": "2024-03-29",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Cindy Lee is the drag persona of Canadian musician Patrick Flegel, formerly of the band Women. Diamond Jubilee, a two-hour album of hazy 1960s-style pop, was first released only as a free download and on YouTube, avoiding streaming services. Critics named it among the year's best."
+  },
+  {
     "id": "mitski-the-land-is-inhospitable-and-so-are-we",
     "title": "The Land Is Inhospitable and So Are We",
     "artist": "Mitski",
@@ -12039,6 +12049,16 @@ window.DJ_ALBUMS = [
     "history": "Black Country, New Road are a large group of friends from the Cambridge area who play rock with saxophone, violin and piano. Ants from Up There is full of references to the Concorde airplane as a symbol of something beautiful but lost. Four days before its release, singer Isaac Wood announced he was leaving the band for mental health reasons, which made the album feel like a farewell."
   },
   {
+    "id": "wednesday-twin-plagues",
+    "title": "Twin Plagues",
+    "artist": "Wednesday",
+    "releaseDate": "2021-08-13",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Wednesday are a band from Asheville, North Carolina, led by Karly Hartzman. Twin Plagues mixes loud shoegaze guitars with country twang and stories of Southern small-town life. It built the following that made their next album, Rat Saw God, a breakthrough."
+  },
+  {
     "id": "japanese-breakfast-jubilee",
     "title": "Jubilee",
     "artist": "Japanese Breakfast",
@@ -12047,6 +12067,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Michelle Zauner's mother died of cancer in 2014, and her first albums as Japanese Breakfast dealt with grief. After writing a bestselling memoir, Crying in H Mart, about her Korean American family, food and loss, she made Jubilee as an album about joy. It earned two Grammy nominations, including Best New Artist."
+  },
+  {
+    "id": "black-country-new-road-for-the-first-time",
+    "title": "For the First Time",
+    "artist": "Black Country, New Road",
+    "releaseDate": "2021-02-05",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Black Country, New Road are a seven-piece band from London who mix post-punk, klezmer and jazz. For the First Time, their debut, has six long songs with Isaac Wood's anxious, spoken vocals. It was nominated for the Mercury Prize."
   },
   {
     "id": "taylor-swift-evermore",
@@ -12189,6 +12219,16 @@ window.DJ_ALBUMS = [
     "history": "Natalie Mering, who records as Weyes Blood, grew up in a Pentecostal Christian family and became known for her 1970s-style piano ballads. Titanic Rising is about climate change, technology and loneliness. The cover shows her in a bedroom flooded underwater. Critics compared her voice to Karen Carpenter's."
   },
   {
+    "id": "jessica-pratt-quiet-signs",
+    "title": "Quiet Signs",
+    "artist": "Jessica Pratt",
+    "releaseDate": "2019-02-08",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Jessica Pratt is a singer-songwriter from San Francisco now living in Los Angeles. Quiet Signs was her first album recorded in a studio, with gentle nylon-string guitar, flute and organ. Her soft, otherworldly voice recalls 1960s folk."
+  },
+  {
     "id": "mitski-be-the-cowboy",
     "title": "Be the Cowboy",
     "artist": "Mitski",
@@ -12319,6 +12359,16 @@ window.DJ_ALBUMS = [
     "history": "Mitski Miyawaki was born in Japan and moved often as a child because of her father's work, living in many countries. She studied composition at SUNY Purchase. Puberty 2 is about the impossibility of lasting happiness, and \"Your Best American Girl\" became an anthem about feeling like an outsider in an interracial relationship."
   },
   {
+    "id": "car-seat-headrest-teens-of-denial",
+    "title": "Teens of Denial",
+    "artist": "Car Seat Headrest",
+    "releaseDate": "2016-05-20",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Car Seat Headrest began as Will Toledo's solo bedroom project in Virginia, released on Bandcamp. Teens of Denial was his first album recorded in a proper studio with a band. Its long, wordy songs about depression and youth include \"Drunk Drivers/Killer Whales.\""
+  },
+  {
     "id": "frankie-cosmos-next-thing",
     "title": "Next Thing",
     "artist": "Frankie Cosmos",
@@ -12387,6 +12437,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Courtney Barnett is from Melbourne and known for her deadpan, conversational lyrics. Her debut album turns everyday life into witty stories, like \"Avant Gardener,\" about having an allergic reaction while gardening, and \"Depreston,\" about house-hunting in the suburbs. She was nominated for the Grammy for Best New Artist."
+  },
+  {
+    "id": "grouper-ruins",
+    "title": "Ruins",
+    "artist": "Grouper",
+    "releaseDate": "2014-10-31",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Grouper is Liz Harris, a musician from Portland, Oregon. She recorded Ruins alone with a piano and a four-track recorder during an artist residency in Portugal. You can hear crickets, rain and even a microwave beeping. Its quiet, ghostly songs feel like private memories."
   },
   {
     "id": "hozier-hozier",
@@ -12559,6 +12619,16 @@ window.DJ_ALBUMS = [
     "history": "Lizzy Grant had released music with little success before reinventing herself as Lana Del Rey, a glamorous, melancholy singer obsessed with old Hollywood and Americana. \"Video Games,\" with a homemade video built from old film clips, went viral online. After a widely criticized appearance on Saturday Night Live, debates about her authenticity raged, but Born to Die became one of the most successful debuts of the decade."
   },
   {
+    "id": "alex-g-trick",
+    "title": "Trick",
+    "artist": "Alex G",
+    "releaseDate": "2012",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Alex G is Alex Giannascoli from Philadelphia, who recorded songs in his bedroom and posted them on Bandcamp as a college student. Trick is a collection of short, fuzzy songs with odd vocal effects and sweet melodies. It built the devoted online following that later led to his work with Frank Ocean."
+  },
+  {
     "id": "real-estate-days",
     "title": "Days",
     "artist": "Real Estate",
@@ -12587,6 +12657,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Mark Foster moved to Los Angeles from Ohio and worked writing jingles for commercials before forming Foster the People. \"Pumped Up Kicks\" sounds like a sunny pop song, but its lyrics are told from the point of view of a troubled teenager planning violence, meant to draw attention to youth isolation and gun violence. It became a massive hit, and Torches was nominated for a Grammy."
+  },
+  {
+    "id": "women-public-strain",
+    "title": "Public Strain",
+    "artist": "Women",
+    "releaseDate": "2010-09-28",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Women were a band from Calgary, Canada, whose noisy, angular post-punk hid beautiful melodies. Public Strain was their second album, recorded with Chad VanGaalen. The band split after an onstage fight, and guitarist Chris Reimer died in 2012. Members later formed Preoccupations."
   },
   {
     "id": "deerhunter-halcyon-digest",
@@ -12929,6 +13009,16 @@ window.DJ_ALBUMS = [
     "history": "Franz Ferdinand formed in Glasgow and named themselves after the archduke whose assassination started World War I. Their debut has danceable, angular guitar rock, and \"Take Me Out\" became one of the defining songs of the 2000s. It won the Mercury Prize."
   },
   {
+    "id": "sun-kil-moon-ghosts-of-the-great-highway",
+    "title": "Ghosts of the Great Highway",
+    "artist": "Sun Kil Moon",
+    "releaseDate": "2003-11-04",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Sun Kil Moon is the project of Mark Kozelek after his band Red House Painters. Ghosts of the Great Highway includes songs about boxers and \"Carry Me Ohio.\" Its long guitar songs mix folk with Neil Young-style rock and quiet melancholy."
+  },
+  {
     "id": "the-strokes-room-on-fire",
     "title": "Room on Fire",
     "artist": "The Strokes",
@@ -12947,6 +13037,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Death Cab for Cutie came from Bellingham, Washington. Transatlanticism is about long-distance love and the distance between people, and its title track compares an ocean to tears that separate lovers. The TV show The O.C. featured the band heavily, which helped make the album their breakthrough."
+  },
+  {
+    "id": "broadcast-haha-sound",
+    "title": "Haha Sound",
+    "artist": "Broadcast",
+    "releaseDate": "2003-08-04",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Broadcast were a Birmingham band led by singer Trish Keenan and bassist James Cargill. Haha Sound blends 1960s psychedelic pop with eerie analog electronics and library music. Keenan died of pneumonia in 2011, and the band's cult following has grown ever since."
   },
   {
     "id": "yeah-yeah-yeahs-fever-to-tell",
@@ -13069,6 +13169,16 @@ window.DJ_ALBUMS = [
     "history": "After touring OK Computer, Thom Yorke suffered from depression and writer's block and grew tired of rock music. Inspired by electronic artists like Aphex Twin, Radiohead made Kid A with synthesizers, drum machines and jazz brass, and Yorke cut up his lyrics and pulled lines out of a hat. They released no singles and few interviews, and leaked streams online helped build excitement. It debuted at number one in the US."
   },
   {
+    "id": "the-microphones-it-was-hot-we-stayed-in-the-water",
+    "title": "It Was Hot, We Stayed in the Water",
+    "artist": "The Microphones",
+    "releaseDate": "2000-08-01",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Microphones was the project of Phil Elverum from Anacortes, Washington, who recorded at the Dub Narcotic studio in Olympia. It Was Hot, We Stayed in the Water layers acoustic guitar, tape hiss and sudden bursts of noise. It set up his masterpiece The Glow Pt. 2."
+  },
+  {
     "id": "grandaddy-the-sophtware-slump",
     "title": "The Sophtware Slump",
     "artist": "Grandaddy",
@@ -13087,6 +13197,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Broadcast were a band from Birmingham, England, led by singer Trish Keenan, inspired by 1960s psychedelic pop and old electronic music from library records and film soundtracks. The Noise Made by People is eerie and beautiful. Keenan died of pneumonia in 2011."
+  },
+  {
+    "id": "yo-la-tengo-and-then-nothing-turned-itself-inside-out",
+    "title": "And Then Nothing Turned Itself Inside-Out",
+    "artist": "Yo La Tengo",
+    "releaseDate": "2000-02-22",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "And Then Nothing Turned Itself Inside-Out is Yo La Tengo's quietest album, mostly soft, late-night songs about marriage. Ira Kaplan and Georgia Hubley are married, and songs like \"Our Way to Fall\" recall how they met. It ends with the 17-minute \"Night Falls on Hoboken.\""
+  },
+  {
+    "id": "duster-contemporary-movement",
+    "title": "Contemporary Movement",
+    "artist": "Duster",
+    "releaseDate": "2000",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Duster were a San Jose trio who recorded their hazy, lo-fi rock in a home studio. Contemporary Movement was their second and, for years, last album. It barely sold at the time, but streaming made them cult heroes of slowcore two decades later, leading to a reunion."
   },
   {
     "id": "american-football-american-football",
@@ -13117,6 +13247,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Silver Jews were led by poet David Berman, with Pavement's Stephen Malkmus contributing guitar on American Water. Berman's lyrics were funny, sad and full of memorable lines, like \"In 1984 I was hospitalized for approaching perfection.\" Berman struggled with depression and died in 2019."
+  },
+  {
+    "id": "cat-power-moon-pix",
+    "title": "Moon Pix",
+    "artist": "Cat Power",
+    "releaseDate": "1998-09-22",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cat Power is Chan Marshall from Georgia. She wrote Moon Pix after a terrifying night in a South Carolina farmhouse, which she said felt like a visitation. It was recorded in Australia with members of the Dirty Three, and includes \"Cross Bones Style.\""
   },
   {
     "id": "elliott-smith-xo",
@@ -13179,6 +13319,16 @@ window.DJ_ALBUMS = [
     "history": "The Lonesome Crowded West is a sprawling album about the American Northwest, where shopping malls and strip malls spread over the landscape. Isaac Brock's songs swing between quiet and furious. It influenced many indie bands, and fans still consider it Modest Mouse's masterpiece."
   },
   {
+    "id": "stereolab-dots-and-loops",
+    "title": "Dots and Loops",
+    "artist": "Stereolab",
+    "releaseDate": "1997-09-22",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Stereolab were a London band led by Tim Gane and French singer Lætitia Sadier. Dots and Loops brought in jazz, bossa nova and electronic textures, with help from Tortoise's John McEntire and Mouse on Mars. It became one of their most loved records."
+  },
+  {
     "id": "radiohead-ok-computer",
     "title": "OK Computer",
     "artist": "Radiohead",
@@ -13187,6 +13337,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Radiohead recorded much of OK Computer in St Catherine's Court, a 16th-century mansion near Bath owned by actress Jane Seymour. Thom Yorke wrote about the alienation of modern life: technology, travel, consumerism and politics. \"Paranoid Android,\" a multi-part song inspired by the Beatles' \"Happiness Is a Warm Gun,\" takes its name from the depressed robot in The Hitchhiker's Guide to the Galaxy. \"Fitter Happier\" is read by a computer voice. It is often called one of the greatest albums of the 1990s."
+  },
+  {
+    "id": "smog-red-apple-falls",
+    "title": "Red Apple Falls",
+    "artist": "Smog",
+    "releaseDate": "1997-05-20",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Smog was the name Bill Callahan used for years before recording under his own name. Red Apple Falls adds pedal steel and horns to his deep, deadpan voice and dark, funny lyrics. It is often called one of the best albums of the Drag City label."
   },
   {
     "id": "yo-la-tengo-i-can-hear-the-heart-beating-as-one",
@@ -13309,6 +13469,26 @@ window.DJ_ALBUMS = [
     "history": "After the surprise success of \"Creep,\" Radiohead felt pressure to prove they were more than a one-hit wonder. The Bends, produced by John Leckie, is full of soaring guitars and anxious lyrics about modern life, including \"Fake Plastic Trees\" and \"High and Dry.\" Its success gave the band the freedom to experiment on OK Computer."
   },
   {
+    "id": "built-to-spill-there-s-nothing-wrong-with-love",
+    "title": "There's Nothing Wrong with Love",
+    "artist": "Built to Spill",
+    "releaseDate": "1994-09-13",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Built to Spill are from Boise, Idaho, and are led by guitarist Doug Martsch. There's Nothing Wrong with Love is full of short, catchy songs about childhood and love, like \"Car\" and \"Big Dipper.\" It influenced a generation of indie bands, including Modest Mouse."
+  },
+  {
+    "id": "elliott-smith-roman-candle",
+    "title": "Roman Candle",
+    "artist": "Elliott Smith",
+    "releaseDate": "1994-07-14",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Elliott Smith recorded Roman Candle on a four-track in his then-girlfriend's basement while still in the band Heatmiser. He meant it as a demo, but a label released it. Its hushed vocals and intricate acoustic guitar defined the style he became famous for."
+  },
+  {
     "id": "guided-by-voices-bee-thousand",
     "title": "Bee Thousand",
     "artist": "Guided by Voices",
@@ -13357,6 +13537,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pulp had been struggling for over a decade, led by Jarvis Cocker of Sheffield, before His 'n' Hers brought them success. Its songs, like \"Babies\" and \"Do You Remember the First Time?,\" are witty and observant stories about sex and suburban life. It was nominated for the Mercury Prize."
+  },
+  {
+    "id": "low-i-could-live-in-hope",
+    "title": "I Could Live in Hope",
+    "artist": "Low",
+    "releaseDate": "1994-02-18",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Low were a trio from Duluth, Minnesota, led by married couple Alan Sparhawk and Mimi Parker. Their debut was so slow and quiet that it helped give rise to the term slowcore. Parker died of cancer in 2022, ending the band."
   },
   {
     "id": "pavement-crooked-rain-crooked-rain",
@@ -13587,6 +13777,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Vic Chesnutt was left partly paralyzed after a car accident at 18 and played guitar with limited use of his hands. He became a local legend in Athens, Georgia, where Michael Stipe of R.E.M. produced his debut, Little, in a single quick session. His dark, funny songs were later covered by stars on a tribute album. He died in 2009."
+  },
+  {
+    "id": "galaxie-500-this-is-our-music",
+    "title": "This Is Our Music",
+    "artist": "Galaxie 500",
+    "releaseDate": "1990",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "This Is Our Music was Galaxie 500's third and final album. It includes a cover of Yoko Ono's \"Listen, the Snow Is Falling,\" sung by bassist Naomi Yang. Dean Wareham left soon after to form Luna, while Yang and Damon Krukowski became Damon & Naomi."
   },
   {
     "id": "galaxie-500-on-fire",
