@@ -27586,7 +27586,7 @@ window.DJ_ALBUMS = [
     "genre": "Electronic",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "The Orb are an English electronic group led by Alex Paterson, famous for ambient house. U.F.Orb is full of long, spacey, dubby tracks with strange samples and slow beats, and it surprisingly reached number one on the British album chart. It includes \"Blue Room\", a forty-minute single that also became a hit."
+    "history": "The Orb are an English electronic group led by Alex Paterson, famous for ambient house. U.F.Orb is full of long, spacey, dubby tracks with strange samples and slow beats, and it surprisingly reached number one on the British album chart. It includes a version of \"Blue Room\", whose almost forty-minute single also became a hit."
   },
   {
     "id": "massive-attack-blue-lines",
