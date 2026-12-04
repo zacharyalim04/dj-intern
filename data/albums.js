@@ -12419,6 +12419,16 @@ window.DJ_ALBUMS = [
     "history": "Ken Carson is a rapper from Atlanta signed to Playboi Carti's label Opium. A Great Chaos mixes rap with distorted, synth-heavy rage beats and punk energy. Songs like \"ss\" and \"Jennifer's Body\" made it popular with young fans online."
   },
   {
+    "id": "travis-scott-utopia",
+    "title": "Utopia",
+    "artist": "Travis Scott",
+    "releaseDate": "2023",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Travis Scott is an American rapper and producer from Houston, Texas. Utopia was his first album in five years and features a long list of guests, including Drake, Beyoncé, The Weeknd and SZA. It debuted at number one in America and includes \"Meltdown\" and \"FE!N\" with Playboi Carti."
+  },
+  {
     "id": "metro-boomin-heroes-and-villains",
     "title": "Heroes & Villains",
     "artist": "Metro Boomin",
@@ -12639,6 +12649,16 @@ window.DJ_ALBUMS = [
     "history": "Ghetts is a grime MC from East London who started in the early 2000s. Conflict of Interest, his first album on a major label, mixes grime with orchestral and soulful sounds, with guests like Stormzy, Skepta and Emeli Sandé. It reached the UK top 5 and was praised as his best work."
   },
   {
+    "id": "j-cole-the-off-season",
+    "title": "The Off-Season",
+    "artist": "J. Cole",
+    "releaseDate": "2021",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "J. Cole is an American rapper and producer raised in Fayetteville, North Carolina. The Off-Season focuses on hard work and skill, with lots of fast, technical rapping. It includes \"My Life\" with 21 Savage and Morray and \"Amari\", and debuted at number one in America."
+  },
+  {
     "id": "playboi-carti-whole-lotta-red",
     "title": "Whole Lotta Red",
     "artist": "Playboi Carti",
@@ -12837,6 +12857,46 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Headie One is a rapper from Tottenham, North London, and a leading figure in UK drill. Edna, his debut album named after his late mother, reached number one in the UK. It features guests including Drake, Stormzy, Skepta and AJ Tracey, and mixes drill with more personal songs."
+  },
+  {
+    "id": "nas-king-s-disease",
+    "title": "King's Disease",
+    "artist": "Nas",
+    "releaseDate": "2020",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nas is an American rapper from Queensbridge, New York. King's Disease was produced entirely by Hit-Boy and started a series of albums the two made together. It won the Grammy for Best Rap Album, his first Grammy win after many nominations, and includes \"Ultra Black\"."
+  },
+  {
+    "id": "eminem-music-to-be-murdered-by",
+    "title": "Music to Be Murdered By",
+    "artist": "Eminem",
+    "releaseDate": "2020",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Eminem is an American rapper from Detroit, one of the best-selling musicians of all time. Music to Be Murdered By was released by surprise, and its title and cover pay tribute to film director Alfred Hitchcock. It includes \"Godzilla\" with Juice WRLD, famous for its very fast verse, and debuted at number one."
+  },
+  {
+    "id": "run-the-jewels-rtj4",
+    "title": "RTJ4",
+    "artist": "Run the Jewels",
+    "releaseDate": "2020",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Run the Jewels are an American hip-hop duo made up of Killer Mike and El-P. RTJ4 was released early and for free during the protests after the killing of George Floyd. It mixes angry, political lyrics with hard beats, with guests like Pharrell, Zack de la Rocha and Mavis Staples."
+  },
+  {
+    "id": "lil-uzi-vert-eternal-atake",
+    "title": "Eternal Atake",
+    "artist": "Lil Uzi Vert",
+    "releaseDate": "2020",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Lil Uzi Vert is an American rapper from Philadelphia known for colorful, energetic songs. Eternal Atake was delayed for years before its release and has a sci-fi theme about being abducted by aliens. It debuted at number one in America and includes \"Futsal Shuffle 2020\"."
   },
   {
     "id": "roddy-ricch-please-excuse-me-for-being-antisocial",
@@ -13559,6 +13619,26 @@ window.DJ_ALBUMS = [
     "history": "Drake is a Canadian rapper and singer from Toronto. If You're Reading This It's Too Late was released suddenly without warning and called a mixtape, though it was sold like an album. Its darker, harder songs include \"Energy\" and \"Know Yourself\", and it debuted at number one in America."
   },
   {
+    "id": "tyler-the-creator-cherry-bomb",
+    "title": "Cherry Bomb",
+    "artist": "Tyler, the Creator",
+    "releaseDate": "2015",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tyler, the Creator is an American rapper and producer from Los Angeles, who led the group Odd Future. Cherry Bomb mixes noisy punk-rap with lush jazz and soul, with guests including Kanye West, Lil Wayne and Charlie Wilson. It includes \"Find Your Wings\" and \"Smuckers\"."
+  },
+  {
+    "id": "big-sean-dark-sky-paradise",
+    "title": "Dark Sky Paradise",
+    "artist": "Big Sean",
+    "releaseDate": "2015",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Big Sean is an American rapper from Detroit signed to Kanye West's label GOOD Music. Dark Sky Paradise, his third album, debuted at number one in America. It includes \"I Don't Fuck with You\" with E-40 and \"Blessings\" with Drake."
+  },
+  {
     "id": "j-cole-2014-forest-hills-drive",
     "title": "2014 Forest Hills Drive",
     "artist": "J. Cole",
@@ -13749,6 +13829,16 @@ window.DJ_ALBUMS = [
     "history": "J. Cole is an American rapper and producer raised in Fayetteville, North Carolina. Born Sinner, his second album, explores temptation, fame and morality, and he produced most of it himself. It was released the same day as Kanye West's Yeezus, and includes \"Power Trip\" with Miguel and \"Crooked Smile\" with TLC."
   },
   {
+    "id": "run-the-jewels-run-the-jewels",
+    "title": "Run the Jewels",
+    "artist": "Run the Jewels",
+    "releaseDate": "2013",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Run the Jewels are an American hip-hop duo made up of rapper Killer Mike from Atlanta and rapper-producer El-P from Brooklyn. Their debut album was given away for free online. Its hard, noisy beats and funny, aggressive rhymes made them one of the most loved rap duos of the 2010s."
+  },
+  {
     "id": "roc-marciano-reloaded",
     "title": "Reloaded",
     "artist": "Roc Marciano",
@@ -13867,6 +13957,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "2 Chainz is a rapper from College Park, Georgia, who was first known as Tity Boi in the duo Playaz Circle. His solo debut, released when he was in his thirties, reached number one in the US. It includes \"No Lie\" with Drake and \"Birthday Song\" with Kanye West."
+  },
+  {
+    "id": "nas-life-is-good",
+    "title": "Life Is Good",
+    "artist": "Nas",
+    "releaseDate": "2012",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nas is an American rapper from Queensbridge, New York. Life Is Good is a mature, reflective album made after his divorce from singer Kelis, whose green wedding dress appears on the cover. Produced largely by No I.D. and Salaam Remi, it includes \"Daughters\" and a song with Amy Winehouse."
   },
   {
     "id": "drake-take-care",
@@ -14089,6 +14189,16 @@ window.DJ_ALBUMS = [
     "history": "Raekwon is an American rapper from Staten Island, a member of the Wu-Tang Clan. Only Built 4 Cuban Linx... Pt. II is the long-awaited sequel to his classic 1995 debut, again featuring Ghostface Killah and with beats from RZA, J Dilla and others. Fans and critics hailed it as a true return to form."
   },
   {
+    "id": "jay-z-the-blueprint-3",
+    "title": "The Blueprint 3",
+    "artist": "Jay-Z",
+    "releaseDate": "2009",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Jay-Z is an American rapper and businessman from Brooklyn, New York. The Blueprint 3 was mostly produced by Kanye West and No I.D. and became his eleventh number-one album in America. It includes \"Empire State of Mind\" with Alicia Keys, \"Run This Town\" with Rihanna and Kanye West, and \"D.O.A. (Death of Auto-Tune)\"."
+  },
+  {
     "id": "kanye-west-808s-and-heartbreak",
     "title": "808s & Heartbreak",
     "artist": "Kanye West",
@@ -14127,6 +14237,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Black Milk is a producer and rapper from Detroit influenced by J Dilla. Tronic mixes his hard drums with synthesizers and electronic sounds, and live instruments. Songs like \"Give the Drummer Sum\" showed his creative production, and it was praised by underground fans."
+  },
+  {
+    "id": "t-i-paper-trail",
+    "title": "Paper Trail",
+    "artist": "T.I.",
+    "releaseDate": "2008",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "T.I. is an American rapper from Atlanta, Georgia, one of the leaders of Southern trap music. Paper Trail was written down on paper, unlike his earlier albums, and made while he faced federal weapons charges. It includes \"Whatever You Like\" and \"Live Your Life\" with Rihanna, both number-one hits in America."
   },
   {
     "id": "kanye-west-graduation",
@@ -14837,6 +14957,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Nas is an American rapper from Queensbridge, New York, famous for his classic debut Illmatic. God's Son was made after the death of his mother and is one of his most personal albums. It includes \"I Can\", which samples Beethoven's \"Für Elise\", and \"Made You Look\", a hard-hitting hit."
+  },
+  {
+    "id": "nelly-nellyville",
+    "title": "Nellyville",
+    "artist": "Nelly",
+    "releaseDate": "2002",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Nelly is an American rapper from St. Louis, Missouri, known for his sing-song rapping style. Nellyville, his second album, debuted at number one in America. It includes \"Hot in Herre\", produced by the Neptunes, and \"Dilemma\" with Kelly Rowland of Destiny's Child, both number-one hits."
   },
   {
     "id": "nas-stillmatic",
