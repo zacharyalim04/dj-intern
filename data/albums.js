@@ -28079,6 +28079,36 @@ window.DJ_ALBUMS = [
     "history": "Kings of Convenience are a Norwegian duo from Bergen, Erlend Øye and Eirik Bøe. Quiet Is the New Loud is soft and gentle, with two acoustic guitars and close harmonies often compared to Simon & Garfunkel. Its title became a name for the quiet acoustic indie of the early 2000s."
   },
   {
+    "id": "hood-cold-house",
+    "title": "Cold House",
+    "artist": "Hood",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hood were a band from Leeds, England, led by brothers Chris and Richard Adams. Cold House mixes indie rock with glitchy electronics, strings and the bleak landscapes of northern England. Members of the American hip-hop group cLOUDDEAD add vocals to some songs."
+  },
+  {
+    "id": "pinback-blue-screen-life",
+    "title": "Blue Screen Life",
+    "artist": "Pinback",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pinback are a band from San Diego, California, made up of Armistead Burwell Smith IV and Rob Crow. Blue Screen Life is built on interlocking bass and guitar lines, gentle harmonies and soft drum machines. Its intricate, catchy songs made them a cult favorite of 2000s indie rock."
+  },
+  {
+    "id": "les-savy-fav-go-forth",
+    "title": "Go Forth",
+    "artist": "Les Savy Fav",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Les Savy Fav are a band formed at an art school in Providence, Rhode Island, famous for singer Tim Harrington's wild live shows. Go Forth, released on their own label Frenchkiss, mixes angular post-punk guitars with catchy hooks. It is a cult favorite of 2000s indie rock."
+  },
+  {
     "id": "radiohead-kid-a",
     "title": "Kid A",
     "artist": "Radiohead",
@@ -28459,6 +28489,16 @@ window.DJ_ALBUMS = [
     "history": "Movietone were a band from Bristol, England, led by Kate Wright and Rachel Brook. Day and Night is quiet and delicate, mixing indie rock with jazz, folk and the sound of the sea. Its hushed, intimate songs made it a hidden gem of 1990s British indie."
   },
   {
+    "id": "the-promise-ring-nothing-feels-good",
+    "title": "Nothing Feels Good",
+    "artist": "The Promise Ring",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Promise Ring were a band from Milwaukee, Wisconsin, led by singer Davey von Bohlen. Nothing Feels Good, released by Jade Tree and produced by J. Robbins, mixes emo with bright, poppy guitars and wordplay. It is one of the key albums of the 1990s emo scene."
+  },
+  {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
     "title": "If You're Feeling Sinister",
     "artist": "Belle and Sebastian",
@@ -28557,6 +28597,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Talulah Gosh were a band from Oxford, England, led by Amelia Fletcher, known for sweet, fast and simple indie pop. Backwash, released by K Records, collects their singles and radio sessions from the 1980s. They became founders of the style later called twee pop."
+  },
+  {
+    "id": "texas-is-the-reason-do-you-know-who-you-are",
+    "title": "Do You Know Who You Are?",
+    "artist": "Texas Is the Reason",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Texas Is the Reason were a band from New York whose members came from the hardcore punk scene. Their only album, produced by J. Robbins, mixes emotional lyrics with powerful, melodic guitars. It became one of the most loved albums of 1990s emo, though the band broke up soon after."
   },
   {
     "id": "pulp-different-class",
@@ -28809,6 +28859,16 @@ window.DJ_ALBUMS = [
     "history": "Veruca Salt are a band from Chicago led by singers and guitarists Nina Gordon and Louise Post, named after the spoiled girl in Charlie and the Chocolate Factory. Their debut American Thighs mixes loud grunge guitars with sweet pop harmonies. Its single \"Seether\" became a big alternative hit."
   },
   {
+    "id": "disco-inferno-d-i-go-pop",
+    "title": "D.I. Go Pop",
+    "artist": "Disco Inferno",
+    "releaseDate": "1994",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Disco Inferno were an English band from Essex who connected their guitars and drums to samplers, so each note could trigger sounds like breaking glass, running water or crowds. D.I. Go Pop, released by Rough Trade, sounds like a wall of collapsing noise over sad pop songs. It was ignored at the time and is now seen as a post-rock landmark."
+  },
+  {
     "id": "mazzy-star-so-tonight-that-i-might-see",
     "title": "So Tonight That I Might See",
     "artist": "Mazzy Star",
@@ -28937,6 +28997,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Acetone were a trio from Los Angeles known for their slow, dreamy songs mixing psychedelic rock with country and soul. Their debut Cindy is hazy and hypnotic, full of soft vocals and droning guitars. Bassist and singer Richie Lee died in 2001 and the band ended."
+  },
+  {
+    "id": "seefeel-quique",
+    "title": "Quique",
+    "artist": "Seefeel",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Seefeel were an English band from London who mixed the dreamy guitars of shoegaze with the loops and beats of ambient techno. Quique, released by Too Pure, is slow, hazy and hypnotic, with soft, wordless vocals. They later signed to the electronic label Warp."
   },
   {
     "id": "r-e-m-automatic-for-the-people",
