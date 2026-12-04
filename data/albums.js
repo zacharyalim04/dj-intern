@@ -39999,6 +39999,16 @@ window.DJ_ALBUMS = [
     "history": "Decapitated are a Polish death metal band from Krosno whose members started the band as young teenagers. Nihility is fast, precise and technical death metal. The band's original drummer Witold \"Vitek\" Kiełtyka died after a bus crash in 2007, while guitarist Wacław \"Vogg\" Kiełtyka kept the band going."
   },
   {
+    "id": "hate-eternal-king-of-all-kings",
+    "title": "King of All Kings",
+    "artist": "Hate Eternal",
+    "releaseDate": "2002",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hate Eternal are an American death metal band from Florida, led by guitarist, singer and producer Erik Rutan, who also played with Morbid Angel. King of All Kings is extremely fast and dense, with blasting drums and swirling, chaotic riffs. It is often named one of the most intense death metal albums of its era."
+  },
+  {
     "id": "system-of-a-down-toxicity",
     "title": "Toxicity",
     "artist": "System of a Down",
@@ -40267,6 +40277,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Discordance Axis were an American grindcore band from New Jersey, made up of singer Jon Chang, guitarist Rob Marton and drummer Dave Witte. The Inalienable Dreamless was their final album, released by Hydra Head. Its very fast, precise and complex songs are often named among the greatest grindcore records ever made."
+  },
+  {
+    "id": "krisiun-conquerors-of-armageddon",
+    "title": "Conquerors of Armageddon",
+    "artist": "Krisiun",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Krisiun are a Brazilian death metal band from Rio Grande do Sul, made up of three brothers. Conquerors of Armageddon is relentlessly fast and brutal, with blasting drums and furious riffs. It helped bring the strong Brazilian extreme metal scene to wider international attention after Sepultura."
   },
   {
     "id": "korn-issues",
@@ -40739,6 +40759,16 @@ window.DJ_ALBUMS = [
     "history": "Theatre of Tragedy were a Norwegian gothic metal band from Stavanger, known for contrasting a soft female voice with deep male growls, a style called beauty and the beast. Velvet Darkness They Fear has lyrics written in an old-fashioned style of English and slow, romantic and gloomy songs."
   },
   {
+    "id": "hypocrisy-abducted",
+    "title": "Abducted",
+    "artist": "Hypocrisy",
+    "releaseDate": "1996",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hypocrisy are a Swedish death metal band led by Peter Tägtgren, who also became a famous metal producer. Abducted is a concept album about alien abduction and UFOs, mixing heavy death metal with slower, atmospheric and melodic parts. It marked their turn toward the science-fiction themes they became known for."
+  },
+  {
     "id": "dark-tranquillity-the-gallery",
     "title": "The Gallery",
     "artist": "Dark Tranquillity",
@@ -40887,6 +40917,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sentenced were a Finnish metal band from Oulu who began playing death metal and later turned to gloomy, melodic gothic rock. Amok was the last album with bassist and singer Taneli Jarva and mixes melodic death metal with catchy, rock-influenced riffs. It marked the turning point between their two styles."
+  },
+  {
+    "id": "vader-de-profundis",
+    "title": "De Profundis",
+    "artist": "Vader",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vader are a Polish death metal band from Olsztyn, one of the first Eastern European metal bands to find success in the West. De Profundis has fast, precise riffs, pounding drums and a dark, heavy sound. It helped make them leaders of the strong Polish death metal scene alongside Behemoth and Decapitated."
   },
   {
     "id": "korn-korn",
@@ -41129,6 +41169,26 @@ window.DJ_ALBUMS = [
     "history": "Earth are an American band from Olympia, Washington, led by guitarist Dylan Carlson. Earth 2 is a little over an hour long and made of three huge pieces of slow, droning, distorted guitar with no drums. It helped create drone metal and strongly influenced later bands like Sunn O))), which named themselves after an amplifier brand."
   },
   {
+    "id": "beherit-drawing-down-the-moon",
+    "title": "Drawing Down the Moon",
+    "artist": "Beherit",
+    "releaseDate": "1993",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Beherit are a Finnish black metal band from Rovaniemi in Lapland, led by Nuclear Holocausto Vengeance. Drawing Down the Moon was their debut full album, with raw, murky black metal, eerie keyboards and ritual-like chants. Its strange, occult atmosphere made it a cult classic of early black metal."
+  },
+  {
+    "id": "necrophobic-the-nocturnal-silence",
+    "title": "The Nocturnal Silence",
+    "artist": "Necrophobic",
+    "releaseDate": "1993",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Necrophobic are a Swedish metal band from Stockholm who mix death metal with black metal and melodic guitar harmonies. The Nocturnal Silence was their debut album, with fast, dark and atmospheric songs about Satan and death. It is admired as a key record of the blackened death metal style."
+  },
+  {
     "id": "rage-against-the-machine-rage-against-the-machine",
     "title": "Rage Against the Machine",
     "artist": "Rage Against the Machine",
@@ -41229,6 +41289,16 @@ window.DJ_ALBUMS = [
     "history": "Bolt Thrower were a death metal band from Coventry, England, named after a Warhammer war machine. The IVth Crusade is slow and heavy, with songs about war and battles. Its cover uses a painting of the 1204 sack of Constantinople by Eugène Delacroix, and the band were known for their loyalty to fans."
   },
   {
+    "id": "demigod-slumber-of-sullen-eyes",
+    "title": "Slumber of Sullen Eyes",
+    "artist": "Demigod",
+    "releaseDate": "1992",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Demigod are a Finnish death metal band from Salo, part of the early 1990s Finnish scene alongside bands like Amorphis and Convulse. Slumber of Sullen Eyes was their debut album, with heavy, doomy riffs, deep growls and dark melodies. It is considered one of the best Finnish death metal records."
+  },
+  {
     "id": "ozzy-osbourne-no-more-tears",
     "title": "No More Tears",
     "artist": "Ozzy Osbourne",
@@ -41327,6 +41397,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Asphyx are a Dutch death metal band whose singer on The Rack was Martin van Drunen. The album mixes slow, crushing doom with fast death metal and a heavy, buzzing guitar sound. It is a classic of death-doom and a favorite of old-school death metal fans."
+  },
+  {
+    "id": "convulse-world-without-god",
+    "title": "World Without God",
+    "artist": "Convulse",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Convulse are a Finnish death metal band from Nokia, near Tampere. World Without God was their debut album, with crushing, grinding riffs, very deep growls and angry anti-religious lyrics. It became a cult classic of the early Finnish death metal scene, and the band reunited many years later."
+  },
+  {
+    "id": "unleashed-where-no-life-dwells",
+    "title": "Where No Life Dwells",
+    "artist": "Unleashed",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Unleashed are a Swedish death metal band from Stockholm, led by bassist and singer Johnny Hedlund, who was an early member of Nihilist, the band that became Entombed. Where No Life Dwells was their debut album, mixing heavy death metal with Viking themes. It is a key record of the early Swedish scene."
+  },
+  {
+    "id": "grave-into-the-grave",
+    "title": "Into the Grave",
+    "artist": "Grave",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grave are a Swedish death metal band from the island of Gotland. Into the Grave was their debut album, with heavy, buzzsaw guitar tones and deep, guttural vocals that matched the classic Swedish death metal sound. Fans see it as one of the foundational albums of the early Swedish scene."
   },
   {
     "id": "slayer-seasons-in-the-abyss",
@@ -41437,6 +41537,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kreator are a German thrash metal band from Essen, led by singer and guitarist Mille Petrozza. Coma of Souls mixes speed and aggression with stronger melodies and cleaner production than their early records. Songs like \"People of the Lie\" and \"When the Sun Burns Red\" made it a fan favorite."
+  },
+  {
+    "id": "carnage-dark-recollections",
+    "title": "Dark Recollections",
+    "artist": "Carnage",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Carnage were a Swedish death metal band from Stockholm whose members went on to bigger bands. Guitarist Michael Amott later joined Carcass and founded Arch Enemy, and others went on to Dismember. Dark Recollections was their only album, with heavy, chainsaw-toned riffs typical of the early Swedish scene."
   },
   {
     "id": "godflesh-streetcleaner",
