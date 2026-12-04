@@ -8989,6 +8989,16 @@ window.DJ_ALBUMS = [
     "history": "Saxophonist Nubya Garcia grew up in North London with Guyanese and Trinidadian roots, and was part of the new London jazz scene. Her debut album Source blends jazz with dub, cumbia and reggae, exploring the idea of where we come from. It was nominated for the Mercury Prize."
   },
   {
+    "id": "immanuel-wilkins-omega",
+    "title": "Omega",
+    "artist": "Immanuel Wilkins",
+    "releaseDate": "2020-08-07",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Immanuel Wilkins is an alto saxophonist from Philadelphia. Omega, his debut album on Blue Note, produced by pianist Jason Moran, deals with the Black American experience, including police violence. The New York Times named it the best jazz album of 2020."
+  },
+  {
     "id": "irreversible-entanglements-who-sent-you",
     "title": "Who Sent You?",
     "artist": "Irreversible Entanglements",
@@ -9009,6 +9019,26 @@ window.DJ_ALBUMS = [
     "history": "Shabaka Hutchings is a London saxophonist who led several bands, including Sons of Kemet. Shabaka and the Ancestors is his group with South African musicians. We Are Sent Here by History, released on Impulse!, is about the end of humanity and how to face it."
   },
   {
+    "id": "jeff-parker-suite-for-max-brown",
+    "title": "Suite for Max Brown",
+    "artist": "Jeff Parker",
+    "releaseDate": "2020-01-24",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jeff Parker is a guitarist known for playing in the post-rock band Tortoise. Suite for Max Brown is named after his mother, Maxine, and mixes jazz with hip-hop beats he made himself, including sampling. His daughter Ruby sings on one song."
+  },
+  {
+    "id": "matana-roberts-coin-coin-chapter-four-memphis",
+    "title": "Coin Coin Chapter Four: Memphis",
+    "artist": "Matana Roberts",
+    "releaseDate": "2019-10-04",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Matana Roberts is a saxophonist and artist from Chicago working on Coin Coin, a planned twelve-chapter project about their ancestors and American history. Chapter Four mixes free jazz, blues, folk and spoken word to tell stories of the American South."
+  },
+  {
     "id": "angel-bat-dawid-the-oracle",
     "title": "The Oracle",
     "artist": "Angel Bat Dawid",
@@ -9019,6 +9049,16 @@ window.DJ_ALBUMS = [
     "history": "Angel Bat Dawid is a clarinetist, singer and composer from Chicago. She recorded much of The Oracle alone on her phone, layering clarinet, voice, piano and percussion. Released on the label International Anthem, its spiritual, homemade sound earned wide praise."
   },
   {
+    "id": "joel-ross-kingmaker",
+    "title": "KingMaker",
+    "artist": "Joel Ross",
+    "releaseDate": "2019-05-03",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Joel Ross is a vibraphone player from Chicago, who grew up playing in church. KingMaker, his debut album on Blue Note, features his band Good Vibes, with saxophonist Immanuel Wilkins. Critics praised him as one of the most exciting young jazz musicians."
+  },
+  {
     "id": "makaya-mccraven-universal-beings",
     "title": "Universal Beings",
     "artist": "Makaya McCraven",
@@ -9027,6 +9067,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Drummer Makaya McCraven is known as a \"beat scientist.\" He records long live improvisations, then edits and loops them like a hip-hop producer. Universal Beings captures sessions in Chicago, New York, London and Los Angeles with musicians including harpist Brandee Younger and saxophonist Nubya Garcia, mapping the new jazz scenes of those cities."
+  },
+  {
+    "id": "sons-of-kemet-your-queen-is-a-reptile",
+    "title": "Your Queen Is a Reptile",
+    "artist": "Sons of Kemet",
+    "releaseDate": "2018-03-30",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Sons of Kemet were a London band led by saxophonist Shabaka Hutchings, with tuba player Theon Cross and two drummers. Your Queen Is a Reptile challenges the British monarchy, and each song is named after an inspiring Black woman, like \"My Queen Is Harriet Tubman.\" It was nominated for the Mercury Prize."
   },
   {
     "id": "jaimie-branch-fly-or-die",
@@ -9099,6 +9149,16 @@ window.DJ_ALBUMS = [
     "history": "Christian Scott aTunde Adjuah is a trumpeter from New Orleans, the nephew of saxophonist Donald Harrison. He coined the term \"stretch music\" for his blend of jazz with hip-hop, rock and West African rhythms. The album also features flutist Elena Pinderhughes."
   },
   {
+    "id": "makaya-mccraven-in-the-moment",
+    "title": "In the Moment",
+    "artist": "Makaya McCraven",
+    "releaseDate": "2015",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Makaya McCraven is a drummer and producer born in Paris and raised in Massachusetts. In the Moment was made by recording dozens of improvised live shows in Chicago and editing them into tracks like a hip-hop producer. He calls himself a \"beat scientist.\""
+  },
+  {
     "id": "tony-bennett-and-lady-gaga-cheek-to-cheek",
     "title": "Cheek to Cheek",
     "artist": "Tony Bennett & Lady Gaga",
@@ -9117,6 +9177,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "BADBADNOTGOOD were students in the jazz program at Humber College in Toronto when a video of them playing hip-hop covers caught Tyler, the Creator's attention. III was their first album of mostly original music, blending jazz with hip-hop beats and electronic sounds. They later made a full album with Ghostface Killah and worked with singers like Kali Uchis."
+  },
+  {
+    "id": "ambrose-akinmusire-the-imagined-savior-is-far-easier-to-paint",
+    "title": "The Imagined Savior Is Far Easier to Paint",
+    "artist": "Ambrose Akinmusire",
+    "releaseDate": "2014-05-05",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ambrose Akinmusire is a trumpeter from Oakland, California, who won the Thelonious Monk International Jazz Competition in 2007. This Blue Note album mixes jazz with string quartet and vocal songs. One track lists the names of unarmed Black people killed by police."
   },
   {
     "id": "snarky-puppy-we-like-it-here",
@@ -9887,6 +9957,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Wayne Shorter recorded Juju for Blue Note while playing with Miles Davis's quintet, joined by John Coltrane's rhythm section of McCoy Tyner, Reggie Workman and Elvin Jones. Its mysterious compositions, like \"Juju\" and \"Yes or No,\" showed his gift as a composer. He later co-founded Weather Report."
+  },
+  {
+    "id": "bobby-hutcherson-dialogue",
+    "title": "Dialogue",
+    "artist": "Bobby Hutcherson",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bobby Hutcherson was a vibraphone player from Los Angeles. Dialogue, his debut album as a leader for Blue Note, features Freddie Hubbard, Sam Rivers and pianist Andrew Hill. It is a bold, adventurous record that pushed jazz into new, freer directions."
   },
   {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
