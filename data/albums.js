@@ -44349,6 +44349,26 @@ window.DJ_ALBUMS = [
     "history": "Emperor were a Norwegian black metal band from Notodden, led by Ihsahn and Samoth. Anthems to the Welkin at Dusk is a fast, complex and grand album with swirling guitars, keyboards and choirs, often called symphonic black metal. It is regarded as one of the greatest black metal albums ever made."
   },
   {
+    "id": "metallica-reload",
+    "title": "Reload",
+    "artist": "Metallica",
+    "releaseDate": "1997",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Metallica are an American heavy metal band from Los Angeles led by James Hetfield and Lars Ulrich. Reload is a companion to Load, made from songs written in the same sessions. It includes \"The Memory Remains\" with singer Marianne Faithfull and \"Fuel\", and debuted at number one in America."
+  },
+  {
+    "id": "megadeth-cryptic-writings",
+    "title": "Cryptic Writings",
+    "artist": "Megadeth",
+    "releaseDate": "1997",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Megadeth are an American thrash metal band from Los Angeles led by Dave Mustaine. Cryptic Writings, recorded partly in Nashville, mixes fast thrash songs with catchier, more radio-friendly hard rock. It includes \"Trust\", which was nominated for a Grammy, and \"Almost Honest\"."
+  },
+  {
     "id": "type-o-negative-october-rust",
     "title": "October Rust",
     "artist": "Type O Negative",
@@ -45339,6 +45359,16 @@ window.DJ_ALBUMS = [
     "history": "Queensrÿche are an American progressive metal band from Bellevue, Washington. Empire was their most commercially successful album, selling millions of copies. It includes the ballad \"Silent Lucidity\", which became a top-ten hit in America and was nominated for Grammy awards."
   },
   {
+    "id": "iron-maiden-no-prayer-for-the-dying",
+    "title": "No Prayer for the Dying",
+    "artist": "Iron Maiden",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Iron Maiden are an English heavy metal band from London. No Prayer for the Dying returned to a simpler, rawer sound after the progressive Seventh Son of a Seventh Son. It was the first album with guitarist Janick Gers and includes \"Bring Your Daughter... to the Slaughter\", their only UK number-one single."
+  },
+  {
     "id": "godflesh-streetcleaner",
     "title": "Streetcleaner",
     "artist": "Godflesh",
@@ -45497,6 +45527,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Exodus are an American thrash metal band from the San Francisco Bay Area, an important early band in which Kirk Hammett played before joining Metallica. Fabulous Disaster has fast, aggressive riffs and humorous, violent lyrics, and includes \"The Toxic Waltz\", a song about moshing that became a thrash anthem."
+  },
+  {
+    "id": "sepultura-beneath-the-remains",
+    "title": "Beneath the Remains",
+    "artist": "Sepultura",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sepultura are a Brazilian metal band from Belo Horizonte, then led by brothers Max and Igor Cavalera. Beneath the Remains was their first album for Roadrunner Records and was produced by Scott Burns. Its fast, tight thrash metal made them one of the first metal bands from South America to become famous worldwide."
   },
   {
     "id": "bathory-blood-fire-death",
@@ -45959,6 +45999,16 @@ window.DJ_ALBUMS = [
     "history": "Motörhead were an English rock band led by Lemmy Kilmister. Orgasmatron was recorded with a new lineup that included two guitarists, Phil Campbell and Würzel. Its slow, heavy title track, attacking religion, politics and war, was later covered by Sepultura."
   },
   {
+    "id": "judas-priest-turbo",
+    "title": "Turbo",
+    "artist": "Judas Priest",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Judas Priest are an English heavy metal band from Birmingham led by singer Rob Halford. Turbo added guitar synthesizers and a glossy, radio-friendly sound influenced by 1980s pop metal. It includes \"Turbo Lover\" and \"Parental Guidance\" and went platinum in America."
+  },
+  {
     "id": "celtic-frost-to-mega-therion",
     "title": "To Mega Therion",
     "artist": "Celtic Frost",
@@ -46037,6 +46087,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Slayer were an American thrash metal band from Huntington Park, California. Hell Awaits was their second album, with longer, more complex songs and dark, satanic themes. Its fast, aggressive playing by guitarists Kerry King and Jeff Hanneman influenced early death metal and black metal."
+  },
+  {
+    "id": "megadeth-killing-is-my-business-and-business-is-good",
+    "title": "Killing Is My Business... and Business Is Good!",
+    "artist": "Megadeth",
+    "releaseDate": "1985",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Megadeth are an American thrash metal band from Los Angeles founded by Dave Mustaine after he was fired from Metallica. Their debut album is fast, raw and aggressive, recorded on a small budget. It includes \"Mechanix\", Mustaine's version of a song he had co-written in Metallica."
+  },
+  {
+    "id": "anthrax-spreading-the-disease",
+    "title": "Spreading the Disease",
+    "artist": "Anthrax",
+    "releaseDate": "1985",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Anthrax are an American thrash metal band from New York City. Spreading the Disease was their first album with singer Joey Belladonna and bassist Frank Bello. It includes \"Madhouse\" and \"A.I.R.\" and helped make them one of the \"Big Four\" thrash bands with Metallica, Megadeth and Slayer."
   },
   {
     "id": "mercyful-fate-don-t-break-the-oath",
@@ -46269,6 +46339,26 @@ window.DJ_ALBUMS = [
     "history": "Exciter are a Canadian speed metal band from Ottawa whose drummer, Dan Beehler, also sang. Heavy Metal Maniac is raw, extremely fast and loud for its time. Along with Venom and Metallica, it helped create speed metal and influenced later thrash and black metal bands."
   },
   {
+    "id": "black-sabbath-born-again",
+    "title": "Born Again",
+    "artist": "Black Sabbath",
+    "releaseDate": "1983",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Black Sabbath were an English heavy metal band from Birmingham led by guitarist Tony Iommi. Born Again was their only album with singer Ian Gillan, formerly of Deep Purple. Its rough, muddy sound and shocking cover were criticized at the time, but it reached the UK top five and later gained a cult following."
+  },
+  {
+    "id": "slayer-show-no-mercy",
+    "title": "Show No Mercy",
+    "artist": "Slayer",
+    "releaseDate": "1983",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Slayer were an American thrash metal band from Huntington Park, California. Show No Mercy, their debut album, was released by Metal Blade Records and paid for partly by the band's own savings. Its fast, raw songs about Satan and evil influenced early thrash, death and black metal bands."
+  },
+  {
     "id": "judas-priest-screaming-for-vengeance",
     "title": "Screaming for Vengeance",
     "artist": "Judas Priest",
@@ -46499,6 +46589,26 @@ window.DJ_ALBUMS = [
     "history": "Judas Priest are an English heavy metal band from Birmingham, famous for their twin guitars and singer Rob Halford's high voice. Stained Class is fast and sharp, pointing toward speed metal. It includes their cover of Spooky Tooth's \"Better by You, Better Than Me\", which was later the subject of a well-known court case."
   },
   {
+    "id": "black-sabbath-never-say-die",
+    "title": "Never Say Die!",
+    "artist": "Black Sabbath",
+    "releaseDate": "1978",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Black Sabbath were an English heavy metal band from Birmingham. Never Say Die! was the last album by the original lineup before Ozzy Osbourne was fired. It mixes heavy riffs with jazzy, experimental moments and horns, and its title track reached the UK top thirty."
+  },
+  {
+    "id": "judas-priest-sin-after-sin",
+    "title": "Sin After Sin",
+    "artist": "Judas Priest",
+    "releaseDate": "1977",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Judas Priest are an English heavy metal band from Birmingham. Sin After Sin was their first album for a major label, CBS, and was produced by Roger Glover of Deep Purple. It features drummer Simon Phillips and includes a heavy cover of Joan Baez's \"Diamonds & Rust\"."
+  },
+  {
     "id": "rainbow-rising",
     "title": "Rising",
     "artist": "Rainbow",
@@ -46517,6 +46627,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Black Sabbath were an English heavy metal band from Birmingham who helped invent the genre. Technical Ecstasy added keyboards and a more polished sound, and drummer Bill Ward sings lead on the song \"It's Alright\". It was one of the last albums with singer Ozzy Osbourne in the original lineup."
+  },
+  {
+    "id": "judas-priest-sad-wings-of-destiny",
+    "title": "Sad Wings of Destiny",
+    "artist": "Judas Priest",
+    "releaseDate": "1976",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Judas Priest are an English heavy metal band from Birmingham with singer Rob Halford and two lead guitarists, K.K. Downing and Glenn Tipton. Sad Wings of Destiny, their second album, helped define the sound of British heavy metal. It includes \"Victim of Changes\" and \"The Ripper\"."
   },
   {
     "id": "black-sabbath-sabotage",
@@ -46577,6 +46697,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Captain Beyond were an American band formed by Rod Evans, the first singer of Deep Purple, with former members of Iron Butterfly and drummer Bobby Caldwell. Their debut mixes heavy rock with space rock and jazz-like rhythms in a continuous flow of songs. Its original cover had a 3D image."
+  },
+  {
+    "id": "black-sabbath-vol-4",
+    "title": "Vol. 4",
+    "artist": "Black Sabbath",
+    "releaseDate": "1972",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Black Sabbath were an English heavy metal band from Birmingham with Ozzy Osbourne, Tony Iommi, Geezer Butler and Bill Ward. Vol. 4 was recorded in Los Angeles and the band produced it themselves. It includes the heavy \"Supernaut\" and \"Snowblind\", and the gentle piano ballad \"Changes\"."
   },
   {
     "id": "black-sabbath-master-of-reality",
