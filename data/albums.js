@@ -13049,6 +13049,16 @@ window.DJ_ALBUMS = [
     "history": "Lil' Flip is an American rapper from Houston who first became known as a freestyle rapper connected to DJ Screw. Undaground Legend was his major-label debut and includes \"The Way We Ball\" and \"I Can Do Dat\". It went platinum and helped bring Houston rap to a national audience."
   },
   {
+    "id": "devin-the-dude-just-tryin-ta-live",
+    "title": "Just Tryin' ta Live",
+    "artist": "Devin the Dude",
+    "releaseDate": "2002",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Devin the Dude is an American rapper from Houston, known for his laid-back, funny and honest songs about everyday life and weed. Just Tryin' ta Live was released by Rap-A-Lot and includes beats from Dr. Dre and DJ Premier. Many rappers admire him as one of the most original voices in Southern hip-hop."
+  },
+  {
     "id": "nas-stillmatic",
     "title": "Stillmatic",
     "artist": "Nas",
@@ -13659,6 +13669,26 @@ window.DJ_ALBUMS = [
     "history": "Kurupt is an American rapper from Philadelphia who moved to Los Angeles and became a member of Tha Dogg Pound with Daz Dillinger. Kuruption! was his first solo album and is a double album, with one disc made with West Coast producers and the other with East Coast artists, meant to heal the rivalry between the two coasts."
   },
   {
+    "id": "lil-troy-sittin-fat-down-south",
+    "title": "Sittin' Fat Down South",
+    "artist": "Lil Troy",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lil Troy is an American rapper and label owner from Houston. Sittin' Fat Down South includes \"Wanna Be a Baller\", featuring several Houston rappers, which became a surprise national hit after first selling through local stores. Its slow, smooth sound helped introduce Houston rap to listeners across America."
+  },
+  {
+    "id": "fat-pat-ghetto-dreams",
+    "title": "Ghetto Dreams",
+    "artist": "Fat Pat",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fat Pat was an American rapper from Houston and a member of DJ Screw's Screwed Up Click. He was killed in 1998, and Ghetto Dreams was released shortly after his death. It includes \"Tops Drop\", which became a Houston classic. His smooth, catchy flow is still celebrated in Houston rap today."
+  },
+  {
     "id": "company-flow-funcrusher-plus",
     "title": "Funcrusher Plus",
     "artist": "Company Flow",
@@ -13787,6 +13817,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Mia X is an American rapper from New Orleans, known as the first lady of Master P's No Limit Records. Unlady Like was her second album and includes guests from the No Limit crew. Its tough, motherly attitude and strong rhymes made her one of the most respected female rappers in the South."
+  },
+  {
+    "id": "lil-keke-don-t-mess-wit-texas",
+    "title": "Don't Mess wit Texas",
+    "artist": "Lil Keke",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lil Keke is an American rapper from Houston, a member of DJ Screw's Screwed Up Click, famous for his freestyles on Screw tapes. Don't Mess wit Texas was his debut album and includes \"Southside\", a proud anthem about his side of Houston. His catchy, slow flow made him a local legend."
   },
   {
     "id": "mobb-deep-hell-on-earth",
@@ -13957,6 +13997,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ras Kass is an American rapper from Carson, California, admired for dense, complicated lyrics full of history and politics. Soul on Ice was his debut album and borrows its title from Eldridge Cleaver's 1968 book. Its long song \"Nature of the Threat\" retells world history from his own angle and became famous among lyric fans."
+  },
+  {
+    "id": "geto-boys-the-resurrection",
+    "title": "The Resurrection",
+    "artist": "Geto Boys",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Geto Boys were an American hip-hop group from Houston made up of Scarface, Willie D and Bushwick Bill, signed to Rap-A-Lot Records. The Resurrection reunited the classic lineup after several years apart. Its dark, bluesy beats and serious lyrics about violence, faith and poverty made it a strong late-career album."
   },
   {
     "id": "the-pharcyde-labcabincalifornia",
@@ -14177,6 +14227,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kool G Rap is an American rapper from Queens, New York, admired for his dense, fast rhymes and vivid crime stories. 4,5,6 was his first solo album after he split with DJ Polo. It includes \"Fast Life\" with Nas and helped shape the mafia-themed style later used by many New York rappers."
+  },
+  {
+    "id": "e-s-g-sailin-da-south",
+    "title": "Sailin' da South",
+    "artist": "E.S.G.",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "E.S.G. is an American rapper from Houston, originally from Louisiana, linked to DJ Screw and the Screwed Up Click. Sailin' da South includes \"Swangin' and Bangin'\", an anthem about Houston's car culture of candy-painted cars and big rims. It became a key record of 1990s Houston rap."
   },
   {
     "id": "o-c-word-life",
@@ -14489,6 +14549,16 @@ window.DJ_ALBUMS = [
     "history": "Erick Sermon is a rapper and producer from Long Island and one half of the duo EPMD. No Pressure, his first solo album after EPMD split up, is built on deep, funky basslines and his relaxed, lisping flow. It includes \"Hittin' Switches\" and launched his solo and production career."
   },
   {
+    "id": "spice-1-187-he-wrote",
+    "title": "187 He Wrote",
+    "artist": "Spice 1",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Spice 1 is an American rapper from Hayward in the San Francisco Bay Area, known for fast, violent gangsta rap. 187 He Wrote was his second album, with dark, funky beats and vivid crime stories, and became one of his best-selling records. His rapid-fire style made him a leading voice of 1990s Bay Area rap."
+  },
+  {
     "id": "dr-dre-the-chronic",
     "title": "The Chronic",
     "artist": "Dr. Dre",
@@ -14607,6 +14677,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Compton's Most Wanted were an American hip-hop group from Compton, California, led by the rapper MC Eiht. Music to Driveby mixes dark, jazzy and funky beats with vivid stories of gang life. It includes \"Hood Took Me Under\", one of their best-known songs. Eiht later became famous for his feud with DJ Quik."
+  },
+  {
+    "id": "ganksta-n-i-p-the-south-park-psycho",
+    "title": "The South Park Psycho",
+    "artist": "Ganksta N-I-P",
+    "releaseDate": "1992",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ganksta N-I-P is an American rapper from the South Park area of Houston, signed to Rap-A-Lot Records. The South Park Psycho was his debut album and is full of extremely violent, horror-movie lyrics delivered in a fast, wild style. It is often named among the first horrorcore albums."
   },
   {
     "id": "del-the-funky-homosapien-i-wish-my-brother-george-was-here",
