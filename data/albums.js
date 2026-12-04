@@ -39709,6 +39709,16 @@ window.DJ_ALBUMS = [
     "history": "Luiz Melodia was a Brazilian singer-songwriter from the Estácio neighborhood of Rio de Janeiro, the birthplace of samba schools. His debut Pérola Negra mixes samba with soul, blues and rock. Its title song had first been made famous by singer Gal Costa."
   },
   {
+    "id": "larry-harlow-hommy-a-latin-opera",
+    "title": "Hommy: A Latin Opera",
+    "artist": "Larry Harlow",
+    "releaseDate": "1973",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Larry Harlow is an American pianist and bandleader from Brooklyn known as El Judío Maravilloso, a star of the Fania Records salsa scene. Hommy is a salsa version of The Who's rock opera Tommy, with Cheo Feliciano as Hommy and Celia Cruz as Gracia Divina. It helped make Celia Cruz a star of salsa."
+  },
+  {
     "id": "milton-nascimento-and-lo-borges-clube-da-esquina",
     "title": "Clube da Esquina",
     "artist": "Milton Nascimento & Lô Borges",
@@ -39889,6 +39899,16 @@ window.DJ_ALBUMS = [
     "history": "Vox Dei were a rock band from Quilmes, Argentina. La Biblia is a concept album that retells stories from the Bible through hard rock, blues and ballads. It was one of the first rock concept albums in Spanish and is considered a landmark of Argentine rock."
   },
   {
+    "id": "cheo-feliciano-cheo",
+    "title": "Cheo",
+    "artist": "Cheo Feliciano",
+    "releaseDate": "1971",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cheo Feliciano was a Puerto Rican singer with a deep, smooth baritone who first sang with Joe Cuba's sextet and Eddie Palmieri. Cheo was his comeback album after he recovered from drug addiction. It includes \"Anacaona\", written by Tite Curet Alonso about a Taíno chief, which became a salsa classic."
+  },
+  {
     "id": "quilapayun-cantata-santa-maria-de-iquique",
     "title": "Cantata Santa María de Iquique",
     "artist": "Quilapayún",
@@ -39907,6 +39927,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Moris is an Argentine singer-songwriter and one of the pioneers of rock sung in Spanish in Buenos Aires in the 1960s. 30 Minutos de Vida mixes rock with folk and blues and lyrics about city life. It includes \"El Oso\", a song about a bear who escapes from the circus, which became a classic of Argentine rock."
+  },
+  {
+    "id": "paulinho-da-viola-foi-um-rio-que-passou-em-minha-vida",
+    "title": "Foi um Rio que Passou em Minha Vida",
+    "artist": "Paulinho da Viola",
+    "releaseDate": "1970",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Paulinho da Viola is a Brazilian samba singer, songwriter and cavaquinho player from Rio de Janeiro, connected to the Portela samba school. This album's title song, a love song to Portela, became one of the most famous sambas ever. He is admired for his elegant, gentle style."
   },
   {
     "id": "mercedes-sosa-mujeres-argentinas",
@@ -40109,6 +40139,16 @@ window.DJ_ALBUMS = [
     "history": "Astrud Gilberto became famous by chance when she sang on \"The Girl from Ipanema\" with Stan Getz and her husband João Gilberto, though she was not a professional singer. Her first solo album, arranged by Marty Paich with Antônio Carlos Jobim on guitar, showcases her soft, cool voice on bossa nova songs, sung mostly in English."
   },
   {
+    "id": "nara-leao-nara",
+    "title": "Nara",
+    "artist": "Nara Leão",
+    "releaseDate": "1964",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nara Leão was a Brazilian singer from Rio de Janeiro whose apartment was a meeting place for the young musicians who created bossa nova. On her debut she turned away from bossa nova to sing sambas by composers from Rio's favelas, such as Cartola and Zé Kéti. It made her the muse of a more political Brazilian song."
+  },
+  {
     "id": "jorge-ben-samba-esquema-novo",
     "title": "Samba Esquema Novo",
     "artist": "Jorge Ben",
@@ -40139,6 +40179,16 @@ window.DJ_ALBUMS = [
     "history": "João Gilberto was a Brazilian guitarist and singer who developed a new, quiet way of playing samba rhythms on guitar while singing softly. Chega de Saudade, with songs by Antônio Carlos Jobim, launched bossa nova. Gilberto was a perfectionist known for eccentric behavior, including stopping concerts if the audience made noise."
   },
   {
+    "id": "dorival-caymmi-caymmi-e-seu-violao",
+    "title": "Caymmi e Seu Violão",
+    "artist": "Dorival Caymmi",
+    "releaseDate": "1959",
+    "genre": "Latin",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Dorival Caymmi was a Brazilian singer, songwriter and guitarist from Salvador, Bahia, whose songs about fishermen, the sea and Bahian life became classics. On Caymmi e Seu Violão he sings alone with his guitar. His relaxed style deeply influenced João Gilberto and the creators of bossa nova."
+  },
+  {
     "id": "tito-puente-dance-mania",
     "title": "Dance Mania",
     "artist": "Tito Puente",
@@ -40157,6 +40207,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Machito was a Cuban-born bandleader in New York who, with his brother-in-law Mario Bauzá, helped create Afro-Cuban jazz in the 1940s. Kenya mixes big band jazz with powerful Cuban percussion, and features guests including saxophonist Cannonball Adderley. It is a classic of Latin jazz."
+  },
+  {
+    "id": "elizeth-cardoso-cancao-do-amor-demais",
+    "title": "Canção do Amor Demais",
+    "artist": "Elizeth Cardoso",
+    "releaseDate": "1958",
+    "genre": "Latin",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Elizeth Cardoso was a Brazilian singer from Rio de Janeiro, known as A Divina. Canção do Amor Demais is made entirely of songs by Antônio Carlos Jobim and Vinicius de Moraes. João Gilberto plays guitar on two tracks, introducing his new rhythm, and it is often called the first bossa nova record."
   },
   {
     "id": "perez-prado-havana-3-a-m",
