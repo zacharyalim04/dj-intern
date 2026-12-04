@@ -17539,6 +17539,36 @@ window.DJ_ALBUMS = [
     "history": "Wayfarer are a Denver band who play black metal themed around the American West, cowboys, railroads and the violence of frontier history. American Gothic mixes blast beats with country and western guitar sounds. Critics praised their unique take on black metal."
   },
   {
+    "id": "polyphia-remember-that-you-will-die",
+    "title": "Remember That You Will Die",
+    "artist": "Polyphia",
+    "releaseDate": "2022-10-28",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Polyphia are a band from Plano, Texas, known for super technical instrumental guitar music mixing metal, rap beats and pop. Remember That You Will Die features guests from rap and R&B. Guitarists Tim Henson and Scott LePage became famous for their flashy playing."
+  },
+  {
+    "id": "lorna-shore-pain-remains",
+    "title": "Pain Remains",
+    "artist": "Lorna Shore",
+    "releaseDate": "2022-10-14",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lorna Shore are a deathcore band from New Jersey. Singer Will Ramos became famous online for his extreme, inhuman-sounding screams. Pain Remains ends with a three-part, 20-minute title track mixing brutal heaviness with orchestras and choirs."
+  },
+  {
+    "id": "electric-callboy-tekkno",
+    "title": "Tekkno",
+    "artist": "Electric Callboy",
+    "releaseDate": "2022-09-09",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Electric Callboy are a band from Castrop-Rauxel, Germany, who mix metalcore with Eurodance, techno and silly humor. Tekkno includes \"We Got the Moves\" and \"Pump It,\" whose colorful, over-the-top videos went viral. They became one of Germany's biggest heavy bands."
+  },
+  {
     "id": "chat-pile-god-s-country",
     "title": "God's Country",
     "artist": "Chat Pile",
@@ -17589,6 +17619,16 @@ window.DJ_ALBUMS = [
     "history": "Spiritbox were formed in Victoria, British Columbia, by married couple Courtney LaPlante and Mike Stringer after their previous band ended. LaPlante switches between soaring clean singing and brutal screams. Their debut album Eternal Blue mixes heavy riffs with dreamy atmosphere, and its success during the pandemic, built mainly online, made them one of metal's fastest-rising bands."
   },
   {
+    "id": "jinjer-wallflowers",
+    "title": "Wallflowers",
+    "artist": "Jinjer",
+    "releaseDate": "2021-08-27",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Jinjer are a band from Ukraine led by singer Tatiana Shmayluk, who switches between brutal growls and clean singing. Wallflowers mixes groove metal, progressive metal and jazz-like rhythms. After Russia's invasion in 2022, the band toured to raise money for Ukraine."
+  },
+  {
     "id": "lingua-ignota-sinner-get-ready",
     "title": "Sinner Get Ready",
     "artist": "Lingua Ignota",
@@ -17629,6 +17669,16 @@ window.DJ_ALBUMS = [
     "history": "Ulcerate are a death metal trio from Auckland, New Zealand, known for complex, dissonant music and powerful drumming by Jamie Saint Merat. Stare into Death and Be Still is darker and more melodic than their earlier albums. Critics praised it as one of the year's best metal albums."
   },
   {
+    "id": "loathe-i-let-it-in-and-it-took-everything",
+    "title": "I Let It In and It Took Everything",
+    "artist": "Loathe",
+    "releaseDate": "2020-02-07",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Loathe are a band from Liverpool, England, who mix crushing metalcore with dreamy shoegaze inspired by Deftones. I Let It In and It Took Everything moves between brutal screams and soft ambient songs like \"Two-Way Mirror.\" It became a word-of-mouth favorite online."
+  },
+  {
     "id": "blood-incantation-hidden-history-of-the-human-race",
     "title": "Hidden History of the Human Race",
     "artist": "Blood Incantation",
@@ -17637,6 +17687,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Blood Incantation are a death metal band from Denver whose songs are about aliens, ancient civilizations and space. Hidden History of the Human Race has just four songs, ending with an 18-minute epic, and its cover is a painting by sci-fi artist Bruce Pennington. Many critics called it the metal album of the year."
+  },
+  {
+    "id": "babymetal-metal-galaxy",
+    "title": "Metal Galaxy",
+    "artist": "Babymetal",
+    "releaseDate": "2019-10-11",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Babymetal are a Japanese band that mixes heavy metal with J-pop idol music and choreographed dancing. Metal Galaxy takes listeners on a journey around the world, mixing metal with Latin, Indian and EDM sounds. It was the first album by a Japanese act to reach the top 20 of the Billboard 200 in decades."
   },
   {
     "id": "cult-of-luna-a-dawn-to-fear",
@@ -17687,6 +17747,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Gatecreeper are a death metal band from Arizona whose heavy, groovy riffs are inspired by Swedish death metal. Deserted, their second album, was released on Relapse Records. The title and artwork reflect the band's desert home, and it earned praise for its crushing, catchy songs."
+  },
+  {
+    "id": "architects-holy-hell",
+    "title": "Holy Hell",
+    "artist": "Architects",
+    "releaseDate": "2018-11-09",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Architects are a metalcore band from Brighton, England. In 2016, guitarist and main songwriter Tom Searle died of cancer at age 28, and Holy Hell was the band's first album without him. It deals with grief and loss, including \"Doomsday,\" a song Tom had started writing."
   },
   {
     "id": "sumac-love-in-shadow",
@@ -17829,6 +17899,26 @@ window.DJ_ALBUMS = [
     "history": "Yob are a doom metal band from Eugene, Oregon, led by Mike Scheidt. Clearing the Path to Ascend has only four long songs, ending with the 19-minute \"Marrow,\" an emotional, uplifting track. Scheidt later survived a life-threatening illness, which inspired their next album."
   },
   {
+    "id": "animals-as-leaders-the-joy-of-motion",
+    "title": "The Joy of Motion",
+    "artist": "Animals as Leaders",
+    "releaseDate": "2014-03-25",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Animals as Leaders are an instrumental trio from Washington, D.C., led by guitarist Tosin Abasi, who plays an eight-string guitar. The Joy of Motion mixes progressive metal with jazz and electronic music. It is known for its complex rhythms and dazzling playing."
+  },
+  {
+    "id": "avatar-hail-the-apocalypse",
+    "title": "Hail the Apocalypse",
+    "artist": "Avatar",
+    "releaseDate": "2014",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Avatar are a band from Gothenburg, Sweden, whose singer Johannes Eckerström performs in clown makeup. Hail the Apocalypse mixes groove metal with theatrical, circus-like showmanship. Their live shows are known for being wild and full of costumes."
+  },
+  {
     "id": "avenged-sevenfold-hail-to-the-king",
     "title": "Hail to the King",
     "artist": "Avenged Sevenfold",
@@ -17869,6 +17959,16 @@ window.DJ_ALBUMS = [
     "history": "Om were formed by bassist Al Cisneros and drummer Chris Hakius from the stoner metal band Sleep. Advaitic Songs, with drummer Emil Amos, mixes heavy bass drones with cello, tabla and Middle Eastern chants. Its meditative, spiritual sound drew on several religious traditions."
   },
   {
+    "id": "periphery-periphery-ii-this-time-it-s-personal",
+    "title": "Periphery II: This Time It's Personal",
+    "artist": "Periphery",
+    "releaseDate": "2012-07-03",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Periphery are a band from Washington, D.C., founded by guitarist Misha Mansoor, who are leaders of the \"djent\" style of heavy, rhythmic progressive metal. Periphery II features guest solos from Guthrie Govan, John Petrucci and Wes Hauch."
+  },
+  {
     "id": "panopticon-kentucky",
     "title": "Kentucky",
     "artist": "Panopticon",
@@ -17887,6 +17987,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Pallbearer formed in Little Rock, Arkansas, and play slow, mournful doom metal. Sorrow and Extinction, their debut, pairs heavy riffs with Brett Campbell's clean, melancholy singing, and was written partly about the illness and death of his mother. It surprised critics and became one of the most praised metal albums of the year."
+  },
+  {
+    "id": "trivium-in-waves",
+    "title": "In Waves",
+    "artist": "Trivium",
+    "releaseDate": "2011-08-02",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Trivium are a metal band from Orlando, Florida, led by Matt Heafy, who formed the band as a teenager. In Waves mixes thrash and metalcore with big, catchy choruses, and its title track became one of their most popular songs. Heafy later became a popular streamer."
   },
   {
     "id": "ghost-opus-eponymous",
