@@ -35269,6 +35269,26 @@ window.DJ_ALBUMS = [
     "history": "Uncle Acid & the Deadbeats are an English band from Cambridge led by Kevin Starrs. Blood Lust, first self-released in tiny numbers, mixes Black Sabbath riffs with Beatles-like vocal harmonies and lyrics inspired by horror films and cult murders. It quickly built a large cult following online."
   },
   {
+    "id": "solstafir-svartir-sandar",
+    "title": "Svartir Sandar",
+    "artist": "Sólstafir",
+    "releaseDate": "2011",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sólstafir are an Icelandic band from Reykjavík who started out playing black metal and later moved toward slow, atmospheric post-metal and rock. Svartir Sandar, which means black sands, is a double album sung in Icelandic. Its long songs and its single \"Fjara\" became very popular in Iceland."
+  },
+  {
+    "id": "vektor-outer-isolation",
+    "title": "Outer Isolation",
+    "artist": "Vektor",
+    "releaseDate": "2011",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Vektor were an American thrash metal band from Arizona, later based in Philadelphia, known for science-fiction themes. Their sound mixes fast, technical thrash with progressive song structures and shrieking vocals, drawing comparisons to Voivod. Outer Isolation was their second album and won wide praise."
+  },
+  {
     "id": "ghost-opus-eponymous",
     "title": "Opus Eponymous",
     "artist": "Ghost",
@@ -35509,6 +35529,16 @@ window.DJ_ALBUMS = [
     "history": "The Black Dahlia Murder are an American melodic death metal band from Michigan, named after a famous unsolved murder in Los Angeles. Nocturnal mixes fast, Swedish-style melodic death metal with horror lyrics. Its singer, Trevor Strnad, was beloved by fans and died in 2022."
   },
   {
+    "id": "primordial-to-the-nameless-dead",
+    "title": "To the Nameless Dead",
+    "artist": "Primordial",
+    "releaseDate": "2007",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Primordial are an Irish metal band from Skerries, near Dublin, led by singer Alan Averill. They mix black metal, folk melodies and huge, slow riffs with songs about Irish history and struggle. To the Nameless Dead is one of their most praised albums, with dramatic, mournful vocals and long, marching songs."
+  },
+  {
     "id": "mastodon-blood-mountain",
     "title": "Blood Mountain",
     "artist": "Mastodon",
@@ -35699,6 +35729,16 @@ window.DJ_ALBUMS = [
     "history": "Kamelot are an American symphonic power metal band from Florida, whose singer at the time was Norwegian Roy Khan. The Black Halo is a concept album based on Goethe's Faust, about a man who makes a deal with the devil. Guests include Simone Simons of Epica and Shagrath of Dimmu Borgir."
   },
   {
+    "id": "municipal-waste-hazardous-mutation",
+    "title": "Hazardous Mutation",
+    "artist": "Municipal Waste",
+    "releaseDate": "2005",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Municipal Waste are an American crossover thrash band from Richmond, Virginia, known for short, fast songs about partying, skateboarding and horror movies. Hazardous Mutation was their first album for Earache Records and helped spark a revival of 1980s-style thrash among young metal fans in the 2000s."
+  },
+  {
     "id": "isis-panopticon",
     "title": "Panopticon",
     "artist": "Isis",
@@ -35829,6 +35869,16 @@ window.DJ_ALBUMS = [
     "history": "Witchcraft are a band from Örebro, Sweden, led by Magnus Pelander, who play heavy rock inspired by 1970s doom bands like Pentagram. Their debut was released by Rise Above Records, the label of Cathedral singer Lee Dorrian. It helped start a revival of vintage-sounding heavy rock."
   },
   {
+    "id": "deathspell-omega-si-monumentum-requires-circumspice",
+    "title": "Si monumentum requires, circumspice",
+    "artist": "Deathspell Omega",
+    "releaseDate": "2004",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Deathspell Omega are a mysterious French black metal band who never play live and rarely reveal who is in the band. Si monumentum requires, circumspice was the start of a trilogy of albums about God, Satan and humanity. It mixes chaotic, dissonant black metal with choirs and religious chants."
+  },
+  {
     "id": "linkin-park-meteora",
     "title": "Meteora",
     "artist": "Linkin Park",
@@ -35867,6 +35917,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Blut Aus Nord are a French black metal band known for experimental, dissonant music. The Work Which Transforms God uses bending, warped guitars and industrial sounds to create a disorienting atmosphere. It influenced the wave of avant-garde black metal that followed."
+  },
+  {
+    "id": "akercocke-choronzon",
+    "title": "Choronzon",
+    "artist": "Akercocke",
+    "releaseDate": "2003",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Akercocke were an English extreme metal band from London, famous for playing on stage wearing smart suits. Choronzon mixes death metal and black metal with progressive passages, electronic sounds and occult themes. Its title is the name of a demon from the writings of the occultist Aleister Crowley."
   },
   {
     "id": "agalloch-the-mantle",
@@ -36179,6 +36239,26 @@ window.DJ_ALBUMS = [
     "history": "Dying Fetus are an American death metal band from Maryland led by guitarist and singer John Gallagher. Destroy the Opposition mixes brutal death metal with groovy, slamming breakdowns from hardcore, and lyrics about politics and society. It is a key album of brutal death metal."
   },
   {
+    "id": "nevermore-dead-heart-in-a-dead-world",
+    "title": "Dead Heart in a Dead World",
+    "artist": "Nevermore",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nevermore were an American metal band from Seattle, led by singer Warrel Dane and guitarist Jeff Loomis. Dead Heart in a Dead World mixes thrash, power metal and progressive metal with dark lyrics and heavily down-tuned guitars. It includes a heavy cover of Simon & Garfunkel's \"The Sound of Silence\"."
+  },
+  {
+    "id": "goatsnake-flower-of-disease",
+    "title": "Flower of Disease",
+    "artist": "Goatsnake",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Goatsnake are an American doom metal band from Los Angeles, featuring guitarist Greg Anderson, who also co-founded Sunn O))) and the label Southern Lord. Flower of Disease mixes slow, heavy riffs with bluesy, soulful singing by Pete Stahl. Fans see it as one of the best doom albums of its time."
+  },
+  {
     "id": "korn-issues",
     "title": "Issues",
     "artist": "Korn",
@@ -36267,6 +36347,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sonata Arctica are a Finnish power metal band from Kemi, led by singer and keyboardist Tony Kakko. Their debut Ecliptica is fast and melodic, with bright keyboards and catchy choruses. Songs like \"FullMoon\" made it a favorite of power metal fans, especially in Japan."
+  },
+  {
+    "id": "acid-king-busse-woods",
+    "title": "Busse Woods",
+    "artist": "Acid King",
+    "releaseDate": "1999",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Acid King are an American stoner metal band from San Francisco, led by guitarist and singer Lori S. Busse Woods is named after a forest preserve in Illinois near where she grew up. The album has slow, heavy, fuzzy riffs and dreamy vocals and became a favorite of stoner and doom metal fans."
   },
   {
     "id": "korn-follow-the-leader",
@@ -36939,6 +37029,16 @@ window.DJ_ALBUMS = [
     "history": "Disembowelment were a band from Melbourne, Australia. Their only album, released by Relapse Records, mixes very fast grindcore blasts with extremely slow, crushing doom and dreamy, ethereal passages. It was ahead of its time and influenced later funeral doom and atmospheric metal bands."
   },
   {
+    "id": "earth-earth-2",
+    "title": "Earth 2",
+    "artist": "Earth",
+    "releaseDate": "1993",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Earth are an American band from Olympia, Washington, led by guitarist Dylan Carlson. Earth 2 is a little over an hour long and made of three huge pieces of slow, droning, distorted guitar with no drums. It helped create drone metal and strongly influenced later bands like Sunn O))), which named themselves after an amplifier brand."
+  },
+  {
     "id": "rage-against-the-machine-rage-against-the-machine",
     "title": "Rage Against the Machine",
     "artist": "Rage Against the Machine",
@@ -37587,6 +37687,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Sarcófago were a Brazilian band from Belo Horizonte led by singer Wagner Antichrist. I.N.R.I. is raw, chaotic and extremely fast, with harsh vocals and blasphemous lyrics. The band's spikes and face paint, and the album's sound, influenced the Norwegian black metal bands of the early 1990s."
+  },
+  {
+    "id": "heathen-breaking-the-silence",
+    "title": "Breaking the Silence",
+    "artist": "Heathen",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Heathen are an American thrash metal band from the San Francisco Bay Area, the home of Metallica, Exodus and Testament. Breaking the Silence was their debut album, with fast riffs, melodic guitar solos and high vocals that also look back to classic British metal. It includes a cover of Sweet's \"Set Me Free\"."
   },
   {
     "id": "slayer-reign-in-blood",
