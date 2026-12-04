@@ -17869,6 +17869,16 @@ window.DJ_ALBUMS = [
     "history": "Celeste is a singer born in Los Angeles who grew up in Brighton, England. Her debut album mixes soul with jazz and orchestral arrangements. Her deep, smoky voice was compared to Billie Holiday. It reached number one in the UK, and she won the BBC Sound of 2020 poll."
   },
   {
+    "id": "summer-walker-still-over-it",
+    "title": "Still Over It",
+    "artist": "Summer Walker",
+    "releaseDate": "2021",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Summer Walker is an American R&B singer from Atlanta, Georgia. Still Over It is a personal album about a painful breakup and being a new mother. It broke streaming records for a female R&B singer, debuted at number one in America and includes \"No Love\" with SZA and \"Ex for a Reason\"."
+  },
+  {
     "id": "amaarae-the-angel-you-don-t-know",
     "title": "The Angel You Don't Know",
     "artist": "Amaarae",
@@ -17957,6 +17967,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Jhené Aiko grew up in Los Angeles with a mix of African American, Japanese, Native American and Dominican heritage. Chilombo, her family name, was recorded in Hawaii and uses the sounds of crystal singing bowls. The album is about healing after her breakup with Big Sean, and it was nominated for Album of the Year at the Grammys."
+  },
+  {
+    "id": "kehlani-it-was-good-until-it-wasn-t",
+    "title": "It Was Good Until It Wasn't",
+    "artist": "Kehlani",
+    "releaseDate": "2020",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kehlani is an American R&B singer and songwriter from Oakland, California. It Was Good Until It Wasn't, her second studio album, is a soft and moody record about the ups and downs of a relationship. It includes \"Toxic\" and \"Everybody Business\", and features guests like Jhené Aiko and James Blake."
   },
   {
     "id": "fka-twigs-magdalene",
@@ -18137,6 +18157,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Christone \"Kingfish\" Ingram is an American blues guitarist and singer from Clarksdale, Mississippi, the home of the Delta blues. His debut, released on Alligator Records when he was 20, features Buddy Guy and Keb' Mo'. It was nominated for a Grammy and made him a rising star of the blues."
+  },
+  {
+    "id": "h-e-r-i-used-to-know-her",
+    "title": "I Used to Know Her",
+    "artist": "H.E.R.",
+    "releaseDate": "2019",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "H.E.R. is an American singer, songwriter and guitarist from Vallejo, California, who first kept her identity mysterious. I Used to Know Her collects songs from two earlier EPs plus new tracks. It includes \"Hard Place\" and \"Could've Been\" with Bryson Tiller, and was nominated for Album of the Year at the Grammys."
+  },
+  {
+    "id": "daniel-caesar-case-study-01",
+    "title": "Case Study 01",
+    "artist": "Daniel Caesar",
+    "releaseDate": "2019",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Daniel Caesar is a Canadian singer and songwriter from Oshawa, Ontario. Case Study 01, his second album, mixes R&B with gospel and soul and has lyrics about love, science and faith. It includes \"Cyanide\" and \"Love Again\" with Brandy, and features guests including John Mayer and Pharrell Williams."
   },
   {
     "id": "georgia-anne-muldrow-overload",
@@ -18339,6 +18379,16 @@ window.DJ_ALBUMS = [
     "history": "Nick Hakim is a singer from Washington, D.C., with Peruvian and Chilean roots. His debut album on ATO Records is hazy, lo-fi soul with fuzzy guitars, warm organ and his soft, cracking voice. Songs like \"Bet She Looks Like You\" made it a favorite with fans of psychedelic soul."
   },
   {
+    "id": "jhene-aiko-trip",
+    "title": "Trip",
+    "artist": "Jhené Aiko",
+    "releaseDate": "2017",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jhené Aiko is an American singer from Los Angeles known for her soft, dreamy voice. Trip is a long album about grief, love and healing, inspired by the death of her brother from cancer and her experiences with psychedelics. It includes \"While We're Young\" and \"Sativa\" with Swae Lee."
+  },
+  {
     "id": "childish-gambino-awaken-my-love",
     "title": "\"Awaken, My Love!\"",
     "artist": "Childish Gambino",
@@ -18529,6 +18579,16 @@ window.DJ_ALBUMS = [
     "history": "Hiatus Kaiyote are a Melbourne band led by Nai Palm, known for wildly complex, jazz-influenced soul. Choose Your Weapon is long and adventurous, with \"Breathing Underwater\" and \"Shaolin Monk Motherfunk.\" Their music has been sampled by Drake and many other rap artists."
   },
   {
+    "id": "miguel-wildheart",
+    "title": "Wildheart",
+    "artist": "Miguel",
+    "releaseDate": "2015",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miguel is an American singer and songwriter from Los Angeles, of Mexican and African-American heritage. Wildheart mixes R&B with rock guitars and psychedelic sounds, with lyrics about sex, love and feeling like an outsider. It includes \"Coffee\" and \"Waves\"."
+  },
+  {
     "id": "d-angelo-and-the-vanguard-black-messiah",
     "title": "Black Messiah",
     "artist": "D'Angelo and the Vanguard",
@@ -18709,6 +18769,16 @@ window.DJ_ALBUMS = [
     "history": "Maxwell is an American R&B singer and songwriter from Brooklyn, New York. BLACKsummers'night was his comeback after an eight-year break and was planned as the first part of a trilogy. It reached number one in America and includes \"Pretty Wings\", which won a Grammy for Best Male R&B Vocal Performance."
   },
   {
+    "id": "the-dream-love-vs-money",
+    "title": "Love vs. Money",
+    "artist": "The-Dream",
+    "releaseDate": "2009",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The-Dream is an American singer, songwriter and producer from Atlanta who co-wrote hits like Rihanna's \"Umbrella\". Love vs. Money, his second album, was made with producer Tricky Stewart. It includes \"Rockin' That Thang\" and the long title song, and is loved by R&B fans for its smooth, catchy production."
+  },
+  {
     "id": "raphael-saadiq-the-way-i-see-it",
     "title": "The Way I See It",
     "artist": "Raphael Saadiq",
@@ -18817,6 +18887,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Alicia Keys is an American singer, songwriter and pianist from New York City. As I Am, her third studio album, debuted at number one with very large first-week sales. It includes \"No One\", one of her biggest hits, and \"Like You'll Never See Me Again\"."
+  },
+  {
+    "id": "chris-brown-exclusive",
+    "title": "Exclusive",
+    "artist": "Chris Brown",
+    "releaseDate": "2007",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chris Brown is an American singer and dancer from Tappahannock, Virginia. Exclusive, his second album, mixes R&B with dance-pop and features guests including T-Pain and Kanye West. It includes \"With You\" and \"Kiss Kiss\", which reached number one in America."
   },
   {
     "id": "amy-winehouse-back-to-black",
@@ -18997,6 +19077,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Mario is an American singer from Baltimore who released his first album as a teenager. Turning Point, his second album, includes \"Let Me Love You\", written partly by Ne-Yo, which spent weeks at number one in the US. It made him one of the biggest young R&B stars of the mid-2000s."
+  },
+  {
+    "id": "brandy-afrodisiac",
+    "title": "Afrodisiac",
+    "artist": "Brandy",
+    "releaseDate": "2004",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Brandy is an American R&B singer and actress from McComb, Mississippi. Afrodisiac was mostly produced by Timbaland, with sharp, unusual beats and layered vocals. It includes \"Talk About Our Love\" with Kanye West and \"Who Is She 2 U\", and is often seen as one of her most creative albums."
   },
   {
     "id": "alicia-keys-the-diary-of-alicia-keys",
@@ -19237,6 +19327,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jill Scott is an American singer and poet from Philadelphia, a key figure in neo-soul. Experience: Jill Scott 826+ is mostly a live album, recorded in Washington, D.C., on August 26, along with some new studio songs. It shows off her warm voice, humor and spoken-word poetry with a full live band."
+  },
+  {
+    "id": "janet-jackson-all-for-you",
+    "title": "All for You",
+    "artist": "Janet Jackson",
+    "releaseDate": "2001",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Janet Jackson is an American singer and dancer from Gary, Indiana, the youngest of the Jackson family. All for You, made with producers Jimmy Jam and Terry Lewis, is a bright, playful album about love and freedom. Its title song spent seven weeks at number one in America, and it also includes \"Someone to Call My Lover\"."
   },
   {
     "id": "erykah-badu-mama-s-gun",
@@ -19547,6 +19647,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Mary J. Blige is an American singer from New York, called the Queen of Hip-Hop Soul. Share My World was her first album without producer Sean Combs and has a brighter, more hopeful mood than her earlier records. It debuted at number one in America and includes \"Love Is All We Need\" and \"Everything\"."
+  },
+  {
+    "id": "usher-my-way",
+    "title": "My Way",
+    "artist": "Usher",
+    "releaseDate": "1997",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Usher is an American R&B singer from Dallas, Texas, raised in Chattanooga, Tennessee, and Atlanta. My Way, his second album, was mostly produced by Jermaine Dupri and Babyface and made him a star. It includes \"You Make Me Wanna...\" and \"Nice & Slow\", his first number-one hit in America."
   },
   {
     "id": "ginuwine-ginuwine-the-bachelor",
@@ -20219,6 +20329,16 @@ window.DJ_ALBUMS = [
     "history": "Luther Vandross was an American R&B singer from New York, famous for his smooth, romantic voice. Give Me the Reason was one of his most successful albums. Its title song appeared in the film Ruthless People, and it also includes \"Stop to Love\" and \"So Amazing\"."
   },
   {
+    "id": "prince-parade",
+    "title": "Parade",
+    "artist": "Prince",
+    "releaseDate": "1986",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Prince was an American singer and multi-instrumentalist from Minneapolis. Parade was the soundtrack to Under the Cherry Moon, a black-and-white film he directed and starred in. It was the last album credited with his band the Revolution and includes \"Kiss\", a number-one hit in America."
+  },
+  {
     "id": "freddie-jackson-rock-me-tonight",
     "title": "Rock Me Tonight",
     "artist": "Freddie Jackson",
@@ -20457,6 +20577,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ray Parker Jr. is an American guitarist, singer and producer from Detroit who played guitar for Stevie Wonder and other stars before leading his own band Raydio. A Woman Needs Love has smooth, catchy soul and pop songs. Its title track was a big hit, and he later wrote and sang the theme for Ghostbusters."
+  },
+  {
+    "id": "prince-controversy",
+    "title": "Controversy",
+    "artist": "Prince",
+    "releaseDate": "1981",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Prince was an American singer, songwriter and multi-instrumentalist from Minneapolis. Controversy, his fourth album, mixes funk, rock and new wave with lyrics about sex, religion and politics. He played almost all the instruments himself, and the title song asks listeners about the rumors and questions surrounding him."
   },
   {
     "id": "the-isley-brothers-the-isley-brothers-go-all-the-way",
