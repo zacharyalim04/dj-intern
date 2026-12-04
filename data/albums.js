@@ -40339,6 +40339,16 @@ window.DJ_ALBUMS = [
     "history": "Rivers of Nihil are a band from Reading, Pennsylvania, who planned four albums around the four seasons. Where Owls Know My Name is their autumn album, mixing technical death metal with saxophone, jazz and prog rock. Critics named it one of the best metal albums of the year."
   },
   {
+    "id": "sleep-the-sciences",
+    "title": "The Sciences",
+    "artist": "Sleep",
+    "releaseDate": "2018",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sleep are an American stoner metal band from San Jose, California, famous for their very slow, very heavy riffs about marijuana. The Sciences was released as a surprise on April 20, 2018, their first album in many years. Its fuzzy, monstrous riffs showed they had lost none of their power."
+  },
+  {
     "id": "bell-witch-mirror-reaper",
     "title": "Mirror Reaper",
     "artist": "Bell Witch",
@@ -40739,6 +40749,16 @@ window.DJ_ALBUMS = [
     "history": "Halestorm are a hard rock band from Pennsylvania led by singer and guitarist Lzzy Hale and her brother Arejay on drums. Their second album includes \"Love Bites (So Do I)\", which won a Grammy for Best Hard Rock/Metal Performance, making them the first female-fronted band to win that award."
   },
   {
+    "id": "deftones-koi-no-yokan",
+    "title": "Koi No Yokan",
+    "artist": "Deftones",
+    "releaseDate": "2012",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Deftones are an American alternative metal band from Sacramento, led by singer Chino Moreno. Koi No Yokan, a Japanese phrase about the feeling of love to come, mixes crushing, heavy guitars with dreamy, shoegaze-like atmospheres. It includes \"Tempest\" and \"Rosemary\" and is one of their most praised albums."
+  },
+  {
     "id": "trivium-in-waves",
     "title": "In Waves",
     "artist": "Trivium",
@@ -40887,6 +40907,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Watain are a Swedish black metal band from Uppsala, known for intense, ritual-like live shows with fire and animal remains. Lawless Darkness has long, epic songs with fast black metal and melodic guitar leads, ending with the nearly fifteen-minute \"Waters of Ain\". It brought them to a much wider audience."
+  },
+  {
+    "id": "high-on-fire-snakes-for-the-divine",
+    "title": "Snakes for the Divine",
+    "artist": "High on Fire",
+    "releaseDate": "2010",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "High on Fire are an American metal band from Oakland, California, led by Matt Pike, formerly of Sleep. Snakes for the Divine has fast, heavy riffs that mix doom, thrash and Motörhead-style rock with lyrics full of mythology and strange theories. Its title track is one of their best-known songs."
+  },
+  {
+    "id": "alcest-ecailles-de-lune",
+    "title": "Écailles de lune",
+    "artist": "Alcest",
+    "releaseDate": "2010",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Alcest are a French band from Bagnols-sur-Cèze led by Neige, who mixes black metal with shoegaze. Écailles de lune, meaning moon scales, has long, dreamy songs that move from gentle, shimmering guitars to harsh shrieks and back. It helped create the blackgaze style that later influenced Deafheaven."
   },
   {
     "id": "baroness-blue-record",
@@ -41059,6 +41099,26 @@ window.DJ_ALBUMS = [
     "history": "Metallica are an American heavy metal band from Los Angeles, later based in San Francisco, and among the best-selling bands in history. Death Magnetic, produced by Rick Rubin, returned to the long, complex thrash songs and guitar solos of their 1980s albums. Fans welcomed the comeback, though its very loud mastering drew complaints."
   },
   {
+    "id": "gojira-the-way-of-all-flesh",
+    "title": "The Way of All Flesh",
+    "artist": "Gojira",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gojira are a French metal band from Bayonne, led by brothers Joe and Mario Duplantier, known for crushing, technical riffs and lyrics about nature and the environment. The Way of All Flesh deals with death and the cycle of life. Its huge, rhythmic sound helped them break through internationally."
+  },
+  {
+    "id": "meshuggah-obzen",
+    "title": "ObZen",
+    "artist": "Meshuggah",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Meshuggah are a Swedish metal band from Umeå, famous for complex, rhythmic riffs played on low-tuned guitars that helped create the djent style. ObZen includes \"Bleed\", a song built on a relentless, extremely difficult drum and guitar pattern. It is often named one of their best and most accessible albums."
+  },
+  {
     "id": "wolves-in-the-throne-room-two-hunters",
     "title": "Two Hunters",
     "artist": "Wolves in the Throne Room",
@@ -41149,6 +41209,16 @@ window.DJ_ALBUMS = [
     "history": "Machine Head are an American metal band from Oakland, California, led by singer and guitarist Robb Flynn. The Blackening has long, complex songs mixing thrash with groove metal and anger at war and religion. It won wide praise and was named album of the year by several metal magazines."
   },
   {
+    "id": "electric-wizard-witchcult-today",
+    "title": "Witchcult Today",
+    "artist": "Electric Wizard",
+    "releaseDate": "2007",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Electric Wizard are an English doom metal band from Dorset, known for extremely heavy, fuzzy riffs and themes from horror films and the occult. Witchcult Today was recorded with old, vintage equipment and has a slightly warmer sound than their earlier albums. It is one of their most popular records."
+  },
+  {
     "id": "mastodon-blood-mountain",
     "title": "Blood Mountain",
     "artist": "Mastodon",
@@ -41227,6 +41297,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ahab are a German funeral doom band named after the captain in Herman Melville's novel Moby-Dick. The Call of the Wretched Sea is a concept album based on the book, with extremely slow, crushing riffs, deep growls and haunting clean singing. Its sense of vast, dark ocean depths made it a modern funeral doom classic."
+  },
+  {
+    "id": "tool-10-000-days",
+    "title": "10,000 Days",
+    "artist": "Tool",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tool are an American progressive metal band from Los Angeles, famous for long, complex songs and dark, surreal art. 10,000 Days includes the two-part title song, written about singer Maynard James Keenan's mother, who was paralyzed for many years. It debuted at number one in America and won a Grammy for its packaging."
+  },
+  {
+    "id": "agalloch-ashes-against-the-grain",
+    "title": "Ashes Against the Grain",
+    "artist": "Agalloch",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Agalloch were an American metal band from Portland, Oregon, who mixed black metal, doom, folk and post-rock. Ashes Against the Grain has long, atmospheric songs with layered guitars, clean and harsh vocals and themes of nature and loss. It is seen as a key album of atmospheric metal in America."
   },
   {
     "id": "bullet-for-my-valentine-the-poison",
@@ -41617,6 +41707,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Epica are a Dutch symphonic metal band founded by guitarist Mark Jansen after he left After Forever. The Phantom Agony was their debut album, with singer Simone Simons, a full choir and orchestral arrangements alongside heavy guitars and growls. The band grew into one of the biggest names in symphonic metal."
+  },
+  {
+    "id": "opeth-damnation",
+    "title": "Damnation",
+    "artist": "Opeth",
+    "releaseDate": "2003",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Opeth are a Swedish progressive metal band from Stockholm led by Mikael Åkerfeldt. Damnation is a completely soft album, with no growls or heavy guitars, inspired by 1970s progressive rock, with Mellotron and gentle, sad melodies. It was recorded alongside the heavy album Deliverance and produced with Steven Wilson."
   },
   {
     "id": "agalloch-the-mantle",
@@ -42119,6 +42219,16 @@ window.DJ_ALBUMS = [
     "history": "Tristania were a Norwegian gothic metal band from Stavanger who mixed operatic female vocals, growls and choirs with symphonic keyboards and heavy guitars. Beyond the Veil was their second album and is often seen as their best, with dramatic, layered songs that helped shape the symphonic gothic metal style."
   },
   {
+    "id": "neurosis-times-of-grace",
+    "title": "Times of Grace",
+    "artist": "Neurosis",
+    "releaseDate": "1999",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Neurosis are an American band from Oakland, California, who began as a hardcore punk band and helped create post-metal. Times of Grace was recorded by Steve Albini and is huge, slow and heavy, with tribal drums, strings and bagpipes. It was designed to be played together with Grace, a separate ambient album by their side project Tribes of Neurot."
+  },
+  {
     "id": "korn-follow-the-leader",
     "title": "Follow the Leader",
     "artist": "Korn",
@@ -42347,6 +42457,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Gorgoroth are a Norwegian black metal band from Bergen, named after a place in J.R.R. Tolkien's The Lord of the Rings. Under the Sign of Hell was their third album, with very fast, raw and aggressive black metal and shrieking vocals. It is seen as one of their most important records of the 1990s Norwegian scene."
+  },
+  {
+    "id": "emperor-anthems-to-the-welkin-at-dusk",
+    "title": "Anthems to the Welkin at Dusk",
+    "artist": "Emperor",
+    "releaseDate": "1997",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Emperor were a Norwegian black metal band from Notodden, led by Ihsahn and Samoth. Anthems to the Welkin at Dusk is a fast, complex and grand album with swirling guitars, keyboards and choirs, often called symphonic black metal. It is regarded as one of the greatest black metal albums ever made."
   },
   {
     "id": "type-o-negative-october-rust",
