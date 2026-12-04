@@ -27459,6 +27459,16 @@ window.DJ_ALBUMS = [
     "history": "Pete Namlook was a German ambient producer who ran the label FAX, and Klaus Schulze was a German synthesizer pioneer and early member of Tangerine Dream. The Dark Side of the Moog was the first in a long series of collaborations, with titles that play on Pink Floyd album names, made of long, spacey synthesizer improvisations."
   },
   {
+    "id": "orbital-snivilisation",
+    "title": "Snivilisation",
+    "artist": "Orbital",
+    "releaseDate": "1994",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Orbital are an English electronic duo from Kent, made up of brothers Phil and Paul Hartnoll, named after the M25 orbital motorway that ravers drove around to find parties. Snivilisation mixes techno with ambient and darker, political themes about modern life. It includes the long, emotional \"Are We Here?\"."
+  },
+  {
     "id": "orbital-orbital-2",
     "title": "Orbital 2",
     "artist": "Orbital",
@@ -27567,6 +27577,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Irresistible Force is the alias of Mixmaster Morris, an English DJ famous for his ambient chill-out room sets in the early 1990s. Flying High was his debut album and mixes soft beats, floating synths and dreamy samples. It became a key record of the ambient house scene that grew around rave culture."
+  },
+  {
+    "id": "the-orb-u-f-orb",
+    "title": "U.F.Orb",
+    "artist": "The Orb",
+    "releaseDate": "1992",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Orb are an English electronic group led by Alex Paterson, famous for ambient house. U.F.Orb is full of long, spacey, dubby tracks with strange samples and slow beats, and it surprisingly reached number one on the British album chart. It includes \"Blue Room\", a forty-minute single that also became a hit."
   },
   {
     "id": "massive-attack-blue-lines",
@@ -28039,6 +28059,16 @@ window.DJ_ALBUMS = [
     "history": "John Foxx is an English singer and the founder of Ultravox. Metamatic, his first solo album after leaving the band, is cold, minimal synth-pop about cities, machines and loneliness. Songs like \"Underpass\" made it a key album of early 1980s electronic music."
   },
   {
+    "id": "moebius-and-plank-rastakraut-pasta",
+    "title": "Rastakraut Pasta",
+    "artist": "Moebius & Plank",
+    "releaseDate": "1980",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dieter Moebius was a member of the German electronic duos Cluster and Harmonia, and Conny Plank was the famous producer behind Kraftwerk, Neu! and many others. Rastakraut Pasta mixes electronic sounds with dub reggae influences, bubbling bass and playful rhythms. It is a quirky, fun gem of late krautrock."
+  },
+  {
     "id": "yellow-magic-orchestra-solid-state-survivor",
     "title": "Solid State Survivor",
     "artist": "Yellow Magic Orchestra",
@@ -28129,6 +28159,16 @@ window.DJ_ALBUMS = [
     "history": "Michael Hoenig is a German composer who played in Agitation Free and toured with Tangerine Dream. Departure from the Northern Wasteland is built on shimmering, repeating sequencer patterns and slow synthesizer textures. It became a cult classic of the Berlin School of electronic music."
   },
   {
+    "id": "riechmann-wunderbar",
+    "title": "Wunderbar",
+    "artist": "Riechmann",
+    "releaseDate": "1978",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Riechmann was the project of Wolfgang Riechmann, a German musician from Düsseldorf who played in early bands with members of Kraftwerk and Neu!. Wunderbar is a gentle, melodic synthesizer album with soft rhythms and dreamy moods. He was killed shortly before its release, and it later became a cult favorite."
+  },
+  {
     "id": "kraftwerk-trans-europe-express",
     "title": "Trans-Europe Express",
     "artist": "Kraftwerk",
@@ -28189,6 +28229,16 @@ window.DJ_ALBUMS = [
     "history": "Space were a French electronic group led by Didier Marouani, who performed in astronaut costumes and helmets. Magic Fly mixes disco rhythms with spacey synthesizer melodies. Its title track became a big hit across Europe and helped launch space disco."
   },
   {
+    "id": "michael-rother-flammende-herzen",
+    "title": "Flammende Herzen",
+    "artist": "Michael Rother",
+    "releaseDate": "1977",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Michael Rother is a German guitarist from Hamburg who played in Neu! and Harmonia and briefly in an early Kraftwerk lineup. Flammende Herzen was his first solo album, made with drummer Jaki Liebezeit of Can and producer Conny Plank. Its gentle, chiming guitars and steady beats sold very well in Germany."
+  },
+  {
     "id": "jean-michel-jarre-oxygene",
     "title": "Oxygène",
     "artist": "Jean-Michel Jarre",
@@ -28219,6 +28269,16 @@ window.DJ_ALBUMS = [
     "history": "Louis and Bebe Barron were an American couple who built their own electronic circuits and recorded the strange sounds they made. Their music for the 1956 science fiction film Forbidden Planet was the first film score made entirely with electronics. The soundtrack album was finally released twenty years later, in 1976."
   },
   {
+    "id": "la-dusseldorf-la-dusseldorf",
+    "title": "La Düsseldorf",
+    "artist": "La Düsseldorf",
+    "releaseDate": "1976",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "La Düsseldorf were a German band from Düsseldorf led by drummer Klaus Dinger after he left Neu!. Their debut album mixes the steady motorik beat with layers of guitars, keyboards and chanted vocals, producing a joyful, euphoric sound. David Bowie praised them as a big influence."
+  },
+  {
     "id": "kraftwerk-radio-activity",
     "title": "Radio-Activity",
     "artist": "Kraftwerk",
@@ -28237,6 +28297,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Klaus Schulze was a German musician who played drums for Tangerine Dream and Ash Ra Tempel before turning to synthesizers. Timewind consists of two long, slowly evolving pieces, one dedicated to the composer Richard Wagner. It influenced ambient and trance music."
+  },
+  {
+    "id": "vangelis-heaven-and-hell",
+    "title": "Heaven and Hell",
+    "artist": "Vangelis",
+    "releaseDate": "1975",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vangelis was a Greek composer and synthesizer player who later won an Oscar for the score of Chariots of Fire. Heaven and Hell mixes synthesizers, choirs and classical ideas into two long, dramatic pieces. Part of it became famous as the theme for Carl Sagan's TV series Cosmos."
+  },
+  {
+    "id": "tangerine-dream-rubycon",
+    "title": "Rubycon",
+    "artist": "Tangerine Dream",
+    "releaseDate": "1975",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tangerine Dream were a German electronic band from Berlin led by Edgar Froese. Rubycon is made of two long pieces of swirling sequencer patterns, Mellotron choirs and deep, dark drones. It followed their breakthrough Phaedra and reached the top twenty in Britain, a big success for such strange music."
   },
   {
     "id": "tangerine-dream-phaedra",
