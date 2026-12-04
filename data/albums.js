@@ -37049,6 +37049,16 @@ window.DJ_ALBUMS = [
     "history": "Rhiannon Giddens is an American singer and banjo player from North Carolina who co-founded the Carolina Chocolate Drops. Tomorrow Is My Turn, her first solo album, was produced by T Bone Burnett. She sings songs made famous by women like Nina Simone, Dolly Parton and Odetta, in folk, blues, gospel and country styles."
   },
   {
+    "id": "kacey-musgraves-pageant-material",
+    "title": "Pageant Material",
+    "artist": "Kacey Musgraves",
+    "releaseDate": "2015",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kacey Musgraves is an American country singer-songwriter from Golden, Texas. Pageant Material, her second major-label album, mixes classic country sounds with witty lyrics about small-town life and being yourself. It includes \"Biscuits\" and \"Dime Store Cowgirl\" and debuted at number one on the country chart."
+  },
+  {
     "id": "sam-hunt-montevallo",
     "title": "Montevallo",
     "artist": "Sam Hunt",
@@ -37969,6 +37979,26 @@ window.DJ_ALBUMS = [
     "history": "Patty Loveless is an American country singer from Kentucky, the daughter of a coal miner and a distant cousin of Loretta Lynn. Mountain Soul was a return to the bluegrass and Appalachian music of her childhood, with acoustic instruments and traditional songs. Critics praised it as one of her best records."
   },
   {
+    "id": "alison-krauss-and-union-station-new-favorite",
+    "title": "New Favorite",
+    "artist": "Alison Krauss & Union Station",
+    "releaseDate": "2001",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Alison Krauss is an American bluegrass singer and fiddler from Illinois who leads the band Union Station. New Favorite mixes bluegrass with gentle folk and pop songs, with vocals shared with guitarist Dan Tyminski. It won the Grammy for Best Bluegrass Album and includes \"The Lucky One\"."
+  },
+  {
+    "id": "dolly-parton-little-sparrow",
+    "title": "Little Sparrow",
+    "artist": "Dolly Parton",
+    "releaseDate": "2001",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dolly Parton is an American country singer, songwriter and actress from Tennessee. Little Sparrow was the second of her bluegrass albums for the Sugar Hill label, mixing mountain music with her own songs. It includes a bluegrass cover of Collective Soul's \"Shine\", which won a Grammy."
+  },
+  {
     "id": "emmylou-harris-red-dirt-girl",
     "title": "Red Dirt Girl",
     "artist": "Emmylou Harris",
@@ -38189,6 +38219,16 @@ window.DJ_ALBUMS = [
     "history": "Bob Dylan is an American singer and songwriter from Minnesota. Time Out of Mind was produced by Daniel Lanois and is dark, moody and bluesy, with songs about aging, lost love and mortality. It includes \"Make You Feel My Love\", later covered by Adele, and won the Grammy for Album of the Year."
   },
   {
+    "id": "steve-earle-el-corazon",
+    "title": "El Corazón",
+    "artist": "Steve Earle",
+    "releaseDate": "1997",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Steve Earle is an American singer-songwriter from Texas who mixes country, rock and folk. El Corazón was one of the albums made after his comeback from addiction and prison in the mid-1990s. It moves between bluegrass, rock and folk, and features guests including Emmylou Harris and the Del McCoury Band."
+  },
+  {
     "id": "leann-rimes-blue",
     "title": "Blue",
     "artist": "LeAnn Rimes",
@@ -38307,6 +38347,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Johnny Cash was an American country singer from Arkansas, known as the Man in Black. American Recordings was the first of his albums produced by Rick Rubin and features only his voice and acoustic guitar, with songs old and new, including some recorded live. It revived his career and introduced him to younger listeners."
+  },
+  {
+    "id": "iris-dement-my-life",
+    "title": "My Life",
+    "artist": "Iris DeMent",
+    "releaseDate": "1994",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Iris DeMent is an American folk and country singer-songwriter born in Arkansas. My Life, her second album, is a quiet, personal record that she dedicated to her father, who had died. Its plain, honest songs about family and loss were nominated for a Grammy for Best Contemporary Folk Album."
   },
   {
     "id": "nanci-griffith-other-voices-other-rooms",
@@ -38429,6 +38479,16 @@ window.DJ_ALBUMS = [
     "history": "John Michael Montgomery is an American country singer from Kentucky. Life's a Dance was his debut album and includes the title song and \"I Love the Way You Love Me\", a romantic ballad that became a number-one hit and a wedding favorite. The album sold millions and made him a major 1990s country star."
   },
   {
+    "id": "lucinda-williams-sweet-old-world",
+    "title": "Sweet Old World",
+    "artist": "Lucinda Williams",
+    "releaseDate": "1992",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lucinda Williams is an American singer-songwriter from Lake Charles, Louisiana. Sweet Old World mixes country, folk and rock with emotional songs about death, loss and love. Its title song was later recorded by Emmylou Harris, and it includes a cover of Nick Drake's \"Which Will\"."
+  },
+  {
     "id": "reba-mcentire-for-my-broken-heart",
     "title": "For My Broken Heart",
     "artist": "Reba McEntire",
@@ -38527,6 +38587,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Tracy Lawrence is an American country singer from Texas, raised in Arkansas, known for his traditional honky-tonk sound. Shortly before his debut album came out, he was shot several times during a robbery and survived. The title song of Sticks and Stones became a number-one hit, launching his long career."
+  },
+  {
+    "id": "john-prine-the-missing-years",
+    "title": "The Missing Years",
+    "artist": "John Prine",
+    "releaseDate": "1991",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Prine was an American singer-songwriter from Maywood, Illinois, loved for his funny and touching lyrics. The Missing Years was released on his own label, Oh Boy Records, and produced by Howie Epstein of Tom Petty's Heartbreakers. It won the Grammy for Best Contemporary Folk Album and features guests like Bruce Springsteen."
   },
   {
     "id": "garth-brooks-no-fences",
@@ -38999,6 +39069,16 @@ window.DJ_ALBUMS = [
     "history": "Juice Newton is an American singer from New Jersey who mixed country and pop. Juice was her breakthrough album and went platinum. It includes her versions of \"Angel of the Morning\" and \"Queen of Hearts\", and \"The Sweetest Thing (I've Ever Known)\", which became a number-one country hit."
   },
   {
+    "id": "george-strait-strait-country",
+    "title": "Strait Country",
+    "artist": "George Strait",
+    "releaseDate": "1981",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "George Strait is an American country singer from Texas, often called the King of Country. Strait Country was his debut album, bringing back a traditional honky-tonk and western swing sound at a time when country was becoming more pop. It includes his first hit, \"Unwound\"."
+  },
+  {
     "id": "george-jones-i-am-what-i-am",
     "title": "I Am What I Am",
     "artist": "George Jones",
@@ -39057,6 +39137,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Terry Allen is a painter, sculptor and songwriter from Lubbock, Texas. Lubbock (On Everything) is a double album of funny, sharp country songs about small-town Texas life, art and religion. It was recorded with the Panhandle Mystery Band, and it is now considered a classic of alternative country."
+  },
+  {
+    "id": "merle-haggard-serving-190-proof",
+    "title": "Serving 190 Proof",
+    "artist": "Merle Haggard",
+    "releaseDate": "1979",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Merle Haggard was an American country singer and songwriter from Oildale, California. Serving 190 Proof is a personal, reflective album about middle age, regret and loneliness. It includes \"Red Bandana\" and \"Footlights\", in which he sings about the struggles of being a performer."
   },
   {
     "id": "kenny-rogers-the-gambler",
@@ -39459,6 +39549,16 @@ window.DJ_ALBUMS = [
     "history": "Willie Nelson is an American country singer and songwriter from Abbott, Texas, a leader of the outlaw country movement. Phases and Stages is a concept album about a divorce, with the first side told from the wife's view and the second from the husband's. It was recorded at Muscle Shoals with producer Jerry Wexler."
   },
   {
+    "id": "george-jones-the-grand-tour",
+    "title": "The Grand Tour",
+    "artist": "George Jones",
+    "releaseDate": "1974",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "George Jones was an American country singer from Texas, often called one of the greatest voices in country music. The Grand Tour was produced by Billy Sherrill, and its title song, about a man showing visitors around the home his wife left, became a number-one country hit."
+  },
+  {
     "id": "waylon-jennings-honky-tonk-heroes",
     "title": "Honky Tonk Heroes",
     "artist": "Waylon Jennings",
@@ -39557,6 +39657,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "B.W. Stevenson was an American singer and songwriter from Dallas, part of the 1970s Austin music scene. My Maria includes the title song, a bright, soaring love song that became a top-ten pop hit. More than twenty years later, Brooks & Dunn took a new version of the song to number one on the country chart."
+  },
+  {
+    "id": "willie-nelson-shotgun-willie",
+    "title": "Shotgun Willie",
+    "artist": "Willie Nelson",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Willie Nelson is an American country singer and songwriter from Abbott, Texas. Shotgun Willie was his first album for Atlantic Records, recorded in New York, after he left Nashville and moved back to Texas. Its rough, relaxed sound helped start the outlaw country movement."
   },
   {
     "id": "nick-drake-pink-moon",
@@ -40239,6 +40349,16 @@ window.DJ_ALBUMS = [
     "history": "Townes Van Zandt was an American singer and songwriter from Texas, one of the most admired songwriters in country and folk. Our Mother the Mountain was his second album, with dark, poetic songs like \"Kathleen\" and \"Snake Mountain Blues\". He was little known in his lifetime but hugely influential."
   },
   {
+    "id": "leonard-cohen-songs-from-a-room",
+    "title": "Songs from a Room",
+    "artist": "Leonard Cohen",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Leonard Cohen was a Canadian poet and singer-songwriter from Montreal. Songs from a Room was his second album, recorded in Nashville with producer Bob Johnston in a sparse, simple style. It opens with \"Bird on the Wire\", one of his most famous and most covered songs, and includes \"Story of Isaac\"."
+  },
+  {
     "id": "glen-campbell-wichita-lineman",
     "title": "Wichita Lineman",
     "artist": "Glen Campbell",
@@ -40307,6 +40427,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Elyse Weinberg is a singer-songwriter who was part of the folk scenes of Toronto and Los Angeles in the 1960s. Her debut Elyse is moody, dark folk rock with her husky voice. It sold poorly when the label folded, but it was later reissued and found an audience of folk collectors."
+  },
+  {
+    "id": "bobbie-gentry-the-delta-sweete",
+    "title": "The Delta Sweete",
+    "artist": "Bobbie Gentry",
+    "releaseDate": "1968",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bobbie Gentry is an American singer-songwriter from Mississippi, famous for \"Ode to Billie Joe\". The Delta Sweete is a loose concept album about life in the American South, mixing country, soul, blues and pop. It includes \"Okolona River Bottom Band\" and a cover of \"Tobacco Road\"."
   },
   {
     "id": "leonard-cohen-songs-of-leonard-cohen",
