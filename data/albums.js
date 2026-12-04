@@ -22039,6 +22039,16 @@ window.DJ_ALBUMS = [
     "history": "Stevie Wonder is an American singer and multi-instrumentalist from Michigan, blind since infancy. In Square Circle is a polished 1980s album made with synthesizers and drum machines. It includes \"Part-Time Lover\", a number-one hit in America, and \"Overjoyed\", and won a Grammy."
   },
   {
+    "id": "morris-day-color-of-success",
+    "title": "Color of Success",
+    "artist": "Morris Day",
+    "releaseDate": "1985",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Morris Day is an American singer from Minneapolis, the leader of the band the Time, made famous in Prince's film Purple Rain. Color of Success was his first solo album after leaving the Time. It includes \"The Oak Tree\", a funky dance song in his playful, cocky style."
+  },
+  {
     "id": "chaka-khan-i-feel-for-you",
     "title": "I Feel for You",
     "artist": "Chaka Khan",
@@ -22269,6 +22279,26 @@ window.DJ_ALBUMS = [
     "history": "Marvin Gaye was an American soul singer from Washington, D.C. In Our Lifetime was his last album for Motown, finished while he lived in London and released without his approval. It is a concept album about good and evil, love and death, and includes \"Praise\" and \"Heavy Love Affair\"."
   },
   {
+    "id": "earth-wind-and-fire-raise",
+    "title": "Raise!",
+    "artist": "Earth, Wind & Fire",
+    "releaseDate": "1981",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Earth, Wind & Fire are an American band from Chicago. Raise! has a sleek, modern funk and dance sound with early drum machines. It includes \"Let's Groove\", one of their biggest hits, famous for its robotic vocals and early music video."
+  },
+  {
+    "id": "roger-the-many-facets-of-roger",
+    "title": "The Many Facets of Roger",
+    "artist": "Roger",
+    "releaseDate": "1981",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Roger Troutman was an American musician from Hamilton, Ohio, and leader of the funk band Zapp, famous for using the talk box. The Many Facets of Roger was his debut solo album. It includes his talk-box version of \"I Heard It Through the Grapevine\", which reached number one on the R&B chart."
+  },
+  {
     "id": "the-isley-brothers-the-isley-brothers-go-all-the-way",
     "title": "The Isley Brothers Go All the Way",
     "artist": "The Isley Brothers",
@@ -22469,6 +22499,16 @@ window.DJ_ALBUMS = [
     "history": "Prince was an American singer and multi-instrumentalist from Minneapolis. His self-titled second album was his breakthrough, with catchy funk, disco and soft rock songs. It includes \"I Wanna Be Your Lover\", which reached number one on the R&B chart, and \"I Feel for You\", later a big hit for Chaka Khan."
   },
   {
+    "id": "chic-risque",
+    "title": "Risqué",
+    "artist": "Chic",
+    "releaseDate": "1979",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chic were an American band from New York led by guitarist Nile Rodgers and bassist Bernard Edwards. Risqué includes \"Good Times\", whose bass line was used in the Sugarhill Gang's \"Rapper's Delight\", one of the first hip-hop hits. It also includes \"My Forbidden Lover\"."
+  },
+  {
     "id": "marvin-gaye-here-my-dear",
     "title": "Here, My Dear",
     "artist": "Marvin Gaye",
@@ -22579,6 +22619,16 @@ window.DJ_ALBUMS = [
     "history": "Prince was an American singer and multi-instrumentalist from Minneapolis. For You was his debut album, released when he was nineteen. He wrote, produced, arranged and played every instrument on it himself. It includes \"Soft and Wet\", his first single, which reached the R&B top twenty."
   },
   {
+    "id": "funkadelic-one-nation-under-a-groove",
+    "title": "One Nation Under a Groove",
+    "artist": "Funkadelic",
+    "releaseDate": "1978",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Funkadelic were an American funk-rock band led by George Clinton, part of the Parliament-Funkadelic collective. One Nation Under a Groove mixes funk with heavy rock guitar. Its title song spent six weeks at number one on the R&B chart, and the album was their most successful."
+  },
+  {
     "id": "ann-sexton-the-beginning",
     "title": "The Beginning",
     "artist": "Ann Sexton",
@@ -22677,6 +22727,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Al Green is an American soul singer from Arkansas who became a pastor in Memphis. The Belle Album was the first album he produced himself after leaving producer Willie Mitchell. He plays guitar on it, and its songs are about the pull between his love of God and earthly love."
+  },
+  {
+    "id": "parliament-funkentelechy-vs-the-placebo-syndrome",
+    "title": "Funkentelechy vs. the Placebo Syndrome",
+    "artist": "Parliament",
+    "releaseDate": "1977",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Parliament were an American funk band led by George Clinton, part of the Parliament-Funkadelic collective. Funkentelechy vs. the Placebo Syndrome is a concept album about Star Child fighting Sir Nose D'Voidoffunk, who refuses to dance. It includes \"Flash Light\", famous for Bernie Worrell's synthesizer bass line."
+  },
+  {
+    "id": "bootsy-s-rubber-band-ahh-the-name-is-bootsy-baby",
+    "title": "Ahh... The Name Is Bootsy, Baby!",
+    "artist": "Bootsy's Rubber Band",
+    "releaseDate": "1977",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bootsy Collins is an American bassist from Cincinnati who played with James Brown and Parliament-Funkadelic. Ahh... The Name Is Bootsy, Baby! is a playful funk album with his star-shaped bass and cartoonish characters. It reached number one on the R&B album chart."
   },
   {
     "id": "stevie-wonder-songs-in-the-key-of-life",
@@ -22807,6 +22877,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Manhattans were an American soul vocal group from New Jersey, known for smooth harmonies and the deep spoken passages of Winfred \"Blue\" Lovett. This album includes \"Kiss and Say Goodbye\", a sad farewell ballad written by Lovett, which became a number-one hit in America and many other countries."
+  },
+  {
+    "id": "earth-wind-and-fire-spirit",
+    "title": "Spirit",
+    "artist": "Earth, Wind & Fire",
+    "releaseDate": "1976",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Earth, Wind & Fire are an American band from Chicago led by Maurice White. Spirit was dedicated to producer and arranger Charles Stepney, who died during its making. It includes \"Getaway\" and \"Saturday Nite\", and its cover shows the band in shining white costumes in front of pyramids."
   },
   {
     "id": "parliament-mothership-connection",
@@ -22947,6 +23027,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Isley Brothers are an American family band from Cincinnati, Ohio, who have made music for over sixty years. The Heat Is On has one side of hard funk and one side of slow soul ballads. It includes \"Fight the Power\" and became their first number-one album in America."
+  },
+  {
+    "id": "earth-wind-and-fire-gratitude",
+    "title": "Gratitude",
+    "artist": "Earth, Wind & Fire",
+    "releaseDate": "1975",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Earth, Wind & Fire are an American band from Chicago led by Maurice White, mixing soul, funk, jazz and African music. Gratitude is mostly a live album recorded on tour, with a few new studio songs. It reached number one in America and includes the studio song \"Sing a Song\"."
+  },
+  {
+    "id": "ohio-players-honey",
+    "title": "Honey",
+    "artist": "Ohio Players",
+    "releaseDate": "1975",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ohio Players were an American funk band from Dayton, Ohio, famous for their sexy album covers. Honey includes \"Love Rollercoaster\", a number-one hit in America, and \"Fopp\". Its cover photo shows a model covered in honey, and it is one of the classic funk albums of the 1970s."
   },
   {
     "id": "labelle-nightbirds",
@@ -23117,6 +23217,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Commodores were an American funk and soul band from Tuskegee, Alabama, with singer Lionel Richie. Machine Gun was their debut album for Motown. Its title track is a funky instrumental played on clavinet that became a hit and was later used in films like Boogie Nights."
+  },
+  {
+    "id": "average-white-band-awb",
+    "title": "AWB",
+    "artist": "Average White Band",
+    "releaseDate": "1974",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Average White Band are a Scottish funk and soul band from Dundee. AWB, also known as the White Album, was produced by Arif Mardin and made them famous in America. It includes \"Pick Up the Pieces\", an instrumental that reached number one in America."
   },
   {
     "id": "marvin-gaye-let-s-get-it-on",
