@@ -32539,6 +32539,16 @@ window.DJ_ALBUMS = [
     "history": "Field Music are an English band from Sunderland, led by brothers David and Peter Brewis. Plumb is a short, tightly packed album with fifteen songs that switch quickly between ideas, mixing art rock, prog and power pop. It was nominated for the Mercury Prize and won praise for its clever, tricky arrangements."
   },
   {
+    "id": "grizzly-bear-shields",
+    "title": "Shields",
+    "artist": "Grizzly Bear",
+    "releaseDate": "2012",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grizzly Bear are an American indie rock band from Brooklyn, New York, with two singers, Ed Droste and Daniel Rossen. Shields, their fourth album, is a richly arranged record with stormy guitars and layered harmonies. It was written more collaboratively than before and includes \"Yet Again\" and \"Sleeping Ute\"."
+  },
+  {
     "id": "real-estate-days",
     "title": "Days",
     "artist": "Real Estate",
@@ -32819,6 +32829,16 @@ window.DJ_ALBUMS = [
     "history": "Everything Everything are an English band from Manchester led by singer Jonathan Higgs, known for his high falsetto. Man Alive mixes indie rock, R&B and pop with jerky rhythms and strange, clever lyrics. It includes \"MY KZ, UR BF\" and was nominated for the Mercury Prize."
   },
   {
+    "id": "vampire-weekend-contra",
+    "title": "Contra",
+    "artist": "Vampire Weekend",
+    "releaseDate": "2010",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Vampire Weekend are an American indie rock band formed at Columbia University in New York. Contra, their second album, mixes African guitar styles, reggae and electronic sounds with clever lyrics. It debuted at number one on the Billboard 200 and includes \"Cousins\" and \"Giving Up the Gun\"."
+  },
+  {
     "id": "the-xx-xx",
     "title": "xx",
     "artist": "The xx",
@@ -33009,6 +33029,16 @@ window.DJ_ALBUMS = [
     "history": "We Were Promised Jetpacks are a Scottish indie rock band from Edinburgh, known for loud, driving guitars and singer Adam Thompson's strong Scottish accent. These Four Walls was their debut album, released by Fat Cat Records, and includes \"Quiet Little Voices\", their best-known song. It made them favorites of the indie blog scene."
   },
   {
+    "id": "arctic-monkeys-humbug",
+    "title": "Humbug",
+    "artist": "Arctic Monkeys",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Arctic Monkeys are an English rock band from Sheffield led by Alex Turner. Humbug, their third album, was partly recorded in the California desert with Josh Homme of Queens of the Stone Age. Its darker, heavier, psychedelic sound was a big change from their fast early songs, and it includes \"Crying Lightning\"."
+  },
+  {
     "id": "vampire-weekend-vampire-weekend",
     "title": "Vampire Weekend",
     "artist": "Vampire Weekend",
@@ -33107,6 +33137,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Glasvegas are a Scottish band from Glasgow led by singer James Allan, who sings in a strong Glaswegian accent. Their debut mixes 1950s rock and roll and girl-group sounds with huge walls of guitar noise, and sad songs about poverty and family. It was nominated for the Mercury Prize."
+  },
+  {
+    "id": "tv-on-the-radio-dear-science",
+    "title": "Dear Science",
+    "artist": "TV on the Radio",
+    "releaseDate": "2008",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "TV on the Radio are an American band from Brooklyn, New York, with singers Tunde Adebimpe and Kyp Malone and producer Dave Sitek. Dear Science mixes rock, funk, soul and electronic music with horns and strings. It was named album of the year by several magazines and includes \"Golden Age\"."
   },
   {
     "id": "radiohead-in-rainbows",
@@ -33259,6 +33299,16 @@ window.DJ_ALBUMS = [
     "history": "Gruff Rhys is a Welsh singer and songwriter from Bethesda, the leader of Super Furry Animals. Candylion was his second solo album and is gentle, playful and folk-pop, with songs in English, Welsh and Spanish. It includes the fourteen-minute \"Skylon!\", a story song about a passenger who stops a bomb on a plane."
   },
   {
+    "id": "the-shins-wincing-the-night-away",
+    "title": "Wincing the Night Away",
+    "artist": "The Shins",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Shins are an American indie rock band formed in Albuquerque, New Mexico, and led by James Mercer. Wincing the Night Away, their third album, adds more studio effects and experimental sounds to their melodic pop. It reached number two on the Billboard 200 and includes \"Phantom Limb\"."
+  },
+  {
     "id": "joanna-newsom-ys",
     "title": "Ys",
     "artist": "Joanna Newsom",
@@ -33407,6 +33457,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Califone are a band from Chicago led by Tim Rutili, formerly of Red Red Meat. Roots & Crowns, released by Thrill Jockey, mixes folk and blues with glitchy electronic sounds and found percussion. Its dusty, dreamlike mood made it one of their most praised albums."
+  },
+  {
+    "id": "the-flaming-lips-at-war-with-the-mystics",
+    "title": "At War with the Mystics",
+    "artist": "The Flaming Lips",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Flaming Lips are an American psychedelic rock band from Oklahoma City led by Wayne Coyne. At War with the Mystics mixes colorful pop with political lyrics about power and war. It includes \"The W.A.N.D.\" and \"The Yeah Yeah Yeah Song\", and won a Grammy for Best Rock Instrumental Performance."
   },
   {
     "id": "wolf-parade-apologies-to-the-queen-mary",
@@ -33607,6 +33667,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Animal Collective are an American experimental pop band from Baltimore, known for joyful, strange songs built from layered vocals and swirling sounds. Feels is warm, dreamy and full of chiming guitars and piano, with songs like \"Grass\" and \"Purple Bottle\". It brought them a wider audience before their later hit Merriweather Post Pavilion."
+  },
+  {
+    "id": "franz-ferdinand-you-could-have-it-so-much-better",
+    "title": "You Could Have It So Much Better",
+    "artist": "Franz Ferdinand",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Franz Ferdinand are a Scottish rock band from Glasgow led by Alex Kapranos. You Could Have It So Much Better, their second album, was made quickly after their huge debut and has a faster, rougher sound. It includes \"Do You Want To\" and the gentle piano song \"Eleanor Put Your Boots On\"."
   },
   {
     "id": "interpol-antics",
@@ -34629,6 +34699,16 @@ window.DJ_ALBUMS = [
     "history": "Pulp are an English band from Sheffield led by singer Jarvis Cocker. This Is Hardcore followed their huge success with Different Class and is darker and more grown-up, with songs about fame, aging and emptiness. Its dramatic title track is often named one of their best songs."
   },
   {
+    "id": "belle-and-sebastian-the-boy-with-the-arab-strap",
+    "title": "The Boy with the Arab Strap",
+    "artist": "Belle and Sebastian",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Belle and Sebastian are a Scottish indie pop band from Glasgow led by Stuart Murdoch. The Boy with the Arab Strap, their third album, shares more songwriting and singing among the band members. Its gentle, literary pop songs include the title track and \"Is It Wicked Not to Care?\"."
+  },
+  {
     "id": "modest-mouse-the-lonesome-crowded-west",
     "title": "The Lonesome Crowded West",
     "artist": "Modest Mouse",
@@ -35187,6 +35267,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Blur are an English band from London led by Damon Albarn, a leading Britpop band. The Great Escape includes \"Country House\", which beat Oasis's \"Roll with It\" to number one in the famous Battle of Britpop, and \"The Universal\". It is full of witty songs about modern British life."
+  },
+  {
+    "id": "pavement-wowee-zowee",
+    "title": "Wowee Zowee",
+    "artist": "Pavement",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pavement were an American indie rock band from Stockton, California, led by Stephen Malkmus. Wowee Zowee, their third album, is a long, messy and adventurous record that jumps between punk, country and odd ballads. It confused some fans at first but later became a favorite, with songs like \"Grounded\" and \"Rattled by the Rush\"."
   },
   {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
@@ -35789,6 +35879,16 @@ window.DJ_ALBUMS = [
     "history": "Throwing Muses were an American band from Rhode Island led by Kristin Hersh, with her stepsister Tanya Donelly also writing songs. They were the first American band signed to the British label 4AD. The Real Ramona has some of their catchiest songs, and was Tanya Donelly's last album before she formed Belly."
   },
   {
+    "id": "pixies-trompe-le-monde",
+    "title": "Trompe le Monde",
+    "artist": "Pixies",
+    "releaseDate": "1991",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pixies were an American alternative rock band from Boston led by Black Francis. Trompe le Monde was their fourth album and the last before they broke up in 1993. It is loud and fast, with lyrics about space and science fiction, and includes a cover of the Jesus and Mary Chain's \"Head On\"."
+  },
+  {
     "id": "ride-nowhere",
     "title": "Nowhere",
     "artist": "Ride",
@@ -36079,6 +36179,26 @@ window.DJ_ALBUMS = [
     "history": "Sonic Youth were an American rock band from New York, famous for unusual guitar tunings and noisy, experimental songs. Sister was partly inspired by the science-fiction writer Philip K. Dick and mixes noise with catchier song structures. Many fans see it as a bridge to their classic Daydream Nation."
   },
   {
+    "id": "the-smiths-strangeways-here-we-come",
+    "title": "Strangeways, Here We Come",
+    "artist": "The Smiths",
+    "releaseDate": "1987",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Smiths were an English band from Manchester made up of Morrissey, Johnny Marr, Andy Rourke and Mike Joyce. Strangeways, Here We Come was their final studio album, released after they had already split up. It includes \"Girlfriend in a Coma\" and \"Last Night I Dreamt That Somebody Loved Me\"."
+  },
+  {
+    "id": "r-e-m-document",
+    "title": "Document",
+    "artist": "R.E.M.",
+    "releaseDate": "1987",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "R.E.M. were an American rock band from Athens, Georgia, led by singer Michael Stipe. Document was their last album for the independent label I.R.S. and their commercial breakthrough. It includes \"The One I Love\", their first top-ten hit in America, and the fast, wordy \"It's the End of the World as We Know It (And I Feel Fine)\"."
+  },
+  {
     "id": "the-smiths-the-queen-is-dead",
     "title": "The Queen Is Dead",
     "artist": "The Smiths",
@@ -36107,6 +36227,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Felt were led by a singer known only as Lawrence, who planned to release ten albums and ten singles in ten years and then quit, which he did. Forever Breathes the Lonely Word is driven by Martin Duffy's organ and Lawrence's literary lyrics. Felt never had a hit but influenced many indie bands."
+  },
+  {
+    "id": "r-e-m-lifes-rich-pageant",
+    "title": "Lifes Rich Pageant",
+    "artist": "R.E.M.",
+    "releaseDate": "1986",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "R.E.M. were an American rock band from Athens, Georgia. Lifes Rich Pageant, produced by Don Gehman, has a louder, clearer sound than their earlier records, with Michael Stipe's vocals easier to hear. It includes \"Fall on Me\" and \"Cuyahoga\", songs with environmental and political themes."
   },
   {
     "id": "the-verlaines-hallelujah-all-the-way-home",
