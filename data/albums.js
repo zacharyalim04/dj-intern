@@ -39329,6 +39329,16 @@ window.DJ_ALBUMS = [
     "history": "Brandi Carlile is an American singer-songwriter from Washington state known for her powerful voice. The Story was produced by T Bone Burnett and recorded mostly live with her band. Its title track, with her voice cracking with emotion, was used on Grey's Anatomy and made her famous."
   },
   {
+    "id": "iron-and-wine-the-shepherd-s-dog",
+    "title": "The Shepherd's Dog",
+    "artist": "Iron & Wine",
+    "releaseDate": "2007",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Iron & Wine is the stage name of American singer-songwriter Sam Beam from South Carolina. The Shepherd's Dog moved away from his quiet, whispery early recordings toward a fuller sound with world-music rhythms and studio effects. It includes \"Boy with a Coin\" and \"Flightless Bird, American Mouth\"."
+  },
+  {
     "id": "dixie-chicks-taking-the-long-way",
     "title": "Taking the Long Way",
     "artist": "Dixie Chicks",
@@ -41019,6 +41029,16 @@ window.DJ_ALBUMS = [
     "history": "John Conlee is an American country singer from Kentucky who worked as a licensed mortician and a radio DJ before his music career. Rose Colored Glasses includes the title song, about a man who refuses to see the truth about his unfaithful partner. Its sad, honest style made it his signature song."
   },
   {
+    "id": "neil-young-comes-a-time",
+    "title": "Comes a Time",
+    "artist": "Neil Young",
+    "releaseDate": "1978",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Neil Young is a Canadian singer-songwriter known for both gentle folk songs and loud rock. Comes a Time is one of his softest, most country-influenced albums, with singer Nicolette Larson on harmony vocals. It includes \"Four Strong Winds\", a cover of a song by Canadian folk duo Ian & Sylvia."
+  },
+  {
     "id": "townes-van-zandt-live-at-the-old-quarter-houston-texas",
     "title": "Live at the Old Quarter, Houston, Texas",
     "artist": "Townes Van Zandt",
@@ -41137,6 +41157,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Guy Clark was an American singer-songwriter from Texas who was a big influence on country and folk songwriters. Texas Cookin', his second album, has a relaxed, friendly sound with guests including Emmylou Harris, Rodney Crowell, Steve Earle and Waylon Jennings. It includes \"The Last Gunfighter Ballad\"."
+  },
+  {
+    "id": "bob-dylan-desire",
+    "title": "Desire",
+    "artist": "Bob Dylan",
+    "releaseDate": "1976",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bob Dylan is an American singer-songwriter from Minnesota. Desire features violinist Scarlet Rivera and singer Emmylou Harris, with many lyrics co-written by Jacques Levy. It includes \"Hurricane\", about the wrongly imprisoned boxer Rubin Carter, and spent five weeks at number one in America."
+  },
+  {
+    "id": "jackson-browne-the-pretender",
+    "title": "The Pretender",
+    "artist": "Jackson Browne",
+    "releaseDate": "1976",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jackson Browne is an American singer-songwriter born in Germany and raised in Los Angeles. The Pretender was made after the suicide of his wife, Phyllis Major, and is full of sad, thoughtful songs. It was produced by Jon Landau and includes \"Here Come Those Tears Again\" and the title song."
   },
   {
     "id": "bob-dylan-blood-on-the-tracks",
@@ -41277,6 +41317,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Emmylou Harris is an American country and folk singer from Alabama who first sang with Gram Parsons. Elite Hotel, her third album, mixes classic country covers with live recordings and Gram Parsons songs. It includes \"Together Again\" and \"Sweet Dreams\" and won a Grammy for Best Female Country Vocal Performance."
+  },
+  {
+    "id": "joni-mitchell-the-hissing-of-summer-lawns",
+    "title": "The Hissing of Summer Lawns",
+    "artist": "Joni Mitchell",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joni Mitchell is a Canadian singer-songwriter from Alberta. The Hissing of Summer Lawns moved her toward jazz, with lyrics about life in wealthy American suburbs. It includes \"The Jungle Line\", which uses a recording of drummers from Burundi, an early example of sampling world music in pop."
   },
   {
     "id": "dolly-parton-jolene",
@@ -41639,6 +41689,16 @@ window.DJ_ALBUMS = [
     "history": "Kris Kristofferson was an American singer-songwriter and actor from Texas who wrote songs like \"Me and Bobby McGee\". Jesus Was a Capricorn was his fourth album and includes \"Why Me\", a gospel-style song that became his biggest hit as a singer, reaching number one on the country chart."
   },
   {
+    "id": "paul-simon-paul-simon",
+    "title": "Paul Simon",
+    "artist": "Paul Simon",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paul Simon is an American singer-songwriter from New Jersey, raised in Queens, New York, formerly of Simon & Garfunkel. His first solo album after the duo split mixes folk with reggae, jazz and Latin music. It includes \"Mother and Child Reunion\", recorded in Jamaica, and \"Me and Julio Down by the Schoolyard\"."
+  },
+  {
     "id": "dolly-parton-coat-of-many-colors",
     "title": "Coat of Many Colors",
     "artist": "Dolly Parton",
@@ -41879,6 +41939,16 @@ window.DJ_ALBUMS = [
     "history": "Cat Stevens is an English singer and songwriter from London, later known as Yusuf Islam. Teaser and the Firecat includes \"Moonshadow\", \"Peace Train\" and \"Morning Has Broken\", a gentle version of an old Christian hymn. Its warm, acoustic songs made it one of his most successful albums."
   },
   {
+    "id": "james-taylor-mud-slide-slim-and-the-blue-horizon",
+    "title": "Mud Slide Slim and the Blue Horizon",
+    "artist": "James Taylor",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "James Taylor is an American singer-songwriter from Massachusetts, raised in North Carolina. Mud Slide Slim and the Blue Horizon includes his version of Carole King's \"You've Got a Friend\", which reached number one in America and won a Grammy. Joni Mitchell sings backing vocals on several songs."
+  },
+  {
     "id": "cat-stevens-tea-for-the-tillerman",
     "title": "Tea for the Tillerman",
     "artist": "Cat Stevens",
@@ -42017,6 +42087,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Simon Finn is an English-born singer-songwriter who later lived in Canada. Pass the Distance, recorded with experimental musician David Toop, mixes intense acoustic folk with wild, unhinged vocals and strange sounds. It was barely noticed but was later reissued after being championed by David Tibet of Current 93."
+  },
+  {
+    "id": "cat-stevens-mona-bone-jakon",
+    "title": "Mona Bone Jakon",
+    "artist": "Cat Stevens",
+    "releaseDate": "1970",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cat Stevens is an English singer-songwriter from London, now known as Yusuf Islam. Mona Bone Jakon was his comeback album after a serious illness, with a simple, acoustic sound. It includes \"Lady D'Arbanville\", about his girlfriend Patti D'Arbanville, and \"Trouble\"."
   },
   {
     "id": "nick-drake-five-leaves-left",
@@ -42199,6 +42279,16 @@ window.DJ_ALBUMS = [
     "history": "Leonard Cohen was a Canadian poet and singer-songwriter from Montreal. Songs from a Room was his second album, recorded in Nashville with producer Bob Johnston in a sparse, simple style. It opens with \"Bird on the Wire\", one of his most famous and most covered songs, and includes \"Story of Isaac\"."
   },
   {
+    "id": "crosby-stills-and-nash-crosby-stills-and-nash",
+    "title": "Crosby, Stills & Nash",
+    "artist": "Crosby, Stills & Nash",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Crosby, Stills & Nash were a folk-rock group made up of David Crosby of the Byrds, Stephen Stills of Buffalo Springfield and Graham Nash of the Hollies. Their debut album is famous for its close three-part harmonies. It includes \"Suite: Judy Blue Eyes\" and \"Marrakesh Express\"."
+  },
+  {
     "id": "glen-campbell-wichita-lineman",
     "title": "Wichita Lineman",
     "artist": "Glen Campbell",
@@ -42277,6 +42367,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Bobbie Gentry is an American singer-songwriter from Mississippi, famous for \"Ode to Billie Joe\". The Delta Sweete is a loose concept album about life in the American South, mixing country, soul, blues and pop. It includes \"Okolona River Bottom Band\" and a cover of \"Tobacco Road\"."
+  },
+  {
+    "id": "joni-mitchell-song-to-a-seagull",
+    "title": "Song to a Seagull",
+    "artist": "Joni Mitchell",
+    "releaseDate": "1968",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joni Mitchell is a Canadian singer-songwriter from Alberta. Song to a Seagull was her debut album, produced by David Crosby. It is divided into two parts about the city and the countryside, and its quiet songs feature only her voice, guitar and piano."
   },
   {
     "id": "leonard-cohen-songs-of-leonard-cohen",
@@ -42407,6 +42507,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Donovan is a Scottish singer-songwriter who started as a folk singer often compared to Bob Dylan. Sunshine Superman, produced by Mickie Most, mixes folk with psychedelic pop, jazz and Indian instruments like the sitar. Its title track became a US number one."
+  },
+  {
+    "id": "simon-and-garfunkel-sounds-of-silence",
+    "title": "Sounds of Silence",
+    "artist": "Simon & Garfunkel",
+    "releaseDate": "1966",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Simon & Garfunkel were an American folk duo from Queens, New York, made up of Paul Simon and Art Garfunkel. Sounds of Silence was rushed out after a producer added electric instruments to their acoustic song \"The Sound of Silence\" without telling them, and it became a number-one hit. The album also includes \"I Am a Rock\"."
   },
   {
     "id": "bert-jansch-bert-jansch",
@@ -42587,6 +42697,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Johnny Cash was an American country singer from Arkansas who often sang about people treated unfairly. Bitter Tears is a concept album about the mistreatment of Native Americans, with many songs written by folk singer Peter La Farge. It includes \"The Ballad of Ira Hayes\", about a Pima marine who fought at Iwo Jima."
+  },
+  {
+    "id": "bob-dylan-the-times-they-are-a-changin",
+    "title": "The Times They Are a-Changin'",
+    "artist": "Bob Dylan",
+    "releaseDate": "1964",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bob Dylan is an American singer-songwriter from Minnesota who won the Nobel Prize in Literature. The Times They Are a-Changin', his third album, is made up almost entirely of serious protest and story songs. Its title song became an anthem of the 1960s civil rights and anti-war movements."
+  },
+  {
+    "id": "bob-dylan-another-side-of-bob-dylan",
+    "title": "Another Side of Bob Dylan",
+    "artist": "Bob Dylan",
+    "releaseDate": "1964",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bob Dylan is an American singer-songwriter from Minnesota. Another Side of Bob Dylan was recorded in a single night and moves away from protest songs toward more personal and playful lyrics. It includes \"My Back Pages\" and \"It Ain't Me Babe\", later covered by many artists."
   },
   {
     "id": "bob-dylan-the-freewheelin-bob-dylan",
