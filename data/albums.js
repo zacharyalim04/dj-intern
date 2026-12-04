@@ -13229,16 +13229,6 @@ window.DJ_ALBUMS = [
     "history": "Big Thief recorded Dragon New Warm Mountain I Believe in You in four very different places, including upstate New York, the Rocky Mountains, Arizona and California. The 20-song double album ranges from folk to country to noisy rock. \"Simulation Swarm\" and \"Change\" became fan favorites."
   },
   {
-    "id": "big-thief-dragon-new-mountain-i-believe-in-you",
-    "title": "Dragon New Mountain I Believe in You",
-    "artist": "Big Thief",
-    "releaseDate": "2022-02-11",
-    "genre": "Indie / Alternative",
-    "popularity": "cult",
-    "addedOn": "2026-12-04",
-    "history": "Big Thief are a Brooklyn band led by singer-songwriter Adrianne Lenker. Dragon New Mountain I Believe in You is a 20-song double album recorded in four very different places: upstate New York, Topanga Canyon, the Colorado Rockies and the Arizona desert. It mixes folk, country and rock."
-  },
-  {
     "id": "black-country-new-road-ants-from-up-there",
     "title": "Ants from Up There",
     "artist": "Black Country, New Road",

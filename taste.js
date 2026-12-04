@@ -277,6 +277,46 @@ window.DJTaste = (function () {
     return r;
   }
 
+  // "Fans also listen to": artist similarity from real listening sessions (ListenBrainz),
+  // stored as DJ_SIMILAR[catalog artist] = [[similar artist, 0..1], ...]. Indexed both ways,
+  // so a Wrapped artist who isn't in the catalog still leads to catalog artists their fans play.
+  let simIndex = null;
+  function similarIndex() {
+    if (simIndex) return simIndex;
+    const fwd = new Map(), rev = new Map();
+    for (const [artist, list] of Object.entries(window.DJ_SIMILAR || {})) {
+      const k = norm(artist);
+      fwd.set(k, list);
+      for (const [name, r] of list) {
+        const n = norm(name);
+        if (!rev.has(n)) rev.set(n, []);
+        rev.get(n).push([artist, r]);
+      }
+    }
+    return (simIndex = { fwd, rev });
+  }
+  // seeds: [{ name, weight }] -> Map(normalized catalog artist -> { w: 0..1, via: seed name })
+  function fanMap(seeds) {
+    const { fwd, rev } = similarIndex();
+    const out = new Map();
+    const add = (name, w, via) => {
+      const k = norm(name), cur = out.get(k);
+      if (!cur) out.set(k, { w, via, top: w });
+      else { cur.w += w; if (w > cur.top) { cur.top = w; cur.via = via; } }
+    };
+    for (const sd of seeds) {
+      const k = norm(sd.name);
+      for (const [name, r] of fwd.get(k) || []) add(name, sd.weight * r, sd.name);
+      for (const [name, r] of rev.get(k) || []) add(name, sd.weight * r * 0.9, sd.name);
+    }
+    // Several of your artists pointing at the same one is a stronger sign than one strong link,
+    // but with diminishing returns so one superfan cluster doesn't drown everything else.
+    let max = 0;
+    for (const v of out.values()) { v.w = Math.sqrt(v.w); max = Math.max(max, v.w); }
+    for (const v of out.values()) v.w = max ? v.w / max : 0;
+    return out;
+  }
+
   // Combine Wrapped data with what you've done in the app (likes, stars) into numbers we can score with.
   function buildProfile(raw, ctx) {
     const { catalog, bins, reviews, findAlbum } = ctx;
@@ -329,6 +369,10 @@ window.DJTaste = (function () {
       }
     }
 
+    const seeds = [...(raw?.artists || []).map((a) => ({ name: a.name, weight: a.weight })),
+      ...liked.map((al) => ({ name: al.artist, weight: 0.7 }))];
+    const fans = fanMap(seeds);
+
     const wavg = (xs) => { const w = xs.reduce((s, [, w]) => s + w, 0); return w ? xs.reduce((s, [x, w]) => s + x * w, 0) / w : null; };
     const maxG = Math.max(0, ...Object.values(genreW));
     const genreNorm = {};
@@ -339,6 +383,7 @@ window.DJTaste = (function () {
       popTarget: wavg(popSamples),
       yearTarget: wavg(yearSamples),
       artistW,
+      fans,
       artistNames: artistNames.slice(0, 40),
       known: new Set((raw?.known || []).map((k) => norm(k.artist) + "|" + norm(k.title))),
       disliked,
@@ -377,9 +422,16 @@ window.DJTaste = (function () {
       else if (idx === 3) { s += aw * 1; why.push(`more from ${album.artist}, one of your top artists`); }
       else s -= aw * 0.8;
     } else {
+      // Fans of artists you play also play this one: the strongest outside signal we have.
+      const fan = Math.max(0, ...artists.map((k) => p.fans?.get(k)?.w || 0));
+      if (fan > 0.05) {
+        s += fan * 4.5;
+        const via = artists.map((k) => p.fans.get(k)).filter(Boolean).sort((a, b) => b.w - a.w)[0].via;
+        if (fan > 0.25) why.push(`fans of ${via} also play ${album.artist}`);
+      }
       // Connected through its story: produced by, featuring, or inspired by someone you love.
       const linked = p.artistNames.find((a) => mentions(album.history || "", a.name));
-      if (linked) { s += 2.2 * Math.max(0.6, linked.weight); why.push(`its story connects to ${linked.name}`); }
+      if (linked && !why.length) { s += 2.2 * Math.max(0.6, linked.weight); why.push(`its story connects to ${linked.name}`); }
     }
 
     if (p.popTarget != null && idx != null) {
@@ -407,7 +459,14 @@ window.DJTaste = (function () {
 
   // Pick near the top, with a little randomness so "New recommendation" keeps surprising you.
   function pickWeighted(ranked, topN = 12) {
-    const top = ranked.slice(0, topN);
+    // One album per artist in the running, so a single favorite can't crowd out every other pick.
+    const seen = new Set(), top = [];
+    for (const r of ranked) {
+      const k = norm(r.album.artist);
+      if (seen.has(k)) continue;
+      seen.add(k); top.push(r);
+      if (top.length >= topN) break;
+    }
     if (!top.length) return null;
     const min = top[top.length - 1].score;
     const weights = top.map((r) => Math.pow(r.score - min + 0.5, 2));
