@@ -28389,6 +28389,16 @@ window.DJ_ALBUMS = [
     "history": "Ólafur Arnalds is an Icelandic composer and multi-instrumentalist who once played drums in hardcore and metal bands. This album mixes soft piano, strings and subtle electronics into slow, emotional pieces. It helped define the neo-classical sound that later became popular on streaming playlists."
   },
   {
+    "id": "massive-attack-heligoland",
+    "title": "Heligoland",
+    "artist": "Massive Attack",
+    "releaseDate": "2010",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Massive Attack are an English trip-hop group from Bristol led by Robert Del Naja and Grant Marshall. Heligoland was their first studio album in seven years and features guest singers including Martina Topley-Bird, Damon Albarn and Hope Sandoval. It includes \"Paradise Circus\" and \"Splitting the Atom\"."
+  },
+  {
     "id": "deadmau5-for-lack-of-a-better-name",
     "title": "For Lack of a Better Name",
     "artist": "deadmau5",
@@ -28487,6 +28497,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ben Frost is an Australian composer and producer who moved to Reykjavík, Iceland, and joined the label Bedroom Community. By the Throat mixes quiet strings and piano with crushing noise, distorted guitar and recordings of wolves howling. It is a dark, tense album that sits between ambient, classical and metal."
+  },
+  {
+    "id": "the-prodigy-invaders-must-die",
+    "title": "Invaders Must Die",
+    "artist": "The Prodigy",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Prodigy are an English electronic band from Braintree, Essex, led by producer Liam Howlett. Invaders Must Die brought back the original lineup with Keith Flint and Maxim and returned to the loud rave sound of their early days. It includes \"Omen\" and \"Warrior's Dance\" and reached number one in the UK."
+  },
+  {
+    "id": "royksopp-junior",
+    "title": "Junior",
+    "artist": "Röyksopp",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Röyksopp are a Norwegian electronic duo from Tromsø made up of Svein Berge and Torbjørn Brundtland. Junior is a bright, poppy album with female guest singers including Robyn, Karin Dreijer of the Knife and Lykke Li. It includes \"The Girl and the Robot\" with Robyn."
   },
   {
     "id": "deadmau5-random-album-title",
@@ -28607,6 +28637,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Metronomy are an English band led by Joseph Mount, who grew up in Totnes, Devon. Nights Out, their second album, is a quirky electro-pop record loosely about going out at night. It includes \"Radio Ladio\" and \"Heartbreaker\" and helped them grow from bedroom project to touring band."
+  },
+  {
+    "id": "goldfrapp-seventh-tree",
+    "title": "Seventh Tree",
+    "artist": "Goldfrapp",
+    "releaseDate": "2008",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Goldfrapp are an English electronic duo made up of singer Alison Goldfrapp and composer Will Gregory. Seventh Tree was a big change from their glam dance-pop, with soft acoustic guitars and dreamy, pastoral sounds. It includes \"A&E\" and \"Happiness\" and reached number two in the UK."
   },
   {
     "id": "daft-punk-alive-2007",
@@ -28949,6 +28989,16 @@ window.DJ_ALBUMS = [
     "history": "Goldfrapp are an English electronic duo made up of singer Alison Goldfrapp and composer Will Gregory. Supernature continued their move toward glam-inspired electro-pop and dance music. It includes \"Ooh La La\" and \"Ride a White Horse\" and was nominated for a Grammy for Best Electronic/Dance Album."
   },
   {
+    "id": "the-chemical-brothers-push-the-button",
+    "title": "Push the Button",
+    "artist": "The Chemical Brothers",
+    "releaseDate": "2005",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Chemical Brothers are an English electronic duo from Manchester made up of Tom Rowlands and Ed Simons. Push the Button includes \"Galvanize\" with rapper Q-Tip, which won a Grammy for Best Dance Recording, and \"Believe\" with Kele Okereke of Bloc Party. It reached number one in the UK."
+  },
+  {
     "id": "air-talkie-walkie",
     "title": "Talkie Walkie",
     "artist": "Air",
@@ -29107,6 +29157,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Massive Attack are an English band from Bristol and pioneers of trip-hop. 100th Window was made mostly by Robert Del Naja after other members stepped back, and it is colder and more electronic than earlier albums. Sinéad O'Connor sings on several songs, including \"What Your Soul Sings\"."
+  },
+  {
+    "id": "basement-jaxx-kish-kash",
+    "title": "Kish Kash",
+    "artist": "Basement Jaxx",
+    "releaseDate": "2003",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Basement Jaxx are an English electronic duo from London made up of Felix Buxton and Simon Ratcliffe. Kish Kash mixes house music with punk, funk and pop, with guests including Siouxsie Sioux, Dizzee Rascal and Me'shell Ndegéocello. It won the first Grammy for Best Electronic/Dance Album."
   },
   {
     "id": "moby-18",
@@ -30029,6 +30089,16 @@ window.DJ_ALBUMS = [
     "history": "Junkie XL is the alias of Tom Holkenborg, a Dutch producer who later became a major film composer, scoring movies like Mad Max: Fury Road. Saturday Teenage Kick was his debut album, mixing big beat, techno and rock guitars into loud, energetic tracks. He later had a worldwide hit with a remix of Elvis Presley."
   },
   {
+    "id": "depeche-mode-ultra",
+    "title": "Ultra",
+    "artist": "Depeche Mode",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Depeche Mode are an English electronic band from Basildon, Essex. Ultra was their first album after Alan Wilder left and after singer Dave Gahan's recovery from drug addiction. Produced by Tim Simenon of Bomb the Bass, its dark, moody sound includes \"Barrel of a Gun\" and \"It's No Good\"."
+  },
+  {
     "id": "aphex-twin-richard-d-james-album",
     "title": "Richard D. James Album",
     "artist": "Aphex Twin",
@@ -30519,6 +30589,26 @@ window.DJ_ALBUMS = [
     "history": "Autechre are an English electronic duo from Rochdale, signed to Warp Records. Incunabula was their debut album, part of Warp's Artificial Intelligence era of electronic music meant for home listening. It mixes electro beats with moody, melodic synths, more approachable than their later abstract work."
   },
   {
+    "id": "depeche-mode-songs-of-faith-and-devotion",
+    "title": "Songs of Faith and Devotion",
+    "artist": "Depeche Mode",
+    "releaseDate": "1993",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Depeche Mode are an English electronic band from Basildon, Essex. Songs of Faith and Devotion added grungy guitars, live drums and gospel influences to their sound, made during a difficult time for the band. It debuted at number one in both the UK and America and includes \"I Feel You\" and \"Walking in My Shoes\"."
+  },
+  {
+    "id": "pet-shop-boys-very",
+    "title": "Very",
+    "artist": "Pet Shop Boys",
+    "releaseDate": "1993",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pet Shop Boys are an English synth-pop duo from London made up of Neil Tennant and Chris Lowe. Very was their first and only number-one album in the UK and came in a famous orange case with a bumpy surface. It includes \"Can You Forgive Her?\" and a big, colorful cover of the Village People's \"Go West\"."
+  },
+  {
     "id": "aphex-twin-selected-ambient-works-85-92",
     "title": "Selected Ambient Works 85–92",
     "artist": "Aphex Twin",
@@ -30759,6 +30849,16 @@ window.DJ_ALBUMS = [
     "history": "Pop Will Eat Itself were an English band from Stourbridge in the Black Country who mixed guitars, hip-hop beats, samples and pop-culture references. This Is the Day...This Is the Hour...This Is This! includes \"Can U Dig It?\", a list song of things they love. It helped pave the way for indie-dance crossover in Britain."
   },
   {
+    "id": "new-order-technique",
+    "title": "Technique",
+    "artist": "New Order",
+    "releaseDate": "1989",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "New Order are an English band from Manchester formed by former members of Joy Division. Technique was partly recorded in Ibiza and is influenced by acid house and Balearic dance music. It reached number one in the UK and includes \"Fine Time\" and \"Vanishing Point\"."
+  },
+  {
     "id": "front-242-front-by-front",
     "title": "Front by Front",
     "artist": "Front 242",
@@ -30869,6 +30969,16 @@ window.DJ_ALBUMS = [
     "history": "Depeche Mode are an English synth-pop band from Basildon, Essex. Black Celebration has a darker, moodier sound than their earlier pop records, with heavy sampled textures and gloomy lyrics. It includes \"Stripped\" and \"A Question of Time\" and helped them build a big cult following, especially in America and Europe."
   },
   {
+    "id": "kraftwerk-electric-cafe",
+    "title": "Electric Café",
+    "artist": "Kraftwerk",
+    "releaseDate": "1986",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kraftwerk were a German electronic band from Düsseldorf who helped invent electronic pop. Electric Café, later renamed Techno Pop, took years to make as they rebuilt their studio with digital equipment. It includes \"The Telephone Call\", sung by Karl Bartos, and \"Musique Non-Stop\"."
+  },
+  {
     "id": "yello-stella",
     "title": "Stella",
     "artist": "Yello",
@@ -30927,6 +31037,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Depeche Mode are an English synth-pop band from Basildon, Essex, with songs mostly written by Martin Gore. Some Great Reward used sampled industrial sounds alongside synthesizers and became their international breakthrough. It includes \"People Are People\", which became a big hit in America and around Europe."
+  },
+  {
+    "id": "jean-michel-jarre-zoolook",
+    "title": "Zoolook",
+    "artist": "Jean-Michel Jarre",
+    "releaseDate": "1984",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jean-Michel Jarre is a French electronic musician from Lyon. Zoolook was built from recordings of human voices in many different languages, chopped up and played using the Fairlight sampler. It features guests including bassist Marcus Miller and guitarist Adrian Belew."
   },
   {
     "id": "new-order-power-corruption-and-lies",
@@ -31467,6 +31587,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Vangelis was a Greek composer and keyboard player who later scored films like Chariots of Fire and Blade Runner. Albedo 0.39 is a space-themed album he recorded in his London studio, using synthesizers to describe planets and the Earth. Its title refers to the amount of sunlight Earth reflects."
+  },
+  {
+    "id": "tangerine-dream-stratosfear",
+    "title": "Stratosfear",
+    "artist": "Tangerine Dream",
+    "releaseDate": "1976",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tangerine Dream were a German electronic band from West Berlin led by Edgar Froese. Stratosfear added acoustic guitar, harpsichord and more melody to their long, flowing synthesizer pieces. It was made by the classic lineup of Froese, Christopher Franke and Peter Baumann."
   },
   {
     "id": "kraftwerk-radio-activity",
