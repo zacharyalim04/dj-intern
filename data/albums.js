@@ -39759,6 +39759,16 @@ window.DJ_ALBUMS = [
     "history": "Beabadoobee is a Filipino-British singer and songwriter from London. This Is How Tomorrow Moves was produced by Rick Rubin and mixes 1990s-style indie rock with softer acoustic songs. Its lyrics are about growing up and taking responsibility for her own life."
   },
   {
+    "id": "st-vincent-all-born-screaming",
+    "title": "All Born Screaming",
+    "artist": "St. Vincent",
+    "releaseDate": "2024",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "St. Vincent is the stage name of Annie Clark, an American singer and guitarist from Oklahoma raised in Texas. All Born Screaming, which she produced herself, mixes heavy industrial rock with tender ballads. It won the Grammy Award for Best Alternative Music Album."
+  },
+  {
     "id": "sufjan-stevens-javelin",
     "title": "Javelin",
     "artist": "Sufjan Stevens",
@@ -39837,6 +39847,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Blur are an English rock band from London led by singer Damon Albarn. The Ballad of Darren was their first album in eight years, a gentle, sad record about loss and growing older. It was produced by James Ford and reached number one in the UK."
+  },
+  {
+    "id": "the-national-first-two-pages-of-frankenstein",
+    "title": "First Two Pages of Frankenstein",
+    "artist": "The National",
+    "releaseDate": "2023",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The National are an American rock band formed in Cincinnati and based in Brooklyn, led by singer Matt Berninger. First Two Pages of Frankenstein was written after a period of writer's block. It features guests Phoebe Bridgers, Sufjan Stevens and Taylor Swift."
   },
   {
     "id": "weyes-blood-and-in-the-darkness-hearts-aglow",
@@ -40359,6 +40379,16 @@ window.DJ_ALBUMS = [
     "history": "The 1975 are an English band from Manchester led by singer Matty Healy. Notes on a Conditional Form is a long album with twenty-two songs moving between punk, garage, folk, ambient and pop. It opens with a speech by climate activist Greta Thunberg and reached number one in the United Kingdom."
   },
   {
+    "id": "perfume-genius-set-my-heart-on-fire-immediately",
+    "title": "Set My Heart on Fire Immediately",
+    "artist": "Perfume Genius",
+    "releaseDate": "2020",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Perfume Genius is the stage name of Mike Hadreas, an American singer and songwriter from Seattle. Set My Heart on Fire Immediately mixes grand, dramatic pop with soft rock and ambient sounds. Its songs about the body, desire and connection were praised as his best work."
+  },
+  {
     "id": "alex-g-house-of-sugar",
     "title": "House of Sugar",
     "artist": "Alex G",
@@ -40677,6 +40707,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Shame are an English post-punk band from south London. Songs of Praise, their debut album, has loud, angry guitars and sarcastic lyrics about British life and politics. It helped start a new wave of British post-punk bands in the late 2010s."
+  },
+  {
+    "id": "gorillaz-the-now-now",
+    "title": "The Now Now",
+    "artist": "Gorillaz",
+    "releaseDate": "2018",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gorillaz are a virtual band created by Damon Albarn and artist Jamie Hewlett, with cartoon members. The Now Now was written quickly while on tour and has a relaxed, synth-pop sound. It includes \"Humility\", featuring jazz guitarist George Benson, with a video set on Venice Beach."
   },
   {
     "id": "phoebe-bridgers-stranger-in-the-alps",
@@ -41007,6 +41047,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Radiohead are an English rock band from Oxfordshire. A Moon Shaped Pool is gentle, sad and beautiful, with orchestral strings and choirs arranged by Jonny Greenwood. It includes \"Burn the Witch\" and \"True Love Waits\", a song fans had known from live shows for more than twenty years."
+  },
+  {
+    "id": "japanese-breakfast-psychopomp",
+    "title": "Psychopomp",
+    "artist": "Japanese Breakfast",
+    "releaseDate": "2016",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Japanese Breakfast is the project of Michelle Zauner, a Korean-American musician raised in Eugene, Oregon. Psychopomp, her debut album, was written after her mother died of cancer. Its dreamy indie rock songs deal with grief and memory, themes she later explored in her memoir Crying in H Mart."
   },
   {
     "id": "julien-baker-sprained-ankle",
@@ -41387,6 +41437,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Foals are an English rock band from Oxford led by singer Yannis Philippakis. Holy Fire mixes math-rock guitars with big, danceable rock. It includes \"Inhaler\" and \"My Number\", reached the British top five, and was nominated for the Mercury Prize."
+  },
+  {
+    "id": "yeah-yeah-yeahs-mosquito",
+    "title": "Mosquito",
+    "artist": "Yeah Yeah Yeahs",
+    "releaseDate": "2013",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Yeah Yeah Yeahs are an American rock band from New York City led by singer Karen O. Mosquito mixes garage rock with dub, gospel and electronic sounds. It includes \"Sacrilege\", which builds to a powerful climax with a gospel choir."
   },
   {
     "id": "mac-demarco-2",
@@ -41889,6 +41949,16 @@ window.DJ_ALBUMS = [
     "history": "Tame Impala is the project of Kevin Parker, an Australian musician from Perth who writes, plays and records most of the music himself. Innerspeaker, the debut album, was recorded at a remote beach house in Western Australia. Its fuzzy, psychedelic rock includes \"Solitude Is Bliss\"."
   },
   {
+    "id": "spoon-transference",
+    "title": "Transference",
+    "artist": "Spoon",
+    "releaseDate": "2010",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Spoon are an American rock band from Austin, Texas, led by Britt Daniel. Transference, which the band produced themselves, has a rough, unpolished sound, often using demo recordings. It reached the top five in America and includes \"Got Nuffin\"."
+  },
+  {
     "id": "the-xx-xx",
     "title": "xx",
     "artist": "The xx",
@@ -42107,6 +42177,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kasabian are an English rock band from Leicester. West Ryder Pauper Lunatic Asylum, named after an old asylum, has psychedelic, cinematic songs mixing rock with electronic sounds. It includes \"Fire\" and \"Underdog\", and it reached number one in the United Kingdom."
+  },
+  {
+    "id": "muse-the-resistance",
+    "title": "The Resistance",
+    "artist": "Muse",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Muse are an English rock band from Teignmouth, Devon, led by Matt Bellamy. The Resistance mixes rock with classical music, ending with a three-part symphony. It includes \"Uprising\", a rebellious anthem, and won the Grammy Award for Best Rock Album."
+  },
+  {
+    "id": "franz-ferdinand-tonight",
+    "title": "Tonight",
+    "artist": "Franz Ferdinand",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Franz Ferdinand are a Scottish rock band from Glasgow led by Alex Kapranos. Tonight follows the course of a night out and has a more electronic, dance-influenced sound than their earlier albums. It includes \"Ulysses\" and \"No You Girls\"."
   },
   {
     "id": "vampire-weekend-vampire-weekend",
@@ -42657,6 +42747,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Phoenix are a French indie pop band from Versailles led by singer Thomas Mars. It's Never Been Like That, their third album, was recorded in Berlin and has a looser, guitar-driven rock sound. It includes \"Long Distance Call\" and \"Consolation Prizes\"."
+  },
+  {
+    "id": "grizzly-bear-yellow-house",
+    "title": "Yellow House",
+    "artist": "Grizzly Bear",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grizzly Bear are an American indie band from Brooklyn, New York. Yellow House was recorded at the home of singer Ed Droste's mother, after which it is named. Its dreamy, layered songs mix folk, psychedelic pop and choral harmonies, and it was their first album for Warp Records."
   },
   {
     "id": "wolf-parade-apologies-to-the-queen-mary",
@@ -43269,6 +43369,16 @@ window.DJ_ALBUMS = [
     "history": "My Morning Jacket are an American rock band from Louisville, Kentucky, led by singer Jim James, famous for his echoing voice. It Still Moves has long, sweeping Southern rock songs with lots of reverb. It includes \"One Big Holiday\", one of their most loved live songs."
   },
   {
+    "id": "blur-think-tank",
+    "title": "Think Tank",
+    "artist": "Blur",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Blur are an English rock band from London led by Damon Albarn. Think Tank was recorded partly in Morocco and made almost entirely without guitarist Graham Coxon, who left during the sessions. It mixes rock with electronic and African sounds, includes \"Out of Time\" and reached number one in the United Kingdom."
+  },
+  {
     "id": "broken-social-scene-you-forgot-it-in-people",
     "title": "You Forgot It in People",
     "artist": "Broken Social Scene",
@@ -43737,6 +43847,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The For Carnation were an American band from Louisville led by Brian McMahan, the singer of Slint. Their self-titled album is extremely slow, quiet and moody, with whispered vocals, soft guitars and long silences. It became a cult favorite of fans of slow, atmospheric post-rock."
+  },
+  {
+    "id": "the-cure-bloodflowers",
+    "title": "Bloodflowers",
+    "artist": "The Cure",
+    "releaseDate": "2000",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Cure are an English rock band from Crawley led by Robert Smith. Bloodflowers has long, slow, emotional songs. Smith described it as the final part of a trilogy with their earlier albums Pornography and Disintegration, and it was nominated for a Grammy Award."
   },
   {
     "id": "american-football-american-football",
@@ -44999,6 +45119,16 @@ window.DJ_ALBUMS = [
     "history": "Liz Phair is an American singer and songwriter from the Chicago area. Whip-Smart followed her acclaimed debut Exile in Guyville and has a cleaner, more polished sound. It includes \"Supernova\", which became her first hit on the American charts and earned a Grammy nomination."
   },
   {
+    "id": "morrissey-vauxhall-and-i",
+    "title": "Vauxhall and I",
+    "artist": "Morrissey",
+    "releaseDate": "1994",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Morrissey is an English singer and lyricist from Manchester, formerly of the Smiths. Vauxhall and I, produced by Steve Lillywhite, has elegant, reflective songs written after the deaths of several people close to him. It includes \"The More You Ignore Me, the Closer I Get\" and reached number one in the United Kingdom."
+  },
+  {
     "id": "mazzy-star-so-tonight-that-i-might-see",
     "title": "So Tonight That I Might See",
     "artist": "Mazzy Star",
@@ -45377,6 +45507,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Red House Painters were an American band from San Francisco led by singer and songwriter Mark Kozelek. Down Colorful Hill, their debut on 4AD Records, has very slow, sad songs with long, quiet guitar passages. It became a key album of the slowcore style."
+  },
+  {
+    "id": "morrissey-your-arsenal",
+    "title": "Your Arsenal",
+    "artist": "Morrissey",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Morrissey is an English singer from Manchester. Your Arsenal was produced by Mick Ronson, the guitarist from David Bowie's Spiders from Mars, and has a tougher, glam and rockabilly-influenced sound. It includes \"Tomorrow\" and \"Glamorous Glue\"."
   },
   {
     "id": "my-bloody-valentine-loveless",
