@@ -32179,6 +32179,16 @@ window.DJ_ALBUMS = [
     "history": "Turin Brakes are an English duo from south London, made up of Olly Knights and Gale Paridjanian. The Optimist LP was their debut album and is gentle, acoustic and folky, with soft vocal harmonies. It was nominated for the Mercury Prize and became one of the leading records of the early 2000s quiet acoustic trend."
   },
   {
+    "id": "the-american-analog-set-know-by-heart",
+    "title": "Know by Heart",
+    "artist": "The American Analog Set",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The American Analog Set were an American indie band from Austin, Texas, known for gentle, hypnotic songs built from soft repeating guitar, organ and vibraphone patterns. Know by Heart mixes whispered vocals with warm, looping grooves. Fans see it as their most beautiful and polished album."
+  },
+  {
     "id": "radiohead-kid-a",
     "title": "Kid A",
     "artist": "Radiohead",
@@ -32297,6 +32307,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Idlewild are a Scottish rock band from Edinburgh, led by singer Roddy Woomble. 100 Broken Windows was their second album and moved from their noisy, punky early sound toward more melodic, literary rock songs, like \"These Wooden Ideas\" and \"Roseability\". Critics praised it as a big step forward."
+  },
+  {
+    "id": "the-for-carnation-the-for-carnation",
+    "title": "The For Carnation",
+    "artist": "The For Carnation",
+    "releaseDate": "2000",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The For Carnation were an American band from Louisville led by Brian McMahan, the singer of Slint. Their self-titled album is extremely slow, quiet and moody, with whispered vocals, soft guitars and long silences. Guests include Britt Walford of Slint and Kim Deal of the Breeders."
   },
   {
     "id": "american-football-american-football",
@@ -32517,6 +32537,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Mansun were an English rock band from Chester, led by singer and songwriter Paul Draper. Six was their second album and is a complex, ambitious record full of sudden changes and long songs, inspired by progressive rock. It even includes a spoken interlude by Doctor Who actor Tom Baker. Fans now see it as their masterpiece."
+  },
+  {
+    "id": "bedhead-transaction-de-novo",
+    "title": "Transaction de Novo",
+    "artist": "Bedhead",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bedhead were an American indie rock band from Texas, led by brothers Bubba and Matt Kadane, known for slow, layered guitars that build into loud climaxes. Transaction de Novo was their final album, recorded by Steve Albini, and is tighter and more direct than their earlier records."
   },
   {
     "id": "modest-mouse-the-lonesome-crowded-west",
@@ -32889,6 +32919,36 @@ window.DJ_ALBUMS = [
     "history": "Placebo are a rock band formed in London by singer Brian Molko and bassist Stefan Olsdal. Their debut album mixes loud, glam-influenced guitar rock with dark, edgy lyrics about sex, drugs and identity. It includes \"Nancy Boy\" and \"Teenage Angst\", and David Bowie became an early supporter of the band."
   },
   {
+    "id": "rachel-s-music-for-egon-schiele",
+    "title": "Music for Egon Schiele",
+    "artist": "Rachel's",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Rachel's were an American chamber music group from Louisville, Kentucky, mixing classical instruments like piano, viola and cello with indie rock sensibilities. Music for Egon Schiele was written for a theater piece about the Austrian painter. Its quiet, melancholy pieces made it a favorite of post-rock fans."
+  },
+  {
+    "id": "silkworm-firewater",
+    "title": "Firewater",
+    "artist": "Silkworm",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Silkworm were an American indie rock band from Montana who later settled in Chicago, known for tense, literate rock songs. Firewater was recorded by Steve Albini and is often named their best album, with dark, gripping songs and rough, powerful guitar playing. It is a cult favorite of 1990s indie rock fans."
+  },
+  {
+    "id": "chavez-ride-the-fader",
+    "title": "Ride the Fader",
+    "artist": "Chavez",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Chavez were an American indie rock band from New York, led by singer and guitarist Matt Sweeney, known for heavy, catchy guitar riffs. Ride the Fader was their second album and mixes big, crunchy rock with melodic songwriting. It became a cult favorite of 1990s guitar fans."
+  },
+  {
     "id": "pulp-different-class",
     "title": "Different Class",
     "artist": "Pulp",
@@ -32997,6 +33057,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Cast were an English rock band from Liverpool, formed by singer and songwriter John Power after he left the La's. All Change was their debut album, full of bright, jangly, 1960s-inspired guitar songs, like \"Alright\" and \"Sandstorm\". It became the best-selling debut album in the history of Polydor Records at the time."
+  },
+  {
+    "id": "low-long-division",
+    "title": "Long Division",
+    "artist": "Low",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Low were an American band from Duluth, Minnesota, led by married couple Alan Sparhawk and Mimi Parker, known for very slow, quiet songs and close harmonies. Long Division was their second album, with sparse guitars, brushed drums and patient, haunting melodies. It is a key record of the slowcore style."
   },
   {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
@@ -33179,6 +33249,16 @@ window.DJ_ALBUMS = [
     "history": "Echobelly were an English band from London, led by singer Sonya Madan, who was born in India. Everyone's Got One was their debut album, mixing bright, punchy guitar pop with lyrics about racism, feminism and identity. Its first letters spell out EGO. Morrissey was an early fan of the band."
   },
   {
+    "id": "shudder-to-think-pony-express-record",
+    "title": "Pony Express Record",
+    "artist": "Shudder to Think",
+    "releaseDate": "1994",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Shudder to Think were an American band from Washington, D.C., signed to Dischord before moving to a major label. Pony Express Record was their major-label debut, with jagged, unusual rhythms and singer Craig Wedren's high, theatrical voice. It confused many listeners at first but is now admired as a bold, original album."
+  },
+  {
     "id": "mazzy-star-so-tonight-that-i-might-see",
     "title": "So Tonight That I Might See",
     "artist": "Mazzy Star",
@@ -33357,6 +33437,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Auteurs were an English band from London led by Luke Haines, a sharp, sarcastic songwriter. New Wave was their debut album, with jangling guitars, cello and witty, bitter songs about fame and failure. It was nominated for the Mercury Prize and is seen as an early influence on Britpop, though Haines disliked the movement."
+  },
+  {
+    "id": "yo-la-tengo-painful",
+    "title": "Painful",
+    "artist": "Yo La Tengo",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Yo La Tengo are an American indie rock band from Hoboken, New Jersey, made up of married couple Ira Kaplan and Georgia Hubley with bassist James McNew. Painful was their first album for Matador Records and mixes soft, droning organ songs with bursts of feedback. It marked the start of their most acclaimed period."
+  },
+  {
+    "id": "red-house-painters-red-house-painters-rollercoaster",
+    "title": "Red House Painters (Rollercoaster)",
+    "artist": "Red House Painters",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Red House Painters were an American band from San Francisco led by Mark Kozelek, known for slow, sad and beautiful songs. Their first self-titled album is nicknamed Rollercoaster after its cover photo. It is a long, emotional record about memory and heartbreak and is often named their masterpiece."
   },
   {
     "id": "r-e-m-automatic-for-the-people",
@@ -33667,6 +33767,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pale Saints were a band from Leeds, England, signed to 4AD and led by singer Ian Masters. The Comforts of Madness, produced by Gil Norton, mixes dreamy shoegaze with noisy guitar bursts and short, flowing songs. It is a key album of early shoegaze."
+  },
+  {
+    "id": "codeine-frigid-stars",
+    "title": "Frigid Stars",
+    "artist": "Codeine",
+    "releaseDate": "1990",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Codeine were an American band from New York, one of the creators of slowcore, playing very slow, heavy and sad songs. Frigid Stars was their debut album, released by Sub Pop, with crushing, dragging guitar chords and quiet, mournful vocals. It influenced many later slow and post-rock bands."
   },
   {
     "id": "galaxie-500-on-fire",
