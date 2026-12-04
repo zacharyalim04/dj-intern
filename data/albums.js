@@ -13059,6 +13059,26 @@ window.DJ_ALBUMS = [
     "history": "Lalah Hathaway is the daughter of soul singer Donny Hathaway and famous for her rich, low voice and ability to sing two notes at once. Self Portrait was her first album on Stax and features songs she co-wrote about family, love and her own identity. Her career kept growing, and she later won several Grammys."
   },
   {
+    "id": "jennifer-hudson-jennifer-hudson",
+    "title": "Jennifer Hudson",
+    "artist": "Jennifer Hudson",
+    "releaseDate": "2008",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jennifer Hudson is an American singer and actress from Chicago who was voted off American Idol but later won an Oscar for the film Dreamgirls. Her debut album includes \"Spotlight\", produced by Ne-Yo and Stargate. It won the Grammy for Best R&B Album."
+  },
+  {
+    "id": "estelle-shine",
+    "title": "Shine",
+    "artist": "Estelle",
+    "releaseDate": "2008",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Estelle is an English singer and rapper from London. Shine was released on John Legend's label and mixes R&B, hip-hop, reggae and soul. It includes \"American Boy\", a duet with Kanye West, which reached number one in the UK and won a Grammy."
+  },
+  {
     "id": "sharon-jones-and-the-dap-kings-100-days-100-nights",
     "title": "100 Days, 100 Nights",
     "artist": "Sharon Jones & The Dap-Kings",
@@ -13219,6 +13239,36 @@ window.DJ_ALBUMS = [
     "history": "Ciara is a singer and dancer from Atlanta. Her debut album was produced with Jazze Pha and Lil Jon, mixing R&B with crunk beats in a style she called crunk&B. Its title track, \"1, 2 Step\" with Missy Elliott and \"Oh\" with Ludacris were all big hits."
   },
   {
+    "id": "lyfe-jennings-lyfe-268-192",
+    "title": "Lyfe 268-192",
+    "artist": "Lyfe Jennings",
+    "releaseDate": "2004",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lyfe Jennings is an American singer and guitarist from Toledo, Ohio, who began writing music while serving a prison sentence. The album's title is his prison number. It includes \"Must Be Nice\" and \"Stick Up Kid\", and his story-telling lyrics about life and redemption won many fans."
+  },
+  {
+    "id": "fantasia-free-yourself",
+    "title": "Free Yourself",
+    "artist": "Fantasia",
+    "releaseDate": "2004",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fantasia Barrino is an American singer from High Point, North Carolina, who won the third season of American Idol. Her debut Free Yourself mixes R&B, gospel and hip-hop beats and includes \"Truth Is\", a number-one R&B hit. It went platinum and earned several Grammy nominations."
+  },
+  {
+    "id": "mario-turning-point",
+    "title": "Turning Point",
+    "artist": "Mario",
+    "releaseDate": "2004",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mario is an American singer from Baltimore who released his first album as a teenager. Turning Point, his second album, includes \"Let Me Love You\", written partly by Ne-Yo, which spent weeks at number one in the US. It made him one of the biggest young R&B stars of the mid-2000s."
+  },
+  {
     "id": "alicia-keys-the-diary-of-alicia-keys",
     "title": "The Diary of Alicia Keys",
     "artist": "Alicia Keys",
@@ -13279,6 +13329,16 @@ window.DJ_ALBUMS = [
     "history": "Anthony Hamilton is a singer from Charlotte, North Carolina, with a raw, gospel-influenced voice. After years of struggles, his debut on Arista was a success. Its title track and \"Charlene\" made it a platinum album, and his down-to-earth Southern soul style was praised."
   },
   {
+    "id": "joss-stone-the-soul-sessions",
+    "title": "The Soul Sessions",
+    "artist": "Joss Stone",
+    "releaseDate": "2003",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Joss Stone is an English singer from Devon who became famous for her deep, soulful voice while still a teenager. The Soul Sessions, recorded when she was 16 in Miami with veteran musicians, is an album of covers of old soul songs and a White Stripes song, \"Fell in Love with a Girl\"."
+  },
+  {
     "id": "brandy-full-moon",
     "title": "Full Moon",
     "artist": "Brandy",
@@ -13327,6 +13387,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Solomon Burke was a soul singer from Philadelphia, known as the King of Rock and Soul. In his 60s, he made this comeback album produced by Joe Henry, with songs written for him by Bob Dylan, Van Morrison, Tom Waits and Elvis Costello. It won a Grammy."
+  },
+  {
+    "id": "amerie-all-i-have",
+    "title": "All I Have",
+    "artist": "Amerie",
+    "releaseDate": "2002",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Amerie is an American singer born in Massachusetts to a Black father and Korean mother. Her debut All I Have was produced mostly by Rich Harrison and mixes soulful vocals with funky drum-heavy beats. It includes the hit \"Why Don't We Fall in Love\"."
   },
   {
     "id": "usher-8701",
@@ -13479,6 +13549,16 @@ window.DJ_ALBUMS = [
     "history": "Carl Thomas is a singer from Aurora, Illinois, signed to Bad Boy Records. His debut includes \"I Wish\", about an unfaithful lover, which topped the R&B chart, and the title track. His soulful voice made it a platinum album and a neo-soul favorite."
   },
   {
+    "id": "mya-fear-of-flying",
+    "title": "Fear of Flying",
+    "artist": "Mýa",
+    "releaseDate": "2000",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mýa is an American singer and dancer from Washington, D.C., who trained in tap dance as a child. Fear of Flying, her second album, includes \"Case of the Ex\", about a jealous girlfriend, which became her biggest solo hit. She also sang on the hit cover of \"Lady Marmalade\" with Christina Aguilera, Lil' Kim and P!nk."
+  },
+  {
     "id": "meshell-ndegeocello-bitter",
     "title": "Bitter",
     "artist": "Meshell Ndegeocello",
@@ -13507,6 +13587,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Angie Stone began her career in the 70s hip-hop group The Sequence and later worked with D'Angelo, with whom she had a son. Black Diamond, her solo debut, is classic neo-soul with warm, earthy vocals. The single \"No More Rain (In This Cloud)\" was a big R&B hit, built on a sample of Gladys Knight's \"Neither One of Us\"."
+  },
+  {
+    "id": "kelis-kaleidoscope",
+    "title": "Kaleidoscope",
+    "artist": "Kelis",
+    "releaseDate": "1999",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kelis is an American singer from Harlem known for her raspy voice and colorful hair. Her debut Kaleidoscope was produced by The Neptunes and mixes R&B with futuristic sounds. Its single \"Caught Out There\", with its screamed chorus \"I hate you so much right now\", became a hit."
   },
   {
     "id": "lauryn-hill-the-miseducation-of-lauryn-hill",
@@ -13819,6 +13909,16 @@ window.DJ_ALBUMS = [
     "history": "Toni Braxton is a singer from Maryland famous for her deep, smoky voice. Her debut was produced by L.A. Reid and Babyface for their LaFace label. Songs like \"Another Sad Love Song\" and \"Breathe Again\" made it a worldwide hit, and she won the Grammy for Best New Artist."
   },
   {
+    "id": "tevin-campbell-i-m-ready",
+    "title": "I'm Ready",
+    "artist": "Tevin Campbell",
+    "releaseDate": "1993",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tevin Campbell is an American singer from Texas who was discovered as a child and mentored by Quincy Jones. I'm Ready, released when he was a teenager, includes \"Can We Talk\", written by Babyface, and the title track. It went double platinum."
+  },
+  {
     "id": "whitney-houston-the-bodyguard-original-soundtrack-album",
     "title": "The Bodyguard: Original Soundtrack Album",
     "artist": "Whitney Houston",
@@ -13887,6 +13987,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Junior Kimbrough was a blues singer and guitarist from north Mississippi who ran a juke joint where locals danced all night. All Night Long, his first album on Fat Possum, has long, hypnotic songs built on repeating guitar riffs. It was praised by rock musicians and influenced the Black Keys."
+  },
+  {
+    "id": "shai-if-i-ever-fall-in-love",
+    "title": "If I Ever Fall in Love",
+    "artist": "Shai",
+    "releaseDate": "1992",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Shai were a vocal group of four singers who met at Howard University in Washington, D.C. Their debut is known for its smooth harmonies. Its title track, mostly sung a cappella, became a top-ten hit in the US and one of the best-known R&B ballads of the early 1990s."
+  },
+  {
+    "id": "natalie-cole-unforgettable-with-love",
+    "title": "Unforgettable... with Love",
+    "artist": "Natalie Cole",
+    "releaseDate": "1991",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Natalie Cole was an American singer and the daughter of jazz legend Nat King Cole. On Unforgettable... with Love she sings songs her father made famous. The title track is a duet with her late father, created by mixing her voice with his old recording. It won the Grammy for Album of the Year."
   },
   {
     "id": "bell-biv-devoe-poison",
@@ -14039,6 +14159,16 @@ window.DJ_ALBUMS = [
     "history": "Robert Cray is a blues guitarist and singer from Georgia. Strong Persuader mixes blues with soul and R&B, and his clean guitar tone and smooth voice gave the blues a modern sound. \"Smoking Gun\" became a hit, and the album won a Grammy and went platinum."
   },
   {
+    "id": "freddie-jackson-rock-me-tonight",
+    "title": "Rock Me Tonight",
+    "artist": "Freddie Jackson",
+    "releaseDate": "1985",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Freddie Jackson is an American singer from Harlem who sang in church and as a backing singer before going solo. His debut Rock Me Tonight is full of smooth, romantic quiet-storm ballads. The title track and \"You Are My Lady\" became number-one R&B hits."
+  },
+  {
     "id": "chaka-khan-i-feel-for-you",
     "title": "I Feel for You",
     "artist": "Chaka Khan",
@@ -14087,6 +14217,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "DeBarge were a family group of brothers and sisters from Grand Rapids, Michigan, signed to Motown. In a Special Way includes \"Time Will Reveal\" and \"Love Me in a Special Way\". El DeBarge's high, sweet voice made the group popular, and their songs have been sampled many times."
+  },
+  {
+    "id": "the-pointer-sisters-break-out",
+    "title": "Break Out",
+    "artist": "The Pointer Sisters",
+    "releaseDate": "1983",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Pointer Sisters are a vocal group of sisters from Oakland, California, whose father was a minister. Break Out mixes R&B with synth-pop and rock and was their biggest album. It includes \"Jump (For My Love)\", \"Automatic\" and \"I'm So Excited\", and sold millions."
   },
   {
     "id": "the-gap-band-gap-band-iv",
@@ -14189,6 +14329,16 @@ window.DJ_ALBUMS = [
     "history": "Maze were a band from Philadelphia who moved to San Francisco, led by singer Frankie Beverly. Joy and Pain is smooth, warm soul and funk. Its title song and \"Southern Girl\" became classics, especially at Black family reunions and cookouts, where Maze's music is still a favorite."
   },
   {
+    "id": "the-brothers-johnson-light-up-the-night",
+    "title": "Light Up the Night",
+    "artist": "The Brothers Johnson",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Brothers Johnson were George and Louis Johnson, a guitar and bass duo from Los Angeles. Louis was famous for his slapping bass style, which earned him the nickname Thunder Thumbs. Light Up the Night was produced by Quincy Jones and includes the funky hit \"Stomp!\"."
+  },
+  {
     "id": "sister-sledge-we-are-family",
     "title": "We Are Family",
     "artist": "Sister Sledge",
@@ -14197,6 +14347,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Sister Sledge were four sisters from Philadelphia. We Are Family was written and produced by Nile Rodgers and Bernard Edwards of Chic. The title song became an anthem of unity, and \"He's the Greatest Dancer\" and \"Lost in Music\" became disco classics."
+  },
+  {
+    "id": "donna-summer-bad-girls",
+    "title": "Bad Girls",
+    "artist": "Donna Summer",
+    "releaseDate": "1979",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Donna Summer was an American singer from Boston known as the Queen of Disco. Bad Girls is a double album that mixes disco with rock guitars and funk. It includes \"Hot Stuff\" and the title track, both US number ones, and it became one of the best-selling albums of the disco era."
   },
   {
     "id": "marvin-gaye-here-my-dear",
@@ -14239,6 +14399,16 @@ window.DJ_ALBUMS = [
     "history": "Bobby Caldwell was a white singer from Miami, and his label put no photo of him on the cover so that Black radio stations would play his songs. His debut mixes soul, jazz and soft rock, and its single \"What You Won't Do for Love\" became a hit. It has since been sampled by many hip-hop artists, including 2Pac."
   },
   {
+    "id": "gloria-gaynor-love-tracks",
+    "title": "Love Tracks",
+    "artist": "Gloria Gaynor",
+    "releaseDate": "1978",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gloria Gaynor is an American disco singer from Newark, New Jersey. Love Tracks includes \"I Will Survive\", which was first released as a B-side before DJs made it a hit. The song became a worldwide number one and an anthem of strength for women and the gay community."
+  },
+  {
     "id": "ann-sexton-the-beginning",
     "title": "The Beginning",
     "artist": "Ann Sexton",
@@ -14277,6 +14447,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Rose Royce were a Los Angeles soul band produced by Norman Whitfield. Their second album, led by singer Gwen Dickey, includes \"Wishing on a Star\" and \"Ooh Boy\". \"Wishing on a Star\" was later covered by many artists and is now seen as a soul classic."
+  },
+  {
+    "id": "commodores-commodores",
+    "title": "Commodores",
+    "artist": "Commodores",
+    "releaseDate": "1977",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Commodores were a funk and soul band from Tuskegee, Alabama, signed to Motown, whose singer was Lionel Richie. This album mixes hard funk with soft ballads. It includes the funky \"Brick House\" and Richie's ballad \"Easy\", and it was one of their best-selling records."
   },
   {
     "id": "stevie-wonder-songs-in-the-key-of-life",
@@ -14327,6 +14507,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bootsy Collins is a bassist from Cincinnati who played with James Brown and Parliament-Funkadelic. His first album with his Rubber Band is full of space-age funk, with his star-shaped bass and cartoonish humor. Songs like \"I'd Rather Be with You\" have been sampled many times."
+  },
+  {
+    "id": "deniece-williams-this-is-niecy",
+    "title": "This Is Niecy",
+    "artist": "Deniece Williams",
+    "releaseDate": "1976",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Deniece Williams is an American singer from Gary, Indiana, who sang backing vocals for Stevie Wonder. Her debut This Is Niecy was produced by Maurice White of Earth, Wind & Fire. It includes \"Free\", which shows off her soaring high voice and became a hit in the UK."
+  },
+  {
+    "id": "johnnie-taylor-eargasm",
+    "title": "Eargasm",
+    "artist": "Johnnie Taylor",
+    "releaseDate": "1976",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Johnnie Taylor was an American soul singer from Arkansas who recorded for Stax Records before moving to Columbia. Eargasm includes \"Disco Lady\", which spent weeks at number one and became the first single ever certified platinum. Taylor was known as the Philosopher of Soul."
   },
   {
     "id": "parliament-mothership-connection",
@@ -14497,6 +14697,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Barry White was a singer, songwriter and producer from Los Angeles, famous for his deep, rumbling bass voice. Can't Get Enough, with lush orchestral arrangements by the Love Unlimited Orchestra, includes \"Can't Get Enough of Your Love, Babe\" and \"You're the First, the Last, My Everything\"."
+  },
+  {
+    "id": "millie-jackson-caught-up",
+    "title": "Caught Up",
+    "artist": "Millie Jackson",
+    "releaseDate": "1974",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Millie Jackson is an American soul singer from Georgia known for her frank, funny and sexy lyrics. Caught Up is a concept album: the first side is told by a woman having an affair with a married man, and the second side by the wife. It includes a long version of \"(If Loving You Is Wrong) I Don't Want to Be Right\"."
   },
   {
     "id": "marvin-gaye-let-s-get-it-on",
