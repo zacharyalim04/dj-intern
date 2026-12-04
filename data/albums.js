@@ -31519,6 +31519,46 @@ window.DJ_ALBUMS = [
     "history": "The Appleseed Cast are an American indie rock band from Lawrence, Kansas, who began as an emo band. Low Level Owl was released in two volumes and moved them toward long, atmospheric post-rock, with layered guitars, ambient interludes and soft vocals. It became an important record for emo fans exploring post-rock."
   },
   {
+    "id": "feeder-echo-park",
+    "title": "Echo Park",
+    "artist": "Feeder",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Feeder are a Welsh rock band from Newport, led by singer and guitarist Grant Nicholas. Echo Park includes \"Buck Rogers\", a bouncy, catchy rock song that became their biggest hit. Its loud, melodic guitar sound made it one of the most successful British rock albums of its year."
+  },
+  {
+    "id": "elbow-asleep-in-the-back",
+    "title": "Asleep in the Back",
+    "artist": "Elbow",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Elbow are an English rock band from Bury, near Manchester, led by singer Guy Garvey. Asleep in the Back was their debut album, after years of struggling, and is slow, moody and rich, with songs like \"Newborn\" and \"Any Day Now\". It was nominated for the Mercury Prize, which they later won with The Seldom Seen Kid."
+  },
+  {
+    "id": "i-am-kloot-natural-history",
+    "title": "Natural History",
+    "artist": "I Am Kloot",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "I Am Kloot were an English band from Manchester, led by singer and songwriter John Bramwell. Natural History was their debut album and is mostly acoustic, with dark, witty and poetic songs. The band were close friends of Elbow, and they were later nominated for the Mercury Prize for Sky at Night."
+  },
+  {
+    "id": "turin-brakes-the-optimist-lp",
+    "title": "The Optimist LP",
+    "artist": "Turin Brakes",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Turin Brakes are an English duo from south London, made up of Olly Knights and Gale Paridjanian. The Optimist LP was their debut album and is gentle, acoustic and folky, with soft vocal harmonies. It was nominated for the Mercury Prize and became one of the leading records of the early 2000s quiet acoustic trend."
+  },
+  {
     "id": "radiohead-kid-a",
     "title": "Kid A",
     "artist": "Radiohead",
@@ -31627,6 +31667,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Delgados were a Scottish indie rock band from Glasgow who also founded the label Chemikal Underground, which signed Mogwai and Arab Strap. The Great Eastern mixes soft and noisy indie rock with lush strings and orchestral arrangements. It was nominated for the Mercury Prize and is seen as their best album."
+  },
+  {
+    "id": "idlewild-100-broken-windows",
+    "title": "100 Broken Windows",
+    "artist": "Idlewild",
+    "releaseDate": "2000",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Idlewild are a Scottish rock band from Edinburgh, led by singer Roddy Woomble. 100 Broken Windows was their second album and moved from their noisy, punky early sound toward more melodic, literary rock songs, like \"These Wooden Ideas\" and \"Roseability\". Critics praised it as a big step forward."
   },
   {
     "id": "american-football-american-football",
@@ -31819,6 +31869,36 @@ window.DJ_ALBUMS = [
     "history": "The Beta Band were a Scottish band formed in Edinburgh, known for mixing folk, hip-hop, dub, psychedelia and electronic sounds. The Three E.P.'s collects their first three EPs, full of loose, playful, experimental songs. Its track \"Dry the Rain\" became famous after it was used in the film High Fidelity."
   },
   {
+    "id": "catatonia-international-velvet",
+    "title": "International Velvet",
+    "artist": "Catatonia",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Catatonia were a Welsh band from Cardiff, led by singer Cerys Matthews, known for her husky, playful voice. International Velvet includes \"Mulder and Scully\", about the X-Files agents, and \"Road Rage\". Its title song is partly sung in Welsh, and the album reached number one in Britain."
+  },
+  {
+    "id": "embrace-the-good-will-out",
+    "title": "The Good Will Out",
+    "artist": "Embrace",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Embrace are an English rock band from Brighouse, West Yorkshire, led by brothers Danny and Richard McNamara. The Good Will Out was their debut album and is full of big, emotional, anthemic songs with strings and horns. It went straight to number one in Britain during the late Britpop years."
+  },
+  {
+    "id": "mansun-six",
+    "title": "Six",
+    "artist": "Mansun",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mansun were an English rock band from Chester, led by singer and songwriter Paul Draper. Six was their second album and is a complex, ambitious record full of sudden changes and long songs, inspired by progressive rock. It even includes a spoken interlude by Doctor Who actor Tom Baker. Fans now see it as their masterpiece."
+  },
+  {
     "id": "modest-mouse-the-lonesome-crowded-west",
     "title": "The Lonesome Crowded West",
     "artist": "Modest Mouse",
@@ -31997,6 +32077,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Super Furry Animals were a Welsh band from Cardiff, led by singer Gruff Rhys, who mixed Britpop, psychedelic rock and electronic sounds. Radiator was their second album, full of catchy, inventive songs with odd sounds and clever lyrics. Critics praised it as one of the best British albums of the late 1990s."
+  },
+  {
+    "id": "stereophonics-word-gets-around",
+    "title": "Word Gets Around",
+    "artist": "Stereophonics",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Stereophonics are a Welsh rock band from the small village of Cwmaman, led by singer Kelly Jones and his raspy voice. Word Gets Around was their debut album, with songs telling stories about small-town life, like \"Local Boy in the Photograph\". It launched them as one of the biggest British bands of the late 1990s."
+  },
+  {
+    "id": "travis-good-feeling",
+    "title": "Good Feeling",
+    "artist": "Travis",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Travis are a Scottish band from Glasgow, led by singer Fran Healy. Good Feeling was their debut album and is louder and more rock-focused than their later gentle hits. It includes \"U16 Girls\" and \"All I Want to Do Is Rock\". Their next album, The Man Who, made them one of Britain's biggest bands."
   },
   {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
@@ -32267,6 +32367,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Gene were an English band from London led by singer Martin Rossiter, often compared to the Smiths for their jangly guitars and dramatic, romantic lyrics. Olympian was their debut album and includes the title track and \"Sleep Well Tonight\". It reached the British top ten and won them a loyal fan base."
+  },
+  {
+    "id": "cast-all-change",
+    "title": "All Change",
+    "artist": "Cast",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cast were an English rock band from Liverpool, formed by singer and songwriter John Power after he left the La's. All Change was their debut album, full of bright, jangly, 1960s-inspired guitar songs, like \"Alright\" and \"Sandstorm\". It became the best-selling debut album in the history of Polydor Records at the time."
   },
   {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
