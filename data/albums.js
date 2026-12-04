@@ -5769,6 +5769,16 @@ window.DJ_ALBUMS = [
     "history": "Etta James grew up in Los Angeles and San Francisco, singing in church as a child. Her debut album on Chess Records includes \"At Last,\" a song from the 1940s that she turned into a lush ballad with strings. It became one of the most famous wedding songs ever, and Beyoncé later sang it at Barack Obama's inaugural ball."
   },
   {
+    "id": "shabaka-perceive-its-beauty-acknowledge-its-grace",
+    "title": "Perceive Its Beauty, Acknowledge Its Grace",
+    "artist": "Shabaka",
+    "releaseDate": "2024-04-12",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Shabaka Hutchings was one of the leaders of the London jazz scene with bands like Sons of Kemet. In 2023, he put down the saxophone to focus on flutes, including Japanese shakuhachi. Perceive Its Beauty, Acknowledge Its Grace is a calm, meditative album with guests including André 3000, Esperanza Spalding and Floating Points."
+  },
+  {
     "id": "laufey-bewitched",
     "title": "Bewitched",
     "artist": "Laufey",
@@ -5879,6 +5889,46 @@ window.DJ_ALBUMS = [
     "history": "Trumpeter Jaimie Branch came up in Chicago's experimental jazz scene before personal struggles pulled her away from music for a time. Fly or Die, her first album as leader, mixes free jazz with punk energy, cello and drums. It was hailed by critics as a bold debut. Branch died in 2022 at age 39."
   },
   {
+    "id": "thundercat-drunk",
+    "title": "Drunk",
+    "artist": "Thundercat",
+    "releaseDate": "2017-02-24",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Thundercat is bassist Stephen Bruner, who played with the punk band Suicidal Tendencies and on Kendrick Lamar's To Pimp a Butterfly. Drunk is a funny, sad album full of short songs about cats, video games and loneliness. Guests include Kendrick Lamar, Pharrell, and 1980s soft rock singers Michael McDonald and Kenny Loggins."
+  },
+  {
+    "id": "alfa-mist-antiphon",
+    "title": "Antiphon",
+    "artist": "Alfa Mist",
+    "releaseDate": "2017",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Alfa Mist is a London producer and pianist who started out making hip-hop beats before teaching himself jazz. Antiphon, released on his own label, is a mellow, thoughtful album built around conversations with his brothers about growing up in east London. It found a wide audience online."
+  },
+  {
+    "id": "yussef-kamaal-black-focus",
+    "title": "Black Focus",
+    "artist": "Yussef Kamaal",
+    "releaseDate": "2016-11-04",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Yussef Kamaal were London drummer Yussef Dayes and keyboardist Kamaal Williams. Black Focus mixes jazz improvisation with broken beat, funk and hip-hop rhythms from London club culture. It became a key album in the new London jazz scene, though the duo split soon after."
+  },
+  {
+    "id": "jacob-collier-in-my-room",
+    "title": "In My Room",
+    "artist": "Jacob Collier",
+    "releaseDate": "2016-07-01",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jacob Collier grew up in London, where his mother was a violinist and teacher. He became famous for YouTube videos where he sang and played every part himself in split-screen. In My Room was recorded entirely in his bedroom, and his complex vocal harmonies won him two Grammys for arrangements on the album."
+  },
+  {
     "id": "kamasi-washington-the-epic",
     "title": "The Epic",
     "artist": "Kamasi Washington",
@@ -5929,6 +5979,16 @@ window.DJ_ALBUMS = [
     "history": "Gregory Porter grew up in Bakersfield, California, and was a college football player until a shoulder injury ended his career. He turned to singing and performed on Broadway before releasing his own jazz albums, always wearing a distinctive hat. Liquid Spirit won the Grammy for Best Jazz Vocal Album, and a remix of the title track by German DJ Claptone became a club hit."
   },
   {
+    "id": "cecile-mclorin-salvant-womanchild",
+    "title": "WomanChild",
+    "artist": "Cécile McLorin Salvant",
+    "releaseDate": "2013-05-07",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Cécile McLorin Salvant was born in Miami to a Haitian father and French mother and studied classical voice and law in France. She won the Thelonious Monk International Jazz Vocals Competition in 2010. WomanChild, her debut on a major label, mixes old blues and forgotten songs with her theatrical, inventive singing."
+  },
+  {
     "id": "robert-glasper-experiment-black-radio",
     "title": "Black Radio",
     "artist": "Robert Glasper Experiment",
@@ -5969,6 +6029,16 @@ window.DJ_ALBUMS = [
     "history": "Michael Bublé grew up in Burnaby, near Vancouver, and fell in love with old swing records through his grandfather. His big break came when he sang at the wedding of the daughter of former Canadian prime minister Brian Mulroney, who introduced him to producer David Foster. It's Time includes \"Feeling Good\" and \"Home,\" his first big hit as a songwriter."
   },
   {
+    "id": "esbjorn-svensson-trio-seven-days-of-falling",
+    "title": "Seven Days of Falling",
+    "artist": "Esbjörn Svensson Trio",
+    "releaseDate": "2003",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Esbjörn Svensson Trio, known as e.s.t., were a Swedish piano trio who mixed jazz with rock, pop and electronic effects. They became one of the most popular European jazz groups of the 2000s. Svensson died in a scuba diving accident in 2008."
+  },
+  {
     "id": "norah-jones-come-away-with-me",
     "title": "Come Away with Me",
     "artist": "Norah Jones",
@@ -5979,6 +6049,26 @@ window.DJ_ALBUMS = [
     "history": "Norah Jones, daughter of sitar master Ravi Shankar, was a little-known singer in New York clubs when Blue Note signed her. Her debut, a quiet mix of jazz, folk and country, was meant to be a modest release, but it became a word-of-mouth hit, selling millions of copies. It won eight Grammys, including Album of the Year, and \"Don't Know Why\" became a classic."
   },
   {
+    "id": "diana-krall-the-look-of-love",
+    "title": "The Look of Love",
+    "artist": "Diana Krall",
+    "releaseDate": "2001-09-18",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Diana Krall is a pianist and singer from Nanaimo, British Columbia, who studied at Berklee College of Music. The Look of Love features lush arrangements by Claus Ogerman, who had worked with Frank Sinatra. It became one of the best-selling jazz albums of its time. She later married Elvis Costello."
+  },
+  {
+    "id": "kenny-g-breathless",
+    "title": "Breathless",
+    "artist": "Kenny G",
+    "releaseDate": "1992-11-24",
+    "genre": "Jazz",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Kenny G is a saxophonist from Seattle who became the face of smooth jazz. Breathless, with \"Forever in Love\" and \"The Moment,\" became the best-selling instrumental album of all time. Many jazz musicians criticized his music, but he became hugely popular, and his \"Going Home\" is played to close shops across China."
+  },
+  {
     "id": "hailu-mergia-hailu-mergia-and-his-classical-instrument",
     "title": "Hailu Mergia & His Classical Instrument",
     "artist": "Hailu Mergia",
@@ -5987,6 +6077,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Hailu Mergia was a keyboardist with the Walias Band in Addis Ababa, Ethiopia. After moving to the United States, he recorded this cassette alone on accordion, keyboards and drum machine, and later worked as a taxi driver in Washington, D.C. In 2013, the label Awesome Tapes from Africa reissued it, and he returned to performing worldwide."
+  },
+  {
+    "id": "grover-washington-jr-winelight",
+    "title": "Winelight",
+    "artist": "Grover Washington Jr.",
+    "releaseDate": "1980",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Grover Washington Jr. was a saxophonist from Buffalo, New York, who helped create smooth jazz. Winelight includes \"Just the Two of Us,\" sung by Bill Withers, which became a hit and won a Grammy. The song has been widely sampled and covered, including by Will Smith."
   },
   {
     "id": "sun-ra-lanquidity",
@@ -6009,6 +6109,46 @@ window.DJ_ALBUMS = [
     "history": "Weather Report were a jazz fusion band co-led by keyboardist Joe Zawinul and saxophonist Wayne Shorter. Heavy Weather features bassist Jaco Pastorius, whose singing, melodic fretless bass changed the instrument. Zawinul's \"Birdland\" pays tribute to the New York jazz club named after Charlie Parker. It became the best-selling album of their career."
   },
   {
+    "id": "george-benson-breezin",
+    "title": "Breezin'",
+    "artist": "George Benson",
+    "releaseDate": "1976-03-17",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "George Benson was a jazz guitarist who had played with organist Jack McDuff. On Breezin', he also sang, and his version of \"This Masquerade\" became a hit. It became the first jazz album to reach number one on the Billboard 200, and it won a Grammy, making Benson a crossover star."
+  },
+  {
+    "id": "jaco-pastorius-jaco-pastorius",
+    "title": "Jaco Pastorius",
+    "artist": "Jaco Pastorius",
+    "releaseDate": "1976",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jaco Pastorius removed the frets from his electric bass, creating a smooth, singing sound. His self-titled debut showed off his astonishing technique on tracks like \"Donna Lee.\" He joined Weather Report soon after. Pastorius struggled with bipolar disorder and died in 1987 after being beaten by a nightclub bouncer."
+  },
+  {
+    "id": "roy-ayers-ubiquity-everybody-loves-the-sunshine",
+    "title": "Everybody Loves the Sunshine",
+    "artist": "Roy Ayers Ubiquity",
+    "releaseDate": "1976",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Roy Ayers was a vibraphone player from Los Angeles who was given a pair of mallets by Lionel Hampton as a child. Everybody Loves the Sunshine mixes jazz with soul and funk, and its warm title song became one of the most sampled tracks in hip-hop, used by Mary J. Blige and many others."
+  },
+  {
+    "id": "pat-metheny-bright-size-life",
+    "title": "Bright Size Life",
+    "artist": "Pat Metheny",
+    "releaseDate": "1976",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pat Metheny grew up in Missouri and became a guitar teacher at Berklee at 19. His debut album, Bright Size Life, was recorded as a trio with bassist Jaco Pastorius. Its clean, lyrical guitar sound set the tone for his long career, during which he won 20 Grammys."
+  },
+  {
     "id": "keith-jarrett-the-koln-concert",
     "title": "The Köln Concert",
     "artist": "Keith Jarrett",
@@ -6017,6 +6157,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "In January 1975, 17-year-old promoter Vera Brandes organized a Keith Jarrett concert at the Cologne Opera House, but the wrong piano was delivered: a small, out-of-tune instrument with sticky keys. Exhausted and in pain, Jarrett nearly refused to play, but he improvised for over an hour, working around the piano's flaws. The recording became the best-selling solo piano album in history."
+  },
+  {
+    "id": "don-cherry-brown-rice",
+    "title": "Brown Rice",
+    "artist": "Don Cherry",
+    "releaseDate": "1975",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Trumpeter Don Cherry played with Ornette Coleman in the 1950s and later traveled the world, absorbing music from India, Africa and Scandinavia. Brown Rice mixes jazz with Indian and African influences, featuring electric bass, drones and chanting. Cherry was stepfather to pop singer Neneh Cherry."
+  },
+  {
+    "id": "lonnie-liston-smith-and-the-cosmic-echoes-expansions",
+    "title": "Expansions",
+    "artist": "Lonnie Liston Smith and the Cosmic Echoes",
+    "releaseDate": "1975",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Lonnie Liston Smith played keyboards with Pharoah Sanders and Miles Davis before leading his own band. Expansions blends spiritual jazz with funk and soul, using electric piano and synthesizers. Its title track, calling for spiritual awakening, later became a favorite of DJs in the UK."
+  },
+  {
+    "id": "idris-muhammad-promise-of-the-sun",
+    "title": "Promise of the Sun",
+    "artist": "Idris Muhammad",
+    "releaseDate": "1974",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Idris Muhammad was a drummer from New Orleans who converted to Islam and changed his name from Leo Morris. He played on many soul and jazz records. Promise of the Sun is a spiritual soul-jazz album with a warm, funky groove. His later album Power of Soul is better known, but this record is a favorite among collectors."
   },
   {
     "id": "herbie-hancock-head-hunters",
@@ -6089,6 +6259,16 @@ window.DJ_ALBUMS = [
     "history": "Joe McPhee is a saxophonist and trumpeter from Poughkeepsie, New York. Nation Time was recorded live at Vassar College, and its title track borrows a chant from a poem by Amiri Baraka. The music mixes free jazz with funk grooves and electric organ. It was released on a tiny local label and later reissued to acclaim."
   },
   {
+    "id": "pharoah-sanders-thembi",
+    "title": "Thembi",
+    "artist": "Pharoah Sanders",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Pharoah Sanders played with John Coltrane in his final years. Thembi, named after his wife, mixes spiritual jazz with African and Indian sounds. He plays several unusual instruments, and \"Astral Traveling\" features a calm, floating electric piano by Lonnie Liston Smith."
+  },
+  {
     "id": "miles-davis-bitches-brew",
     "title": "Bitches Brew",
     "artist": "Miles Davis",
@@ -6107,6 +6287,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Saxophonist Marion Brown grew up in Atlanta, Georgia. Afternoon of a Georgia Faun, released on the German label ECM, is a quiet, impressionistic piece inspired by the sounds of nature in his home state. Musicians including Chick Corea and Anthony Braxton play percussion, small instruments and found objects to create the atmosphere of a summer afternoon."
+  },
+  {
+    "id": "freddie-hubbard-red-clay",
+    "title": "Red Clay",
+    "artist": "Freddie Hubbard",
+    "releaseDate": "1970",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Freddie Hubbard was a trumpeter from Indianapolis who played on many classic Blue Note albums. Red Clay, recorded for the label CTI, mixes jazz with soul and funk grooves, featuring Herbie Hancock and Joe Henderson. The title track became a standard, and the album helped shape 1970s jazz fusion."
+  },
+  {
+    "id": "lee-morgan-live-at-the-lighthouse",
+    "title": "Live at the Lighthouse",
+    "artist": "Lee Morgan",
+    "releaseDate": "1970",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Lee Morgan recorded Live at the Lighthouse over several nights at the famous Hermosa Beach club in California, with a band including saxophonist Bennie Maupin. Its long, searching performances show a different side of Morgan than his hit \"The Sidewinder.\" He was killed less than two years later."
   },
   {
     "id": "miles-davis-in-a-silent-way",
@@ -6147,6 +6347,36 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Dorothy Ashby was a Detroit musician who proved the harp could swing, playing it like a jazz guitar or piano. Afro-Harping blends jazz, soul and African influences with strings and percussion. It was overlooked at the time, but hip-hop producers later sampled it, and Ashby is now recognized as a pioneer of jazz harp."
+  },
+  {
+    "id": "herbie-hancock-speak-like-a-child",
+    "title": "Speak Like a Child",
+    "artist": "Herbie Hancock",
+    "releaseDate": "1968",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "On Speak Like a Child, Herbie Hancock used an unusual group of alto flute, flugelhorn and bass trombone to create soft, airy harmonies. It is one of the most gentle and lyrical albums in Hancock's career."
+  },
+  {
+    "id": "charles-lloyd-forest-flower",
+    "title": "Forest Flower",
+    "artist": "Charles Lloyd",
+    "releaseDate": "1967",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Saxophonist Charles Lloyd recorded Forest Flower live at the 1966 Monterey Jazz Festival, with a young Keith Jarrett on piano. It became one of the first jazz albums to sell a million copies, and Lloyd's quartet played at rock venues like the Fillmore, alongside the Grateful Dead."
+  },
+  {
+    "id": "mccoy-tyner-the-real-mccoy",
+    "title": "The Real McCoy",
+    "artist": "McCoy Tyner",
+    "releaseDate": "1967",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "McCoy Tyner was the pianist in John Coltrane's classic quartet. After leaving the group, he recorded The Real McCoy, his first album for Blue Note, with saxophonist Joe Henderson and drummer Elvin Jones. His powerful, chord-heavy style made him one of the most influential jazz pianists."
   },
   {
     "id": "wayne-shorter-speak-no-evil",
@@ -6219,6 +6449,26 @@ window.DJ_ALBUMS = [
     "history": "Producer Lee Mendelson heard pianist Vince Guaraldi's song \"Cast Your Fate to the Wind\" on the radio and hired him to score a Peanuts TV special. Network executives worried that a jazz soundtrack and a children's choir would flop, but A Charlie Brown Christmas became a beloved tradition. \"Linus and Lucy\" and \"Christmas Time Is Here\" made it one of the best-selling jazz albums ever."
   },
   {
+    "id": "nina-simone-i-put-a-spell-on-you",
+    "title": "I Put a Spell on You",
+    "artist": "Nina Simone",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nina Simone was a classically trained pianist who wanted to be the first Black concert pianist in America, but was rejected by the Curtis Institute, which she believed was because of racism. She turned to singing in nightclubs. I Put a Spell on You includes her versions of \"Feeling Good\" and the title song, which became her signatures."
+  },
+  {
+    "id": "grant-green-idle-moments",
+    "title": "Idle Moments",
+    "artist": "Grant Green",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Grant Green was a guitarist from St. Louis known for his clean, horn-like playing. The title track of Idle Moments was supposed to be shorter, but a misunderstanding about the number of choruses made it last nearly 15 minutes, so the band re-recorded the other tracks to fit the album. The result is a calm, beautiful record."
+  },
+  {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
     "title": "Getz/Gilberto",
     "artist": "Stan Getz & João Gilberto",
@@ -6259,6 +6509,16 @@ window.DJ_ALBUMS = [
     "history": "Trumpeter Lee Morgan was a teenage prodigy who played with Dizzy Gillespie at 18. After struggling with heroin, he made a comeback with The Sidewinder, whose catchy title track mixed jazz with a Latin boogaloo groove and became a surprise hit. In 1972, Morgan was shot and killed by his partner, Helen, between sets at a New York club."
   },
   {
+    "id": "andrew-hill-point-of-departure",
+    "title": "Point of Departure",
+    "artist": "Andrew Hill",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Andrew Hill was a pianist from Chicago whose compositions were complex and unpredictable. Point of Departure features saxophonist Eric Dolphy and trumpeter Kenny Dorham. Its angular, shifting music sits between hard bop and free jazz. It was one of Dolphy's last studio recordings before his death that year."
+  },
+  {
     "id": "charles-mingus-the-black-saint-and-the-sinner-lady",
     "title": "The Black Saint and the Sinner Lady",
     "artist": "Charles Mingus",
@@ -6279,6 +6539,56 @@ window.DJ_ALBUMS = [
     "history": "Canadian pianist Oscar Peterson grew up in Montreal and was famous for dazzling speed and swing. Night Train is one of his most accessible albums, full of blues and familiar songs. It closes with \"Hymn to Freedom,\" which he wrote during the civil rights movement and which became an anthem for the cause."
   },
   {
+    "id": "john-coltrane-ballads",
+    "title": "Ballads",
+    "artist": "John Coltrane",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "After critics attacked his long, intense experiments as \"anti-jazz,\" John Coltrane recorded Ballads, a set of gentle, melodic standards. His classic quartet with McCoy Tyner, Jimmy Garrison and Elvin Jones played the songs with restraint, mostly in single takes. It became one of his most popular albums."
+  },
+  {
+    "id": "john-coltrane-and-johnny-hartman-john-coltrane-and-johnny-hartman",
+    "title": "John Coltrane and Johnny Hartman",
+    "artist": "John Coltrane and Johnny Hartman",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Baritone singer Johnny Hartman was little known when he recorded this album with John Coltrane's quartet in a single day at Rudy Van Gelder's studio. Each song was done in one take, except one. Hartman's warm, deep voice and Coltrane's tender playing made it one of the greatest vocal jazz albums ever made."
+  },
+  {
+    "id": "duke-ellington-and-john-coltrane-duke-ellington-and-john-coltrane",
+    "title": "Duke Ellington & John Coltrane",
+    "artist": "Duke Ellington & John Coltrane",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "This album brought together Duke Ellington, the elder statesman of jazz, and John Coltrane, the leader of the avant-garde. Most songs were recorded in one or two takes. Their version of Ellington's \"In a Sentimental Mood\" became one of the most loved jazz ballads ever."
+  },
+  {
+    "id": "jimmy-smith-back-at-the-chicken-shack",
+    "title": "Back at the Chicken Shack",
+    "artist": "Jimmy Smith",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jimmy Smith from Pennsylvania made the Hammond B-3 organ a central instrument in jazz, creating the soul jazz sound. Back at the Chicken Shack, with saxophonist Stanley Turrentine, is relaxed and bluesy. Smith used his feet to play bass lines on the organ pedals, and his style inspired rock organists too."
+  },
+  {
+    "id": "joe-henderson-page-one",
+    "title": "Page One",
+    "artist": "Joe Henderson",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joe Henderson was a tenor saxophonist from Ohio whose debut album on Blue Note, Page One, includes \"Blue Bossa,\" written by trumpeter Kenny Dorham, which became one of the most played jazz standards. Henderson's style mixed bebop with Latin rhythms, and he became one of the most respected saxophonists of his generation."
+  },
+  {
     "id": "bill-evans-trio-waltz-for-debby",
     "title": "Waltz for Debby",
     "artist": "Bill Evans Trio",
@@ -6287,6 +6597,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Waltz for Debby comes from the same June 1961 Village Vanguard sessions as Sunday at the Village Vanguard, recorded just days before bassist Scott LaFaro died. The title tune was written for Evans's young niece Debby. The trio's delicate, conversational interplay and the sound of clinking glasses in the club make it feel intimate."
+  },
+  {
+    "id": "herbie-hancock-takin-off",
+    "title": "Takin' Off",
+    "artist": "Herbie Hancock",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Takin' Off was Herbie Hancock's debut album, recorded when he was 22. It includes \"Watermelon Man,\" a catchy tune based on the cries of a watermelon seller from his Chicago childhood. Latin percussionist Mongo Santamaría turned it into a pop hit the following year, and Hancock later reworked it on Head Hunters."
+  },
+  {
+    "id": "dexter-gordon-go",
+    "title": "Go",
+    "artist": "Dexter Gordon",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dexter Gordon was a tall tenor saxophonist whose career had been interrupted by heroin addiction and prison. Go, recorded for Blue Note, shows his big, warm sound and playful humor. Soon after, he moved to Europe, where he lived for 15 years. He later starred in the film Round Midnight and was nominated for an Oscar."
   },
   {
     "id": "bill-evans-trio-sunday-at-the-village-vanguard",
@@ -6357,6 +6687,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Ella Fitzgerald recorded this Christmas album in the summer of 1960 with arranger Frank DeVol. Its upbeat versions of \"Sleigh Ride,\" \"Jingle Bells\" and \"Let It Snow! Let It Snow! Let It Snow!\" show off her bright, playful swing. It returns to the charts every holiday season and is one of the most-played jazz albums each December."
+  },
+  {
+    "id": "hank-mobley-soul-station",
+    "title": "Soul Station",
+    "artist": "Hank Mobley",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hank Mobley was a tenor saxophonist overshadowed by giants like John Coltrane and Sonny Rollins, and was once called the \"middleweight champion\" of the saxophone. Soul Station, with Art Blakey on drums, showcases his relaxed, melodic style. It is now considered one of the finest Blue Note albums."
+  },
+  {
+    "id": "ella-fitzgerald-mack-the-knife-ella-in-berlin",
+    "title": "Mack the Knife: Ella in Berlin",
+    "artist": "Ella Fitzgerald",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ella Fitzgerald recorded this live album at a concert in West Berlin. During \"Mack the Knife,\" she forgot the lyrics and improvised new ones, joking about forgetting the words. The performance won her a Grammy, and her scat singing on \"How High the Moon\" became legendary."
+  },
+  {
+    "id": "wes-montgomery-the-incredible-jazz-guitar-of-wes-montgomery",
+    "title": "The Incredible Jazz Guitar of Wes Montgomery",
+    "artist": "Wes Montgomery",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wes Montgomery taught himself guitar and played with his thumb instead of a pick, because his practicing at night disturbed the neighbors. He worked in a factory during the day while playing clubs at night in Indianapolis. This album, with its fluid octave playing, made him famous and influenced generations of guitarists."
   },
   {
     "id": "the-dave-brubeck-quartet-time-out",
@@ -6459,6 +6819,26 @@ window.DJ_ALBUMS = [
     "history": "Pianist Ahmad Jamal recorded this live album at the Pershing Hotel lounge in Chicago. His trio used space and silence as much as notes, letting songs breathe. \"Poinciana\" became a hit, and the album stayed on the charts for over two years. Miles Davis said Jamal's approach influenced his own."
   },
   {
+    "id": "miles-davis-milestones",
+    "title": "Milestones",
+    "artist": "Miles Davis",
+    "releaseDate": "1958",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Milestones is the only studio album by Miles Davis's sextet with both John Coltrane and Cannonball Adderley on saxophone. Its title track was one of the first jazz pieces built on scales, or modes, instead of chord changes, pointing the way to Kind of Blue a year later."
+  },
+  {
+    "id": "the-miles-davis-quintet-round-about-midnight",
+    "title": "'Round About Midnight",
+    "artist": "The Miles Davis Quintet",
+    "releaseDate": "1957-03-04",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "'Round About Midnight was Miles Davis's first album for Columbia Records, after a career-reviving performance at the 1955 Newport Jazz Festival. It introduced his first great quintet, with a young John Coltrane on saxophone. The title track, by Thelonious Monk, features Davis's haunting muted trumpet."
+  },
+  {
     "id": "john-coltrane-blue-train",
     "title": "Blue Train",
     "artist": "John Coltrane",
@@ -6487,6 +6867,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Frank Sinatra recorded his first Christmas album for Capitol with arranger Gordon Jenkins. For \"Have Yourself a Merry Little Christmas,\" he asked songwriter Hugh Martin to make the gloomy line \"we'll have to muddle through somehow\" more cheerful, and Martin rewrote it as \"hang a shining star upon the highest bough.\" The album became a holiday standard."
+  },
+  {
+    "id": "miles-davis-birth-of-the-cool",
+    "title": "Birth of the Cool",
+    "artist": "Miles Davis",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Birth of the Cool collects recordings made in 1949 and 1950 by a nine-piece band organized by Miles Davis with arranger Gil Evans, who held planning sessions in his small New York apartment. Using French horn and tuba, they created a softer, more relaxed sound than the fast bebop of the time. It helped start the cool jazz movement."
+  },
+  {
+    "id": "art-pepper-art-pepper-meets-the-rhythm-section",
+    "title": "Art Pepper Meets the Rhythm Section",
+    "artist": "Art Pepper",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Saxophonist Art Pepper did not know he was recording this album with Miles Davis's rhythm section until the morning of the session. He had not played for weeks, his saxophone had a cracked cork, and he was struggling with heroin addiction. Despite this, the relaxed session became one of the classics of West Coast jazz."
   },
   {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
@@ -6537,6 +6937,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Frank Sinatra recorded In the Wee Small Hours after the collapse of his turbulent marriage to actress Ava Gardner. With arranger Nelson Riddle, he made one of the first concept albums: a cycle of late-night songs about loneliness and lost love. It is often credited with helping turn the LP album into an art form."
+  },
+  {
+    "id": "sarah-vaughan-sarah-vaughan-with-clifford-brown",
+    "title": "Sarah Vaughan with Clifford Brown",
+    "artist": "Sarah Vaughan",
+    "releaseDate": "1955",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sarah Vaughan grew up in Newark, New Jersey, and won the Apollo Theater's amateur contest before joining Earl Hines's band. Her nickname was \"Sassy.\" On this album, recorded with a small group featuring trumpeter Clifford Brown, she sings with relaxed confidence. It includes a famous version of \"Lullaby of Birdland.\""
   },
   {
     "id": "chet-baker-chet-baker-sings",
@@ -6639,6 +7049,16 @@ window.DJ_ALBUMS = [
     "history": "Beyoncé made Renaissance as a celebration of dance music and the Black and queer artists who created it. She dedicated it partly to her late Uncle Jonny, who introduced her to the music and died of AIDS-related complications. The album flows like a DJ set through house, disco and ballroom, and \"Break My Soul\" samples Robin S's 1990s club hit \"Show Me Love.\" It won the Grammy for Best Dance/Electronic Album."
   },
   {
+    "id": "swedish-house-mafia-paradise-again",
+    "title": "Paradise Again",
+    "artist": "Swedish House Mafia",
+    "releaseDate": "2022-04-15",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Swedish House Mafia are Axwell, Steve Angello and Sebastian Ingrosso, who became huge with \"Don't You Worry Child\" before splitting in 2013. Paradise Again, their first proper studio album, came out after their reunion. It includes collaborations with The Weeknd and Sting, and a darker sound than their earlier hits."
+  },
+  {
     "id": "fred-again-actual-life-april-14-december-17-2020",
     "title": "Actual Life (April 14 – December 17 2020)",
     "artist": "Fred again..",
@@ -6657,6 +7077,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Sam Shepherd, known as Floating Points, has a PhD in neuroscience and is known for dazzling DJ sets. He made Crush quickly after touring with the xx, using a Buchla modular synthesizer. The album swings between gentle melodies and jagged, energetic club tracks, reflecting the political anxiety he felt at the time."
+  },
+  {
+    "id": "avicii-tim",
+    "title": "Tim",
+    "artist": "Avicii",
+    "releaseDate": "2019-06-06",
+    "genre": "Electronic",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Avicii was working on new music when he died in 2018. His collaborators finished Tim, named after his real name, Tim Bergling, using his notes, demos and messages. Proceeds went to the Tim Bergling Foundation, which focuses on mental health and suicide prevention. \"SOS,\" sung by Aloe Blacc, became a hit."
   },
   {
     "id": "alan-walker-different-world",
@@ -6709,6 +7139,16 @@ window.DJ_ALBUMS = [
     "history": "After years of loud EDM, Calvin Harris switched to sunny, laid-back funk on Funk Wav Bounces Vol. 1. He played much of it on live instruments and invited big names from hip-hop and R&B, including Frank Ocean and Migos on \"Slide.\" The album felt like a summer barbecue playlist."
   },
   {
+    "id": "jlin-black-origami",
+    "title": "Black Origami",
+    "artist": "Jlin",
+    "releaseDate": "2017-05-19",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jlin is Jerrilynn Patton from Gary, Indiana, who worked in a steel mill while developing her music. She builds intricate, hard-hitting rhythms based on footwork, a fast Chicago dance style. Black Origami was praised as one of the most original electronic albums of its year, and she later composed for ballet."
+  },
+  {
     "id": "arca-arca",
     "title": "Arca",
     "artist": "Arca",
@@ -6727,6 +7167,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "The Chainsmokers are Alex Pall and Andrew Taggart, who started out remixing indie songs before scoring huge pop-EDM hits like \"Closer.\" Memories...Do Not Open, their debut album, includes \"Something Just Like This,\" a collaboration with Coldplay that became one of the most-streamed songs of its era. The album debuted at number one in the US."
+  },
+  {
+    "id": "kelly-lee-owens-kelly-lee-owens",
+    "title": "Kelly Lee Owens",
+    "artist": "Kelly Lee Owens",
+    "releaseDate": "2017-03-17",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kelly Lee Owens is a Welsh producer and singer who worked in a record store and as a nurse's assistant before making music. Her debut mixes techno with dreamy vocals, and includes a tribute to Arthur Russell. Critics praised its balance of club rhythms and pop melodies."
   },
   {
     "id": "bonobo-migration",
@@ -6767,6 +7217,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Louis Kevin Celestin, known as Kaytranada, grew up in Montreal with Haitian parents and started making beats as a teenager. Shortly before his debut album, he came out publicly as gay. 99.9% blends house, hip-hop and R&B with guests like Anderson .Paak and Craig David. It won Canada's Polaris Music Prize."
+  },
+  {
+    "id": "marshmello-joytime",
+    "title": "Joytime",
+    "artist": "Marshmello",
+    "releaseDate": "2016-01-08",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Marshmello is a DJ who performs wearing a white helmet shaped like a marshmallow, keeping his identity secret. Joytime, his debut, is full of bright, happy EDM. He later held a virtual concert inside the video game Fortnite in 2019, attended by millions of players at once."
   },
   {
     "id": "avicii-stories",
@@ -6819,6 +7279,26 @@ window.DJ_ALBUMS = [
     "history": "Porter Robinson was a teenage EDM star from North Carolina who grew tired of the genre's loud drops. Worlds is inspired by anime, video games and online friendships, with emotional melodies and vocaloid singers. It became a beloved album for fans who connected with its nostalgia for digital worlds."
   },
   {
+    "id": "dj-rashad-double-cup",
+    "title": "Double Cup",
+    "artist": "DJ Rashad",
+    "releaseDate": "2013-10-14",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "DJ Rashad was a Chicago producer and a leader of footwork, a fast dance style built on rapid, stuttering beats. Double Cup, released on the British label Hyperdub, brought footwork to an international audience by mixing it with jungle and soul. He died in 2014, at 34, months after the album's release."
+  },
+  {
+    "id": "chvrches-the-bones-of-what-you-believe",
+    "title": "The Bones of What You Believe",
+    "artist": "Chvrches",
+    "releaseDate": "2013-09-20",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chvrches are a trio from Glasgow: singer Lauren Mayberry, who had worked as a journalist, and multi-instrumentalists Iain Cook and Martin Doherty. Their debut is bright synth-pop with dark lyrics. Mayberry became an outspoken critic of online harassment after receiving abusive messages."
+  },
+  {
     "id": "avicii-true",
     "title": "True",
     "artist": "Avicii",
@@ -6827,6 +7307,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Tim Bergling, known as Avicii, was a young Swedish producer who wanted to mix dance music with folk and country. When he debuted songs from True with a bluegrass band at the Ultra Music Festival in Miami, much of the crowd was confused. But \"Wake Me Up,\" with singer Aloe Blacc, became one of the biggest songs of the decade. Bergling struggled with exhaustion and mental health and died in 2018 at age 28."
+  },
+  {
+    "id": "moderat-ii",
+    "title": "II",
+    "artist": "Moderat",
+    "releaseDate": "2013-08-02",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Moderat are a supergroup of Berlin producers: Sascha Ring, known as Apparat, and the duo Modeselektor. II mixes melancholy vocals with heavy techno beats, and \"Bad Kingdom\" became one of the best-known electronic songs of the decade. Their live shows feature giant visual projections."
   },
   {
     "id": "jon-hopkins-immunity",
@@ -6869,6 +7359,16 @@ window.DJ_ALBUMS = [
     "history": "Scottish producer Calvin Harris started out making music in his bedroom in Dumfries. 18 Months gathered songs he had written and produced for himself and for stars, including \"We Found Love\" with Rihanna. It became the first album to produce nine UK Top 10 singles, breaking a record held by Michael Jackson's Bad."
   },
   {
+    "id": "andy-stott-luxury-problems",
+    "title": "Luxury Problems",
+    "artist": "Andy Stott",
+    "releaseDate": "2012-10-08",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Andy Stott is a producer from Manchester whose music is slow and heavy, like techno played at half speed. Luxury Problems features the voice of his former piano teacher, Alison Skidmore, whose haunting vocals float above deep bass. It was named one of the best albums of 2012 by several critics."
+  },
+  {
     "id": "zedd-clarity",
     "title": "Clarity",
     "artist": "Zedd",
@@ -6879,6 +7379,26 @@ window.DJ_ALBUMS = [
     "history": "Anton Zaslavski, known as Zedd, was born in Russia and raised in Germany in a family of classical musicians. He played in a metal band before turning to electronic music. His debut, Clarity, blends big EDM drops with pop songwriting, and the title track with singer Foxes won a Grammy. It helped make him one of EDM's biggest names."
   },
   {
+    "id": "actress-r-i-p",
+    "title": "R.I.P.",
+    "artist": "Actress",
+    "releaseDate": "2012-04-27",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Actress is Darren Cunningham, a former youth footballer from Wolverhampton who turned to producing. R.I.P. is a hazy, abstract album that blurs techno, ambient and noise, inspired by themes from John Milton's Paradise Lost. He ran his own label, Werkdiscs, and became a cult figure in experimental electronic music."
+  },
+  {
+    "id": "grimes-visions",
+    "title": "Visions",
+    "artist": "Grimes",
+    "releaseDate": "2012-01-31",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Grimes is Claire Boucher from Vancouver, who taught herself music production. She recorded Visions in three weeks in her Montreal apartment, blacking out the windows and barely sleeping. Its dreamy mix of pop, K-pop influences and electronic beats made her an indie star, especially with \"Oblivion.\""
+  },
+  {
     "id": "oneohtrix-point-never-replica",
     "title": "Replica",
     "artist": "Oneohtrix Point Never",
@@ -6887,6 +7407,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Oneohtrix Point Never is Daniel Lopatin, from Massachusetts, who made Replica from samples of old TV commercials from the 1980s and 1990s, slowed and looped. The result is eerie and nostalgic, like a memory of television. Lopatin later scored films like Uncut Gems and worked with The Weeknd."
+  },
+  {
+    "id": "m83-hurry-up-we-re-dreaming",
+    "title": "Hurry Up, We're Dreaming",
+    "artist": "M83",
+    "releaseDate": "2011-10-18",
+    "genre": "Electronic",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "M83 is the project of Anthony Gonzalez from Antibes, France, named after a galaxy. Hurry Up, We're Dreaming is a sprawling double album inspired by childhood dreams and 1980s film soundtracks. \"Midnight City,\" with its squealing synth hook and saxophone solo, became a hit and was used in many ads and films."
   },
   {
     "id": "david-guetta-nothing-but-the-beat",
@@ -6909,6 +7439,26 @@ window.DJ_ALBUMS = [
     "history": "Tim Hecker is a Canadian composer who records instruments and then buries them in layers of distortion and noise. For Ravedeath, 1972, he recorded a pipe organ in a church in Reykjavík, Iceland. The cover photo shows MIT students throwing a piano off a building in 1972, a long-running campus tradition."
   },
   {
+    "id": "james-blake-james-blake",
+    "title": "James Blake",
+    "artist": "James Blake",
+    "releaseDate": "2011-02-07",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "James Blake is a London producer and singer who studied at Goldsmiths College. His debut mixes post-dubstep beats with soulful, heavily processed vocals and silence. His cover of Feist's \"Limit to Your Love\" became a hit. He later worked with Beyoncé, Kendrick Lamar and Frank Ocean."
+  },
+  {
+    "id": "nicolas-jaar-space-is-only-noise",
+    "title": "Space Is Only Noise",
+    "artist": "Nicolas Jaar",
+    "releaseDate": "2011-02-01",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nicolas Jaar grew up between New York and Santiago, Chile, the son of artist Alfredo Jaar. He released Space Is Only Noise at 21 while still a student at Brown University. Its slow, minimal house mixes jazz, samples and whispered vocals, and its quiet, intimate style influenced electronic music."
+  },
+  {
     "id": "deadmau5-4x4-12",
     "title": "4x4=12",
     "artist": "deadmau5",
@@ -6917,6 +7467,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "deadmau5 is Joel Zimmerman from Toronto, who performs wearing a giant glowing mouse head. He became one of the biggest names in progressive house, known for long, slowly building tracks. 4x4=12 includes \"Raise Your Weapon\" and \"Sofi Needs a Ladder.\" Zimmerman was also outspoken in criticizing DJs who just pressed play on pre-recorded sets."
+  },
+  {
+    "id": "skrillex-scary-monsters-and-nice-sprites",
+    "title": "Scary Monsters and Nice Sprites",
+    "artist": "Skrillex",
+    "releaseDate": "2010-10-22",
+    "genre": "Electronic",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Sonny Moore was the singer of the emo band From First to Last before reinventing himself as Skrillex. Scary Monsters and Nice Sprites, an EP of aggressive, glitchy dubstep with wobbling bass, made him the face of a new American EDM sound. It won Grammys, and he became one of the most influential producers of the decade."
   },
   {
     "id": "flying-lotus-cosmogramma",
@@ -6947,6 +7507,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kieran Hebden, known as Four Tet, grew up in London and played in the post-rock band Fridge. There Is Love in You was inspired by DJing at the London club Plastic People, where he heard how his music worked on a dance floor. It mixes warm, organic samples with house rhythms, and \"Love Cry\" became a favorite of DJs everywhere."
+  },
+  {
+    "id": "crystal-castles-crystal-castles",
+    "title": "Crystal Castles",
+    "artist": "Crystal Castles",
+    "releaseDate": "2008-03-18",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Crystal Castles were Ethan Kath and singer Alice Glass from Toronto. Their debut uses sounds from a chip from an Atari 5200 game console, creating harsh, glitchy 8-bit electronic music. Glass left in 2014, later accusing Kath of abuse, which he denied."
   },
   {
     "id": "burial-untrue",
@@ -6999,6 +7569,26 @@ window.DJ_ALBUMS = [
     "history": "The Knife were Swedish siblings Karin Dreijer and Olof Dreijer, who avoided publicity and wore masks or face paint. Silent Shout is cold, eerie electropop, with Karin's voice pitched down and distorted to sound like different characters. They rarely performed live, and when they did, they hid behind projections. It was named album of the year by several critics."
   },
   {
+    "id": "daft-punk-human-after-all",
+    "title": "Human After All",
+    "artist": "Daft Punk",
+    "releaseDate": "2005-03-14",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Daft Punk recorded Human After All in about six weeks, a raw and repetitive album that many fans found disappointing at first. But when they performed its songs inside a giant pyramid of lights at Coachella in 2006, mixed with their older hits, the show became legendary and helped start America's EDM boom."
+  },
+  {
+    "id": "the-postal-service-give-up",
+    "title": "Give Up",
+    "artist": "The Postal Service",
+    "releaseDate": "2003-02-18",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Postal Service were Ben Gibbard of Death Cab for Cutie and producer Jimmy Tamborello, who created Give Up by sending recordings back and forth through the mail. The album mixes glitchy electronic beats with indie pop, and \"Such Great Heights\" became widely used in ads. The US Postal Service sent them a cease-and-desist letter, then made a deal instead."
+  },
+  {
     "id": "william-basinski-the-disintegration-loops",
     "title": "The Disintegration Loops",
     "artist": "William Basinski",
@@ -7049,6 +7639,16 @@ window.DJ_ALBUMS = [
     "history": "Gas is the project of Wolfgang Voigt, a co-founder of the Cologne techno label Kompakt. His music blends a soft, steady techno pulse with hazy loops of orchestral music, inspired by his memories of walking in German forests while on LSD as a young man. Pop is the brightest of his albums and is often called an ambient masterpiece."
   },
   {
+    "id": "susumu-yokota-sakura",
+    "title": "Sakura",
+    "artist": "Susumu Yokota",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Susumu Yokota was a Japanese producer who made techno and house but also deeply calm ambient music. Sakura, named after Japan's cherry blossoms, uses gentle loops of guitar, piano and samples to create a feeling of floating calm. He released dozens of albums before dying in 2015."
+  },
+  {
     "id": "moby-play",
     "title": "Play",
     "artist": "Moby",
@@ -7057,6 +7657,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Moby built Play around samples of old blues and gospel field recordings collected by folklorist Alan Lomax, setting singers like Bessie Jones over electronic beats. The album sold slowly at first, so every song was licensed to films, TV shows and advertisements. That exposure made it a worldwide best-seller. Critics praised its emotional power, though some questioned the use of unpaid singers' voices."
+  },
+  {
+    "id": "basement-jaxx-remedy",
+    "title": "Remedy",
+    "artist": "Basement Jaxx",
+    "releaseDate": "1999-05-10",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Basement Jaxx are Felix Buxton and Simon Ratcliffe, who started a club night in a basement in Brixton, south London. Remedy mixes house music with Latin, ragga, disco and punk energy. \"Red Alert\" and \"Rendez-Vu\" became hits, and the album helped bring house music back into the British charts."
   },
   {
     "id": "drexciya-neptune-s-lair",
@@ -7119,6 +7729,16 @@ window.DJ_ALBUMS = [
     "history": "The Prodigy came out of the UK rave scene and turned dance music into something closer to punk. Dancer Keith Flint, with his spiked hair, became the face of \"Firestarter.\" \"Smack My Bitch Up\" caused protests and bans over its title, which the band said had been misunderstood. The album debuted at number one in both the UK and US."
   },
   {
+    "id": "roni-size-reprazent-new-forms",
+    "title": "New Forms",
+    "artist": "Roni Size / Reprazent",
+    "releaseDate": "1997-06-23",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Roni Size led Reprazent, a collective from Bristol that played drum and bass with live instruments, including upright bass. New Forms won the Mercury Prize in 1997, beating Radiohead's OK Computer, and brought drum and bass to a mainstream audience."
+  },
+  {
     "id": "squarepusher-hard-normal-daddy",
     "title": "Hard Normal Daddy",
     "artist": "Squarepusher",
@@ -7149,6 +7769,26 @@ window.DJ_ALBUMS = [
     "history": "Thomas Bangalter and Guy-Manuel de Homem-Christo met at school in Paris and named their duo after a British critic called their earlier rock band \"daft punky thrash.\" They made Homework in Bangalter's bedroom, filling it with raw, filtered house tracks. \"Teachers\" lists their heroes, mostly American house and techno producers. \"Around the World\" became a global hit and helped put French house on the map."
   },
   {
+    "id": "moodymann-silentintroduction",
+    "title": "Silentintroduction",
+    "artist": "Moodymann",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Moodymann is Kenny Dixon Jr. from Detroit, known for performing behind a screen or in disguise and for his outspoken views about race and the music industry. Silentintroduction, released on his own label, mixes deep house with old soul and jazz samples, creating a warm, smoky Detroit sound."
+  },
+  {
+    "id": "biosphere-substrata",
+    "title": "Substrata",
+    "artist": "Biosphere",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Biosphere is Geir Jenssen from Tromsø, Norway, far north of the Arctic Circle. Substrata is an ambient album that captures the cold, quiet landscapes of the north, mixing slow drones, field recordings and samples from the TV series Twin Peaks. It is often ranked among the greatest ambient albums."
+  },
+  {
     "id": "dj-shadow-endtroducing",
     "title": "Endtroducing.....",
     "artist": "DJ Shadow",
@@ -7169,6 +7809,36 @@ window.DJ_ALBUMS = [
     "history": "Autechre are Sean Booth and Rob Brown from Rochdale, near Manchester, who met as teenagers through a shared love of electro and hip-hop. Tri Repetae, released on the label Warp, uses cold, metallic sounds and shifting rhythms. Their music grew increasingly abstract, and they became leading figures of experimental electronic music."
   },
   {
+    "id": "the-chemical-brothers-exit-planet-dust",
+    "title": "Exit Planet Dust",
+    "artist": "The Chemical Brothers",
+    "releaseDate": "1995-06-26",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tom Rowlands and Ed Simons met at Manchester University and began DJing as the Dust Brothers, but changed their name after the American production team of the same name objected. Exit Planet Dust, their debut, mixes hip-hop breakbeats, acid house and rock into a style called big beat."
+  },
+  {
+    "id": "leftfield-leftism",
+    "title": "Leftism",
+    "artist": "Leftfield",
+    "releaseDate": "1995-01-30",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Leftfield were Neil Barnes and Paul Daley from London. Their debut, Leftism, mixes house, dub, reggae and techno, with guest vocals from John Lydon of the Sex Pistols and Toni Halliday. Their concerts were so loud that a show in London reportedly caused plaster to fall from the ceiling."
+  },
+  {
+    "id": "goldie-timeless",
+    "title": "Timeless",
+    "artist": "Goldie",
+    "releaseDate": "1995",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Goldie grew up in care homes in the Midlands and became a graffiti artist before turning to music. Timeless, with its 21-minute title track, brought drum and bass to a wider audience by adding orchestral strings and soulful vocals. He later acted in films and in the TV show EastEnders."
+  },
+  {
     "id": "portishead-dummy",
     "title": "Dummy",
     "artist": "Portishead",
@@ -7177,6 +7847,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Portishead formed in Bristol when producer Geoff Barrow met singer Beth Gibbons. Their debut, Dummy, mixes hip-hop beats with samples of old spy film soundtracks, scratchy records and Gibbons' heartbroken voice. \"Sour Times\" samples a Lalo Schifrin theme. The album won the Mercury Prize and became a defining record of trip-hop."
+  },
+  {
+    "id": "the-prodigy-music-for-the-jilted-generation",
+    "title": "Music for the Jilted Generation",
+    "artist": "The Prodigy",
+    "releaseDate": "1994-07-04",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Prodigy formed in Essex, England, around producer Liam Howlett. Music for the Jilted Generation was a response to the Criminal Justice Act, a British law targeting outdoor raves. It mixes breakbeats, rock guitars and punk attitude, and its inner artwork shows a raver cutting a rope bridge to escape the police."
   },
   {
     "id": "underworld-dubnobasswithmyheadman",
@@ -7189,6 +7869,46 @@ window.DJ_ALBUMS = [
     "history": "Underworld had been a synth-pop band before they teamed up with young DJ Darren Emerson and reinvented themselves as an electronic act. Their album dubnobasswithmyheadman blends techno with Karl Hyde's stream-of-consciousness lyrics. Two years later, their song \"Born Slippy .NUXX\" became a massive hit through the film Trainspotting."
   },
   {
+    "id": "global-communication-76-14",
+    "title": "76:14",
+    "artist": "Global Communication",
+    "releaseDate": "1994",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Global Communication were Tom Middleton and Mark Pritchard from the west of England. 76:14 is named after the album's length, and each track is titled by its running time. Its warm, slowly unfolding ambient techno became a favorite in chill-out rooms of the 1990s."
+  },
+  {
+    "id": "vangelis-blade-runner",
+    "title": "Blade Runner",
+    "artist": "Vangelis",
+    "releaseDate": "1994",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vangelis was a Greek composer who had won an Oscar for Chariots of Fire. His synthesizer score for the 1982 film Blade Runner, mixing lush, melancholy textures with jazz saxophone, was not officially released for 12 years because of legal problems. It became one of the most famous film scores in electronic music."
+  },
+  {
+    "id": "orbital-orbital-2",
+    "title": "Orbital 2",
+    "artist": "Orbital",
+    "releaseDate": "1993-05-24",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Orbital are brothers Paul and Phil Hartnoll from Kent, named after the M25 motorway, which ravers drove around to find illegal parties. Orbital 2, often called the Brown Album, is a mix of melodic techno and ambient music. Their performances wearing headlamp glasses became famous at festivals like Glastonbury."
+  },
+  {
+    "id": "plastikman-sheet-one",
+    "title": "Sheet One",
+    "artist": "Plastikman",
+    "releaseDate": "1993",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Plastikman is a project of Richie Hawtin, a producer who grew up in Windsor, Ontario, across the river from Detroit. Sheet One is a minimal acid techno album made mostly with the Roland TB-303 bass synthesizer. Its original cover was printed to look like a sheet of LSD blotter paper, which got it banned in some places."
+  },
+  {
     "id": "aphex-twin-selected-ambient-works-85-92",
     "title": "Selected Ambient Works 85–92",
     "artist": "Aphex Twin",
@@ -7197,6 +7917,46 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Richard D. James grew up in Cornwall, England, and built and modified his own electronic instruments as a teenager. Selected Ambient Works 85–92 collects tracks he made between about the ages of 14 and 21, recorded to cassette, which is why tape hiss is part of the sound. Its gentle, melodic techno helped define ambient electronic music."
+  },
+  {
+    "id": "the-orb-the-orb-s-adventures-beyond-the-ultraworld",
+    "title": "The Orb's Adventures Beyond the Ultraworld",
+    "artist": "The Orb",
+    "releaseDate": "1991-04-02",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Orb began with Alex Paterson and Jimmy Cauty playing calm music in the chill-out room of a London club, where dancers came to rest. Their debut is a double album of slow, spacey ambient house built from samples, sound effects and radio clips. It helped create ambient house as a genre."
+  },
+  {
+    "id": "the-klf-the-white-room",
+    "title": "The White Room",
+    "artist": "The KLF",
+    "releaseDate": "1991-03-04",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The KLF were Bill Drummond and Jimmy Cauty, art pranksters who became pop stars with \"3 a.m. Eternal\" and \"Last Train to Trancentral.\" At the 1992 Brit Awards, they performed with a grindcore band and fired blanks at the audience, then deleted their entire catalogue. Later, they burned a million pounds in cash on a Scottish island."
+  },
+  {
+    "id": "depeche-mode-violator",
+    "title": "Violator",
+    "artist": "Depeche Mode",
+    "releaseDate": "1990-03-19",
+    "genre": "Electronic",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Depeche Mode formed in Basildon, Essex, as a bright synth-pop band, but grew darker over the 1980s. Violator includes \"Enjoy the Silence\" and \"Personal Jesus,\" which mixes synths with bluesy guitar. When the band held a record store signing in Los Angeles, thousands of fans caused a near-riot."
+  },
+  {
+    "id": "pet-shop-boys-actually",
+    "title": "Actually",
+    "artist": "Pet Shop Boys",
+    "releaseDate": "1987-09-07",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pet Shop Boys are Neil Tennant, a former editor at the pop magazine Smash Hits, and Chris Lowe, an architecture student. Actually includes \"It's a Sin,\" inspired by Tennant's Catholic upbringing, and \"What Have I Done to Deserve This?\" with Dusty Springfield. Their witty, melancholy synth-pop became hugely influential."
   },
   {
     "id": "beverly-glenn-copeland-keyboard-fantasies",
@@ -7209,6 +7969,36 @@ window.DJ_ALBUMS = [
     "history": "Beverly Glenn-Copeland is a Black transgender musician who grew up in Philadelphia and settled in Canada. He recorded Keyboard Fantasies at home with a synthesizer and an Atari computer and released it on cassette, selling very few copies. In 2015 a Japanese record collector discovered it, and the reissue led to his first world tours in his seventies."
   },
   {
+    "id": "new-order-power-corruption-and-lies",
+    "title": "Power, Corruption & Lies",
+    "artist": "New Order",
+    "releaseDate": "1983-05-02",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "New Order formed from the remaining members of Joy Division after Ian Curtis's death. Power, Corruption & Lies blends post-punk with electronic dance music. Its cover, designed by Peter Saville, uses a painting by Henri Fantin-Latour with a color code instead of text. \"Blue Monday,\" released around the same time, became the best-selling 12-inch single ever."
+  },
+  {
+    "id": "eurythmics-sweet-dreams-are-made-of-this",
+    "title": "Sweet Dreams (Are Made of This)",
+    "artist": "Eurythmics",
+    "releaseDate": "1983-01-04",
+    "genre": "Electronic",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Eurythmics were Annie Lennox and Dave Stewart, a former couple who kept working together after breaking up. The title track was born when Stewart programmed a drum machine riff and Lennox started singing over it. Its video, featuring Lennox with short orange hair in a man's suit, became iconic in MTV's early years."
+  },
+  {
+    "id": "midori-takada-through-the-looking-glass",
+    "title": "Through the Looking Glass",
+    "artist": "Midori Takada",
+    "releaseDate": "1983",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Midori Takada is a Japanese percussionist who studied in Berlin. Through the Looking Glass combines marimba, gongs, drums and other instruments in hypnotic, slowly evolving minimalism. Only a few copies were made at first, but an unauthorized YouTube upload made it famous, leading to official reissues."
+  },
+  {
     "id": "suzanne-ciani-seven-waves",
     "title": "Seven Waves",
     "artist": "Suzanne Ciani",
@@ -7219,6 +8009,26 @@ window.DJ_ALBUMS = [
     "history": "Suzanne Ciani was a pioneer of the Buchla synthesizer who made sound effects for commercials, including the famous popping and pouring sound in Coca-Cola ads. Seven Waves, her first album, is a set of gentle synth pieces inspired by the sea. She later became the first woman to score a major Hollywood film on her own."
   },
   {
+    "id": "hiroshi-yoshimura-music-for-nine-post-cards",
+    "title": "Music for Nine Post Cards",
+    "artist": "Hiroshi Yoshimura",
+    "releaseDate": "1982",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Hiroshi Yoshimura was a Japanese composer who pioneered ambient music in Japan, inspired by Erik Satie and Brian Eno. Music for Nine Post Cards was designed to be played in the Hara Museum of Contemporary Art in Tokyo. Decades later, YouTube's algorithm spread it to millions of listeners around the world."
+  },
+  {
+    "id": "kraftwerk-computer-world",
+    "title": "Computer World",
+    "artist": "Kraftwerk",
+    "releaseDate": "1981-05-10",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Computer World anticipated how computers would change daily life, from dating to surveillance, years before personal computers became common. Its song \"Numbers\" became hugely influential in electro and hip-hop, and \"Computer Love\" was later borrowed by Coldplay for \"Talk.\""
+  },
+  {
     "id": "laurie-spiegel-the-expanding-universe",
     "title": "The Expanding Universe",
     "artist": "Laurie Spiegel",
@@ -7227,6 +8037,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Laurie Spiegel was a composer who worked at Bell Labs in the 1970s, using an early computer music system called GROOVE. The Expanding Universe gathers slowly evolving, hypnotic pieces she made there. Her work \"Harmonices Mundi\" was included on the Golden Record sent into space aboard the Voyager probes. The album was reissued in 2012 to wider acclaim."
+  },
+  {
+    "id": "yellow-magic-orchestra-solid-state-survivor",
+    "title": "Solid State Survivor",
+    "artist": "Yellow Magic Orchestra",
+    "releaseDate": "1979-09-25",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Yellow Magic Orchestra were Haruomi Hosono, Yukihiro Takahashi and Ryuichi Sakamoto, who began with a playful idea of making exotic electronic music. Solid State Survivor includes \"Rydeen\" and \"Technopolis,\" and became a massive hit in Japan. YMO influenced synth-pop, techno and video game music around the world."
+  },
+  {
+    "id": "kraftwerk-the-man-machine",
+    "title": "The Man-Machine",
+    "artist": "Kraftwerk",
+    "releaseDate": "1978-05-19",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kraftwerk were a band from Düsseldorf who presented themselves as robots and even built mannequins of themselves. The Man-Machine includes \"The Model\" and \"The Robots,\" and its red-and-black cover was inspired by Russian Constructivist art. It became a blueprint for synth-pop, techno and hip-hop."
   },
   {
     "id": "brian-eno-music-for-airports",
@@ -7257,6 +8087,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Donna Summer and producers Giorgio Moroder and Pete Bellotte made I Remember Yesterday as a journey through musical decades, ending in the future. That final song, \"I Feel Love,\" was built almost entirely on a Moog synthesizer, with a pulsing sequenced bass line. Brian Eno told David Bowie it would change the sound of club music for 15 years, and it became a blueprint for electronic dance music."
+  },
+  {
+    "id": "giorgio-moroder-from-here-to-eternity",
+    "title": "From Here to Eternity",
+    "artist": "Giorgio Moroder",
+    "releaseDate": "1977",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Giorgio Moroder was an Italian producer working in Munich who created the electronic disco of Donna Summer's \"I Feel Love.\" From Here to Eternity is his own album of pulsing synthesizer disco, which advertised that only electronic keyboards were used. His work laid the groundwork for techno, house and synth-pop."
+  },
+  {
+    "id": "jean-michel-jarre-oxygene",
+    "title": "Oxygène",
+    "artist": "Jean-Michel Jarre",
+    "releaseDate": "1976-12-05",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jean-Michel Jarre was a French composer who studied with Pierre Schaeffer, a pioneer of electronic music. He recorded Oxygène in a makeshift home studio with vintage synthesizers. It became one of the best-selling French albums ever, and Jarre became known for giant outdoor concerts that drew millions of people."
   },
   {
     "id": "mort-garson-mother-earth-s-plantasia",
