@@ -26629,6 +26629,16 @@ window.DJ_ALBUMS = [
     "history": "Razorlight are an English band from London led by singer Johnny Borrell. Their debut Up All Night is energetic garage rock inspired by The Strokes and The Libertines. It includes \"Golden Touch\" and \"Somewhere Else\", and made them one of the biggest bands of the British indie boom."
   },
   {
+    "id": "blonde-redhead-misery-is-a-butterfly",
+    "title": "Misery Is a Butterfly",
+    "artist": "Blonde Redhead",
+    "releaseDate": "2004",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Blonde Redhead are a band from New York with Japanese singer Kazu Makino and Italian twin brothers Amedeo and Simone Pace. Misery Is a Butterfly, their first album for 4AD, mixes dreamy rock with strings, waltz rhythms and dark fairy-tale moods. It was made after Makino recovered from a serious horse-riding accident."
+  },
+  {
     "id": "sun-kil-moon-ghosts-of-the-great-highway",
     "title": "Ghosts of the Great Highway",
     "artist": "Sun Kil Moon",
@@ -27279,6 +27289,26 @@ window.DJ_ALBUMS = [
     "history": "Mansun were an English band from Chester led by singer and guitarist Paul Draper. Their debut Attack of the Grey Lantern is a loose concept album with dramatic, theatrical rock songs and strange characters. It reached number one in the UK and includes \"Wide Open Space\"."
   },
   {
+    "id": "karate-in-place-of-real-insight",
+    "title": "In Place of Real Insight",
+    "artist": "Karate",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Karate were a band from Boston led by singer and guitarist Geoff Farina. In Place of Real Insight mixes emo and indie rock with jazz chords, slow grooves and thoughtful lyrics. Its quiet, sophisticated sound made them a cult favorite of the 1990s indie and emo scenes."
+  },
+  {
+    "id": "movietone-day-and-night",
+    "title": "Day and Night",
+    "artist": "Movietone",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Movietone were a band from Bristol, England, led by Kate Wright and Rachel Brook. Day and Night is quiet and delicate, mixing indie rock with jazz, folk and the sound of the sea. Its hushed, intimate songs made it a hidden gem of 1990s British indie."
+  },
+  {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
     "title": "If You're Feeling Sinister",
     "artist": "Belle and Sebastian",
@@ -27347,6 +27377,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Olivia Tremor Control were a band from Athens, Georgia, and part of the Elephant 6 collective with Neutral Milk Hotel. Their debut is a long, sprawling psychedelic pop album inspired by the Beatles and the Beach Boys, mixing catchy songs with strange sound collages."
+  },
+  {
+    "id": "june-of-44-tropics-and-meridians",
+    "title": "Tropics and Meridians",
+    "artist": "June of 44",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "June of 44 were an American band formed by members of Louisville and Chicago indie bands, including Jeff Mueller of Rodan. Tropics and Meridians mixes post-rock, math rock and spoken word, with lyrics about sailing and the sea. It is a key album of 1990s post-rock."
+  },
+  {
+    "id": "bowery-electric-beat",
+    "title": "Beat",
+    "artist": "Bowery Electric",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bowery Electric were a duo from New York of Lawrence Chandler and Martha Schwendener. Beat, released by the label Kranky, mixes the dreamy guitars of shoegaze with slow trip-hop and hip-hop beats. Its hazy, hypnotic sound made it a cult classic of 1990s post-rock."
+  },
+  {
+    "id": "talulah-gosh-backwash",
+    "title": "Backwash",
+    "artist": "Talulah Gosh",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Talulah Gosh were a band from Oxford, England, led by Amelia Fletcher, known for sweet, fast and simple indie pop. Backwash, released by K Records, collects their singles and radio sessions from the 1980s. They became founders of the style later called twee pop."
   },
   {
     "id": "pulp-different-class",
@@ -27427,6 +27487,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Luna were a band from New York led by Dean Wareham, formerly of Galaxie 500. Penthouse is cool, laid-back indie rock with chiming guitars influenced by the Velvet Underground. Tom Verlaine of Television plays on two songs, and some editions include a cover of Serge Gainsbourg's \"Bonnie and Clyde\" with Laetitia Sadier."
+  },
+  {
+    "id": "flying-saucer-attack-further",
+    "title": "Further",
+    "artist": "Flying Saucer Attack",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Flying Saucer Attack were a band from Bristol, England, led by David Pearce, who called their style rural psychedelia. Further mixes soft folk songs with clouds of guitar feedback and drone, recorded at home on simple equipment. It is a cult favorite of lo-fi and drone fans."
   },
   {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
@@ -27699,6 +27769,26 @@ window.DJ_ALBUMS = [
     "history": "Liz Phair is a singer-songwriter from Chicago. Her debut album was presented as a song-by-song reply to the Rolling Stones' Exile on Main St. Its frank, funny lyrics about sex and relationships, and its lo-fi sound, made it a landmark of 90s indie rock and one of the most praised albums of its year."
   },
   {
+    "id": "polvo-today-s-active-lifestyles",
+    "title": "Today's Active Lifestyles",
+    "artist": "Polvo",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Polvo were a band from Chapel Hill, North Carolina, released by the local label Merge Records. Today's Active Lifestyles is built on detuned, twisting guitars with unusual tunings and strange rhythms. It helped shape math rock and noise pop in the 1990s."
+  },
+  {
+    "id": "acetone-cindy",
+    "title": "Cindy",
+    "artist": "Acetone",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Acetone were a trio from Los Angeles known for their slow, dreamy songs mixing psychedelic rock with country and soul. Their debut Cindy is hazy and hypnotic, full of soft vocals and droning guitars. Bassist and singer Richie Lee died in 2001 and the band ended."
+  },
+  {
     "id": "r-e-m-automatic-for-the-people",
     "title": "Automatic for the People",
     "artist": "R.E.M.",
@@ -27737,6 +27827,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sugar were a trio led by Bob Mould, formerly of Hüsker Dü. Copper Blue mixes loud, distorted guitars with catchy pop melodies. Songs like \"If I Can't Change Your Mind\" and \"Helpless\" made it one of the most loved alternative rock albums of the early 1990s, and NME named it album of the year."
+  },
+  {
+    "id": "unrest-imperial-f-f-r-r",
+    "title": "Imperial f.f.r.r.",
+    "artist": "Unrest",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Unrest were a band from Arlington, Virginia, led by Mark Robinson, who also ran the independent label TeenBeat. Imperial f.f.r.r. mixes jangly pop with long, droning, hypnotic songs influenced by the Velvet Underground and krautrock. It is a cult favorite of early 1990s American indie rock."
+  },
+  {
+    "id": "heavenly-le-jardin-de-heavenly",
+    "title": "Le Jardin de Heavenly",
+    "artist": "Heavenly",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Heavenly were a band from Oxford, England, formed by Amelia Fletcher after Talulah Gosh, and signed to Sarah Records. Le Jardin de Heavenly mixes sweet, catchy indie pop with lyrics about love and sexism. The band ended after drummer Mathew Fletcher, Amelia's brother, died in 1996."
   },
   {
     "id": "my-bloody-valentine-loveless",
@@ -31076,7 +31186,7 @@ window.DJ_ALBUMS = [
     "genre": "Country / Folk",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "Trees were an English folk rock band from London with singer Celia Humphris. On the Shore mixes traditional English folk songs with long, electric guitar jams, and its strange cover was designed by Hipgnosis. Little known at the time, it was later rediscovered and sampled by hip-hop producers."
+    "history": "Trees were an English folk rock band from London with singer Celia Humphris. On the Shore mixes traditional English folk songs with long, electric guitar jams, and its strange cover was designed by Hipgnosis. Little known at the time, it was later rediscovered and reissued, winning many new fans."
   },
   {
     "id": "nick-drake-five-leaves-left",
