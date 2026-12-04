@@ -48019,6 +48019,16 @@ window.DJ_ALBUMS = [
     "history": "Wayfarer are a Denver band who play black metal themed around the American West, cowboys, railroads and the violence of frontier history. American Gothic mixes blast beats with country and western guitar sounds. Critics praised their unique take on black metal."
   },
   {
+    "id": "metallica-72-seasons",
+    "title": "72 Seasons",
+    "artist": "Metallica",
+    "releaseDate": "2023",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Metallica are an American heavy metal band from Los Angeles. 72 Seasons, their eleventh studio album, is named after the first eighteen years of life, which singer James Hetfield said shape who we become. It returns to fast, heavy riffs and includes \"Lux Æterna\" and the long closer \"Inamorata\"."
+  },
+  {
     "id": "polyphia-remember-that-you-will-die",
     "title": "Remember That You Will Die",
     "artist": "Polyphia",
@@ -48187,6 +48197,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Mastodon are an American heavy metal band from Atlanta, Georgia. Hushed and Grim is a long double album dedicated to their late manager Nick John, who died of cancer. Its songs are about death, grief and the afterlife, and it includes \"Pushing the Tides\"."
+  },
+  {
+    "id": "iron-maiden-senjutsu",
+    "title": "Senjutsu",
+    "artist": "Iron Maiden",
+    "releaseDate": "2021",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Iron Maiden are an English heavy metal band from London. Senjutsu, a double album recorded in Paris, has a Japanese theme, with their mascot Eddie shown as a samurai on the cover. Its long, epic songs, several written by bassist Steve Harris, show their progressive side."
   },
   {
     "id": "ulcerate-stare-into-death-and-be-still",
@@ -48757,6 +48777,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Opeth are a Swedish progressive metal band from Stockholm led by Mikael Åkerfeldt. Pale Communion continues their move toward 1970s progressive rock, with organs, Mellotron and string arrangements. It was their first album with keyboardist Joakim Svalberg and includes \"Cusp of Eternity\"."
+  },
+  {
+    "id": "architects-lost-forever-lost-together",
+    "title": "Lost Forever // Lost Together",
+    "artist": "Architects",
+    "releaseDate": "2014",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Architects are an English metalcore band from Brighton. Lost Forever // Lost Together has heavy riffs and angry lyrics about religion, politics and the environment. It was the last album with guitarist Tom Searle, who died of cancer in 2016, and is one of their most praised records."
   },
   {
     "id": "avenged-sevenfold-hail-to-the-king",
@@ -49419,6 +49449,16 @@ window.DJ_ALBUMS = [
     "history": "Megadeth are an American thrash metal band from Los Angeles led by Dave Mustaine. United Abominations is a political album criticizing the United Nations and world governments. It includes a new version of \"A Tout le Monde\" sung with Cristina Scabbia of Lacuna Coil."
   },
   {
+    "id": "epica-the-divine-conspiracy",
+    "title": "The Divine Conspiracy",
+    "artist": "Epica",
+    "releaseDate": "2007",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Epica are a Dutch symphonic metal band with singer Simone Simons and guitarist Mark Jansen. The Divine Conspiracy mixes heavy guitars, growled vocals, choirs and orchestra. Its long title track suggests that all religions might be different paths to the same truth."
+  },
+  {
     "id": "mastodon-blood-mountain",
     "title": "Blood Mountain",
     "artist": "Mastodon",
@@ -49697,6 +49737,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Judas Priest are an English heavy metal band from Birmingham. Angel of Retribution was their first album after singer Rob Halford returned to the band. It has a classic heavy metal sound and includes \"Judas Rising\" and \"Lochness\", a long song about the Loch Ness monster."
+  },
+  {
+    "id": "riverside-second-life-syndrome",
+    "title": "Second Life Syndrome",
+    "artist": "Riverside",
+    "releaseDate": "2005",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Riverside are a Polish progressive rock and metal band from Warsaw led by singer and bassist Mariusz Duda. Second Life Syndrome is the second part of their Reality Dream trilogy. It mixes heavy riffs with dreamy, atmospheric passages and long, emotional songs."
   },
   {
     "id": "isis-panopticon",
@@ -50549,6 +50599,16 @@ window.DJ_ALBUMS = [
     "history": "Megadeth are an American thrash metal band from Los Angeles led by Dave Mustaine. Risk moved away from heavy metal toward hard rock and pop, with electronic touches. Many fans disliked it at the time, but it includes \"Crush 'Em\" and \"Breadline\"."
   },
   {
+    "id": "dream-theater-metropolis-pt-2-scenes-from-a-memory",
+    "title": "Metropolis Pt. 2: Scenes from a Memory",
+    "artist": "Dream Theater",
+    "releaseDate": "1999",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dream Theater are an American progressive metal band from Boston. Metropolis Pt. 2: Scenes from a Memory is a concept album about a man who, through hypnosis, learns of a past life and a murder. It was keyboardist Jordan Rudess's first album with the band and is one of their most loved records."
+  },
+  {
     "id": "korn-follow-the-leader",
     "title": "Follow the Leader",
     "artist": "Korn",
@@ -50999,6 +51059,16 @@ window.DJ_ALBUMS = [
     "history": "Pantera were an American heavy metal band from Arlington, Texas, with singer Phil Anselmo and guitarist Dimebag Darrell. The Great Southern Trendkill is one of their heaviest and angriest albums. It includes the long, sad ballad \"Floods\", famous for Dimebag's guitar solo."
   },
   {
+    "id": "metallica-load",
+    "title": "Load",
+    "artist": "Metallica",
+    "releaseDate": "1996",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Metallica are an American heavy metal band from Los Angeles. Load, produced by Bob Rock, surprised fans with a looser, bluesier hard rock sound and a new image with short hair. It includes \"Until It Sleeps\" and \"Hero of the Day\", and it debuted at number one in America."
+  },
+  {
     "id": "dark-tranquillity-the-gallery",
     "title": "The Gallery",
     "artist": "Dark Tranquillity",
@@ -51177,6 +51247,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ozzy Osbourne was an English singer from Birmingham. Ozzmosis was made with guitarist Zakk Wylde and bassist Geezer Butler, his old bandmate from Black Sabbath. It reached the top five in America and includes \"Perry Mason\" and \"I Just Want You\"."
+  },
+  {
+    "id": "gamma-ray-land-of-the-free",
+    "title": "Land of the Free",
+    "artist": "Gamma Ray",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gamma Ray are a German power metal band led by guitarist Kai Hansen, a founder of Helloween. Land of the Free was the first album with Hansen singing lead himself. Its fast, uplifting songs tell a loose story about freedom and fighting against evil, and it is a power metal classic."
   },
   {
     "id": "korn-korn",
@@ -51779,6 +51859,26 @@ window.DJ_ALBUMS = [
     "history": "Carcass are an English metal band from Liverpool, pioneers of grindcore and melodic death metal. Necroticism was their first album with Swedish guitarist Michael Amott. It mixes extreme speed with more melodic guitar parts, and its lyrics use medical language about death and disease."
   },
   {
+    "id": "fates-warning-parallels",
+    "title": "Parallels",
+    "artist": "Fates Warning",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fates Warning are an American progressive metal band from Connecticut. Parallels, with singer Ray Alder, has shorter, more melodic songs than their earlier work, mixing heavy guitars with thoughtful lyrics. It is often named as one of the best progressive metal albums of its time."
+  },
+  {
+    "id": "savatage-streets-a-rock-opera",
+    "title": "Streets: A Rock Opera",
+    "artist": "Savatage",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Savatage were an American heavy metal band from Florida led by brothers Jon and Criss Oliva. Streets: A Rock Opera tells the story of a fallen rock star in New York City and mixes heavy metal with Broadway-style drama. Producer Paul O'Neill later formed Trans-Siberian Orchestra with members of the band."
+  },
+  {
     "id": "slayer-seasons-in-the-abyss",
     "title": "Seasons in the Abyss",
     "artist": "Slayer",
@@ -52317,6 +52417,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Testament are an American thrash metal band from the San Francisco Bay Area with singer Chuck Billy. The New Order, their second album, has tight, melodic thrash with guitar solos by Alex Skolnick. It includes \"Into the Pit\" and a cover of Aerosmith's \"Nobody's Fault\"."
+  },
+  {
+    "id": "helloween-keeper-of-the-seven-keys-part-ii",
+    "title": "Keeper of the Seven Keys: Part II",
+    "artist": "Helloween",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Helloween are a German power metal band from Hamburg. Keeper of the Seven Keys: Part II, with singer Michael Kiske, completed their two-part story and helped define power metal with fast, melodic songs and high vocals. It includes \"I Want Out\" and the playful \"Dr. Stein\"."
+  },
+  {
+    "id": "manowar-kings-of-metal",
+    "title": "Kings of Metal",
+    "artist": "Manowar",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Manowar are an American heavy metal band from New York, famous for their very loud shows and songs about warriors and metal itself. Kings of Metal includes the title track and \"Hail and Kill\", and its proud, over-the-top style made it a favorite among their devoted fans."
   },
   {
     "id": "napalm-death-scum",
@@ -53187,6 +53307,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Judas Priest are an English heavy metal band from Birmingham. Point of Entry was recorded in Ibiza and has a lighter, more radio-friendly hard rock sound than their previous album, British Steel. It includes \"Heading Out to the Highway\" and \"Hot Rockin'\"."
+  },
+  {
+    "id": "def-leppard-high-n-dry",
+    "title": "High 'n' Dry",
+    "artist": "Def Leppard",
+    "releaseDate": "1981",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Def Leppard are an English rock band from Sheffield. High 'n' Dry, their second album, was their first with producer Robert John \"Mutt\" Lange, who sharpened their sound. It includes \"Bringin' On the Heartbreak\", and its video became one of the first metal videos played on MTV."
   },
   {
     "id": "motorhead-ace-of-spades",
