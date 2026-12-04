@@ -26959,6 +26959,16 @@ window.DJ_ALBUMS = [
     "history": "Matthew Dear is an American producer and singer who co-founded the label Ghostly International in Michigan. Asa Breed mixes minimal techno with pop songs, guitars and his deep, crooning voice. Songs like \"Deserter\" made it a key crossover between club music and indie rock."
   },
   {
+    "id": "caribou-andorra",
+    "title": "Andorra",
+    "artist": "Caribou",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Caribou is the main alias of Dan Snaith, a Canadian musician who earlier recorded as Manitoba. Andorra mixes 1960s psychedelic pop and sunshine harmonies with layered electronic production and busy drums. It won Canada's Polaris Music Prize and showed his growing skill as a pop songwriter."
+  },
+  {
     "id": "hot-chip-the-warning",
     "title": "The Warning",
     "artist": "Hot Chip",
@@ -27169,6 +27179,16 @@ window.DJ_ALBUMS = [
     "history": "Max Richter is a German-born British composer who mixes classical strings and piano with electronic sounds. The Blue Notebooks includes readings by the actress Tilda Swinton from Franz Kafka and Czesław Miłosz. Its piece \"On the Nature of Daylight\" became famous after appearing in many films and TV shows."
   },
   {
+    "id": "squarepusher-ultravisitor",
+    "title": "Ultravisitor",
+    "artist": "Squarepusher",
+    "releaseDate": "2004",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Squarepusher is the alias of Tom Jenkinson, an English electronic musician from Essex and a virtuoso bass guitarist. Ultravisitor is a long, sprawling album mixing frantic drum and bass programming, live jazz-fusion bass playing, quiet acoustic pieces and recordings from live shows. Many fans see it as his masterpiece."
+  },
+  {
     "id": "four-tet-rounds",
     "title": "Rounds",
     "artist": "Four Tet",
@@ -27247,6 +27267,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Manitoba was the first name used by Dan Snaith, a Canadian musician from Ontario who studied mathematics in London. Up in Flames mixes psychedelic pop, jazz drums, chimes and layered samples into a bright, joyful sound. Soon after, a lawsuit from a punk singer named Handsome Dick Manitoba led him to rename the project Caribou."
+  },
+  {
+    "id": "luke-vibert-yoseph",
+    "title": "YosepH",
+    "artist": "Luke Vibert",
+    "releaseDate": "2003",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Luke Vibert is an English electronic producer from Cornwall who has worked under many aliases, including Wagon Christ and Plug. YosepH, released by Warp Records, mixes squelchy acid house with playful hip-hop breaks and catchy samples. Its fun, bouncy sound made it one of his most loved records."
+  },
+  {
+    "id": "massive-attack-100th-window",
+    "title": "100th Window",
+    "artist": "Massive Attack",
+    "releaseDate": "2003",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Massive Attack are an English band from Bristol and pioneers of trip-hop. 100th Window was made mostly by Robert Del Naja after other members stepped back, and it is colder and more electronic than earlier albums. Sinéad O'Connor sings on several songs, including \"What Your Soul Sings\"."
   },
   {
     "id": "moby-18",
@@ -27447,6 +27487,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Jan Jelinek is a German electronic producer based in Berlin. Loop-Finding-Jazz-Records was made from tiny loops cut from old jazz records, so small that the original music can hardly be recognized. The result is warm, crackling and hypnotic, and it became a classic of glitch and minimal electronic music."
+  },
+  {
+    "id": "plaid-double-figure",
+    "title": "Double Figure",
+    "artist": "Plaid",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Plaid are an English electronic duo made up of Ed Handley and Andy Turner, formerly of the Black Dog. Double Figure is a long, playful album of colorful melodies, tricky rhythms and warm, glowing synths. Its tracks mix experimental electronic music with an almost pop sense of tune."
+  },
+  {
+    "id": "basement-jaxx-rooty",
+    "title": "Rooty",
+    "artist": "Basement Jaxx",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Basement Jaxx are an English dance duo from Brixton, London, made up of Felix Buxton and Simon Ratcliffe. Rooty mixes house, funk, punk and pop into a wild, colorful party sound. It includes \"Romeo\", \"Where's Your Head At\" and \"Jus 1 Kiss\", and was one of the most celebrated dance albums of its year."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -27767,6 +27827,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Leftfield were an English electronic duo from London, made up of Neil Barnes and Paul Daley. Rhythm and Stealth was their second album, darker and heavier than their debut. It includes \"Phat Planet\", used in a famous Guinness television advert with surfers and white horses, and \"Afrika Shox\" with Afrika Bambaataa."
+  },
+  {
+    "id": "underworld-beaucoup-fish",
+    "title": "Beaucoup Fish",
+    "artist": "Underworld",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Underworld are an English electronic band led by Karl Hyde and Rick Smith, famous for \"Born Slippy\". Beaucoup Fish was their last album with Darren Emerson and mixes long techno tracks with Hyde's stream-of-consciousness lyrics. It includes \"Push Upstairs\", \"King of Snake\" and \"Cowgirl\"."
   },
   {
     "id": "fatboy-slim-you-ve-come-a-long-way-baby",
@@ -28199,6 +28269,16 @@ window.DJ_ALBUMS = [
     "history": "Robert Miles was an Italian-Swiss DJ and producer. Dreamland includes \"Children\", a dreamy piano melody over a trance beat, which he wrote partly so ravers could calm down before driving home. It became a huge worldwide hit and helped create the dream house style."
   },
   {
+    "id": "orbital-in-sides",
+    "title": "In Sides",
+    "artist": "Orbital",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Orbital are an English electronic duo of brothers Phil and Paul Hartnoll. In Sides is made of long, carefully built tracks that move slowly between moods, from bright and joyful to dark and tense. It includes \"The Box\" and \"The Girl with the Sun in Her Head\" and is often named their best album."
+  },
+  {
     "id": "autechre-tri-repetae",
     "title": "Tri Repetae",
     "artist": "Autechre",
@@ -28499,6 +28579,16 @@ window.DJ_ALBUMS = [
     "history": "Orbital are an English electronic duo from Kent, made up of brothers Phil and Paul Hartnoll, named after the M25 orbital motorway that ravers drove around to find parties. Snivilisation mixes techno with ambient and darker, political themes about modern life. It includes the long, emotional \"Are We Here?\"."
   },
   {
+    "id": "autechre-amber",
+    "title": "Amber",
+    "artist": "Autechre",
+    "releaseDate": "1994",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Autechre are an English electronic duo from Rochdale, near Manchester, made up of Rob Brown and Sean Booth. Amber, their second album for Warp Records, is softer and more ambient than their later work, with warm, drifting synths and gentle, clicking rhythms. Its cover shows a rock formation in Cappadocia, Turkey."
+  },
+  {
     "id": "orbital-orbital-2",
     "title": "Orbital 2",
     "artist": "Orbital",
@@ -28547,6 +28637,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Transglobal Underground are an English group from London who mix dance music with sounds from India, the Middle East and Africa. Dream of 100 Nations features singer Natacha Atlas, who sings in Arabic and later had a solo career. It was a key album of the British world-fusion dance scene."
+  },
+  {
+    "id": "autechre-incunabula",
+    "title": "Incunabula",
+    "artist": "Autechre",
+    "releaseDate": "1993",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Autechre are an English electronic duo from Rochdale, signed to Warp Records. Incunabula was their debut album, part of Warp's Artificial Intelligence era of electronic music meant for home listening. It mixes electro beats with moody, melodic synths, more approachable than their later abstract work."
   },
   {
     "id": "aphex-twin-selected-ambient-works-85-92",
