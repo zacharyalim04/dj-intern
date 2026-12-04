@@ -34116,7 +34116,7 @@ window.DJ_ALBUMS = [
     "genre": "Country / Folk",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Porter Wagoner was an American country singer from Missouri, famous for his flashy rhinestone suits and his long-running TV show, which introduced Dolly Parton. The Cold Hard Facts of Life is a dark album of cheating, murder and heartbreak. Its title song, written by Bill Anderson, was a top-five country hit."
+    "history": "Porter Wagoner was an American country singer from Missouri, famous for his flashy rhinestone suits and his long-running TV show, which helped make Dolly Parton famous. The Cold Hard Facts of Life is a dark album of cheating, murder and heartbreak. Its title song, written by Bill Anderson, was a top-five country hit."
   },
   {
     "id": "fred-neil-fred-neil",
