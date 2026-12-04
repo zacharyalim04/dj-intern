@@ -28616,7 +28616,7 @@ window.DJ_ALBUMS = [
     "genre": "Jazz",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Stanley Turrentine was an American tenor saxophonist from Pittsburgh, known for his big, soulful tone. That's Where It's At was recorded for Blue Note with pianist Les McCann. It mixes soul jazz and blues, and includes \"Smile, Stacey\" and a relaxed version of \"Soft Pedal Blues\"."
+    "history": "Stanley Turrentine was an American tenor saxophonist from Pittsburgh, known for his big, soulful tone. That's Where It's At was recorded for Blue Note with pianist Les McCann. It mixes soul jazz and blues, and includes \"Smile, Stacey\", with McCann's gospel-flavored piano behind Turrentine's warm sax."
   },
   {
     "id": "carmen-mcrae-carmen-mcrae-sings-lover-man",
