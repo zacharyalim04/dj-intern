@@ -34549,6 +34549,26 @@ window.DJ_ALBUMS = [
     "history": "Shame are a band from South London who formed as teenagers at a pub in Brixton. Drunk Tank Pink, named after a color said to calm people down, is about the anxiety singer Charlie Steen felt after years of touring. It mixes post-punk with funk and angular guitar."
   },
   {
+    "id": "the-war-on-drugs-i-don-t-live-here-anymore",
+    "title": "I Don't Live Here Anymore",
+    "artist": "The War on Drugs",
+    "releaseDate": "2021",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The War on Drugs are an American rock band from Philadelphia led by Adam Granduciel. I Don't Live Here Anymore mixes heartland rock with synthesizers and drum machines. Its title track features the duo Lucius and was inspired by going to a Bob Dylan concert."
+  },
+  {
+    "id": "snail-mail-valentine",
+    "title": "Valentine",
+    "artist": "Snail Mail",
+    "releaseDate": "2021",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Snail Mail is the stage name of American singer and guitarist Lindsey Jordan from Maryland. Valentine, her second album, was written after a breakup and a stay at a rehab center. It mixes indie rock with synthesizers and strings, and its title track is a loud, emotional breakup song."
+  },
+  {
     "id": "taylor-swift-evermore",
     "title": "evermore",
     "artist": "Taylor Swift",
@@ -34689,6 +34709,16 @@ window.DJ_ALBUMS = [
     "history": "Boy Pablo is Nicolás Muñoz, a musician from Bergen, Norway, whose parents are from Chile. He became known when his song \"Everytime\" went viral on YouTube. His debut album Wachito Rico is sunny, jangly bedroom pop about a shy boy falling in and out of love."
   },
   {
+    "id": "soccer-mommy-color-theory",
+    "title": "Color Theory",
+    "artist": "Soccer Mommy",
+    "releaseDate": "2020",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Soccer Mommy is the stage name of American singer-songwriter Sophie Allison from Nashville, Tennessee. Color Theory is divided into three color-themed parts about depression, illness and darkness, inspired partly by her mother's sickness. Its lo-fi 1990s-style sound includes \"Circle the Drain\"."
+  },
+  {
     "id": "alex-g-house-of-sugar",
     "title": "House of Sugar",
     "artist": "Alex G",
@@ -34817,6 +34847,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Vampire Weekend are an American indie rock band from New York led by Ezra Koenig. Father of the Bride, their first album after Rostam Batmanglij left, is a long double album with country, folk and jam-band sounds. It features singer Danielle Haim on several duets and won a Grammy for Best Alternative Music Album."
+  },
+  {
+    "id": "angel-olsen-all-mirrors",
+    "title": "All Mirrors",
+    "artist": "Angel Olsen",
+    "releaseDate": "2019",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Angel Olsen is an American singer-songwriter from St. Louis, Missouri. All Mirrors replaced her earlier rough guitar sound with dramatic strings and synthesizers. Its title track and \"Lark\" are big, sweeping songs about heartbreak and facing yourself."
+  },
+  {
+    "id": "sharon-van-etten-remind-me-tomorrow",
+    "title": "Remind Me Tomorrow",
+    "artist": "Sharon Van Etten",
+    "releaseDate": "2019",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sharon Van Etten is an American singer-songwriter from New Jersey. Remind Me Tomorrow moved her from folk-rock toward dark synthesizers and electronic beats, made after she became a mother and studied psychology. It includes \"Seventeen\", a song about her younger self in New York."
   },
   {
     "id": "hippo-campus-bambi",
@@ -34949,6 +34999,36 @@ window.DJ_ALBUMS = [
     "history": "Molchat Doma are a post-punk band from Minsk, Belarus, whose name means The Houses Are Silent. Etazhi is cold and gloomy, with drum machines, synthesizers and Russian lyrics inspired by 1980s Soviet new wave. Its song \"Sudno (Boris Ryzhy)\" went viral on TikTok and made them famous worldwide."
   },
   {
+    "id": "mgmt-little-dark-age",
+    "title": "Little Dark Age",
+    "artist": "MGMT",
+    "releaseDate": "2018",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "MGMT are an American band from Connecticut made up of Andrew VanWyngarden and Ben Goldwasser. Little Dark Age has a dark, 1980s-style synth-pop sound with gloomy, funny lyrics about modern life. It includes the title track, which became one of their most popular songs, and \"Me and Michael\"."
+  },
+  {
+    "id": "parquet-courts-wide-awake",
+    "title": "Wide Awake!",
+    "artist": "Parquet Courts",
+    "releaseDate": "2018",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Parquet Courts are an American rock band from Brooklyn, New York, formed by Texas natives. Wide Awake! was produced by Danger Mouse and mixes punk with funk and dance rhythms. Its political songs about anger and joy include the title track and \"Almost Had to Start a Fight/In and Out of Patience\"."
+  },
+  {
+    "id": "courtney-barnett-tell-me-how-you-really-feel",
+    "title": "Tell Me How You Really Feel",
+    "artist": "Courtney Barnett",
+    "releaseDate": "2018",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Courtney Barnett is an Australian singer and guitarist from Melbourne known for her witty, talky lyrics. Tell Me How You Really Feel is a louder, more emotional album about anxiety, self-doubt and anger. It includes \"Need a Little Time\" and \"Nameless, Faceless\", which quotes Margaret Atwood."
+  },
+  {
     "id": "phoebe-bridgers-stranger-in-the-alps",
     "title": "Stranger in the Alps",
     "artist": "Phoebe Bridgers",
@@ -35047,6 +35127,46 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Peach Pit are a band from Vancouver who call their style \"chewed bubblegum pop\". Their debut is jangly, laid-back indie rock with funny and sad lyrics about friends and growing up. Songs like \"Alright\" and \"Peach Pit\" made them popular online."
+  },
+  {
+    "id": "fleet-foxes-crack-up",
+    "title": "Crack-Up",
+    "artist": "Fleet Foxes",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fleet Foxes are an American indie folk band from Seattle led by singer Robin Pecknold. Crack-Up was their first album in six years, after Pecknold took a break to study at Columbia University. Its long, complex songs change direction often, and its title comes from an essay by F. Scott Fitzgerald."
+  },
+  {
+    "id": "st-vincent-masseduction",
+    "title": "Masseduction",
+    "artist": "St. Vincent",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "St. Vincent is the stage name of American singer and guitarist Annie Clark from Tulsa, Oklahoma. Masseduction, co-produced with Jack Antonoff, mixes art rock and glossy pop with lyrics about fame, pills and heartbreak. It includes \"Los Ageless\" and \"New York\", and its title track won a Grammy for Best Rock Song."
+  },
+  {
+    "id": "father-john-misty-pure-comedy",
+    "title": "Pure Comedy",
+    "artist": "Father John Misty",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Father John Misty is the stage name of American singer-songwriter Josh Tillman, formerly the drummer of Fleet Foxes. Pure Comedy is a long, piano-led album with satirical lyrics about religion, technology and the human race. It includes the thirteen-minute \"Leaving LA\"."
+  },
+  {
+    "id": "big-thief-capacity",
+    "title": "Capacity",
+    "artist": "Big Thief",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Big Thief are an American indie folk band from Brooklyn, New York, led by singer and songwriter Adrianne Lenker. Capacity, their second album, is quiet and emotional, with songs about family, trauma and healing. It includes \"Shark Smile\" and \"Mythological Beauty\", about an accident in Lenker's childhood."
   },
   {
     "id": "bon-iver-22-a-million",
@@ -35937,6 +36057,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Vampire Weekend are an American indie rock band formed at Columbia University in New York. Contra, their second album, mixes African guitar styles, reggae and electronic sounds with clever lyrics. It debuted at number one on the Billboard 200 and includes \"Cousins\" and \"Giving Up the Gun\"."
+  },
+  {
+    "id": "sufjan-stevens-the-age-of-adz",
+    "title": "The Age of Adz",
+    "artist": "Sufjan Stevens",
+    "releaseDate": "2010",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sufjan Stevens is an American singer-songwriter from Michigan known for gentle folk and big orchestral pop. The Age of Adz is a loud, electronic album inspired by the art of Royal Robertson, a self-taught artist with schizophrenia. It ends with \"Impossible Soul\", a song that lasts about twenty-five minutes."
   },
   {
     "id": "the-xx-xx",
