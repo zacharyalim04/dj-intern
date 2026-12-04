@@ -23659,6 +23659,16 @@ window.DJ_ALBUMS = [
     "history": "Cody Jinks is a singer from Texas who sang in a thrash metal band before turning to country. I'm Not the Devil was released independently and sold strongly without help from radio. Its traditional, outlaw country sound and dark lyrics about sobriety made him a cult favorite."
   },
   {
+    "id": "jon-pardi-california-sunrise",
+    "title": "California Sunrise",
+    "artist": "Jon Pardi",
+    "releaseDate": "2016",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jon Pardi is a singer from Dixon, California, known for his traditional honky-tonk style. California Sunrise includes \"Head Over Boots\" and \"Dirt on My Boots\", both number-one country hits. His fiddle and steel guitar sound stood out from the pop-country of the time."
+  },
+  {
     "id": "thomas-rhett-tangled-up",
     "title": "Tangled Up",
     "artist": "Thomas Rhett",
@@ -23929,6 +23939,16 @@ window.DJ_ALBUMS = [
     "history": "Bill Callahan led the lo-fi project Smog for many years before using his own name. Apocalypse is a quiet, stark album about America, nature and the life of a musician, with songs like \"Drover\" and \"America!\" His deep, calm voice and spare arrangements made him a respected figure in indie folk."
   },
   {
+    "id": "ben-howard-every-kingdom",
+    "title": "Every Kingdom",
+    "artist": "Ben Howard",
+    "releaseDate": "2011",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ben Howard is an English singer-songwriter from Devon, known for his percussive acoustic guitar playing. Every Kingdom includes \"Old Pine\" and \"Keep Your Head Up\", and it won Brit Awards for British Male Solo Artist and Breakthrough Act. Its folk songs are full of images of the sea and nature."
+  },
+  {
     "id": "jason-aldean-my-kinda-party",
     "title": "My Kinda Party",
     "artist": "Jason Aldean",
@@ -23967,6 +23987,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Lady Antebellum (later Lady A) are Hillary Scott, Charles Kelley and Dave Haywood; Scott is the daughter of country singer Linda Davis. The title song of Need You Now is about making a lonely late-night phone call to an ex. It crossed over to pop radio and won Grammys for both Record and Song of the Year, a rare feat for a country group."
+  },
+  {
+    "id": "the-band-perry-the-band-perry",
+    "title": "The Band Perry",
+    "artist": "The Band Perry",
+    "releaseDate": "2010",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Band Perry were siblings Kimberly, Reid and Neil Perry from Mississippi. Their debut includes \"If I Die Young\", a gentle, haunting song that became a big crossover hit and won the Country Music Association award for Song of the Year."
   },
   {
     "id": "mumford-and-sons-sigh-no-more",
@@ -24169,6 +24199,26 @@ window.DJ_ALBUMS = [
     "history": "Gretchen Wilson is a singer from Pocahontas, Illinois, who worked as a bartender before becoming famous. Her debut includes \"Redneck Woman\", a proud, rowdy anthem that topped the country chart. The album sold millions and was one of the fastest-selling country debuts of its time."
   },
   {
+    "id": "rascal-flatts-feels-like-today",
+    "title": "Feels Like Today",
+    "artist": "Rascal Flatts",
+    "releaseDate": "2004",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Rascal Flatts were a trio from Ohio, with Gary LeVox on lead vocals. Feels Like Today includes \"Bless the Broken Road\", a ballad that won a Grammy and became a wedding favorite. The album topped the US chart and sold millions."
+  },
+  {
+    "id": "sugarland-twice-the-speed-of-life",
+    "title": "Twice the Speed of Life",
+    "artist": "Sugarland",
+    "releaseDate": "2004",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sugarland are a duo from Atlanta of Jennifer Nettles and Kristian Bush. Their debut, then as a trio, mixes country with pop and rock. \"Baby Girl\", about a young woman writing letters home asking for money, became a big hit, and the album went triple platinum."
+  },
+  {
     "id": "brad-paisley-mud-on-the-tires",
     "title": "Mud on the Tires",
     "artist": "Brad Paisley",
@@ -24187,6 +24237,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "José González is a Swedish singer-songwriter from Gothenburg, born to Argentine parents. Veneer is a quiet album of nylon-string guitar songs. His cover of The Knife's \"Heartbeats,\" used in a famous TV ad with bouncing balls, made him internationally known."
+  },
+  {
+    "id": "josh-turner-long-black-train",
+    "title": "Long Black Train",
+    "artist": "Josh Turner",
+    "releaseDate": "2003",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Josh Turner is a singer from South Carolina known for his deep bass voice. The title song of his debut, about resisting temptation, became a hit after he performed it at the Grand Ole Opry and got a standing ovation. His traditional style stood out in 2000s country."
   },
   {
     "id": "johnny-cash-american-iv-the-man-comes-around",
@@ -24419,6 +24479,16 @@ window.DJ_ALBUMS = [
     "history": "LeAnn Rimes was just 13 when her debut album came out. Its title song was written decades earlier and was said to be meant for Patsy Cline, and Rimes's voice was often compared to Cline's. The album sold millions, and Rimes became the youngest person to win the Grammy for Best New Artist."
   },
   {
+    "id": "deana-carter-did-i-shave-my-legs-for-this",
+    "title": "Did I Shave My Legs for This?",
+    "artist": "Deana Carter",
+    "releaseDate": "1996",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Deana Carter is a singer from Nashville, the daughter of session guitarist Fred Carter Jr. Her debut album includes \"Strawberry Wine\", a nostalgic song about a first love, which won the Country Music Association award for Single of the Year. The album sold millions."
+  },
+  {
     "id": "emmylou-harris-wrecking-ball",
     "title": "Wrecking Ball",
     "artist": "Emmylou Harris",
@@ -24467,6 +24537,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Robert Earl Keen is a Texas singer-songwriter who went to college with Lyle Lovett. Gringo Honeymoon includes \"Merry Christmas from the Family,\" a funny song about a chaotic Texas holiday gathering that became a cult classic. He became a hero of Texas country music."
+  },
+  {
+    "id": "patty-loveless-when-fallen-angels-fly",
+    "title": "When Fallen Angels Fly",
+    "artist": "Patty Loveless",
+    "releaseDate": "1994",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Patty Loveless is a singer from Kentucky, a distant cousin of Loretta Lynn. When Fallen Angels Fly mixes traditional country with gentle rock. It includes \"Here I Am\" and \"Halfway Down\", and it won the Country Music Association award for Album of the Year."
   },
   {
     "id": "nanci-griffith-other-voices-other-rooms",
@@ -24527,6 +24607,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Jayhawks are a band from Minneapolis led by Mark Olson and Gary Louris. Hollywood Town Hall, produced by George Drakoulias, is full of country-rock songs with close, beautiful harmonies. \"Waiting for the Sun\" and \"Settled Down Like Rain\" made it a key alt-country album."
+  },
+  {
+    "id": "billy-ray-cyrus-some-gave-all",
+    "title": "Some Gave All",
+    "artist": "Billy Ray Cyrus",
+    "releaseDate": "1992",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Billy Ray Cyrus is a singer from Flatwoods, Kentucky, and the father of Miley Cyrus. His debut includes \"Achy Breaky Heart\", which started a line-dancing craze. The album spent 17 weeks at number one on the US chart, a record for a debut album at the time."
   },
   {
     "id": "reba-mcentire-for-my-broken-heart",
@@ -24667,6 +24757,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Tracy Chapman is a singer-songwriter from Cleveland who studied at Tufts University. Her debut includes \"Fast Car\", about a woman trying to escape poverty, which became a hit after she performed it at the Nelson Mandela 70th Birthday Tribute concert. The album sold millions and won three Grammys."
+  },
+  {
+    "id": "keith-whitley-don-t-close-your-eyes",
+    "title": "Don't Close Your Eyes",
+    "artist": "Keith Whitley",
+    "releaseDate": "1988",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Keith Whitley was a singer from Kentucky who played bluegrass with Ricky Skaggs as a teenager. Don't Close Your Eyes includes the title song, \"When You Say Nothing at All\" and \"I'm No Stranger to the Rain\", all number-one country hits. He died of alcohol poisoning in 1989, at 34."
   },
   {
     "id": "dolly-parton-linda-ronstadt-and-emmylou-harris-trio",
@@ -25007,6 +25107,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Gary Stewart was a singer from Kentucky known as the King of Honky-Tonk. Out of Hand mixes hard country with Southern rock energy and his trembling, intense vibrato. Songs like \"She's Actin' Single (I'm Drinkin' Doubles)\" made it a cult classic of honky-tonk."
+  },
+  {
+    "id": "freddy-fender-before-the-next-teardrop-falls",
+    "title": "Before the Next Teardrop Falls",
+    "artist": "Freddy Fender",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Freddy Fender was a Mexican-American singer from San Benito, Texas, who had served time in prison in the 1960s. The title song of this album, sung partly in Spanish, topped both the US pop and country charts. \"Wasted Days and Wasted Nights\" was another hit, and he became a star of Tex-Mex country."
   },
   {
     "id": "dolly-parton-jolene",
@@ -25839,6 +25949,16 @@ window.DJ_ALBUMS = [
     "history": "Elizabeth Cotten was left-handed and taught herself guitar as a child, playing it upside down. She wrote \"Freight Train\" at around age 12. She stopped playing for decades and worked as a housekeeper for the Seeger family, who discovered her talent. She recorded this album in her sixties, and it influenced the folk revival."
   },
   {
+    "id": "the-kingston-trio-the-kingston-trio",
+    "title": "The Kingston Trio",
+    "artist": "The Kingston Trio",
+    "releaseDate": "1958",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Kingston Trio were a folk group from California. Their debut includes \"Tom Dooley\", an old murder ballad from North Carolina, which topped the US chart and won a Grammy. Their clean-cut style and success helped start the folk revival of the late 1950s and 1960s."
+  },
+  {
     "id": "johnny-cash-johnny-cash-with-his-hot-and-blue-guitar",
     "title": "Johnny Cash with His Hot and Blue Guitar!",
     "artist": "Johnny Cash",
@@ -25849,6 +25969,16 @@ window.DJ_ALBUMS = [
     "history": "Johnny Cash's first album was also the first full album released by Sun Records in Memphis. It includes \"Folsom Prison Blues\" and \"I Walk the Line.\" Cash had served in the Air Force in Germany, where he wrote \"Folsom Prison Blues\" after watching a film about the prison."
   },
   {
+    "id": "the-weavers-the-weavers-at-carnegie-hall",
+    "title": "The Weavers at Carnegie Hall",
+    "artist": "The Weavers",
+    "releaseDate": "1957",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Weavers were a folk group of Pete Seeger, Lee Hays, Ronnie Gilbert and Fred Hellerman. They were blacklisted in the 1950s for their left-wing politics. This live reunion concert, recorded in December 1955, includes \"Goodnight, Irene\" and \"Wimoweh\", and it helped inspire the folk revival."
+  },
+  {
     "id": "odetta-odetta-sings-ballads-and-blues",
     "title": "Odetta Sings Ballads and Blues",
     "artist": "Odetta",
@@ -25857,6 +25987,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Odetta Holmes grew up in Los Angeles and trained as a classical singer before turning to folk. Odetta Sings Ballads and Blues influenced Bob Dylan, who said it was the record that made him trade his electric guitar for an acoustic one. Martin Luther King Jr. called her the queen of American folk music."
+  },
+  {
+    "id": "harry-belafonte-calypso",
+    "title": "Calypso",
+    "artist": "Harry Belafonte",
+    "releaseDate": "1956",
+    "genre": "Country / Folk",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Harry Belafonte was a singer and actor from Harlem, with family from Jamaica. Calypso, his album of Caribbean folk songs, includes \"Day-O (The Banana Boat Song)\" and \"Jamaica Farewell\". It was the first album by a single artist to sell over a million copies, and Belafonte became a leading civil rights activist."
   },
   {
     "id": "woody-guthrie-dust-bowl-ballads",
