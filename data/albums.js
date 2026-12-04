@@ -17649,6 +17649,16 @@ window.DJ_ALBUMS = [
     "history": "Las Mujeres Ya No Lloran, meaning \"women don't cry anymore,\" was Shakira's first album in seven years, made after her very public breakup with footballer Gerard Piqué. It includes \"Bzrp Music Sessions, Vol. 53,\" a diss track aimed at Piqué, which broke YouTube records. It won the Grammy for Best Latin Pop Album."
   },
   {
+    "id": "kali-uchis-orquideas",
+    "title": "Orquídeas",
+    "artist": "Kali Uchis",
+    "releaseDate": "2024-01-12",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Orquídeas, meaning \"orchids,\" the national flower of Colombia, is Kali Uchis's second Spanish-language album. It mixes reggaeton, bolero, house and R&B, and includes \"Igual que un Ángel\" with Peso Pluma. It debuted in the top five of the Billboard 200."
+  },
+  {
     "id": "bad-bunny-nadie-sabe-lo-que-va-a-pasar-manana",
     "title": "Nadie Sabe Lo Que Va a Pasar Mañana",
     "artist": "Bad Bunny",
@@ -18229,6 +18239,16 @@ window.DJ_ALBUMS = [
     "history": "Nicola Cruz is a producer from Ecuador who blends slow electronic beats with Andean flutes, percussion and chants. His style was called \"Andes step.\" Prender el Alma, meaning \"to light up the soul,\" his debut album, became a key record of a new wave of electronic music inspired by South American folk traditions."
   },
   {
+    "id": "mon-laferte-mon-laferte-vol-1",
+    "title": "Mon Laferte, Vol. 1",
+    "artist": "Mon Laferte",
+    "releaseDate": "2015",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mon Laferte is Norma Monserrat Bustamante from Viña del Mar, Chile, who moved to Mexico City to pursue music. Vol. 1 mixes rock, bolero, cumbia and ranchera, including \"Tu Falta de Querer.\" It became her breakthrough and made her a star across Latin America."
+  },
+  {
     "id": "ana-tijoux-vengo",
     "title": "Vengo",
     "artist": "Ana Tijoux",
@@ -18267,6 +18287,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Marc Anthony is a Puerto Rican singer from New York who became the best-selling salsa artist of all time. 3.0 was his first salsa album in years, and \"Vivir Mi Vida,\" adapted from the French song \"C'est la vie\" by Khaled, became a joyful hit about enjoying life."
+  },
+  {
+    "id": "rodrigo-amarante-cavalo",
+    "title": "Cavalo",
+    "artist": "Rodrigo Amarante",
+    "releaseDate": "2013",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Rodrigo Amarante is a Brazilian singer from Rio de Janeiro who was in the rock band Los Hermanos. Cavalo, his first solo album, was recorded after he moved to Los Angeles and is sung in Portuguese, English and French. He also wrote and sang \"Tuyo,\" the theme song for the Netflix series Narcos."
   },
   {
     "id": "carla-morrison-dejenme-llorar",
@@ -19197,6 +19227,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Caetano Veloso is a Brazilian singer-songwriter from Bahia who co-founded the Tropicália movement. His 1968 debut solo album includes \"Tropicália\" and \"Alegria, Alegria,\" and it mixes Brazilian music with rock and psychedelia. Months later, he was arrested by the military government and exiled to London."
+  },
+  {
+    "id": "willie-colon-el-malo",
+    "title": "El Malo",
+    "artist": "Willie Colón",
+    "releaseDate": "1967",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Willie Colón is a trombonist from the Bronx, of Puerto Rican descent, who recorded his debut album El Malo for Fania Records at just 17. Singer Héctor Lavoe joined him, starting one of salsa's great partnerships. Their tough, street-style sound helped shape New York salsa."
   },
   {
     "id": "violeta-parra-las-ultimas-composiciones",
