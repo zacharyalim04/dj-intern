@@ -48376,7 +48376,7 @@ window.DJ_ALBUMS = [
     "genre": "Country / Folk",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Tim McGraw is an American country singer from Louisiana. Set This Circus Down includes \"Grown Men Don't Cry\", \"Angry All the Time\" and \"The Cowboy in Me\", all number-one country hits, and the album reached number one on the American album chart."
+    "history": "Tim McGraw is an American country singer from Louisiana. Set This Circus Down includes \"Grown Men Don't Cry\", \"Angry All the Time\" and \"The Cowboy in Me\", all number-one country hits, and the album was a big seller."
   },
   {
     "id": "emmylou-harris-red-dirt-girl",
