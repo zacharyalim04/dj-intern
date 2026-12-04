@@ -31439,6 +31439,16 @@ window.DJ_ALBUMS = [
     "history": "Whitney are a band from Chicago formed by Julien Ehrlich and Max Kakacek, who had played in Smith Westerns. Their debut is warm, gentle indie rock with Ehrlich's falsetto, trumpet and soft guitars. Songs like \"No Woman\" and \"Golden Days\" made it widely praised."
   },
   {
+    "id": "radiohead-a-moon-shaped-pool",
+    "title": "A Moon Shaped Pool",
+    "artist": "Radiohead",
+    "releaseDate": "2016",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Radiohead are an English rock band from Oxfordshire. A Moon Shaped Pool is gentle, sad and beautiful, with orchestral strings and choirs arranged by Jonny Greenwood. It includes \"Burn the Witch\" and \"True Love Waits\", a song fans had known from live shows for more than twenty years."
+  },
+  {
     "id": "julien-baker-sprained-ankle",
     "title": "Sprained Ankle",
     "artist": "Julien Baker",
@@ -33769,6 +33779,16 @@ window.DJ_ALBUMS = [
     "history": "Elf Power are an American indie rock band from Athens, Georgia, part of the Elephant 6 collective alongside Neutral Milk Hotel and the Olivia Tremor Control. A Dream in Sound mixes fuzzy, catchy pop songs with psychedelic sounds and fantasy-themed lyrics. It became one of their best-known albums."
   },
   {
+    "id": "blur-13",
+    "title": "13",
+    "artist": "Blur",
+    "releaseDate": "1999",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Blur are an English band from London. 13 moved far from their Britpop hits, mixing gospel, noise, electronics and experimental rock, produced by William Orbit. It includes \"Tender\", a gospel-influenced song about singer Damon Albarn's breakup, and \"Coffee & TV\", sung by guitarist Graham Coxon."
+  },
+  {
     "id": "silver-jews-american-water",
     "title": "American Water",
     "artist": "Silver Jews",
@@ -33917,6 +33937,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Bedhead were an American indie rock band from Texas, led by brothers Bubba and Matt Kadane, known for slow, layered guitars that build into loud climaxes. Transaction de Novo was their final album, recorded by Steve Albini, and is tighter and more direct than their earlier records."
+  },
+  {
+    "id": "pulp-this-is-hardcore",
+    "title": "This Is Hardcore",
+    "artist": "Pulp",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pulp are an English band from Sheffield led by singer Jarvis Cocker. This Is Hardcore followed their huge success with Different Class and is darker and more grown-up, with songs about fame, aging and emptiness. Its dramatic title track is often named one of their best songs."
   },
   {
     "id": "modest-mouse-the-lonesome-crowded-west",
@@ -34459,6 +34489,26 @@ window.DJ_ALBUMS = [
     "history": "Low were an American band from Duluth, Minnesota, led by married couple Alan Sparhawk and Mimi Parker, known for very slow, quiet songs and close harmonies. Long Division was their second album, with sparse guitars, brushed drums and patient, haunting melodies. It is a key record of the slowcore style."
   },
   {
+    "id": "slowdive-pygmalion",
+    "title": "Pygmalion",
+    "artist": "Slowdive",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Slowdive are an English shoegaze band from Reading, led by Neil Halstead and Rachel Goswell. Pygmalion was their third album, a sparse, minimal and ambient record that left behind their earlier wall of guitars. It sold poorly and they were dropped by their label, but it later gained a cult following."
+  },
+  {
+    "id": "blur-the-great-escape",
+    "title": "The Great Escape",
+    "artist": "Blur",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Blur are an English band from London led by Damon Albarn, a leading Britpop band. The Great Escape includes \"Country House\", which beat Oasis's \"Roll with It\" to number one in the famous Battle of Britpop, and \"The Universal\". It is full of witty songs about modern British life."
+  },
+  {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
     "title": "There's Nothing Wrong with Love",
     "artist": "Built to Spill",
@@ -34647,6 +34697,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Shudder to Think were an American band from Washington, D.C., signed to Dischord before moving to a major label. Pony Express Record was their major-label debut, with jagged, unusual rhythms and singer Craig Wedren's high, theatrical voice. It confused many listeners at first but is now admired as a bold, original album."
+  },
+  {
+    "id": "the-stone-roses-second-coming",
+    "title": "Second Coming",
+    "artist": "The Stone Roses",
+    "releaseDate": "1994",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Stone Roses were an English rock band from Manchester, central to the Madchester scene. Second Coming was released five years after their classic debut, after long legal battles. It has heavier, bluesy, Led Zeppelin-style guitar rock from John Squire and includes \"Love Spreads\", a big British hit."
+  },
+  {
+    "id": "suede-dog-man-star",
+    "title": "Dog Man Star",
+    "artist": "Suede",
+    "releaseDate": "1994",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Suede are an English band from London led by singer Brett Anderson. Dog Man Star is a dark, dramatic and romantic album, with lush, orchestral songs, made as guitarist Bernard Butler left the band. It includes \"The Wild Ones\" and \"Still Life\" and is seen by many as their masterpiece."
   },
   {
     "id": "mazzy-star-so-tonight-that-i-might-see",
@@ -35169,6 +35239,16 @@ window.DJ_ALBUMS = [
     "history": "Codeine were an American band from New York, one of the creators of slowcore, playing very slow, heavy and sad songs. Frigid Stars was their debut album, released by Sub Pop, with crushing, dragging guitar chords and quiet, mournful vocals. It influenced many later slow and post-rock bands."
   },
   {
+    "id": "pixies-bossanova",
+    "title": "Bossanova",
+    "artist": "Pixies",
+    "releaseDate": "1990",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pixies were an American alternative rock band from Boston led by Black Francis, with Kim Deal on bass. Bossanova mixes their loud-quiet sound with surf guitar and songs about outer space and aliens. It includes \"Velouria\" and \"Dig for Fire\" and was a top-three album in Britain."
+  },
+  {
     "id": "galaxie-500-on-fire",
     "title": "On Fire",
     "artist": "Galaxie 500",
@@ -35259,6 +35339,16 @@ window.DJ_ALBUMS = [
     "history": "Morrissey was the singer of the Smiths. He released his first solo album just months after the band split, made with producer Stephen Street and guitarist Vini Reilly. It includes \"Everyday Is Like Sunday\", about a gloomy seaside town, and \"Suedehead\". It reached number one in the UK."
   },
   {
+    "id": "my-bloody-valentine-isn-t-anything",
+    "title": "Isn't Anything",
+    "artist": "My Bloody Valentine",
+    "releaseDate": "1988",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "My Bloody Valentine are an Irish and English band led by guitarist Kevin Shields, the pioneers of shoegaze. Isn't Anything was their debut album, with woozy, bending guitars, hushed vocals and sudden bursts of noise. It set the stage for their landmark album Loveless and influenced countless bands."
+  },
+  {
     "id": "the-cure-kiss-me-kiss-me-kiss-me",
     "title": "Kiss Me, Kiss Me, Kiss Me",
     "artist": "The Cure",
@@ -35297,6 +35387,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Wedding Present are an English indie rock band from Leeds led by singer David Gedge. George Best was their debut album, named after the famous footballer, who appears on the cover. Its very fast, jangly strumming and Gedge's frank songs about breakups made it a classic of British indie music."
+  },
+  {
+    "id": "sonic-youth-sister",
+    "title": "Sister",
+    "artist": "Sonic Youth",
+    "releaseDate": "1987",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sonic Youth were an American rock band from New York, famous for unusual guitar tunings and noisy, experimental songs. Sister was partly inspired by the science-fiction writer Philip K. Dick and mixes noise with catchier song structures. Many fans see it as a bridge to their classic Daydream Nation."
   },
   {
     "id": "the-smiths-the-queen-is-dead",
@@ -35349,6 +35449,16 @@ window.DJ_ALBUMS = [
     "history": "Camper Van Beethoven were an American band from California, led by singer David Lowery, who later formed Cracker. Their debut album mixes punk with ska, folk, Middle Eastern sounds and silly humor. It includes \"Take the Skinheads Bowling\", a college-radio favorite that made them heroes of early indie rock."
   },
   {
+    "id": "the-smiths-meat-is-murder",
+    "title": "Meat Is Murder",
+    "artist": "The Smiths",
+    "releaseDate": "1985",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Smiths were an English band from Manchester led by singer Morrissey and guitarist Johnny Marr. Meat Is Murder was their second album and their only one to reach number one in Britain. It mixes jangly guitars with angrier, more political songs, including \"How Soon Is Now?\" on some editions and the anti-meat title track."
+  },
+  {
     "id": "cocteau-twins-treasure",
     "title": "Treasure",
     "artist": "Cocteau Twins",
@@ -35387,6 +35497,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Orange Juice were a band from Glasgow led by Edwyn Collins, first released on the tiny label Postcard Records. Their debut album mixes jangly guitars with funk and soul influences and Collins's witty, croony vocals. They inspired generations of Scottish indie bands, including Franz Ferdinand."
+  },
+  {
+    "id": "the-cure-pornography",
+    "title": "Pornography",
+    "artist": "The Cure",
+    "releaseDate": "1982",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Cure are an English band from Crawley, led by singer Robert Smith. Pornography is the darkest album of their early gothic trilogy, with pounding drums, heavy, echoing guitars and despairing lyrics. It opens with the line \"It doesn't matter if we all die\" and is a landmark of gothic rock."
   },
   {
     "id": "josef-k-the-only-fun-in-town",
