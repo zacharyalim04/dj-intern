@@ -34109,6 +34109,16 @@ window.DJ_ALBUMS = [
     "history": "Jhay Cortez, also known as Jhayco, is a singer and songwriter from Puerto Rico who wrote hits for other artists before becoming a star. He became famous worldwide for \"Dákiti\" with Bad Bunny. Timelezz, his second album, mixes reggaeton, trap and pop, with guests like Myke Towers and Bad Bunny."
   },
   {
+    "id": "maria-becerra-animal",
+    "title": "Animal",
+    "artist": "María Becerra",
+    "releaseDate": "2021",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "María Becerra is a singer from Quilmes, Argentina, who first became famous as a YouTuber. Her debut album Animal mixes reggaeton, pop and R&B with romantic and empowering lyrics. It made her one of the leading voices of the new Argentine pop and urban music scene."
+  },
+  {
     "id": "bad-bunny-el-ultimo-tour-del-mundo",
     "title": "El Último Tour del Mundo",
     "artist": "Bad Bunny",
@@ -34869,6 +34879,16 @@ window.DJ_ALBUMS = [
     "history": "ChocQuibTown are a group from Colombia's Chocó region, on the Pacific coast, where most people are Afro-Colombian. Oro mixes hip-hop and funk with the Pacific region's marimba and drum music. Its title track won a Latin Grammy and helped bring attention to Afro-Colombian culture."
   },
   {
+    "id": "cultura-profetica-la-dulzura",
+    "title": "La Dulzura",
+    "artist": "Cultura Profética",
+    "releaseDate": "2010",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cultura Profética are a reggae band from Puerto Rico who formed in the 1990s. La Dulzura mixes roots reggae with jazz, funk and Latin influences, and lyrics about love and society. Its warm sound made them one of the most popular reggae bands in Latin America."
+  },
+  {
     "id": "ana-tijoux-1977",
     "title": "1977",
     "artist": "Ana Tijoux",
@@ -34977,6 +34997,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Zoé are a Mexican rock band led by León Larregui, known for spacey, psychedelic songs. Memo Rex Commander y el Corazón Atómico de la Vía Láctea includes \"Vía Láctea\" and \"Dead.\" It became their breakthrough album and made them one of the biggest rock bands in Mexico."
+  },
+  {
+    "id": "el-cuarteto-de-nos-raro",
+    "title": "Raro",
+    "artist": "El Cuarteto de Nos",
+    "releaseDate": "2006",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "El Cuarteto de Nos are a rock band from Montevideo, Uruguay, led by Roberto Musso, known for funny, clever and strange lyrics that are almost rapped. Raro was their breakthrough across Latin America. Songs like \"Yendo a la Casa de Damián\" and \"El Hombre Biónico\" won them many new fans."
   },
   {
     "id": "wisin-and-yandel-pa-l-mundo",
@@ -35267,6 +35297,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "David Bisbal is a Spanish singer from Almería who became famous on the TV talent show Operación Triunfo. His debut Corazón Latino mixes pop with Latin rhythms and sold over a million copies in Spain. It includes \"Ave María\" and won a Latin Grammy for Best New Artist."
+  },
+  {
+    "id": "kevin-johansen-sur-o-no-sur",
+    "title": "Sur o No Sur",
+    "artist": "Kevin Johansen",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kevin Johansen is a singer-songwriter born in Alaska to an American father and Argentine mother, who grew up in San Francisco and Buenos Aires. Sur o No Sur mixes Latin American rhythms like cumbia and milonga with folk and pop, and plays with English and Spanish lyrics. It made him a star in Argentina."
   },
   {
     "id": "celia-cruz-la-negra-tiene-tumbao",
@@ -35789,6 +35829,16 @@ window.DJ_ALBUMS = [
     "history": "Rosana Arbelo is a singer-songwriter from the Canary Islands who wrote songs for other singers before releasing her own. Her debut Lunas Rotas mixes pop with Latin and folk rhythms. It sold millions and includes \"El Talismán\" and \"A Fuego Lento\"."
   },
   {
+    "id": "la-renga-despedazado-por-mil-partes",
+    "title": "Despedazado por Mil Partes",
+    "artist": "La Renga",
+    "releaseDate": "1996",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "La Renga are a hard rock band from Mataderos, a working-class neighborhood of Buenos Aires, led by singer and guitarist Chizzo Nápoli. Despedazado por Mil Partes, whose title means Torn into a Thousand Pieces, was their breakthrough. Their raw, heavy rock made them one of Argentina's most loved bands."
+  },
+  {
     "id": "shakira-pies-descalzos",
     "title": "Pies Descalzos",
     "artist": "Shakira",
@@ -35869,6 +35919,16 @@ window.DJ_ALBUMS = [
     "history": "Mamonas Assassinas were a comedy rock band from Guarulhos, São Paulo, who mixed rock with silly, crude humor and parodies of other styles. Their only album sold millions of copies in Brazil within months. In 1996 all five members died in a plane crash at the height of their fame."
   },
   {
+    "id": "planet-hemp-usuario",
+    "title": "Usuário",
+    "artist": "Planet Hemp",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Planet Hemp were a band from Rio de Janeiro with rappers Marcelo D2 and BNegão. Usuário mixes rap, hardcore punk and samba with lyrics in favor of legalizing marijuana. The band was controversial in Brazil, and its members were once arrested after a concert."
+  },
+  {
     "id": "selena-amor-prohibido",
     "title": "Amor Prohibido",
     "artist": "Selena",
@@ -35927,6 +35987,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Israel \"Cachao\" López was a Cuban bassist who, with his brother Orestes, helped invent the mambo in the 1930s. Master Sessions Volume 1 was produced by actor Andy García, a fan, to celebrate his music late in his life. It won a Grammy and brought Cachao back into the spotlight."
+  },
+  {
+    "id": "enanitos-verdes-big-bang",
+    "title": "Big Bang",
+    "artist": "Enanitos Verdes",
+    "releaseDate": "1994",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Enanitos Verdes are a rock band from Mendoza, Argentina, led by singer Marciano Cantero. Big Bang includes \"Lamento Boliviano\", a sad, catchy song about drinking and lost love that became one of the most famous Latin rock songs ever. It renewed their success across Latin America."
+  },
+  {
+    "id": "proyecto-uno-in-da-house",
+    "title": "In Da House",
+    "artist": "Proyecto Uno",
+    "releaseDate": "1994",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Proyecto Uno are a group from New York with Dominican roots who mixed merengue with hip-hop, house and dance music, a style called merenhouse. In Da House includes \"El Tiburón\", a hit at parties across Latin America, and helped bring Latin rap and dance music to a younger audience."
   },
   {
     "id": "gloria-estefan-mi-tierra",
@@ -36497,6 +36577,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Rita Lee was a singer from São Paulo who had been a member of Os Mutantes. Fruto proibido, recorded with her band Tutti Frutti, is a rock album with glam and hard rock influences. Songs like \"Ovelha negra\" made it a classic, and Lee became known as the Queen of Brazilian Rock."
+  },
+  {
+    "id": "triana-el-patio",
+    "title": "El Patio",
+    "artist": "Triana",
+    "releaseDate": "1975",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Triana were a band from Seville, Spain, led by singer and keyboardist Jesús de la Rosa. Their debut El Patio mixes flamenco singing and guitar with progressive rock keyboards. Songs like \"Abre la Puerta\" made them pioneers of rock andaluz, Andalusian rock."
+  },
+  {
+    "id": "lole-y-manuel-nuevo-dia",
+    "title": "Nuevo Día",
+    "artist": "Lole y Manuel",
+    "releaseDate": "1975",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lole y Manuel were a duo from Seville, Spain, of singer Lole Montoya and guitarist Manuel Molina. Their debut Nuevo Día mixes flamenco with poetic lyrics and gentle, modern arrangements. Its song \"Todo Es de Color\" became a classic and helped create new flamenco."
   },
   {
     "id": "celia-cruz-and-johnny-pacheco-celia-and-johnny",
