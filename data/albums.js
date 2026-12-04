@@ -6959,6 +6959,16 @@ window.DJ_ALBUMS = [
     "history": "Navy Blue is Sage Elsesser, a Los Angeles rapper and producer who was also a professional skateboarder and model. Navy's Reprise is quiet, soulful rap over soft samples, with personal lyrics about family, faith and healing. He is a key figure in the young underground scene around MIKE and Earl Sweatshirt."
   },
   {
+    "id": "ghetts-conflict-of-interest",
+    "title": "Conflict of Interest",
+    "artist": "Ghetts",
+    "releaseDate": "2021",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Ghetts is a grime MC from East London who started in the early 2000s. Conflict of Interest, his first album on a major label, mixes grime with orchestral and soulful sounds, with guests like Stormzy, Skepta and Emeli Sandé. It reached the UK top 5 and was praised as his best work."
+  },
+  {
     "id": "playboi-carti-whole-lotta-red",
     "title": "Whole Lotta Red",
     "artist": "Playboi Carti",
@@ -7269,6 +7279,16 @@ window.DJ_ALBUMS = [
     "history": "EarthGang are an Atlanta duo of Olu and WowGr8, signed to J. Cole's Dreamville label. Mirrorland is a playful, colorful album inspired by Atlanta and The Wiz. It mixes Southern rap with funk and soul, with guests like T-Pain and Young Thug. Songs like \"Up\" show their energetic, off-beat style."
   },
   {
+    "id": "sampa-the-great-the-return",
+    "title": "The Return",
+    "artist": "Sampa the Great",
+    "releaseDate": "2019",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sampa the Great is a rapper born in Zambia who grew up in Botswana and moved to Australia. The Return is a long album about identity, home and belonging, mixing hip-hop with jazz, soul and African music. It won the Australian Music Prize."
+  },
+  {
     "id": "21-savage-i-am-i-was",
     "title": "i am > i was",
     "artist": "21 Savage",
@@ -7409,6 +7429,16 @@ window.DJ_ALBUMS = [
     "history": "Barrington Hendricks, known as JPEGMAFIA, grew up between New York and Alabama and served in the US Air Force, including in Iraq. Veteran mixes harsh, glitchy beats with internet humor and sharp political commentary. He produced it himself, and its chaotic energy made him one of the most original voices in experimental rap."
   },
   {
+    "id": "nipsey-hussle-victory-lap",
+    "title": "Victory Lap",
+    "artist": "Nipsey Hussle",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nipsey Hussle was a rapper and businessman from South Los Angeles, famous for selling mixtapes for $100 each. Victory Lap, his long-awaited debut album, was nominated for a Grammy. Hussle invested in his community, and his murder outside his clothing store in 2019 caused enormous grief."
+  },
+  {
     "id": "rapsody-laila-s-wisdom",
     "title": "Laila's Wisdom",
     "artist": "Rapsody",
@@ -7527,6 +7557,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Migos are Quavo, Takeoff and Offset, relatives from the suburbs of Atlanta. Their triplet flow, rapping in rapid groups of three, became widely copied. Culture includes \"Bad and Boujee\" with Lil Uzi Vert, which became a number one hit. Takeoff was shot and killed in Houston in 2022."
+  },
+  {
+    "id": "loyle-carner-yesterday-s-gone",
+    "title": "Yesterday's Gone",
+    "artist": "Loyle Carner",
+    "releaseDate": "2017",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Loyle Carner is a rapper from South London known for his gentle, honest lyrics. Yesterday's Gone has songs about his family, including his mother and late stepfather, set to jazzy, soulful beats. It was nominated for the Mercury Prize, and he became one of the leading voices of UK hip-hop."
   },
   {
     "id": "danny-brown-atrocity-exhibition",
@@ -7659,6 +7699,16 @@ window.DJ_ALBUMS = [
     "history": "After a trip to South Africa, where he visited Nelson Mandela's prison cell on Robben Island, Kendrick Lamar made an album about Black identity, survivor's guilt and the pressures of fame. To Pimp a Butterfly draws on jazz, funk and spoken word with musicians like Thundercat, Kamasi Washington and Flying Lotus. \"Alright\" became a chant at Black Lives Matter protests. The album ends with an imagined conversation with Tupac Shakur, built from an old interview."
   },
   {
+    "id": "oddisee-the-good-fight",
+    "title": "The Good Fight",
+    "artist": "Oddisee",
+    "releaseDate": "2015",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Oddisee is a rapper and producer from Washington, D.C., with a Sudanese father. The Good Fight mixes warm, jazzy beats with thoughtful lyrics about hard work, self-doubt and being a working musician. Its relaxed, live-band sound made it a favorite of fans of conscious hip-hop."
+  },
+  {
     "id": "j-cole-2014-forest-hills-drive",
     "title": "2014 Forest Hills Drive",
     "artist": "J. Cole",
@@ -7717,6 +7767,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Freddie Gibbs is a hard-hitting rapper from Gary, Indiana, and Madlib is a famously reclusive producer from California. Many fans thought the pairing was unlikely, but Piñata combines Gibbs's tough storytelling with Madlib's dusty, soulful samples, many from old blaxploitation films. It became an underground classic."
+  },
+  {
+    "id": "schoolboy-q-oxymoron",
+    "title": "Oxymoron",
+    "artist": "ScHoolboy Q",
+    "releaseDate": "2014",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "ScHoolboy Q is a rapper from South Los Angeles and a member of Black Hippy. Oxymoron, his major-label debut, mixes gangsta rap with his own life as a father and former drug dealer. Songs like \"Man of the Year\" and \"Collard Greens\" with Kendrick Lamar made it a number-one album."
+  },
+  {
+    "id": "yg-my-krazy-life",
+    "title": "My Krazy Life",
+    "artist": "YG",
+    "releaseDate": "2014",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "YG is a rapper from Compton, California. My Krazy Life, produced largely by DJ Mustard, tells the story of a day in the life of a young man in Los Angeles. Its bouncy, minimal ratchet beats made songs like \"My Hitta\" and \"Who Do You Love?\" hits, and critics praised its storytelling."
   },
   {
     "id": "drake-nothing-was-the-same",
@@ -7817,6 +7887,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lil Ugly Mane is a character created by Travis Miller from Richmond, Virginia. Mista Thug Isolation is an homage to 1990s Memphis rap, with dark, murky beats and violent, comic lyrics. Miller produced it himself, and despite never seeking fame, the album became a cult favorite online."
+  },
+  {
+    "id": "ab-soul-control-system",
+    "title": "Control System",
+    "artist": "Ab-Soul",
+    "releaseDate": "2012",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ab-Soul is a rapper from Carson, California, and a member of Black Hippy with Kendrick Lamar, ScHoolboy Q and Jay Rock. Control System is full of conspiracy theories, philosophy and personal pain, including songs about his girlfriend Alori Joh, who died by suicide. It is often called his best album."
   },
   {
     "id": "drake-take-care",
@@ -8029,6 +8109,16 @@ window.DJ_ALBUMS = [
     "history": "Producer James Yancey, known as J Dilla, made much of Donuts while in the hospital with a rare blood disease, working on a portable sampler and turntable. The album is 31 short instrumental tracks built from chopped-up soul records, full of love and humor. It was released on his 32nd birthday, and he died three days later. It became one of the most influential beat albums ever."
   },
   {
+    "id": "t-i-king",
+    "title": "King",
+    "artist": "T.I.",
+    "releaseDate": "2006",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "T.I. is a rapper from Atlanta who helped make trap music popular. King includes \"What You Know\", a dramatic, booming hit that won a Grammy, and \"Why You Wanna\". It went straight to number one on the US chart and confirmed his title as the King of the South."
+  },
+  {
     "id": "lil-wayne-tha-carter-ii",
     "title": "Tha Carter II",
     "artist": "Lil Wayne",
@@ -8099,6 +8189,16 @@ window.DJ_ALBUMS = [
     "history": "Edan is a rapper and producer from Maryland who studied at Berklee College of Music. Beauty and the Beat is a short, dense album that mixes hip-hop with 1960s psychedelic rock samples, paying tribute to the history of rap with clever lyrics. It became a favorite of crate-diggers, though Edan released very little afterward."
   },
   {
+    "id": "young-jeezy-let-s-get-it-thug-motivation-101",
+    "title": "Let's Get It: Thug Motivation 101",
+    "artist": "Young Jeezy",
+    "releaseDate": "2005",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Young Jeezy is a rapper from Atlanta known for his raspy voice and ad-libs. His major-label debut mixes hard street stories with motivational messages. Produced largely by Shawty Redd, its dark, synth-heavy beats helped define trap music, and songs like \"Soul Survivor\" became hits."
+  },
+  {
     "id": "mf-doom-mm-food",
     "title": "MM..Food",
     "artist": "MF DOOM",
@@ -8137,6 +8237,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Kanye West was a sought-after producer for Jay-Z, but record labels did not believe he could be a rapper. In October 2002, he nearly died in a car crash, and he recorded \"Through the Wire\" with his jaw wired shut. The College Dropout mixes soul samples, humor and songs about faith, family and education. \"Jesus Walks\" put religion in rap at a time when few did, and the album won the Grammy for Best Rap Album."
+  },
+  {
+    "id": "cam-ron-purple-haze",
+    "title": "Purple Haze",
+    "artist": "Cam'ron",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cam'ron is a rapper from Harlem and the leader of the Diplomats, also known as Dipset. Purple Haze is full of colorful, playful wordplay and soul samples, produced partly by Kanye West and Just Blaze. Songs like \"Down and Out\" and \"Get 'Em Daddy\" made it a fan favorite and a classic of New York rap."
+  },
+  {
+    "id": "wiley-treddin-on-thin-ice",
+    "title": "Treddin' on Thin Ice",
+    "artist": "Wiley",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Wiley is a London MC and producer known as the Godfather of Grime. Treddin' on Thin Ice was his debut album, with raw, icy beats in the style he called eskibeat. It helped define the grime sound that came from East London's council estates and pirate radio."
   },
   {
     "id": "jay-z-the-black-album",
@@ -8479,6 +8599,26 @@ window.DJ_ALBUMS = [
     "history": "Binary Star were One Be Lo and Senim Silla from Pontiac, Michigan, who met while serving time in prison and formed the group there. Masters of the Universe was recorded for very little money and sold independently. Its positive, intricate lyrics made it an underground classic."
   },
   {
+    "id": "ludacris-back-for-the-first-time",
+    "title": "Back for the First Time",
+    "artist": "Ludacris",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ludacris was a DJ at an Atlanta radio station before becoming a rapper. His major-label debut includes \"What's Your Fantasy\" and \"Southern Hospitality\", produced by the Neptunes. His funny, energetic delivery made him one of the biggest Southern rappers of the 2000s. He later starred in the Fast & Furious films."
+  },
+  {
+    "id": "nelly-country-grammar",
+    "title": "Country Grammar",
+    "artist": "Nelly",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Nelly is a rapper from St. Louis who put his city on the hip-hop map. Country Grammar's title track, built on a children's playground chant, became a big hit. The album, with its sing-song melodies and Midwestern slang, sold millions and was one of the best-selling rap albums ever."
+  },
+  {
     "id": "dr-dre-2001",
     "title": "2001",
     "artist": "Dr. Dre",
@@ -8617,6 +8757,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Juvenile is a rapper from New Orleans who joined Cash Money Records. 400 Degreez was produced by Mannie Fresh, and its bouncy beats made the city's sound famous. \"Ha\" and \"Back That Azz Up\", with Lil Wayne and Mannie Fresh, became huge party anthems. The album sold millions."
+  },
+  {
+    "id": "big-pun-capital-punishment",
+    "title": "Capital Punishment",
+    "artist": "Big Pun",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Big Pun was a Puerto Rican rapper from the Bronx famous for his breath control and complex, fast rhymes. Capital Punishment was the first album by a solo Latino rapper to go platinum. It includes \"Still Not a Player\" with Joe. Big Pun died of a heart attack in 2000, at 28."
+  },
+  {
+    "id": "black-eyed-peas-behind-the-front",
+    "title": "Behind the Front",
+    "artist": "Black Eyed Peas",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Black Eyed Peas began in Los Angeles as a hip-hop trio of will.i.am, apl.de.ap and Taboo. Their debut is jazzy, positive alternative hip-hop with live instruments, quite different from the pop hits they had later with Fergie. Songs like \"Joints & Jam\" made it a favorite of underground fans."
   },
   {
     "id": "company-flow-funcrusher-plus",
@@ -9007,6 +9167,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Method Man was the first member of the Wu-Tang Clan to release a solo album. Tical, produced by RZA, is dark and murky, with eerie samples and Meth's smooth, husky voice. Its remix of \"All I Need\", with Mary J. Blige, won a Grammy. The album went platinum."
+  },
+  {
+    "id": "gravediggaz-6-feet-deep",
+    "title": "6 Feet Deep",
+    "artist": "Gravediggaz",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gravediggaz were a group of RZA from Wu-Tang Clan, Prince Paul, Frukwan and Poetic. 6 Feet Deep mixed hip-hop with horror-movie themes, creating a style called horrorcore. Its dark humor and eerie beats were very different from other rap of the time, and the album became a cult classic."
   },
   {
     "id": "snoop-doggy-dogg-doggystyle",
@@ -9449,6 +9619,16 @@ window.DJ_ALBUMS = [
     "history": "Run-DMC were from Hollis, Queens, and wore Adidas sneakers without laces, leading to one of the first endorsement deals for a rap group. Raising Hell includes their version of Aerosmith's \"Walk This Way,\" recorded with Steven Tyler and Joe Perry, which brought rap to rock radio and MTV. It was the first rap album to go multi-platinum."
   },
   {
+    "id": "schoolly-d-saturday-night-the-album",
+    "title": "Saturday Night! The Album",
+    "artist": "Schoolly D",
+    "releaseDate": "1986",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Schoolly D is a rapper from Philadelphia whose raw, booming drum-machine beats and street stories are seen as an early form of gangsta rap. Songs like \"P.S.K. What Does It Mean?\", about a local gang, influenced artists such as Ice-T and the Beastie Boys. His DJ Code Money provided the scratching."
+  },
+  {
     "id": "ll-cool-j-radio",
     "title": "Radio",
     "artist": "LL Cool J",
@@ -9477,6 +9657,26 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Grandmaster Flash was a Bronx DJ who helped invent techniques such as cutting and scratching. The title track of this album, rapped mainly by Melle Mel and Duke Bootee, described poverty, crime and stress in the inner city. It showed that rap could be serious social commentary, and it was the first hip-hop song added to the Library of Congress's National Recording Registry."
+  },
+  {
+    "id": "kurtis-blow-kurtis-blow",
+    "title": "Kurtis Blow",
+    "artist": "Kurtis Blow",
+    "releaseDate": "1980",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kurtis Blow, from Harlem, was the first rapper signed to a major record label, Mercury. His debut album includes \"The Breaks\", which became one of the first rap singles to sell half a million copies. His smooth, confident style helped show that rap could be a lasting career and not just a fad."
+  },
+  {
+    "id": "the-sugarhill-gang-sugarhill-gang",
+    "title": "Sugarhill Gang",
+    "artist": "The Sugarhill Gang",
+    "releaseDate": "1980",
+    "genre": "Hip-Hop",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "The Sugarhill Gang were a trio from New Jersey put together by producer Sylvia Robinson. Their debut album includes \"Rapper's Delight\", the first rap song to become a hit. Built on the groove of Chic's \"Good Times\", it introduced hip-hop to millions of people around the world."
   },
   {
     "id": "leon-thomas-mutt",
