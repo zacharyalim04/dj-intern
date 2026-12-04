@@ -35659,6 +35659,16 @@ window.DJ_ALBUMS = [
     "history": "Raymond Scott was an American composer whose jazz tunes were used in many Looney Tunes cartoons, and an inventor of early electronic instruments. Soothing Sounds for Baby is a series of gentle, repetitive electronic pieces made to calm infants. It is now seen as an early example of ambient and minimal electronic music."
   },
   {
+    "id": "pulp-more",
+    "title": "More",
+    "artist": "Pulp",
+    "releaseDate": "2025",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pulp are an English rock band from Sheffield led by singer Jarvis Cocker. More was their first album in twenty-four years, made after a successful reunion tour. It was dedicated to their late bassist Steve Mackey and reached number one in the UK."
+  },
+  {
     "id": "cigarettes-after-sex-x-s",
     "title": "X's",
     "artist": "Cigarettes After Sex",
@@ -35797,6 +35807,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "boygenius is a band of three singer-songwriters, Julien Baker, Phoebe Bridgers and Lucy Dacus, who first teamed up in 2018. The Record shows their close friendship, with each singing lead and harmonizing on others' songs. They posed for a Rolling Stone cover recreating a famous Nirvana photo. The album won three Grammys, including Best Alternative Music Album."
+  },
+  {
+    "id": "yo-la-tengo-this-stupid-world",
+    "title": "This Stupid World",
+    "artist": "Yo La Tengo",
+    "releaseDate": "2023",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Yo La Tengo are an American indie rock band from Hoboken, New Jersey, made up of Ira Kaplan, Georgia Hubley and James McNew. This Stupid World was recorded live in the studio by the trio and has noisy, droning guitar songs about time and mortality. It includes \"Fallout\"."
+  },
+  {
+    "id": "blur-the-ballad-of-darren",
+    "title": "The Ballad of Darren",
+    "artist": "Blur",
+    "releaseDate": "2023",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Blur are an English rock band from London led by singer Damon Albarn. The Ballad of Darren was their first album in eight years, a gentle, sad record about loss and growing older. It was produced by James Ford and reached number one in the UK."
   },
   {
     "id": "weyes-blood-and-in-the-darkness-hearts-aglow",
@@ -35987,6 +36017,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "caroline are an eight-person band from London who mix folk, post-rock and minimalism. Their debut album, released on Rough Trade, has slow songs that build gradually with violins, guitars and group singing. It was praised as a fresh, emotional record and nominated for the Mercury Prize."
+  },
+  {
+    "id": "spoon-lucifer-on-the-sofa",
+    "title": "Lucifer on the Sofa",
+    "artist": "Spoon",
+    "releaseDate": "2022",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Spoon are an American indie rock band from Austin, Texas, led by Britt Daniel. Lucifer on the Sofa is a loose, rock-and-roll album recorded mostly live in the studio, after the band moved back to Austin. It includes \"Wild\" and a cover of Smog's \"Held\"."
+  },
+  {
+    "id": "wilco-cruel-country",
+    "title": "Cruel Country",
+    "artist": "Wilco",
+    "releaseDate": "2022",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wilco are an American rock band from Chicago led by Jeff Tweedy. Cruel Country is a long double album that returns to their country roots, recorded mostly live in their studio. Its songs think about America, love and Tweedy's mixed feelings about his country."
   },
   {
     "id": "indigo-de-souza-any-shape-you-take",
@@ -36699,6 +36749,36 @@ window.DJ_ALBUMS = [
     "history": "Big Thief are an American indie folk band from Brooklyn, New York, led by singer and songwriter Adrianne Lenker. Capacity, their second album, is quiet and emotional, with songs about family, trauma and healing. It includes \"Shark Smile\" and \"Mythological Beauty\", about an accident in Lenker's childhood."
   },
   {
+    "id": "grizzly-bear-painted-ruins",
+    "title": "Painted Ruins",
+    "artist": "Grizzly Bear",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grizzly Bear are an American indie rock band from Brooklyn, New York, with two singers, Ed Droste and Daniel Rossen. Painted Ruins was their first album in five years and has a richer, more electronic sound. It includes \"Mourning Sound\" and \"Three Rings\"."
+  },
+  {
+    "id": "the-national-sleep-well-beast",
+    "title": "Sleep Well Beast",
+    "artist": "The National",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The National are an American indie rock band from Cincinnati, Ohio, with singer Matt Berninger. Sleep Well Beast is a dark album about a fading marriage, with more electronic sounds than before. It won the Grammy for Best Alternative Music Album and includes \"The System Only Dreams in Total Darkness\"."
+  },
+  {
+    "id": "arcade-fire-everything-now",
+    "title": "Everything Now",
+    "artist": "Arcade Fire",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Arcade Fire are a Canadian indie rock band from Montreal led by Win Butler and Régine Chassagne. Everything Now is a disco-influenced album about consumer culture and too much information. It was co-produced by Thomas Bangalter of Daft Punk and debuted at number one in America."
+  },
+  {
     "id": "bon-iver-22-a-million",
     "title": "22, A Million",
     "artist": "Bon Iver",
@@ -37009,6 +37089,16 @@ window.DJ_ALBUMS = [
     "history": "Spoon are an American indie rock band from Austin, Texas, led by singer Britt Daniel. They Want My Soul was co-produced by Dave Fridmann and Joe Chiccarelli and has a bright, punchy sound. It includes \"Do You\" and \"Inside Out\", and was their first album in four years."
   },
   {
+    "id": "interpol-el-pintor",
+    "title": "El Pintor",
+    "artist": "Interpol",
+    "releaseDate": "2014",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Interpol are an American rock band from New York City led by singer Paul Banks. El Pintor, an anagram of the band's name, was their first album after bassist Carlos Dengler left, with Banks playing bass himself. It includes \"All the Rage Back Home\"."
+  },
+  {
     "id": "lorde-pure-heroine",
     "title": "Pure Heroine",
     "artist": "Lorde",
@@ -37279,6 +37369,16 @@ window.DJ_ALBUMS = [
     "history": "The xx are an English indie band from London made up of Romy Madley Croft, Oliver Sim and Jamie xx. Coexist, their second album, is even quieter and more minimal than their debut, with whispered vocals and lots of empty space. It includes \"Angels\" and reached number one in the UK."
   },
   {
+    "id": "the-shins-port-of-morrow",
+    "title": "Port of Morrow",
+    "artist": "The Shins",
+    "releaseDate": "2012",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Shins are an American indie rock band led by singer and songwriter James Mercer. Port of Morrow was their first album in five years, made with a new lineup and producer Greg Kurstin. It includes \"Simple Song\", one of their most popular songs, and reached the top three in America."
+  },
+  {
     "id": "real-estate-days",
     "title": "Days",
     "artist": "Real Estate",
@@ -37447,6 +37547,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Decemberists are an American indie folk band from Portland, Oregon, led by Colin Meloy. The King Is Dead has a simpler country and folk-rock sound, with guests including Gillian Welch and Peter Buck of R.E.M. It debuted at number one in America and includes \"Down by the Water\"."
+  },
+  {
+    "id": "the-strokes-angles",
+    "title": "Angles",
+    "artist": "The Strokes",
+    "releaseDate": "2011",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Strokes are an American rock band from New York City led by Julian Casablancas. Angles was their first album in five years and was made more collaboratively than their earlier records. It mixes their guitar rock with 1980s new wave sounds and includes \"Under Cover of Darkness\"."
   },
   {
     "id": "women-public-strain",
@@ -37939,6 +38049,16 @@ window.DJ_ALBUMS = [
     "history": "Death Cab for Cutie are an American indie rock band from Bellingham, Washington, led by Ben Gibbard. Narrow Stairs is darker than their earlier albums and debuted at number one in America. It includes \"I Will Possess Your Heart\", an eight-minute song with a long instrumental introduction."
   },
   {
+    "id": "the-killers-day-and-age",
+    "title": "Day & Age",
+    "artist": "The Killers",
+    "releaseDate": "2008",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Killers are an American rock band from Las Vegas led by singer Brandon Flowers. Day & Age is a colorful, synth-heavy pop album produced by Stuart Price. It includes \"Human\", famous for its puzzling line \"Are we human or are we dancer?\", and \"Spaceman\"."
+  },
+  {
     "id": "radiohead-in-rainbows",
     "title": "In Rainbows",
     "artist": "Radiohead",
@@ -38337,6 +38457,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Yeah Yeah Yeahs are an American rock band from New York City led by singer Karen O. Show Your Bones, their second album, is more polished and emotional than their wild debut, with more acoustic guitar and piano. It includes \"Gold Lion\" and \"Cheated Hearts\"."
+  },
+  {
+    "id": "phoenix-it-s-never-been-like-that",
+    "title": "It's Never Been Like That",
+    "artist": "Phoenix",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Phoenix are a French indie pop band from Versailles led by singer Thomas Mars. It's Never Been Like That, their third album, was recorded in Berlin and has a looser, guitar-driven rock sound. It includes \"Long Distance Call\" and \"Consolation Prizes\"."
   },
   {
     "id": "wolf-parade-apologies-to-the-queen-mary",
