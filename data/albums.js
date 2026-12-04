@@ -5189,6 +5189,16 @@ window.DJ_ALBUMS = [
     "history": "MIKE is a rapper and producer born in New Jersey who spent part of his youth in London before settling in New York. He produces many of his own beats under the name dj blackpower, using murky, looping soul samples. Burning Desire is a long, warm album about love and growth, released on his own label, 10k."
   },
   {
+    "id": "larry-june-and-the-alchemist-the-great-escape",
+    "title": "The Great Escape",
+    "artist": "Larry June & The Alchemist",
+    "releaseDate": "2023-03-31",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Larry June is a rapper from San Francisco known for laid-back songs about healthy living, orange juice, nice cars and hustling. The Great Escape, produced entirely by The Alchemist, features guests like Action Bronson and Big Sean. It was praised as one of the best rap albums of the year."
+  },
+  {
     "id": "jid-the-forever-story",
     "title": "The Forever Story",
     "artist": "JID",
@@ -5197,6 +5207,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "JID is a rapper from Atlanta's East side who signed with J. Cole's label, Dreamville. The Forever Story is a deeply personal album about his family, including his siblings and his parents, with complex, rapid flows. Critics praised it as one of the best rap albums of the year."
+  },
+  {
+    "id": "lupe-fiasco-drill-music-in-zion",
+    "title": "Drill Music in Zion",
+    "artist": "Lupe Fiasco",
+    "releaseDate": "2022-06-24",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Lupe Fiasco is a rapper from Chicago known for complex wordplay and socially aware lyrics. Drill Music in Zion, produced mostly by Soundtrakk, was written in just a few days. It looks at drill music and street violence, and critics called it his best work in years."
   },
   {
     "id": "kendrick-lamar-mr-morale-and-the-big-steppers",
@@ -5389,6 +5409,16 @@ window.DJ_ALBUMS = [
     "history": "Jay Electronica is a rapper from New Orleans who became famous in 2009 with \"Exhibit C\" but did not release a debut album for over a decade. A Written Testimony finally arrived in 2020, with Jay-Z rapping on most songs. It deals with faith and the Nation of Islam."
   },
   {
+    "id": "royce-da-5-9-the-allegory",
+    "title": "The Allegory",
+    "artist": "Royce da 5'9\"",
+    "releaseDate": "2020-02-21",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Royce da 5'9\" is a rapper from Detroit known for his long friendship with Eminem and their duo Bad Meets Evil. The Allegory, which he produced himself, is about race, history and Black identity in America. It was nominated for the Grammy for Best Rap Album."
+  },
+  {
     "id": "boldy-james-and-the-alchemist-the-price-of-tea-in-china",
     "title": "The Price of Tea in China",
     "artist": "Boldy James & The Alchemist",
@@ -5447,6 +5477,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kano is one of grime's original MCs from East Ham, London, and also an actor in the TV series Top Boy. Hoodies All Summer is a reflective album about knife crime, racism and growing up in London, with gospel choirs and strings. It was nominated for the Mercury Prize and was widely called his best work."
+  },
+  {
+    "id": "maxo-kream-brandon-banks",
+    "title": "Brandon Banks",
+    "artist": "Maxo Kream",
+    "releaseDate": "2019-07-19",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Maxo Kream is a rapper from Houston, Texas. Brandon Banks is named after his father's alias and tells honest stories about his family, his father's time in prison and his own past in crime. Travis Scott appears on \"Meet Again.\" Critics praised its detailed storytelling."
   },
   {
     "id": "tyler-the-creator-igor",
@@ -5577,6 +5617,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Scorpion was a double album split between rap and R&B sides. It came out weeks after Pusha T revealed in a diss track that Drake had a secret son, and on \"Emotionless\" Drake confirmed it, saying he had hidden the child to protect him. \"God's Plan\" and \"In My Feelings\" were huge hits, and the album broke streaming records on release."
+  },
+  {
+    "id": "tierra-whack-whack-world",
+    "title": "Whack World",
+    "artist": "Tierra Whack",
+    "releaseDate": "2018-05-30",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Tierra Whack is a rapper and singer from Philadelphia who started freestyling as a child. Whack World is made of 15 songs, each exactly one minute long, released with a colorful 15-minute video. Its strange, funny style made it one of the most creative debuts of 2018."
   },
   {
     "id": "pusha-t-daytona",
@@ -6117,6 +6167,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Roc Marciano had rapped with Busta Rhymes's crew in the 1990s, then went quiet. He returned with Marcberg, which he produced himself with dusty, drumless loops of old soul and film music. Its slow, luxurious style influenced a new generation of underground rappers, including Griselda Records."
+  },
+  {
+    "id": "curren-y-pilot-talk",
+    "title": "Pilot Talk",
+    "artist": "Curren$y",
+    "releaseDate": "2010-07-13",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Curren$y is a rapper from New Orleans who was signed to Master P's No Limit and Lil Wayne's Young Money before going independent. Pilot Talk, produced mostly by Ski Beatz, who made beats for Jay-Z's Reasonable Doubt, is smooth, jazzy rap about cars and relaxing."
   },
   {
     "id": "eminem-recovery",
@@ -6867,6 +6927,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Kool Keith, formerly of the Ultramagnetic MCs, created Dr. Octagon, a time-traveling alien gynecologist who performs strange operations. The album, produced by Dan the Automator with turntablist DJ Qbert, is surreal and funny, with sci-fi sound effects. It became a landmark of abstract, underground hip-hop."
+  },
+  {
+    "id": "the-pharcyde-labcabincalifornia",
+    "title": "Labcabincalifornia",
+    "artist": "The Pharcyde",
+    "releaseDate": "1995-11-14",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Pharcyde are a Los Angeles rap group known for playful, funny songs on their debut Bizarre Ride II the Pharcyde. Their second album, Labcabincalifornia, is more mellow and includes \"Runnin'\" and \"Drop,\" both produced by a young J Dilla. Its \"Drop\" video was filmed backwards."
   },
   {
     "id": "gza-liquid-swords",
