@@ -15169,6 +15169,16 @@ window.DJ_ALBUMS = [
     "history": "Beyoncé grew up in Houston and said Cowboy Carter was born from feeling unwelcome in country music after her 2016 performance at the Country Music Association Awards. The album celebrates Black musicians' role in country's history, featuring Linda Martell, the first Black woman to play the Grand Ole Opry, and covers of Dolly Parton's \"Jolene\" and the Beatles' \"Blackbird.\" \"Texas Hold 'Em\" topped the country chart, and the album won Album of the Year."
   },
   {
+    "id": "waxahatchee-tigers-blood",
+    "title": "Tigers Blood",
+    "artist": "Waxahatchee",
+    "releaseDate": "2024-03-22",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Waxahatchee is Katie Crutchfield, a singer-songwriter from Birmingham, Alabama, named after a creek near her childhood home. Tigers Blood is warm country-rock about sobriety and love, with MJ Lenderman on guitar and backing vocals, including on \"Right Back to It.\""
+  },
+  {
     "id": "sierra-ferrell-trail-of-flowers",
     "title": "Trail of Flowers",
     "artist": "Sierra Ferrell",
@@ -15289,6 +15299,26 @@ window.DJ_ALBUMS = [
     "history": "Adeem the Artist is a nonbinary country singer from Tennessee. White Trash Revelry is a funny and sharp album that criticizes racism, guns and politics in the American South while showing love for the people who live there. Critics named it one of the best country albums of 2022."
   },
   {
+    "id": "watchhouse-watchhouse",
+    "title": "Watchhouse",
+    "artist": "Watchhouse",
+    "releaseDate": "2021-08-13",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Watchhouse are Andrew Marlin and Emily Frantz, a duo from North Carolina formerly known as Mandolin Orange. Their self-titled album, the first under their new name, is quiet, gentle folk music with harmonies, mandolin and fiddle. They changed their name to leave behind its old associations."
+  },
+  {
+    "id": "allison-russell-outside-child",
+    "title": "Outside Child",
+    "artist": "Allison Russell",
+    "releaseDate": "2021-05-21",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Allison Russell is a Canadian singer and clarinet player from Montreal, a member of the groups Birds of Chicago and Our Native Daughters. Outside Child is about surviving abuse in her childhood and finding healing through music. It was nominated for three Grammys."
+  },
+  {
     "id": "morgan-wallen-dangerous-the-double-album",
     "title": "Dangerous: The Double Album",
     "artist": "Morgan Wallen",
@@ -15389,6 +15419,16 @@ window.DJ_ALBUMS = [
     "history": "Ian Noe grew up in Beattyville, Kentucky, in the heart of Appalachia. His debut album, produced by Dave Cobb, tells stories of people in his region struggling with poverty, drugs and hard luck, in the tradition of John Prine. Critics praised his vivid songwriting, though he remains little known outside Americana circles."
   },
   {
+    "id": "rhiannon-giddens-with-francesco-turrisi-there-is-no-other",
+    "title": "There Is No Other",
+    "artist": "Rhiannon Giddens with Francesco Turrisi",
+    "releaseDate": "2019-05-03",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Rhiannon Giddens is a singer and banjo player from North Carolina who co-founded the Carolina Chocolate Drops. There Is No Other, made with Italian musician Francesco Turrisi, connects American folk music with African, Arab and Mediterranean traditions. She later won a Pulitzer Prize for an opera."
+  },
+  {
     "id": "orville-peck-pony",
     "title": "Pony",
     "artist": "Orville Peck",
@@ -15427,6 +15467,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Gregory Alan Isakov was born in Johannesburg, South Africa, and moved to the US as a child. He runs a farm in Colorado, where he grows vegetables and records music in a barn. Evening Machines was made mostly at night, and its gentle folk songs were nominated for a Grammy."
+  },
+  {
+    "id": "amanda-shires-to-the-sunset",
+    "title": "To the Sunset",
+    "artist": "Amanda Shires",
+    "releaseDate": "2018-08-03",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Amanda Shires is a fiddle player and singer from Lubbock, Texas, who played in Jason Isbell's band, the 400 Unit, and was married to him. To the Sunset adds glam and rock sounds to her country songwriting. She later formed the supergroup The Highwomen."
   },
   {
     "id": "morgan-wallen-if-i-know-me",
@@ -15547,6 +15597,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kane Brown grew up in Georgia and Tennessee, sometimes homeless, and became known through cover videos on social media. His debut album includes \"Heaven\" and \"What Ifs.\" He became one of the first artists to top all five of Billboard's main country charts at once."
+  },
+  {
+    "id": "brent-cobb-shine-on-rainy-day",
+    "title": "Shine On Rainy Day",
+    "artist": "Brent Cobb",
+    "releaseDate": "2016-10-07",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Brent Cobb is a singer-songwriter from Ellaville, Georgia, who wrote songs for stars like Luke Bryan before releasing his own music. Shine On Rainy Day, produced by his cousin Dave Cobb, is a relaxed, warm album about small-town Southern life. It was nominated for a Grammy."
   },
   {
     "id": "maren-morris-hero",
