@@ -30499,6 +30499,16 @@ window.DJ_ALBUMS = [
     "history": "Freddy Fender was a Mexican-American singer from San Benito, Texas, who had served time in prison in the 1960s. The title song of this album, sung partly in Spanish, topped both the US pop and country charts. \"Wasted Days and Wasted Nights\" was another hit, and he became a star of Tex-Mex country."
   },
   {
+    "id": "ted-lucas-ted-lucas",
+    "title": "Ted Lucas",
+    "artist": "Ted Lucas",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ted Lucas was an American musician from Detroit who played guitar on sessions for Motown and other labels. His self-released solo album is gentle, meditative acoustic folk with sitar influences. It went unnoticed in his lifetime but was later reissued and praised by new listeners."
+  },
+  {
     "id": "dolly-parton-jolene",
     "title": "Jolene",
     "artist": "Dolly Parton",
@@ -30639,6 +30649,16 @@ window.DJ_ALBUMS = [
     "history": "Charlie Rich was an American singer and pianist from Arkansas, nicknamed the Silver Fox, who recorded for Sun Records in the 1950s. Behind Closed Doors, produced by Billy Sherrill, is smooth countrypolitan music. It includes the title track and \"The Most Beautiful Girl\", and won many awards."
   },
   {
+    "id": "gary-higgins-red-hash",
+    "title": "Red Hash",
+    "artist": "Gary Higgins",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gary Higgins is an American singer-songwriter from Connecticut. He recorded Red Hash, a dreamy, psychedelic folk album, just before going to prison for marijuana possession, and it disappeared. Decades later, after the band Six Organs of Admittance covered one of its songs, Drag City reissued it and it found new fans."
+  },
+  {
     "id": "nick-drake-pink-moon",
     "title": "Pink Moon",
     "artist": "Nick Drake",
@@ -30717,6 +30737,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ricky Nelson was an American singer who became a teen idol in the 1950s on his family's TV show. On Garden Party, with his country rock group the Stone Canyon Band, the title track tells how he was booed at a Madison Square Garden oldies concert for playing new songs. It became one of his biggest hits."
+  },
+  {
+    "id": "mellow-candle-swaddling-songs",
+    "title": "Swaddling Songs",
+    "artist": "Mellow Candle",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mellow Candle were an Irish band from Dublin whose singers, Alison O'Donnell and Clodagh Simonds, started the group as schoolgirls. Swaddling Songs mixes folk with rock and intricate vocal harmonies. It sold very few copies, and original copies later became expensive collector's items."
   },
   {
     "id": "dolly-parton-coat-of-many-colors",
@@ -30889,6 +30919,36 @@ window.DJ_ALBUMS = [
     "history": "Commander Cody and His Lost Planet Airmen were an American band from Michigan who moved to the San Francisco area, led by pianist George Frayne. Lost in the Ozone mixes country, western swing, boogie-woogie and rockabilly. It includes \"Hot Rod Lincoln\", which became a hit."
   },
   {
+    "id": "shelagh-mcdonald-stargazer",
+    "title": "Stargazer",
+    "artist": "Shelagh McDonald",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Shelagh McDonald is a Scottish folk singer-songwriter who recorded in London with members of Fairport Convention. Stargazer mixes folk with orchestral arrangements and her clear, pure voice. Soon after its release she disappeared from music after a bad drug experience, and reappeared only in 2005."
+  },
+  {
+    "id": "comus-first-utterance",
+    "title": "First Utterance",
+    "artist": "Comus",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Comus were an English band from Kent named after a masque by John Milton. First Utterance is dark, frightening acid folk with violins, flutes and wild vocals, and lyrics about madness and violence. It sold poorly but later became a cult classic and influenced bands like Opeth."
+  },
+  {
+    "id": "bill-fay-time-of-the-last-persecution",
+    "title": "Time of the Last Persecution",
+    "artist": "Bill Fay",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bill Fay is an English singer-songwriter from London. Time of the Last Persecution mixes folk and rock with dark, religious lyrics about the end of the world, and wild guitar by Ray Russell. He was dropped by his label and disappeared, but fans like Jeff Tweedy of Wilco helped bring him back decades later."
+  },
+  {
     "id": "cat-stevens-tea-for-the-tillerman",
     "title": "Tea for the Tillerman",
     "artist": "Cat Stevens",
@@ -30997,6 +31057,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Conway Twitty was an American singer from Mississippi who first found fame as a rock and roll singer in the 1950s before turning to country. Hello Darlin' includes its title track, which opens with his famous spoken greeting and became one of his signature songs. He went on to have dozens of number-one country hits."
+  },
+  {
+    "id": "michael-chapman-fully-qualified-survivor",
+    "title": "Fully Qualified Survivor",
+    "artist": "Michael Chapman",
+    "releaseDate": "1970",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Michael Chapman was an English singer and guitarist from Leeds known for his inventive acoustic guitar playing. Fully Qualified Survivor, released on Harvest, features Mick Ronson, later David Bowie's guitarist, and includes \"Postcards of Scarborough\". DJ John Peel called it one of his favorite albums."
+  },
+  {
+    "id": "trees-on-the-shore",
+    "title": "On the Shore",
+    "artist": "Trees",
+    "releaseDate": "1970",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Trees were an English folk rock band from London with singer Celia Humphris. On the Shore mixes traditional English folk songs with long, electric guitar jams, and its strange cover was designed by Hipgnosis. Little known at the time, it was later rediscovered and sampled by hip-hop producers."
   },
   {
     "id": "nick-drake-five-leaves-left",
@@ -31119,6 +31199,16 @@ window.DJ_ALBUMS = [
     "history": "Poco were an American band formed by Richie Furay and Jim Messina after Buffalo Springfield split up. Their debut mixes rock with country harmonies and Rusty Young's pedal steel guitar. It helped create country rock in Los Angeles alongside the Flying Burrito Brothers."
   },
   {
+    "id": "bridget-st-john-ask-me-no-questions",
+    "title": "Ask Me No Questions",
+    "artist": "Bridget St John",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bridget St John is an English singer-songwriter from London with a low, calm voice often compared to Nico. Her debut was released on Dandelion, the label started by DJ John Peel, who also produced it. Its gentle acoustic songs made it a cult favorite of British folk fans."
+  },
+  {
     "id": "glen-campbell-wichita-lineman",
     "title": "Wichita Lineman",
     "artist": "Glen Campbell",
@@ -31167,6 +31257,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Tom Rush is an American folk singer from New Hampshire who became popular in the Boston and Cambridge coffeehouse scene. The Circle Game featured songs by Joni Mitchell, James Taylor and Jackson Browne before they were famous, helping launch the singer-songwriter movement."
+  },
+  {
+    "id": "dillard-and-clark-the-fantastic-expedition-of-dillard-and-clark",
+    "title": "The Fantastic Expedition of Dillard & Clark",
+    "artist": "Dillard & Clark",
+    "releaseDate": "1968",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dillard & Clark were a duo of banjo player Doug Dillard of the Dillards and Gene Clark of the Byrds. Their debut mixes bluegrass with country rock and Clark's sad, poetic songs. It includes \"Train Leaves Here This Morning\", co-written with Bernie Leadon, which the Eagles later recorded."
   },
   {
     "id": "leonard-cohen-songs-of-leonard-cohen",
