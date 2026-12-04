@@ -25649,6 +25649,16 @@ window.DJ_ALBUMS = [
     "history": "The Mahavishnu Orchestra was a jazz fusion band led by English guitarist John McLaughlin. Birds of Fire mixes jazz, rock and Indian music with very fast, complex playing on guitar, violin and drums. It reached the American top twenty, a rare success for instrumental fusion."
   },
   {
+    "id": "herbie-hancock-sextant",
+    "title": "Sextant",
+    "artist": "Herbie Hancock",
+    "releaseDate": "1973",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Herbie Hancock is an American jazz pianist from Chicago. Sextant was the last album by his Mwandishi band and his first for Columbia Records. It uses early synthesizers and electronic effects in long, spacey pieces, and includes \"Hornets\", which lasts nearly twenty minutes."
+  },
+  {
     "id": "mulatu-astatke-mulatu-of-ethiopia",
     "title": "Mulatu of Ethiopia",
     "artist": "Mulatu Astatke",
@@ -25887,6 +25897,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Miles Davis was an American trumpeter and bandleader from Illinois. A Tribute to Jack Johnson was made for a documentary about the first Black world heavyweight boxing champion. Its two long tracks are built on hard rock grooves led by guitarist John McLaughlin, making it one of his most rock-influenced records."
+  },
+  {
+    "id": "john-coltrane-sun-ship",
+    "title": "Sun Ship",
+    "artist": "John Coltrane",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina. Sun Ship was recorded in 1965 by his classic quartet with McCoy Tyner, Jimmy Garrison and Elvin Jones, but was released years after his death. Its intense, fiery playing shows the band near the end of their time together."
+  },
+  {
+    "id": "freddie-hubbard-straight-life",
+    "title": "Straight Life",
+    "artist": "Freddie Hubbard",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Freddie Hubbard was an American jazz trumpeter from Indianapolis. Straight Life was recorded for Creed Taylor's CTI label with Joe Henderson, Herbie Hancock, George Benson and Ron Carter. Its long, funky title track mixes hard bop with jazz-rock grooves."
   },
   {
     "id": "miles-davis-bitches-brew",
@@ -26389,6 +26419,16 @@ window.DJ_ALBUMS = [
     "history": "Cedar Walton was an American jazz pianist from Dallas who played with Art Blakey's Jazz Messengers and wrote standards like \"Bolivia\" and \"Firm Roots\". Cedar! was his first album as a leader, recorded for Prestige with trumpeter Kenny Dorham and saxophonist Junior Cook. It shows his elegant hard-bop style."
   },
   {
+    "id": "john-coltrane-kulu-se-mama",
+    "title": "Kulu Sé Mama",
+    "artist": "John Coltrane",
+    "releaseDate": "1967",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina. Kulu Sé Mama was released shortly before his death. Its title track features singer and percussionist Juno Lewis chanting in a Creole language, with Pharoah Sanders on saxophone and several percussionists."
+  },
+  {
     "id": "wayne-shorter-speak-no-evil",
     "title": "Speak No Evil",
     "artist": "Wayne Shorter",
@@ -26557,6 +26597,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sonny Rollins is an American tenor saxophonist from New York City. Alfie is the soundtrack to the British film of the same name starring Michael Caine, arranged by Oliver Nelson for a big band. It includes the main theme and \"He's Younger Than You Are\"."
+  },
+  {
+    "id": "wayne-shorter-the-all-seeing-eye",
+    "title": "The All Seeing Eye",
+    "artist": "Wayne Shorter",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Wayne Shorter was an American saxophonist and composer from Newark, New Jersey. The All Seeing Eye is a concept album about God and the creation of the universe, recorded for Blue Note with a large group including Freddie Hubbard and Herbie Hancock. It is one of his most free and adventurous records."
+  },
+  {
+    "id": "lee-morgan-the-rumproller",
+    "title": "The Rumproller",
+    "artist": "Lee Morgan",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lee Morgan was an American jazz trumpeter from Philadelphia. The Rumproller was released after his hit album The Sidewinder and tried to repeat its catchy, funky groove. Its title track was written by pianist Andrew Hill, and saxophonist Joe Henderson also plays on it."
   },
   {
     "id": "herbie-hancock-maiden-voyage",
@@ -26779,6 +26839,16 @@ window.DJ_ALBUMS = [
     "history": "Thelonious Monk was an American jazz pianist and composer from North Carolina, raised in New York. Solo Monk is an album of solo piano performances mixing his own tunes with old standards. It shows his love of stride piano and includes \"Ruby, My Dear\" and \"Dinah\"."
   },
   {
+    "id": "horace-silver-the-cape-verdean-blues",
+    "title": "The Cape Verdean Blues",
+    "artist": "Horace Silver",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Horace Silver was an American jazz pianist and composer from Connecticut whose father came from Cape Verde. The Cape Verdean Blues celebrates his father's heritage with Portuguese and African rhythms. It features trumpeter Woody Shaw, saxophonist Joe Henderson and trombonist J.J. Johnson."
+  },
+  {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
     "title": "Getz/Gilberto",
     "artist": "Stan Getz & João Gilberto",
@@ -26967,6 +27037,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Herbie Hancock is an American jazz pianist from Chicago. Empyrean Isles was recorded for Blue Note with cornetist Freddie Hubbard, bassist Ron Carter and drummer Tony Williams. It includes \"Cantaloupe Island\", which later became a hit again when it was sampled by Us3 in \"Cantaloop (Flip Fantasia)\"."
+  },
+  {
+    "id": "herbie-hancock-inventions-and-dimensions",
+    "title": "Inventions & Dimensions",
+    "artist": "Herbie Hancock",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Herbie Hancock is an American jazz pianist from Chicago. Inventions & Dimensions was recorded for Blue Note with bassist Paul Chambers and Latin percussionists Willie Bobo and Osvaldo \"Chihuahua\" Martinez. It was almost entirely improvised in the studio, with Latin rhythms and no written melodies."
   },
   {
     "id": "charles-mingus-the-black-saint-and-the-sinner-lady",
@@ -27197,6 +27277,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Thelonious Monk was an American jazz pianist and composer known for his odd, angular melodies. Criss-Cross was recorded with his quartet featuring saxophonist Charlie Rouse for Columbia Records. It includes new versions of his older tunes, such as \"Hackensack\", \"Rhythm-a-Ning\" and \"Eronel\"."
+  },
+  {
+    "id": "art-blakey-and-the-jazz-messengers-ugetsu",
+    "title": "Ugetsu",
+    "artist": "Art Blakey and the Jazz Messengers",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Art Blakey was an American jazz drummer from Pittsburgh. Ugetsu was recorded live at Birdland in New York by his sextet with Freddie Hubbard, Wayne Shorter, Curtis Fuller and Cedar Walton. Its title, from a Japanese word, reflected Blakey's popularity in Japan."
   },
   {
     "id": "bill-evans-trio-waltz-for-debby",
@@ -27657,6 +27747,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "John Coltrane was an American saxophonist from North Carolina. Olé Coltrane was his last album for Atlantic Records and has Spanish and Middle Eastern influences. Its long title track features two bassists and guests Freddie Hubbard and Eric Dolphy, who is credited under a fake name for contract reasons."
+  },
+  {
+    "id": "miles-davis-steamin-with-the-miles-davis-quintet",
+    "title": "Steamin' with the Miles Davis Quintet",
+    "artist": "Miles Davis",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter from Illinois. Steamin' was the last released of the four albums his first great quintet recorded for Prestige in 1956, with John Coltrane, Red Garland, Paul Chambers and Philly Joe Jones. It includes \"Surrey with the Fringe on Top\" and Monk's \"Well, You Needn't\"."
+  },
+  {
+    "id": "art-blakey-and-the-jazz-messengers-mosaic",
+    "title": "Mosaic",
+    "artist": "Art Blakey and the Jazz Messengers",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Art Blakey was an American jazz drummer from Pittsburgh who led the Jazz Messengers for decades. Mosaic was the first album by his sextet with trumpeter Freddie Hubbard, saxophonist Wayne Shorter and trombonist Curtis Fuller. Its title track was written by pianist Cedar Walton."
   },
   {
     "id": "miles-davis-sketches-of-spain",
@@ -28149,6 +28259,16 @@ window.DJ_ALBUMS = [
     "history": "Miles Davis was an American trumpeter from Illinois. Workin' is one of four albums recorded by his first great quintet, with John Coltrane, Red Garland, Paul Chambers and Philly Joe Jones, in two sessions for Prestige in 1956. It includes a gentle version of \"It Never Entered My Mind\"."
   },
   {
+    "id": "sonny-rollins-newk-s-time",
+    "title": "Newk's Time",
+    "artist": "Sonny Rollins",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sonny Rollins is an American tenor saxophonist from New York City, nicknamed Newk. Newk's Time was recorded for Blue Note in 1957 with Wynton Kelly, Doug Watkins and Philly Joe Jones. It includes a famous duet with drummer Philly Joe Jones on \"Surrey with the Fringe on Top\"."
+  },
+  {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
     "title": "Moanin'",
     "artist": "Art Blakey and the Jazz Messengers",
@@ -28487,6 +28607,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Miles Davis was an American trumpeter from Illinois. Bags' Groove was recorded in 1954 with vibraphonist Milt Jackson, pianist Thelonious Monk and saxophonist Sonny Rollins. Its title track, named after Jackson's nickname, became a jazz standard, and the album also includes Rollins's tunes \"Oleo\" and \"Airegin\"."
+  },
+  {
+    "id": "thelonious-monk-thelonious-himself",
+    "title": "Thelonious Himself",
+    "artist": "Thelonious Monk",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Thelonious Monk was an American jazz pianist and composer known for his unusual harmonies and rhythms. Thelonious Himself is an album of solo piano recordings for Riverside Records. It includes a long version of his ballad \"'Round Midnight\" and a duet with bassist Wilbur Ware on \"Monk's Mood\" with John Coltrane."
   },
   {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
