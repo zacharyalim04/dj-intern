@@ -3179,6 +3179,16 @@ window.DJ_ALBUMS = [
     "history": "MIKE is a rapper and producer born in New Jersey who spent part of his youth in London before settling in New York. He produces many of his own beats under the name dj blackpower, using murky, looping soul samples. Burning Desire is a long, warm album about love and growth, released on his own label, 10k."
   },
   {
+    "id": "jid-the-forever-story",
+    "title": "The Forever Story",
+    "artist": "JID",
+    "releaseDate": "2022-08-26",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "JID is a rapper from Atlanta's East side who signed with J. Cole's label, Dreamville. The Forever Story is a deeply personal album about his family, including his siblings and his parents, with complex, rapid flows. Critics praised it as one of the best rap albums of the year."
+  },
+  {
     "id": "kendrick-lamar-mr-morale-and-the-big-steppers",
     "title": "Mr. Morale & the Big Steppers",
     "artist": "Kendrick Lamar",
@@ -3187,6 +3197,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Mr. Morale & the Big Steppers is Kendrick Lamar's most personal album, built around therapy, generational trauma and his relationships. Spiritual author Eckhart Tolle appears in spoken passages. \"Auntie Diaries\" deals with his transgender relatives and his own past prejudice. It was his final album with Top Dawg Entertainment and won the Grammy for Best Rap Album."
+  },
+  {
+    "id": "billy-woods-aethiopes",
+    "title": "Aethiopes",
+    "artist": "billy woods",
+    "releaseDate": "2022-04-08",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Aethiopes, produced by Preservation, takes its name from an ancient term for Africans. billy woods mixes memories of his childhood in Africa with history, myth and politics. Its dense, poetic lyrics and eerie samples made it one of the most praised underground rap albums of the 2020s."
+  },
+  {
+    "id": "denzel-curry-melt-my-eyez-see-your-future",
+    "title": "Melt My Eyez See Your Future",
+    "artist": "Denzel Curry",
+    "releaseDate": "2022-03-25",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Denzel Curry grew up in Carol City, Florida, and became known for aggressive SoundCloud rap. Melt My Eyez See Your Future is a calmer, more reflective album inspired by samurai films and anime, with jazz and drum-and-bass influences. It deals with his depression, anger and the death of his brother."
+  },
+  {
+    "id": "boldy-james-and-the-alchemist-bo-jackson",
+    "title": "Bo Jackson",
+    "artist": "Boldy James & The Alchemist",
+    "releaseDate": "2021-10-15",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Boldy James is a Detroit rapper known for calm, detailed stories about the drug trade. Bo Jackson, named after the athlete who starred in both baseball and football, was made with producer The Alchemist. Months after its release, Boldy was seriously injured in a car crash, but he recovered and continued releasing music."
   },
   {
     "id": "lil-nas-x-montero",
@@ -3199,6 +3239,16 @@ window.DJ_ALBUMS = [
     "history": "Lil Nas X became famous with \"Old Town Road,\" a country-rap song that spent a record 19 weeks at number one. He came out as gay in 2019, and Montero, his real first name, is about accepting himself. The video for \"Montero (Call Me by Your Name),\" in which he slides down a pole to hell, caused outrage among conservatives. It was an unapologetically queer rap album."
   },
   {
+    "id": "injury-reserve-by-the-time-i-get-to-phoenix",
+    "title": "By the Time I Get to Phoenix",
+    "artist": "Injury Reserve",
+    "releaseDate": "2021-09-15",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Injury Reserve were a trio from Phoenix, Arizona. In 2020, rapper Stepa J. Groggs died at 32, while the group was working on their second album. By the Time I Get to Phoenix is a chaotic, experimental album of fractured beats and noise, finished by the remaining members as a reflection on grief and disorder."
+  },
+  {
     "id": "little-simz-sometimes-i-might-be-introvert",
     "title": "Sometimes I Might Be Introvert",
     "artist": "Little Simz",
@@ -3207,6 +3257,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Little Simz grew up in North London to Nigerian parents and started rapping as a child. Sometimes I Might Be Introvert, produced by Inflo, is a grand, cinematic album with strings and choirs, exploring her shyness, her family and her strained relationship with her father. It won the Mercury Prize in 2022."
+  },
+  {
+    "id": "tyler-the-creator-call-me-if-you-get-lost",
+    "title": "Call Me If You Get Lost",
+    "artist": "Tyler, the Creator",
+    "releaseDate": "2021-06-25",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "On Call Me If You Get Lost, Tyler, the Creator plays Tyler Baudelaire, a rich traveler named after the French poet. The album is hosted by DJ Drama, who was famous for his Gangsta Grillz mixtapes of the 2000s. It mixes hard rapping with soft love songs and won the Grammy for Best Rap Album."
   },
   {
     "id": "mach-hommy-pray-for-haiti",
@@ -3229,6 +3289,26 @@ window.DJ_ALBUMS = [
     "history": "Armand Hammer are New York rappers billy woods and ELUCID, whose dense, poetic lyrics deal with history, colonialism and violence. Haram, produced entirely by The Alchemist, is named after the Arabic word for forbidden, and its cover featured an image of skinned pig heads that was censored on streaming services. It was hailed as one of the best rap albums of the year."
   },
   {
+    "id": "playboi-carti-whole-lotta-red",
+    "title": "Whole Lotta Red",
+    "artist": "Playboi Carti",
+    "releaseDate": "2020-12-25",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Playboi Carti grew up in Atlanta and became famous for his mumbled, high-pitched \"baby voice.\" Fans waited for years for Whole Lotta Red, which was leaked and delayed many times. When it arrived on Christmas Day, its chaotic, punk-inspired sound divided listeners at first but went on to influence a new wave of rage rap."
+  },
+  {
+    "id": "conway-the-machine-from-king-to-a-god",
+    "title": "From King to a GOD",
+    "artist": "Conway the Machine",
+    "releaseDate": "2020-09-11",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Conway the Machine is a rapper from Buffalo, New York, and a co-founder of Griselda Records. In 2012, he was shot in the head and neck, leaving him with partial facial paralysis that affects his speech. From King to a GOD is a hard-hitting album of street rap, with guests including Method Man and Freddie Gibbs."
+  },
+  {
     "id": "freddie-gibbs-and-the-alchemist-alfredo",
     "title": "Alfredo",
     "artist": "Freddie Gibbs & The Alchemist",
@@ -3247,6 +3327,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Westside Gunn is a rapper from Buffalo, New York, who co-founded Griselda Records with his brother Conway the Machine. Inspired by a trip to Paris Fashion Week, Pray for Paris mixes gritty street rap with luxury fashion references. Its cover was designed by Virgil Abloh, and it features Tyler, the Creator, Joey Bada$$ and Freddie Gibbs."
+  },
+  {
+    "id": "mac-miller-circles",
+    "title": "Circles",
+    "artist": "Mac Miller",
+    "releaseDate": "2020-01-17",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Mac Miller was working on Circles, a companion to Swimming, when he died in 2018. Producer Jon Brion, who had worked closely with him, finished the album using his recordings and notes. Its gentle, folk-tinged songs about self-acceptance felt like a farewell, and fans embraced it as a moving final statement."
   },
   {
     "id": "post-malone-hollywood-s-bleeding",
@@ -3289,6 +3379,26 @@ window.DJ_ALBUMS = [
     "history": "Quelle Chris is a Detroit rapper and producer known for dry humor and offbeat beats. Guns explores America's obsession with firearms, from the literal to the metaphorical, looking at violence, fear and power with both satire and seriousness. His wife, Jean Grae, a respected rapper herself, appears on the album."
   },
   {
+    "id": "mavi-let-the-sun-talk",
+    "title": "Let the Sun Talk",
+    "artist": "Mavi",
+    "releaseDate": "2019-02-08",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mavi is a rapper from Charlotte, North Carolina, who recorded his debut album while studying at Howard University. Let the Sun Talk is full of thoughtful verses about Black identity, family and growing up, delivered in a calm, flowing style over soulful beats. It earned praise from critics and fellow rappers."
+  },
+  {
+    "id": "21-savage-i-am-i-was",
+    "title": "i am > i was",
+    "artist": "21 Savage",
+    "releaseDate": "2018-12-21",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "21 Savage grew up in Atlanta, and his younger brother was killed in a drug deal. He started rapping after surviving a shooting on his birthday. i am > i was, his second album, includes \"a lot,\" a reflective song with J. Cole. Weeks after its release, he was detained by immigration agents, revealing that he had been born in the UK."
+  },
+  {
     "id": "earl-sweatshirt-some-rap-songs",
     "title": "Some Rap Songs",
     "artist": "Earl Sweatshirt",
@@ -3329,6 +3439,16 @@ window.DJ_ALBUMS = [
     "history": "Scorpion was a double album split between rap and R&B sides. It came out weeks after Pusha T revealed in a diss track that Drake had a secret son, and on \"Emotionless\" Drake confirmed it, saying he had hidden the child to protect him. \"God's Plan\" and \"In My Feelings\" were huge hits, and the album broke streaming records on release."
   },
   {
+    "id": "pusha-t-daytona",
+    "title": "Daytona",
+    "artist": "Pusha T",
+    "releaseDate": "2018-05-25",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Daytona is a short seven-song album produced by Kanye West, recorded during a busy summer when West released several albums in Wyoming. Its cover is a photo of Whitney Houston's bathroom, which West bought the rights to. \"Infrared\" took shots at Drake, starting a feud that led Pusha T to reveal Drake had a secret son."
+  },
+  {
     "id": "juice-wrld-goodbye-and-good-riddance",
     "title": "Goodbye & Good Riddance",
     "artist": "Juice WRLD",
@@ -3347,6 +3467,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Post Malone's second album celebrated and questioned the excess of sudden fame. \"Rockstar,\" featuring 21 Savage, spent eight weeks at number one, and \"Psycho\" and \"Better Now\" followed. The album broke Spotify's records for first-day streams at the time. Despite critics who doubted his authenticity, he became one of the most streamed artists in the world."
+  },
+  {
+    "id": "j-cole-kod",
+    "title": "KOD",
+    "artist": "J. Cole",
+    "releaseDate": "2018-04-20",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "J. Cole grew up in Fayetteville, North Carolina, and was the first artist signed to Jay-Z's Roc Nation label. KOD's title has three meanings: Kids on Drugs, King Overdosed and Kill Our Demons. The album explores addiction, from drugs and alcohol to money and social media. It broke Spotify streaming records on its first day."
   },
   {
     "id": "cardi-b-invasion-of-privacy",
@@ -3389,6 +3519,16 @@ window.DJ_ALBUMS = [
     "history": "Open Mike Eagle grew up in Chicago and lived for a time in the Robert Taylor Homes, a large public housing project that was later demolished. Brick Body Kids Still Daydream is a concept album about the project, mixing memories of his childhood with imagined superheroes. It is a tribute to the people who lived there."
   },
   {
+    "id": "lil-uzi-vert-luv-is-rage-2",
+    "title": "Luv Is Rage 2",
+    "artist": "Lil Uzi Vert",
+    "releaseDate": "2017-08-25",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Lil Uzi Vert grew up in Philadelphia and was influenced by rock and emo music as well as rap. Luv Is Rage 2 is full of melodic songs about heartbreak, and \"XO Tour Llif3,\" with its hook \"push me to the edge, all my friends are dead,\" became a huge hit and a defining song of emo rap."
+  },
+  {
     "id": "tyler-the-creator-flower-boy",
     "title": "Flower Boy",
     "artist": "Tyler, the Creator",
@@ -3399,6 +3539,16 @@ window.DJ_ALBUMS = [
     "history": "After years of shock-value lyrics, Tyler, the Creator showed a softer side on Flower Boy, singing about loneliness and hinting at his attraction to men. Its lush production, with guests like Frank Ocean and Rex Orange County, surprised fans who knew him for his early horrorcore. \"See You Again\" became one of his most beloved songs."
   },
   {
+    "id": "jay-z-4-44",
+    "title": "4:44",
+    "artist": "Jay-Z",
+    "releaseDate": "2017-06-30",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "4:44 is Jay-Z's most personal album, a response to his wife Beyoncé's Lemonade, which hinted at his infidelity. On the title track, named after the time he woke up to write it, he apologizes to her. Produced entirely by No I.D., the album also discusses Black wealth, his mother's coming out, and his past mistakes."
+  },
+  {
     "id": "kendrick-lamar-damn",
     "title": "DAMN.",
     "artist": "Kendrick Lamar",
@@ -3407,6 +3557,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "DAMN. is a tighter, more direct album than To Pimp a Butterfly, wrestling with faith, temptation and fate. Lamar samples Fox News commentators who criticized his 2015 BET Awards performance. \"HUMBLE.\" became his first solo number one. In 2018, DAMN. won the Pulitzer Prize for Music, the first time the prize went to a work outside classical music and jazz."
+  },
+  {
+    "id": "migos-culture",
+    "title": "Culture",
+    "artist": "Migos",
+    "releaseDate": "2017-01-27",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Migos are Quavo, Takeoff and Offset, relatives from the suburbs of Atlanta. Their triplet flow, rapping in rapid groups of three, became widely copied. Culture includes \"Bad and Boujee\" with Lil Uzi Vert, which became a number one hit. Takeoff was shot and killed in Houston in 2022."
   },
   {
     "id": "danny-brown-atrocity-exhibition",
@@ -3479,6 +3639,26 @@ window.DJ_ALBUMS = [
     "history": "Travis Scott grew up in Missouri City, Texas, and was mentored by Kanye West and T.I. Rodeo is a dark, psychedelic album full of guests, from Justin Bieber to The Weeknd, and narrated in places by T.I. \"Antidote\" became his first big hit. The album built Scott's reputation for wild, immersive concerts."
   },
   {
+    "id": "future-ds2",
+    "title": "DS2",
+    "artist": "Future",
+    "releaseDate": "2015-07-17",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Future grew up in Atlanta, and his cousin was a member of the production team Dungeon Family. After a breakup with singer Ciara, he released a series of acclaimed mixtapes. DS2, short for Dirty Sprite 2, is a dark, druggy album full of melodic trap, and it became his first number one album in the US."
+  },
+  {
+    "id": "vince-staples-summertime-06",
+    "title": "Summertime '06",
+    "artist": "Vince Staples",
+    "releaseDate": "2015-06-30",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vince Staples grew up in Long Beach, California, and was involved in gang life as a teenager. Summertime '06 is a double album about the summer when he was 13, which he describes as the time his innocence ended. Produced largely by No I.D., it is cold, minimal and unsentimental."
+  },
+  {
     "id": "kendrick-lamar-to-pimp-a-butterfly",
     "title": "To Pimp a Butterfly",
     "artist": "Kendrick Lamar",
@@ -3529,6 +3709,26 @@ window.DJ_ALBUMS = [
     "history": "Drake's third album opens with a long verse looking back on his rise from a child actor on the Canadian TV show Degrassi to rap's top star. Produced mostly by his partner Noah \"40\" Shebib, Nothing Was the Same is moody and minimal. \"Started from the Bottom\" became an anthem, and \"Hold On, We're Going Home\" showed his R&B side. The cover shows two paintings of Drake, as a child and as an adult."
   },
   {
+    "id": "earl-sweatshirt-doris",
+    "title": "Doris",
+    "artist": "Earl Sweatshirt",
+    "releaseDate": "2013-08-20",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Earl Sweatshirt rose to fame with Odd Future, but his mother sent him to a therapeutic school in Samoa just as the group became famous. Fans campaigned to \"Free Earl.\" When he returned, he made Doris, a darker, more reflective album about his absent father, the poet Keorapetse Kgositsile, and his grandmother's death."
+  },
+  {
+    "id": "kanye-west-yeezus",
+    "title": "Yeezus",
+    "artist": "Kanye West",
+    "releaseDate": "2013-06-18",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Yeezus is Kanye West's most abrasive album, made with producers including Daft Punk and Rick Rubin, who stripped the songs down weeks before release. It mixes industrial noise, acid house and dancehall with angry lyrics about racism and consumerism. It came out with no singles and a plain CD case sealed with red tape."
+  },
+  {
     "id": "chance-the-rapper-acid-rap",
     "title": "Acid Rap",
     "artist": "Chance the Rapper",
@@ -3549,6 +3749,16 @@ window.DJ_ALBUMS = [
     "history": "Billed on its cover as \"a short film by Kendrick Lamar,\" good kid, m.A.A.d city tells the story of one day in the life of a teenage Kendrick in Compton, held together by skits and voicemails from his parents. The story follows him chasing a girl named Sherane, getting pulled into gang life with friends, and finally finding faith after a friend is killed. The cover is a real Polaroid of a young Kendrick with his uncles. It was his major-label debut on Dr. Dre's Aftermath, and it made him one of the most important rappers of his generation."
   },
   {
+    "id": "joey-bada-1999",
+    "title": "1999",
+    "artist": "Joey Bada$$",
+    "releaseDate": "2012-06-12",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Joey Bada$$ grew up in Brooklyn and started the Pro Era collective while still in high school. His debut mixtape, 1999, deliberately revived the boom-bap sound of 1990s New York rap, with production from MF DOOM, J Dilla and others. Pro Era co-founder Capital STEEZ died in December 2012."
+  },
+  {
     "id": "death-grips-the-money-store",
     "title": "The Money Store",
     "artist": "Death Grips",
@@ -3559,6 +3769,16 @@ window.DJ_ALBUMS = [
     "history": "Death Grips were a Sacramento group with rapper MC Ride, drummer Zach Hill and producer Andy Morin. The Money Store is aggressive, noisy and chaotic, with shouted vocals over glitchy beats. Shortly after, the band leaked their next album with an explicit cover, angering their label. Their unpredictable behavior and sound built a huge cult following online."
   },
   {
+    "id": "lil-ugly-mane-mista-thug-isolation",
+    "title": "Mista Thug Isolation",
+    "artist": "Lil Ugly Mane",
+    "releaseDate": "2012",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lil Ugly Mane is a character created by Travis Miller from Richmond, Virginia. Mista Thug Isolation is an homage to 1990s Memphis rap, with dark, murky beats and violent, comic lyrics. Miller produced it himself, and despite never seeking fame, the album became a cult favorite online."
+  },
+  {
     "id": "drake-take-care",
     "title": "Take Care",
     "artist": "Drake",
@@ -3567,6 +3787,26 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Drake and his producer Noah \"40\" Shebib built Take Care's moody, late-night sound in Toronto. The album is about fame, loneliness and regret, and \"Marvins Room\" is shaped like a drunk phone call to an ex. The title track with Rihanna is based on Jamie xx's remix of a Gil Scott-Heron song. Take Care won the Grammy for Best Rap Album and shaped the sound of rap and R&B for years."
+  },
+  {
+    "id": "jay-z-and-kanye-west-watch-the-throne",
+    "title": "Watch the Throne",
+    "artist": "Jay-Z & Kanye West",
+    "releaseDate": "2011-08-08",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Jay-Z and his former protégé Kanye West recorded Watch the Throne together in hotel rooms around the world. It celebrates luxury and Black success while questioning it. \"Niggas in Paris\" became a concert phenomenon, performed many times in a row at shows. The gold cover was designed by Riccardo Tisci of Givenchy."
+  },
+  {
+    "id": "kendrick-lamar-section-80",
+    "title": "Section.80",
+    "artist": "Kendrick Lamar",
+    "releaseDate": "2011-07-02",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Section.80 was Kendrick Lamar's first full album, released independently on Top Dawg Entertainment. It is a concept album about the generation born in the 1980s, dealing with the crack epidemic, Reaganomics and the struggles of young people. It caught the attention of Dr. Dre, who signed him soon after."
   },
   {
     "id": "shabazz-palaces-black-up",
@@ -3609,6 +3849,46 @@ window.DJ_ALBUMS = [
     "history": "Roc Marciano had rapped with Busta Rhymes's crew in the 1990s, then went quiet. He returned with Marcberg, which he produced himself with dusty, drumless loops of old soul and film music. Its slow, luxurious style influenced a new generation of underground rappers, including Griselda Records."
   },
   {
+    "id": "eminem-recovery",
+    "title": "Recovery",
+    "artist": "Eminem",
+    "releaseDate": "2010-06-18",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Eminem nearly died from a methadone overdose in 2007 and spent years battling addiction. Recovery is about getting sober and rebuilding his life and career. \"Not Afraid\" and \"Love the Way You Lie,\" a duet with Rihanna about an abusive relationship, became huge hits, and it was the best-selling album worldwide in 2010."
+  },
+  {
+    "id": "kid-cudi-man-on-the-moon-the-end-of-day",
+    "title": "Man on the Moon: The End of Day",
+    "artist": "Kid Cudi",
+    "releaseDate": "2009-09-15",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Kid Cudi grew up in Cleveland and moved to New York, working at a clothing store while making music. Kanye West signed him after hearing \"Day 'n' Nite.\" His debut album is a concept album about his dreams and depression, narrated by Common. His humming, introspective style influenced Travis Scott and many others."
+  },
+  {
+    "id": "kanye-west-808s-and-heartbreak",
+    "title": "808s & Heartbreak",
+    "artist": "Kanye West",
+    "releaseDate": "2008-11-24",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Kanye West made 808s & Heartbreak after the sudden death of his mother, Donda, and the end of his engagement. He sang instead of rapping, using Auto-Tune and the Roland TR-808 drum machine to create a cold, lonely sound. It confused some fans at the time, but it influenced a generation of artists including Drake, Kid Cudi and The Weeknd."
+  },
+  {
+    "id": "lil-wayne-tha-carter-iii",
+    "title": "Tha Carter III",
+    "artist": "Lil Wayne",
+    "releaseDate": "2008-06-10",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Lil Wayne grew up in New Orleans and signed to Cash Money Records at 11. Before Tha Carter III, he released an enormous number of free mixtapes, building a reputation as the best rapper alive. The album sold about a million copies in its first week, and \"Lollipop\" and \"A Milli\" were huge hits. It won the Grammy for Best Rap Album."
+  },
+  {
     "id": "kanye-west-graduation",
     "title": "Graduation",
     "artist": "Kanye West",
@@ -3629,6 +3909,16 @@ window.DJ_ALBUMS = [
     "history": "Blu is a rapper from Los Angeles and Exile is a producer, and together they made Below the Heavens, an album about growing up, faith, relationships and money problems. Its warm soul samples and honest lyrics made it a cult classic of underground West Coast rap, and it is often called one of the best albums of its decade."
   },
   {
+    "id": "clipse-hell-hath-no-fury",
+    "title": "Hell Hath No Fury",
+    "artist": "Clipse",
+    "releaseDate": "2006-11-28",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Clipse were brothers Pusha T and Malice from Virginia Beach. Their label delayed Hell Hath No Fury for years during a merger, and they fought to be released from their contract. Produced by the Neptunes, the album has cold, minimal beats and vivid lyrics about the drug trade. Malice later changed his name to No Malice and became a Christian."
+  },
+  {
     "id": "lupe-fiasco-food-and-liquor",
     "title": "Food & Liquor",
     "artist": "Lupe Fiasco",
@@ -3647,6 +3937,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Producer James Yancey, known as J Dilla, made much of Donuts while in the hospital with a rare blood disease, working on a portable sampler and turntable. The album is 31 short instrumental tracks built from chopped-up soul records, full of love and humor. It was released on his 32nd birthday, and he died three days later. It became one of the most influential beat albums ever."
+  },
+  {
+    "id": "nujabes-modal-soul",
+    "title": "Modal Soul",
+    "artist": "Nujabes",
+    "releaseDate": "2005-11-11",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nujabes was a Japanese producer from Tokyo, whose name is his real name spelled backward. He blended jazz, soul and hip-hop beats into calm, melodic music, and his work on the soundtrack to the anime Samurai Champloo made him famous abroad. Modal Soul includes \"Feather\" and \"Luv(sic) Part 3.\" He died in a car accident in 2010."
   },
   {
     "id": "kanye-west-late-registration",
@@ -3677,6 +3977,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Kanye West was a sought-after producer for Jay-Z, but record labels did not believe he could be a rapper. In October 2002, he nearly died in a car crash, and he recorded \"Through the Wire\" with his jaw wired shut. The College Dropout mixes soul samples, humor and songs about faith, family and education. \"Jesus Walks\" put religion in rap at a time when few did, and the album won the Grammy for Best Rap Album."
+  },
+  {
+    "id": "jay-z-the-black-album",
+    "title": "The Black Album",
+    "artist": "Jay-Z",
+    "releaseDate": "2003-11-14",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Jay-Z announced that The Black Album would be his last before retirement, and he worked with a different producer on almost every track. \"99 Problems,\" produced by Rick Rubin, and \"Encore\" became classics. A DJ called Danger Mouse later mixed its vocals with the Beatles' White Album to make The Grey Album, which became an internet sensation."
   },
   {
     "id": "outkast-speakerboxxx-the-love-below",
@@ -3759,6 +4069,26 @@ window.DJ_ALBUMS = [
     "history": "Stankonia, named after the duo's studio in Atlanta, was a wild mix of funk, rock, gospel and drum and bass. \"B.O.B.,\" short for \"Bombs Over Baghdad,\" moved at a frantic pace. \"Ms. Jackson\" is André 3000's apology to the mother of his son, singer Erykah Badu, for the breakup, and it became a number one hit."
   },
   {
+    "id": "quasimoto-the-unseen",
+    "title": "The Unseen",
+    "artist": "Quasimoto",
+    "releaseDate": "2000-06-13",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Quasimoto is a character created by producer Madlib, who raps in a high, sped-up voice as Lord Quas, a yellow creature with a trunk-like snout. Madlib recorded his vocals slowly and then sped up the tape. The Unseen is full of dusty jazz samples, skits and humor, and it became a cult classic on Stones Throw Records."
+  },
+  {
+    "id": "slum-village-fantastic-vol-2",
+    "title": "Fantastic, Vol. 2",
+    "artist": "Slum Village",
+    "releaseDate": "2000-06-13",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Slum Village were a Detroit trio including producer J Dilla, whose loose, swinging drum programming changed hip-hop production. Fantastic, Vol. 2 was delayed for years before its official release, while bootlegs spread its reputation. D'Angelo and Busta Rhymes appear on it. J Dilla died in 2006 at 32."
+  },
+  {
     "id": "eminem-the-marshall-mathers-lp",
     "title": "The Marshall Mathers LP",
     "artist": "Eminem",
@@ -3777,6 +4107,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Deltron 3030 was a team-up of rapper Del the Funky Homosapien, producer Dan the Automator and turntablist Kid Koala. The album is a sci-fi story set in the year 3030, where Del plays a soldier rebelling against corporate world rulers. Its orchestral, cinematic beats made it a cult favorite. Del later rapped on Gorillaz's hit \"Clint Eastwood.\""
+  },
+  {
+    "id": "ghostface-killah-supreme-clientele",
+    "title": "Supreme Clientele",
+    "artist": "Ghostface Killah",
+    "releaseDate": "2000-02-08",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ghostface Killah was a member of the Wu-Tang Clan known for vivid, abstract storytelling and emotional delivery. Supreme Clientele, produced largely by RZA, is full of strange, poetic lyrics that are hard to decode but full of feeling. It restored the Wu-Tang Clan's reputation after a run of weaker albums."
   },
   {
     "id": "dr-dre-2001",
@@ -3819,6 +4159,16 @@ window.DJ_ALBUMS = [
     "history": "The Roots were a Philadelphia hip-hop band who played live instruments rather than samples. Things Fall Apart takes its title from Chinua Achebe's novel about colonialism in Nigeria. \"You Got Me,\" with Erykah Badu and Eve, won a Grammy and became their biggest hit. The band later became the house band for Jimmy Fallon's late-night TV show."
   },
   {
+    "id": "eminem-the-slim-shady-lp",
+    "title": "The Slim Shady LP",
+    "artist": "Eminem",
+    "releaseDate": "1999-02-23",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Marshall Mathers grew up poor in Detroit, moving often and being bullied as a white kid in Black neighborhoods. Dr. Dre heard his demo and signed him. The Slim Shady LP introduced his violent, cartoonish alter ego Slim Shady, and \"My Name Is\" made him a star. Its shocking lyrics sparked outrage, and it won the Grammy for Best Rap Album."
+  },
+  {
     "id": "outkast-aquemini",
     "title": "Aquemini",
     "artist": "OutKast",
@@ -3839,6 +4189,16 @@ window.DJ_ALBUMS = [
     "history": "Black Star was a partnership between Brooklyn rappers Mos Def and Talib Kweli, released on the independent label Rawkus. They rapped about Black culture, consciousness and respect at a time when much rap focused on money. \"Thieves in the Night\" takes its ideas from Toni Morrison's novel The Bluest Eye. The album became a touchstone of conscious hip-hop."
   },
   {
+    "id": "gang-starr-moment-of-truth",
+    "title": "Moment of Truth",
+    "artist": "Gang Starr",
+    "releaseDate": "1998-03-31",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gang Starr were rapper Guru from Boston and producer DJ Premier from Houston, who met in New York. DJ Premier was famous for chopping samples and scratching hooks. Moment of Truth, recorded while Guru faced legal trouble, is about perseverance and integrity. Guru died of cancer in 2010."
+  },
+  {
     "id": "company-flow-funcrusher-plus",
     "title": "Funcrusher Plus",
     "artist": "Company Flow",
@@ -3847,6 +4207,46 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Company Flow were El-P, Bigg Jus and Mr. Len from New York, and their debut was one of the first major releases of the independent rap movement around Rawkus Records. Its dense rhymes and gritty, sci-fi-tinged beats rejected mainstream rap's glitz. El-P later co-founded Run the Jewels."
+  },
+  {
+    "id": "missy-elliott-supa-dupa-fly",
+    "title": "Supa Dupa Fly",
+    "artist": "Missy Elliott",
+    "releaseDate": "1997-07-15",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Missy Elliott grew up in Portsmouth, Virginia, and wrote songs for other artists with her childhood friend, producer Timbaland. Her debut, Supa Dupa Fly, mixes rap, R&B and futuristic beats. The video for \"The Rain (Supa Dupa Fly),\" in which she wore an inflated plastic suit, became iconic."
+  },
+  {
+    "id": "the-notorious-b-i-g-life-after-death",
+    "title": "Life After Death",
+    "artist": "The Notorious B.I.G.",
+    "releaseDate": "1997-03-25",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Christopher Wallace was shot and killed in Los Angeles on March 9, 1997, just 16 days before Life After Death was released. The double album, with hits like \"Hypnotize\" and \"Mo Money Mo Problems,\" became a massive success. Its title and cover, showing him beside a hearse, made it feel eerily prophetic."
+  },
+  {
+    "id": "ugk-ridin-dirty",
+    "title": "Ridin' Dirty",
+    "artist": "UGK",
+    "releaseDate": "1996-07-30",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "UGK were Pimp C and Bun B from Port Arthur, Texas. Ridin' Dirty is slow, soulful and bluesy, with live instruments, and it became a landmark of Southern rap despite little radio play. Pimp C was later imprisoned, and Bun B led a \"Free Pimp C\" campaign. Pimp C died in 2007."
+  },
+  {
+    "id": "jay-z-reasonable-doubt",
+    "title": "Reasonable Doubt",
+    "artist": "Jay-Z",
+    "releaseDate": "1996-06-25",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Shawn Carter grew up in the Marcy Houses in Brooklyn and sold drugs before turning to rap full time. No label would sign him, so he co-founded Roc-A-Fella Records with Damon Dash and Kareem Burke. Reasonable Doubt is a smooth, detailed album about hustling, with guests including The Notorious B.I.G. on \"Brooklyn's Finest.\""
   },
   {
     "id": "2pac-all-eyez-on-me",
@@ -3869,6 +4269,16 @@ window.DJ_ALBUMS = [
     "history": "The Fugees were Lauryn Hill, Wyclef Jean and Pras Michel from New Jersey; Wyclef and Pras had Haitian roots. They recorded much of The Score in a basement studio belonging to Wyclef's uncle. Their cover of Roberta Flack's \"Killing Me Softly with His Song,\" sung by Hill, became a worldwide hit. The album blends hip-hop with soul and reggae, and became one of the best-selling rap albums ever."
   },
   {
+    "id": "dr-octagon-dr-octagonecologyst",
+    "title": "Dr. Octagonecologyst",
+    "artist": "Dr. Octagon",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Kool Keith, formerly of the Ultramagnetic MCs, created Dr. Octagon, a time-traveling alien gynecologist who performs strange operations. The album, produced by Dan the Automator with turntablist DJ Qbert, is surreal and funny, with sci-fi sound effects. It became a landmark of abstract, underground hip-hop."
+  },
+  {
     "id": "gza-liquid-swords",
     "title": "Liquid Swords",
     "artist": "GZA",
@@ -3889,6 +4299,16 @@ window.DJ_ALBUMS = [
     "history": "Known as the \"Purple Tape\" because of its cassette's color, Raekwon's debut is a mafia movie in album form, with fellow Wu-Tang Clan member Ghostface Killah as his co-star. They tell stories of drug deals and street life using colorful slang. RZA produced it with cinematic soul samples. It helped create the luxurious mafioso rap style of the mid-1990s."
   },
   {
+    "id": "three-6-mafia-mystic-stylez",
+    "title": "Mystic Stylez",
+    "artist": "Three 6 Mafia",
+    "releaseDate": "1995-05-25",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Three 6 Mafia were a Memphis group led by DJ Paul and Juicy J. Mystic Stylez, their debut, uses horror movie sounds, slow menacing beats and dark imagery, and laid the foundations of what later became trap and phonk. Years later, the group won an Oscar for \"It's Hard out Here for a Pimp.\""
+  },
+  {
     "id": "mobb-deep-the-infamous",
     "title": "The Infamous",
     "artist": "Mobb Deep",
@@ -3897,6 +4317,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Mobb Deep were Prodigy and Havoc from Queensbridge, New York, and were still teenagers when they made The Infamous. Its bleak, cold beats and vivid stories of street life captured the danger of growing up in the projects. \"Shook Ones (Part II)\" became an East Coast classic and was later used in the film 8 Mile."
+  },
+  {
+    "id": "2pac-me-against-the-world",
+    "title": "Me Against the World",
+    "artist": "2Pac",
+    "releaseDate": "1995-03-14",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tupac Shakur released Me Against the World while he was in prison on a sexual abuse conviction, making him the first artist to have a number one album while incarcerated. It is one of his most reflective albums, including \"Dear Mama,\" a loving tribute to his mother, Afeni Shakur, a former Black Panther."
+  },
+  {
+    "id": "dj-screw-3-n-the-mornin-part-two",
+    "title": "3 'n the Mornin' (Part Two)",
+    "artist": "DJ Screw",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "DJ Screw was a Houston DJ who invented \"chopped and screwed,\" slowing down songs and repeating parts to create a heavy, dreamy effect. He sold his tapes from his home, and fans lined up for hours to buy them. 3 'n the Mornin' (Part Two) is one of his best-known tapes. He died in 2000, and his style influenced artists worldwide."
   },
   {
     "id": "the-notorious-b-i-g-ready-to-die",
@@ -3919,6 +4359,16 @@ window.DJ_ALBUMS = [
     "history": "Nas was 20 years old and from New York's Queensbridge housing projects when he released Illmatic. Its producers were among the best in hip-hop, including DJ Premier, Pete Rock, Q-Tip and Large Professor. The lyrics paint a vivid picture of life in the projects, and the cover shows a photo of Nas as a child over the neighborhood. It sold slowly at first but is now often called one of the greatest hip-hop albums ever."
   },
   {
+    "id": "snoop-doggy-dogg-doggystyle",
+    "title": "Doggystyle",
+    "artist": "Snoop Doggy Dogg",
+    "releaseDate": "1993-11-23",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Snoop Dogg grew up in Long Beach, California, and became famous with his laid-back drawl on Dr. Dre's The Chronic. Doggystyle, produced by Dre, was the first debut album to enter the Billboard 200 at number one. During its release, Snoop was facing a murder charge, of which he was later acquitted."
+  },
+  {
     "id": "wu-tang-clan-enter-the-wu-tang-36-chambers",
     "title": "Enter the Wu-Tang (36 Chambers)",
     "artist": "Wu-Tang Clan",
@@ -3929,6 +4379,26 @@ window.DJ_ALBUMS = [
     "history": "The Wu-Tang Clan were nine rappers from Staten Island, New York, led by producer RZA. Their debut is gritty and raw, filled with samples from kung fu films they loved. RZA negotiated an unusual deal that let each member sign solo contracts with other labels, which helped build a Wu-Tang empire. Songs like \"C.R.E.A.M.\" told hard truths about poverty and money."
   },
   {
+    "id": "souls-of-mischief-93-til-infinity",
+    "title": "93 'til Infinity",
+    "artist": "Souls of Mischief",
+    "releaseDate": "1993-09-28",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Souls of Mischief were four teenagers from Oakland and part of the Hieroglyphics crew. Their debut album shows off complex, playful rhymes over jazzy beats. The title track, with its laid-back groove, became a classic and is often called one of the best rap songs of the 1990s."
+  },
+  {
+    "id": "digable-planets-reachin-a-new-refutation-of-time-and-space",
+    "title": "Reachin' (A New Refutation of Time and Space)",
+    "artist": "Digable Planets",
+    "releaseDate": "1993-02-09",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Digable Planets were a trio from Brooklyn, Philadelphia and Seattle who gave themselves insect nicknames, inspired by the writings of Jean-Paul Sartre and Franz Kafka. Their debut blends rap with cool jazz samples, and \"Rebirth of Slick (Cool Like Dat)\" became a hit and won a Grammy. Member Ishmael Butler later formed Shabazz Palaces."
+  },
+  {
     "id": "dr-dre-the-chronic",
     "title": "The Chronic",
     "artist": "Dr. Dre",
@@ -3937,6 +4407,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "After leaving N.W.A, Dr. Dre helped start Death Row Records with Suge Knight. On The Chronic he invented G-funk, a laid-back sound built on slowed-down Parliament-Funkadelic samples and whining synthesizers. The album introduced young Long Beach rapper Snoop Dogg, who appears all over it, including on \"Nuthin' but a 'G' Thang.\" For decades the album was missing from streaming services, until it arrived in 2022."
+  },
+  {
+    "id": "the-pharcyde-bizarre-ride-ii-the-pharcyde",
+    "title": "Bizarre Ride II the Pharcyde",
+    "artist": "The Pharcyde",
+    "releaseDate": "1992-11-24",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Pharcyde were four dancers and rappers from South Central Los Angeles who rejected the gangsta rap that dominated their city at the time. Bizarre Ride II the Pharcyde is goofy, self-mocking and full of stories about embarrassing moments with girls. \"Passin' Me By,\" about unrequited crushes, became a hit."
+  },
+  {
+    "id": "pete-rock-and-cl-smooth-mecca-and-the-soul-brother",
+    "title": "Mecca and the Soul Brother",
+    "artist": "Pete Rock & CL Smooth",
+    "releaseDate": "1992-06-09",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pete Rock is a producer known for layering jazz and soul samples with heavy drums. Mecca and the Soul Brother includes \"They Reminisce Over You (T.R.O.Y.),\" a tribute to their friend Trouble T Roy, a dancer for Heavy D who died in an accident. Its horn intro is one of the most famous sounds in hip-hop."
   },
   {
     "id": "a-tribe-called-quest-the-low-end-theory",
@@ -3987,6 +4477,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "DJ Eric B. and rapper Rakim came from Long Island, New York. Rakim's calm, complex rhymes, packed with internal rhymes and long sentences, changed how rappers wrote. He drew on the teachings of the Five Percent Nation. A remix of the title track by the British duo Coldcut became an international club hit. Many rappers consider Rakim one of the greatest lyricists ever."
+  },
+  {
+    "id": "beastie-boys-licensed-to-ill",
+    "title": "Licensed to Ill",
+    "artist": "Beastie Boys",
+    "releaseDate": "1986-11-15",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Beastie Boys started as a hardcore punk band in New York before turning to rap. Licensed to Ill, produced by Rick Rubin, mixed hip-hop with heavy metal guitars and became the first rap album to reach number one on the Billboard 200. \"(You Gotta) Fight for Your Right (To Party!)\" was meant as a parody of party anthems."
+  },
+  {
+    "id": "run-dmc-raising-hell",
+    "title": "Raising Hell",
+    "artist": "Run-DMC",
+    "releaseDate": "1986-05-15",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Run-DMC were from Hollis, Queens, and wore Adidas sneakers without laces, leading to one of the first endorsement deals for a rap group. Raising Hell includes their version of Aerosmith's \"Walk This Way,\" recorded with Steven Tyler and Joe Perry, which brought rap to rock radio and MTV. It was the first rap album to go multi-platinum."
   },
   {
     "id": "tyla-tyla",
@@ -4049,6 +4559,26 @@ window.DJ_ALBUMS = [
     "history": "Brent Faiyaz grew up in Columbia, Maryland, and built his career independently, refusing major-label deals. Wasteland is a dark concept album about fame, toxic relationships and their consequences, with skits that follow a woman's tragic story. It debuted at number two on the Billboard 200, a big success for an independent R&B artist."
   },
   {
+    "id": "yaya-bey-remember-your-north-star",
+    "title": "Remember Your North Star",
+    "artist": "Yaya Bey",
+    "releaseDate": "2022-06-24",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Yaya Bey is a singer from Queens, New York, and the daughter of rapper Grand Daddy I.U. Remember Your North Star is a short, sharp album about relationships and the experiences of Black women, mixing soul, reggae and jazz. Critics praised its honest, funny and poetic lyrics."
+  },
+  {
+    "id": "silk-sonic-an-evening-with-silk-sonic",
+    "title": "An Evening with Silk Sonic",
+    "artist": "Silk Sonic",
+    "releaseDate": "2021-11-12",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Silk Sonic is a duo of Bruno Mars and Anderson .Paak, who became friends while touring together. Their album is a loving tribute to 1970s soul, with Philadelphia soul strings and smooth harmonies, and is hosted by funk legend Bootsy Collins. \"Leave the Door Open\" won four Grammys, including Record and Song of the Year."
+  },
+  {
     "id": "cleo-sol-mother",
     "title": "Mother",
     "artist": "Cleo Sol",
@@ -4077,6 +4607,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "After Hours follows a character The Weeknd played across its videos: a man in a red suit with a bloodied face, lost in a nightmarish Las Vegas after a breakup. Inspired by 1980s films and synth-pop, \"Blinding Lights\" became the biggest song in Billboard Hot 100 history at the time. The album was ignored by the Grammys, and The Weeknd boycotted the awards for years in protest. He headlined the Super Bowl halftime show in 2021."
+  },
+  {
+    "id": "jhene-aiko-chilombo",
+    "title": "Chilombo",
+    "artist": "Jhené Aiko",
+    "releaseDate": "2020-03-06",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jhené Aiko grew up in Los Angeles with a mix of African American, Japanese, Native American and Dominican heritage. Chilombo, her family name, was recorded in Hawaii and uses the sounds of crystal singing bowls. The album is about healing after her breakup with Big Sean, and it was nominated for Album of the Year at the Grammys."
   },
   {
     "id": "fka-twigs-magdalene",
@@ -4109,6 +4649,16 @@ window.DJ_ALBUMS = [
     "history": "Summer Walker grew up in Atlanta and learned guitar by watching YouTube videos. She has spoken openly about her social anxiety, which made touring and interviews hard. Over It, produced largely by London on da Track, is about the ups and downs of a relationship, and it broke streaming records for an R&B album by a woman."
   },
   {
+    "id": "snoh-aalegra-ugh-those-feels-again",
+    "title": "Ugh, Those Feels Again",
+    "artist": "Snoh Aalegra",
+    "releaseDate": "2019-08-16",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Snoh Aalegra was born in Sweden to Iranian parents and moved to Los Angeles. She was mentored by Prince, who invited her to his Paisley Park studios, and she signed to No I.D.'s label ARTium. Ugh, Those Feels Again is a lush album of slow soul, built around cinematic strings and her smoky voice."
+  },
+  {
     "id": "black-pumas-black-pumas",
     "title": "Black Pumas",
     "artist": "Black Pumas",
@@ -4117,6 +4667,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Black Pumas formed in Austin, Texas, when producer Adrian Quesada was looking for a singer and a friend recommended Eric Burton, who had been busking on the Santa Monica Pier. Their debut blends 1960s soul with psychedelic rock and hip-hop drums. \"Colors\" became their signature song and earned Grammy nominations."
+  },
+  {
+    "id": "raveena-lucid",
+    "title": "Lucid",
+    "artist": "Raveena",
+    "releaseDate": "2019-05-17",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Raveena Aurora is a Punjabi Sikh American singer from New York. Lucid, her debut album, is soft, dreamy R&B about healing from trauma and self-love, inspired by artists like Sade and Erykah Badu. She became a voice for South Asian representation in American pop music."
+  },
+  {
+    "id": "h-e-r-h-e-r",
+    "title": "H.E.R.",
+    "artist": "H.E.R.",
+    "releaseDate": "2017-10-20",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "H.E.R. is Gabi Wilson from Vallejo, California, who appeared on TV as a child singer. She chose to release music anonymously, hiding her face behind sunglasses so listeners would focus on the songs. H.E.R., a collection of her early EPs, won the Grammy for Best R&B Album, and she later won an Oscar for a song from Judas and the Black Messiah."
+  },
+  {
+    "id": "jackie-shane-any-other-way",
+    "title": "Any Other Way",
+    "artist": "Jackie Shane",
+    "releaseDate": "2017-10-20",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jackie Shane was a Black transgender soul singer from Nashville who became a star in Toronto's clubs in the 1960s, performing in makeup and women's clothing. She left music in 1971 and vanished from public life. This collection of her singles and live recordings, released in 2017, was nominated for a Grammy, and she died in 2019."
   },
   {
     "id": "kelela-take-me-apart",
@@ -4167,6 +4747,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Khalid grew up in a military family, moving between Germany, New York and El Paso, Texas, where he finished high school. He wrote American Teen at 18 about the excitement and anxiety of being young, and \"Location,\" a song about sharing locations on a phone, went viral. His relaxed, warm voice made him a star while still a teenager."
+  },
+  {
+    "id": "sampha-process",
+    "title": "Process",
+    "artist": "Sampha",
+    "releaseDate": "2017-02-03",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sampha Sisay grew up in south London, the youngest of five brothers, and worked with Drake, Solange and Kanye West. His father died when he was a child, and his mother died of cancer in 2015. Process is about grief and anxiety, and its song \"(No One Knows Me) Like the Piano\" is about the piano in his family home. It won the Mercury Prize."
+  },
+  {
+    "id": "kehlani-sweetsexysavage",
+    "title": "SweetSexySavage",
+    "artist": "Kehlani",
+    "releaseDate": "2017-01-27",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kehlani grew up in Oakland, raised by her aunt after her father died and her mother was imprisoned. She competed on America's Got Talent as a teenager with the group Poplyfe. SweetSexySavage, her debut album, mixes 1990s R&B with pop, and it was nominated for a Grammy."
+  },
+  {
+    "id": "childish-gambino-awaken-my-love",
+    "title": "\"Awaken, My Love!\"",
+    "artist": "Childish Gambino",
+    "releaseDate": "2016-12-02",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Childish Gambino is Donald Glover, a comedian, actor and writer who created the TV show Atlanta. \"Awaken, My Love!\" abandons rap for psychedelic funk inspired by Funkadelic and Prince. \"Redbone\" became a hit after appearing in the horror film Get Out, and it won a Grammy."
   },
   {
     "id": "the-weeknd-starboy",
@@ -4349,6 +4959,16 @@ window.DJ_ALBUMS = [
     "history": "Bobby Womack began singing gospel with his brothers in Cleveland and wrote \"It's All Over Now,\" a hit for the Rolling Stones. Decades later, after health problems and years away from recording, he made this comeback album produced by Damon Albarn and Richard Russell, with modern electronic sounds. He revealed soon after that he had early signs of Alzheimer's. He died in 2014."
   },
   {
+    "id": "beyonce-4",
+    "title": "4",
+    "artist": "Beyoncé",
+    "releaseDate": "2011-06-24",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Beyoncé made 4 after taking a break from music, and after firing her father, Mathew Knowles, as her manager. The album blends R&B with 1970s soul, Afrobeat and 1990s influences, including \"Love On Top\" and \"Run the World (Girls).\" It was less commercial than her earlier work, but critics praised its range."
+  },
+  {
     "id": "the-weeknd-house-of-balloons",
     "title": "House of Balloons",
     "artist": "The Weeknd",
@@ -4379,6 +4999,16 @@ window.DJ_ALBUMS = [
     "history": "Charles Bradley spent years homeless and working odd jobs, and performed as a James Brown impersonator called Black Velvet. His brother was murdered, a loss he sang about. Daptone Records discovered him, and he released his debut album at 62. No Time for Dreaming is raw, emotional soul, and Bradley became known as \"the Screaming Eagle of Soul.\""
   },
   {
+    "id": "raphael-saadiq-the-way-i-see-it",
+    "title": "The Way I See It",
+    "artist": "Raphael Saadiq",
+    "releaseDate": "2008-09-16",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Raphael Saadiq was a member of the group Tony! Toni! Toné! and produced songs for D'Angelo and Solange. The Way I See It is a loving recreation of 1960s Motown and Stax soul, using vintage equipment and techniques. Stevie Wonder and Jay-Z appear on the album."
+  },
+  {
     "id": "sharon-jones-and-the-dap-kings-100-days-100-nights",
     "title": "100 Days, 100 Nights",
     "artist": "Sharon Jones & The Dap-Kings",
@@ -4399,6 +5029,26 @@ window.DJ_ALBUMS = [
     "history": "Back to Black was written after Amy Winehouse's turbulent breakup with Blake Fielder-Civil, whom she later married. Producers Mark Ronson and Salaam Remi gave it the sound of 1960s girl groups, with the Dap-Kings band. \"Rehab\" was based on her refusal to go to rehab when her management asked. It won five Grammys. Winehouse died of alcohol poisoning in 2011 at age 27."
   },
   {
+    "id": "beyonce-b-day",
+    "title": "B'Day",
+    "artist": "Beyoncé",
+    "releaseDate": "2006-09-04",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Beyoncé recorded B'Day in about two weeks after filming the musical Dreamgirls, working with several producers at once. It was released on her 25th birthday. \"Irreplaceable,\" a calm kiss-off to a cheating partner, spent ten weeks at number one, and \"Déjà Vu\" featured Jay-Z."
+  },
+  {
+    "id": "ne-yo-in-my-own-words",
+    "title": "In My Own Words",
+    "artist": "Ne-Yo",
+    "releaseDate": "2006-02-28",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ne-Yo was a songwriter before becoming a singer, writing Mario's hit \"Let Me Love You.\" His debut, In My Own Words, includes \"So Sick,\" about not being able to escape love songs on the radio after a breakup. His smooth style and songwriting earned comparisons to Michael Jackson, and he later wrote \"Irreplaceable\" for Beyoncé."
+  },
+  {
     "id": "darondo-let-my-people-go",
     "title": "Let My People Go",
     "artist": "Darondo",
@@ -4407,6 +5057,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Darondo was a soul singer from the San Francisco Bay Area who released a few singles in the early 1970s and became a local legend for his flashy style. He left music and later worked as a physical therapist. In 2006, Ubiquity Records released this collection of his recordings, and his song \"Didn't I\" was later featured in Breaking Bad."
+  },
+  {
+    "id": "chris-brown-chris-brown",
+    "title": "Chris Brown",
+    "artist": "Chris Brown",
+    "releaseDate": "2005-11-29",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Chris Brown grew up in Tappahannock, Virginia, and was signed at 15. His debut includes \"Run It!,\" which made him the first male artist since Diddy to top the Hot 100 with a debut single. His dance moves drew comparisons to Michael Jackson. In 2009 he was convicted of assaulting Rihanna, which overshadowed his career."
+  },
+  {
+    "id": "mariah-carey-the-emancipation-of-mimi",
+    "title": "The Emancipation of Mimi",
+    "artist": "Mariah Carey",
+    "releaseDate": "2005-04-12",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "After the failure of the film Glitter and a public breakdown, Mariah Carey made a huge comeback with The Emancipation of Mimi. \"Mimi\" is a nickname used by those close to her. \"We Belong Together\" became the biggest song of 2005, and the album won three Grammys."
   },
   {
     "id": "john-legend-get-lifted",
@@ -4439,6 +5109,16 @@ window.DJ_ALBUMS = [
     "history": "Beyoncé's first solo album came while Destiny's Child was on a break. \"Crazy in Love,\" featuring Jay-Z, is built on a horn sample from the Chi-Lites, and became one of the defining songs of the decade. The album also includes \"Baby Boy\" and \"Naughty Girl,\" and won five Grammys, proving she was a superstar on her own."
   },
   {
+    "id": "bilal-1st-born-second",
+    "title": "1st Born Second",
+    "artist": "Bilal",
+    "releaseDate": "2001-07-24",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Bilal Oliver grew up in Philadelphia and studied jazz at the New School in New York. 1st Born Second, his debut, features production from Dr. Dre and J Dilla, and showcases his wide vocal range. He became a key figure in neo-soul, though his label shelved his second album, which then leaked online."
+  },
+  {
     "id": "alicia-keys-songs-in-a-minor",
     "title": "Songs in A Minor",
     "artist": "Alicia Keys",
@@ -4457,6 +5137,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Mama's Gun is warmer and more personal than Erykah Badu's debut. \"Bag Lady\" urges women to let go of emotional baggage. The closing \"Green Eyes\" is a ten-minute suite about jealousy and heartbreak, written after her breakup with André 3000 of OutKast. Musicians from the Soulquarians collective, including Questlove, played on it."
+  },
+  {
+    "id": "jill-scott-who-is-jill-scott-words-and-sounds-vol-1",
+    "title": "Who Is Jill Scott? Words and Sounds Vol. 1",
+    "artist": "Jill Scott",
+    "releaseDate": "2000-07-18",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jill Scott grew up in North Philadelphia and was a poet and teacher before singing. She co-wrote the Roots' \"You Got Me\" with Erykah Badu. Her debut mixes neo-soul with spoken-word poetry, and \"A Long Walk\" and \"Gettin' In the Way\" became hits. She later acted in films and on TV."
+  },
+  {
+    "id": "amel-larrieux-infinite-possibilities",
+    "title": "Infinite Possibilities",
+    "artist": "Amel Larrieux",
+    "releaseDate": "2000-02-01",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Amel Larrieux was the singer of the duo Groove Theory before going solo. Infinite Possibilities, her first solo album, is a gentle, jazz-influenced neo-soul record with delicate vocals. She later started her own label with her husband and continued releasing music independently."
   },
   {
     "id": "d-angelo-voodoo",
@@ -4489,6 +5189,16 @@ window.DJ_ALBUMS = [
     "history": "After the Fugees became famous, Lauryn Hill made her only solo studio album while pregnant with her first son, Zion, who is celebrated in a song named after him. The title nods to Carter G. Woodson's 1933 book The Mis-Education of the Negro. Between songs, a teacher talks with students about love. It won five Grammys, including Album of the Year, the first hip-hop album to do so."
   },
   {
+    "id": "brandy-never-say-never",
+    "title": "Never Say Never",
+    "artist": "Brandy",
+    "releaseDate": "1998-06-09",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Brandy Norwood was a teen R&B singer and star of the TV sitcom Moesha. Never Say Never includes \"The Boy Is Mine,\" a duet with Monica about two women fighting over the same man; rumors of a real rivalry between the singers helped make it one of the biggest songs of 1998 in the US."
+  },
+  {
     "id": "erykah-badu-baduizm",
     "title": "Baduizm",
     "artist": "Erykah Badu",
@@ -4497,6 +5207,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Erykah Badu grew up in Dallas and studied theater before making Baduizm, a debut that blended soul, jazz and hip-hop. Her voice reminded many listeners of Billie Holiday, and her headwraps and spiritual lyrics set her apart. \"On & On\" became a hit, and the album helped launch the neo-soul movement. It won the Grammy for Best R&B Album."
+  },
+  {
+    "id": "ginuwine-ginuwine-the-bachelor",
+    "title": "Ginuwine...the Bachelor",
+    "artist": "Ginuwine",
+    "releaseDate": "1996-10-08",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ginuwine grew up in Washington, D.C., and performed as a Michael Jackson impersonator before signing a record deal. His debut, produced by Timbaland, includes \"Pony,\" built on burping, croaking synthesizer sounds. The song became a classic and later gained new fame in the film Magic Mike."
+  },
+  {
+    "id": "aaliyah-one-in-a-million",
+    "title": "One in a Million",
+    "artist": "Aaliyah",
+    "releaseDate": "1996-08-27",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Aaliyah grew up in Detroit and signed to her uncle's label as a teenager. One in a Million paired her cool, airy voice with futuristic production by Timbaland and Missy Elliott, whose stuttering beats changed R&B. Aaliyah died in a plane crash in 2001 at 22, after filming a music video in the Bahamas."
   },
   {
     "id": "lewis-taylor-lewis-taylor",
@@ -4517,6 +5247,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Maxwell grew up in Brooklyn with Puerto Rican and Haitian roots. His debut, Maxwell's Urban Hang Suite, is a concept album following a romance from meeting to commitment, with live musicians and smooth grooves inspired by Marvin Gaye. Columbia held it back for a year, but it became a slow-burning success and a key album of neo-soul."
+  },
+  {
+    "id": "mariah-carey-daydream",
+    "title": "Daydream",
+    "artist": "Mariah Carey",
+    "releaseDate": "1995-10-03",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Mariah Carey made Daydream while her marriage to Sony Music boss Tommy Mottola was falling apart. She pushed toward hip-hop, working with Ol' Dirty Bastard on the remix of \"Fantasy.\" \"One Sweet Day,\" with Boyz II Men, spent 16 weeks at number one, a record that stood for over two decades."
   },
   {
     "id": "mary-j-blige-my-life",
@@ -4549,6 +5289,26 @@ window.DJ_ALBUMS = [
     "history": "Mariah Carey was one of the biggest stars in the world when she made a Christmas album, a move many saw as risky at the height of her career. She wrote \"All I Want for Christmas Is You\" with Walter Afanasieff, using a 1960s Phil Spector-style wall of sound. The song returns to the charts every December, and in 2019, 25 years after its release, it finally reached number one in the US."
   },
   {
+    "id": "boyz-ii-men-ii",
+    "title": "II",
+    "artist": "Boyz II Men",
+    "releaseDate": "1994-08-30",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Boyz II Men met at a performing arts high school in Philadelphia. II includes \"I'll Make Love to You\" and \"On Bended Knee,\" which both topped the charts for weeks. \"I'll Make Love to You\" spent 14 weeks at number one, tying Whitney Houston's record at the time. The group's four-part harmonies defined 1990s R&B ballads."
+  },
+  {
+    "id": "meshell-ndegeocello-plantation-lullabies",
+    "title": "Plantation Lullabies",
+    "artist": "Meshell Ndegeocello",
+    "releaseDate": "1993-10-19",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Meshell Ndegeocello is a bassist and singer who grew up in Washington, D.C., in the go-go music scene. She was the first artist signed to Madonna's label Maverick. Plantation Lullabies mixes funk, soul and hip-hop with lyrics about race and sexuality. She has been open about being bisexual since early in her career."
+  },
+  {
     "id": "whitney-houston-the-bodyguard-original-soundtrack-album",
     "title": "The Bodyguard: Original Soundtrack Album",
     "artist": "Whitney Houston",
@@ -4569,6 +5329,16 @@ window.DJ_ALBUMS = [
     "history": "Love Deluxe came four years after Sade's previous album, a slow pace the band kept throughout their career. It is darker and more minimal than their earlier work. \"No Ordinary Love\" was featured in the film Indecent Proposal and became one of their best-known songs."
   },
   {
+    "id": "mary-j-blige-what-s-the-411",
+    "title": "What's the 411?",
+    "artist": "Mary J. Blige",
+    "releaseDate": "1992-07-28",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mary J. Blige grew up in the Schlobohm Houses in Yonkers, New York. A recording she made of Anita Baker's \"Caught Up in the Rapture\" at a mall karaoke booth reached Uptown Records. Her debut, produced by Sean \"Puffy\" Combs, mixed soulful singing with hip-hop beats, and she became known as the Queen of Hip-Hop Soul."
+  },
+  {
     "id": "janet-jackson-rhythm-nation-1814",
     "title": "Rhythm Nation 1814",
     "artist": "Janet Jackson",
@@ -4577,6 +5347,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Janet Jackson and producers Jimmy Jam and Terry Lewis made Rhythm Nation 1814 as a call for unity, inspired by news reports about racism, poverty and violence. The number in the title refers to the year \"The Star-Spangled Banner\" was written. Its military-style dance videos were iconic, and it became the only album to produce number one hits on the Billboard Hot 100 in three separate calendar years."
+  },
+  {
+    "id": "prince-sign-o-the-times",
+    "title": "Sign o' the Times",
+    "artist": "Prince",
+    "releaseDate": "1987-03-30",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Prince made Sign o' the Times after breaking up his band the Revolution, combining songs from several abandoned projects. He sometimes sang in a sped-up voice as an alter ego named Camille. The double album covers everything from AIDS and drugs to love and faith, and it is often called his masterpiece."
   },
   {
     "id": "janet-jackson-control",
@@ -4599,6 +5379,46 @@ window.DJ_ALBUMS = [
     "history": "Helen Folasade Adu was born in Nigeria and raised in Essex, England, and studied fashion design before singing with a band. Her group, named Sade after her, made a smooth, jazzy debut that stood out in the synth-heavy 1980s. \"Smooth Operator\" and \"Your Love Is King\" became hits, and Diamond Life won the BRIT Award for Best British Album."
   },
   {
+    "id": "lionel-richie-can-t-slow-down",
+    "title": "Can't Slow Down",
+    "artist": "Lionel Richie",
+    "releaseDate": "1983-10-11",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Lionel Richie had been the singer of the Commodores before going solo. Can't Slow Down includes \"All Night Long (All Night),\" which he performed at the closing ceremony of the 1984 Los Angeles Olympics, and \"Hello,\" with its famous video of a blind sculptor. It won the Grammy for Album of the Year."
+  },
+  {
+    "id": "luther-vandross-never-too-much",
+    "title": "Never Too Much",
+    "artist": "Luther Vandross",
+    "releaseDate": "1981-08-12",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Luther Vandross spent years as a backup singer for David Bowie, Bette Midler and others, and sang commercial jingles. He insisted on producing his own debut album. Never Too Much, with its joyful title track, made him one of the greatest R&B voices of the 1980s, admired for his smooth, precise phrasing."
+  },
+  {
+    "id": "marvin-gaye-here-my-dear",
+    "title": "Here, My Dear",
+    "artist": "Marvin Gaye",
+    "releaseDate": "1978-12-15",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "When Marvin Gaye divorced his wife Anna Gordy, sister of Motown founder Berry Gordy, the court ordered him to give her the royalties from his next album. He decided to make Here, My Dear an album about their marriage and divorce. Anna was reportedly furious, and the album flopped, but it later came to be seen as a brave, personal work."
+  },
+  {
+    "id": "chic-c-est-chic",
+    "title": "C'est Chic",
+    "artist": "Chic",
+    "releaseDate": "1978-08-11",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chic were led by guitarist Nile Rodgers and bassist Bernard Edwards. After being refused entry to the nightclub Studio 54 on New Year's Eve, they went home and wrote an angry song with the refrain \"fuck off,\" which became the hit \"Le Freak.\" \"Good Times,\" from their next album, was later used for the first rap hit, \"Rapper's Delight.\""
+  },
+  {
     "id": "stevie-wonder-songs-in-the-key-of-life",
     "title": "Songs in the Key of Life",
     "artist": "Stevie Wonder",
@@ -4609,6 +5429,26 @@ window.DJ_ALBUMS = [
     "history": "Stevie Wonder signed one of the biggest record contracts of the era with Motown, then spent two years on this sprawling double album with a bonus EP. \"Sir Duke\" honors Duke Ellington and other jazz greats, \"Isn't She Lovely\" celebrates the birth of his daughter Aisha, and \"Village Ghetto Land\" describes poverty. It won the Grammy for Album of the Year."
   },
   {
+    "id": "parliament-mothership-connection",
+    "title": "Mothership Connection",
+    "artist": "Parliament",
+    "releaseDate": "1975-12-15",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Parliament, George Clinton's other band, created a whole mythology around funk. Mothership Connection imagines funk arriving from outer space via a spaceship, inspired by Star Trek and Afrofuturism. The band built a real mothership for their stage shows, which landed during concerts. \"Give Up the Funk (Tear the Roof off the Sucker)\" became a hit."
+  },
+  {
+    "id": "earth-wind-and-fire-that-s-the-way-of-the-world",
+    "title": "That's the Way of the World",
+    "artist": "Earth, Wind & Fire",
+    "releaseDate": "1975-03-15",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Earth, Wind & Fire were founded in Chicago by drummer Maurice White, who named the band after the elements in his astrological chart. That's the Way of the World was the soundtrack to a film, but the album became far more successful than the movie. \"Shining Star\" topped the charts, and the band became known for spectacular stage shows."
+  },
+  {
     "id": "labi-siffre-remember-my-song",
     "title": "Remember My Song",
     "artist": "Labi Siffre",
@@ -4617,6 +5457,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Labi Siffre was a British singer-songwriter of Nigerian descent, who was openly gay at a time when few musicians were. His song \"I Got The...,\" from this album, was little known until Eminem built \"My Name Is\" on a sample of it in 1999. Siffre allowed the sample only after Eminem removed lines he found homophobic. Siffre also wrote \"(Something Inside) So Strong\" as an anti-apartheid anthem."
+  },
+  {
+    "id": "labelle-nightbirds",
+    "title": "Nightbirds",
+    "artist": "Labelle",
+    "releaseDate": "1974-09-13",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Labelle were Patti LaBelle, Nona Hendryx and Sarah Dash, who reinvented themselves from a 1960s girl group into a glam funk trio with silver space-age costumes. Nightbirds, produced by Allen Toussaint in New Orleans, includes \"Lady Marmalade.\" They became the first Black vocal group to perform at the Metropolitan Opera House."
   },
   {
     "id": "shuggie-otis-inspiration-information",
@@ -4669,6 +5519,16 @@ window.DJ_ALBUMS = [
     "history": "On Innervisions, Stevie Wonder played nearly every instrument himself, using new synthesizers. \"Living for the City\" tells the story of a young Black man from Mississippi who moves to New York and is wrongly jailed. \"Higher Ground\" is about second chances. Days after its release, Wonder was badly injured in a car accident and was in a coma for several days. The album won Album of the Year."
   },
   {
+    "id": "sly-and-the-family-stone-fresh",
+    "title": "Fresh",
+    "artist": "Sly and the Family Stone",
+    "releaseDate": "1973-06-30",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "By 1973, Sly Stone was struggling with drug addiction and had a reputation for missing concerts. Fresh is a stripped-down, intimate funk album, with sparse drum machine and bass grooves. It includes a cover of Doris Day's \"Que Sera, Sera.\" Many musicians, including Miles Davis, admired its minimal style."
+  },
+  {
     "id": "donny-hathaway-extension-of-a-man",
     "title": "Extension of a Man",
     "artist": "Donny Hathaway",
@@ -4699,6 +5559,26 @@ window.DJ_ALBUMS = [
     "history": "Terry Callier grew up in Chicago and was childhood friends with Curtis Mayfield. What Color Is Love blends folk, jazz and soul with orchestral arrangements by producer Charles Stepney. It sold poorly, and Callier left music to work as a computer programmer to raise his daughter. In the 1990s, British DJs rediscovered his records, and he returned to performing."
   },
   {
+    "id": "al-green-let-s-stay-together",
+    "title": "Let's Stay Together",
+    "artist": "Al Green",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Al Green grew up in Arkansas and was kicked out of his family's gospel group for listening to Jackie Wilson. At Hi Records in Memphis, producer Willie Mitchell encouraged him to sing softly. \"Let's Stay Together\" became a number one hit. Green later became a pastor, and Barack Obama famously sang a line of it in 2012."
+  },
+  {
+    "id": "timmy-thomas-why-can-t-we-live-together",
+    "title": "Why Can't We Live Together",
+    "artist": "Timmy Thomas",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Timmy Thomas was a keyboardist from Evansville, Indiana, who recorded \"Why Can't We Live Together\" with just an organ and a primitive drum machine. The simple song, calling for peace and unity during the Vietnam War, became a surprise hit. Decades later, Drake sampled it on \"Hotline Bling.\""
+  },
+  {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
     "title": "There's a Riot Goin' On",
     "artist": "Sly and the Family Stone",
@@ -4707,6 +5587,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "After the joyful hits of the late 1960s, Sly Stone retreated into drugs and paranoia in Los Angeles. There's a Riot Goin' On is murky and dark, with early drum machines and many overdubs Stone recorded alone. Its mood reflected the disappointments of the civil rights era after the assassination of Martin Luther King Jr. \"Family Affair\" still became a number one hit."
+  },
+  {
+    "id": "funkadelic-maggot-brain",
+    "title": "Maggot Brain",
+    "artist": "Funkadelic",
+    "releaseDate": "1971-07-12",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Funkadelic were led by George Clinton, who mixed funk with psychedelic rock. The title track of Maggot Brain is a ten-minute guitar solo by Eddie Hazel, who was told by Clinton to play as if he had just learned his mother had died. It became one of the most celebrated guitar solos in rock history."
   },
   {
     "id": "marvin-gaye-whats-going-on",
@@ -4739,6 +5629,16 @@ window.DJ_ALBUMS = [
     "history": "Gil Scott-Heron was a novelist and poet who studied at Lincoln University, the same school as his hero Langston Hughes. Pieces of a Man, recorded with keyboardist Brian Jackson, mixes soul and jazz with sharp social commentary. \"The Revolution Will Not Be Televised\" became a landmark of political music and an ancestor of rap."
   },
   {
+    "id": "lee-moses-time-and-place",
+    "title": "Time and Place",
+    "artist": "Lee Moses",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lee Moses was a guitarist and singer from Atlanta who played on many New York soul sessions. His only album, Time and Place, is raw, gritty soul with heavy guitar and a voice full of pain. It sold almost nothing, and Moses faded from view. Decades later, reissues made it a favorite among collectors of deep soul."
+  },
+  {
     "id": "minnie-riperton-come-to-my-garden",
     "title": "Come to My Garden",
     "artist": "Minnie Riperton",
@@ -4747,6 +5647,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Minnie Riperton had a five-octave voice and sang with the psychedelic soul group Rotary Connection. Her debut solo album, Come to My Garden, was produced by Charles Stepney, who wrapped her soaring voice in lush orchestral arrangements. It flopped at the time but is now seen as a masterpiece. She later had a hit with \"Lovin' You\" and died of cancer in 1979 at 31."
+  },
+  {
+    "id": "the-jackson-5-abc",
+    "title": "ABC",
+    "artist": "The Jackson 5",
+    "releaseDate": "1970-05-08",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Jackson 5 were brothers from Gary, Indiana, led by their youngest member, 11-year-old Michael. Signed to Motown, they had four number one hits in a row. ABC includes the title song and \"The Love You Save,\" both written by Motown's team The Corporation. The brothers became one of the biggest acts in pop."
   },
   {
     "id": "curtis-mayfield-curtis",
@@ -4827,6 +5737,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Otis Blue was recorded at Stax Records in Memphis, mostly in a single day. Sam Cooke had been killed months earlier, and Redding honored his hero by recording three of his songs, including \"A Change Is Gonna Come.\" The album also includes Redding's original version of \"Respect\" and a cover of the Rolling Stones' \"Satisfaction.\" Redding died in a plane crash in 1967 at age 26."
+  },
+  {
+    "id": "sam-cooke-ain-t-that-good-news",
+    "title": "Ain't That Good News",
+    "artist": "Sam Cooke",
+    "releaseDate": "1964",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sam Cooke was a gospel star who crossed over to pop. Inspired by Bob Dylan's \"Blowin' in the Wind\" and by being turned away from a whites-only motel in Louisiana, he wrote \"A Change Is Gonna Come,\" which became an anthem of the civil rights movement. He was shot dead in December 1964, months after this album's release."
+  },
+  {
+    "id": "ray-charles-modern-sounds-in-country-and-western-music",
+    "title": "Modern Sounds in Country and Western Music",
+    "artist": "Ray Charles",
+    "releaseDate": "1962",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ray Charles, a Black blind musician from Georgia, surprised his label by recording an album of country songs, a genre associated with white audiences. He added lush strings and choirs. \"I Can't Stop Loving You\" became a number one hit, and the album helped break down racial barriers in American music."
+  },
+  {
+    "id": "etta-james-at-last",
+    "title": "At Last!",
+    "artist": "Etta James",
+    "releaseDate": "1960-11-15",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Etta James grew up in Los Angeles and San Francisco, singing in church as a child. Her debut album on Chess Records includes \"At Last,\" a song from the 1940s that she turned into a lush ballad with strings. It became one of the most famous wedding songs ever, and Beyoncé later sang it at Barack Obama's inaugural ball."
   },
   {
     "id": "laufey-bewitched",
