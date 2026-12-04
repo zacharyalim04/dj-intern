@@ -2619,6 +2619,16 @@ window.DJ_ALBUMS = [
     "history": "The dB's were an American power-pop band from North Carolina who formed in New York, led by songwriters Chris Stamey and Peter Holsapple. Stands for Decibels was their debut album, full of jangly guitars, clever melodies and odd twists. It influenced the college rock scene that included R.E.M."
   },
   {
+    "id": "38-special-wild-eyed-southern-boys",
+    "title": "Wild-Eyed Southern Boys",
+    "artist": "38 Special",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "38 Special were an American Southern rock band from Jacksonville, Florida, co-founded by Donnie Van Zant, brother of Lynyrd Skynyrd's Ronnie Van Zant. Wild-Eyed Southern Boys mixes Southern rock with catchy pop hooks and includes \"Hold On Loosely\", their biggest hit."
+  },
+  {
     "id": "talking-heads-remain-in-light",
     "title": "Remain in Light",
     "artist": "Talking Heads",
@@ -3037,6 +3047,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Shoes were an American power-pop band from Zion, Illinois, who taught themselves to record and made their early albums at home. Present Tense was their first album for a major label and is full of sweet harmonies and jangly guitars. Power-pop fans see it as a classic of the genre."
+  },
+  {
+    "id": "molly-hatchet-flirtin-with-disaster",
+    "title": "Flirtin' with Disaster",
+    "artist": "Molly Hatchet",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Molly Hatchet were an American Southern rock band from Jacksonville, Florida, the home city of Lynyrd Skynyrd. Flirtin' with Disaster was their second album and their biggest seller. Its title song, with a driving riff and three guitars, became their signature song and a classic of Southern rock."
+  },
+  {
+    "id": "blackfoot-strikes",
+    "title": "Strikes",
+    "artist": "Blackfoot",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Blackfoot were an American Southern rock band from Jacksonville, Florida, led by singer and guitarist Rickey Medlocke, who later joined Lynyrd Skynyrd. Strikes mixes Southern rock with heavy, hard-rock riffs and includes \"Train, Train\" and \"Highway Song\". It became their most successful album."
   },
   {
     "id": "cheap-trick-cheap-trick-at-budokan",
@@ -3799,6 +3829,16 @@ window.DJ_ALBUMS = [
     "history": "Dr. Feelgood were an English rhythm and blues band from Canvey Island in Essex, famous for the choppy, jerky guitar playing of Wilko Johnson and the menacing vocals of Lee Brilleaux. Down by the Jetty was their debut album, recorded in mono. Its raw, stripped-back sound inspired the punk bands who came soon after."
   },
   {
+    "id": "outlaws-outlaws",
+    "title": "Outlaws",
+    "artist": "Outlaws",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Outlaws were an American Southern rock band from Tampa, Florida, famous for their three-guitar attack and country-rock harmonies. Their debut album includes \"There Goes Another Love Song\" and \"Green Grass and High Tides\", a long guitar epic that became a staple of rock radio and their live shows."
+  },
+  {
     "id": "queen-sheer-heart-attack",
     "title": "Sheer Heart Attack",
     "artist": "Queen",
@@ -4127,6 +4167,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Horslips were an Irish rock band from Dublin who mixed rock with traditional Irish music, using fiddles, pipes and concertina alongside electric guitars. The Táin is a concept album based on the Irish epic Táin Bó Cúailnge, about a war over a prize bull. It helped create Celtic rock."
+  },
+  {
+    "id": "joe-walsh-the-smoker-you-drink-the-player-you-get",
+    "title": "The Smoker You Drink, the Player You Get",
+    "artist": "Joe Walsh",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Joe Walsh is an American guitarist and singer from Kansas, raised in Ohio and New Jersey, known for his humor and slide guitar. This was his second solo album and includes \"Rocky Mountain Way\", a big hit famous for its talk box guitar solo. He joined the Eagles a few years later."
   },
   {
     "id": "lou-reed-transformer",
@@ -4789,6 +4839,36 @@ window.DJ_ALBUMS = [
     "history": "Taste were an Irish blues rock trio from Cork, led by guitarist and singer Rory Gallagher. On the Boards was their second and final studio album, mixing heavy blues rock with jazz touches and Gallagher's saxophone. The band split soon after, and Gallagher went on to a famous solo career."
   },
   {
+    "id": "grand-funk-railroad-closer-to-home",
+    "title": "Closer to Home",
+    "artist": "Grand Funk Railroad",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grand Funk Railroad were an American hard rock band from Flint, Michigan, hugely popular with fans despite poor reviews from critics. Closer to Home includes \"I'm Your Captain (Closer to Home)\", a long, emotional song with strings. The album was a big seller and helped make them one of America's biggest live bands."
+  },
+  {
+    "id": "james-gang-rides-again",
+    "title": "Rides Again",
+    "artist": "James Gang",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "James Gang were an American rock band from Cleveland, Ohio, featuring guitarist and singer Joe Walsh, who later joined the Eagles. Rides Again includes \"Funk #49\", a tight, funky riff-rock song, alongside gentler acoustic songs. It shows off Walsh's talent as both a rocker and a songwriter."
+  },
+  {
+    "id": "johnny-winter-johnny-winter-and",
+    "title": "Johnny Winter And",
+    "artist": "Johnny Winter",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Winter was an American blues guitarist and singer from Texas, known for his fast, fiery playing. Johnny Winter And was made with a new rock band featuring guitarist Rick Derringer, and moved him from straight blues to hard rock. It includes \"Rock and Roll, Hoochie Koo\", later a hit for Derringer."
+  },
+  {
     "id": "the-rolling-stones-let-it-bleed",
     "title": "Let It Bleed",
     "artist": "The Rolling Stones",
@@ -5029,6 +5109,16 @@ window.DJ_ALBUMS = [
     "history": "Mott the Hoople were an English rock band from Herefordshire, led by singer Ian Hunter. Their debut album was produced by Guy Stevens and opens with an instrumental version of the Kinks' \"You Really Got Me\". It mixes Dylan-style rock with heavy guitars. They later had a big hit with David Bowie's \"All the Young Dudes\"."
   },
   {
+    "id": "fleetwood-mac-then-play-on",
+    "title": "Then Play On",
+    "artist": "Fleetwood Mac",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fleetwood Mac began as an English blues band led by guitarist Peter Green, long before their later pop fame. Then Play On moved beyond straight blues into moody, experimental rock, with Danny Kirwan joining on guitar. The American edition includes \"Oh Well\", a hit with a famous riff, and it was Green's last studio album with the band."
+  },
+  {
     "id": "the-rolling-stones-beggars-banquet",
     "title": "Beggars Banquet",
     "artist": "The Rolling Stones",
@@ -5267,6 +5357,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Nice were an English rock band led by organist Keith Emerson, who later formed Emerson, Lake & Palmer. Their debut album mixes psychedelic rock with classical and jazz ideas, led by Emerson's wild, showy organ playing. It helped lay the groundwork for progressive rock."
+  },
+  {
+    "id": "jeff-beck-truth",
+    "title": "Truth",
+    "artist": "Jeff Beck",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jeff Beck was an English guitarist who replaced Eric Clapton in the Yardbirds before forming his own group. Truth, with Rod Stewart singing and Ronnie Wood on bass, mixes heavy blues, rock and covers with wild, inventive guitar playing. It came out shortly before Led Zeppelin's debut and helped shape early heavy rock."
   },
   {
     "id": "the-jimi-hendrix-experience-axis-bold-as-love",
@@ -5607,6 +5707,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Spencer Davis Group were an English rhythm and blues band from Birmingham, featuring the teenage singer and organist Steve Winwood. Autumn '66 includes \"Somebody Help Me\", a number-one British hit, and shows off Winwood's powerful, soulful voice. He later went on to form Traffic and Blind Faith."
+  },
+  {
+    "id": "john-mayall-and-the-bluesbreakers-blues-breakers-with-eric-clapton",
+    "title": "Blues Breakers with Eric Clapton",
+    "artist": "John Mayall & the Bluesbreakers",
+    "releaseDate": "1966",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "John Mayall was an English blues musician who led the Bluesbreakers, a training ground for many great British guitarists. This album, known as the Beano album because Eric Clapton reads a comic on the cover, captures Clapton's thick, loud guitar tone. It deeply influenced British blues rock and later hard rock."
   },
   {
     "id": "the-beatles-rubber-soul",
