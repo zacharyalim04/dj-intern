@@ -7439,6 +7439,16 @@ window.DJ_ALBUMS = [
     "history": "Tyla grew up in Johannesburg, South Africa, and mixes amapiano, a South African house style, with pop and R&B. Her song \"Water\" went viral thanks to a dance challenge, and won the first Grammy for Best African Music Performance. Her debut album made her one of the biggest African pop stars in the world."
   },
   {
+    "id": "erika-de-casier-still",
+    "title": "Still",
+    "artist": "Erika de Casier",
+    "releaseDate": "2024-02-16",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Erika de Casier is a singer and producer born in Portugal and raised in Denmark. Still, released on 4AD, is cool, soft R&B inspired by early-2000s pop and UK garage. She also co-wrote songs for the K-pop group NewJeans."
+  },
+  {
     "id": "victoria-monet-jaguar-ii",
     "title": "Jaguar II",
     "artist": "Victoria Monét",
@@ -7547,6 +7557,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ravyn Lenae is a singer from Chicago who trained in classical music and released her first EP as a teenager. Hypnos, her debut album, was partly produced by Steve Lacy. A later deluxe edition added \"Love Me Not,\" which became a viral hit in 2024."
+  },
+  {
+    "id": "omar-apollo-ivory",
+    "title": "Ivory",
+    "artist": "Omar Apollo",
+    "releaseDate": "2022-04-08",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Omar Apollo is a singer from Hobart, Indiana, born to Mexican immigrant parents, who started posting songs online as a teenager. Ivory, his debut album, mixes R&B, funk and Mexican music, including \"Evergreen (You Didn't Deserve Me at All),\" which became a big hit. He was nominated for the Grammy for Best New Artist."
   },
   {
     "id": "charles-stepney-step-on-step",
