@@ -7119,6 +7119,16 @@ window.DJ_ALBUMS = [
     "history": "Solange Knowles grew up in Houston, and When I Get Home is a tribute to the city's Third Ward, its rodeo culture and its slowed-down chopped-and-screwed music. It is loose and dreamlike, with short songs flowing into each other. It was released with a film she directed, and guests include Gucci Mane, Playboi Carti and Tyler, the Creator."
   },
   {
+    "id": "durand-jones-and-the-indications-american-love-call",
+    "title": "American Love Call",
+    "artist": "Durand Jones & the Indications",
+    "releaseDate": "2019-03-01",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Durand Jones & the Indications formed at Indiana University, where Jones was studying saxophone. Their sweet, retro soul recalls 1960s Chicago groups like the Impressions, with drummer Aaron Frazer's falsetto. They became leaders of the modern soul revival."
+  },
+  {
     "id": "emily-king-scenery",
     "title": "Scenery",
     "artist": "Emily King",
@@ -7187,16 +7197,6 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Rhye is the project of Canadian singer Mike Milosh, whose soft, androgynous voice is often mistaken for a woman's. Blood is a gentle, sensual album of quiet soul with strings and soft grooves. His earlier album Woman made the project famous."
-  },
-  {
-    "id": "durand-jones-and-the-indications-sun-goes-down",
-    "title": "Sun Goes Down",
-    "artist": "Durand Jones & the Indications",
-    "releaseDate": "2018",
-    "genre": "R&B / Soul",
-    "popularity": "underground",
-    "addedOn": "2026-12-04",
-    "history": "Durand Jones & the Indications formed at Indiana University, where Jones was studying saxophone. Their sweet, retro soul recalls 1960s Chicago groups like the Impressions, with drummer Aaron Frazer's falsetto. They became leaders of the modern soul revival."
   },
   {
     "id": "h-e-r-h-e-r",
@@ -8269,8 +8269,8 @@ window.DJ_ALBUMS = [
     "history": "Marlena Shaw was a jazz singer from New Rochelle, New York, who sang with Count Basie's orchestra. Who Is This Bitch, Anyway?, released on Blue Note, opens with a spoken skit in a bar and mixes jazz, soul and funk. Songs like \"Street Walking Woman\" have been sampled widely by hip-hop producers."
   },
   {
-    "id": "gwen-mccrae-pieces-of-the-sun",
-    "title": "Pieces of the Sun",
+    "id": "gwen-mccrae-rockin-chair",
+    "title": "Rockin' Chair",
     "artist": "Gwen McCrae",
     "releaseDate": "1975",
     "genre": "R&B / Soul",
