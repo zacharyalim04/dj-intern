@@ -11419,6 +11419,16 @@ window.DJ_ALBUMS = [
     "history": "Freeway is a rapper from Philadelphia known for his long beard and intense, rapid delivery, signed to Jay-Z's Roc-A-Fella Records. Philadelphia Freeway, produced partly by Just Blaze and Kanye West, includes \"What We Do\" with Jay-Z and Beanie Sigel. It is a favorite of 2000s East Coast rap fans."
   },
   {
+    "id": "buck-65-talkin-honky-blues",
+    "title": "Talkin' Honky Blues",
+    "artist": "Buck 65",
+    "releaseDate": "2003",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Buck 65 is Rich Terfry, a Canadian rapper and DJ from Nova Scotia with a gravelly voice. Talkin' Honky Blues mixes hip-hop with country, blues and folk, and its lyrics tell stories about small-town characters. It was nominated for a Juno Award and won fans outside rap."
+  },
+  {
     "id": "talib-kweli-quality",
     "title": "Quality",
     "artist": "Talib Kweli",
@@ -11549,6 +11559,16 @@ window.DJ_ALBUMS = [
     "history": "Ms. Dynamite is an English rapper and singer from London who came from the UK garage scene. Her debut A Little Deeper mixes rap, R&B, garage and reggae with lyrics about social issues. It includes \"It Takes More\" and \"Dy-Na-Mi-Tee\", and won the Mercury Prize."
   },
   {
+    "id": "sage-francis-personal-journals",
+    "title": "Personal Journals",
+    "artist": "Sage Francis",
+    "releaseDate": "2002",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sage Francis is a rapper from Providence, Rhode Island, who won many freestyle battles. Personal Journals, released by the experimental label Anticon, is full of honest, emotional lyrics about his family, depression and politics, sometimes close to spoken-word poetry. It made him a cult favorite."
+  },
+  {
     "id": "nas-stillmatic",
     "title": "Stillmatic",
     "artist": "Nas",
@@ -11637,6 +11657,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Roots Manuva is Rodney Smith, an English rapper from London of Jamaican descent whose father was a Pentecostal preacher. Run Come Save Me mixes hip-hop with dub, reggae and electronic sounds, with very British lyrics. It includes \"Witness (1 Hope)\" and was nominated for the Mercury Prize."
+  },
+  {
+    "id": "masta-ace-disposable-arts",
+    "title": "Disposable Arts",
+    "artist": "Masta Ace",
+    "releaseDate": "2001",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Masta Ace is a rapper from Brooklyn who was a member of the Juice Crew and rapped on \"The Symphony\". Disposable Arts is a concept album about a man released from prison who enrolls in an arts school. Its story, skits and clever lyrics made it one of the most loved underground rap albums."
   },
   {
     "id": "outkast-stankonia",
@@ -11899,6 +11929,36 @@ window.DJ_ALBUMS = [
     "history": "Q-Tip is a rapper and producer from Queens, New York, who led A Tribe Called Quest. His solo debut Amplified was produced with J Dilla and moves toward shiny, danceable beats. It includes \"Vivrant Thing\" and \"Breathe and Stop\", and went gold."
   },
   {
+    "id": "lootpack-soundpieces-da-antidote",
+    "title": "Soundpieces: Da Antidote",
+    "artist": "Lootpack",
+    "releaseDate": "1999",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lootpack were a rap group from Oxnard, California, of producer Madlib, rapper Wildchild and DJ Romes. Soundpieces: Da Antidote was one of the first albums released by Stones Throw Records, full of dusty jazz and funk samples. It launched Madlib's career as one of hip-hop's most loved producers."
+  },
+  {
+    "id": "prince-paul-a-prince-among-thieves",
+    "title": "A Prince Among Thieves",
+    "artist": "Prince Paul",
+    "releaseDate": "1999",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Prince Paul is a producer from Long Island who made De La Soul's early albums. A Prince Among Thieves is a hip-hop musical that tells the story of a young rapper who sells drugs to pay for his demo tape. Guests including Kool Keith, Big Daddy Kane and Chris Rock play characters in the story."
+  },
+  {
+    "id": "handsome-boy-modeling-school-so-how-s-your-girl",
+    "title": "So... How's Your Girl?",
+    "artist": "Handsome Boy Modeling School",
+    "releaseDate": "1999",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Handsome Boy Modeling School was a duo of producers Prince Paul and Dan the Automator, named after a sketch in the TV show Get a Life. So... How's Your Girl? mixes hip-hop with comedy skits and many guests, including Del the Funky Homosapien, Sean Lennon and DJ Shadow."
+  },
+  {
     "id": "outkast-aquemini",
     "title": "Aquemini",
     "artist": "OutKast",
@@ -11997,6 +12057,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Devin the Dude is a rapper from Houston known for his laid-back, funny songs about everyday life, women and smoking weed. His debut album on Rap-A-Lot is slow and soulful. He was praised by artists like Dr. Dre, and he became a cult favorite and an underrated legend of Southern rap."
+  },
+  {
+    "id": "killah-priest-heavy-mental",
+    "title": "Heavy Mental",
+    "artist": "Killah Priest",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Killah Priest is a rapper from Brooklyn connected to the Wu-Tang Clan, first heard on \"B.I.B.L.E.\" on GZA's Liquid Swords. His debut Heavy Mental is full of deep lyrics about religion, history and spirituality over dark Wu-Tang-style beats. It reached the top ten in the US."
   },
   {
     "id": "company-flow-funcrusher-plus",
@@ -12247,6 +12317,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Westside Connection were a West Coast rap group of Ice Cube, Mack 10 and WC. Bow Down is hard, proud gangsta rap released during the height of the feud between East Coast and West Coast rap. Its title track became a hit and the album went platinum."
+  },
+  {
+    "id": "heltah-skeltah-nocturnal",
+    "title": "Nocturnal",
+    "artist": "Heltah Skeltah",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Heltah Skeltah were a rap duo from Brooklyn of Rock and Ruck, who later rapped as Sean Price, and part of the Boot Camp Clik. Nocturnal is dark and heavy, with murky beats by the Beatminerz and gritty, funny lyrics. It is a favorite of fans of 1990s New York street rap."
   },
   {
     "id": "the-pharcyde-labcabincalifornia",
@@ -12547,6 +12627,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "MC Solaar is a French rapper born in Senegal and raised near Paris, known for his playful, poetic wordplay. Prose Combat mixes jazzy beats with clever French lyrics and sold well across Europe. It includes \"Nouveau Western\" and helped make French rap popular worldwide."
+  },
+  {
+    "id": "artifacts-between-a-rock-and-a-hard-place",
+    "title": "Between a Rock and a Hard Place",
+    "artist": "Artifacts",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Artifacts were a rap duo from Newark, New Jersey, of Tame One and El Da Sensei, who were also graffiti writers. Their debut celebrates hip-hop culture, especially graffiti art. Songs like \"Wrong Side of da Tracks\" made it a cult classic of 1990s boom-bap."
+  },
+  {
+    "id": "the-beatnuts-street-level",
+    "title": "Street Level",
+    "artist": "The Beatnuts",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Beatnuts are a rap and production group from Queens, New York, of JuJu Mad Money and Psycho Les. Street Level, their first full album, is built from funky jazz and soul samples with rowdy, funny lyrics. They became known as producers for other rappers too."
   },
   {
     "id": "snoop-doggy-dogg-doggystyle",
@@ -12937,6 +13037,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "MC Hammer is a rapper from Oakland famous for his energetic dancing and baggy \"Hammer pants\". This album includes \"U Can't Touch This\", built on Rick James's \"Super Freak\". It spent 21 weeks at number one in the US and became one of the best-selling rap albums ever."
+  },
+  {
+    "id": "lord-finesse-and-dj-mike-smooth-funky-technician",
+    "title": "Funky Technician",
+    "artist": "Lord Finesse & DJ Mike Smooth",
+    "releaseDate": "1990",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lord Finesse is a rapper and producer from the Bronx, New York, and a founder of the crew D.I.T.C. Funky Technician, made with DJ Mike Smooth, is full of witty punchlines and complex rhymes over beats by DJ Premier, Diamond D and Showbiz. It is a classic of early 1990s underground rap."
   },
   {
     "id": "queen-latifah-all-hail-the-queen",
