@@ -35769,6 +35769,16 @@ window.DJ_ALBUMS = [
     "history": "Groove Armada are an English electronic duo made up of Tom Findlay and Andy Cato. Lovebox mixes house, rock, soul and hip-hop, and shares its name with their popular London music festival. It includes \"Easy\" with Sunshine Anderson and \"Purple Haze\"."
   },
   {
+    "id": "covenant-northern-light",
+    "title": "Northern Light",
+    "artist": "Covenant",
+    "releaseDate": "2002",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Covenant are a Swedish electronic band from Helsingborg. Northern Light mixes futurepop and synth-pop with cool, atmospheric sounds and deep vocals. It includes \"Call the Ships to Port\" and was one of their most successful albums in Europe."
+  },
+  {
     "id": "aphex-twin-drukqs",
     "title": "Drukqs",
     "artist": "Aphex Twin",
@@ -35957,6 +35967,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Modjo were a French house duo from Paris, Romain Tranchart and Yann Destagnol. Their only album includes \"Lady (Hear Me Tonight)\", built on a guitar sample from Chic's \"Soup for One\". It was a number-one hit in the United Kingdom and a classic of French house."
+  },
+  {
+    "id": "richie-hawtin-de9-closer-to-the-edit",
+    "title": "DE9: Closer to the Edit",
+    "artist": "Richie Hawtin",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Richie Hawtin is a British-born Canadian techno producer and DJ who also records as Plastikman. DE9: Closer to the Edit is a DJ mix built from many short loops taken from other artists' tracks, rearranged with computer software. It changed how DJs thought about mixing."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -36329,6 +36349,16 @@ window.DJ_ALBUMS = [
     "history": "Source Direct were an English drum-and-bass duo from St Albans, Jim Baker and Phil Aslett. Exorcise the Demons, their only full album, has dark, cinematic beats, deep bass and eerie atmospheres. It is admired by fans for its careful, detailed sound design."
   },
   {
+    "id": "vnv-nation-empires",
+    "title": "Empires",
+    "artist": "VNV Nation",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "VNV Nation are an electronic duo led by Irish singer Ronan Harris, based in Germany. Empires mixes EBM and futurepop with uplifting synthesizer melodies and hopeful, emotional lyrics. It made them one of the leading bands of the alternative electronic scene."
+  },
+  {
     "id": "fatboy-slim-you-ve-come-a-long-way-baby",
     "title": "You've Come a Long Way, Baby",
     "artist": "Fatboy Slim",
@@ -36507,6 +36537,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ed Rush and Optical are English drum-and-bass producers from London. Wormhole, released on their own label Virus Recordings, has dark, futuristic beats and twisted bass lines. It helped create neurofunk, a darker, technical style of drum and bass."
+  },
+  {
+    "id": "underground-resistance-interstellar-fugitives",
+    "title": "Interstellar Fugitives",
+    "artist": "Underground Resistance",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Underground Resistance are a techno collective from Detroit founded by Mad Mike Banks and Jeff Mills. They mixed techno with a strong political message against the mainstream music industry. Interstellar Fugitives has fast, militant electro and techno with a science-fiction story."
   },
   {
     "id": "the-prodigy-the-fat-of-the-land",
@@ -36717,6 +36757,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "BT, Brian Transeau, is an American electronic producer from Maryland. ESCM mixes trance, breakbeat and orchestral sounds with detailed studio work. It includes \"Flaming June\", one of his best-known trance songs, and shows the careful, technical style he became known for."
+  },
+  {
+    "id": "jean-michel-jarre-oxygene-7-13",
+    "title": "Oxygène 7–13",
+    "artist": "Jean-Michel Jarre",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jean-Michel Jarre is a French composer from Lyon and a pioneer of electronic music, famous for huge outdoor concerts. Oxygène 7–13 is the sequel to his famous 1976 album Oxygène, made with many of the same vintage synthesizers. It continues the same dreamy, spacey style."
   },
   {
     "id": "aphex-twin-richard-d-james-album",
@@ -37299,6 +37349,46 @@ window.DJ_ALBUMS = [
     "history": "New Order are an English band from Manchester formed by former members of Joy Division. Republic was made during a difficult time, as their label Factory Records went bankrupt. It includes \"Regret\" and \"World (The Price of Love)\" and reached number one in the UK."
   },
   {
+    "id": "utah-saints-utah-saints",
+    "title": "Utah Saints",
+    "artist": "Utah Saints",
+    "releaseDate": "1993",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Utah Saints are an English electronic duo from Leeds known for building dance songs from famous samples. Their debut album includes \"Something Good\", built on a sample of Kate Bush's \"Cloudbusting\", and \"What Can You Do for Me\". It mixes rave energy with pop hooks."
+  },
+  {
+    "id": "the-black-dog-bytes",
+    "title": "Bytes",
+    "artist": "The Black Dog",
+    "releaseDate": "1993",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Black Dog are an English electronic group from Sheffield. Bytes was part of Warp Records' Artificial Intelligence series, which presented electronic music for listening rather than dancing. Its complex, playful beats and melodies helped create the style later called IDM."
+  },
+  {
+    "id": "b12-electro-soma",
+    "title": "Electro-Soma",
+    "artist": "B12",
+    "releaseDate": "1993",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "B12 are an English electronic duo from London, Mike Golding and Steve Rutter. Electro-Soma was part of Warp Records' Artificial Intelligence series. Its warm, futuristic techno is inspired by Detroit techno, with dreamy melodies and gentle rhythms."
+  },
+  {
+    "id": "speedy-j-ginger",
+    "title": "Ginger",
+    "artist": "Speedy J",
+    "releaseDate": "1993",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Speedy J is a Dutch techno producer from Rotterdam, Jochem Paap. Ginger was part of Warp Records' Artificial Intelligence series. It has warm, melodic electronic music that mixes techno beats with ambient moods."
+  },
+  {
     "id": "aphex-twin-selected-ambient-works-85-92",
     "title": "Selected Ambient Works 85–92",
     "artist": "Aphex Twin",
@@ -37387,6 +37477,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Meat Beat Manifesto are an English electronic group from Swindon led by Jack Dangers. Satyricon mixes breakbeats, dub bass, industrial noise and samples. Their earlier tracks influenced the big beat and drum and bass styles, and The Prodigy's Liam Howlett has named them an influence."
+  },
+  {
+    "id": "altern-8-full-on-mask-hysteria",
+    "title": "Full On... Mask Hysteria",
+    "artist": "Altern-8",
+    "releaseDate": "1992",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Altern-8 were an English rave duo from Stafford, Mark Archer and Chris Peat, famous for wearing chemical protection suits and dust masks on stage. Full On... Mask Hysteria has fast, energetic hardcore rave music. It includes \"Activ-8 (Come with Me)\", a top-five hit in the United Kingdom."
   },
   {
     "id": "massive-attack-blue-lines",
@@ -37667,6 +37767,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Depeche Mode are an English synth-pop band from Basildon, Essex. Music for the Masses has darker, bigger synthesizer sounds and includes \"Never Let Me Down Again\" and \"Strangelove\". Its tour ended with a huge concert at the Rose Bowl in Pasadena, filmed for the documentary 101."
+  },
+  {
+    "id": "front-242-official-version",
+    "title": "Official Version",
+    "artist": "Front 242",
+    "releaseDate": "1987",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Front 242 are a Belgian electronic band from Aarschot who helped create electronic body music, or EBM. Official Version has hard, pounding synthesizer rhythms, shouted vocals and samples. Its aggressive, danceable sound influenced industrial music and techno around the world."
   },
   {
     "id": "beverly-glenn-copeland-keyboard-fantasies",
@@ -38319,6 +38429,16 @@ window.DJ_ALBUMS = [
     "history": "Riechmann was the project of Wolfgang Riechmann, a German musician from Düsseldorf who played in early bands with members of Kraftwerk and Neu!. Wunderbar is a gentle, melodic synthesizer album with soft rhythms and dreamy moods. He was killed shortly before its release, and it later became a cult favorite."
   },
   {
+    "id": "harold-budd-the-pavilion-of-dreams",
+    "title": "The Pavilion of Dreams",
+    "artist": "Harold Budd",
+    "releaseDate": "1978",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Harold Budd was an American composer and pianist from California. The Pavilion of Dreams was produced by Brian Eno for his Obscure Records label. Its soft, slow pieces for piano, harp, vibraphone and voices are gentle and dreamy, and they led to his later collaborations with Eno."
+  },
+  {
     "id": "kraftwerk-trans-europe-express",
     "title": "Trans-Europe Express",
     "artist": "Kraftwerk",
@@ -38497,6 +38617,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Tangerine Dream were a German electronic band from Berlin led by Edgar Froese. Rubycon is made of two long pieces of swirling sequencer patterns, Mellotron choirs and deep, dark drones. It followed their breakthrough Phaedra and reached the top twenty in Britain, a big success for such strange music."
+  },
+  {
+    "id": "neu-neu-75",
+    "title": "Neu! 75",
+    "artist": "Neu!",
+    "releaseDate": "1975",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Neu! were a German duo from Düsseldorf, Michael Rother and Klaus Dinger, who had briefly played with Kraftwerk. Neu! 75 has one side of calm, dreamy pieces and one side of loud, punk-like songs such as \"Hero\". Their steady, driving motorik beat influenced David Bowie, post-punk and electronic music."
+  },
+  {
+    "id": "brian-eno-another-green-world",
+    "title": "Another Green World",
+    "artist": "Brian Eno",
+    "releaseDate": "1975",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Brian Eno is an English musician and producer, a former member of Roxy Music. Another Green World moves from quirky art-rock songs toward short, peaceful instrumentals. Guests include Robert Fripp, Phil Collins and John Cale, and its calm pieces pointed toward his ambient music."
   },
   {
     "id": "tangerine-dream-phaedra",
