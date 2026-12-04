@@ -28569,6 +28569,16 @@ window.DJ_ALBUMS = [
     "history": "Gary Burton is an American vibraphonist from Indiana known for playing with four mallets. Duster features guitarist Larry Coryell, bassist Steve Swallow and drummer Roy Haynes. Mixing jazz with rock and country influences, it is often called one of the first jazz-rock albums."
   },
   {
+    "id": "duke-ellington-far-east-suite",
+    "title": "Far East Suite",
+    "artist": "Duke Ellington",
+    "releaseDate": "1967",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Duke Ellington was an American composer and bandleader. The Far East Suite, written with Billy Strayhorn, was inspired by the band's 1963 tour of the Middle East and Asia. It includes \"Isfahan\", a beautiful ballad featuring the alto saxophone of Johnny Hodges."
+  },
+  {
     "id": "wayne-shorter-speak-no-evil",
     "title": "Speak No Evil",
     "artist": "Wayne Shorter",
@@ -29737,6 +29747,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Carmen McRae was an American jazz singer and pianist from Harlem, New York. Carmen McRae Sings Lover Man is a tribute to Billie Holiday, who was one of her biggest influences and a friend. It includes songs Holiday made famous, like \"Lover Man\" and \"Them There Eyes\"."
+  },
+  {
+    "id": "nancy-wilson-nancy-wilson-and-cannonball-adderley",
+    "title": "Nancy Wilson & Cannonball Adderley",
+    "artist": "Nancy Wilson",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nancy Wilson was an American singer from Ohio who moved easily between jazz, pop and R&B. This album pairs her with the band of alto saxophonist Cannonball Adderley. It includes \"Save Your Love for Me\" and mixes vocal songs with instrumental tracks."
   },
   {
     "id": "miles-davis-someday-my-prince-will-come",
@@ -30989,6 +31009,46 @@ window.DJ_ALBUMS = [
     "history": "Ella Fitzgerald was an American jazz singer from Virginia, called the First Lady of Song. This album was part of her famous series of songbooks and features Duke Ellington and his orchestra playing with her. It includes \"Take the 'A' Train\" and \"Satin Doll\"."
   },
   {
+    "id": "duke-ellington-such-sweet-thunder",
+    "title": "Such Sweet Thunder",
+    "artist": "Duke Ellington",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Duke Ellington was an American composer, pianist and bandleader from Washington, D.C. Such Sweet Thunder is a suite inspired by the plays of William Shakespeare, written with his partner Billy Strayhorn. Each short piece paints a character or scene, such as Romeo and Juliet or Lady Macbeth."
+  },
+  {
+    "id": "dizzy-gillespie-dizzy-gillespie-at-newport",
+    "title": "Dizzy Gillespie at Newport",
+    "artist": "Dizzy Gillespie",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dizzy Gillespie was an American trumpeter and a founder of bebop, famous for his bent trumpet and puffed cheeks. This live album was recorded with his big band at the Newport Jazz Festival. The band included young trumpeter Lee Morgan and saxophonist Benny Golson."
+  },
+  {
+    "id": "nat-king-cole-after-midnight",
+    "title": "After Midnight",
+    "artist": "Nat King Cole",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nat King Cole was an American singer and pianist from Alabama, famous for his warm, smooth voice. After Midnight was a return to his jazz roots with a small group. Guest soloists include trumpeter Harry Edison, trombonist Juan Tizol, alto saxophonist Willie Smith and violinist Stuff Smith."
+  },
+  {
+    "id": "anita-o-day-anita-sings-the-most",
+    "title": "Anita Sings the Most",
+    "artist": "Anita O'Day",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Anita O'Day was an American jazz singer from Chicago known for her playful phrasing and rhythmic scat singing. On Anita Sings the Most she is backed by pianist Oscar Peterson and his group. Her fast, inventive versions of standards show why she was one of the great jazz singers."
+  },
+  {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
     "title": "Ella and Louis",
     "artist": "Ella Fitzgerald & Louis Armstrong",
@@ -31119,6 +31179,26 @@ window.DJ_ALBUMS = [
     "history": "Jimmy Giuffre was an American clarinetist, saxophonist and composer. The Jimmy Giuffre 3 features a drummerless trio with guitarist Jim Hall, mixing jazz with folk and blues. It includes \"The Train and the River\", a gentle, rolling piece that became his best-known tune."
   },
   {
+    "id": "count-basie-april-in-paris",
+    "title": "April in Paris",
+    "artist": "Count Basie",
+    "releaseDate": "1956",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Count Basie was an American pianist and bandleader from New Jersey, famous for his swinging big band from Kansas City. April in Paris has tight, punchy big band arrangements. Its title track became famous for Basie calling out \"one more time\" to repeat the ending again and again."
+  },
+  {
+    "id": "mel-torme-mel-torme-with-the-marty-paich-dek-tette",
+    "title": "Mel Tormé with the Marty Paich Dek-Tette",
+    "artist": "Mel Tormé",
+    "releaseDate": "1956",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mel Tormé was an American jazz singer from Chicago, nicknamed \"The Velvet Fog\" for his smooth voice. On this album he sings standards with a ten-piece band arranged by Marty Paich in the cool West Coast style. It includes \"Lulu's Back in Town\"."
+  },
+  {
     "id": "frank-sinatra-in-the-wee-small-hours",
     "title": "In the Wee Small Hours",
     "artist": "Frank Sinatra",
@@ -31219,6 +31299,16 @@ window.DJ_ALBUMS = [
     "history": "Clifford Brown was an American jazz trumpeter from Wilmington, Delaware, who died young in a car accident in 1956. On this album he plays ballads and standards backed by a string orchestra arranged by Neal Hefti. His warm, clear tone makes it one of the most beautiful jazz ballad albums."
   },
   {
+    "id": "louis-armstrong-satch-plays-fats",
+    "title": "Satch Plays Fats",
+    "artist": "Louis Armstrong",
+    "releaseDate": "1955",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Louis Armstrong was an American trumpeter and singer from New Orleans, one of the most important figures in jazz. Satch Plays Fats is a tribute to his friend Fats Waller, the pianist and songwriter. It includes joyful versions of Waller's songs such as \"Ain't Misbehavin'\" and \"Honeysuckle Rose\"."
+  },
+  {
     "id": "chet-baker-chet-baker-sings",
     "title": "Chet Baker Sings",
     "artist": "Chet Baker",
@@ -31299,6 +31389,16 @@ window.DJ_ALBUMS = [
     "history": "The Dave Brubeck Quartet was an American jazz group led by pianist Dave Brubeck with alto saxophonist Paul Desmond. Jazz at Oberlin was recorded live at a concert at Oberlin College in Ohio and helped make jazz popular with college students. It is admired for the inventive interplay between Brubeck and Desmond."
   },
   {
+    "id": "j-j-johnson-the-eminent-jay-jay-johnson",
+    "title": "The Eminent Jay Jay Johnson",
+    "artist": "J.J. Johnson",
+    "releaseDate": "1953",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "J.J. Johnson was an American jazz trombonist from Indianapolis who showed the trombone could play fast bebop lines. The Eminent Jay Jay Johnson was recorded for Blue Note Records. The first volume features the young trumpeter Clifford Brown."
+  },
+  {
     "id": "charlie-parker-bird-and-diz",
     "title": "Bird and Diz",
     "artist": "Charlie Parker",
@@ -31307,6 +31407,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Charlie Parker was an American alto saxophonist from Kansas City, one of the inventors of bebop. Bird and Diz was recorded with trumpeter Dizzy Gillespie, his main partner in creating bebop, along with Thelonious Monk on piano and Buddy Rich on drums. It includes \"Bloomdido\" and \"Leap Frog\"."
+  },
+  {
+    "id": "lester-young-the-president-plays-with-the-oscar-peterson-trio",
+    "title": "The President Plays with the Oscar Peterson Trio",
+    "artist": "Lester Young",
+    "releaseDate": "1952",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lester Young was an American tenor saxophonist nicknamed \"Pres\", famous for his light, airy tone that influenced cool jazz. On this album he plays relaxed versions of standards with pianist Oscar Peterson's trio. It shows his gentle, swinging style late in his career."
   },
   {
     "id": "bud-powell-the-amazing-bud-powell",
