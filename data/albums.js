@@ -3759,6 +3759,16 @@ window.DJ_ALBUMS = [
     "history": "After years of jazz, film and acoustic projects, Lady Gaga returned to dark, dramatic dance-pop on Mayhem, which she described as embracing the chaos of her younger years. It includes \"Abracadabra\" and her Bruno Mars duet \"Die with a Smile.\" She made it while engaged to Michael Polansky. In May 2025 she played a free concert on Rio de Janeiro's Copacabana Beach to a crowd reported at more than two million people."
   },
   {
+    "id": "addison-rae-addison",
+    "title": "Addison",
+    "artist": "Addison Rae",
+    "releaseDate": "2025",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Addison Rae became famous as one of the most popular creators on TikTok before turning to music. Her debut album, made with producers Elvira Anderfjärd and Luka Kloser, is dreamy, glossy pop influenced by Madonna and Lana Del Rey. Songs like \"Diet Pepsi\" won over critics who had doubted her."
+  },
+  {
     "id": "sabrina-carpenter-short-n-sweet",
     "title": "Short n' Sweet",
     "artist": "Sabrina Carpenter",
@@ -4289,6 +4299,16 @@ window.DJ_ALBUMS = [
     "history": "Twice are a nine-member South Korean girl group from JYP Entertainment, formed through a TV reality show. Formula of Love was their third Korean album, with a science-lab theme and the lead single \"Scientist\". It sold strongly in Korea and charted in the US Billboard 200."
   },
   {
+    "id": "girl-in-red-if-i-could-make-it-go-quiet",
+    "title": "If I Could Make It Go Quiet",
+    "artist": "girl in red",
+    "releaseDate": "2021",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "girl in red is Marie Ulven, a Norwegian singer-songwriter who began making music in her bedroom. Her debut album mixes indie rock and pop with frank lyrics about mental health, jealousy and being queer. Songs like \"Serotonin\", co-produced by Finneas, made her a favorite of young fans."
+  },
+  {
     "id": "bree-runway-2000and4eva",
     "title": "2000AND4EVA",
     "artist": "Bree Runway",
@@ -4457,6 +4477,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Blackpink are a South Korean girl group of Jisoo, Jennie, Rosé and Lisa. The Album was their first full-length studio album, with songs like \"How You Like That\", \"Ice Cream\" with Selena Gomez, and \"Lovesick Girls\". It sold over a million copies and set records for a K-pop girl group."
+  },
+  {
+    "id": "lauv-how-i-m-feeling",
+    "title": "How I'm Feeling",
+    "artist": "Lauv",
+    "releaseDate": "2020",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Lauv is Ari Leff, a singer-songwriter from San Francisco who became famous with \"I Like Me Better\". His debut album features six different characters representing different parts of his personality. It has guests like Troye Sivan, Anne-Marie and BTS, and it explores his mental health struggles."
   },
   {
     "id": "harry-styles-fine-line",
@@ -4689,6 +4719,36 @@ window.DJ_ALBUMS = [
     "history": "Camila Cabello was born in Havana, Cuba, and moved to Miami as a child. After leaving the girl group Fifth Harmony, she released her debut solo album, inspired by her Cuban and Mexican heritage. \"Havana,\" with Young Thug, mixes Latin rhythms with pop and became a number one hit."
   },
   {
+    "id": "charlie-puth-voicenotes",
+    "title": "Voicenotes",
+    "artist": "Charlie Puth",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Charlie Puth is a singer, songwriter and producer from New Jersey, famous for his perfect pitch and for creating songs from voice memos on his phone. Voicenotes includes \"Attention\" and \"How Long\", smooth, funky pop songs influenced by 80s R&B, which became hits around the world."
+  },
+  {
+    "id": "angele-brol",
+    "title": "Brol",
+    "artist": "Angèle",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Angèle is a Belgian singer and the sister of rapper Roméo Elvis. Brol, which means \"mess\" in Belgian French, is bright, witty pop with lyrics about sexism, social media and fame. Songs like \"Balance ton quoi\", a feminist anthem, made her one of the biggest stars in France and Belgium."
+  },
+  {
+    "id": "aya-nakamura-nakamura",
+    "title": "Nakamura",
+    "artist": "Aya Nakamura",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Aya Nakamura is a singer born in Mali who grew up near Paris. Nakamura mixes French pop with Afrobeats and R&B, and its slang-filled lyrics became widely quoted. \"Djadja\" became a hit across Europe, and she became the most-streamed French-speaking female artist in the world."
+  },
+  {
     "id": "charli-xcx-pop-2",
     "title": "Pop 2",
     "artist": "Charli XCX",
@@ -4869,6 +4929,26 @@ window.DJ_ALBUMS = [
     "history": "Chairlift were a Brooklyn duo of Caroline Polachek and Patrick Wimberly, first known for the song \"Bruises\", used in an iPod ad. Moth, their final album, is the most polished and joyous of their work. It moves through funk, R&B and art-pop on songs like \"Ch-Ching\" and \"Romeo\", before Polachek went on to a solo career."
   },
   {
+    "id": "fifth-harmony-7-27",
+    "title": "7/27",
+    "artist": "Fifth Harmony",
+    "releaseDate": "2016",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fifth Harmony were a girl group formed on the US version of The X Factor. Their second album is named after the date the group was formed. It includes \"Work from Home\", with Ty Dolla Sign, which became a worldwide hit. It was Camila Cabello's last album with the group before her solo career."
+  },
+  {
+    "id": "little-mix-glory-days",
+    "title": "Glory Days",
+    "artist": "Little Mix",
+    "releaseDate": "2016",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Little Mix were a British girl group formed on The X Factor in 2011, the first group to win the show. Glory Days was their most successful album, reaching number one in the UK. It includes \"Shout Out to My Ex\", a cheeky breakup anthem, and \"Touch\"."
+  },
+  {
     "id": "troye-sivan-blue-neighbourhood",
     "title": "Blue Neighbourhood",
     "artist": "Troye Sivan",
@@ -5017,6 +5097,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Molly Nilsson is a Swedish singer living in Berlin who writes, records and releases her own music on her label, Dark Skies Association. Her songs mix deadpan vocals with cheap synths and drum machines, and her lyrics are witty and sad. Zenith is one of her most loved albums."
+  },
+  {
+    "id": "meghan-trainor-title",
+    "title": "Title",
+    "artist": "Meghan Trainor",
+    "releaseDate": "2015",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Meghan Trainor is a singer-songwriter from Nantucket, Massachusetts. Her debut album mixes pop with doo-wop and 50s and 60s styles. Its single \"All About That Bass\", about body positivity, spent eight weeks at number one in the US, and she won the Grammy for Best New Artist."
   },
   {
     "id": "charli-xcx-sucker",
@@ -5179,6 +5269,16 @@ window.DJ_ALBUMS = [
     "history": "Ariana Grande grew up in Boca Raton, Florida, and appeared on Broadway in the musical 13 before starring on Nickelodeon's Victorious. Her debut album, Yours Truly, is a tribute to 1990s R&B, and her vocals drew comparisons to Mariah Carey. \"The Way,\" featuring Mac Miller, became a hit."
   },
   {
+    "id": "stromae-racine-carree",
+    "title": "Racine carrée",
+    "artist": "Stromae",
+    "releaseDate": "2013",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Stromae is Paul Van Haver, a Belgian singer and producer whose stage name is \"maestro\" with the syllables swapped. Racine carrée mixes electronic dance music with sad, thoughtful lyrics about cancer, absent fathers and social media. Songs like \"Papaoutai\" and \"Formidable\" became huge hits across the French-speaking world."
+  },
+  {
     "id": "ellie-goulding-halcyon",
     "title": "Halcyon",
     "artist": "Ellie Goulding",
@@ -5267,6 +5367,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Shintaro Sakamoto was the singer of the Japanese psychedelic band Yura Yura Teikoku, which broke up in 2010. His first solo album, How to Live with a Phantom, is mellow, funny and strange, with soft bass grooves, steel guitar and falsetto vocals. He released it on his own label, zelone records."
+  },
+  {
+    "id": "jessie-j-who-you-are",
+    "title": "Who You Are",
+    "artist": "Jessie J",
+    "releaseDate": "2011",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jessie J is a singer from Essex, England, who wrote songs for Miley Cyrus and others before going solo. Her debut includes \"Price Tag\", with B.o.B, which topped the UK chart, and \"Domino\". Her powerful voice and bold, quirky style made her one of Britain's biggest new stars of 2011."
   },
   {
     "id": "robyn-body-talk",
@@ -5467,6 +5577,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Duffy is a Welsh singer who sang in a retro 60s soul style. Her debut includes \"Mercy\", which topped the UK chart, and the title song \"Rockferry\". The album won a Grammy and was one of the best-selling albums of 2008 in the UK. She later stepped away from music, revealing she had survived a kidnapping."
+  },
+  {
+    "id": "lykke-li-youth-novels",
+    "title": "Youth Novels",
+    "artist": "Lykke Li",
+    "releaseDate": "2008",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lykke Li is a Swedish singer who spent her childhood in Portugal and Nepal. Her debut, produced by Björn Yttling of Peter Bjorn and John, is minimal, quirky pop with her soft, childlike voice. Songs like \"Little Bit\" made her an indie favorite, and \"I Follow Rivers\" later became a hit."
   },
   {
     "id": "onerepublic-dreaming-out-loud",
@@ -5819,6 +5939,16 @@ window.DJ_ALBUMS = [
     "history": "Michelle Branch is a singer-songwriter from Sedona, Arizona, who was still a teenager when she made this album. It mixes acoustic guitar pop with rock, and hits like \"Everywhere\" and \"All You Wanted\" made her one of the first young singer-songwriters to break through in the early 2000s pop scene."
   },
   {
+    "id": "p-nk-missundaztood",
+    "title": "Missundaztood",
+    "artist": "P!nk",
+    "releaseDate": "2001",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "P!nk is Alecia Moore, a singer from Doylestown, Pennsylvania, who first had R&B hits. For her second album she worked with Linda Perry of 4 Non Blondes and took a rockier, more personal direction. Songs like \"Get the Party Started\", \"Don't Let Me Get Me\" and \"Just Like a Pill\" made it a worldwide hit that sold millions."
+  },
+  {
     "id": "robbie-williams-sing-when-you-re-winning",
     "title": "Sing When You're Winning",
     "artist": "Robbie Williams",
@@ -6169,6 +6299,16 @@ window.DJ_ALBUMS = [
     "history": "New Kids on the Block were a Boston boy band put together by producer Maurice Starr. Hangin' Tough made them huge stars, with hits like \"You Got It (The Right Stuff)\" and \"I'll Be Loving You (Forever)\". It sold millions and helped create the template for later boy bands like Backstreet Boys and *NSYNC."
   },
   {
+    "id": "mylene-farmer-ainsi-soit-je",
+    "title": "Ainsi soit je...",
+    "artist": "Mylène Farmer",
+    "releaseDate": "1988",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mylène Farmer is a French-Canadian singer who became one of the biggest stars in France. Ainsi soit je... was made with composer Laurent Boutonnat and mixes dark, literary lyrics with dramatic synth-pop. Songs like \"Pourvu qu'elles soient douces\" were hits, and the album sold millions in France."
+  },
+  {
     "id": "george-michael-faith",
     "title": "Faith",
     "artist": "George Michael",
@@ -6429,6 +6569,26 @@ window.DJ_ALBUMS = [
     "history": "Mariya Takeuchi was a Japanese singer-songwriter, and Variety, produced by her husband Tatsuro Yamashita, was her comeback after a break from music. It includes \"Plastic Love,\" a song about a woman who goes dancing to escape heartbreak. In 2017, an unofficial upload of the song spread through YouTube's recommendations, sparking a worldwide revival of Japanese city pop."
   },
   {
+    "id": "howard-jones-human-s-lib",
+    "title": "Human's Lib",
+    "artist": "Howard Jones",
+    "releaseDate": "1984",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Howard Jones is an English singer and keyboard player who performed alone on stage with synthesizers, sometimes with a mime artist. His debut album includes \"New Song\" and \"What Is Love?\", with positive, thoughtful lyrics. It reached number one in the UK."
+  },
+  {
+    "id": "thompson-twins-into-the-gap",
+    "title": "Into the Gap",
+    "artist": "Thompson Twins",
+    "releaseDate": "1984",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Thompson Twins were a British band of Tom Bailey, Alannah Currie and Joe Leeway, named after the twin detectives in the Tintin comics. Into the Gap was their biggest album, with hits like \"Hold Me Now\" and \"Doctor! Doctor!\". It topped the UK chart and sold well in the US."
+  },
+  {
     "id": "anri-timely",
     "title": "Timely!!",
     "artist": "Anri",
@@ -6467,6 +6627,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lewis was a mysterious singer who released a privately pressed album of hushed, romantic synth ballads in 1983. Decades later, a record collector found a copy at a flea market in Edmonton, and Light in the Attic reissued it in 2014. The search for the singer, Randall Wulff, became a story in itself before he was found living in Canada."
+  },
+  {
+    "id": "spandau-ballet-true",
+    "title": "True",
+    "artist": "Spandau Ballet",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Spandau Ballet were a London band that came from the New Romantic club scene. Their third album moved from synth-based music toward smooth, soulful pop. Its title track became a number one in the UK, and \"Gold\" became a famous anthem. Songwriter Gary Kemp wrote the songs."
   },
   {
     "id": "michael-jackson-thriller",
@@ -6539,6 +6709,16 @@ window.DJ_ALBUMS = [
     "history": "Tatsuro Yamashita is one of the founders of Japanese city pop, inspired by American soul, doo-wop and the Beach Boys. He is a perfectionist who often records his own layered backing vocals. For You, with its sunny cover illustration by Eizin Suzuki, is a bright album of summer songs that became a favorite of crate-diggers worldwide."
   },
   {
+    "id": "abc-the-lexicon-of-love",
+    "title": "The Lexicon of Love",
+    "artist": "ABC",
+    "releaseDate": "1982",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "ABC were a band from Sheffield led by singer Martin Fry. The Lexicon of Love was produced by Trevor Horn and full of lush strings and glossy production. Songs like \"Poison Arrow\" and \"The Look of Love\" are about failed romance, and the album reached number one in the UK."
+  },
+  {
     "id": "japan-tin-drum",
     "title": "Tin Drum",
     "artist": "Japan",
@@ -6577,6 +6757,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Daryl Hall and John Oates were a Philadelphia duo who mixed pop and rock with soul music. Private Eyes was one of their most successful albums, with the number-one hits \"Private Eyes\" and \"I Can't Go for That (No Can Do)\". The second song topped the R&B chart too, rare for a white act at the time."
+  },
+  {
+    "id": "the-human-league-dare",
+    "title": "Dare",
+    "artist": "The Human League",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Human League were a Sheffield band led by Phil Oakey, who recruited two teenage girls, Joanne Catherall and Susan Ann Sulley, after seeing them dancing in a club. Dare, produced by Martin Rushent, is entirely synthesizer-based. \"Don't You Want Me\" topped charts in the UK and US."
+  },
+  {
+    "id": "soft-cell-non-stop-erotic-cabaret",
+    "title": "Non-Stop Erotic Cabaret",
+    "artist": "Soft Cell",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Soft Cell were a duo from Leeds of singer Marc Almond and synth player Dave Ball. Their debut includes \"Tainted Love\", a synth version of a 60s soul song, which topped charts in many countries. The album's songs are about seedy nightlife, sex and loneliness."
+  },
+  {
+    "id": "orchestral-manoeuvres-in-the-dark-architecture-and-morality",
+    "title": "Architecture & Morality",
+    "artist": "Orchestral Manoeuvres in the Dark",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Orchestral Manoeuvres in the Dark, known as OMD, are a synth-pop band from the Wirral, near Liverpool. Architecture & Morality uses choral sounds from a Mellotron. It includes two songs about Joan of Arc and \"Souvenir\", which became hits, and it sold millions in Europe."
   },
   {
     "id": "miki-matsubara-pocket-park",
