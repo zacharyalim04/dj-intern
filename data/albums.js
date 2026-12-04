@@ -2869,6 +2869,16 @@ window.DJ_ALBUMS = [
     "history": "Chappell Roan grew up in Willard, Missouri, and was dropped by her first label in 2020, working at a doughnut shop and as a nanny while she kept writing. Her debut album, made with Dan Nigro, celebrates queer freedom and campy fun, inspired by drag performers. After she opened for Olivia Rodrigo, songs like \"Good Luck, Babe!\" and \"Pink Pony Club\" exploded, and she won the Grammy for Best New Artist."
   },
   {
+    "id": "slayyyter-starfucker",
+    "title": "Starfucker",
+    "artist": "Slayyyter",
+    "releaseDate": "2023-09-22",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Slayyyter is Catherine Slater from St. Louis, who built a following online by releasing songs on SoundCloud and Twitter. Starfucker is a concept album about fame and old Hollywood glamour, mixing electroclash and pop. It was her first album after signing to Columbia Records."
+  },
+  {
     "id": "olivia-rodrigo-guts",
     "title": "GUTS",
     "artist": "Olivia Rodrigo",
@@ -2907,6 +2917,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Taylor Swift described Midnights as the stories of 13 sleepless nights scattered through her life. Made with Jack Antonoff, it has a moody, synth-heavy sound. \"Anti-Hero\" is a blunt look at her own insecurities. She announced the album on stage at the MTV Video Music Awards, and on release it broke Spotify's record for the most-streamed album in a single day. It won the Grammy for Album of the Year, her record fourth win."
+  },
+  {
+    "id": "shygirl-nymph",
+    "title": "Nymph",
+    "artist": "Shygirl",
+    "releaseDate": "2022-09-30",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Shygirl is Blane Muise, a London rapper and singer who co-founded the club label Nuxxe with producer Sega Bodega. Her debut album Nymph moves from hard club tracks to softer, more vulnerable pop, including \"Firefly.\" It showed a gentler side than her earlier, more aggressive EPs."
   },
   {
     "id": "sabrina-carpenter-emails-i-can-t-send",
@@ -2977,6 +2997,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Music of the Spheres is a concept album set in an imaginary solar system, produced by Max Martin. \"My Universe,\" a collaboration with the Korean group BTS, became Coldplay's first song to debut at number one in the US. Its tour was planned to reduce environmental impact."
+  },
+  {
+    "id": "magdalena-bay-mercurial-world",
+    "title": "Mercurial World",
+    "artist": "Magdalena Bay",
+    "releaseDate": "2021-10-08",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Magdalena Bay are Mica Tenenbaum and Matthew Lewin, who met as teenagers playing in a prog-rock band in Miami before moving to Los Angeles. Their debut album Mercurial World mixes glossy synth-pop with internet-age weirdness, including \"Secrets (Your Fire)\" and \"Chaeri.\""
   },
   {
     "id": "billie-eilish-happier-than-ever",
@@ -3107,6 +3137,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Conan Gray grew up in Texas with a Japanese mother and moved often as a child. He became popular as a YouTube vlogger before releasing music. Kid Krow, his debut, is full of songs about teenage heartbreak and loneliness, including \"Heather,\" which became a viral hit."
+  },
+  {
+    "id": "allie-x-cape-god",
+    "title": "Cape God",
+    "artist": "Allie X",
+    "releaseDate": "2020-02-21",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Allie X is Alexandra Hughes, a Canadian singer-songwriter based in Los Angeles. Cape God is a dark, theatrical pop album about her troubled teenage years and body image, including \"Fresh Laundry\" and \"Susie Save Your Love,\" featuring Mitski. Critics called it her best work."
   },
   {
     "id": "harry-styles-fine-line",
@@ -3379,6 +3419,16 @@ window.DJ_ALBUMS = [
     "history": "Shawn Mendes grew up in Pickering, Ontario, and became famous at 15 by posting short cover songs on the app Vine. Illuminate, his second album, has a more mature, guitar-driven sound inspired by John Mayer. \"Treat You Better\" and \"Mercy\" became hits, and he became one of the most popular young singers of the decade."
   },
   {
+    "id": "carly-rae-jepsen-emotion-side-b",
+    "title": "Emotion: Side B",
+    "artist": "Carly Rae Jepsen",
+    "releaseDate": "2016-08-26",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "After her 2015 album Emotion became a cult favorite, Carly Rae Jepsen released Side B, an EP of eight songs left over from the hundreds she wrote for it. Critics and fans agreed that songs like \"Cry\" and \"First Time\" were just as strong as the album itself."
+  },
+  {
     "id": "ariana-grande-dangerous-woman",
     "title": "Dangerous Woman",
     "artist": "Ariana Grande",
@@ -3569,6 +3619,16 @@ window.DJ_ALBUMS = [
     "history": "Ed Sheeran's second album, pronounced \"multiply,\" was made with producers including Rick Rubin and Pharrell Williams, who worked on the funky \"Sing.\" \"Thinking Out Loud,\" a slow wedding-dance favorite, won the Grammy for Song of the Year. \"Photograph\" was written about long-distance love while touring. The album made him one of the biggest stars in the world."
   },
   {
+    "id": "christine-and-the-queens-chaleur-humaine",
+    "title": "Chaleur Humaine",
+    "artist": "Christine and the Queens",
+    "releaseDate": "2014-06-02",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Christine and the Queens is Héloïse Letissier, now known as Chris, from Nantes, France. Chaleur Humaine mixes French and English lyrics with synth-pop and dance, including \"Tilted\" and \"Saint Claude.\" An English version became one of the best-selling debuts in the UK in 2016."
+  },
+  {
     "id": "sam-smith-in-the-lonely-hour",
     "title": "In the Lonely Hour",
     "artist": "Sam Smith",
@@ -3577,6 +3637,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Sam Smith first became known singing on Disclosure's \"Latch.\" In the Lonely Hour is about unrequited love for a man. \"Stay with Me,\" a gospel-tinged ballad, became a worldwide hit, and the album won four Grammys, including Best New Artist."
+  },
+  {
+    "id": "m-no-mythologies-to-follow",
+    "title": "No Mythologies to Follow",
+    "artist": "MØ",
+    "releaseDate": "2014-03-07",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "MØ is Karen Marie Ørsted, a Danish singer who started out in punk and activist bands. Her debut album No Mythologies to Follow includes \"Don't Wanna Dance\" and \"Pilgrim.\" A year later she sang on Major Lazer and DJ Snake's \"Lean On,\" one of the most streamed songs of its time."
   },
   {
     "id": "one-direction-midnight-memories",
@@ -3617,6 +3687,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Ellie Goulding grew up near Hereford, England, and mixed folk songwriting with electronic beats. Halcyon is about the end of a relationship, with \"Anything Could Happen.\" Its reissue, Halcyon Days, added \"Burn,\" which became her biggest hit. She had sung at the reception of Prince William's wedding in 2011."
+  },
+  {
+    "id": "jessie-ware-devotion",
+    "title": "Devotion",
+    "artist": "Jessie Ware",
+    "releaseDate": "2012-08-20",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jessie Ware is a London singer who worked as a sports journalist before singing backup for Jack Peñate. Devotion mixes soul, R&B and electronic pop, including \"Wildest Moments\" and \"Running.\" It was nominated for the Mercury Prize and later led to her disco album What's Your Pleasure?"
   },
   {
     "id": "kelly-clarkson-stronger",
@@ -3759,6 +3839,16 @@ window.DJ_ALBUMS = [
     "history": "The Fame Monster was first planned as a reissue of Lady Gaga's debut, but became its own set of eight new songs, each about a different fear, from love to death. \"Bad Romance\" and \"Telephone,\" with Beyoncé, were huge hits with elaborate videos. Her outrageous fashion, including a famous meat dress, made her the most talked-about star of the era."
   },
   {
+    "id": "little-boots-hands",
+    "title": "Hands",
+    "artist": "Little Boots",
+    "releaseDate": "2009-06-08",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Little Boots is Victoria Hesketh from Blackpool, England, who topped the BBC's Sound of 2009 poll. Her debut album Hands includes \"New in Town\" and \"Remedy,\" produced by RedOne. She became known for performing with a Tenori-on, a light-up Japanese electronic instrument."
+  },
+  {
     "id": "beyonce-i-am-sasha-fierce",
     "title": "I Am... Sasha Fierce",
     "artist": "Beyoncé",
@@ -3889,6 +3979,16 @@ window.DJ_ALBUMS = [
     "history": "Gwen Stefani was the singer of the ska-punk band No Doubt before making her first solo album, a tribute to 1980s pop and dance music. \"Hollaback Girl,\" produced by the Neptunes, became the first song to sell a million digital downloads in the US. Her use of four Japanese dancers called the Harajuku Girls drew criticism."
   },
   {
+    "id": "annie-anniemal",
+    "title": "Anniemal",
+    "artist": "Annie",
+    "releaseDate": "2004",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Annie is Anne Lilia Berge Strand from Bergen, Norway. Her debut album Anniemal, made with producers Richard X and Röyksopp, includes \"Heartbeat\" and \"Chewing Gum.\" It became a favorite of music critics and helped inspire a wave of smart, independent dance-pop in the 2000s."
+  },
+  {
     "id": "justin-timberlake-justified",
     "title": "Justified",
     "artist": "Justin Timberlake",
@@ -3959,6 +4059,16 @@ window.DJ_ALBUMS = [
     "history": "Vespertine is a quiet, intimate album built from music boxes, harps, choirs and tiny clicking beats made with the duo Matmos. Björk made it around the time she starred in Lars von Trier's film Dancer in the Dark. She famously wore a swan dress to the 2001 Oscars."
   },
   {
+    "id": "sophie-ellis-bextor-read-my-lips",
+    "title": "Read My Lips",
+    "artist": "Sophie Ellis-Bextor",
+    "releaseDate": "2001",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sophie Ellis-Bextor started as the singer of indie band theaudience before singing on Spiller's hit \"Groovejet.\" Her debut solo album Read My Lips includes \"Murder on the Dancefloor,\" which returned to the charts 22 years later after it was used in the film Saltburn."
+  },
+  {
     "id": "robbie-williams-sing-when-you-re-winning",
     "title": "Sing When You're Winning",
     "artist": "Robbie Williams",
@@ -4027,6 +4137,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ray of Light was Madonna's first album after the birth of her daughter Lourdes, and she was studying Kabbalah, yoga and Eastern spirituality. Working with electronic producer William Orbit, she made a reflective album of trance, ambient and techno. Her voice had grown stronger after vocal training for the film Evita. It won four Grammys and is often called her best work."
+  },
+  {
+    "id": "kylie-minogue-impossible-princess",
+    "title": "Impossible Princess",
+    "artist": "Kylie Minogue",
+    "releaseDate": "1997-10-22",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Impossible Princess was Kylie Minogue's most personal and experimental album, with her writing all the lyrics herself and working with James Dean Bradfield of Manic Street Preachers. After Princess Diana's death, it was renamed Kylie Minogue in the UK. Fans later reclaimed it as a hidden gem."
   },
   {
     "id": "bjork-homogenic",
