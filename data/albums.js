@@ -36519,6 +36519,46 @@ window.DJ_ALBUMS = [
     "history": "The Cure are an English rock band led by singer Robert Smith. Songs of a Lost World was their first album in sixteen years and deals with aging, loss and the death of family members. Its long, slow songs include \"Alone\" and \"Endsong\", and it reached number one in the UK."
   },
   {
+    "id": "fontaines-d-c-romance",
+    "title": "Romance",
+    "artist": "Fontaines D.C.",
+    "releaseDate": "2024",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Fontaines D.C. are an Irish rock band from Dublin who started as a post-punk group. Romance, their first album for XL Recordings, mixes post-punk with nu-metal, shoegaze and pop. It includes \"Starburster\" and \"Favourite\", and it reached a much bigger audience than their earlier albums."
+  },
+  {
+    "id": "clairo-charm",
+    "title": "Charm",
+    "artist": "Clairo",
+    "releaseDate": "2024",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Clairo is an American singer and songwriter from Massachusetts who first became known for bedroom pop videos online. Charm, produced with Leon Michels, has a warm, 1970s-inspired soft rock and soul sound. Its gentle songs about love and longing became her most successful album yet."
+  },
+  {
+    "id": "faye-webster-underdressed-at-the-symphony",
+    "title": "Underdressed at the Symphony",
+    "artist": "Faye Webster",
+    "releaseDate": "2024",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Faye Webster is an American singer and songwriter from Atlanta, known for mixing indie rock with soft R&B and pedal steel guitar. Underdressed at the Symphony includes \"But Not Kiss\" and \"Lego Ring\" with rapper Lil Yachty. Its dreamy, honest songs explore loneliness and love."
+  },
+  {
+    "id": "beabadoobee-this-is-how-tomorrow-moves",
+    "title": "This Is How Tomorrow Moves",
+    "artist": "Beabadoobee",
+    "releaseDate": "2024",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Beabadoobee is a Filipino-British singer and songwriter from London. This Is How Tomorrow Moves was produced by Rick Rubin and mixes 1990s-style indie rock with softer acoustic songs. Its lyrics are about growing up and taking responsibility for her own life."
+  },
+  {
     "id": "sufjan-stevens-javelin",
     "title": "Javelin",
     "artist": "Sufjan Stevens",
@@ -36917,6 +36957,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Snail Mail is the stage name of American singer and guitarist Lindsey Jordan from Maryland. Valentine, her second album, was written after a breakup and a stay at a rehab center. It mixes indie rock with synthesizers and strings, and its title track is a loud, emotional breakup song."
+  },
+  {
+    "id": "wolf-alice-blue-weekend",
+    "title": "Blue Weekend",
+    "artist": "Wolf Alice",
+    "releaseDate": "2021",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Wolf Alice are an English rock band from London with singer Ellie Rowsell. Blue Weekend, their third album, moves between quiet folk, dreamy pop and loud punk. It includes \"The Last Man on Earth\" and \"How Can I Make It OK?\", and it reached number one in the United Kingdom."
   },
   {
     "id": "taylor-swift-evermore",
@@ -37547,6 +37597,46 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Arcade Fire are a Canadian indie rock band from Montreal led by Win Butler and Régine Chassagne. Everything Now is a disco-influenced album about consumer culture and too much information. It was co-produced by Thomas Bangalter of Daft Punk and debuted at number one in America."
+  },
+  {
+    "id": "mac-demarco-this-old-dog",
+    "title": "This Old Dog",
+    "artist": "Mac DeMarco",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mac DeMarco is a Canadian singer and songwriter known for laid-back, wobbly guitar pop. This Old Dog is quieter and more personal than his earlier albums, using acoustic guitars and soft synthesizers. Several songs reflect on his difficult relationship with his father."
+  },
+  {
+    "id": "king-krule-the-ooz",
+    "title": "The OOZ",
+    "artist": "King Krule",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "King Krule is the stage name of Archy Marshall, an English musician from south London with a deep, rough voice. The OOZ is a long, foggy album that mixes punk, jazz, hip-hop and dark ambient sounds. Its songs about loneliness and city nights made it one of the most praised albums of its year."
+  },
+  {
+    "id": "the-war-on-drugs-a-deeper-understanding",
+    "title": "A Deeper Understanding",
+    "artist": "The War on Drugs",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The War on Drugs are an American rock band from Philadelphia led by Adam Granduciel. A Deeper Understanding, their first album for a major label, has long, shimmering songs influenced by 1980s rock. It won the Grammy Award for Best Rock Album and includes \"Thinking of a Place\"."
+  },
+  {
+    "id": "julien-baker-turn-out-the-lights",
+    "title": "Turn Out the Lights",
+    "artist": "Julien Baker",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Julien Baker is an American singer and songwriter from Memphis, Tennessee. Turn Out the Lights, her second album, uses piano, guitar and strings to support very honest songs about mental health, faith and addiction. Its quiet power made it one of the most praised indie albums of its year."
   },
   {
     "id": "bon-iver-22-a-million",
@@ -38489,6 +38579,16 @@ window.DJ_ALBUMS = [
     "history": "Sufjan Stevens is an American singer-songwriter from Michigan known for gentle folk and big orchestral pop. The Age of Adz is a loud, electronic album inspired by the art of Royal Robertson, a self-taught artist with schizophrenia. It ends with \"Impossible Soul\", a song that lasts about twenty-five minutes."
   },
   {
+    "id": "mgmt-congratulations",
+    "title": "Congratulations",
+    "artist": "MGMT",
+    "releaseDate": "2010",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "MGMT are an American band formed by Andrew VanWyngarden and Ben Goldwasser at Wesleyan University. After their hit debut, Congratulations surprised fans with strange, psychedelic songs and no obvious singles. It includes \"Siberian Breaks\", a twelve-minute song in many parts."
+  },
+  {
     "id": "the-xx-xx",
     "title": "xx",
     "artist": "The xx",
@@ -39049,6 +39149,16 @@ window.DJ_ALBUMS = [
     "history": "Animal Collective are an American experimental band from Baltimore, Maryland. Strawberry Jam mixes noisy electronic sounds with catchy, joyful songs, its title inspired by the look of jam in a jar. It includes \"Fireworks\" and \"Peacebone\", and was more popular than their earlier records."
   },
   {
+    "id": "bloc-party-a-weekend-in-the-city",
+    "title": "A Weekend in the City",
+    "artist": "Bloc Party",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bloc Party are an English indie rock band from London led by singer Kele Okereke. A Weekend in the City, their second album, is about life in modern London, covering race, loneliness and partying. It includes \"The Prayer\" and \"I Still Remember\"."
+  },
+  {
     "id": "joanna-newsom-ys",
     "title": "Ys",
     "artist": "Joanna Newsom",
@@ -39447,6 +39557,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Franz Ferdinand are a Scottish rock band from Glasgow led by Alex Kapranos. You Could Have It So Much Better, their second album, was made quickly after their huge debut and has a faster, rougher sound. It includes \"Do You Want To\" and the gentle piano song \"Eleanor Put Your Boots On\"."
+  },
+  {
+    "id": "broadcast-tender-buttons",
+    "title": "Tender Buttons",
+    "artist": "Broadcast",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Broadcast were an English band from Birmingham with singer Trish Keenan and bassist James Cargill. Tender Buttons, named after a book by Gertrude Stein, was recorded as a duo with simple drum machines and fuzzy synthesizers. Its strange, dreamy songs have a homemade, retro-futuristic feel."
   },
   {
     "id": "interpol-antics",
@@ -41177,6 +41297,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sonic Youth were an American rock band from New York City led by Thurston Moore and Kim Gordon. Washing Machine has a looser, warmer sound than their earlier records, with long guitar jams. It ends with \"The Diamond Sea\", a nearly twenty-minute song that is one of their most famous."
+  },
+  {
+    "id": "guided-by-voices-alien-lanes",
+    "title": "Alien Lanes",
+    "artist": "Guided by Voices",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Guided by Voices are an American indie rock band from Dayton, Ohio, led by songwriter Robert Pollard. Alien Lanes packs twenty-eight short songs into about forty minutes, recorded cheaply at home. Its catchy, fuzzy lo-fi songs, including \"Motor Away\", made it a classic of 1990s indie rock."
   },
   {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
