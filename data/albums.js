@@ -10729,6 +10729,16 @@ window.DJ_ALBUMS = [
     "history": "Lonnie Liston Smith played keyboards with Pharoah Sanders and Miles Davis before leading his own band. Expansions blends spiritual jazz with funk and soul, using electric piano and synthesizers. Its title track, calling for spiritual awakening, later became a favorite of DJs in the UK."
   },
   {
+    "id": "donald-byrd-places-and-spaces",
+    "title": "Places and Spaces",
+    "artist": "Donald Byrd",
+    "releaseDate": "1975",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Donald Byrd was a jazz trumpeter from Detroit who played hard bop with Art Blakey and others. Places and Spaces, produced by the Mizell Brothers, mixes jazz with funk and soul, including \"(Fallin' Like) Dominoes.\" Its songs were later widely sampled in hip-hop."
+  },
+  {
     "id": "idris-muhammad-promise-of-the-sun",
     "title": "Promise of the Sun",
     "artist": "Idris Muhammad",
@@ -10787,6 +10797,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Archie Shepp was a saxophonist and playwright known for his political music. Attica Blues was a response to the 1971 Attica prison uprising in New York, in which dozens of people were killed. It mixes free jazz with soul, gospel and funk, using a large ensemble with strings and singers."
+  },
+  {
+    "id": "chick-corea-return-to-forever",
+    "title": "Return to Forever",
+    "artist": "Chick Corea",
+    "releaseDate": "1972",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Chick Corea was a jazz pianist from Massachusetts who played with Miles Davis. Return to Forever, recorded for ECM, features Brazilian singer Flora Purim and percussionist Airto Moreira, mixing jazz with Latin music and electric piano. Its name became the name of his famous fusion band."
   },
   {
     "id": "alice-coltrane-journey-in-satchidananda",
