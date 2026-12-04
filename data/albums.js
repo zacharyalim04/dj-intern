@@ -19339,6 +19339,16 @@ window.DJ_ALBUMS = [
     "history": "Jack DeJohnette is an American drummer who played with Miles Davis and Keith Jarrett. Special Edition was the debut of his band with saxophonists David Murray and Arthur Blythe. It mixes free jazz energy with tributes to John Coltrane and Eric Dolphy, and was released on ECM."
   },
   {
+    "id": "nana-vasconcelos-saudades",
+    "title": "Saudades",
+    "artist": "Naná Vasconcelos",
+    "releaseDate": "1980",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Naná Vasconcelos was a Brazilian percussionist from Recife famous for playing the berimbau, a one-string bow instrument. Saudades, released by ECM, mixes his percussion and voice with the strings of a German radio orchestra, arranged by Egberto Gismonti. It is a beautiful, unusual mix of Brazilian music and classical sounds."
+  },
+  {
     "id": "spyro-gyra-morning-dance",
     "title": "Morning Dance",
     "artist": "Spyro Gyra",
@@ -19879,6 +19889,16 @@ window.DJ_ALBUMS = [
     "history": "Charles Tolliver is an American trumpeter from Florida who played with Jackie McLean and Max Roach. With pianist Stanley Cowell he founded Strata-East, a record label run by musicians. Music Inc, one of its first releases, mixes his fiery quartet with a big band playing his own powerful compositions."
   },
   {
+    "id": "carla-bley-escalator-over-the-hill",
+    "title": "Escalator over the Hill",
+    "artist": "Carla Bley",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Carla Bley was an American composer and pianist. Escalator over the Hill is a triple-album jazz opera with lyrics by poet Paul Haines, mixing jazz, rock, Indian music and theater. It took years to record, with guests including Jack Bruce, Linda Ronstadt, John McLaughlin and Don Cherry."
+  },
+  {
     "id": "miles-davis-bitches-brew",
     "title": "Bitches Brew",
     "artist": "Miles Davis",
@@ -19957,6 +19977,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Stanley Turrentine was a tenor saxophonist from Pittsburgh known for his big, bluesy tone. Sugar, released on Creed Taylor's CTI label, features George Benson, Freddie Hubbard and Ron Carter. Its long title track is a slow, soulful groove, and the album was one of CTI's biggest sellers."
+  },
+  {
+    "id": "thad-jones-mel-lewis-orchestra-consummation",
+    "title": "Consummation",
+    "artist": "Thad Jones/Mel Lewis Orchestra",
+    "releaseDate": "1970",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Thad Jones/Mel Lewis Orchestra was a big band led by trumpeter and composer Thad Jones and drummer Mel Lewis. It played every Monday night at the Village Vanguard in New York, a tradition that continues today. Consummation, released by Blue Note, includes Jones's beautiful ballad \"A Child Is Born\"."
   },
   {
     "id": "miles-davis-in-a-silent-way",
@@ -20869,6 +20899,16 @@ window.DJ_ALBUMS = [
     "history": "Phineas Newborn Jr. was an American pianist from Memphis whose dazzling technique impressed other pianists. A World of Piano!, with Paul Chambers and Philly Joe Jones on some tracks, shows off his speed and elegance. Mental illness interrupted his career, and he never became as famous as he deserved."
   },
   {
+    "id": "benny-carter-further-definitions",
+    "title": "Further Definitions",
+    "artist": "Benny Carter",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Benny Carter was an American alto saxophonist, trumpeter and arranger whose career lasted more than seventy years. Further Definitions, recorded for Impulse!, is an octet of saxophones and rhythm with Coleman Hawkins, Phil Woods and Charlie Rouse. It updates a famous session Carter and Hawkins made in Paris in 1937."
+  },
+  {
     "id": "miles-davis-someday-my-prince-will-come",
     "title": "Someday My Prince Will Come",
     "artist": "Miles Davis",
@@ -21197,6 +21237,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Eric Dolphy was an American saxophonist, flautist and bass clarinetist from Los Angeles known for his wide, leaping lines. Out There, recorded for Prestige's New Jazz label, uses Ron Carter on cello instead of piano, creating a dark, unusual sound. It shows him moving toward the avant-garde."
+  },
+  {
+    "id": "bobby-timmons-this-here-is-bobby-timmons",
+    "title": "This Here Is Bobby Timmons",
+    "artist": "Bobby Timmons",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bobby Timmons was an American jazz pianist from Philadelphia who played with Art Blakey's Jazz Messengers and wrote the soul-jazz classic \"Moanin'\". This Here Is Bobby Timmons, a trio album for Riverside, includes his own versions of \"Moanin'\", \"This Here\" and \"Dat Dere\", full of gospel and blues feeling."
   },
   {
     "id": "the-dave-brubeck-quartet-time-out",
