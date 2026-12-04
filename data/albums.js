@@ -27179,6 +27179,16 @@ window.DJ_ALBUMS = [
     "history": "Turnpike Troubadours are a Red Dirt country band from Oklahoma led by Evan Felker. Their self-titled album mixes country with rock and fiddle-driven folk, and Felker's lyrics tell detailed stories of working-class life. It became a favorite of Texas and Oklahoma country fans."
   },
   {
+    "id": "rhiannon-giddens-tomorrow-is-my-turn",
+    "title": "Tomorrow Is My Turn",
+    "artist": "Rhiannon Giddens",
+    "releaseDate": "2015",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rhiannon Giddens is an American singer and banjo player from North Carolina who co-founded the Carolina Chocolate Drops. Tomorrow Is My Turn, her first solo album, was produced by T Bone Burnett. She sings songs made famous by women like Nina Simone, Dolly Parton and Odetta, in folk, blues, gospel and country styles."
+  },
+  {
     "id": "sam-hunt-montevallo",
     "title": "Montevallo",
     "artist": "Sam Hunt",
@@ -27579,6 +27589,16 @@ window.DJ_ALBUMS = [
     "history": "Hayes Carll is a singer-songwriter from Texas known for his funny, sharp lyrics. Trouble in Mind includes \"She Left Me for Jesus\", a comic song that became a fan favorite and won the Americana Music Association's Song of the Year. His style follows Texas songwriters like Townes Van Zandt."
   },
   {
+    "id": "lisa-hannigan-sea-sew",
+    "title": "Sea Sew",
+    "artist": "Lisa Hannigan",
+    "releaseDate": "2008",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lisa Hannigan is an Irish singer from County Meath who first became known singing with Damien Rice. Her solo debut Sea Sew is gentle, playful folk with ukulele, harmonium and banjo. It was nominated for the Mercury Prize and includes \"I Don't Know\"."
+  },
+  {
     "id": "carrie-underwood-carnival-ride",
     "title": "Carnival Ride",
     "artist": "Carrie Underwood",
@@ -27607,6 +27627,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Robert Plant, the former singer of Led Zeppelin, and bluegrass singer and fiddler Alison Krauss came together for this album produced by T Bone Burnett. It covers old country, blues and folk songs with moody, spare arrangements. The surprising pairing won five Grammys, including Album of the Year."
+  },
+  {
+    "id": "ryan-bingham-mescalito",
+    "title": "Mescalito",
+    "artist": "Ryan Bingham",
+    "releaseDate": "2007",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ryan Bingham is an American singer-songwriter from New Mexico who grew up in Texas and rode in rodeos as a young man. His debut Mescalito mixes country, blues and folk with his raspy voice. He later won an Oscar for \"The Weary Kind\" from the film Crazy Heart."
   },
   {
     "id": "dixie-chicks-taking-the-long-way",
@@ -27949,6 +27979,16 @@ window.DJ_ALBUMS = [
     "history": "Will Oldham, a former child actor from Louisville, Kentucky, began recording as Bonnie \"Prince\" Billy with I See a Darkness. Its title song is about depression and friendship. Johnny Cash recorded it with Oldham himself singing backup on American III: Solitary Man."
   },
   {
+    "id": "lonestar-lonely-grill",
+    "title": "Lonely Grill",
+    "artist": "Lonestar",
+    "releaseDate": "1999",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lonestar are a country band from Texas. Lonely Grill was their biggest album and sold millions. It includes \"Amazed\", a romantic power ballad that reached number one on both the country chart and the main US pop chart, a rare feat for a country song."
+  },
+  {
     "id": "lucinda-williams-car-wheels-on-a-gravel-road",
     "title": "Car Wheels on a Gravel Road",
     "artist": "Lucinda Williams",
@@ -27967,6 +28007,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "The Dixie Chicks began as a bluegrass band playing on street corners in Dallas, led by sisters Martie and Emily Erwin. When Natalie Maines joined as singer, they moved to a more modern country sound. Wide Open Spaces, whose title song is about a young woman leaving home, became the best-selling album by a country group in US history at the time."
+  },
+  {
+    "id": "ralph-stanley-clinch-mountain-country",
+    "title": "Clinch Mountain Country",
+    "artist": "Ralph Stanley",
+    "releaseDate": "1998",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ralph Stanley was an American bluegrass singer and banjo player from Virginia who formed the Stanley Brothers with his brother Carter in the 1940s. Clinch Mountain Country is a double album of duets with stars like Bob Dylan, George Jones and Dwight Yoakam. His singing in O Brother, Where Art Thou? made him famous to a new audience."
   },
   {
     "id": "shania-twain-come-on-over",
@@ -28259,6 +28309,16 @@ window.DJ_ALBUMS = [
     "history": "Uncle Tupelo were a trio from Belleville, Illinois, led by Jay Farrar and Jeff Tweedy, who mixed punk energy with country and folk. Their debut, named after a Carter Family song, gave its name to a magazine and to the entire alt-country movement. After they split, Farrar formed Son Volt and Tweedy formed Wilco."
   },
   {
+    "id": "bela-fleck-and-the-flecktones-bela-fleck-and-the-flecktones",
+    "title": "Béla Fleck and the Flecktones",
+    "artist": "Béla Fleck and the Flecktones",
+    "releaseDate": "1990",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Béla Fleck is an American banjo player from New York named after composer Béla Bartók. His band the Flecktones included bassist Victor Wooten and drummer Future Man, who played an electronic instrument he invented. Their debut mixes bluegrass banjo with jazz, funk and rock."
+  },
+  {
     "id": "blaze-foley-live-at-the-austin-outhouse",
     "title": "Live at the Austin Outhouse",
     "artist": "Blaze Foley",
@@ -28297,6 +28357,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Indigo Girls are the duo of Amy Ray and Emily Saliers from Atlanta. Their major-label debut includes \"Closer to Fine\", with acoustic guitars and close harmonies, and it won the Grammy for Best Contemporary Folk Recording. They became known for their activism on environmental and LGBTQ issues."
+  },
+  {
+    "id": "mary-black-no-frontiers",
+    "title": "No Frontiers",
+    "artist": "Mary Black",
+    "releaseDate": "1989",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mary Black is an Irish singer from Dublin who sang in the folk band De Dannan. No Frontiers mixes folk with pop and became one of the best-selling albums in Irish history. Its title track was written by Jimmy MacCarthy, and it made her a star in Ireland and Japan."
+  },
+  {
+    "id": "kathy-mattea-willow-in-the-wind",
+    "title": "Willow in the Wind",
+    "artist": "Kathy Mattea",
+    "releaseDate": "1989",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kathy Mattea is an American country singer from West Virginia who worked as a tour guide at the Country Music Hall of Fame before her career took off. Willow in the Wind includes \"Come from the Heart\" and \"Where've You Been\", a moving song about an elderly couple that won her a Grammy."
   },
   {
     "id": "k-d-lang-shadowland",
@@ -28507,6 +28587,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Nic Jones was an English folk singer and guitarist known for his percussive, inventive playing. Penguin Eggs, an album of traditional songs, is seen as one of the best English folk records. In 1982 he was badly injured in a car crash and could no longer play, which made the album even more treasured."
+  },
+  {
+    "id": "eddie-rabbitt-horizon",
+    "title": "Horizon",
+    "artist": "Eddie Rabbitt",
+    "releaseDate": "1980",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Eddie Rabbitt was an American country singer from New Jersey who also wrote \"Kentucky Rain\" for Elvis Presley. Horizon mixes country with pop and rockabilly. It includes \"Drivin' My Life Away\" and \"I Love a Rainy Night\", which reached number one on both the country and pop charts."
   },
   {
     "id": "tony-rice-manzanita",
@@ -28769,6 +28859,16 @@ window.DJ_ALBUMS = [
     "history": "Gene Clark was a founding member of the Byrds who wrote several of their early hits. No Other, his solo album, was lavishly produced by Thomas Jefferson Kaye, mixing country rock with gospel, soul and cosmic lyrics. It flopped and ended his deal with Asylum Records, but it later became a cult classic."
   },
   {
+    "id": "jackson-browne-late-for-the-sky",
+    "title": "Late for the Sky",
+    "artist": "Jackson Browne",
+    "releaseDate": "1974",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jackson Browne is an American singer-songwriter from California who wrote songs for other singers before going solo. Late for the Sky is about love, loss and the end of a relationship, with songs like \"Fountain of Sorrow\" and \"Before the Deluge\". Its cover was inspired by René Magritte's painting The Empire of Light."
+  },
+  {
     "id": "waylon-jennings-honky-tonk-heroes",
     "title": "Honky Tonk Heroes",
     "artist": "Waylon Jennings",
@@ -28887,6 +28987,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Christy Moore is an Irish folk singer from County Kildare. Prosperous was recorded in a country house in the village of Prosperous with musicians who soon formed the band Planxty. It mixes Irish traditional songs with folk ballads, and Moore became one of Ireland's most loved singers."
+  },
+  {
+    "id": "harry-chapin-heads-and-tales",
+    "title": "Heads & Tales",
+    "artist": "Harry Chapin",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Harry Chapin was an American singer-songwriter from New York known for long story songs. His debut Heads & Tales includes \"Taxi\", about a cab driver who picks up his old girlfriend. Chapin was also a famous campaigner against world hunger and died in a car crash in 1981."
   },
   {
     "id": "dolly-parton-coat-of-many-colors",
@@ -29017,6 +29127,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Tom T. Hall was a Kentucky songwriter nicknamed the Storyteller. For this album he traveled back to his home area and wrote songs about the people and places he saw. Songs like \"The Year That Clayton Delaney Died\" are plain-spoken, detailed and touching, and they influenced later songwriters such as John Prine."
+  },
+  {
+    "id": "don-mclean-american-pie",
+    "title": "American Pie",
+    "artist": "Don McLean",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Don McLean is an American singer-songwriter from New Rochelle, New York. The title track of American Pie is an eight-minute song about \"the day the music died\", when Buddy Holly was killed in a plane crash, and the changes in America that followed. The album also includes \"Vincent\", about painter Vincent van Gogh."
   },
   {
     "id": "cat-stevens-tea-for-the-tillerman",
@@ -29269,6 +29389,16 @@ window.DJ_ALBUMS = [
     "history": "Jeannie C. Riley was a secretary in Nashville when she recorded \"Harper Valley P.T.A.\", written by Tom T. Hall. The song, about a mother who exposes the hypocrisy of her small town's parent-teacher association, went to number one on both the pop and country charts. It later inspired a film and TV series."
   },
   {
+    "id": "tom-rush-the-circle-game",
+    "title": "The Circle Game",
+    "artist": "Tom Rush",
+    "releaseDate": "1968",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tom Rush is an American folk singer from New Hampshire who became popular in the Boston and Cambridge coffeehouse scene. The Circle Game featured songs by Joni Mitchell, James Taylor and Jackson Browne before they were famous, helping launch the singer-songwriter movement."
+  },
+  {
     "id": "leonard-cohen-songs-of-leonard-cohen",
     "title": "Songs of Leonard Cohen",
     "artist": "Leonard Cohen",
@@ -29327,6 +29457,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Richie Havens was a singer and guitarist from Brooklyn known for his deep voice and energetic strumming. Mixed Bag includes his version of \"Just Like a Woman\" and \"Handsome Johnny\". Two years later, he opened the Woodstock festival with a long improvised performance that made him famous."
+  },
+  {
+    "id": "arlo-guthrie-alice-s-restaurant",
+    "title": "Alice's Restaurant",
+    "artist": "Arlo Guthrie",
+    "releaseDate": "1967",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Arlo Guthrie is an American folk singer and the son of Woody Guthrie. The title track of his debut is an 18-minute talking blues about being arrested for littering on Thanksgiving and how that record affected his draft for the Vietnam War. Many US radio stations play it every Thanksgiving."
   },
   {
     "id": "fred-neil-fred-neil",
