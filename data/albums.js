@@ -17299,6 +17299,26 @@ window.DJ_ALBUMS = [
     "history": "Simon Green, known as Bonobo, began as a downtempo producer in Brighton before moving to Los Angeles. Migration is about how places and people shape each other, using field recordings he gathered while touring the world, including Moroccan Gnawa musicians. Its warm, organic electronic music made it his most successful album."
   },
   {
+    "id": "ryuichi-sakamoto-async",
+    "title": "async",
+    "artist": "Ryuichi Sakamoto",
+    "releaseDate": "2017",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ryuichi Sakamoto was a Japanese composer, a member of Yellow Magic Orchestra and an Oscar winner for The Last Emperor. async was his first album after treatment for throat cancer. It mixes piano, strings, field recordings and electronic sounds, and it reflects on illness and time. He died in 2023."
+  },
+  {
+    "id": "kaitlyn-aurelia-smith-the-kid",
+    "title": "The Kid",
+    "artist": "Kaitlyn Aurelia Smith",
+    "releaseDate": "2017",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kaitlyn Aurelia Smith is a composer from Orcas Island, Washington, who uses the Buchla modular synthesizer. The Kid follows a human life from birth to death in four parts. Its bright, bubbling synth patterns and her processed vocals made it one of the most praised electronic albums of 2017."
+  },
+  {
     "id": "flume-skin",
     "title": "Skin",
     "artist": "Flume",
@@ -17889,6 +17909,16 @@ window.DJ_ALBUMS = [
     "history": "Rustie is Russell Whyte, a producer from Glasgow. Glass Swords is a colorful, maximalist album full of bright synths, guitar solos and hip-hop beats, inspired by video games and 80s rock. It was praised as one of the best electronic albums of 2011 and helped shape the sound of the early 2010s."
   },
   {
+    "id": "julianna-barwick-the-magic-place",
+    "title": "The Magic Place",
+    "artist": "Julianna Barwick",
+    "releaseDate": "2011",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Julianna Barwick is a musician from Louisiana who grew up singing in church choirs. The Magic Place is built almost entirely from her voice, looped and layered into swelling, wordless choirs. It was named after a tree on her family's farm and was praised for its spiritual, peaceful feel."
+  },
+  {
     "id": "deadmau5-4x4-12",
     "title": "4x4=12",
     "artist": "deadmau5",
@@ -18179,6 +18209,16 @@ window.DJ_ALBUMS = [
     "history": "Apparat is Sascha Ring, a Berlin producer who later formed Moderat with Modeselektor. Walls mixes glitchy electronic beats with strings, guitars and soft vocals. Its emotional, cinematic sound brought him a wider audience, and it is often considered his best solo album."
   },
   {
+    "id": "stars-of-the-lid-and-their-refinement-of-the-decline",
+    "title": "And Their Refinement of the Decline",
+    "artist": "Stars of the Lid",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Stars of the Lid are the duo of Brian McBride and Adam Wiltzie, who met in Austin, Texas. This double album has long, slow pieces of drones, strings, horns and processed guitar. Its peaceful, sad sound made it one of the most loved ambient albums of the 2000s."
+  },
+  {
     "id": "hot-chip-the-warning",
     "title": "The Warning",
     "artist": "Hot Chip",
@@ -18287,6 +18327,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Isolée is Rajko Müller, a German producer of microhouse, a kind of house music made from tiny, detailed sounds. We Are Monster is full of crackling textures, odd melodies and gently shifting rhythms. Critics praised it as one of the best electronic records of its year."
+  },
+  {
+    "id": "venetian-snares-rossz-csillag-alatt-szuletett",
+    "title": "Rossz csillag alatt született",
+    "artist": "Venetian Snares",
+    "releaseDate": "2005",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Venetian Snares is Aaron Funk, a Canadian producer known for extremely fast, chopped-up breakbeats. This album, whose title means \"born under a bad star\" in Hungarian, was inspired by a trip to Budapest. It mixes breakcore with classical strings and samples, including the song \"Gloomy Sunday\"."
   },
   {
     "id": "air-talkie-walkie",
@@ -18467,6 +18517,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Prefuse 73 is Scott Herren, a producer from Atlanta. His debut album on Warp chops rap vocals into tiny pieces and rearranges them over hip-hop beats and glitchy electronic sounds. This technique was widely copied and influenced many producers of instrumental hip-hop."
+  },
+  {
+    "id": "fennesz-endless-summer",
+    "title": "Endless Summer",
+    "artist": "Fennesz",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fennesz is Christian Fennesz, an Austrian guitarist and electronic musician. Endless Summer mixes guitar with digital noise, crackles and glitches, inspired by the Beach Boys and memories of summer. Its warm, fuzzy sound made it one of the most praised experimental electronic albums of the 2000s."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -18659,6 +18719,16 @@ window.DJ_ALBUMS = [
     "history": "Mr. Oizo is Quentin Dupieux, a French producer and film director. He became famous for \"Flat Beat\", a track used in a Levi's jeans ad featuring a yellow puppet called Flat Eric, which topped the UK chart. His debut album is full of strange, buzzing synth sounds and quirky humor."
   },
   {
+    "id": "death-in-vegas-the-contino-sessions",
+    "title": "The Contino Sessions",
+    "artist": "Death in Vegas",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Death in Vegas are an English electronic group led by Richard Fearless. The Contino Sessions mixes big beat with psychedelic rock, krautrock and dub. Iggy Pop, Bobby Gillespie and Jim Reid of the Jesus and Mary Chain sing on it, and \"Aisha\", with Iggy Pop, became a cult hit."
+  },
+  {
     "id": "fatboy-slim-you-ve-come-a-long-way-baby",
     "title": "You've Come a Long Way, Baby",
     "artist": "Fatboy Slim",
@@ -18727,6 +18797,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Morcheeba are a band formed by brothers Paul and Ross Godfrey with singer Skye Edwards. Big Calm mixes trip-hop with folk, soul and country, including \"The Sea\" and \"Part of the Process.\" Its relaxed sound made it one of the defining chill-out albums of the late 1990s."
+  },
+  {
+    "id": "propellerheads-decksandrumsandrockandroll",
+    "title": "Decksandrumsandrockandroll",
+    "artist": "Propellerheads",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Propellerheads were a duo from Bath, England, of Will White and Alex Gifford. Their only album mixes big beat breaks with spy-movie brass and funky bass. It includes \"History Repeating\", sung by Shirley Bassey, and a version of the James Bond theme \"On Her Majesty's Secret Service\"."
+  },
+  {
+    "id": "unkle-psyence-fiction",
+    "title": "Psyence Fiction",
+    "artist": "UNKLE",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "UNKLE was a project of James Lavelle, founder of Mo' Wax Records, with DJ Shadow. Psyence Fiction is dark, cinematic trip-hop with guest singers such as Thom Yorke, Richard Ashcroft and Mike D. \"Rabbit in Your Headlights\", with Yorke, became famous for its video."
   },
   {
     "id": "the-prodigy-the-fat-of-the-land",
@@ -18939,6 +19029,16 @@ window.DJ_ALBUMS = [
     "history": "Sasha and John Digweed were two of Britain's most famous DJs, residents at the club Renaissance and later at New York's Twilo. Northern Exposure is a DJ mix album of progressive house, with long, emotional builds and dreamy melodies. It helped make the DJ mix a popular album format."
   },
   {
+    "id": "jamiroquai-travelling-without-moving",
+    "title": "Travelling Without Moving",
+    "artist": "Jamiroquai",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Jamiroquai are a London band led by Jay Kay, famous for his big hats and dancing. Travelling Without Moving mixes funk, acid jazz and disco. It includes \"Virtual Insanity\", whose video, with Kay dancing on a moving floor, won MTV awards, and \"Cosmic Girl\". It is one of the best-selling funk albums ever."
+  },
+  {
     "id": "autechre-tri-repetae",
     "title": "Tri Repetae",
     "artist": "Autechre",
@@ -19037,6 +19137,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Nightmares on Wax is the project of George Evelyn from Leeds, one of the first artists on Warp Records. Smokers Delight is slow, warm instrumental music mixing hip-hop beats with soul, funk and dub samples. Its laid-back mood made it a classic of downtempo and chill-out music."
+  },
+  {
+    "id": "a-guy-called-gerald-black-secret-technology",
+    "title": "Black Secret Technology",
+    "artist": "A Guy Called Gerald",
+    "releaseDate": "1995",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "A Guy Called Gerald is Gerald Simpson, a producer from Manchester who co-founded 808 State and made the acid house classic \"Voodoo Ray\". Black Secret Technology is a dense, dark jungle album with complex breakbeats and deep bass. Critics called it one of the best drum and bass albums."
   },
   {
     "id": "massive-attack-protection",
@@ -19229,6 +19339,16 @@ window.DJ_ALBUMS = [
     "history": "The KLF were Bill Drummond and Jimmy Cauty, art pranksters who became pop stars with \"3 a.m. Eternal\" and \"Last Train to Trancentral.\" At the 1992 Brit Awards, they performed with a grindcore band and fired blanks at the audience, then deleted their entire catalogue. Later, they burned a million pounds in cash on a Scottish island."
   },
   {
+    "id": "primal-scream-screamadelica",
+    "title": "Screamadelica",
+    "artist": "Primal Scream",
+    "releaseDate": "1991",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Primal Scream are a Glasgow band led by Bobby Gillespie. Screamadelica, produced largely by DJ Andrew Weatherall, mixed rock with acid house, gospel and dub. Songs like \"Loaded\" and \"Movin' On Up\" captured the spirit of Britain's rave culture, and it won the first Mercury Prize."
+  },
+  {
     "id": "depeche-mode-violator",
     "title": "Violator",
     "artist": "Depeche Mode",
@@ -19247,6 +19367,56 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Enigma was the project of Michael Cretu, a Romanian-born producer living in Germany. Its debut album mixes Gregorian chants with slow dance beats and whispered French vocals. \"Sadeness (Part I)\" topped charts in many countries, and the album sold millions, creating a new genre of new age dance music."
+  },
+  {
+    "id": "snap-world-power",
+    "title": "World Power",
+    "artist": "Snap!",
+    "releaseDate": "1990",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Snap! were a German dance group created by producers Michael Münzing and Luca Anzilotti, with rapper Turbo B. World Power includes \"The Power\", with the line \"I've got the power!\", which topped charts in many countries. It became one of the most famous dance songs of the early 90s."
+  },
+  {
+    "id": "c-c-music-factory-gonna-make-you-sweat",
+    "title": "Gonna Make You Sweat",
+    "artist": "C+C Music Factory",
+    "releaseDate": "1990",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "C+C Music Factory were a group formed by producers Robert Clivillés and David Cole. Their debut includes \"Gonna Make You Sweat (Everybody Dance Now)\", which topped the US chart. Its vocals were sung by Martha Wash but mimed by another singer in the video, which led to lawsuits and changes in crediting singers."
+  },
+  {
+    "id": "808-state-90",
+    "title": "90",
+    "artist": "808 State",
+    "releaseDate": "1989",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "808 State are a group from Manchester named after the Roland TR-808 drum machine. Their album 90 includes \"Pacific State\", a dreamy acid house track with saxophone that became a hit in the UK. It is a classic of the Madchester and rave era."
+  },
+  {
+    "id": "technotronic-pump-up-the-jam-the-album",
+    "title": "Pump Up the Jam: The Album",
+    "artist": "Technotronic",
+    "releaseDate": "1989",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Technotronic were a Belgian group led by producer Jo Bogaert. Their debut includes \"Pump Up the Jam\", an early house hit. The singer in the video was model Felly, though the vocals were by Congolese rapper Ya Kid K. It reached number two in the US and UK."
+  },
+  {
+    "id": "inner-city-paradise",
+    "title": "Paradise",
+    "artist": "Inner City",
+    "releaseDate": "1989",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Inner City were the Detroit duo of producer Kevin Saunderson, one of the founders of techno, and singer Paris Grey. Paradise includes \"Big Fun\" and \"Good Life\", which were big hits in the UK. Their mix of techno with soulful vocals helped bring Detroit's sound to a pop audience."
   },
   {
     "id": "front-242-front-by-front",
@@ -19397,6 +19567,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Laurie Spiegel was a composer who worked at Bell Labs in the 1970s, using an early computer music system called GROOVE. The Expanding Universe gathers slowly evolving, hypnotic pieces she made there. Her work \"Harmonices Mundi\" was included on the Golden Record sent into space aboard the Voyager probes. The album was reissued in 2012 to wider acclaim."
+  },
+  {
+    "id": "harold-budd-and-brian-eno-ambient-2-the-plateaux-of-mirror",
+    "title": "Ambient 2: The Plateaux of Mirror",
+    "artist": "Harold Budd & Brian Eno",
+    "releaseDate": "1980",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Harold Budd was an American composer and pianist. This collaboration with Brian Eno, part of Eno's Ambient series, has slow, gentle piano pieces surrounded by echoes and soft electronic treatments. Its peaceful, floating sound made it a classic of ambient music."
   },
   {
     "id": "yellow-magic-orchestra-solid-state-survivor",
