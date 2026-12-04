@@ -19359,6 +19359,46 @@ window.DJ_ALBUMS = [
     "history": "The Bar-Kays were an American soul and funk band from Memphis, signed to Stax Records as a young backing band. Soul Finger includes the title track, a party instrumental with kids shouting in the background, which became a hit. Later that year most members died in the plane crash that also killed Otis Redding."
   },
   {
+    "id": "arthur-conley-sweet-soul-music",
+    "title": "Sweet Soul Music",
+    "artist": "Arthur Conley",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Arthur Conley was an American soul singer from Georgia who was mentored by Otis Redding. The title song, which Conley wrote with Redding based on a Sam Cooke tune, is a joyful roll call of soul stars like James Brown, Wilson Pickett and Sam & Dave. It became a huge hit and an anthem of 1960s soul."
+  },
+  {
+    "id": "eddie-floyd-knock-on-wood",
+    "title": "Knock on Wood",
+    "artist": "Eddie Floyd",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Eddie Floyd is an American soul singer from Alabama, raised in Detroit, who sang with the Falcons before joining Stax Records in Memphis. The title song of Knock on Wood, written with guitarist Steve Cropper, became a big hit and a soul standard covered by many artists, including David Bowie and Amii Stewart."
+  },
+  {
+    "id": "johnnie-taylor-wanted-one-soul-singer",
+    "title": "Wanted: One Soul Singer",
+    "artist": "Johnnie Taylor",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Johnnie Taylor was an American singer from Arkansas who replaced Sam Cooke in the gospel group the Soul Stirrers before moving to secular music. Wanted: One Soul Singer was his first album for Stax Records in Memphis. Its deep, bluesy soul led to his later smash hit \"Who's Making Love\"."
+  },
+  {
+    "id": "william-bell-the-soul-of-a-bell",
+    "title": "The Soul of a Bell",
+    "artist": "William Bell",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "William Bell is an American soul singer and songwriter from Memphis who was one of the first male singers signed to Stax Records. The Soul of a Bell was his debut album and includes \"Everybody Loves a Winner\", a slow, sad song about being left alone in hard times. He later co-wrote \"Born Under a Bad Sign\" for Albert King."
+  },
+  {
     "id": "sam-and-dave-hold-on-i-m-comin",
     "title": "Hold On, I'm Comin'",
     "artist": "Sam & Dave",
@@ -19397,6 +19437,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "James Carr was an American soul singer from Mississippi who recorded for the small Memphis label Goldwax. You Got My Mind Messed Up includes \"The Dark End of the Street\", a sad song about a secret love affair that became a soul classic. His career was cut short by mental illness."
+  },
+  {
+    "id": "fontella-bass-the-new-look",
+    "title": "The New Look",
+    "artist": "Fontella Bass",
+    "releaseDate": "1966",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fontella Bass was an American soul singer from St. Louis who began singing gospel as a child with her mother. The New Look includes \"Rescue Me\", a powerful, driving hit with a famous bass line and her shouted \"umm-hmm\" ad-libs. It became one of the classic soul records of the 1960s."
   },
   {
     "id": "otis-redding-otis-blue-otis-redding-sings-soul",
@@ -19479,6 +19529,16 @@ window.DJ_ALBUMS = [
     "history": "Junior Wells was a harmonica player and singer from Memphis who played in Chicago's blues clubs. Hoodoo Man Blues, recorded with guitarist Buddy Guy, was one of the first albums to capture the raw sound of a Chicago club band rather than polished singles. It is a classic of modern blues."
   },
   {
+    "id": "joe-tex-hold-what-you-ve-got",
+    "title": "Hold What You've Got",
+    "artist": "Joe Tex",
+    "releaseDate": "1965",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joe Tex was an American soul singer from Texas known for his preaching, half-spoken style and his rivalry with James Brown. The title song of Hold What You've Got, a talking song of advice to lovers, became his first big hit and one of the first Southern soul records to break into the pop top ten."
+  },
+  {
     "id": "sam-cooke-ain-t-that-good-news",
     "title": "Ain't That Good News",
     "artist": "Sam Cooke",
@@ -19507,6 +19567,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "James Brown paid for this recording at Harlem's Apollo Theater himself after his label, King Records, refused, believing nobody wanted a live album. Captured in October 1962, it shows Brown and the Famous Flames in a nonstop, screaming, emotional show. It became a huge hit and is often named one of the greatest live albums ever made."
+  },
+  {
+    "id": "barbara-lewis-hello-stranger",
+    "title": "Hello Stranger",
+    "artist": "Barbara Lewis",
+    "releaseDate": "1963",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Barbara Lewis is an American soul singer and songwriter from Michigan. Her debut album includes \"Hello Stranger\", a soft, dreamy song she wrote herself, with backing vocals from the Dells. It became a big hit, and its gentle, floating sound influenced many later soul and pop singers."
   },
   {
     "id": "ray-charles-modern-sounds-in-country-and-western-music",
@@ -19557,6 +19627,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Mary Wells was an American singer from Detroit and Motown's first big female star. Her debut album came out when she was a teenager and includes \"Bye Bye Baby\", a song she wrote herself and first offered to Jackie Wilson. She later had a number-one hit with \"My Guy\", written by Smokey Robinson."
+  },
+  {
+    "id": "carla-thomas-gee-whiz",
+    "title": "Gee Whiz",
+    "artist": "Carla Thomas",
+    "releaseDate": "1961",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Carla Thomas is an American soul singer from Memphis, the daughter of singer Rufus Thomas, known as the Queen of Memphis Soul. Her debut album includes \"Gee Whiz (Look at His Eyes)\", which she wrote as a teenager and which became one of the first national hits for the label that became Stax."
   },
   {
     "id": "etta-james-at-last",
