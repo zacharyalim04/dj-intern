@@ -41826,7 +41826,7 @@ window.DJ_ALBUMS = [
     "genre": "Country / Folk",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Merle Haggard was an American country singer and songwriter from Oildale, California. Big City was recorded in a single night with his band, the Strangers, and has a loose, relaxed sound. It includes the title song, about a man tired of city life, and \"Are the Good Times Really Over\"."
+    "history": "Merle Haggard was an American country singer and songwriter from Oildale, California. Big City was his first album for Epic Records, recorded with his band the Strangers, and has a loose, relaxed sound. It includes the title song, about a man tired of city life, and \"Are the Good Times Really Over\"."
   },
   {
     "id": "the-oak-ridge-boys-fancy-free",
