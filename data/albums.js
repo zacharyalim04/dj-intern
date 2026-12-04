@@ -13869,6 +13869,26 @@ window.DJ_ALBUMS = [
     "history": "The Wu-Tang Clan are an American hip-hop group from Staten Island, New York, led by producer RZA. The W was their third album and is shorter and darker than their earlier work, with gritty, soulful beats. It includes \"Gravel Pit\" and \"Protect Ya Neck (The Jump Off)\" and went platinum."
   },
   {
+    "id": "big-l-the-big-picture",
+    "title": "The Big Picture",
+    "artist": "Big L",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Big L was an American rapper from Harlem, New York, admired for his clever wordplay and punchlines. He was shot and killed in 1999, and The Big Picture was released after his death, completed by his manager. It includes \"Flamboyant\" and features guests including 2Pac, Big Daddy Kane and Fat Joe. It went gold."
+  },
+  {
+    "id": "afu-ra-body-of-the-life-force",
+    "title": "Body of the Life Force",
+    "artist": "Afu-Ra",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Afu-Ra is an American rapper from Brooklyn, closely linked with Gang Starr and the Gang Starr Foundation. Body of the Life Force was his debut album, with beats from DJ Premier and others, and lyrics full of martial arts, spirituality and self-improvement. It includes \"Whirlwind Thru Cities\"."
+  },
+  {
     "id": "dr-dre-2001",
     "title": "2001",
     "artist": "Dr. Dre",
@@ -14177,6 +14197,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cappadonna is an American rapper from Staten Island, a close associate of the Wu-Tang Clan who appeared on many of their records. The Pillage was his debut solo album, with production from RZA and other Wu-Tang producers. It reached the top ten and includes \"Slang Editorial\"."
+  },
+  {
+    "id": "sunz-of-man-the-last-shall-be-first",
+    "title": "The Last Shall Be First",
+    "artist": "Sunz of Man",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sunz of Man were an American hip-hop group from Brooklyn, closely linked to the Wu-Tang Clan, known for spiritual, religious and biblical lyrics. The Last Shall Be First was their debut album, with production by RZA and other Wu-Tang producers. It is admired by Wu-Tang fans for its serious, mystical tone."
+  },
+  {
+    "id": "pete-rock-soul-survivor",
+    "title": "Soul Survivor",
+    "artist": "Pete Rock",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pete Rock is an American hip-hop producer and DJ from Mount Vernon, New York, famous for his jazzy, horn-filled beats and his work with CL Smooth. Soul Survivor was his first solo album, with guests including Ghostface Killah, Raekwon, Black Thought and Kurupt. It shows off his warm, soulful production style."
   },
   {
     "id": "company-flow-funcrusher-plus",
@@ -14529,6 +14569,26 @@ window.DJ_ALBUMS = [
     "history": "Jeru the Damaja is an American rapper from Brooklyn, close to Gang Starr. Wrath of the Math was his second album, produced by DJ Premier, with hard, minimal beats and sharp, preachy lyrics. Songs like \"Ya Playin' Yaself\" criticized materialism and flashy rappers at the height of the shiny-suit era."
   },
   {
+    "id": "o-g-c-da-storm",
+    "title": "Da Storm",
+    "artist": "O.G.C.",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "O.G.C., short for Originoo Gunn Clappaz, were an American hip-hop trio from Brooklyn and members of the Boot Camp Clik with Black Moon, Smif-N-Wessun and Heltah Skeltah. Da Storm was their debut album, with dark, rugged beats from Da Beatminerz and others. It is a favorite of fans of 1990s New York hardcore rap."
+  },
+  {
+    "id": "lord-finesse-the-awakening",
+    "title": "The Awakening",
+    "artist": "Lord Finesse",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lord Finesse is an American rapper and producer from the Bronx, a founding member of the Diggin' in the Crates crew, famous as a battle rapper and a mentor to Big L. The Awakening mixes his punchline-filled rhymes with jazzy, soulful beats and guests like KRS-One and O.C. It is admired by underground fans."
+  },
+  {
     "id": "the-pharcyde-labcabincalifornia",
     "title": "Labcabincalifornia",
     "artist": "The Pharcyde",
@@ -14759,6 +14819,16 @@ window.DJ_ALBUMS = [
     "history": "E.S.G. is an American rapper from Houston, originally from Louisiana, linked to DJ Screw and the Screwed Up Click. Sailin' da South includes \"Swangin' and Bangin'\", an anthem about Houston's car culture of candy-painted cars and big rims. It became a key record of 1990s Houston rap."
   },
   {
+    "id": "mic-geronimo-the-natural",
+    "title": "The Natural",
+    "artist": "Mic Geronimo",
+    "releaseDate": "1995",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mic Geronimo is an American rapper from Queens, New York. The Natural was his debut album, with production from DJ Irv, Buckwild, DJ Premier and others, and includes \"Masta I.C.\". Its smooth, confident rhymes and jazzy beats made it a cult favorite of mid-1990s New York rap."
+  },
+  {
     "id": "o-c-word-life",
     "title": "Word...Life",
     "artist": "O.C.",
@@ -14917,6 +14987,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Keith Murray is a rapper from Long Island and a member of Erick Sermon's Def Squad. His debut, produced by Sermon, is full of complicated vocabulary and wild, energetic rhymes. Its title track became a hit and made his unusual style famous."
+  },
+  {
+    "id": "shyheim-aka-the-rugged-child",
+    "title": "AKA the Rugged Child",
+    "artist": "Shyheim",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Shyheim is an American rapper from Staten Island who was signed as a teenager and became one of the youngest members of the Wu-Tang Clan's wider circle. AKA the Rugged Child was his debut album, with dark, Wu-style beats and tough rhymes from a young voice. It includes \"On and On\"."
   },
   {
     "id": "snoop-doggy-dogg-doggystyle",
@@ -15087,6 +15167,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Mobb Deep were an American hip-hop duo from Queensbridge, New York, made up of Prodigy and Havoc. Juvenile Hell was their debut album, recorded while they were still teenagers, and it sold poorly. Two years later they returned with The Infamous, which made them famous and became a classic of hardcore New York rap."
+  },
+  {
+    "id": "fat-joe-represent",
+    "title": "Represent",
+    "artist": "Fat Joe",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fat Joe is an American rapper from the Bronx, New York, of Puerto Rican and Cuban descent. Represent was his debut album, recorded with the Diggin' in the Crates crew, and includes \"Flow Joe\", a hit on the rap charts. It was the start of a long career that made him one of New York's best-known rappers."
   },
   {
     "id": "dr-dre-the-chronic",
