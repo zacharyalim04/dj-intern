@@ -9719,6 +9719,16 @@ window.DJ_ALBUMS = [
     "history": "Toni Basil is an American singer, dancer and choreographer who worked on films and music videos. Word of Mouth includes \"Mickey\", a peppy cheerleader chant song that became a number-one hit in the United States. Its music video, with Basil in a cheerleader uniform, was an early favorite on MTV."
   },
   {
+    "id": "sheena-easton-take-my-time",
+    "title": "Take My Time",
+    "artist": "Sheena Easton",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sheena Easton is a Scottish singer from Bellshill who became famous after a BBC documentary followed her attempt to break into the music business. Take My Time, her debut album, includes \"Modern Girl\" and \"Morning Train (Nine to Five)\", which became a number-one hit in America. She later sang the James Bond theme \"For Your Eyes Only\"."
+  },
+  {
     "id": "miki-matsubara-pocket-park",
     "title": "Pocket Park",
     "artist": "Miki Matsubara",
@@ -10119,6 +10129,26 @@ window.DJ_ALBUMS = [
     "history": "Emitt Rhodes was a former member of the 1960s band the Merry-Go-Round. He recorded his first solo album alone in his parents' garage, playing every instrument himself, and its melodic songs drew comparisons to Paul McCartney. His contract demanded a new album every six months, an impossible pace for one person, and he gave up making records for decades."
   },
   {
+    "id": "the-partridge-family-the-partridge-family-album",
+    "title": "The Partridge Family Album",
+    "artist": "The Partridge Family",
+    "releaseDate": "1970",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Partridge Family was an American TV show about a singing family, and its records featured the real voices of actors David Cassidy and Shirley Jones, backed by studio musicians. The Partridge Family Album includes \"I Think I Love You\", which became a number-one hit and made Cassidy a teen idol."
+  },
+  {
+    "id": "dawn-candida",
+    "title": "Candida",
+    "artist": "Dawn",
+    "releaseDate": "1970",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dawn was an American pop group fronted by singer Tony Orlando, first formed in the studio with session singers. Candida includes the title song, a breezy hit about a girl with a dream, and \"Knock Three Times\", which became a number-one hit. The group later became Tony Orlando and Dawn and had their own TV show."
+  },
+  {
     "id": "scott-walker-scott-4",
     "title": "Scott 4",
     "artist": "Scott Walker",
@@ -10147,6 +10177,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Serge Gainsbourg originally recorded \"Je t'aime... moi non plus\" with Brigitte Bardot, but she asked him not to release it. He re-recorded it with his new partner, British actress Jane Birkin. The song's heavy breathing caused a scandal: it was banned in several countries and criticized by the Vatican's newspaper, yet it became a number one hit in the UK."
+  },
+  {
+    "id": "the-5th-dimension-the-age-of-aquarius",
+    "title": "The Age of Aquarius",
+    "artist": "The 5th Dimension",
+    "releaseDate": "1969",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The 5th Dimension were an American vocal group from Los Angeles who mixed pop, soul and Broadway sounds. The Age of Aquarius includes \"Aquarius/Let the Sunshine In\", a medley from the hippie musical Hair that spent weeks at number one and won a Grammy, and \"Wedding Bell Blues\", another number-one hit."
   },
   {
     "id": "simon-and-garfunkel-bookends",
@@ -10229,6 +10269,26 @@ window.DJ_ALBUMS = [
     "history": "The Left Banke were a band from New York led by teenage keyboardist Michael Brown. Their debut mixes pop with harpsichord, strings and classical melodies, a style called baroque pop. \"Walk Away Renée\", written about a bandmate's girlfriend, became a hit and has been covered many times."
   },
   {
+    "id": "engelbert-humperdinck-release-me",
+    "title": "Release Me",
+    "artist": "Engelbert Humperdinck",
+    "releaseDate": "1967",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Engelbert Humperdinck is a British singer born in India, who took his stage name from a German opera composer. Release Me includes the title song, a slow, sweeping ballad that topped the British charts in 1967 and famously kept the Beatles' \"Penny Lane\" and \"Strawberry Fields Forever\" from reaching number one."
+  },
+  {
+    "id": "the-cowsills-the-cowsills",
+    "title": "The Cowsills",
+    "artist": "The Cowsills",
+    "releaseDate": "1967",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Cowsills were an American family band from Newport, Rhode Island, made up of brothers, their younger sister and their mother. Their debut album includes \"The Rain, the Park & Other Things\", a dreamy hit about meeting a flower girl. Their story helped inspire the TV show The Partridge Family."
+  },
+  {
     "id": "the-beach-boys-pet-sounds",
     "title": "Pet Sounds",
     "artist": "The Beach Boys",
@@ -10267,6 +10327,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Nancy Sinatra is an American singer and the daughter of Frank Sinatra. Boots was produced by Lee Hazlewood and includes \"These Boots Are Made for Walkin'\", with its sliding bass line, which reached number one in the US and UK. It made her a symbol of 1960s style."
+  },
+  {
+    "id": "the-association-and-then-along-comes-the-association",
+    "title": "And Then... Along Comes the Association",
+    "artist": "The Association",
+    "releaseDate": "1966",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Association were an American pop group from Los Angeles, known for rich, layered vocal harmonies. Their debut album includes \"Along Comes Mary\", a bright, jangly hit, and \"Cherish\", a tender ballad that reached number one. They later opened the famous Monterey Pop Festival in 1967."
   },
   {
     "id": "petula-clark-downtown",
@@ -10369,6 +10439,16 @@ window.DJ_ALBUMS = [
     "history": "The Four Seasons were an American vocal group from New Jersey, led by Frankie Valli and his soaring falsetto. Sherry & 11 Others was their first big album and includes \"Sherry\", written by group member Bob Gaudio, which became a number-one hit. Their story was later told in the Broadway musical Jersey Boys."
   },
   {
+    "id": "andy-williams-moon-river-and-other-great-movie-themes",
+    "title": "Moon River and Other Great Movie Themes",
+    "artist": "Andy Williams",
+    "releaseDate": "1962",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Andy Williams was an American singer from Iowa with a smooth, gentle voice, who hosted a popular TV variety show. This album of film songs includes \"Moon River\" from Breakfast at Tiffany's, which became his signature song and the theme of his TV show. It was one of the best-selling albums of the early 1960s."
+  },
+  {
     "id": "bobby-darin-that-s-all",
     "title": "That's All",
     "artist": "Bobby Darin",
@@ -10377,6 +10457,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Bobby Darin was an American singer from the Bronx who started with rock and roll hits like \"Splish Splash\" before turning to swinging big-band music. That's All includes \"Mack the Knife\", which became a huge number-one hit and won a Grammy, and \"Beyond the Sea\". It made him a rival to Frank Sinatra."
+  },
+  {
+    "id": "connie-francis-who-s-sorry-now",
+    "title": "Who's Sorry Now?",
+    "artist": "Connie Francis",
+    "releaseDate": "1958",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Connie Francis is an American singer from New Jersey and one of the biggest female pop stars of the late 1950s and early 1960s. Her debut album is named after \"Who's Sorry Now?\", an old 1920s song her father urged her to record. Her emotional version became a huge hit and launched her career."
   },
   {
     "id": "clipse-let-god-sort-em-out",
