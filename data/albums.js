@@ -1589,6 +1589,16 @@ window.DJ_ALBUMS = [
     "history": "Red Hot Chili Peppers are an American rock band from Los Angeles. One Hot Minute was their only album with guitarist Dave Navarro of Jane's Addiction, giving it a darker, heavier, more psychedelic sound. It includes \"My Friends\" and \"Aeroplane\"."
   },
   {
+    "id": "pennywise-about-time",
+    "title": "About Time",
+    "artist": "Pennywise",
+    "releaseDate": "1995",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pennywise are an American punk rock band from Hermosa Beach, California. About Time, their third album, released on Epitaph Records, has fast, melodic skate punk with positive lyrics about unity and standing up for yourself. It helped make them leaders of the 1990s punk revival."
+  },
+  {
     "id": "nirvana-mtv-unplugged-in-new-york",
     "title": "MTV Unplugged in New York",
     "artist": "Nirvana",
@@ -3019,6 +3029,16 @@ window.DJ_ALBUMS = [
     "history": "Night Ranger are an American rock band from San Francisco with two lead guitarists. Midnight Madness includes \"Sister Christian\", a power ballad written by drummer Kelly Keagy about his younger sister growing up, which became their biggest hit."
   },
   {
+    "id": "minor-threat-out-of-step",
+    "title": "Out of Step",
+    "artist": "Minor Threat",
+    "releaseDate": "1983",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Minor Threat were an American hardcore punk band from Washington, D.C., led by singer Ian MacKaye. Out of Step, their only full album, was released on their own label, Dischord Records. Their songs about avoiding drugs and alcohol inspired the straight edge movement."
+  },
+  {
     "id": "mission-of-burma-vs",
     "title": "Vs.",
     "artist": "Mission of Burma",
@@ -3177,6 +3197,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Golden Earring were a Dutch rock band from The Hague with a career lasting more than fifty years. Cut includes \"Twilight Zone\", a spy-themed rock song with a dramatic music video that became their biggest hit in America since \"Radar Love\"."
+  },
+  {
+    "id": "the-misfits-walk-among-us",
+    "title": "Walk Among Us",
+    "artist": "The Misfits",
+    "releaseDate": "1982",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Misfits were an American punk band from Lodi, New Jersey, led by singer Glenn Danzig. Walk Among Us, their debut album, mixes fast punk with catchy 1950s-style melodies and lyrics inspired by horror and science-fiction films. It helped create the style called horror punk."
   },
   {
     "id": "journey-escape",
@@ -4349,6 +4379,16 @@ window.DJ_ALBUMS = [
     "history": "Blondie are an American rock band from New York City led by singer Debbie Harry. Plastic Letters, their second album, was a big hit in the United Kingdom. It includes \"Denis\", a cover of an old doo-wop song, and \"(I'm Always Touched by Your) Presence, Dear\"."
   },
   {
+    "id": "siouxsie-and-the-banshees-the-scream",
+    "title": "The Scream",
+    "artist": "Siouxsie and the Banshees",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Siouxsie and the Banshees were an English rock band from London led by singer Siouxsie Sioux. The Scream, their debut album, has cold, sharp guitars and dark, unusual songs. It helped move punk toward post-punk and influenced the gothic rock that followed."
+  },
+  {
     "id": "queen-news-of-the-world",
     "title": "News of the World",
     "artist": "Queen",
@@ -4829,6 +4869,16 @@ window.DJ_ALBUMS = [
     "history": "Queen were an English rock band from London with Freddie Mercury, Brian May, Roger Taylor and John Deacon. A Day at the Races is a companion to A Night at the Opera, both named after Marx Brothers films. It includes \"Somebody to Love\", with gospel-style vocal harmonies, and \"Tie Your Mother Down\"."
   },
   {
+    "id": "electric-light-orchestra-a-new-world-record",
+    "title": "A New World Record",
+    "artist": "Electric Light Orchestra",
+    "releaseDate": "1976",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Electric Light Orchestra were an English rock band from Birmingham led by Jeff Lynne, known for mixing rock with orchestral strings. A New World Record was their breakthrough album. It includes \"Telephone Line\", \"Livin' Thing\" and \"Do Ya\"."
+  },
+  {
     "id": "patti-smith-horses",
     "title": "Horses",
     "artist": "Patti Smith",
@@ -5027,6 +5077,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Wings were a British rock band formed by Paul McCartney after the Beatles split. Venus and Mars was recorded largely in New Orleans and reached number one in America and the United Kingdom. It includes \"Listen to What the Man Said\", a cheerful number-one hit in America."
+  },
+  {
+    "id": "jeff-beck-blow-by-blow",
+    "title": "Blow by Blow",
+    "artist": "Jeff Beck",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jeff Beck was an English guitarist who played with the Yardbirds. Blow by Blow, produced by George Martin, is an all-instrumental album mixing rock, jazz and funk. It includes \"Cause We've Ended as Lovers\", written by Stevie Wonder, and became his most successful album."
+  },
+  {
+    "id": "renaissance-scheherazade-and-other-stories",
+    "title": "Scheherazade and Other Stories",
+    "artist": "Renaissance",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Renaissance were an English progressive rock band with singer Annie Haslam, known for her five-octave voice. Scheherazade and Other Stories mixes rock with classical music and orchestra. Its long title suite is based on the tales of the Arabian Nights."
   },
   {
     "id": "queen-sheer-heart-attack",
@@ -5509,6 +5579,46 @@ window.DJ_ALBUMS = [
     "history": "New York Dolls were an American rock band from New York City famous for wearing women's clothes and makeup. Their debut album, produced by Todd Rundgren, has loose, trashy rock and roll. It includes \"Personality Crisis\" and helped inspire punk rock in New York and London."
   },
   {
+    "id": "mike-oldfield-tubular-bells",
+    "title": "Tubular Bells",
+    "artist": "Mike Oldfield",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Mike Oldfield is an English musician who recorded Tubular Bells as a teenager, playing most of the many instruments himself. It was the first album released by Virgin Records and became a huge success. Its opening theme became famous after it was used in the horror film The Exorcist."
+  },
+  {
+    "id": "emerson-lake-and-palmer-brain-salad-surgery",
+    "title": "Brain Salad Surgery",
+    "artist": "Emerson, Lake & Palmer",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Emerson, Lake & Palmer were an English progressive rock trio with keyboardist Keith Emerson, bassist and singer Greg Lake and drummer Carl Palmer. Brain Salad Surgery has a famous cover by Swiss artist H. R. Giger. Its centerpiece is \"Karn Evil 9\", a long suite about computers taking over the world."
+  },
+  {
+    "id": "king-crimson-larks-tongues-in-aspic",
+    "title": "Larks' Tongues in Aspic",
+    "artist": "King Crimson",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "King Crimson are an English progressive rock band led by guitarist Robert Fripp. Larks' Tongues in Aspic introduced a new lineup with Bill Bruford, John Wetton, David Cross and percussionist Jamie Muir. It mixes heavy riffs, violin and improvisation, and influenced later progressive metal."
+  },
+  {
+    "id": "can-future-days",
+    "title": "Future Days",
+    "artist": "Can",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Can were a German experimental rock band from Cologne. Future Days was the last album with singer Damo Suzuki, a Japanese traveler they met singing on the street. Its long, flowing, gentle pieces have a dreamy, ambient feel and influenced many later rock and electronic musicians."
+  },
+  {
     "id": "lou-reed-transformer",
     "title": "Transformer",
     "artist": "Lou Reed",
@@ -5717,6 +5827,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "T. Rex were an English glam rock band led by singer and guitarist Marc Bolan. The Slider was produced by Tony Visconti and came at the height of their fame in Britain. It includes \"Telegram Sam\" and \"Metal Guru\", both number-one hits in the United Kingdom."
+  },
+  {
+    "id": "the-moody-blues-seventh-sojourn",
+    "title": "Seventh Sojourn",
+    "artist": "The Moody Blues",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Moody Blues are an English rock band from Birmingham known for mixing rock with orchestral sounds. Seventh Sojourn reached number one in America. It includes \"I'm Just a Singer (In a Rock and Roll Band)\" and \"Isn't Life Strange\"."
   },
   {
     "id": "david-bowie-hunky-dory",
@@ -5977,6 +6097,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Santana are an American rock band from San Francisco led by guitarist Carlos Santana, known for mixing rock with Latin rhythms. Santana III added teenage guitarist Neal Schon, later of Journey. It reached number one in America and includes \"No One to Depend On\" and \"Everybody's Everything\"."
+  },
+  {
+    "id": "deep-purple-fireball",
+    "title": "Fireball",
+    "artist": "Deep Purple",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Deep Purple are an English hard rock band from Hertford with singer Ian Gillan and guitarist Ritchie Blackmore. Fireball came between their classic albums In Rock and Machine Head. Its title track opens with the sound of an air conditioner and drummer Ian Paice's fast double bass drums."
   },
   {
     "id": "led-zeppelin-led-zeppelin-iii",
@@ -6637,6 +6767,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Grateful Dead were an American rock band from San Francisco led by guitarist Jerry Garcia. Live/Dead was recorded at concerts in San Francisco and captures their long, improvised jams. It opens with a twenty-three-minute version of \"Dark Star\", one of their most famous live pieces."
+  },
+  {
+    "id": "ten-years-after-ssssh",
+    "title": "Ssssh",
+    "artist": "Ten Years After",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ten Years After were an English blues-rock band from Nottingham led by guitarist Alvin Lee, famous for his fast playing at the Woodstock festival. Ssssh has loud, energetic blues-rock. It includes a heavy version of \"Good Morning Little Schoolgirl\"."
   },
   {
     "id": "the-rolling-stones-beggars-banquet",
