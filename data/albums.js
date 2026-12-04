@@ -69,6 +69,26 @@ window.DJ_ALBUMS = [
     "history": "Militarie Gun are a Los Angeles band led by Ian Shelton, who started the project alone during the pandemic. Life Under the Gun mixes hardcore punk energy with catchy, 1990s-style alternative rock. It includes \"Do It Faster\" and was released on Loma Vista."
   },
   {
+    "id": "queens-of-the-stone-age-in-times-new-roman",
+    "title": "In Times New Roman...",
+    "artist": "Queens of the Stone Age",
+    "releaseDate": "2023-06-16",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Queens of the Stone Age are a rock band from Palm Desert, California, led by Josh Homme. In Times New Roman... was made after a difficult period for Homme involving loss and a public custody battle. It includes \"Carnavoyeur\" and \"Emotion Sickness.\""
+  },
+  {
+    "id": "foo-fighters-but-here-we-are",
+    "title": "But Here We Are",
+    "artist": "Foo Fighters",
+    "releaseDate": "2023-06-02",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Foo Fighters were founded by Dave Grohl, Nirvana's former drummer. But Here We Are came after the deaths of drummer Taylor Hawkins and Grohl's mother, and Grohl played drums on it himself. It is a raw, emotional album about grief."
+  },
+  {
     "id": "water-from-your-eyes-everyone-s-crushed",
     "title": "Everyone's Crushed",
     "artist": "Water From Your Eyes",
@@ -87,6 +107,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Bar Italia are a mysterious London trio, Nina Cristante, Jezmi Tarik Fehmi and Sam Fenton, who swap vocals and rarely give interviews. They first released music on Dean Blunt's label World Music. Tracey Denim, their Matador debut, is moody, lo-fi guitar rock."
+  },
+  {
+    "id": "paramore-this-is-why",
+    "title": "This Is Why",
+    "artist": "Paramore",
+    "releaseDate": "2023-02-10",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paramore are a band from Franklin, Tennessee, led by singer Hayley Williams. This Is Why mixes post-punk rhythms with their pop-rock sound, with lyrics about anxiety and the news. It won the Grammy for Best Rock Album and its title track won Best Alternative Music Performance."
+  },
+  {
+    "id": "arctic-monkeys-the-car",
+    "title": "The Car",
+    "artist": "Arctic Monkeys",
+    "releaseDate": "2022-10-21",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Arctic Monkeys are a band from Sheffield, England, led by Alex Turner. The Car continues the smooth, orchestral lounge sound of Tranquility Base Hotel & Casino, with strings and soft funk instead of loud guitars. It includes \"There'd Better Be a Mirrorball\" and \"Body Paint.\""
   },
   {
     "id": "horsegirl-versions-of-modern-performance",
@@ -159,6 +199,16 @@ window.DJ_ALBUMS = [
     "history": "Fiddlehead are a band from Boston led by Pat Flynn, formerly the singer of hardcore band Have Heart, who is also a history teacher. Between the Richness is emotional post-hardcore about grief after his father's death. Critics called it one of the best rock albums of the year."
   },
   {
+    "id": "the-strokes-the-new-abnormal",
+    "title": "The New Abnormal",
+    "artist": "The Strokes",
+    "releaseDate": "2020-04-10",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Strokes are a New York band who helped lead the 2000s garage rock revival with Is This It. The New Abnormal, produced by Rick Rubin, was their first album in seven years and includes \"At the Door\" and \"The Adults Are Talking.\" It won the Grammy for Best Rock Album."
+  },
+  {
     "id": "fontaines-d-c-dogrel",
     "title": "Dogrel",
     "artist": "Fontaines D.C.",
@@ -167,6 +217,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Fontaines D.C. met at music college in Dublin and bonded over poetry, publishing their own poetry collections before forming the band. Dogrel is a raw post-punk portrait of Dublin, sung by Grian Chatten in his thick accent. It was nominated for the Mercury Prize, and the band became one of the biggest in Ireland."
+  },
+  {
+    "id": "greta-van-fleet-anthem-of-the-peaceful-army",
+    "title": "Anthem of the Peaceful Army",
+    "artist": "Greta Van Fleet",
+    "releaseDate": "2018-10-19",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Greta Van Fleet are a band from Frankenmuth, Michigan, made up of three Kiszka brothers and drummer Danny Wagner. They were often compared to Led Zeppelin. Anthem of the Peaceful Army, their debut album, includes \"When the Curtain Falls.\" They won the Grammy for Best Rock Album for their earlier EP."
   },
   {
     "id": "idles-joy-as-an-act-of-resistance",
@@ -187,6 +247,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "After their darker second album, Imagine Dragons wanted something brighter. Singer Dan Reynolds had battled depression and ankylosing spondylitis, a painful autoimmune condition, and Evolve was written as he began to feel better. \"Believer\" is about turning pain into strength, while \"Thunder\" is about his childhood dreams of escaping his ordinary life. Built on electronic beats and huge choruses, the album produced three massive hits, including \"Whatever It Takes.\""
+  },
+  {
+    "id": "highly-suspect-the-boy-who-died-wolf",
+    "title": "The Boy Who Died Wolf",
+    "artist": "Highly Suspect",
+    "releaseDate": "2016-11-18",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Highly Suspect are a band from Cape Cod, Massachusetts, led by Johnny Stevens, who started out playing covers in bars. The Boy Who Died Wolf includes \"My Name Is Human,\" nominated for a Grammy for Best Rock Song, and \"Little One.\""
   },
   {
     "id": "king-gizzard-and-the-lizard-wizard-nonagon-infinity",
@@ -237,6 +307,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Ty Segall is a garage rock musician from California, known for releasing music at a fast pace. Manipulator, his longest album, took 14 months to make, much longer than usual. It mixes glam rock, psychedelia and catchy guitar riffs, and many critics called it his best work."
+  },
+  {
+    "id": "royal-blood-royal-blood",
+    "title": "Royal Blood",
+    "artist": "Royal Blood",
+    "releaseDate": "2014-08-25",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Royal Blood are a duo from Brighton, England: Mike Kerr on bass and vocals and Ben Thatcher on drums. Kerr runs his bass through effects to sound like a heavy guitar. Their debut album, including \"Figure It Out\" and \"Out of the Black,\" reached number one in the UK."
+  },
+  {
+    "id": "cage-the-elephant-melophobia",
+    "title": "Melophobia",
+    "artist": "Cage the Elephant",
+    "releaseDate": "2013-10-08",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cage the Elephant are a band from Bowling Green, Kentucky, led by Matt Shultz. Melophobia, meaning \"fear of music,\" was their attempt to write honestly without copying other bands. It includes \"Come a Little Closer\" and \"Cigarette Daydreams.\""
   },
   {
     "id": "queens-of-the-stone-age-like-clockwork",
