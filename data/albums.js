@@ -25796,7 +25796,7 @@ window.DJ_ALBUMS = [
     "genre": "Jazz",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Kurt Elling is an American jazz singer from Chicago known for his rich baritone voice and vocalese, singing words to famous jazz solos. The Messenger was his second album and was nominated for a Grammy. It includes his version of \"Nature Boy\"."
+    "history": "Kurt Elling is an American jazz singer from Chicago known for his rich baritone voice and vocalese, singing words to famous jazz solos. The Messenger was his second album and was nominated for a Grammy, showing his bold mix of jazz singing, poetry and improvisation."
   },
   {
     "id": "medeski-martin-and-wood-shack-man",
@@ -25996,7 +25996,7 @@ window.DJ_ALBUMS = [
     "genre": "Jazz",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Bobby McFerrin is an American singer from New York famous for using his voice as an instrument. Spontaneous Inventions is mostly improvised and was recorded with guests including Herbie Hancock, Wayne Shorter and comedian Robin Williams. It won a Grammy for Best Male Jazz Vocal Performance."
+    "history": "Bobby McFerrin is an American singer from New York famous for using his voice as an instrument. Spontaneous Inventions is mostly improvised and was recorded with guests including Herbie Hancock, Wayne Shorter and comedian Robin Williams. It shows his playful humor and amazing vocal range in front of a live audience."
   },
   {
     "id": "hailu-mergia-hailu-mergia-and-his-classical-instrument",
@@ -28616,7 +28616,7 @@ window.DJ_ALBUMS = [
     "genre": "Jazz",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Stanley Turrentine was an American tenor saxophonist from Pittsburgh, known for his big, soulful tone. That's Where It's At was recorded for Blue Note with pianist Les McCann. It mixes soul jazz and blues, and includes \"Light Blue\" and \"Smile, Stacey\"."
+    "history": "Stanley Turrentine was an American tenor saxophonist from Pittsburgh, known for his big, soulful tone. That's Where It's At was recorded for Blue Note with pianist Les McCann. It mixes soul jazz and blues, and includes \"Smile, Stacey\" and a relaxed version of \"Soft Pedal Blues\"."
   },
   {
     "id": "carmen-mcrae-carmen-mcrae-sings-lover-man",
