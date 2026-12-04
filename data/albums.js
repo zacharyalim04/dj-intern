@@ -19599,6 +19599,16 @@ window.DJ_ALBUMS = [
     "history": "Olivia Dean is a singer from London who studied at the BRIT School. Her debut mixes soul, pop and jazz with warm, honest songs about love and growing up. Songs like \"Dive\" made it popular, and it was nominated for the Mercury Prize."
   },
   {
+    "id": "daniel-caesar-never-enough",
+    "title": "Never Enough",
+    "artist": "Daniel Caesar",
+    "releaseDate": "2023",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Daniel Caesar is a Canadian R&B singer and songwriter from Toronto, known for gentle, gospel-influenced love songs. Never Enough, his third album, mixes soft soul, folk and electronic sounds. Its songs look at love, doubt and growing up, sung in his smooth, tender voice."
+  },
+  {
     "id": "sza-sos",
     "title": "SOS",
     "artist": "SZA",
@@ -20629,6 +20639,16 @@ window.DJ_ALBUMS = [
     "history": "Emeli Sandé is a Scottish singer-songwriter who studied medicine at the University of Glasgow before focusing on music. Her debut Our Version of Events was the best-selling album of 2012 in the UK. It includes \"Next to Me\" and \"Read All About It, Pt. III\", and she sang at the London Olympics."
   },
   {
+    "id": "elle-varner-perfectly-imperfect",
+    "title": "Perfectly Imperfect",
+    "artist": "Elle Varner",
+    "releaseDate": "2012",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Elle Varner is an American R&B singer and songwriter from Los Angeles, raised in a musical family. Perfectly Imperfect was her debut album, with honest, playful songs about love and insecurity. It includes \"Only Wanna Give It to You\" with J. Cole and \"Refill\"."
+  },
+  {
     "id": "beyonce-4",
     "title": "4",
     "artist": "Beyoncé",
@@ -20709,6 +20729,16 @@ window.DJ_ALBUMS = [
     "history": "The-Dream is an American singer, songwriter and producer from Atlanta who co-wrote hits like Rihanna's \"Umbrella\". Love vs. Money, his second album, was made with producer Tricky Stewart. It includes \"Rockin' That Thang\" and the long title song, and is loved by R&B fans for its smooth, catchy production."
   },
   {
+    "id": "trey-songz-ready",
+    "title": "Ready",
+    "artist": "Trey Songz",
+    "releaseDate": "2009",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Trey Songz is an American R&B singer from Petersburg, Virginia. Ready was his breakthrough album, full of smooth, romantic R&B. It includes \"I Invented Sex\" with Drake and \"Say Aah\" with Fabolous, and it earned him Grammy nominations."
+  },
+  {
     "id": "raphael-saadiq-the-way-i-see-it",
     "title": "The Way I See It",
     "artist": "Raphael Saadiq",
@@ -20767,6 +20797,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ne-Yo is an American singer and songwriter from Arkansas, raised in Las Vegas, who wrote hits for Rihanna and Beyoncé. Year of the Gentleman is a stylish R&B and pop album inspired by classic crooners. It includes \"Closer\" and \"Miss Independent\", which won a Grammy."
+  },
+  {
+    "id": "jazmine-sullivan-fearless",
+    "title": "Fearless",
+    "artist": "Jazmine Sullivan",
+    "releaseDate": "2008",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Jazmine Sullivan is an American R&B singer from Philadelphia with a big, powerful voice. Fearless was her debut album. It includes \"Need U Bad\", produced by Missy Elliott, and \"Bust Your Windows\", a dramatic song about getting revenge on a cheating boyfriend by smashing his car."
   },
   {
     "id": "sharon-jones-and-the-dap-kings-100-days-100-nights",
@@ -21469,6 +21509,36 @@ window.DJ_ALBUMS = [
     "history": "Mariah Carey is an American singer from New York famous for her wide vocal range. Rainbow mixes pop ballads with hip-hop collaborations, featuring guests like Jay-Z, Snoop Dogg and Missy Elliott. It includes \"Heartbreaker\" and \"Thank God I Found You\", both number-one hits in America."
   },
   {
+    "id": "jagged-edge-j-e-heartbreak",
+    "title": "J.E. Heartbreak",
+    "artist": "Jagged Edge",
+    "releaseDate": "1999",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jagged Edge are an American R&B vocal group from Atlanta, signed to Jermaine Dupri's So So Def label. J.E. Heartbreak was their breakthrough album. It includes \"He Can't Love U\" and \"Let's Get Married\", a wedding-themed hit that later got a remix with Run of Run-DMC."
+  },
+  {
+    "id": "702-702",
+    "title": "702",
+    "artist": "702",
+    "releaseDate": "1999",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "702 were an American R&B vocal group from Las Vegas, named after the city's area code. Their second album includes \"Where My Girls At?\", written and produced by Missy Elliott, which became their biggest hit. The album mixes catchy R&B with hip-hop beats."
+  },
+  {
+    "id": "dave-hollister-ghetto-hymns",
+    "title": "Ghetto Hymns",
+    "artist": "Dave Hollister",
+    "releaseDate": "1999",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dave Hollister is an American R&B singer from Chicago who first sang with the group Blackstreet. Ghetto Hymns was his debut solo album, mixing gospel-style singing with street-wise R&B. It includes \"My Favorite Girl\", one of his best-known songs."
+  },
+  {
     "id": "lauryn-hill-the-miseducation-of-lauryn-hill",
     "title": "The Miseducation of Lauryn Hill",
     "artist": "Lauryn Hill",
@@ -21537,6 +21607,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "112 are an American R&B group from Atlanta, Georgia, signed to Sean Combs's Bad Boy Records. Room 112, their second album, has smooth, romantic songs with hip-hop production. It includes \"Love Me\" with Mase and \"Anywhere\" featuring Lil' Zane."
+  },
+  {
+    "id": "dru-hill-enter-the-dru",
+    "title": "Enter the Dru",
+    "artist": "Dru Hill",
+    "releaseDate": "1998",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dru Hill are an American R&B vocal group from Baltimore, Maryland, with lead singer Sisqó. Enter the Dru was their second album. It includes \"How Deep Is Your Love\", a hit from the film Rush Hour, and the ballad \"These Are the Times\"."
   },
   {
     "id": "janet-jackson-the-velvet-rope",
@@ -21967,6 +22047,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Tevin Campbell is an American singer from Texas who was discovered as a child and mentored by Quincy Jones. I'm Ready, released when he was a teenager, includes \"Can We Talk\", written by Babyface, and the title track. It went double platinum."
+  },
+  {
+    "id": "h-town-fever-for-da-flavor",
+    "title": "Fever for da Flavor",
+    "artist": "H-Town",
+    "releaseDate": "1993",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "H-Town were an American R&B vocal group from Houston, Texas. Fever for da Flavor was their debut album, mixing smooth harmonies with hip-hop beats. It includes \"Knockin' da Boots\", a slow, romantic jam that became their biggest hit."
   },
   {
     "id": "whitney-houston-the-bodyguard-original-soundtrack-album",
@@ -22539,6 +22629,16 @@ window.DJ_ALBUMS = [
     "history": "Midnight Star were a funk band formed by students at Kentucky State University. No Parking on the Dance Floor mixes funk with electro, robotic vocoder voices and synthesizers. It includes \"Freak-A-Zoid\" and the title track, and went double platinum."
   },
   {
+    "id": "jeffrey-osborne-stay-with-me-tonight",
+    "title": "Stay with Me Tonight",
+    "artist": "Jeffrey Osborne",
+    "releaseDate": "1983",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jeffrey Osborne is an American R&B singer from Providence, Rhode Island, who first sang lead with the funk band L.T.D. Stay with Me Tonight was his second solo album, mixing smooth ballads with upbeat dance songs. Its title track became one of his best-known hits."
+  },
+  {
     "id": "the-gap-band-gap-band-iv",
     "title": "Gap Band IV",
     "artist": "The Gap Band",
@@ -22889,6 +22989,16 @@ window.DJ_ALBUMS = [
     "history": "Chic were an American band from New York led by guitarist Nile Rodgers and bassist Bernard Edwards. Risqué includes \"Good Times\", whose bass line was used in the Sugarhill Gang's \"Rapper's Delight\", one of the first hip-hop hits. It also includes \"My Forbidden Lover\"."
   },
   {
+    "id": "earth-wind-and-fire-i-am",
+    "title": "I Am",
+    "artist": "Earth, Wind & Fire",
+    "releaseDate": "1979",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Earth, Wind & Fire are an American band from Chicago led by Maurice White, famous for horns and joyful funk. I Am includes \"Boogie Wonderland\", a disco hit sung with the Emotions, and the ballad \"After the Love Has Gone\", which won a Grammy Award. It was one of their biggest albums."
+  },
+  {
     "id": "marvin-gaye-here-my-dear",
     "title": "Here, My Dear",
     "artist": "Marvin Gaye",
@@ -23007,6 +23117,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Funkadelic were an American funk-rock band led by George Clinton, part of the Parliament-Funkadelic collective. One Nation Under a Groove mixes funk with heavy rock guitar. Its title song spent six weeks at number one on the R&B chart, and the album was their most successful."
+  },
+  {
+    "id": "teddy-pendergrass-life-is-a-song-worth-singing",
+    "title": "Life Is a Song Worth Singing",
+    "artist": "Teddy Pendergrass",
+    "releaseDate": "1978",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Teddy Pendergrass was an American soul singer from Philadelphia who first sang lead with Harold Melvin & the Blue Notes. Life Is a Song Worth Singing has smooth, romantic Philadelphia soul. It includes \"Close the Door\", one of his best-known love songs."
   },
   {
     "id": "ann-sexton-the-beginning",
@@ -23787,6 +23907,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Roberta Flack was an American singer and pianist from North Carolina. Killing Me Softly is a gentle, jazzy soul album. Its title song, \"Killing Me Softly with His Song\", spent weeks at number one in America and won the Grammy for Record of the Year."
+  },
+  {
+    "id": "the-o-jays-ship-ahoy",
+    "title": "Ship Ahoy",
+    "artist": "The O'Jays",
+    "releaseDate": "1973",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The O'Jays are an American soul group from Canton, Ohio. Ship Ahoy was produced by Kenny Gamble and Leon Huff in Philadelphia. It includes \"For the Love of Money\", with its famous bass line, and \"Put Your Hands Together\", while its title track describes the horror of slave ships."
   },
   {
     "id": "stevie-wonder-talking-book",
