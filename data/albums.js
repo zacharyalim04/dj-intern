@@ -12459,6 +12459,16 @@ window.DJ_ALBUMS = [
     "history": "Kevin Gates is a rapper and singer from Baton Rouge, Louisiana, known for his raw, emotional lyrics about struggle, loyalty and mental health. Islah, named after his daughter, was his first official studio album. It includes \"2 Phones\" and \"Really Really\", and went platinum."
   },
   {
+    "id": "run-the-jewels-run-the-jewels-3",
+    "title": "Run the Jewels 3",
+    "artist": "Run the Jewels",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Run the Jewels are an American hip-hop duo made up of rapper and producer El-P from Brooklyn and rapper Killer Mike from Atlanta. Run the Jewels 3 was released as a surprise free download on Christmas Eve 2016 and mixes hard, booming beats with angry, political lyrics. Critics praised it widely."
+  },
+  {
     "id": "travis-scott-rodeo",
     "title": "Rodeo",
     "artist": "Travis Scott",
@@ -13027,6 +13037,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "K'naan is a Somali-Canadian rapper who fled the civil war in Somalia as a child and grew up in Toronto. Troubadour mixes hip-hop with African music and rock. It includes \"Wavin' Flag\", which in a remixed version became the Coca-Cola anthem of the 2010 World Cup."
+  },
+  {
+    "id": "raekwon-only-built-4-cuban-linx-pt-ii",
+    "title": "Only Built 4 Cuban Linx... Pt. II",
+    "artist": "Raekwon",
+    "releaseDate": "2009",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Raekwon is an American rapper from Staten Island, a member of the Wu-Tang Clan. Only Built 4 Cuban Linx... Pt. II is the long-awaited sequel to his classic 1995 debut, again featuring Ghostface Killah and with beats from RZA, J Dilla and others. Fans and critics hailed it as a true return to form."
   },
   {
     "id": "kanye-west-808s-and-heartbreak",
@@ -13707,6 +13727,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Devin the Dude is an American rapper from Houston, known for his laid-back, funny and honest songs about everyday life and weed. Just Tryin' ta Live was released by Rap-A-Lot and includes beats from Dr. Dre and DJ Premier. Many rappers admire him as one of the most original voices in Southern hip-hop."
+  },
+  {
+    "id": "lauryn-hill-mtv-unplugged-no-2-0",
+    "title": "MTV Unplugged No. 2.0",
+    "artist": "Lauryn Hill",
+    "releaseDate": "2002",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lauryn Hill is an American singer and rapper from New Jersey who rose to fame with the Fugees and her solo album The Miseducation of Lauryn Hill. MTV Unplugged No. 2.0 shows her alone with an acoustic guitar, singing raw, new songs and talking openly between them. It divided critics but is now admired by many fans."
   },
   {
     "id": "nas-stillmatic",
@@ -14439,6 +14469,16 @@ window.DJ_ALBUMS = [
     "history": "Pete Rock is an American hip-hop producer and DJ from Mount Vernon, New York, famous for his jazzy, horn-filled beats and his work with CL Smooth. Soul Survivor was his first solo album, with guests including Ghostface Killah, Raekwon and Black Thought. It shows off his warm, soulful production style."
   },
   {
+    "id": "dmx-flesh-of-my-flesh-blood-of-my-blood",
+    "title": "Flesh of My Flesh, Blood of My Blood",
+    "artist": "DMX",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "DMX was an American rapper from Yonkers, New York, known for his growling voice and intense, emotional style. Flesh of My Flesh, Blood of My Blood was his second album of 1998, after his debut earlier that year. It debuted at number one, and its cover, showing him covered in blood, caused controversy."
+  },
+  {
     "id": "company-flow-funcrusher-plus",
     "title": "Funcrusher Plus",
     "artist": "Company Flow",
@@ -14597,6 +14637,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Killarmy were an American hip-hop group from Ohio and New York, closely linked to the Wu-Tang Clan. Silent Weapons for Quiet Wars was their debut album, mostly produced by 4th Disciple, with dark, cinematic beats full of military samples and lyrics about conspiracies, war and religion. It is a favorite of Wu-Tang fans."
+  },
+  {
+    "id": "busta-rhymes-when-disaster-strikes",
+    "title": "When Disaster Strikes...",
+    "artist": "Busta Rhymes",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Busta Rhymes is an American rapper from Brooklyn, known for his wild, energetic delivery and colorful music videos. When Disaster Strikes... was his second album and includes \"Put Your Hands Where My Eyes Could See\" and \"Dangerous\". Its theme of a coming apocalypse fit his larger-than-life style."
   },
   {
     "id": "mobb-deep-hell-on-earth",
@@ -14807,6 +14857,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lord Finesse is an American rapper and producer from the Bronx, a founding member of the Diggin' in the Crates crew, famous as a battle rapper and a mentor to Big L. The Awakening mixes his punchline-filled rhymes with jazzy, soulful beats, much of which he produced himself. It is admired by underground fans."
+  },
+  {
+    "id": "a-tribe-called-quest-beats-rhymes-and-life",
+    "title": "Beats, Rhymes and Life",
+    "artist": "A Tribe Called Quest",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "A Tribe Called Quest were an American hip-hop group from Queens, New York, led by Q-Tip and Phife Dawg. Beats, Rhymes and Life was their fourth album, darker and more stripped-back than earlier work, with production help from a young J Dilla. It debuted at number one on the Billboard 200."
   },
   {
     "id": "the-pharcyde-labcabincalifornia",
@@ -15399,6 +15459,16 @@ window.DJ_ALBUMS = [
     "history": "Fat Joe is an American rapper from the Bronx, New York, of Puerto Rican and Cuban descent. Represent was his debut album, recorded with the Diggin' in the Crates crew, and includes \"Flow Joe\", a hit on the rap charts. It was the start of a long career that made him one of New York's best-known rappers."
   },
   {
+    "id": "cypress-hill-black-sunday",
+    "title": "Black Sunday",
+    "artist": "Cypress Hill",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cypress Hill are an American hip-hop group from South Gate, California, known for B-Real's nasal voice, DJ Muggs's dark beats and songs about marijuana. Black Sunday was their second album and includes \"Insane in the Brain\", a big crossover hit. It debuted at number one on the Billboard 200."
+  },
+  {
     "id": "dr-dre-the-chronic",
     "title": "The Chronic",
     "artist": "Dr. Dre",
@@ -15529,6 +15599,26 @@ window.DJ_ALBUMS = [
     "history": "Ganksta N-I-P is an American rapper from the South Park area of Houston, signed to Rap-A-Lot Records. The South Park Psycho was his debut album and is full of extremely violent, horror-movie lyrics delivered in a fast, wild style. It is often named among the first horrorcore albums."
   },
   {
+    "id": "ice-cube-the-predator",
+    "title": "The Predator",
+    "artist": "Ice Cube",
+    "releaseDate": "1992",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ice Cube is an American rapper and actor from South Central Los Angeles. The Predator was released after the 1992 Los Angeles riots and reflects the anger of that time. It includes \"It Was a Good Day\", a laid-back song about a perfect day in the neighborhood. It debuted at number one on both the pop and R&B charts."
+  },
+  {
+    "id": "beastie-boys-check-your-head",
+    "title": "Check Your Head",
+    "artist": "Beastie Boys",
+    "releaseDate": "1992",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Beastie Boys were an American hip-hop group from New York who began as a hardcore punk band. Check Your Head saw them pick up their instruments again, mixing hip-hop with punk, funk and jazz. Recorded in their own studio in Los Angeles, it includes \"So What'cha Want\" and \"Pass the Mic\"."
+  },
+  {
     "id": "del-the-funky-homosapien-i-wish-my-brother-george-was-here",
     "title": "I Wish My Brother George Was Here",
     "artist": "Del the Funky Homosapien",
@@ -15649,6 +15739,26 @@ window.DJ_ALBUMS = [
     "history": "Gang Starr were a duo of rapper Guru from Boston and producer DJ Premier from Texas, based in Brooklyn. Step in the Arena was where Premier's style of chopped jazz samples and scratched hooks took shape. It includes \"Just to Get a Rep\" and is a classic of 1990s East Coast rap."
   },
   {
+    "id": "ice-cube-death-certificate",
+    "title": "Death Certificate",
+    "artist": "Ice Cube",
+    "releaseDate": "1991",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ice Cube is an American rapper and actor from Los Angeles who wrote many of N.W.A's lyrics before going solo. Death Certificate is split into a Death Side, a picture of where society is, and a Life Side, a picture of where it needs to go. Its angry, political songs made it one of the most controversial rap albums ever."
+  },
+  {
+    "id": "de-la-soul-de-la-soul-is-dead",
+    "title": "De La Soul Is Dead",
+    "artist": "De La Soul",
+    "releaseDate": "1991",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "De La Soul were an American hip-hop trio from Long Island, New York, famous for their playful, creative style. De La Soul Is Dead was a darker, more sarcastic follow-up to their hippie-like debut, with a cover showing a broken daisy pot. It includes skits and songs that reject the \"hippie\" label given to them."
+  },
+  {
     "id": "brand-nubian-one-for-all",
     "title": "One for All",
     "artist": "Brand Nubian",
@@ -15757,6 +15867,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Above the Law were an American hip-hop group from Pomona, California, signed to Eazy-E's label Ruthless Records. Their debut album was produced by the group together with Dr. Dre. Its smooth, funk-based beats and laid-back style helped point toward the G-funk sound that Dre made famous a few years later."
+  },
+  {
+    "id": "ll-cool-j-mama-said-knock-you-out",
+    "title": "Mama Said Knock You Out",
+    "artist": "LL Cool J",
+    "releaseDate": "1990",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "LL Cool J is an American rapper and actor from Queens, New York, one of the first stars of Def Jam Records. Mama Said Knock You Out was his comeback album, produced mostly by Marley Marl. Its title song, a furious answer to critics who said he was finished, became one of his most famous songs and won a Grammy."
   },
   {
     "id": "queen-latifah-all-hail-the-queen",
