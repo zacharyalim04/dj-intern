@@ -1416,7 +1416,7 @@ window.DJ_ALBUMS = [
     "genre": "Rock",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "Hoodoo Gurus are a band from Sydney, Australia, who mix garage rock, power pop and 1960s surf music with funny lyrics about pop culture. Stoneage Romeos, their debut album, includes \"I Want You Back\" and \"Leilani.\" It is dedicated to TV characters."
+    "history": "Hoodoo Gurus are a band from Sydney, Australia, who mix garage rock, power pop and 1960s surf music with funny lyrics about pop culture. Stoneage Romeos, their debut album, includes \"I Want You Back\" and \"Leilani.\""
   },
   {
     "id": "the-police-synchronicity",
@@ -9469,6 +9469,16 @@ window.DJ_ALBUMS = [
     "history": "Brandy became famous as a teenager with her sitcom Moesha and her duet with Monica, \"The Boy Is Mine.\" Full Moon, made mostly with producer Rodney Jerkins, is a sleek, futuristic R&B album, and she revealed her pregnancy around its release. Its vocal layering influenced many later singers."
   },
   {
+    "id": "floetry-floetic",
+    "title": "Floetic",
+    "artist": "Floetry",
+    "releaseDate": "2002",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Floetry were a London duo of singer Marsha Ambrosius and poet Natalie Stewart who moved to Philadelphia. Floetic mixes neo-soul singing with spoken-word poetry, including \"Say Yes\" and \"Floetic.\" Ambrosius also wrote \"Butterflies\" for Michael Jackson."
+  },
+  {
     "id": "usher-8701",
     "title": "8701",
     "artist": "Usher",
@@ -9517,6 +9527,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "India.Arie grew up in Denver and Atlanta and played acoustic guitar, unusual for R&B at the time. Acoustic Soul includes \"Video,\" a song about self-acceptance and rejecting beauty standards. She was nominated for seven Grammys, including Album of the Year."
+  },
+  {
+    "id": "jaheim-ghetto-love",
+    "title": "Ghetto Love",
+    "artist": "Jaheim",
+    "releaseDate": "2001",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Jaheim is an R&B singer from New Jersey, discovered by Kay Gee of Naughty by Nature. Ghetto Love, his debut album, mixes classic soul singing with hip-hop beats, including \"Could It Be\" and \"Just in Case.\" His deep voice drew comparisons to Luther Vandross."
   },
   {
     "id": "erykah-badu-mama-s-gun",
@@ -9597,6 +9617,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "After the Fugees became famous, Lauryn Hill made her only solo studio album while pregnant with her first son, Zion, who is celebrated in a song named after him. The title nods to Carter G. Woodson's 1933 book The Mis-Education of the Negro. Between songs, a teacher talks with students about love. It won five Grammys, including Album of the Year, the first hip-hop album to do so."
+  },
+  {
+    "id": "monica-the-boy-is-mine",
+    "title": "The Boy Is Mine",
+    "artist": "Monica",
+    "releaseDate": "1998-07-14",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Monica is a singer from Atlanta who released her first hit as a teenager. The title track of The Boy Is Mine, a duet with Brandy, spent 13 weeks at number one and won a Grammy. The album also includes \"The First Night\" and \"Angel of Mine.\""
   },
   {
     "id": "brandy-never-say-never",
@@ -9729,6 +9759,16 @@ window.DJ_ALBUMS = [
     "history": "Boyz II Men met at a performing arts high school in Philadelphia. II includes \"I'll Make Love to You\" and \"On Bended Knee,\" which both topped the charts for weeks. \"I'll Make Love to You\" spent 14 weeks at number one, tying Whitney Houston's record at the time. The group's four-part harmonies defined 1990s R&B ballads."
   },
   {
+    "id": "jodeci-diary-of-a-mad-band",
+    "title": "Diary of a Mad Band",
+    "artist": "Jodeci",
+    "releaseDate": "1993-12-21",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jodeci were an R&B group of two pairs of brothers from North Carolina, K-Ci and JoJo Hailey and DeVante Swing and Mr. Dalvin. Diary of a Mad Band includes \"Cry for You\" and \"Feenin'.\" Their gospel voices mixed with hip-hop style defined 1990s R&B."
+  },
+  {
     "id": "meshell-ndegeocello-plantation-lullabies",
     "title": "Plantation Lullabies",
     "artist": "Meshell Ndegeocello",
@@ -9747,6 +9787,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Whitney Houston starred with Kevin Costner in the film The Bodyguard. Costner suggested she sing \"I Will Always Love You,\" a song written by Dolly Parton, and Houston opened it with an unaccompanied verse. It became one of the best-selling singles of all time, and the soundtrack became the best-selling soundtrack album ever."
+  },
+  {
+    "id": "swv-it-s-about-time",
+    "title": "It's About Time",
+    "artist": "SWV",
+    "releaseDate": "1992-10-27",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "SWV, short for Sisters with Voices, are a trio from New York. Their debut album includes \"Weak\" and \"Right Here,\" whose remix sampling Michael Jackson's \"Human Nature\" became a classic. Lead singer Coko's high, powerful voice became their trademark."
   },
   {
     "id": "sade-love-deluxe",
@@ -9779,6 +9829,16 @@ window.DJ_ALBUMS = [
     "history": "Janet Jackson and producers Jimmy Jam and Terry Lewis made Rhythm Nation 1814 as a call for unity, inspired by news reports about racism, poverty and violence. The number in the title refers to the year \"The Star-Spangled Banner\" was written. Its military-style dance videos were iconic, and it became the only album to produce number one hits on the Billboard Hot 100 in three separate calendar years."
   },
   {
+    "id": "soul-ii-soul-club-classics-vol-one",
+    "title": "Club Classics Vol. One",
+    "artist": "Soul II Soul",
+    "releaseDate": "1989-04-10",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Soul II Soul are a London collective led by Jazzie B, who started as a sound system playing parties. Club Classics Vol. One, with singer Caron Wheeler, includes \"Back to Life\" and \"Keep On Movin'.\" Its laid-back beat influenced R&B and dance music worldwide."
+  },
+  {
     "id": "prince-sign-o-the-times",
     "title": "Sign o' the Times",
     "artist": "Prince",
@@ -9789,6 +9849,16 @@ window.DJ_ALBUMS = [
     "history": "Prince made Sign o' the Times after breaking up his band the Revolution, combining songs from several abandoned projects. He sometimes sang in a sped-up voice as an alter ego named Camille. The double album covers everything from AIDS and drugs to love and faith, and it is often called his masterpiece."
   },
   {
+    "id": "anita-baker-rapture",
+    "title": "Rapture",
+    "artist": "Anita Baker",
+    "releaseDate": "1986-03-20",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Anita Baker is a singer from Detroit known for her rich, smoky voice. Rapture, a smooth blend of soul and jazz, includes \"Sweet Love\" and \"Caught Up in the Rapture.\" It sold millions of copies and won two Grammys."
+  },
+  {
     "id": "janet-jackson-control",
     "title": "Control",
     "artist": "Janet Jackson",
@@ -9797,6 +9867,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "At 19, Janet Jackson fired her father, Joe Jackson, as her manager and moved to Minneapolis to work with Prince's former bandmates Jimmy Jam and Terry Lewis. Control was her declaration of independence, with tough funk songs like \"Nasty\" and \"What Have You Done for Me Lately.\" It made her a star in her own right, outside her famous family."
+  },
+  {
+    "id": "cameo-word-up",
+    "title": "Word Up!",
+    "artist": "Cameo",
+    "releaseDate": "1986",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cameo are a funk band from New York led by Larry Blackmon, famous for his high-top fade haircut and red codpiece. Word Up!, with its title track's strange, robotic funk sound, became their biggest hit and was later covered by Korn and Little Mix."
   },
   {
     "id": "chaka-khan-i-feel-for-you",
@@ -9829,6 +9909,16 @@ window.DJ_ALBUMS = [
     "history": "Lionel Richie had been the singer of the Commodores before going solo. Can't Slow Down includes \"All Night Long (All Night),\" which he performed at the closing ceremony of the 1984 Los Angeles Olympics, and \"Hello,\" with its famous video of a blind sculptor. It won the Grammy for Album of the Year."
   },
   {
+    "id": "the-gap-band-gap-band-iv",
+    "title": "Gap Band IV",
+    "artist": "The Gap Band",
+    "releaseDate": "1982",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Gap Band were brothers Charlie, Ronnie and Robert Wilson from Tulsa, Oklahoma, named after three streets in Tulsa's Greenwood district. Gap Band IV includes \"Outstanding,\" one of the most sampled songs ever, \"Early in the Morning\" and \"You Dropped a Bomb on Me.\""
+  },
+  {
     "id": "luther-vandross-never-too-much",
     "title": "Never Too Much",
     "artist": "Luther Vandross",
@@ -9837,6 +9927,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Luther Vandross spent years as a backup singer for David Bowie, Bette Midler and others, and sang commercial jingles. He insisted on producing his own debut album. Never Too Much, with its joyful title track, made him one of the greatest R&B voices of the 1980s, admired for his smooth, precise phrasing."
+  },
+  {
+    "id": "rick-james-street-songs",
+    "title": "Street Songs",
+    "artist": "Rick James",
+    "releaseDate": "1981-04-07",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rick James was a funk singer from Buffalo, New York, who called his style \"punk funk.\" Street Songs includes \"Super Freak\" and \"Give It to Me Baby,\" and \"Fire and Desire,\" a duet with Teena Marie. It was his best-selling album."
   },
   {
     "id": "teena-marie-it-must-be-magic",
@@ -9857,6 +9957,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Go All the Way includes \"Don't Say Goodnight (It's Time for Love),\" a slow jam that topped the R&B chart. By 1980 the Isley Brothers had moved from funk-rock to smooth, romantic soul, led by Ronald Isley's silky falsetto."
+  },
+  {
+    "id": "zapp-zapp",
+    "title": "Zapp",
+    "artist": "Zapp",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Zapp are a funk band from Dayton, Ohio, led by Roger Troutman, famous for singing through a talk box, a device that makes voices sound robotic. Their debut album, co-produced by Bootsy Collins, includes \"More Bounce to the Ounce,\" later sampled by many West Coast rappers."
   },
   {
     "id": "marvin-gaye-here-my-dear",
@@ -9917,6 +10027,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "I Want You was mostly written and produced by Leon Ware, who offered the songs to Marvin Gaye. Its sensual, smooth grooves were inspired by Gaye's relationship with Janis Hunter, who became his second wife. The cover is a painting by Ernie Barnes, The Sugar Shack."
+  },
+  {
+    "id": "leon-ware-musical-massage",
+    "title": "Musical Massage",
+    "artist": "Leon Ware",
+    "releaseDate": "1976",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Leon Ware was a songwriter and producer from Detroit who wrote many of the songs on Marvin Gaye's I Want You, which were first meant for this album. Musical Massage, released by Motown, is a smooth, sensual soul album that flopped but later became a cult favorite."
   },
   {
     "id": "parliament-mothership-connection",
@@ -10409,6 +10529,16 @@ window.DJ_ALBUMS = [
     "history": "Otis Blue was recorded at Stax Records in Memphis, mostly in a single day. Sam Cooke had been killed months earlier, and Redding honored his hero by recording three of his songs, including \"A Change Is Gonna Come.\" The album also includes Redding's original version of \"Respect\" and a cover of the Rolling Stones' \"Satisfaction.\" Redding died in a plane crash in 1967 at age 26."
   },
   {
+    "id": "otis-redding-otis-blue",
+    "title": "Otis Blue",
+    "artist": "Otis Redding",
+    "releaseDate": "1965-09-15",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Otis Redding was a soul singer from Macon, Georgia, signed to Stax Records in Memphis. Otis Blue includes his original version of \"Respect,\" later made famous by Aretha Franklin, plus covers of the Rolling Stones' \"Satisfaction\" and Sam Cooke's \"A Change Is Gonna Come.\" He died in a plane crash in 1967 at 26."
+  },
+  {
     "id": "sam-cooke-ain-t-that-good-news",
     "title": "Ain't That Good News",
     "artist": "Sam Cooke",
@@ -10417,6 +10547,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Sam Cooke was a gospel star who crossed over to pop. Inspired by Bob Dylan's \"Blowin' in the Wind\" and by being turned away from a whites-only motel in Louisiana, he wrote \"A Change Is Gonna Come,\" which became an anthem of the civil rights movement. He was shot dead in December 1964, months after this album's release."
+  },
+  {
+    "id": "sam-cooke-night-beat",
+    "title": "Night Beat",
+    "artist": "Sam Cooke",
+    "releaseDate": "1963",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Sam Cooke was a gospel singer from Chicago who became one of the first great soul stars. Night Beat is a quiet, late-night blues album recorded over a few nights with a small band, including \"Lost and Lookin'\" and \"Little Red Rooster.\" Many fans consider it his finest album."
   },
   {
     "id": "ray-charles-modern-sounds-in-country-and-western-music",
