@@ -23176,7 +23176,7 @@ window.DJ_ALBUMS = [
     "genre": "R&B / Soul",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Michael Jackson was an American singer from Gary, Indiana, called the King of Pop. Got to Be There was his first solo album, made at thirteen while he was still a member of the Jackson 5. It includes the title song and \"Rockin' Robin\" and \"I Wanna Be Where You Are\"."
+    "history": "Michael Jackson was an American singer from Gary, Indiana, called the King of Pop. Got to Be There was his first solo album, made at thirteen while he was still a member of the Jackson 5. It includes the title song, \"Rockin' Robin\" and \"I Wanna Be Where You Are\"."
   },
   {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
@@ -23616,7 +23616,7 @@ window.DJ_ALBUMS = [
     "genre": "R&B / Soul",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Marvin Gaye was an American soul singer from Washington, D.C. M.P.G., named after his initials, was his first number-one album on the R&B chart. It includes \"Too Busy Thinking About My Baby\" and \"That's the Way Love Is\"."
+    "history": "Marvin Gaye was an American soul singer from Washington, D.C. M.P.G., named after his initials, was his first number-one album on the R&B chart. It includes \"Too Busy Thinking About My Baby\", a top-five hit in America, and has a smooth, polished Motown sound."
   },
   {
     "id": "the-jackson-5-diana-ross-presents-the-jackson-5",
