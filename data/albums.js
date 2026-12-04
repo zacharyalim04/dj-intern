@@ -33116,7 +33116,7 @@ window.DJ_ALBUMS = [
     "genre": "Electronic",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Klaus Schulze was a German electronic musician from Berlin who was briefly a member of Tangerine Dream. Moondawn has two long, flowing synthesizer pieces, \"Floating\" and \"Mindphaser\", with drums by Harald Großkopf. It was one of the first albums he made using the Moog synthesizer and is a classic of the Berlin School style."
+    "history": "Klaus Schulze was a German electronic musician from Berlin who was briefly a member of Tangerine Dream. Moondawn has two long, flowing synthesizer pieces, \"Floating\" and \"Mindphaser\", with drums by Harald Großkopf. Its slowly building sequences made it a classic of the Berlin School style of electronic music."
   },
   {
     "id": "kraftwerk-radio-activity",
