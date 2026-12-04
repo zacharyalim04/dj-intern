@@ -28499,6 +28499,16 @@ window.DJ_ALBUMS = [
     "history": "Beat Happening were a trio from Olympia, Washington, led by Calvin Johnson, founder of K Records. They played simple songs with no bass, using cheap guitars and childlike melodies. Kurt Cobain had a K Records logo tattooed on his arm. Beat Happening's do-it-yourself ethic influenced indie pop worldwide."
   },
   {
+    "id": "the-field-mice-for-keeps",
+    "title": "For Keeps",
+    "artist": "The Field Mice",
+    "releaseDate": "1991",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Field Mice were a band from London led by Bobby Wratten and signed to Sarah Records, the home of gentle indie pop. For Keeps, their last album, mixes jangly guitars with electronic beats and sad, romantic lyrics. They broke up soon after and became one of the most loved Sarah bands."
+  },
+  {
     "id": "ride-nowhere",
     "title": "Nowhere",
     "artist": "Ride",
@@ -28599,6 +28609,16 @@ window.DJ_ALBUMS = [
     "history": "The Charlatans are an English band from the West Midlands led by singer Tim Burgess, known for the Hammond organ sound of Rob Collins. Their debut Some Friendly reached number one in the UK during the Madchester boom. It includes \"The Only One I Know\", their breakthrough hit."
   },
   {
+    "id": "the-chills-submarine-bells",
+    "title": "Submarine Bells",
+    "artist": "The Chills",
+    "releaseDate": "1990",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Chills were a band from Dunedin, New Zealand, led by Martin Phillipps and part of the Flying Nun label's famous Dunedin sound. Submarine Bells, their first album on a major label, is dreamy, melodic jangle pop. It includes \"Heavenly Pop Hit\", which became a hit in New Zealand."
+  },
+  {
     "id": "galaxie-500-on-fire",
     "title": "On Fire",
     "artist": "Galaxie 500",
@@ -28637,6 +28657,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Pixies came from Boston and played songs that jumped from quiet to loud. On Doolittle, Black Francis wrote surreal lyrics about violence, the Bible and surrealist cinema, including Luis Buñuel's film Un Chien Andalou in \"Debaser.\" Bassist Kim Deal's sweet harmonies balanced his screams. Its influence on 1990s rock was huge."
+  },
+  {
+    "id": "the-vaselines-dum-dum",
+    "title": "Dum-Dum",
+    "artist": "The Vaselines",
+    "releaseDate": "1989",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Vaselines were a duo from Glasgow of Eugene Kelly and Frances McKee, known for cheeky, sweet and rude songs. Dum-Dum was their only album at the time and sold little. Kurt Cobain loved them, and Nirvana covered \"Molly's Lips\", \"Son of a Gun\" and \"Jesus Doesn't Want Me for a Sunbeam\"."
   },
   {
     "id": "sonic-youth-daydream-nation",
@@ -28689,6 +28719,26 @@ window.DJ_ALBUMS = [
     "history": "Kiss Me, Kiss Me, Kiss Me is a double album recorded in the south of France, mixing dark songs with bright pop like \"Just Like Heaven\" and \"Why Can't I Be You?\" It became the Cure's breakthrough in America. Robert Smith wrote \"Just Like Heaven\" about a trip to the seaside with his girlfriend, Mary, whom he later married."
   },
   {
+    "id": "the-bats-daddy-s-highway",
+    "title": "Daddy's Highway",
+    "artist": "The Bats",
+    "releaseDate": "1987",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Bats are a band from Christchurch, New Zealand, led by Robert Scott, who also played bass in The Clean. Daddy's Highway, their debut album on Flying Nun, is gentle, jangly and melancholy guitar pop. Songs like \"North by North\" made it a favorite of American college radio."
+  },
+  {
+    "id": "the-pastels-up-for-a-bit-with-the-pastels",
+    "title": "Up for a Bit with The Pastels",
+    "artist": "The Pastels",
+    "releaseDate": "1987",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Pastels are a band from Glasgow led by Stephen McRobbie, also known as Stephen Pastel. Their debut album mixes shambling, lo-fi guitar pop with sweet melodies and an amateur charm. The band became the center of Glasgow's indie scene and influenced bands like Belle and Sebastian."
+  },
+  {
     "id": "the-smiths-the-queen-is-dead",
     "title": "The Queen Is Dead",
     "artist": "The Smiths",
@@ -28719,6 +28769,16 @@ window.DJ_ALBUMS = [
     "history": "Felt were led by a singer known only as Lawrence, who planned to release ten albums and ten singles in ten years and then quit, which he did. Forever Breathes the Lonely Word is driven by Martin Duffy's organ and Lawrence's literary lyrics. Felt never had a hit but influenced many indie bands."
   },
   {
+    "id": "the-verlaines-hallelujah-all-the-way-home",
+    "title": "Hallelujah All the Way Home",
+    "artist": "The Verlaines",
+    "releaseDate": "1985",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Verlaines were a band from Dunedin, New Zealand, led by Graeme Downes, who later became a music professor. Their debut album, released on Flying Nun, mixes jangly guitar pop with complex, classical-influenced song structures and literary lyrics. It is a cult classic of New Zealand indie."
+  },
+  {
     "id": "cocteau-twins-treasure",
     "title": "Treasure",
     "artist": "Cocteau Twins",
@@ -28739,6 +28799,36 @@ window.DJ_ALBUMS = [
     "history": "The Smiths formed in Manchester around Morrissey and guitarist Johnny Marr. Their debut includes \"Still Ill\" and \"Suffer Little Children,\" a song about the Moors murders that caused controversy. Marr's jangly guitar and Morrissey's witty, melancholy lyrics made them heroes of British indie."
   },
   {
+    "id": "aztec-camera-high-land-hard-rain",
+    "title": "High Land, Hard Rain",
+    "artist": "Aztec Camera",
+    "releaseDate": "1983",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Aztec Camera were a band from East Kilbride, Scotland, led by Roddy Frame, who wrote these songs as a teenager. High Land, Hard Rain, released on Rough Trade, mixes jangly acoustic guitars with jazz and Latin touches. Songs like \"Oblivious\" and \"Walk Out to Winter\" made it a classic of 1980s indie pop."
+  },
+  {
+    "id": "orange-juice-you-can-t-hide-your-love-forever",
+    "title": "You Can't Hide Your Love Forever",
+    "artist": "Orange Juice",
+    "releaseDate": "1982",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Orange Juice were a band from Glasgow led by Edwyn Collins, first released on the tiny label Postcard Records. Their debut album mixes jangly guitars with funk and soul influences and Collins's witty, croony vocals. They inspired generations of Scottish indie bands, including Franz Ferdinand."
+  },
+  {
+    "id": "josef-k-the-only-fun-in-town",
+    "title": "The Only Fun in Town",
+    "artist": "Josef K",
+    "releaseDate": "1981",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Josef K were a post-punk band from Edinburgh named after the hero of Franz Kafka's The Trial, signed to Postcard Records. The Only Fun in Town, their only album, is nervous, fast and angular, with scratchy guitars. They threw away their first album before releasing this one, and split soon after."
+  },
+  {
     "id": "young-marble-giants-colossal-youth",
     "title": "Colossal Youth",
     "artist": "Young Marble Giants",
@@ -28747,6 +28837,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Young Marble Giants were brothers Stuart and Philip Moxham and singer Alison Statton from Cardiff, Wales. Their only album, Colossal Youth, uses just a few sounds: a bass guitar, an electric organ, a simple drum machine and Statton's calm voice. Its minimalism stood out in the loud post-punk era, and Courtney Love's band Hole later covered one of its songs."
+  },
+  {
+    "id": "the-durutti-column-the-return-of-the-durutti-column",
+    "title": "The Return of the Durutti Column",
+    "artist": "The Durutti Column",
+    "releaseDate": "1980",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Durutti Column is the project of Vini Reilly, a guitarist from Manchester signed to Factory Records. Their debut, produced by Martin Hannett, is a set of delicate, echoing guitar instrumentals. Its first copies came in a sleeve made of sandpaper, designed to damage the records stored next to it."
   },
   {
     "id": "post-malone-f-1-trillion",
