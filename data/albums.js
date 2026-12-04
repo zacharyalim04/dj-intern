@@ -7856,7 +7856,7 @@ window.DJ_ALBUMS = [
     "genre": "Pop",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Shawn Mendes is a Canadian singer-songwriter from Pickering, Ontario. His self-titled third album has a more grown-up sound mixing pop, soul and rock. It includes \"In My Blood\" and \"If I Can't Have You\", and debuted at number one in America."
+    "history": "Shawn Mendes is a Canadian singer-songwriter from Pickering, Ontario. His self-titled third album has a more grown-up sound mixing pop, soul and rock. It includes \"In My Blood\" and \"Youth\" with Khalid, and debuted at number one in America."
   },
   {
     "id": "charli-xcx-pop-2",
