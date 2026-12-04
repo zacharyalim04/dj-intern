@@ -194,7 +194,7 @@
     const shown = new Set(state.history.map((h) => h.albumId));
     let choices = pool.filter((a) => !shown.has(a.id) && a.id !== currentId); // never shown before
     if (!choices.length) choices = pool.filter((a) => a.id !== currentId);    // anything but the current one
-    if (!choices.length) choices = pool;
+    if (!choices.length) return currentId ? null : pool[0];                   // nothing else to offer
     return choices[Math.floor(Math.random() * choices.length)];
   }
 
@@ -203,9 +203,19 @@
     save(KEYS.filters, state.filters);
 
     const key = filterKey();
+    const note = $("#rec-note");
+    note.textContent = "";
     let album = forceNew ? null : findAlbum(state.current[key]);
     if (!album) {
       album = pickNew();
+      if (!album && forceNew && findAlbum(state.current[key])) {
+        // Every album matching these filters is already showing: keep it and say so.
+        album = findAlbum(state.current[key]);
+        note.textContent = "That's the only album for these filters so far. More are on the way, or try another genre or popularity level.";
+        renderWeekly();
+        renderAlbumCard(album, $("#rec-card"));
+        return;
+      }
       if (album) {
         state.current[key] = album.id;
         state.history.unshift({
