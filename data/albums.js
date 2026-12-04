@@ -27839,6 +27839,16 @@ window.DJ_ALBUMS = [
     "history": "Aphex Twin is the alias of Richard D. James, an Irish-born electronic musician raised in Cornwall, England. ...I Care Because You Do mixes harsh, crunchy beats with eerie melodies, and some tracks date back several years. Its cover is a painted self-portrait, the first of his albums to show his grinning face."
   },
   {
+    "id": "kmfdm-nihil",
+    "title": "Nihil",
+    "artist": "KMFDM",
+    "releaseDate": "1995",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "KMFDM are a German industrial band founded by Sascha Konietzko, later based in the United States. Nihil mixes heavy metal guitars with electronic beats and chanted vocals. It includes \"Juke Joint Jezebel\", which appeared on film soundtracks and became their best-known song."
+  },
+  {
     "id": "massive-attack-protection",
     "title": "Protection",
     "artist": "Massive Attack",
@@ -28089,6 +28099,26 @@ window.DJ_ALBUMS = [
     "history": "The Orb are an English electronic group led by Alex Paterson, famous for ambient house. U.F.Orb is full of long, spacey, dubby tracks with strange samples and slow beats, and it surprisingly reached number one on the British album chart. It includes a version of \"Blue Room\", whose almost forty-minute single also became a hit."
   },
   {
+    "id": "front-line-assembly-tactical-neural-implant",
+    "title": "Tactical Neural Implant",
+    "artist": "Front Line Assembly",
+    "releaseDate": "1992",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Front Line Assembly are a Canadian industrial band from Vancouver led by Bill Leeb, a former member of Skinny Puppy. Tactical Neural Implant mixes cold electronic beats, melodic synth lines and distorted vocals with science-fiction themes. It is often named their best album and a classic of electro-industrial music."
+  },
+  {
+    "id": "meat-beat-manifesto-satyricon",
+    "title": "Satyricon",
+    "artist": "Meat Beat Manifesto",
+    "releaseDate": "1992",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Meat Beat Manifesto are an English electronic group from Swindon led by Jack Dangers. Satyricon mixes breakbeats, dub bass, industrial noise and samples. Their earlier tracks influenced the big beat and drum and bass styles, and The Prodigy's Liam Howlett has named them an influence."
+  },
+  {
     "id": "massive-attack-blue-lines",
     "title": "Blue Lines",
     "artist": "Massive Attack",
@@ -28229,6 +28259,16 @@ window.DJ_ALBUMS = [
     "history": "Inner City were the Detroit duo of producer Kevin Saunderson, one of the founders of techno, and singer Paris Grey. Paradise includes \"Big Fun\" and \"Good Life\", which were big hits in the UK. Their mix of techno with soulful vocals helped bring Detroit's sound to a pop audience."
   },
   {
+    "id": "pop-will-eat-itself-this-is-the-day-this-is-the-hour-this-is-this",
+    "title": "This Is the Day...This Is the Hour...This Is This!",
+    "artist": "Pop Will Eat Itself",
+    "releaseDate": "1989",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pop Will Eat Itself were an English band from Stourbridge in the Black Country who mixed guitars, hip-hop beats, samples and pop-culture references. This Is the Day...This Is the Hour...This Is This! includes \"Can U Dig It?\", a list song of things they love. It helped pave the way for indie-dance crossover in Britain."
+  },
+  {
     "id": "front-242-front-by-front",
     "title": "Front by Front",
     "artist": "Front 242",
@@ -28259,6 +28299,16 @@ window.DJ_ALBUMS = [
     "history": "Mr. Fingers is the alias of Larry Heard, a Chicago producer who helped create deep house. Amnesia gathers his early tracks, including \"Can You Feel It\" and \"Mystery of Love\", built from simple drum machines and dreamy synth chords. These tracks gave house music a softer, more emotional side."
   },
   {
+    "id": "skinny-puppy-vivisectvi",
+    "title": "VIVIsectVI",
+    "artist": "Skinny Puppy",
+    "releaseDate": "1988",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Skinny Puppy are a Canadian industrial band from Vancouver, known for harsh electronics, distorted vocals and gory, theatrical shows. VIVIsectVI deals with animal testing, the environment and war, with noisy, dense tracks full of samples. It is often named one of the key albums of industrial music."
+  },
+  {
     "id": "pet-shop-boys-actually",
     "title": "Actually",
     "artist": "Pet Shop Boys",
@@ -28267,6 +28317,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Pet Shop Boys are Neil Tennant, a former editor at the pop magazine Smash Hits, and Chris Lowe, an architecture student. Actually includes \"It's a Sin,\" inspired by Tennant's Catholic upbringing, and \"What Have I Done to Deserve This?\" with Dusty Springfield. Their witty, melancholy synth-pop became hugely influential."
+  },
+  {
+    "id": "nitzer-ebb-that-total-age",
+    "title": "That Total Age",
+    "artist": "Nitzer Ebb",
+    "releaseDate": "1987",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Nitzer Ebb are an English electronic band from Chelmsford, Essex, known for hard, pounding beats and shouted vocals. That Total Age was their debut album and includes \"Join in the Chant\" and \"Let Your Body Learn\". It became a key record of electronic body music, a harsh, danceable style also called EBM."
   },
   {
     "id": "beverly-glenn-copeland-keyboard-fantasies",
@@ -28297,6 +28357,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Gigi Masin is an Italian musician from Venice who made gentle ambient music on synthesizers and piano. Wind was self-released in a small pressing and almost forgotten. Decades later his music was rediscovered and reissued by the Dutch label Music From Memory, and new fans fell in love with its calm, sad melodies."
+  },
+  {
+    "id": "ministry-twitch",
+    "title": "Twitch",
+    "artist": "Ministry",
+    "releaseDate": "1986",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ministry are an American band from Chicago led by Al Jourgensen, who first played synth-pop before turning to harsh industrial music. Twitch was produced by Adrian Sherwood and is a dark, cold record of electronic beats, samples and distorted vocals. It pointed toward the heavier industrial metal sound they later became famous for."
   },
   {
     "id": "yello-stella",
@@ -28387,6 +28457,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Inoyama Land are a Japanese duo of Makoto Inoue and Yasushi Yamashita. Their debut, produced by Haruomi Hosono of Yellow Magic Orchestra, is playful ambient music with bubbly synthesizers and gentle melodies. It was rediscovered online decades later as part of a wave of Japanese ambient music."
+  },
+  {
+    "id": "cabaret-voltaire-the-crackdown",
+    "title": "The Crackdown",
+    "artist": "Cabaret Voltaire",
+    "releaseDate": "1983",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cabaret Voltaire were an English electronic band from Sheffield who began making experimental tape-loop music in the 1970s. The Crackdown moved them toward a darker, more danceable sound, with heavy electronic grooves and treated vocals. It is seen as an important link between industrial music and electronic dance music."
   },
   {
     "id": "suzanne-ciani-seven-waves",
@@ -28489,6 +28569,16 @@ window.DJ_ALBUMS = [
     "history": "Liaisons Dangereuses were a German trio of Chrislo Haas, formerly of DAF, Beate Bartel and singer Krishna Goineau. Their only album mixes hard electronic beats with vocals in German, French and Spanish. Its track \"Los Niños del Parque\" influenced Detroit techno producers and the EBM style."
   },
   {
+    "id": "jean-michel-jarre-magnetic-fields",
+    "title": "Magnetic Fields",
+    "artist": "Jean-Michel Jarre",
+    "releaseDate": "1981",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jean-Michel Jarre is a French electronic musician from Lyon, famous for huge outdoor concerts with lasers and fireworks. Magnetic Fields, known in French as Les Chants Magnétiques, mixes catchy synth melodies with early sampling, including sounds from the Fairlight CMI. Soon after, he became one of the first Western musicians to play concerts in China."
+  },
+  {
     "id": "laurie-spiegel-the-expanding-universe",
     "title": "The Expanding Universe",
     "artist": "Laurie Spiegel",
@@ -28569,6 +28659,16 @@ window.DJ_ALBUMS = [
     "history": "Dieter Moebius was a member of the German electronic duos Cluster and Harmonia, and Conny Plank was the famous producer behind Kraftwerk, Neu! and many others. Rastakraut Pasta mixes electronic sounds with dub reggae influences, bubbling bass and playful rhythms. It is a quirky, fun gem of late krautrock."
   },
   {
+    "id": "visage-visage",
+    "title": "Visage",
+    "artist": "Visage",
+    "releaseDate": "1980",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Visage were an English synth-pop group led by Steve Strange, a key figure of the London New Romantic club scene, with members of Ultravox and Magazine. Their debut album includes \"Fade to Grey\", a moody, glamorous synth song with spoken French lines, which became a big hit across Europe."
+  },
+  {
     "id": "yellow-magic-orchestra-solid-state-survivor",
     "title": "Solid State Survivor",
     "artist": "Yellow Magic Orchestra",
@@ -28617,6 +28717,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Holger Czukay was a German musician and the bassist of the band Can, who studied with composer Karlheinz Stockhausen. Movies mixes rock grooves with sounds he recorded from shortwave radio and TV. Its track \"Persian Love\", built around a recording of an Iranian singer, became an early classic of sampling."
+  },
+  {
+    "id": "tubeway-army-replicas",
+    "title": "Replicas",
+    "artist": "Tubeway Army",
+    "releaseDate": "1979",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tubeway Army were an English band from London led by Gary Numan, who soon became a solo star. Replicas mixes punk-influenced guitars with cold, dramatic synthesizers and science-fiction lyrics about androids. It includes \"Are 'Friends' Electric?\", which went to number one and helped bring synthesizer pop into the mainstream."
+  },
+  {
+    "id": "the-human-league-reproduction",
+    "title": "Reproduction",
+    "artist": "The Human League",
+    "releaseDate": "1979",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Human League are an English synth-pop band from Sheffield. Reproduction was their debut album, made by the original lineup with Martyn Ware and Ian Craig Marsh, who later formed Heaven 17. It uses only synthesizers and vocals and is darker and colder than the band's later pop hits."
   },
   {
     "id": "kraftwerk-the-man-machine",
