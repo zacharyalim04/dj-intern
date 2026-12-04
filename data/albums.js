@@ -5399,6 +5399,16 @@ window.DJ_ALBUMS = [
     "history": "girl in red is Marie Ulven, a Norwegian singer-songwriter who began making music in her bedroom. Her debut album mixes indie rock and pop with frank lyrics about mental health, jealousy and being queer. Songs like \"Serotonin\", co-produced by Finneas, made her a favorite of young fans."
   },
   {
+    "id": "yoasobi-the-book",
+    "title": "The Book",
+    "artist": "Yoasobi",
+    "releaseDate": "2021",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Yoasobi are a Japanese duo of producer Ayase and singer Ikura. Each of their songs is based on a short story. The Book, their first album, includes \"Yoru ni Kakeru\", which became a huge streaming hit in Japan. Their fast, catchy music made them one of the most popular J-pop acts of the 2020s."
+  },
+  {
     "id": "bree-runway-2000and4eva",
     "title": "2000AND4EVA",
     "artist": "Bree Runway",
@@ -5577,6 +5587,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Lauv is Ari Leff, a singer-songwriter from San Francisco who became famous with \"I Like Me Better\". His debut album features six different characters representing different parts of his personality. It has guests like Troye Sivan, Anne-Marie and BTS, and it explores his mental health struggles."
+  },
+  {
+    "id": "fujii-kaze-help-ever-hurt-never",
+    "title": "Help Ever Hurt Never",
+    "artist": "Fujii Kaze",
+    "releaseDate": "2020",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fujii Kaze is a Japanese singer-songwriter and pianist from Okayama who became known for piano covers on YouTube. His debut mixes J-pop with R&B, soul and jazz, sung in his local dialect. Its song \"Shinunoga E-Wa\" later went viral worldwide on TikTok."
   },
   {
     "id": "harry-styles-fine-line",
@@ -5977,6 +5997,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Red Velvet are a South Korean girl group from SM Entertainment, known for mixing bright pop with smoother R&B sounds. Perfect Velvet is their second album and focuses on the moodier side of their style. Its repackage added \"Bad Boy\", one of their biggest hits."
+  },
+  {
+    "id": "kenshi-yonezu-bootleg",
+    "title": "Bootleg",
+    "artist": "Kenshi Yonezu",
+    "releaseDate": "2017",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kenshi Yonezu is a Japanese singer-songwriter who first became known as Hachi, a producer of songs for the Vocaloid singing software. Bootleg mixes rock, pop and electronic sounds. It includes \"Peace Sign\", used as an opening for the anime My Hero Academia, and \"Uchiage Hanabi\" with Daoko."
   },
   {
     "id": "bruno-mars-24k-magic",
@@ -6469,6 +6499,16 @@ window.DJ_ALBUMS = [
     "history": "Rita Ora is a British singer born in Kosovo who grew up in London and was signed to Jay-Z's Roc Nation. Her debut Ora reached number one in the UK and includes \"R.I.P.\", \"How We Do (Party)\" and \"Hot Right Now\", all UK number ones."
   },
   {
+    "id": "kyary-pamyu-pamyu-pamyu-pamyu-revolution",
+    "title": "Pamyu Pamyu Revolution",
+    "artist": "Kyary Pamyu Pamyu",
+    "releaseDate": "2012",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kyary Pamyu Pamyu is a Japanese singer and model famous for her colorful Harajuku fashion. Her music is produced by Yasutaka Nakata of the group Capsule. Pamyu Pamyu Revolution includes \"PonPonPon\", whose wild, cute video went viral around the world, and \"Fashion Monster\"."
+  },
+  {
     "id": "kelly-clarkson-stronger",
     "title": "Stronger",
     "artist": "Kelly Clarkson",
@@ -6659,6 +6699,16 @@ window.DJ_ALBUMS = [
     "history": "Girls' Generation are a South Korean girl group from SM Entertainment, one of the most successful acts of K-pop's second generation. Their second album Oh! includes the cheerleader-themed title track and \"Run Devil Run\". It helped spread the Korean Wave across Asia."
   },
   {
+    "id": "zaz-zaz",
+    "title": "Zaz",
+    "artist": "Zaz",
+    "releaseDate": "2010",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Zaz is a French singer from Tours with a raspy voice who sang in the streets of Montmartre in Paris. Her debut mixes French chanson with jazz, gypsy swing and pop. It includes \"Je veux\", a joyful song about wanting love and joy rather than money, which became a hit across Europe."
+  },
+  {
     "id": "rihanna-rated-r",
     "title": "Rated R",
     "artist": "Rihanna",
@@ -6789,6 +6839,16 @@ window.DJ_ALBUMS = [
     "history": "Lykke Li is a Swedish singer who spent her childhood in Portugal and Nepal. Her debut, produced by Björn Yttling of Peter Bjorn and John, is minimal, quirky pop with her soft, childlike voice. Songs like \"Little Bit\" made her an indie favorite, and \"I Follow Rivers\" later became a hit."
   },
   {
+    "id": "the-script-the-script",
+    "title": "The Script",
+    "artist": "The Script",
+    "releaseDate": "2008",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Script are an Irish pop rock band from Dublin led by singer Danny O'Donoghue. Their debut reached number one in the UK and Ireland. It includes \"The Man Who Can't Be Moved\", about a man who waits on a street corner for his lost love, and \"Breakeven\", which became a hit in the US."
+  },
+  {
     "id": "onerepublic-dreaming-out-loud",
     "title": "Dreaming Out Loud",
     "artist": "OneRepublic",
@@ -6889,6 +6949,16 @@ window.DJ_ALBUMS = [
     "history": "Colbie Caillat is a singer-songwriter from Malibu, California, whose father helped produce Fleetwood Mac's Rumours. She became known through MySpace. Her debut Coco includes \"Bubbly\" and \"Realize\", gentle acoustic love songs that became big radio hits."
   },
   {
+    "id": "amy-macdonald-this-is-the-life",
+    "title": "This Is the Life",
+    "artist": "Amy Macdonald",
+    "releaseDate": "2007",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Amy Macdonald is a Scottish singer-songwriter from near Glasgow who taught herself guitar as a teenager. Her debut This Is the Life reached number one in the UK and sold millions across Europe. Its title track and \"Mr. Rock & Roll\" became big hits."
+  },
+  {
     "id": "taylor-swift-taylor-swift",
     "title": "Taylor Swift",
     "artist": "Taylor Swift",
@@ -6957,6 +7027,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Lily Allen is a London singer who built a fanbase on MySpace before her album came out. Alright, Still mixes ska, reggae and pop with sharp, cheeky lyrics about London life and ex-boyfriends. \"Smile\" became a UK number one, and her honest, witty style made her a star."
+  },
+  {
+    "id": "james-morrison-undiscovered",
+    "title": "Undiscovered",
+    "artist": "James Morrison",
+    "releaseDate": "2006",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "James Morrison is an English singer-songwriter from Rugby known for his raspy, soulful voice. His debut Undiscovered reached number one in the UK. It includes \"You Give Me Something\" and \"Wonderful World\", warm pop-soul songs inspired by singers like Stevie Wonder."
+  },
+  {
+    "id": "paolo-nutini-these-streets",
+    "title": "These Streets",
+    "artist": "Paolo Nutini",
+    "releaseDate": "2006",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paolo Nutini is a Scottish singer from Paisley with an Italian family who ran a fish-and-chip shop. His debut These Streets, released when he was 19, mixes pop, folk and soul with his husky voice. It includes \"Last Request\", \"New Shoes\" and \"Jenny Don't Be Hasty\"."
   },
   {
     "id": "the-pussycat-dolls-pcd",
@@ -7329,6 +7419,16 @@ window.DJ_ALBUMS = [
     "history": "Melanie C, known as Sporty Spice in the Spice Girls, is an English singer from Liverpool. Her first solo album Northern Star mixes pop with rock and electronic sounds, produced partly by William Orbit. It includes \"Never Be the Same Again\", a UK number one with Lisa Lopes of TLC."
   },
   {
+    "id": "ayumi-hamasaki-a-song-for",
+    "title": "A Song for ××",
+    "artist": "Ayumi Hamasaki",
+    "releaseDate": "1999",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ayumi Hamasaki is a Japanese singer known as the Empress of J-pop. Her debut album A Song for ×× features lyrics she wrote herself about loneliness and growing up. It reached number one in Japan and launched her as one of the best-selling solo artists in Japanese history."
+  },
+  {
     "id": "cher-believe",
     "title": "Believe",
     "artist": "Cher",
@@ -7549,6 +7649,16 @@ window.DJ_ALBUMS = [
     "history": "Paula Cole is an American singer-songwriter from Massachusetts who toured with Peter Gabriel. This Fire includes \"Where Have All the Cowboys Gone?\" and \"I Don't Want to Wait\", which became the theme song of Dawson's Creek. She won the Grammy for Best New Artist."
   },
   {
+    "id": "namie-amuro-sweet-19-blues",
+    "title": "Sweet 19 Blues",
+    "artist": "Namie Amuro",
+    "releaseDate": "1996",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Namie Amuro was a Japanese singer and dancer from Okinawa who influenced fashion and youth culture in Japan in the 1990s. Sweet 19 Blues was produced by Tetsuya Komuro and mixes pop with R&B and dance music. It sold over three million copies in Japan."
+  },
+  {
     "id": "dubstar-disgraceful",
     "title": "Disgraceful",
     "artist": "Dubstar",
@@ -7649,6 +7759,16 @@ window.DJ_ALBUMS = [
     "history": "Take That are an English boy band from Manchester whose original lineup included Gary Barlow and Robbie Williams. Everything Changes was their second album and gave them four UK number-one singles, including \"Pray\" and \"Babe\". It made them the biggest boy band in Britain."
   },
   {
+    "id": "laura-pausini-laura-pausini",
+    "title": "Laura Pausini",
+    "artist": "Laura Pausini",
+    "releaseDate": "1993",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Laura Pausini is an Italian singer from Solarolo in Emilia-Romagna who won the newcomers' contest at the Sanremo Music Festival in 1993 with \"La solitudine\". Her debut album includes the song, which became a hit across Europe and Latin America. She later recorded in Spanish too and became a global star."
+  },
+  {
     "id": "annie-lennox-diva",
     "title": "Diva",
     "artist": "Annie Lennox",
@@ -7677,6 +7797,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Tori Amos is a singer and pianist from North Carolina who began studying piano at a young age. Little Earthquakes, her solo debut, is built around her piano and frank songs about religion, sexuality and her own sexual assault, in \"Me and a Gun\", sung without instruments. It made her a cult favorite."
+  },
+  {
+    "id": "vanessa-paradis-vanessa-paradis",
+    "title": "Vanessa Paradis",
+    "artist": "Vanessa Paradis",
+    "releaseDate": "1992",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Vanessa Paradis is a French singer and actress who became famous at 14 with \"Joe le taxi\". Her first English-language album was written and produced by Lenny Kravitz, mixing pop with 1960s soul and rock. It includes \"Be My Baby\", which became a hit in the UK and across Europe."
   },
   {
     "id": "michael-jackson-dangerous",
@@ -8139,6 +8269,26 @@ window.DJ_ALBUMS = [
     "history": "Mr. Mister were an American pop rock band from Los Angeles led by singer and bassist Richard Page. Welcome to the Real World reached number one in the US. It includes \"Broken Wings\" and \"Kyrie\", both US number-one hits, with shimmering synthesizers and big choruses."
   },
   {
+    "id": "falco-falco-3",
+    "title": "Falco 3",
+    "artist": "Falco",
+    "releaseDate": "1985",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Falco was an Austrian singer from Vienna who mixed pop with rap in German. Falco 3 includes \"Rock Me Amadeus\", about Mozart as a rock star, which became the first German-language song to reach number one in the US. It also includes \"Vienna Calling\" and the controversial ballad \"Jeanny\"."
+  },
+  {
+    "id": "modern-talking-the-1st-album",
+    "title": "The 1st Album",
+    "artist": "Modern Talking",
+    "releaseDate": "1985",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Modern Talking were a German pop duo of producer Dieter Bohlen and singer Thomas Anders. Their debut is full of sugary synth-pop with falsetto choruses. It includes \"You're My Heart, You're My Soul\", which became a huge hit across Europe, and made them one of Germany's best-selling acts."
+  },
+  {
     "id": "madonna-like-a-virgin",
     "title": "Like a Virgin",
     "artist": "Madonna",
@@ -8337,6 +8487,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Bonnie Tyler is a Welsh singer known for her raspy, powerful voice. Faster Than the Speed of Night was produced by Jim Steinman, who wrote Meat Loaf's Bat Out of Hell. It includes the dramatic power ballad \"Total Eclipse of the Heart\", a number one in the UK and US, and the album also topped the UK chart."
+  },
+  {
+    "id": "nena-nena",
+    "title": "Nena",
+    "artist": "Nena",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nena were a German band led by singer Gabriele Kerner, known as Nena. Their debut includes \"99 Luftballons\", about balloons that are mistaken for an enemy attack and start a war. It became a worldwide hit during the Cold War, and an English version, \"99 Red Balloons\", reached number one in the UK."
   },
   {
     "id": "michael-jackson-thriller",
