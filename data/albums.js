@@ -31769,6 +31769,16 @@ window.DJ_ALBUMS = [
     "history": "Crystal Gayle is the younger sister of Loretta Lynn, known for her smooth voice and floor-length hair. We Must Believe in Magic includes \"Don't It Make My Brown Eyes Blue\", a jazzy country-pop ballad that became a worldwide hit and won a Grammy. It was the first album by a female country artist to sell a million copies."
   },
   {
+    "id": "david-grisman-the-david-grisman-quintet",
+    "title": "The David Grisman Quintet",
+    "artist": "David Grisman",
+    "releaseDate": "1977",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "David Grisman is an American mandolin player from New Jersey who played bluegrass with Jerry Garcia. The David Grisman Quintet, with guitarist Tony Rice and violinist Darol Anger, mixes bluegrass with jazz, swing and Latin music in an instrumental style he called dawg music."
+  },
+  {
     "id": "ola-belle-reed-my-epitaph",
     "title": "My Epitaph",
     "artist": "Ola Belle Reed",
@@ -31897,6 +31907,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ted Lucas was an American musician from Detroit who played guitar on sessions for Motown and other labels. His self-released solo album is gentle, meditative acoustic folk with sitar influences. It went unnoticed in his lifetime but was later reissued and praised by new listeners."
+  },
+  {
+    "id": "j-d-crowe-and-the-new-south-j-d-crowe-and-the-new-south",
+    "title": "J.D. Crowe & the New South",
+    "artist": "J.D. Crowe & the New South",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "J.D. Crowe was an American banjo player from Kentucky. His band the New South at this time included guitarist Tony Rice, mandolinist and singer Ricky Skaggs and dobro player Jerry Douglas, who all became stars. This album, released by Rounder, mixed traditional bluegrass with modern songs and changed the sound of bluegrass."
+  },
+  {
+    "id": "old-and-in-the-way-old-and-in-the-way",
+    "title": "Old & In the Way",
+    "artist": "Old & In the Way",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Old & In the Way were a bluegrass band with Jerry Garcia of the Grateful Dead on banjo, mandolinist David Grisman, singer Peter Rowan and fiddler Vassar Clements. This live album was recorded in San Francisco in 1973. For many years it was the best-selling bluegrass album ever and introduced rock fans to bluegrass."
   },
   {
     "id": "dolly-parton-jolene",
@@ -32899,6 +32929,16 @@ window.DJ_ALBUMS = [
     "history": "Martin Carthy is an English folk singer and guitarist. His debut, with fiddler Dave Swarbrick, includes his arrangement of \"Scarborough Fair\", which Paul Simon learned from him and later used for Simon & Garfunkel's famous version. Carthy is a key figure of the English folk revival."
   },
   {
+    "id": "roscoe-holcomb-the-high-lonesome-sound",
+    "title": "The High Lonesome Sound",
+    "artist": "Roscoe Holcomb",
+    "releaseDate": "1965",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Roscoe Holcomb was an American singer and banjo player from eastern Kentucky who worked as a coal miner and laborer. The High Lonesome Sound, recorded by John Cohen for Folkways, captures his piercing, intense voice. The phrase \"high lonesome\" was used to describe his singing and later became a name for bluegrass singing."
+  },
+  {
     "id": "shirley-collins-and-davy-graham-folk-roots-new-routes",
     "title": "Folk Roots, New Routes",
     "artist": "Shirley Collins & Davy Graham",
@@ -32947,6 +32987,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Dave Van Ronk was an American folk and blues singer known as the Mayor of MacDougal Street in New York's Greenwich Village. He mentored young singers like Bob Dylan. Inside Dave Van Ronk mixes traditional folk songs and blues with his gruff voice, and inspired the film Inside Llewyn Davis."
+  },
+  {
+    "id": "dock-boggs-legendary-singer-and-banjo-player",
+    "title": "Legendary Singer and Banjo Player",
+    "artist": "Dock Boggs",
+    "releaseDate": "1964",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dock Boggs was an American singer and banjo player from Virginia who recorded a handful of dark, haunting songs in the late 1920s and then gave up music to work as a coal miner. Folk musician Mike Seeger found him in 1963, and this Folkways album brought his eerie style to a new audience."
   },
   {
     "id": "bob-dylan-the-freewheelin-bob-dylan",
@@ -33147,6 +33197,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Harry Belafonte was a singer and actor from Harlem, with family from Jamaica. Calypso, his album of Caribbean folk songs, includes \"Day-O (The Banana Boat Song)\" and \"Jamaica Farewell\". It was the first album by a single artist to sell over a million copies, and Belafonte became a leading civil rights activist."
+  },
+  {
+    "id": "various-artists-anthology-of-american-folk-music",
+    "title": "Anthology of American Folk Music",
+    "artist": "Various Artists",
+    "releaseDate": "1952",
+    "genre": "Country / Folk",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "The Anthology of American Folk Music was put together by Harry Smith, an eccentric artist and collector, from 78 rpm records made between 1927 and 1932. Released by Folkways, its ballads, blues, gospel and dance tunes introduced forgotten musicians to a new generation. It inspired the 1960s folk revival and Bob Dylan."
   },
   {
     "id": "woody-guthrie-dust-bowl-ballads",
