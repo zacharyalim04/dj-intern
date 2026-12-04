@@ -16799,6 +16799,16 @@ window.DJ_ALBUMS = [
     "history": "The Brothers Johnson were George and Louis Johnson, a guitar and bass duo from Los Angeles. Louis was famous for his slapping bass style, which earned him the nickname Thunder Thumbs. Light Up the Night was produced by Quincy Jones and includes the funky hit \"Stomp!\"."
   },
   {
+    "id": "change-the-glow-of-love",
+    "title": "The Glow of Love",
+    "artist": "Change",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Change was a studio project created by Italian producers Jacques Fred Petrus and Mauro Malavasi, recorded in Italy and New York. The Glow of Love mixes post-disco, funk and lush strings. Its title track and \"Searching\" were sung by a young Luther Vandross, before his solo fame."
+  },
+  {
     "id": "sister-sledge-we-are-family",
     "title": "We Are Family",
     "artist": "Sister Sledge",
@@ -16817,6 +16827,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Donna Summer was an American singer from Boston known as the Queen of Disco. Bad Girls is a double album that mixes disco with rock guitars and funk. It includes \"Hot Stuff\" and the title track, both US number ones, and it became one of the best-selling albums of the disco era."
+  },
+  {
+    "id": "the-whispers-the-whispers",
+    "title": "The Whispers",
+    "artist": "The Whispers",
+    "releaseDate": "1979",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Whispers are an American R&B vocal group from Los Angeles led by twin brothers Walter and Wallace Scott. This album, released by the SOLAR label, includes \"And the Beat Goes On\", a smooth, bouncy disco-funk hit that reached number one on the R&B chart. It went platinum."
+  },
+  {
+    "id": "anita-ward-songs-of-love",
+    "title": "Songs of Love",
+    "artist": "Anita Ward",
+    "releaseDate": "1979",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Anita Ward is an American singer from Memphis who was a schoolteacher before her music career. Songs of Love includes \"Ring My Bell\", written by Frederick Knight, with its famous electronic drum sound. It reached number one in the US and UK and became a disco classic."
   },
   {
     "id": "marvin-gaye-here-my-dear",
@@ -16879,6 +16909,26 @@ window.DJ_ALBUMS = [
     "history": "Cheryl Lynn is an American singer from Los Angeles who was discovered after a performance on the TV talent show The Gong Show. Her debut includes \"Got to Be Real\", co-written with David Foster and David Paich of Toto, which became a classic of disco and funk."
   },
   {
+    "id": "sylvester-step-ii",
+    "title": "Step II",
+    "artist": "Sylvester",
+    "releaseDate": "1978",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sylvester was an American singer from Los Angeles who became a star in San Francisco, famous for his soaring falsetto and his openness as a gay man. Step II, with synthesizers by Patrick Cowley, includes \"You Make Me Feel (Mighty Real)\" and \"Dance (Disco Heat)\", which became anthems of disco and gay liberation."
+  },
+  {
+    "id": "peaches-and-herb-2-hot",
+    "title": "2 Hot!",
+    "artist": "Peaches & Herb",
+    "releaseDate": "1978",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Peaches & Herb were an American R&B duo led by Herb Fame with a changing lineup of singers as Peaches. 2 Hot!, produced by Freddie Perren, includes \"Shake Your Groove Thing\" and \"Reunited\", a love ballad that spent weeks at number one in the US."
+  },
+  {
     "id": "ann-sexton-the-beginning",
     "title": "The Beginning",
     "artist": "Ann Sexton",
@@ -16927,6 +16977,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Commodores were a funk and soul band from Tuskegee, Alabama, signed to Motown, whose singer was Lionel Richie. This album mixes hard funk with soft ballads. It includes the funky \"Brick House\" and Richie's ballad \"Easy\", and it was one of their best-selling records."
+  },
+  {
+    "id": "evelyn-champagne-king-smooth-talk",
+    "title": "Smooth Talk",
+    "artist": "Evelyn \"Champagne\" King",
+    "releaseDate": "1977",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Evelyn \"Champagne\" King is an American singer from New York who was discovered while working as a cleaner at Sigma Sound Studios in Philadelphia, when a producer heard her singing. Her debut Smooth Talk includes \"Shame\", a powerful disco song that became a big hit while she was still a teenager."
   },
   {
     "id": "stevie-wonder-songs-in-the-key-of-life",
@@ -17099,6 +17159,16 @@ window.DJ_ALBUMS = [
     "history": "Leroy Hutson is an American singer, songwriter and producer from New Jersey who replaced Curtis Mayfield as lead singer of the Impressions. At Howard University he roomed with Donny Hathaway, with whom he co-wrote \"The Ghetto\". Hutson, released on Mayfield's Curtom label, is smooth, warm and jazzy soul."
   },
   {
+    "id": "kc-and-the-sunshine-band-kc-and-the-sunshine-band",
+    "title": "KC and the Sunshine Band",
+    "artist": "KC and the Sunshine Band",
+    "releaseDate": "1975",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "KC and the Sunshine Band are a funk and disco band from Miami led by Harry Wayne Casey, released by the local label TK Records. Their self-titled album includes \"Get Down Tonight\" and \"That's the Way (I Like It)\", both US number ones, with bright horns and party chants."
+  },
+  {
     "id": "labelle-nightbirds",
     "title": "Nightbirds",
     "artist": "Labelle",
@@ -17217,6 +17287,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Shirley Brown is an American soul singer from Arkansas. The title track of Woman to Woman begins with her calling the other woman in her man's life, speaking before she sings. It became a number-one R&B hit and one of the last big hits for the Stax label before it went bankrupt."
+  },
+  {
+    "id": "george-mccrae-rock-your-baby",
+    "title": "Rock Your Baby",
+    "artist": "George McCrae",
+    "releaseDate": "1974",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "George McCrae was an American soul singer from Florida. The title track of Rock Your Baby was written by Harry Wayne Casey and Richard Finch, who soon formed KC and the Sunshine Band, and used an early drum machine. It reached number one in the US and UK and is often called one of the first disco hits."
   },
   {
     "id": "marvin-gaye-let-s-get-it-on",
