@@ -30086,7 +30086,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Grupo Niche are a salsa orchestra from Cali, Colombia, led by Jairo Varela. Cielo de tambores includes \"Una aventura\" and \"Cali pachanguero\", which became one of the most famous songs about the city of Cali. Their style helped make Cali known as the world capital of salsa."
+    "history": "Grupo Niche are a salsa orchestra from Cali, Colombia, led by Jairo Varela. Cielo de tambores shows their polished, romantic salsa sound, with lush horn arrangements and smooth vocals. Varela wrote many of the songs that made Cali proud, and the band helped the city become known as the world capital of salsa."
   },
   {
     "id": "mano-negra-puta-s-fever",
