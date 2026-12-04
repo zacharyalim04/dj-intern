@@ -34059,6 +34059,16 @@ window.DJ_ALBUMS = [
     "history": "Rüfüs Du Sol are an Australian electronic trio from Sydney. Solace was written and recorded after they moved to Los Angeles, and it has a darker, more emotional sound than their earlier albums. Its moody house songs mix live instruments, deep beats and longing vocals, and they became a big live act."
   },
   {
+    "id": "what-so-not-not-all-the-beautiful-things",
+    "title": "Not All the Beautiful Things",
+    "artist": "What So Not",
+    "releaseDate": "2018",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "What So Not is the project of Chris Emerson, an Australian electronic producer from Sydney, originally a duo with Flume. Not All the Beautiful Things, the debut album, mixes bass music, trap and emotional electronic pop with many guest singers."
+  },
+  {
     "id": "odesza-a-moment-apart",
     "title": "A Moment Apart",
     "artist": "ODESZA",
@@ -34197,6 +34207,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Camo & Krooked are an Austrian drum-and-bass duo from Vienna. Mosaik mixes drum and bass with house, techno and pop influences, using a wider range of tempos than their earlier albums. Its polished production made them one of the leading drum-and-bass acts in Europe."
+  },
+  {
+    "id": "pnau-changa",
+    "title": "Changa",
+    "artist": "Pnau",
+    "releaseDate": "2017",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Pnau are an Australian electronic duo from Sydney, Nick Littlemore and Peter Mayes, also known for Empire of the Sun. Changa mixes dance music with world music samples and sunny melodies. It includes \"Chameleon\", which became a big hit in Australia."
   },
   {
     "id": "flume-skin",
@@ -34449,6 +34469,26 @@ window.DJ_ALBUMS = [
     "history": "Hardwell is a Dutch DJ and producer from Breda who was voted the world's number one DJ in 2013 and 2014. United We Are, his debut album, mixes big-room EDM with pop songs and guest singers. It shows the festival sound that made him famous."
   },
   {
+    "id": "hermitude-dark-night-sweet-light",
+    "title": "Dark Night Sweet Light",
+    "artist": "Hermitude",
+    "releaseDate": "2015",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Hermitude are an Australian electronic duo from the Blue Mountains, Luke Dubs and El Gusto. Dark Night Sweet Light mixes hip-hop beats with electronic music and soul. It followed their hit album HyperParadise and confirmed them as leaders of the Australian beat scene."
+  },
+  {
+    "id": "alison-wonderland-run",
+    "title": "Run",
+    "artist": "Alison Wonderland",
+    "releaseDate": "2015",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Alison Wonderland is an Australian DJ, producer and singer from Sydney, trained as a classical cellist. Run, her debut album, mixes trap, bass music and pop with her own vocals. It reached the top ten in Australia and helped make her a big festival act."
+  },
+  {
     "id": "calvin-harris-motion",
     "title": "Motion",
     "artist": "Calvin Harris",
@@ -34619,6 +34659,16 @@ window.DJ_ALBUMS = [
     "history": "Afrojack is a Dutch DJ and producer from Spijkenisse known for loud, bouncy electro house. Forget the World, his debut album, includes \"Ten Feet Tall\" with singer Wrabel. It mixes festival dance music with pop songs."
   },
   {
+    "id": "royksopp-and-robyn-do-it-again",
+    "title": "Do It Again",
+    "artist": "Röyksopp & Robyn",
+    "releaseDate": "2014",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Röyksopp are a Norwegian electronic duo from Tromsø, and Robyn is a Swedish pop singer from Stockholm. Their joint mini-album Do It Again mixes long, moody electronic pieces with catchy dance-pop. Its title track became a favorite of both electronic and pop fans."
+  },
+  {
     "id": "gesaffelstein-aleph",
     "title": "Aleph",
     "artist": "Gesaffelstein",
@@ -34767,6 +34817,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Nils Frahm is a German composer and pianist from Hamburg, based in Berlin, who mixes piano with electronic sounds. Spaces was put together from live concert recordings made over two years. It includes \"Says\", a slowly building piece with synthesizers, and \"Hammers\"."
+  },
+  {
+    "id": "wilkinson-lazers-not-included",
+    "title": "Lazers Not Included",
+    "artist": "Wilkinson",
+    "releaseDate": "2013",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Wilkinson is an English drum-and-bass producer from London, signed to Ram Records. Lazers Not Included, his debut album, mixes energetic drum and bass with pop vocals. It includes \"Afterglow\", which became a top-twenty hit in the United Kingdom."
   },
   {
     "id": "flume-flume",
@@ -35629,6 +35689,26 @@ window.DJ_ALBUMS = [
     "history": "Kaskade is an American DJ and producer from Chicago known for warm, emotional house music. Strobelite Seduction mixes vocal house with dreamy melodies. It includes \"Move for Me\", made with Deadmau5, which became one of the best-known dance songs of its year."
   },
   {
+    "id": "booka-shade-the-sun-and-the-neon-light",
+    "title": "The Sun & the Neon Light",
+    "artist": "Booka Shade",
+    "releaseDate": "2008",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Booka Shade are a German electronic duo from Frankfurt, Walter Merziger and Arno Kammermeier, based in Berlin. The Sun & the Neon Light mixes melodic house and techno with live instruments and a few vocal songs. It showed their warm, emotional style of electronic music."
+  },
+  {
+    "id": "prins-thomas-prins-thomas",
+    "title": "Prins Thomas",
+    "artist": "Prins Thomas",
+    "releaseDate": "2008",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Prins Thomas is a Norwegian DJ and producer from Oslo, known for space disco, a slow, spacey style of dance music. His debut solo album has long, flowing pieces that mix disco, krautrock and psychedelic sounds. He is known for his work with fellow producer Lindstrøm."
+  },
+  {
     "id": "daft-punk-alive-2007",
     "title": "Alive 2007",
     "artist": "Daft Punk",
@@ -35949,6 +36029,16 @@ window.DJ_ALBUMS = [
     "history": "Bob Sinclar is a French DJ and producer from Paris known for upbeat, sunny house music. Western Dream includes \"Love Generation\", with its famous whistling hook, and \"World, Hold On (Children of the Sky)\". Both became big hits across Europe."
   },
   {
+    "id": "sneaky-sound-system-sneaky-sound-system",
+    "title": "Sneaky Sound System",
+    "artist": "Sneaky Sound System",
+    "releaseDate": "2006",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sneaky Sound System are an Australian electronic pop group from Sydney with singer Connie Mitchell. Their debut album mixes dance music with catchy pop songs. It includes \"I Love It\" and \"UFO\" and became one of the best-selling independent albums in Australia."
+  },
+  {
     "id": "pendulum-hold-your-colour",
     "title": "Hold Your Colour",
     "artist": "Pendulum",
@@ -36077,6 +36167,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Moby is an American electronic musician from New York. Hotel followed his huge albums Play and 18 but uses no vocal samples, with Moby and singer Laura Dawn singing instead. It mixes electronic music with rock guitars and includes \"Lift Me Up\" and a cover of New Order's \"Temptation\"."
+  },
+  {
+    "id": "soulwax-nite-versions",
+    "title": "Nite Versions",
+    "artist": "Soulwax",
+    "releaseDate": "2005",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Soulwax are a Belgian band from Ghent led by brothers Stephen and David Dewaele, also known as the DJ duo 2 Many DJ's. Nite Versions is a dance remake of their rock album Any Minute Now. Its pounding electro and disco-punk remixes made it a favorite in clubs."
   },
   {
     "id": "air-talkie-walkie",
@@ -36447,6 +36547,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Covenant are a Swedish electronic band from Helsingborg. Northern Light mixes futurepop and synth-pop with cool, atmospheric sounds and deep vocals. It includes \"Call the Ships to Port\" and was one of their most successful albums in Europe."
+  },
+  {
+    "id": "junior-senior-d-d-don-t-don-t-stop-the-beat",
+    "title": "D-D-Don't Don't Stop the Beat",
+    "artist": "Junior Senior",
+    "releaseDate": "2002",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Junior Senior were a Danish pop duo, Jeppe Laursen and Jesper Mortensen. Their debut album mixes disco, funk, 1960s pop and electronic beats into cheerful party music. It includes \"Move Your Feet\", a catchy dance song with a famous pixel-art video that became a hit across Europe."
   },
   {
     "id": "aphex-twin-drukqs",
@@ -38227,6 +38337,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "808 State are an English electronic group from Manchester who were pioneers of acid house. Ex:El mixes techno and house with pop songs and features guest singers, including Bernard Sumner of New Order and Björk. It reached the top five of the British album chart."
+  },
+  {
+    "id": "ragga-twins-reggae-owes-me-money",
+    "title": "Reggae Owes Me Money",
+    "artist": "Ragga Twins",
+    "releaseDate": "1991",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Ragga Twins are an English duo from London, brothers Flinty Badman and Deman Rockers, who came from the reggae sound system scene. Reggae Owes Me Money mixes dancehall vocals with fast breakbeats and rave sounds. It helped lay the groundwork for jungle music."
   },
   {
     "id": "depeche-mode-violator",
