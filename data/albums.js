@@ -39,6 +39,56 @@ window.DJ_ALBUMS = [
     "history": "Turnstile grew out of the Baltimore hardcore punk scene and became one of its biggest crossover acts after their 2021 album Glow On. On Never Enough, singer Brendan Yates also produced the album, and the band pushed hardcore toward dreamy synths, saxophone and pop hooks. The album came with a feature-length film. It showed how far a hardcore band could stretch while keeping its energy."
   },
   {
+    "id": "mj-lenderman-manning-fireworks",
+    "title": "Manning Fireworks",
+    "artist": "MJ Lenderman",
+    "releaseDate": "2024-09-06",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "MJ Lenderman is a singer and guitarist from Asheville, North Carolina, who also plays in the band Wednesday. Manning Fireworks is full of funny and sad songs about loser characters, with fuzzy guitars inspired by Neil Young. It includes \"She's Leaving You\" and \"Wristwatch.\""
+  },
+  {
+    "id": "geese-3d-country",
+    "title": "3D Country",
+    "artist": "Geese",
+    "releaseDate": "2023-06-23",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Geese are a band from Brooklyn who formed in high school. 3D Country is a wild, theatrical album mixing classic rock, country and glam, with singer Cameron Winter shouting and crooning. Critics praised it as one of the most fun rock albums of the year."
+  },
+  {
+    "id": "water-from-your-eyes-everyone-s-crushed",
+    "title": "Everyone's Crushed",
+    "artist": "Water From Your Eyes",
+    "releaseDate": "2023-05-26",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Water From Your Eyes are Rachel Brown and Nate Amos, a duo who started in Chicago and moved to Brooklyn. Everyone's Crushed, their Matador debut, mixes noisy guitars, pop and experimental sounds, including \"Barley.\" Critics called it one of the year's most original rock records."
+  },
+  {
+    "id": "bar-italia-tracey-denim",
+    "title": "Tracey Denim",
+    "artist": "Bar Italia",
+    "releaseDate": "2023-05-19",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bar Italia are a mysterious London trio, Nina Cristante, Jezmi Tarik Fehmi and Sam Fenton, who swap vocals and rarely give interviews. They first released music on Dean Blunt's label World Music. Tracey Denim, their Matador debut, is moody, lo-fi guitar rock."
+  },
+  {
+    "id": "horsegirl-versions-of-modern-performance",
+    "title": "Versions of Modern Performance",
+    "artist": "Horsegirl",
+    "releaseDate": "2022-06-03",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Horsegirl are a trio from Chicago who formed as teenagers. Their debut album Versions of Modern Performance, released on Matador, is fuzzy, noisy guitar rock inspired by Sonic Youth and 1990s indie rock. It was recorded with producer John Agnello."
+  },
+  {
     "id": "turnstile-glow-on",
     "title": "Glow On",
     "artist": "Turnstile",
@@ -57,6 +107,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Mdou Moctar is a Tuareg guitarist from Niger who learned to play on a homemade guitar strung with bicycle brake cables. He starred in a Tuareg remake of Prince's film Purple Rain. Afrique Victime, released on Matador, combines desert blues with fiery psychedelic solos and lyrics about colonialism."
+  },
+  {
+    "id": "squid-bright-green-field",
+    "title": "Bright Green Field",
+    "artist": "Squid",
+    "releaseDate": "2021-05-07",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Squid are a band from Brighton, England, whose drummer, Ollie Judge, is also their lead singer. Bright Green Field, their debut album on Warp Records, is jittery post-punk about cities, technology and modern life. It was produced by Dan Carey."
   },
   {
     "id": "fontaines-d-c-dogrel",
@@ -127,6 +187,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Twenty One Pilots are a duo from Columbus, Ohio: Tyler Joseph and drummer Josh Dun. Blurryface is named after a character representing Joseph's insecurities, and he painted his hands and neck black on stage to portray him. \"Stressed Out\" and \"Ride\" became huge hits, and every song on the album was later certified gold or higher in the US."
+  },
+  {
+    "id": "ty-segall-manipulator",
+    "title": "Manipulator",
+    "artist": "Ty Segall",
+    "releaseDate": "2014-08-26",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Ty Segall is a garage rock musician from California, known for releasing music at a fast pace. Manipulator, his longest album, took 14 months to make, much longer than usual. It mixes glam rock, psychedelia and catchy guitar riffs, and many critics called it his best work."
   },
   {
     "id": "queens-of-the-stone-age-like-clockwork",
