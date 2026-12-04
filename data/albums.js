@@ -24029,6 +24029,26 @@ window.DJ_ALBUMS = [
     "history": "Cloud Nothings began as Dylan Baldi's bedroom recording project in Cleveland. Attack on Memory, recorded with Steve Albini, swapped his catchy lo-fi pop for raw, angry post-hardcore. Songs like \"Wasted Days\" and \"Stay Useless\" made it one of the most praised rock albums of 2012."
   },
   {
+    "id": "the-maccabees-given-to-the-wild",
+    "title": "Given to the Wild",
+    "artist": "The Maccabees",
+    "releaseDate": "2012",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Maccabees were an English indie band from London who formed in Brighton. Given to the Wild moved away from their jerky early sound into big, atmospheric songs with layered guitars. It reached number four in the UK and was nominated for the Mercury Prize."
+  },
+  {
+    "id": "django-django-django-django",
+    "title": "Django Django",
+    "artist": "Django Django",
+    "releaseDate": "2012",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Django Django are a band who met at art school in Edinburgh and formed in London. Their debut mixes surf guitars, electronic beats, harmonies and psychedelic sounds. Songs like \"Default\" and \"Hail Bop\" made it a favorite, and it was nominated for the Mercury Prize."
+  },
+  {
     "id": "real-estate-days",
     "title": "Days",
     "artist": "Real Estate",
@@ -24267,6 +24287,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Wavves are a band from San Diego led by Nathan Williams, who started the project recording lo-fi songs in his bedroom. King of the Beach was cleaner and catchier than his first albums, mixing surf rock, punk and pop. Its title track became one of the band's best-known songs."
+  },
+  {
+    "id": "owen-pallett-heartland",
+    "title": "Heartland",
+    "artist": "Owen Pallett",
+    "releaseDate": "2010",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Owen Pallett is a Canadian violinist and composer from Toronto who arranged strings for Arcade Fire and first recorded as Final Fantasy. Heartland is a concept album about a farmer named Lewis living in an imaginary world, who rebels against his creator. It mixes looped violin with orchestral pop."
+  },
+  {
+    "id": "everything-everything-man-alive",
+    "title": "Man Alive",
+    "artist": "Everything Everything",
+    "releaseDate": "2010",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Everything Everything are an English band from Manchester led by singer Jonathan Higgs, known for his high falsetto. Man Alive mixes indie rock, R&B and pop with jerky rhythms and strange, clever lyrics. It includes \"MY KZ, UR BF\" and was nominated for the Mercury Prize."
   },
   {
     "id": "the-xx-xx",
@@ -24509,6 +24549,16 @@ window.DJ_ALBUMS = [
     "history": "Elbow are a band from Bury, England, led by Guy Garvey. The Seldom Seen Kid was named after their late friend Bryan Glancy. It includes \"One Day Like This\", a big, joyful song with strings and choir that became an anthem. It won the Mercury Prize."
   },
   {
+    "id": "friendly-fires-friendly-fires",
+    "title": "Friendly Fires",
+    "artist": "Friendly Fires",
+    "releaseDate": "2008",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Friendly Fires are an English band from St Albans led by singer Ed Macfarlane, known for his wild dancing. Their debut mixes indie rock with house, disco and samba rhythms. It includes \"Paris\" and \"Jump in the Pool\", and was nominated for the Mercury Prize."
+  },
+  {
     "id": "radiohead-in-rainbows",
     "title": "In Rainbows",
     "artist": "Radiohead",
@@ -24627,6 +24677,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Wombats are an English band from Liverpool. Their first major album mixes catchy indie rock with funny, anxious lyrics about love and nightlife. It includes \"Let's Dance to Joy Division\" and \"Moving to New York\", which became indie disco favorites."
+  },
+  {
+    "id": "the-cribs-men-s-needs-women-s-needs-whatever",
+    "title": "Men's Needs, Women's Needs, Whatever",
+    "artist": "The Cribs",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Cribs are an English band of three brothers, Gary, Ryan and Ross Jarman, from Wakefield. Their third album was produced by Alex Kapranos of Franz Ferdinand and is scrappy, catchy indie rock. It includes \"Men's Needs\" and \"Moving Pictures\", and was their breakthrough."
   },
   {
     "id": "joanna-newsom-ys",
@@ -25059,6 +25119,16 @@ window.DJ_ALBUMS = [
     "history": "The Futureheads are a band from Sunderland, England, known for sharp guitars and four-part vocal harmonies. Their debut was produced partly by Andy Gill of Gang of Four. It includes a fast cover of Kate Bush's \"Hounds of Love\", which became a UK hit."
   },
   {
+    "id": "razorlight-up-all-night",
+    "title": "Up All Night",
+    "artist": "Razorlight",
+    "releaseDate": "2004",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Razorlight are an English band from London led by singer Johnny Borrell. Their debut Up All Night is energetic garage rock inspired by The Strokes and The Libertines. It includes \"Golden Touch\" and \"Somewhere Else\", and made them one of the biggest bands of the British indie boom."
+  },
+  {
     "id": "sun-kil-moon-ghosts-of-the-great-highway",
     "title": "Ghosts of the Great Highway",
     "artist": "Sun Kil Moon",
@@ -25177,6 +25247,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Shins are a band from Albuquerque, New Mexico, led by James Mercer. Their second album is short and catchy, with jangly guitars and clever, wordy lyrics. Songs like \"So Says I\" and \"Saint Simon\" made it a favorite of indie fans after the film Garden State made them famous."
+  },
+  {
+    "id": "the-wrens-the-meadowlands",
+    "title": "The Meadowlands",
+    "artist": "The Wrens",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Wrens were a band from New Jersey whose career stalled for years after they refused a deal from their label. The Meadowlands, recorded slowly over several years, is about getting older, failing and staying loyal to music. It became a much-loved cult indie rock album."
   },
   {
     "id": "broken-social-scene-you-forgot-it-in-people",
@@ -25689,6 +25769,16 @@ window.DJ_ALBUMS = [
     "history": "Mineral were a band from Austin, Texas, part of the second wave of emo. Their debut mixes soft, chiming guitars with loud, emotional outbursts and Chris Simpson's strained vocals. The band split soon after their second album, but they influenced many later emo bands."
   },
   {
+    "id": "mansun-attack-of-the-grey-lantern",
+    "title": "Attack of the Grey Lantern",
+    "artist": "Mansun",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mansun were an English band from Chester led by singer and guitarist Paul Draper. Their debut Attack of the Grey Lantern is a loose concept album with dramatic, theatrical rock songs and strange characters. It reached number one in the UK and includes \"Wide Open Space\"."
+  },
+  {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
     "title": "If You're Feeling Sinister",
     "artist": "Belle and Sebastian",
@@ -25817,6 +25907,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Apples in Stereo are a band from Denver led by Robert Schneider, a founder of the Elephant 6 collective. Their debut is bright, fuzzy, 60s-inspired pop with Beatles and Beach Boys influences, recorded on analog tape. Its cheerful, homemade sound made it a favorite of indie pop fans."
+  },
+  {
+    "id": "helium-the-dirt-of-luck",
+    "title": "The Dirt of Luck",
+    "artist": "Helium",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Helium were a band from Boston led by singer and guitarist Mary Timony. The Dirt of Luck, released on Matador, mixes sludgy, twisted guitars with her cool, dreamy vocals and dark, fairy-tale lyrics. It is a cult favorite of 1990s indie rock."
+  },
+  {
+    "id": "luna-penthouse",
+    "title": "Penthouse",
+    "artist": "Luna",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Luna were a band from New York led by Dean Wareham, formerly of Galaxie 500. Penthouse is cool, laid-back indie rock with chiming guitars influenced by the Velvet Underground. Tom Verlaine of Television plays on two songs, and some editions include a cover of Serge Gainsbourg's \"Bonnie and Clyde\" with Laetitia Sadier."
   },
   {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
@@ -25969,6 +26079,16 @@ window.DJ_ALBUMS = [
     "history": "Manic Street Preachers are a band from Blackwood, Wales. The Holy Bible, written mostly by lyricist Richey Edwards, deals with anorexia, the Holocaust, serial killers and self-harm. It is angry and bleak, and Edwards disappeared in 1995. It is often named one of the greatest British albums."
   },
   {
+    "id": "veruca-salt-american-thighs",
+    "title": "American Thighs",
+    "artist": "Veruca Salt",
+    "releaseDate": "1994",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Veruca Salt are a band from Chicago led by singers and guitarists Nina Gordon and Louise Post, named after the spoiled girl in Charlie and the Chocolate Factory. Their debut American Thighs mixes loud grunge guitars with sweet pop harmonies. Its single \"Seether\" became a big alternative hit."
+  },
+  {
     "id": "mazzy-star-so-tonight-that-i-might-see",
     "title": "So Tonight That I Might See",
     "artist": "Mazzy Star",
@@ -26109,6 +26229,16 @@ window.DJ_ALBUMS = [
     "history": "Lush were a London band led by singers and guitarists Miki Berenyi and Emma Anderson. Spooky, their first full album, was produced by Robin Guthrie of the Cocteau Twins. Its swirling, dreamy guitars and soft vocals made it a key shoegaze album, with songs like \"For Love\"."
   },
   {
+    "id": "sugar-copper-blue",
+    "title": "Copper Blue",
+    "artist": "Sugar",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sugar were a trio led by Bob Mould, formerly of Hüsker Dü. Copper Blue mixes loud, distorted guitars with catchy pop melodies. Songs like \"If I Can't Change Your Mind\" and \"Helpless\" made it one of the most loved alternative rock albums of the early 1990s, and NME named it album of the year."
+  },
+  {
     "id": "my-bloody-valentine-loveless",
     "title": "Loveless",
     "artist": "My Bloody Valentine",
@@ -26247,6 +26377,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Happy Mondays were a Manchester band led by Shaun Ryder, with dancer Bez. Pills 'n' Thrills and Bellyaches, produced by Paul Oakenfold and Steve Osborne, mixes indie rock with acid house and funk. \"Step On\" and \"Kinky Afro\" made it a defining album of the Madchester scene."
+  },
+  {
+    "id": "the-charlatans-some-friendly",
+    "title": "Some Friendly",
+    "artist": "The Charlatans",
+    "releaseDate": "1990",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Charlatans are an English band from the West Midlands led by singer Tim Burgess, known for the Hammond organ sound of Rob Collins. Their debut Some Friendly reached number one in the UK during the Madchester boom. It includes \"The Only One I Know\", their breakthrough hit."
   },
   {
     "id": "galaxie-500-on-fire",
