@@ -22669,6 +22669,16 @@ window.DJ_ALBUMS = [
     "history": "Louis Cole is a drummer and multi-instrumentalist from Los Angeles and half of the duo Knower. Time mixes funk, jazz and electronic pop with his falsetto voice and incredibly fast drumming. Songs like \"F It Up\" and \"Things\" became popular online, and he became a cult favorite."
   },
   {
+    "id": "kamasi-washington-heaven-and-earth",
+    "title": "Heaven and Earth",
+    "artist": "Kamasi Washington",
+    "releaseDate": "2018",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Kamasi Washington is an American saxophonist from Los Angeles who played on Kendrick Lamar's To Pimp a Butterfly. Heaven and Earth is a long double album with a large band, choir and orchestra. Its two halves explore the world as it is and the inner world of the mind."
+  },
+  {
     "id": "jaimie-branch-fly-or-die",
     "title": "Fly or Die",
     "artist": "Jaimie Branch",
@@ -22947,6 +22957,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Esperanza Spalding grew up in Portland, Oregon, and played violin in a community orchestra as a child before falling in love with the bass. Chamber Music Society blends jazz with classical strings and Brazilian influences. In 2011, she won the Grammy for Best New Artist, beating Justin Bieber, a shock that made her briefly famous among pop fans."
+  },
+  {
+    "id": "jason-moran-ten",
+    "title": "Ten",
+    "artist": "Jason Moran",
+    "releaseDate": "2010",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jason Moran is an American jazz pianist from Houston, Texas. Ten was recorded with his trio, the Bandwagon, with bassist Tarus Mateen and drummer Nasheet Waits, celebrating ten years together. It mixes jazz standards, classical ideas and hip-hop rhythms, and was named one of the best albums of the year by jazz critics."
   },
   {
     "id": "michael-buble-crazy-love",
@@ -23739,6 +23759,26 @@ window.DJ_ALBUMS = [
     "history": "Gato Barbieri was an Argentine tenor saxophonist known for his fiery, screaming tone and his black fedora. Caliente!, produced by Herb Alpert, mixes jazz with Latin rhythms and smooth pop. It includes his famous version of Carlos Santana's \"Europa\"."
   },
   {
+    "id": "weather-report-black-market",
+    "title": "Black Market",
+    "artist": "Weather Report",
+    "releaseDate": "1976",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Weather Report were an American jazz fusion band led by keyboardist Joe Zawinul and saxophonist Wayne Shorter. Black Market was the first album with bassist Jaco Pastorius, who played on two of its songs. Its title track mixes African-inspired rhythms with catchy melodies and electric sounds."
+  },
+  {
+    "id": "return-to-forever-romantic-warrior",
+    "title": "Romantic Warrior",
+    "artist": "Return to Forever",
+    "releaseDate": "1976",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Return to Forever were a jazz fusion band led by pianist Chick Corea, with bassist Stanley Clarke, drummer Lenny White and guitarist Al Di Meola. Romantic Warrior has a medieval theme and mixes jazz with progressive rock. It became their best-selling album and includes \"Medieval Overture\"."
+  },
+  {
     "id": "keith-jarrett-the-koln-concert",
     "title": "The Köln Concert",
     "artist": "Keith Jarrett",
@@ -23817,6 +23857,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Steve Kuhn is an American jazz pianist from Brooklyn who briefly played in John Coltrane's quartet before McCoy Tyner joined. Trance was recorded for the German label ECM, with electric bassist Steve Swallow and drummer Jack DeJohnette. It mixes soft, dreamy piano and keyboards with quiet, floating moods."
+  },
+  {
+    "id": "mahavishnu-orchestra-visions-of-the-emerald-beyond",
+    "title": "Visions of the Emerald Beyond",
+    "artist": "Mahavishnu Orchestra",
+    "releaseDate": "1975",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Mahavishnu Orchestra was a jazz fusion band led by English guitarist John McLaughlin. Visions of the Emerald Beyond was made by a new lineup including violinist Jean-Luc Ponty, drummer Narada Michael Walden and a string section. It mixes fusion with funk and Indian-influenced spiritual themes."
   },
   {
     "id": "idris-muhammad-promise-of-the-sun",
@@ -24117,6 +24167,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Miles Davis was an American trumpeter famous for constantly changing his sound. On the Corner mixes jazz with funk, rock, Indian music and ideas from the composer Karlheinz Stockhausen, built on dense, repeating grooves. Critics disliked it at the time, but it later influenced hip-hop, electronic and dance music."
+  },
+  {
+    "id": "keith-jarrett-facing-you",
+    "title": "Facing You",
+    "artist": "Keith Jarrett",
+    "releaseDate": "1972",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Keith Jarrett is an American pianist from Allentown, Pennsylvania. Facing You was his first solo piano album and his first for the German label ECM, recorded in Oslo in a single day. Its flowing, improvised pieces mix jazz, folk and gospel and led to his famous solo concerts."
   },
   {
     "id": "alice-coltrane-journey-in-satchidananda",
@@ -24629,6 +24689,16 @@ window.DJ_ALBUMS = [
     "history": "Miles Davis was an American trumpeter and bandleader whose music changed jazz many times. Filles de Kilimanjaro was the last album by his second great quintet and leans heavily on electric piano and electric bass. It mixes jazz with rock and soul rhythms, pointing toward In a Silent Way and Bitches Brew."
   },
   {
+    "id": "miles-davis-nefertiti",
+    "title": "Nefertiti",
+    "artist": "Miles Davis",
+    "releaseDate": "1968",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter who led some of the most important bands in jazz. Nefertiti was one of the last fully acoustic albums by his second great quintet. On its title track, written by Wayne Shorter, the horns repeat the melody again and again while the drums and piano improvise underneath."
+  },
+  {
     "id": "miles-davis-miles-smiles",
     "title": "Miles Smiles",
     "artist": "Miles Davis",
@@ -25039,6 +25109,26 @@ window.DJ_ALBUMS = [
     "history": "Archie Shepp is an American tenor saxophonist from Florida, raised in Philadelphia, a leading voice of the 1960s free-jazz movement. Fire Music was released by Impulse! and mixes fiery free playing with blues and ballads. It includes \"Malcolm, Malcolm, Semper Malcolm\", a tribute to Malcolm X."
   },
   {
+    "id": "miles-davis-e-s-p",
+    "title": "E.S.P.",
+    "artist": "Miles Davis",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter and bandleader from Illinois. E.S.P. was the first studio album by his second great quintet with Wayne Shorter, Herbie Hancock, Ron Carter and Tony Williams. All the songs were written by band members, and its free, flexible style pointed jazz in new directions."
+  },
+  {
+    "id": "tony-williams-life-time",
+    "title": "Life Time",
+    "artist": "Tony Williams",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tony Williams was an American jazz drummer from Chicago, raised in Boston, who joined Miles Davis's band at seventeen. Life Time was his debut album as a leader for Blue Note, recorded while he was still a teenager. Its free, abstract pieces feature musicians including Sam Rivers, Herbie Hancock and Ron Carter."
+  },
+  {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
     "title": "Getz/Gilberto",
     "artist": "Stan Getz & João Gilberto",
@@ -25187,6 +25277,46 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Hank Mobley was an American tenor saxophonist from Georgia, raised in New Jersey, known as the middleweight champion of the tenor sax for his round, warm tone. No Room for Squares features trumpeters Lee Morgan and Donald Byrd and pianists Andrew Hill and Herbie Hancock. Its swinging, bluesy tunes show him at his best."
+  },
+  {
+    "id": "john-coltrane-live-at-birdland",
+    "title": "Live at Birdland",
+    "artist": "John Coltrane",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina. Live at Birdland was mostly recorded at the famous New York jazz club with his classic quartet, though it also includes studio tracks. It includes \"Alabama\", a sad, moving piece written after the bombing of a church in Birmingham, Alabama, in 1963."
+  },
+  {
+    "id": "donald-byrd-a-new-perspective",
+    "title": "A New Perspective",
+    "artist": "Donald Byrd",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Donald Byrd was an American jazz trumpeter from Detroit. A New Perspective mixes hard bop jazz with a gospel choir, creating a spiritual, churchy sound. It includes \"Christo Redentor\", arranged by Duke Pearson, which became one of the most famous tracks in the Blue Note catalog."
+  },
+  {
+    "id": "wayne-shorter-night-dreamer",
+    "title": "Night Dreamer",
+    "artist": "Wayne Shorter",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wayne Shorter was an American saxophonist and composer from Newark, New Jersey. Night Dreamer was his first album for Blue Note, recorded with McCoy Tyner, Reggie Workman, Elvin Jones and trumpeter Lee Morgan. Its moody, mysterious compositions include the title track and \"Black Nile\"."
+  },
+  {
+    "id": "herbie-hancock-empyrean-isles",
+    "title": "Empyrean Isles",
+    "artist": "Herbie Hancock",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Herbie Hancock is an American jazz pianist from Chicago. Empyrean Isles was recorded for Blue Note with cornetist Freddie Hubbard, bassist Ron Carter and drummer Tony Williams. It includes \"Cantaloupe Island\", which later became a hit again when it was sampled by Us3 in \"Cantaloop (Flip Fantasia)\"."
   },
   {
     "id": "charles-mingus-the-black-saint-and-the-sinner-lady",
