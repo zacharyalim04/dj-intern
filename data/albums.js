@@ -2289,6 +2289,16 @@ window.DJ_ALBUMS = [
     "history": "Bryan Adams is a Canadian singer from Kingston, Ontario. Reckless includes \"Summer of '69\", \"Run to You\" and \"Heaven\", which went to number one. It became the first Canadian album to sell a million copies in Canada and sold millions worldwide."
   },
   {
+    "id": "let-s-active-cypress",
+    "title": "Cypress",
+    "artist": "Let's Active",
+    "releaseDate": "1984",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Let's Active were an American jangle-pop band from North Carolina, led by Mitch Easter, who also co-produced R.E.M.'s early records. Cypress was their first full album, with bright, jangly guitars, catchy melodies and careful studio layers. It is a favorite of fans of 1980s college rock."
+  },
+  {
     "id": "the-police-synchronicity",
     "title": "Synchronicity",
     "artist": "The Police",
@@ -2597,6 +2607,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Flesh Eaters were a band from Los Angeles led by singer and poet Chris D. On A Minute to Pray, a Second to Die he was backed by members of X and The Blasters, including John Doe and Dave Alvin. It mixes punk, rockabilly and swampy blues with horror-movie lyrics."
+  },
+  {
+    "id": "the-db-s-stands-for-decibels",
+    "title": "Stands for Decibels",
+    "artist": "The dB's",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The dB's were an American power-pop band from North Carolina who formed in New York, led by songwriters Chris Stamey and Peter Holsapple. Stands for Decibels was their debut album, full of jangly guitars, clever melodies and odd twists. It influenced the college rock scene that included R.E.M."
   },
   {
     "id": "talking-heads-remain-in-light",
@@ -2999,6 +3019,26 @@ window.DJ_ALBUMS = [
     "history": "The Ruts were an English punk band from London who mixed punk with reggae and dub, linked to the Rock Against Racism movement. The Crack was their only album with singer Malcolm Owen, who died in 1980. It includes \"Babylon's Burning\", a fierce hit single about riots and tension in Britain."
   },
   {
+    "id": "the-only-ones-even-serpents-shine",
+    "title": "Even Serpents Shine",
+    "artist": "The Only Ones",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Only Ones were an English rock band from London, led by singer and songwriter Peter Perrett, with his drawling voice and sad, romantic lyrics. Even Serpents Shine was their second album, mixing punk energy with 1960s-style melodies and fine guitar playing. Critics praised it, though it sold modestly."
+  },
+  {
+    "id": "shoes-present-tense",
+    "title": "Present Tense",
+    "artist": "Shoes",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Shoes were an American power-pop band from Zion, Illinois, who taught themselves to record and made their early albums at home. Present Tense was their first album for a major label and is full of sweet harmonies and jangly guitars. Power-pop fans see it as a classic of the genre."
+  },
+  {
     "id": "cheap-trick-cheap-trick-at-budokan",
     "title": "Cheap Trick at Budokan",
     "artist": "Cheap Trick",
@@ -3187,6 +3227,66 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Generation X were an English punk band from London, fronted by Billy Idol, who later became a solo star. Their debut album mixes punk energy with catchy pop melodies and includes \"Ready Steady Go\" and \"Your Generation\". Its bright, tuneful sound set them apart from angrier punk bands of the time."
+  },
+  {
+    "id": "the-adverts-crossing-the-red-sea-with-the-adverts",
+    "title": "Crossing the Red Sea with the Adverts",
+    "artist": "The Adverts",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Adverts were an English punk band from London, led by singer and songwriter TV Smith, with Gaye Advert, one of punk's first female stars, on bass. Their debut album is full of fast, sharp and thoughtful punk songs, including \"Gary Gilmore's Eyes\", about a man who receives an executed killer's eyes."
+  },
+  {
+    "id": "x-ray-spex-germfree-adolescents",
+    "title": "Germfree Adolescents",
+    "artist": "X-Ray Spex",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "X-Ray Spex were an English punk band from London, led by singer Poly Styrene, a teenager of Somali and Scottish-Irish background. Their only album of the era mixes punk guitars with wild saxophone and her piercing voice. Its songs about consumerism, plastic and identity made her an icon of punk feminism."
+  },
+  {
+    "id": "the-saints-eternally-yours",
+    "title": "Eternally Yours",
+    "artist": "The Saints",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Saints were an Australian punk band from Brisbane, led by singer Chris Bailey and guitarist Ed Kuepper, who released one of the very first punk singles in 1976. Eternally Yours was their second album and adds horns and soul influences to their raw punk sound. It includes \"Know Your Product\"."
+  },
+  {
+    "id": "the-rezillos-can-t-stand-the-rezillos",
+    "title": "Can't Stand the Rezillos",
+    "artist": "The Rezillos",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Rezillos were a Scottish punk and new wave band from Edinburgh, known for their bright, cartoonish style and love of 1960s pop and B-movies. Can't Stand the Rezillos was their only album of the era and includes \"Top of the Pops\", a hit about the famous TV chart show. Its fun, fast songs set them apart from angrier punk bands."
+  },
+  {
+    "id": "sham-69-tell-us-the-truth",
+    "title": "Tell Us the Truth",
+    "artist": "Sham 69",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sham 69 were an English punk band from Hersham, Surrey, led by singer Jimmy Pursey, known for loud, chant-along songs about working-class life. Tell Us the Truth was their debut album, with one side recorded live. Their football-terrace style helped shape the Oi! punk scene that followed."
+  },
+  {
+    "id": "penetration-moving-targets",
+    "title": "Moving Targets",
+    "artist": "Penetration",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Penetration were an English punk band from County Durham, led by singer Pauline Murray, one of the strongest female voices of early punk. Moving Targets was their debut album and mixes punk energy with more complex, melodic songs. It includes a cover of Patti Smith's \"Free Money\" and their own \"Don't Dictate\"."
   },
   {
     "id": "queen-news-of-the-world",
@@ -3397,6 +3497,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Radio Birdman were a band from Sydney, Australia, led by American guitarist Deniz Tek and singer Rob Younger. Radios Appear is fast, loud rock inspired by the Stooges and MC5, with surf guitar touches. It was a foundation of Australian punk and underground rock."
+  },
+  {
+    "id": "mink-deville-cabretta",
+    "title": "Cabretta",
+    "artist": "Mink DeVille",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mink DeVille were an American rock band from San Francisco who moved to New York and played at the punk club CBGB. Led by singer Willy DeVille, they mixed rock with soul, doo-wop and Latin music. Cabretta, produced by Jack Nitzsche, includes \"Spanish Stroll\", which became a hit in Britain."
   },
   {
     "id": "eagles-hotel-california",
