@@ -30619,6 +30619,16 @@ window.DJ_ALBUMS = [
     "history": "Volbeat are a Danish band who mix heavy metal with rockabilly and punk. Singer Michael Poulsen sounds partly like Elvis Presley and partly like James Hetfield. This album was their breakthrough in Europe, and songs like \"Mary Ann's Place\" made them one of the most popular metal bands in Scandinavia."
   },
   {
+    "id": "eluveitie-slania",
+    "title": "Slania",
+    "artist": "Eluveitie",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Eluveitie are a Swiss folk metal band who mix melodic death metal with folk instruments like the hurdy-gurdy, bagpipes and tin whistle. Slania includes songs sung in Gaulish, the ancient Celtic language of the Helvetii tribes who once lived in Switzerland. \"Inis Mona\" became their best-known song."
+  },
+  {
     "id": "wolves-in-the-throne-room-two-hunters",
     "title": "Two Hunters",
     "artist": "Wolves in the Throne Room",
@@ -30939,6 +30949,26 @@ window.DJ_ALBUMS = [
     "history": "Within Temptation are a Dutch band led by singer Sharon den Adel. The Silent Force mixes heavy guitars with orchestras, choirs and her soaring voice. Songs like \"Stand My Ground\" and \"Angels\" became hits across Europe, and it was their breakthrough in the symphonic metal scene."
   },
   {
+    "id": "atreyu-the-curse",
+    "title": "The Curse",
+    "artist": "Atreyu",
+    "releaseDate": "2004",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Atreyu are an American metalcore band from Orange County, California, named after the hero of The NeverEnding Story. The Curse mixes screamed and clean vocals with melodic metal guitar solos and dark, romantic lyrics. Songs like \"Right Side of the Bed\" made them stars of the 2000s metalcore scene."
+  },
+  {
+    "id": "wintersun-wintersun",
+    "title": "Wintersun",
+    "artist": "Wintersun",
+    "releaseDate": "2004",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wintersun is a Finnish band led by Jari Mäenpää, the former singer and guitarist of Ensiferum. Their debut, on which Mäenpää played almost every instrument, mixes melodic death metal, power metal and folk with very fast playing. Songs like \"Beyond the Dark Sun\" made it a fan favorite."
+  },
+  {
     "id": "linkin-park-meteora",
     "title": "Meteora",
     "artist": "Linkin Park",
@@ -31017,6 +31047,46 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Hatebreed are a hardcore band from Connecticut led by singer Jamey Jasta. Perseverance mixes hardcore punk with heavy metal riffs and breakdowns, and its lyrics are about determination and self-respect. Songs like \"I Will Be Heard\" became anthems and were used in sports and films."
+  },
+  {
+    "id": "lacuna-coil-comalies",
+    "title": "Comalies",
+    "artist": "Lacuna Coil",
+    "releaseDate": "2002",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lacuna Coil are an Italian gothic metal band from Milan with two singers, Cristina Scabbia and Andrea Ferro. Comalies mixes heavy, down-tuned guitars with melodic, atmospheric vocals. Its song \"Heaven's a Lie\" became a hit on American rock radio and made them one of Europe's most successful metal bands."
+  },
+  {
+    "id": "soilwork-natural-born-chaos",
+    "title": "Natural Born Chaos",
+    "artist": "Soilwork",
+    "releaseDate": "2002",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Soilwork are a Swedish melodic death metal band from Helsingborg led by singer Björn \"Speed\" Strid. Natural Born Chaos was produced by Devin Townsend and mixes harsh vocals with clean, catchy choruses and keyboards. It helped shape the melodic metal sound of the 2000s."
+  },
+  {
+    "id": "pain-of-salvation-remedy-lane",
+    "title": "Remedy Lane",
+    "artist": "Pain of Salvation",
+    "releaseDate": "2002",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pain of Salvation are a Swedish progressive metal band led by singer and guitarist Daniel Gildenlöw. Remedy Lane is a concept album about love, sex, loss and memory, partly based on Gildenlöw's own life. Its emotional songs and complex music made it a favorite of prog metal fans."
+  },
+  {
+    "id": "stone-sour-stone-sour",
+    "title": "Stone Sour",
+    "artist": "Stone Sour",
+    "releaseDate": "2002",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Stone Sour are an American band from Des Moines, Iowa, led by Corey Taylor, the singer of Slipknot. Their debut mixes heavy metal with melodic hard rock. It includes \"Bother\", a soft acoustic ballad first heard in the film Spider-Man, which became a big hit on rock radio."
   },
   {
     "id": "system-of-a-down-toxicity",
@@ -31389,6 +31459,16 @@ window.DJ_ALBUMS = [
     "history": "Rhapsody were an Italian band from Trieste led by guitarist Luca Turilli and keyboardist Alex Staropoli. Symphony of Enchanted Lands mixes power metal with classical music, choirs and folk melodies. It tells part of an epic fantasy saga about an Emerald Sword."
   },
   {
+    "id": "soulfly-soulfly",
+    "title": "Soulfly",
+    "artist": "Soulfly",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Soulfly is a band led by Brazilian singer and guitarist Max Cavalera, formed after he left Sepultura. Their debut mixes groove metal and nu metal with Brazilian percussion and tribal rhythms. It was dedicated to Max's stepson Dana Wells, whose death inspired the band, and went gold in the US."
+  },
+  {
     "id": "deftones-around-the-fur",
     "title": "Around the Fur",
     "artist": "Deftones",
@@ -31447,6 +31527,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Stratovarius are a Finnish power metal band led then by guitarist Timo Tolkki, with singer Timo Kotipelto and keyboardist Jens Johansson. Visions is fast and melodic, with neoclassical guitar solos. Its long title track is inspired by the prophecies of Nostradamus."
+  },
+  {
+    "id": "devin-townsend-ocean-machine-biomech",
+    "title": "Ocean Machine: Biomech",
+    "artist": "Devin Townsend",
+    "releaseDate": "1997",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Devin Townsend is a Canadian musician and producer from Vancouver who also led the extreme band Strapping Young Lad. Ocean Machine: Biomech is a huge, layered album of melodic progressive metal with walls of guitar and soaring vocals. Fans consider it one of his greatest works."
+  },
+  {
+    "id": "hammerfall-glory-to-the-brave",
+    "title": "Glory to the Brave",
+    "artist": "HammerFall",
+    "releaseDate": "1997",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "HammerFall are a Swedish power metal band from Gothenburg led by singer Joacim Cans and guitarist Oscar Dronjak. Their debut Glory to the Brave revived traditional heavy metal at a time when it was out of fashion, with songs about knights and battles. It inspired a new wave of European power metal."
   },
   {
     "id": "type-o-negative-october-rust",
@@ -31847,6 +31947,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Life of Agony are a band from Brooklyn whose singer, Mina Caputo, has a powerful, emotional voice. River Runs Red is a concept album about a teenager's last week of life, ending in suicide. It mixes hardcore, metal and alternative rock, and its honest lyrics made it a cult classic."
+  },
+  {
+    "id": "crowbar-crowbar",
+    "title": "Crowbar",
+    "artist": "Crowbar",
+    "releaseDate": "1993",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Crowbar are an American sludge metal band from New Orleans led by singer and guitarist Kirk Windstein. Their self-titled album is slow, crushingly heavy and sad, mixing doom metal with hardcore punk. It includes a heavy cover of Led Zeppelin's \"No Quarter\"."
   },
   {
     "id": "rage-against-the-machine-rage-against-the-machine",
@@ -32267,6 +32377,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Riot are an American heavy metal band from New York led by guitarist Mark Reale. Thundersteel, with singer Tony Moore, is fast, high-pitched power metal with dazzling guitar solos. It is often named one of the best American power metal albums, and its title track is a fan favorite."
+  },
+  {
+    "id": "running-wild-port-royal",
+    "title": "Port Royal",
+    "artist": "Running Wild",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Running Wild are a German heavy metal band from Hamburg led by singer and guitarist Rolf \"Rock 'n' Rolf\" Kasparek. Port Royal is named after the famous pirate town in Jamaica and is full of fast, galloping songs about pirates and sea battles. The band helped create pirate metal."
   },
   {
     "id": "napalm-death-scum",
