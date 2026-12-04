@@ -32316,7 +32316,7 @@ window.DJ_ALBUMS = [
     "genre": "Indie / Alternative",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "The For Carnation were an American band from Louisville led by Brian McMahan, the singer of Slint. Their self-titled album is extremely slow, quiet and moody, with whispered vocals, soft guitars and long silences. Guests include Britt Walford of Slint and Kim Deal of the Breeders."
+    "history": "The For Carnation were an American band from Louisville led by Brian McMahan, the singer of Slint. Their self-titled album is extremely slow, quiet and moody, with whispered vocals, soft guitars and long silences. It became a cult favorite of fans of slow, atmospheric post-rock."
   },
   {
     "id": "american-football-american-football",
