@@ -13219,6 +13219,26 @@ window.DJ_ALBUMS = [
     "history": "Chance the Rapper is an American rapper from Chicago known for joyful, gospel-influenced music. Coloring Book was released for free online and became the first streaming-only album to win a Grammy, taking Best Rap Album. It includes \"No Problem\" and \"Blessings\" and features gospel choirs and many guests."
   },
   {
+    "id": "a-tribe-called-quest-we-got-it-from-here-thank-you-4-your-service",
+    "title": "We Got It from Here... Thank You 4 Your Service",
+    "artist": "A Tribe Called Quest",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "A Tribe Called Quest are an American hip-hop group from Queens, New York. Their final album was their first in eighteen years and was released months after the death of member Phife Dawg. It includes guests like André 3000, Kendrick Lamar and Jack White, and debuted at number one in America."
+  },
+  {
+    "id": "young-thug-jeffery",
+    "title": "Jeffery",
+    "artist": "Young Thug",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Young Thug is an American rapper from Atlanta, Georgia, known for his unusual, shape-shifting voice. Jeffery, named after his real first name, is a mixtape where each song is named after one of his idols, such as \"Harambe\" and \"Wyclef Jean\". Its cover shows him in a flowing dress."
+  },
+  {
     "id": "travis-scott-rodeo",
     "title": "Rodeo",
     "artist": "Travis Scott",
@@ -13297,6 +13317,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Rae Sremmurd are a rap duo of brothers Swae Lee and Slim Jxmmi from Tupelo, Mississippi, signed to producer Mike Will Made It. Their debut SremmLife is bright, playful party rap. It includes \"No Flex Zone\", \"No Type\" and \"Throw Sum Mo\", which made them stars."
+  },
+  {
+    "id": "drake-if-you-re-reading-this-it-s-too-late",
+    "title": "If You're Reading This It's Too Late",
+    "artist": "Drake",
+    "releaseDate": "2015",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Drake is a Canadian rapper and singer from Toronto. If You're Reading This It's Too Late was released suddenly without warning and called a mixtape, though it was sold like an album. Its darker, harder songs include \"Energy\" and \"Know Yourself\", and it debuted at number one in America."
   },
   {
     "id": "j-cole-2014-forest-hills-drive",
@@ -13399,6 +13429,16 @@ window.DJ_ALBUMS = [
     "history": "Lecrae is an American Christian rapper from Houston who co-founded the label Reach Records. Anomaly mixes faith with songs about race, temptation and everyday struggles, aimed at listeners both inside and outside the church. It debuted at number one on the Billboard 200, a first for a Christian hip-hop album."
   },
   {
+    "id": "nicki-minaj-the-pinkprint",
+    "title": "The Pinkprint",
+    "artist": "Nicki Minaj",
+    "releaseDate": "2014",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nicki Minaj is a rapper and singer born in Trinidad and raised in Queens, New York. The Pinkprint, her third album, is more personal than her earlier records, with songs about lost love and her family. It includes \"Anaconda\", which samples Sir Mix-a-Lot's \"Baby Got Back\", and \"Only\"."
+  },
+  {
     "id": "drake-nothing-was-the-same",
     "title": "Nothing Was the Same",
     "artist": "Drake",
@@ -13467,6 +13507,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Childish Gambino is the music project of Donald Glover, an American actor, writer and musician from Georgia. Because the Internet is a concept album about loneliness and life online, released with a screenplay that tells its story. It includes \"3005\" and \"Sweatpants\" and mixes rap with R&B and experimental sounds."
+  },
+  {
+    "id": "j-cole-born-sinner",
+    "title": "Born Sinner",
+    "artist": "J. Cole",
+    "releaseDate": "2013",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "J. Cole is an American rapper and producer raised in Fayetteville, North Carolina. Born Sinner, his second album, explores temptation, fame and morality, and he produced most of it himself. It was released the same day as Kanye West's Yeezus, and includes \"Power Trip\" with Miguel and \"Crooked Smile\" with TLC."
   },
   {
     "id": "roc-marciano-reloaded",
@@ -13899,6 +13949,16 @@ window.DJ_ALBUMS = [
     "history": "UGK were an American hip-hop duo from Port Arthur, Texas, made up of Bun B and Pimp C. Underground Kingz was a double album released after Pimp C came home from prison, and it debuted at number one. It includes \"International Players Anthem (I Choose You)\" with OutKast, a celebrated hit."
   },
   {
+    "id": "jay-z-american-gangster",
+    "title": "American Gangster",
+    "artist": "Jay-Z",
+    "releaseDate": "2007",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jay-Z is an American rapper from Brooklyn, New York. American Gangster is a concept album inspired by the film of the same name about drug lord Frank Lucas, mixing the movie's story with Jay-Z's own past. It uses soul samples from the 1970s and includes \"Roc Boys (And the Winner Is)...\"."
+  },
+  {
     "id": "clipse-hell-hath-no-fury",
     "title": "Hell Hath No Fury",
     "artist": "Clipse",
@@ -14137,6 +14197,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Z-Ro is an American rapper and singer from Houston, known for his deep, soulful voice and sad, honest lyrics about loneliness and struggle. Let the Truth Be Told was released through Rap-A-Lot Records and reached a wider audience than his earlier independent albums. It is admired by fans of Houston rap."
+  },
+  {
+    "id": "50-cent-the-massacre",
+    "title": "The Massacre",
+    "artist": "50 Cent",
+    "releaseDate": "2005",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "50 Cent is an American rapper from South Jamaica, Queens, New York. The Massacre was his second album, released on Dr. Dre and Eminem's labels. It debuted at number one in America with over a million copies sold in its first week, and includes \"Candy Shop\" and \"Just a Lil Bit\"."
   },
   {
     "id": "mf-doom-mm-food",
@@ -14689,6 +14759,16 @@ window.DJ_ALBUMS = [
     "history": "Cormega is an American rapper from Queensbridge, New York, who was once an early member of the Firm with Nas. The Realness was his debut album, released independently after major-label troubles had held back his career. Its gritty beats and honest, vivid rhymes made it an underground classic."
   },
   {
+    "id": "missy-elliott-miss-e-so-addictive",
+    "title": "Miss E... So Addictive",
+    "artist": "Missy Elliott",
+    "releaseDate": "2001",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Missy Elliott is an American rapper, singer and producer from Portsmouth, Virginia. Miss E... So Addictive was made with her longtime producer Timbaland and mixes hip-hop with R&B and Indian music influences. It includes \"Get Ur Freak On\" and \"One Minute Man\"."
+  },
+  {
     "id": "outkast-stankonia",
     "title": "Stankonia",
     "artist": "OutKast",
@@ -15099,6 +15179,16 @@ window.DJ_ALBUMS = [
     "history": "Method Man of the Wu-Tang Clan and Redman from Newark, New Jersey, are two American rappers known for their funny, energetic chemistry. Blackout! was their first full album as a duo, with production by Erick Sermon, RZA and others. It includes \"Da Rockwilder\" and became a fan favorite."
   },
   {
+    "id": "nas-i-am",
+    "title": "I Am...",
+    "artist": "Nas",
+    "releaseDate": "1999",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nas is an American rapper from Queensbridge, New York, famous for his debut Illmatic. I Am... was planned as a double album, but many songs leaked before release, so it was cut down to one disc. It includes \"Hate Me Now\" with Puff Daddy and \"Nas Is Like\" produced by DJ Premier, and debuted at number one."
+  },
+  {
     "id": "outkast-aquemini",
     "title": "Aquemini",
     "artist": "OutKast",
@@ -15459,6 +15549,16 @@ window.DJ_ALBUMS = [
     "history": "Busta Rhymes is an American rapper from Brooklyn, known for his wild, energetic delivery and colorful music videos. When Disaster Strikes... was his second album and includes \"Put Your Hands Where My Eyes Could See\" and \"Dangerous\". Its theme of a coming apocalypse fit his larger-than-life style."
   },
   {
+    "id": "jay-z-in-my-lifetime-vol-1",
+    "title": "In My Lifetime, Vol. 1",
+    "artist": "Jay-Z",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jay-Z is an American rapper and businessman from Brooklyn, New York. In My Lifetime, Vol. 1 was his second album, made after the death of his friend the Notorious B.I.G. It has a glossier sound with producers like Puff Daddy and DJ Premier, and includes \"Where I'm From\" and \"Sunshine\"."
+  },
+  {
     "id": "mobb-deep-hell-on-earth",
     "title": "Hell on Earth",
     "artist": "Mobb Deep",
@@ -15697,6 +15797,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Roots are an American hip-hop band from Philadelphia led by rapper Black Thought and drummer Questlove. Illadelph Halflife, their third album, has a darker, harder sound than their earlier jazzy records. It includes \"What They Do\", whose video made fun of the clichés of rap videos."
+  },
+  {
+    "id": "de-la-soul-stakes-is-high",
+    "title": "Stakes Is High",
+    "artist": "De La Soul",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "De La Soul are an American hip-hop group from Long Island, New York. Stakes Is High was their first album without producer Prince Paul, with a more serious, stripped-down sound. Its title track was produced by J Dilla, and it introduced rapper Mos Def on \"Big Brother Beat\"."
   },
   {
     "id": "the-pharcyde-labcabincalifornia",
@@ -16127,6 +16237,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Gang Starr were an American hip-hop duo made up of rapper Guru and producer DJ Premier. Hard to Earn has a rougher, harder sound than their earlier jazz-influenced albums, built on Premier's scratched hooks. It includes \"Mass Appeal\" and \"DWYCK\" featuring Nice & Smooth."
+  },
+  {
+    "id": "beastie-boys-ill-communication",
+    "title": "Ill Communication",
+    "artist": "Beastie Boys",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Beastie Boys were an American hip-hop group from New York City made up of Mike D, Ad-Rock and MCA. Ill Communication mixes rap, punk, funk and jazz instrumentals. It includes \"Sabotage\", famous for its 1970s cop-show music video directed by Spike Jonze, and debuted at number one in America."
   },
   {
     "id": "snoop-doggy-dogg-doggystyle",
@@ -17157,6 +17277,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Whodini were a Brooklyn duo of Jalil Hutchins and Ecstasy, with DJ Grandmaster Dee. Escape mixed rap with electronic R&B, and its songs \"Friends\" and \"Five Minutes of Funk\" became hits. They were among the first rappers to sing hooks, and Larry Smith's production influenced many later artists."
+  },
+  {
+    "id": "run-dmc-run-d-m-c",
+    "title": "Run-D.M.C.",
+    "artist": "Run-DMC",
+    "releaseDate": "1984",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Run-DMC were an American hip-hop group from Hollis, Queens, made up of Run, D.M.C. and Jam Master Jay. Their debut album used hard, simple drum-machine beats and rock guitars, a new style for rap. It includes \"Sucker M.C.'s\" and \"Rock Box\" and was one of the first rap albums to go gold."
   },
   {
     "id": "grandmaster-flash-and-the-furious-five-the-message",
