@@ -19139,6 +19139,16 @@ window.DJ_ALBUMS = [
     "history": "Venetian Snares is Aaron Funk, a Canadian producer known for extremely fast, chopped-up breakbeats. This album, whose title means \"born under a bad star\" in Hungarian, was inspired by a trip to Budapest. It mixes breakcore with classical strings and samples, including the song \"Gloomy Sunday\"."
   },
   {
+    "id": "ladytron-witching-hour",
+    "title": "Witching Hour",
+    "artist": "Ladytron",
+    "releaseDate": "2005",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ladytron are a band from Liverpool with singers Helen Marnie and Mira Aroyo. Witching Hour mixes cold synth-pop with noisy, shoegaze-style textures. Songs like \"Destroy Everything You Touch\" made it their best-known album, and it influenced many later electronic pop acts."
+  },
+  {
     "id": "air-talkie-walkie",
     "title": "Talkie Walkie",
     "artist": "Air",
@@ -19259,6 +19269,16 @@ window.DJ_ALBUMS = [
     "history": "RJD2 is Ramble Jon Krohn, a producer from Philadelphia who grew up in Columbus, Ohio. His debut album on Definitive Jux is built from samples of old soul, funk and rock records. Its track \"Ghostwriter\" became famous, and \"A Beautiful Mine\", from a later album, was used as the theme for the TV show Mad Men."
   },
   {
+    "id": "2manydjs-as-heard-on-radio-soulwax-pt-2",
+    "title": "As Heard on Radio Soulwax Pt. 2",
+    "artist": "2manydjs",
+    "releaseDate": "2002",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "2manydjs are the Belgian brothers David and Stephen Dewaele, also known as the band Soulwax. This mix album mashes up dozens of songs, from Destiny's Child and Dolly Parton to the Stooges and Kylie Minogue. It took months to clear the samples and became a landmark of the mash-up craze."
+  },
+  {
     "id": "aphex-twin-drukqs",
     "title": "Drukqs",
     "artist": "Aphex Twin",
@@ -19327,6 +19347,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Fennesz is Christian Fennesz, an Austrian guitarist and electronic musician. Endless Summer mixes guitar with digital noise, crackles and glitches, inspired by the Beach Boys and memories of summer. Its warm, fuzzy sound made it one of the most praised experimental electronic albums of the 2000s."
+  },
+  {
+    "id": "miss-kittin-and-the-hacker-first-album",
+    "title": "First Album",
+    "artist": "Miss Kittin & The Hacker",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Miss Kittin and The Hacker are French DJs and producers from Grenoble. Their first album is cold, robotic electroclash, with deadpan, spoken vocals about fame and nightlife. Songs like \"Frank Sinatra\" and \"1982\" made them stars of the electroclash scene."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -19429,6 +19459,16 @@ window.DJ_ALBUMS = [
     "history": "Paul van Dyk is a DJ and producer from East Germany who grew up listening to Western radio before the Berlin Wall fell. Out There and Back is full of soaring, emotional trance with tracks like \"Tell Me Why (The Riddle)\" and \"We Are Alive\". It made him one of the world's top DJs."
   },
   {
+    "id": "peaches-the-teaches-of-peaches",
+    "title": "The Teaches of Peaches",
+    "artist": "Peaches",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Peaches is Merrill Nisker, a Canadian musician who moved to Berlin. The Teaches of Peaches is built on a cheap drum machine with raunchy, funny lyrics about sex and gender. \"Fuck the Pain Away\" became her signature song and was used in films such as Lost in Translation."
+  },
+  {
     "id": "the-chemical-brothers-surrender",
     "title": "Surrender",
     "artist": "The Chemical Brothers",
@@ -19527,6 +19567,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Death in Vegas are an English electronic group led by Richard Fearless. The Contino Sessions mixes big beat with psychedelic rock, krautrock and dub. Iggy Pop, Bobby Gillespie and Jim Reid of the Jesus and Mary Chain sing on it, and \"Aisha\", with Iggy Pop, became a cult hit."
+  },
+  {
+    "id": "le-tigre-le-tigre",
+    "title": "Le Tigre",
+    "artist": "Le Tigre",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Le Tigre were a band formed by Kathleen Hanna of Bikini Kill, with Johanna Fateman and JD Samson. Their debut mixes punk with electronic beats, samples and cheerleading chants. Its songs are about feminism, queer culture and art. \"Deceptacon\" became their best-known song."
   },
   {
     "id": "fatboy-slim-you-ve-come-a-long-way-baby",
@@ -20249,6 +20299,16 @@ window.DJ_ALBUMS = [
     "history": "Beverly Glenn-Copeland is a Black transgender musician who grew up in Philadelphia and settled in Canada. He recorded Keyboard Fantasies at home with a synthesizer and an Atari computer and released it on cassette, selling very few copies. In 2015 a Japanese record collector discovered it, and the reissue led to his first world tours in his seventies."
   },
   {
+    "id": "coil-horse-rotorvator",
+    "title": "Horse Rotorvator",
+    "artist": "Coil",
+    "releaseDate": "1986",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Coil were a duo of John Balance and Peter Christopherson, who had been a member of Throbbing Gristle. Horse Rotorvator is dark and ritualistic, mixing industrial sounds with orchestral samples. It includes a slow, sad cover of \"Who by Fire\" by Leonard Cohen and songs about the AIDS crisis."
+  },
+  {
     "id": "yello-stella",
     "title": "Stella",
     "artist": "Yello",
@@ -20267,6 +20327,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Art of Noise were a British group formed by producer Trevor Horn, with Anne Dudley, J. J. Jeczalik, Gary Langan and writer Paul Morley. They built music from samples of everyday sounds using the Fairlight sampler. \"Moments in Love\" and \"Beat Box\" became club favorites, and their sound influenced early hip-hop."
+  },
+  {
+    "id": "manuel-gottsching-e2-e4",
+    "title": "E2-E4",
+    "artist": "Manuel Göttsching",
+    "releaseDate": "1984",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Manuel Göttsching was a German guitarist who led the krautrock band Ash Ra Tempel. E2-E4 is a single hour-long piece of repeating electronic patterns and gentle guitar improvisation, recorded in one take in 1981 to listen to on a train journey. It later became hugely influential on house and techno, and was sampled by Sueño Latino."
   },
   {
     "id": "new-order-power-corruption-and-lies",
@@ -20359,6 +20429,36 @@ window.DJ_ALBUMS = [
     "history": "Cabaret Voltaire were an industrial music group from Sheffield, named after a Zurich nightclub where the Dada art movement began. Red Mecca mixes harsh electronic noise with funky rhythms and distorted vocals. Its political themes and dark, tense sound made it a key industrial album."
   },
   {
+    "id": "heaven-17-penthouse-and-pavement",
+    "title": "Penthouse and Pavement",
+    "artist": "Heaven 17",
+    "releaseDate": "1981",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Heaven 17 were formed by Martyn Ware and Ian Craig Marsh after they left the Human League, with singer Glenn Gregory. Their debut mixes funky synth-pop with political lyrics. \"(We Don't Need This) Fascist Groove Thang\" was banned by the BBC for mentioning Ronald Reagan."
+  },
+  {
+    "id": "daf-alles-ist-gut",
+    "title": "Alles ist gut",
+    "artist": "DAF",
+    "releaseDate": "1981",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "DAF, Deutsch Amerikanische Freundschaft, were a German duo of singer Gabi Delgado and synth player Robert Görl. Alles ist gut, produced by Conny Plank, has hard, pounding sequencer rhythms and shouted German vocals. \"Der Mussolini\" became a club hit, and the album helped create electronic body music."
+  },
+  {
+    "id": "einsturzende-neubauten-kollaps",
+    "title": "Kollaps",
+    "artist": "Einstürzende Neubauten",
+    "releaseDate": "1981",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Einstürzende Neubauten, meaning \"Collapsing New Buildings\", are a band from West Berlin led by Blixa Bargeld. Kollaps, their debut, is built from metal, power tools and found objects banged as instruments, with screamed vocals. It was a landmark of industrial music."
+  },
+  {
     "id": "laurie-spiegel-the-expanding-universe",
     "title": "The Expanding Universe",
     "artist": "Laurie Spiegel",
@@ -20379,6 +20479,16 @@ window.DJ_ALBUMS = [
     "history": "Harold Budd was an American composer and pianist. This collaboration with Brian Eno, part of Eno's Ambient series, has slow, gentle piano pieces surrounded by echoes and soft electronic treatments. Its peaceful, floating sound made it a classic of ambient music."
   },
   {
+    "id": "ultravox-vienna",
+    "title": "Vienna",
+    "artist": "Ultravox",
+    "releaseDate": "1980",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ultravox were a London band who reinvented themselves with new singer Midge Ure. Vienna mixes synthesizers with rock guitars and classical touches. Its slow, dramatic title track, with its piano solo and haunting video, became one of the most famous songs of the New Romantic era."
+  },
+  {
     "id": "yellow-magic-orchestra-solid-state-survivor",
     "title": "Solid State Survivor",
     "artist": "Yellow Magic Orchestra",
@@ -20387,6 +20497,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Yellow Magic Orchestra were Haruomi Hosono, Yukihiro Takahashi and Ryuichi Sakamoto, who began with a playful idea of making exotic electronic music. Solid State Survivor includes \"Rydeen\" and \"Technopolis,\" and became a massive hit in Japan. YMO influenced synth-pop, techno and video game music around the world."
+  },
+  {
+    "id": "gary-numan-the-pleasure-principle",
+    "title": "The Pleasure Principle",
+    "artist": "Gary Numan",
+    "releaseDate": "1979",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gary Numan is an English musician who first found fame with his band Tubeway Army. The Pleasure Principle, his first solo album, uses synthesizers instead of guitars, with his cold, robotic voice. \"Cars\" became a worldwide hit, and his sound influenced many later electronic artists."
+  },
+  {
+    "id": "throbbing-gristle-20-jazz-funk-greats",
+    "title": "20 Jazz Funk Greats",
+    "artist": "Throbbing Gristle",
+    "releaseDate": "1979",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Throbbing Gristle were an English group who invented the term industrial music. 20 Jazz Funk Greats has a cheerful cover photo, taken at Beachy Head, a famous suicide spot. Its music mixes disco, ambient and noise, and \"Hot on the Heels of Love\" influenced electronic dance music."
   },
   {
     "id": "kraftwerk-the-man-machine",
@@ -20457,6 +20587,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cerrone is Marc Cerrone, a French drummer and disco producer. Supernature's title track is a sci-fi disco song about animals mutated by chemicals, with pulsing synthesizers and a dark mood. It became an international hit and influenced electronic dance music."
+  },
+  {
+    "id": "suicide-suicide",
+    "title": "Suicide",
+    "artist": "Suicide",
+    "releaseDate": "1977",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Suicide were a New York duo of singer Alan Vega and keyboardist Martin Rev. Their debut uses only a cheap drum machine, a battered organ and Vega's dramatic, Elvis-inspired vocals. Songs like \"Ghost Rider\" and \"Frankie Teardrop\" influenced punk, synth-pop and industrial music."
   },
   {
     "id": "jean-michel-jarre-oxygene",
