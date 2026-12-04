@@ -4669,6 +4669,16 @@ window.DJ_ALBUMS = [
     "history": "Addison Rae became famous as one of the most popular creators on TikTok before turning to music. Her debut album, made with producers Elvira Anderfjärd and Luka Kloser, is dreamy, glossy pop influenced by Madonna and Lana Del Rey. Songs like \"Diet Pepsi\" won over critics who had doubted her."
   },
   {
+    "id": "jennie-ruby",
+    "title": "Ruby",
+    "artist": "Jennie",
+    "releaseDate": "2025",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jennie is a South Korean singer and rapper and a member of the K-pop group Blackpink. Ruby, her first full solo album, mixes pop, hip-hop and R&B and was released on her own label. It includes \"Mantra\" and \"Like Jennie\", and features guests such as Doechii and Dua Lipa."
+  },
+  {
     "id": "sabrina-carpenter-short-n-sweet",
     "title": "Short n' Sweet",
     "artist": "Sabrina Carpenter",
@@ -4767,6 +4777,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Zara Larsson is a singer from Stockholm, Sweden, who won the TV talent show Talang at just ten years old. Venus, the first album on her own label, is about love and heartbreak, with dance-pop songs like \"Can't Tame Her.\" She is known for hits like \"Lush Life.\""
+  },
+  {
+    "id": "rose-rosie",
+    "title": "Rosie",
+    "artist": "Rosé",
+    "releaseDate": "2024",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rosé is a singer from New Zealand who grew up in Australia and became famous as a member of the K-pop group Blackpink. Rosie, her first full solo album, is mostly guitar-based pop in English. It includes \"APT.\", a duet with Bruno Mars based on a Korean drinking game, which became a worldwide hit."
   },
   {
     "id": "tate-mcrae-think-later",
@@ -4947,6 +4967,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Raye is a London singer-songwriter who spent years writing hits for other artists. She left her major label after it refused to release her album, then released My 21st Century Blues independently. It includes \"Escapism,\" and she won a record six Brit Awards in 2024."
+  },
+  {
+    "id": "jung-kook-golden",
+    "title": "Golden",
+    "artist": "Jung Kook",
+    "releaseDate": "2023",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jung Kook is a South Korean singer and the youngest member of BTS. Golden, his first solo album, is sung in English and mixes dance-pop with R&B. It includes \"Seven\" with Latto and \"Standing Next to You\", and made him one of the most-streamed solo K-pop artists."
   },
   {
     "id": "taylor-swift-midnights",
@@ -5657,6 +5687,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Bebe Rexha is an American singer from New York with Albanian parents who first worked as a songwriter, co-writing Eminem and Rihanna's \"The Monster\". Her debut album Expectations includes \"I'm a Mess\" and \"Meant to Be\", a country-pop hit with Florida Georgia Line."
+  },
+  {
+    "id": "george-ezra-staying-at-tamara-s",
+    "title": "Staying at Tamara's",
+    "artist": "George Ezra",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "George Ezra is an English singer-songwriter from Hertford known for his deep, warm voice. Staying at Tamara's is named after a woman whose home he rented in Barcelona while writing. It reached number one in the UK and includes \"Paradise\" and \"Shotgun\", which also reached number one."
   },
   {
     "id": "charli-xcx-pop-2",
@@ -7249,6 +7289,56 @@ window.DJ_ALBUMS = [
     "history": "Sarah McLachlan is a Canadian singer-songwriter from Halifax, Nova Scotia. Surfacing includes \"Building a Mystery\" and \"Angel\", a gentle piano ballad about addiction that became famous in TV adverts for animal charities. The same year she founded Lilith Fair, a touring festival of female artists."
   },
   {
+    "id": "aqua-aquarium",
+    "title": "Aquarium",
+    "artist": "Aqua",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Aqua are a Danish-Norwegian dance-pop group with singer Lene Nystrøm and rapper René Dif. Aquarium mixes bubblegum pop and Eurodance with cartoonish fun. It includes \"Barbie Girl\", a worldwide hit that led the toy company Mattel to sue them, and \"Doctor Jones\"."
+  },
+  {
+    "id": "texas-white-on-blonde",
+    "title": "White on Blonde",
+    "artist": "Texas",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Texas are a Scottish band from Glasgow led by singer Sharleen Spiteri, named after the film Paris, Texas. White on Blonde mixed their rock sound with soul and pop and became their biggest success, reaching number one in the UK. It includes \"Say What You Want\" and \"Black Eyed Boy\"."
+  },
+  {
+    "id": "the-corrs-talk-on-corners",
+    "title": "Talk on Corners",
+    "artist": "The Corrs",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Corrs are a family band of three sisters and a brother from Dundalk, Ireland, who mix pop with Irish folk instruments like the tin whistle and fiddle. Talk on Corners was the best-selling album of 1998 in the UK. It includes \"What Can I Do\", \"So Young\" and a remix of Fleetwood Mac's \"Dreams\"."
+  },
+  {
+    "id": "sixpence-none-the-richer-sixpence-none-the-richer",
+    "title": "Sixpence None the Richer",
+    "artist": "Sixpence None the Richer",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sixpence None the Richer are an American band from Texas led by singer Leigh Nash, who started in the Christian music scene. Their self-titled album includes \"Kiss Me\", a gentle love song that became a hit after it was used in the film She's All That and the TV show Dawson's Creek."
+  },
+  {
+    "id": "meredith-brooks-blurring-the-edges",
+    "title": "Blurring the Edges",
+    "artist": "Meredith Brooks",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Meredith Brooks is an American singer and guitarist from Oregon. Blurring the Edges mixes pop with rock guitars. It includes \"Bitch\", a song about a woman who is many things at once, which became a worldwide hit and was nominated for two Grammys."
+  },
+  {
     "id": "spice-girls-spice",
     "title": "Spice",
     "artist": "Spice Girls",
@@ -7289,6 +7379,16 @@ window.DJ_ALBUMS = [
     "history": "Celine Dion is a singer from Quebec, Canada, famous for her powerful voice. Falling into You includes \"Because You Loved Me\" and \"It's All Coming Back to Me Now\", written by Jim Steinman. It sold over 30 million copies and won Album of the Year at the Grammys."
   },
   {
+    "id": "paula-cole-this-fire",
+    "title": "This Fire",
+    "artist": "Paula Cole",
+    "releaseDate": "1996",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paula Cole is an American singer-songwriter from Massachusetts who toured with Peter Gabriel. This Fire includes \"Where Have All the Cowboys Gone?\" and \"I Don't Want to Wait\", which became the theme song of Dawson's Creek. She won the Grammy for Best New Artist."
+  },
+  {
     "id": "dubstar-disgraceful",
     "title": "Disgraceful",
     "artist": "Dubstar",
@@ -7327,6 +7427,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Joan Osborne is a singer from Kentucky who began singing blues in New York clubs. Relish includes \"One of Us\", written by Eric Bazilian, which asks what it would be like if God were an ordinary person. The song was a big hit and was nominated for several Grammys."
+  },
+  {
+    "id": "lisa-loeb-tails",
+    "title": "Tails",
+    "artist": "Lisa Loeb",
+    "releaseDate": "1995",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lisa Loeb is an American singer-songwriter known for her cat-eye glasses. Her song \"Stay (I Missed You)\", from the film Reality Bites, made her the first artist to reach number one in the US without a record deal. Her debut album Tails followed, with acoustic pop songs like \"Do You Sleep?\"."
   },
   {
     "id": "seal-seal",
@@ -7529,6 +7639,36 @@ window.DJ_ALBUMS = [
     "history": "Gloria Estefan is a Cuban-American singer from Miami who first found fame with Miami Sound Machine. Cuts Both Ways was her first album billed under her own name alone. It includes the ballad \"Don't Wanna Lose You\" and mixes English pop with Latin rhythms."
   },
   {
+    "id": "richard-marx-repeat-offender",
+    "title": "Repeat Offender",
+    "artist": "Richard Marx",
+    "releaseDate": "1989",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Richard Marx is an American singer-songwriter from Chicago who started as a backing singer for Lionel Richie. Repeat Offender reached number one in the US and includes \"Satisfied\" and \"Right Here Waiting\", a piano ballad he wrote for his future wife while she was away filming. Both were number-one hits."
+  },
+  {
+    "id": "michael-bolton-soul-provider",
+    "title": "Soul Provider",
+    "artist": "Michael Bolton",
+    "releaseDate": "1989",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Michael Bolton is an American singer from Connecticut who started out in hard rock before turning to soulful pop ballads. Soul Provider sold millions and includes his version of \"How Am I Supposed to Live Without You\", which reached number one and won him a Grammy."
+  },
+  {
+    "id": "lisa-stansfield-affection",
+    "title": "Affection",
+    "artist": "Lisa Stansfield",
+    "releaseDate": "1989",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lisa Stansfield is an English singer from Rochdale, near Manchester, with a soulful voice. Her debut Affection mixes pop, dance and soul. It includes \"All Around the World\", which reached number one in the UK and topped the R&B chart in the US, a rare feat for a British white singer."
+  },
+  {
     "id": "roxette-look-sharp",
     "title": "Look Sharp!",
     "artist": "Roxette",
@@ -7699,6 +7839,16 @@ window.DJ_ALBUMS = [
     "history": "Swing Out Sister are an English band from Manchester led by singer Corinne Drewery. Their debut mixes pop with jazz, soul and 1960s film music. Its single \"Breakout\" was a big hit in the UK and US, and the band became especially popular in Japan."
   },
   {
+    "id": "taylor-dayne-tell-it-to-my-heart",
+    "title": "Tell It to My Heart",
+    "artist": "Taylor Dayne",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Taylor Dayne is an American singer from Long Island, New York, with a powerful voice. Her debut album mixes dance-pop with big ballads. It includes the title track, \"Prove Your Love\" and \"I'll Always Love You\", all top-ten hits in the US."
+  },
+  {
     "id": "xtc-skylarking",
     "title": "Skylarking",
     "artist": "XTC",
@@ -7817,6 +7967,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Phil Collins was the drummer and later singer of Genesis. The title of No Jacket Required came from an incident when he was refused entry to a restaurant because his jacket did not meet the dress code. The album includes \"Sussudio\" and \"One More Night,\" and it won the Grammy for Album of the Year."
+  },
+  {
+    "id": "mr-mister-welcome-to-the-real-world",
+    "title": "Welcome to the Real World",
+    "artist": "Mr. Mister",
+    "releaseDate": "1985",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mr. Mister were an American pop rock band from Los Angeles led by singer and bassist Richard Page. Welcome to the Real World reached number one in the US. It includes \"Broken Wings\" and \"Kyrie\", both US number-one hits, with shimmering synthesizers and big choruses."
   },
   {
     "id": "madonna-like-a-virgin",
@@ -8007,6 +8167,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kajagoogoo were an English new wave band led by singer Limahl, known for his spiky hairstyle. Their debut White Feathers includes \"Too Shy\", co-produced by Nick Rhodes of Duran Duran, which reached number one in the UK. Limahl left soon after and the band faded."
+  },
+  {
+    "id": "bonnie-tyler-faster-than-the-speed-of-night",
+    "title": "Faster Than the Speed of Night",
+    "artist": "Bonnie Tyler",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bonnie Tyler is a Welsh singer known for her raspy, powerful voice. Faster Than the Speed of Night was produced by Jim Steinman, who wrote Meat Loaf's Bat Out of Hell. It includes the dramatic power ballad \"Total Eclipse of the Heart\", a number one in the UK and US, and the album also topped the UK chart."
   },
   {
     "id": "michael-jackson-thriller",
