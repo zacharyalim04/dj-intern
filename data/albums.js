@@ -51659,6 +51659,16 @@ window.DJ_ALBUMS = [
     "history": "Sebastián Yatra is a Colombian singer and songwriter from Medellín. Fantasía mixes romantic Latin pop and reggaeton with guests including Ricky Martin, Daddy Yankee and Natti Natasha. It includes \"Un Año\" with the band Reik and \"Runaway\" with Daddy Yankee, Natti Natasha and Jonas Brothers."
   },
   {
+    "id": "romeo-santos-utopia",
+    "title": "Utopía",
+    "artist": "Romeo Santos",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Romeo Santos is an American singer from the Bronx, New York, known as the King of Bachata and formerly the leader of the group Aventura. Utopía is a tribute to bachata music, with collaborations with older bachata stars like Frank Reyes, Raulín Rodríguez and Zacarías Ferreira, and a reunion with Aventura."
+  },
+  {
     "id": "bad-bunny-x-100pre",
     "title": "X 100PRE",
     "artist": "Bad Bunny",
@@ -52269,6 +52279,16 @@ window.DJ_ALBUMS = [
     "history": "Love of Lesbian are a Spanish indie pop band from Barcelona led by singer Santi Balmes. This concept album, often just called 1999, tells the story of a man who thinks back on his life and lost love. It made them one of the most popular indie bands in Spain and includes \"Club de Fans de John Boy\"."
   },
   {
+    "id": "shakira-she-wolf",
+    "title": "She Wolf",
+    "artist": "Shakira",
+    "releaseDate": "2009",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Shakira is a Colombian singer from Barranquilla. She Wolf mixes electro-pop and dance music with Latin rhythms, made with producers including the Neptunes and Wyclef Jean. Its title song, with its howling chorus, became a hit around the world."
+  },
+  {
     "id": "ximena-sarinana-mediocre",
     "title": "Mediocre",
     "artist": "Ximena Sariñana",
@@ -52577,6 +52597,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Seu Jorge is a Brazilian singer, guitarist and actor from Rio de Janeiro who appeared in the film City of God. Cru, meaning raw, is a stripped-back album of samba, soul and funk, sung over his guitar. It includes covers of Serge Gainsbourg and Elvis Presley, and helped make him known outside Brazil."
+  },
+  {
+    "id": "los-lonely-boys-los-lonely-boys",
+    "title": "Los Lonely Boys",
+    "artist": "Los Lonely Boys",
+    "releaseDate": "2004",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Los Lonely Boys are an American rock band from San Angelo, Texas, made up of three brothers, Henry, Jojo and Ringo Garza. Their self-titled debut album mixes rock, blues, country and Tejano music they call \"Texican rock and roll\". It includes \"Heaven\", which won a Grammy."
   },
   {
     "id": "julieta-venegas-si",
@@ -52889,6 +52919,16 @@ window.DJ_ALBUMS = [
     "history": "Manu Chao is a French singer of Spanish heritage, formerly the leader of the band Mano Negra. Próxima Estación: Esperanza mixes reggae, ska, Latin music and samples, with lyrics in Spanish, French, English and Portuguese. It includes \"Me Gustas Tú\", whose catchy chorus became famous around the world."
   },
   {
+    "id": "enrique-iglesias-escape",
+    "title": "Escape",
+    "artist": "Enrique Iglesias",
+    "releaseDate": "2001",
+    "genre": "Latin",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Enrique Iglesias is a Spanish singer from Madrid and the son of Julio Iglesias. Escape is an English-language pop album that sold millions of copies around the world. It includes \"Hero\", one of his biggest hits, and \"Escape\", whose video starred tennis player Anna Kournikova."
+  },
+  {
     "id": "la-oreja-de-van-gogh-el-viaje-de-copperpot",
     "title": "El Viaje de Copperpot",
     "artist": "La Oreja de Van Gogh",
@@ -52967,6 +53007,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Juanes is a Colombian singer and guitarist from Medellín who first played in the metal band Ekhymosis. Fíjate Bien, his first solo album, mixes rock with Colombian folk rhythms. Its title song is about the danger of landmines in Colombia, and the album won three Latin Grammys."
+  },
+  {
+    "id": "ricky-martin-sound-loaded",
+    "title": "Sound Loaded",
+    "artist": "Ricky Martin",
+    "releaseDate": "2000",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ricky Martin is a Puerto Rican singer and actor, formerly a member of the boy band Menudo. Sound Loaded was his second English-language album after the huge success of \"Livin' la Vida Loca\". It includes \"She Bangs\" and \"Nobody Wants to Be Lonely\", a duet with Christina Aguilera."
   },
   {
     "id": "gustavo-cerati-bocanada",
@@ -53087,6 +53137,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Enrique Bunbury is a Spanish singer from Zaragoza, formerly the leader of Héroes del Silencio. Pequeño mixes rock with Mediterranean, Arabic, tango and cabaret influences. It was recorded with a new group of musicians and includes \"Sólo Si Me Perdonas\" and \"Lady Blue\"."
+  },
+  {
+    "id": "santana-supernatural",
+    "title": "Supernatural",
+    "artist": "Santana",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Santana is a band led by Mexican-American guitarist Carlos Santana. Supernatural was a huge comeback album with guest singers like Rob Thomas, Lauryn Hill and Eric Clapton. It includes \"Smooth\" and \"Maria Maria\" and won nine Grammy Awards, including Album of the Year."
+  },
+  {
+    "id": "marc-anthony-marc-anthony",
+    "title": "Marc Anthony",
+    "artist": "Marc Anthony",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Marc Anthony is an American singer from New York of Puerto Rican heritage, famous for his salsa recordings. His self-titled album was his first in English, mixing pop ballads with Latin rhythms. It includes \"I Need to Know\", which became a top-five hit in America."
   },
   {
     "id": "shakira-donde-estan-los-ladrones",
@@ -53959,6 +54029,16 @@ window.DJ_ALBUMS = [
     "history": "Maldita Vecindad are a band from Mexico City who mixed rock with ska, punk and Mexican music. El circo, about life in the city's poor neighborhoods, includes \"Pachuco\", about the zoot-suited Mexican-American youth of the 1940s. It was one of the most important albums of Mexican rock."
   },
   {
+    "id": "gloria-estefan-into-the-light",
+    "title": "Into the Light",
+    "artist": "Gloria Estefan",
+    "releaseDate": "1991",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gloria Estefan is a Cuban-American singer from Havana, raised in Miami. Into the Light was her comeback album after a serious tour bus accident in 1990 that broke her back. It includes \"Coming Out of the Dark\", a song about her recovery, which reached number one in America."
+  },
+  {
     "id": "juan-luis-guerra-y-440-bachata-rosa",
     "title": "Bachata Rosa",
     "artist": "Juan Luis Guerra y 440",
@@ -54157,6 +54237,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Duncan Dhu were a Spanish pop rock band from San Sebastián in the Basque Country, led by Mikel Erentxun and Diego Vasallo. El Grito del Tiempo was an ambitious double album mixing rock, folk and Americana influences. The band was among the most popular Spanish groups of the late 1980s."
+  },
+  {
+    "id": "linda-ronstadt-canciones-de-mi-padre",
+    "title": "Canciones de Mi Padre",
+    "artist": "Linda Ronstadt",
+    "releaseDate": "1987",
+    "genre": "Latin",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Linda Ronstadt is an American singer from Tucson, Arizona, of Mexican heritage. Canciones de Mi Padre is an album of traditional Mexican mariachi songs she grew up hearing from her father. Recorded with Mariachi Vargas de Tecalitlán, it became the best-selling non-English language album in American history at the time and won a Grammy."
   },
   {
     "id": "soda-stereo-signos",
@@ -54359,6 +54449,16 @@ window.DJ_ALBUMS = [
     "history": "Soda Stereo were an Argentine rock band from Buenos Aires made up of Gustavo Cerati, Zeta Bosio and Charly Alberti. Nada Personal, their second album, has a darker, new wave sound and made them stars in Argentina. It includes \"Cuando Pase el Temblor\" and the title track."
   },
   {
+    "id": "miami-sound-machine-primitive-love",
+    "title": "Primitive Love",
+    "artist": "Miami Sound Machine",
+    "releaseDate": "1985",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Miami Sound Machine were a band from Miami led by singer Gloria Estefan. Primitive Love was their breakthrough English-language album, mixing pop with Cuban rhythms. It includes \"Conga\", which became a huge party song, and the ballad \"Words Get in the Way\"."
+  },
+  {
     "id": "ruben-blades-y-seis-del-solar-buscando-america",
     "title": "Buscando América",
     "artist": "Rubén Blades y Seis del Solar",
@@ -54457,6 +54557,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Siniestro Total are a Spanish punk rock band from Vigo, Galicia, known for absurd, sarcastic humor. Menos Mal Que Nos Queda Portugal, which jokes that at least Spain still has Portugal, mixes punk with rock and silly, clever lyrics. It is a classic of the Galician rock scene of the 1980s."
+  },
+  {
+    "id": "julio-iglesias-1100-bel-air-place",
+    "title": "1100 Bel Air Place",
+    "artist": "Julio Iglesias",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Julio Iglesias is a Spanish singer from Madrid, one of the best-selling Latin artists of all time. 1100 Bel Air Place was his first big English-language album, named after his Los Angeles home address. It includes \"To All the Girls I've Loved Before\" with Willie Nelson and \"All of You\" with Diana Ross."
+  },
+  {
+    "id": "los-lobos-how-will-the-wolf-survive",
+    "title": "How Will the Wolf Survive?",
+    "artist": "Los Lobos",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Lobos are a Mexican-American rock band from East Los Angeles. How Will the Wolf Survive? mixes rock and roll, blues and traditional Mexican music. It was their first full album on a major label, and its title song, about Mexican-American life, was later covered by Waylon Jennings."
   },
   {
     "id": "charly-garcia-clics-modernos",
@@ -55557,6 +55677,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Los Shakers were a band from Montevideo, Uruguay, led by brothers Hugo and Osvaldo Fattoruso, who began by imitating the Beatles and singing in English. La Conferencia Secreta del Toto's Bar is their psychedelic masterpiece, mixing Beatles-style pop with tango and candombe."
+  },
+  {
+    "id": "jose-feliciano-feliciano",
+    "title": "Feliciano!",
+    "artist": "José Feliciano",
+    "releaseDate": "1968",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "José Feliciano is a Puerto Rican singer and guitarist who has been blind since birth. Feliciano! was his breakthrough album in America, with gentle, Latin-flavored versions of pop and rock songs. It includes his famous slow cover of the Doors' \"Light My Fire\", which won him Grammy awards."
   },
   {
     "id": "willie-colon-el-malo",
