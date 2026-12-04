@@ -59186,7 +59186,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Carla Morrison is a Mexican singer and songwriter from Tecate, Baja California. Amor Supremo has dreamy, emotional pop songs about love and heartbreak, with lush, cinematic production. It won a Latin Grammy Award and made her one of the leading voices of Mexican indie pop."
+    "history": "Carla Morrison is a Mexican singer and songwriter from Tecate, Baja California. Amor Supremo has dreamy, emotional pop songs about love and heartbreak, with lush, cinematic production. It made her one of the leading voices of Mexican indie pop."
   },
   {
     "id": "ana-tijoux-vengo",
@@ -59346,7 +59346,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Natalia Lafourcade is a Mexican singer and songwriter from Mexico City. Mujer Divina is a tribute to Agustín Lara, the great Mexican composer of romantic boleros. She sings his songs with guest singers including Gilberto Gil and Vicente García, and it won a Latin Grammy Award."
+    "history": "Natalia Lafourcade is a Mexican singer and songwriter from Mexico City. Mujer Divina is a tribute to Agustín Lara, the great Mexican composer of romantic boleros. She sings his songs as duets with many guest singers, and it won a Latin Grammy Award."
   },
   {
     "id": "jesse-and-joy-con-quien-se-queda-el-perro",
