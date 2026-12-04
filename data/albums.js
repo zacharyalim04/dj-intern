@@ -14739,6 +14739,16 @@ window.DJ_ALBUMS = [
     "history": "Esbjörn Svensson Trio, known as e.s.t., were a Swedish piano trio who mixed jazz with rock, pop and electronic effects. They became one of the most popular European jazz groups of the 2000s. Svensson died in a scuba diving accident in 2008."
   },
   {
+    "id": "the-bad-plus-these-are-the-vistas",
+    "title": "These Are the Vistas",
+    "artist": "The Bad Plus",
+    "releaseDate": "2003",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Bad Plus were a piano trio from Minnesota who mixed jazz with rock energy. These Are the Vistas, their major-label debut, includes covers of Nirvana's \"Smells Like Teen Spirit\" and Aphex Twin's \"Flim\". Its loud, playful style made it popular with listeners outside jazz."
+  },
+  {
     "id": "norah-jones-come-away-with-me",
     "title": "Come Away with Me",
     "artist": "Norah Jones",
@@ -14789,6 +14799,16 @@ window.DJ_ALBUMS = [
     "history": "Bill Frisell is a guitarist known for mixing jazz with American folk, country and blues. Good Dog, Happy Man features pedal steel guitarist Greg Leisz and includes a cover of the folk song \"Shenandoah\". Its slow, dreamy, open sound is very different from bebop and is loved by listeners who usually don't like jazz."
   },
   {
+    "id": "john-scofield-a-go-go",
+    "title": "A Go Go",
+    "artist": "John Scofield",
+    "releaseDate": "1998",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Scofield is a jazz guitarist from Ohio who played with Miles Davis. A Go Go was recorded with the trio Medeski Martin & Wood. It mixes jazz with funk and soul-jazz grooves, and its loose, catchy tunes made it popular with fans of jam bands as well as jazz."
+  },
+  {
     "id": "nils-petter-molv-r-khmer",
     "title": "Khmer",
     "artist": "Nils Petter Molvær",
@@ -14807,6 +14827,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bassist Charlie Haden and guitarist Pat Metheny both grew up in Missouri. This duet album is gentle and peaceful, inspired by the countryside where they grew up. It includes their versions of film themes and folk songs, and it won a Grammy for Best Jazz Instrumental Performance."
+  },
+  {
+    "id": "medeski-martin-and-wood-shack-man",
+    "title": "Shack-man",
+    "artist": "Medeski Martin & Wood",
+    "releaseDate": "1996",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Medeski Martin & Wood are a trio of organist John Medeski, drummer Billy Martin and bassist Chris Wood. Shack-man was recorded in a shack in Hawaii. It mixes jazz with funk, soul and hip-hop grooves, and their live shows made them popular with the jam band audience."
   },
   {
     "id": "jan-garbarek-and-the-hilliard-ensemble-officium",
@@ -14869,6 +14899,16 @@ window.DJ_ALBUMS = [
     "history": "Harry Connick Jr. is a pianist and singer from New Orleans who was taught by James Booker and Ellis Marsalis. Director Rob Reiner chose him to record the standards for the film When Harry Met Sally... The soundtrack made him a star and won him his first Grammy."
   },
   {
+    "id": "bobby-mcferrin-simple-pleasures",
+    "title": "Simple Pleasures",
+    "artist": "Bobby McFerrin",
+    "releaseDate": "1988",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bobby McFerrin is a singer from New York known for using only his voice, layering sounds of instruments and percussion. Simple Pleasures includes \"Don't Worry, Be Happy\", which became the first a cappella song to top the US chart and won Grammys for Song and Record of the Year."
+  },
+  {
     "id": "hailu-mergia-hailu-mergia-and-his-classical-instrument",
     "title": "Hailu Mergia & His Classical Instrument",
     "artist": "Hailu Mergia",
@@ -14887,6 +14927,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Wynton Marsalis is a trumpeter from New Orleans who became the most famous jazz musician of the 1980s. Black Codes, with his brother Branford on saxophone, is complex acoustic jazz inspired by Miles Davis's 60s quintet. It won Grammys, and Marsalis later led the jazz program at Lincoln Center."
+  },
+  {
+    "id": "the-manhattan-transfer-vocalese",
+    "title": "Vocalese",
+    "artist": "The Manhattan Transfer",
+    "releaseDate": "1985",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Manhattan Transfer are a vocal group from New York. Vocalese is an album of jazz instrumentals with words added by Jon Hendricks, a style also called vocalese. It features guests like Count Basie's orchestra, Dizzy Gillespie and McCoy Tyner, and it won several Grammys."
+  },
+  {
+    "id": "al-jarreau-breakin-away",
+    "title": "Breakin' Away",
+    "artist": "Al Jarreau",
+    "releaseDate": "1981",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Al Jarreau was a singer from Milwaukee known for his acrobatic voice, which could imitate instruments. Breakin' Away, produced by Jay Graydon, mixes jazz with pop and R&B. It includes \"We're in This Love Together\" and a vocal version of Dave Brubeck's \"Blue Rondo à la Turk\", and it won two Grammys."
   },
   {
     "id": "grover-washington-jr-winelight",
@@ -14917,6 +14977,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Spyro Gyra are a jazz fusion band from Buffalo, New York, led by saxophonist Jay Beckenstein. Morning Dance mixes jazz with Caribbean rhythms, steel drums and pop melodies. Its title track became a hit on the pop charts, and the album helped create smooth jazz."
+  },
+  {
+    "id": "azymuth-light-as-a-feather",
+    "title": "Light as a Feather",
+    "artist": "Azymuth",
+    "releaseDate": "1979",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Azymuth are a Brazilian trio of keyboardist José Roberto Bertrami, bassist Alex Malheiros and drummer Ivan Conti. Light as a Feather mixes samba with jazz-funk and spacey synths. Its track \"Jazz Carnival\" became a hit in British clubs, and they remain favorites of DJs."
   },
   {
     "id": "sun-ra-lanquidity",
@@ -15149,6 +15219,16 @@ window.DJ_ALBUMS = [
     "history": "Billy Cobham is a drummer born in Panama who played with Miles Davis and the Mahavishnu Orchestra. Spectrum, his first solo album, is powerful jazz fusion with guitarist Tommy Bolin and keyboardist Jan Hammer. Its track \"Stratus\" was sampled by Massive Attack on \"Safe from Harm\"."
   },
   {
+    "id": "deodato-prelude",
+    "title": "Prelude",
+    "artist": "Deodato",
+    "releaseDate": "1973",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Eumir Deodato is a Brazilian pianist and arranger. Prelude, released on CTI, includes a jazz-funk version of Richard Strauss's \"Also sprach Zarathustra\", famous from the film 2001: A Space Odyssey. It became a surprise top 10 hit in the US and won a Grammy."
+  },
+  {
     "id": "mulatu-astatke-mulatu-of-ethiopia",
     "title": "Mulatu of Ethiopia",
     "artist": "Mulatu Astatke",
@@ -15297,6 +15377,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bassist Charlie Haden formed the Liberation Music Orchestra with arranger Carla Bley to make protest music. The album mixes free jazz with songs from the Spanish Civil War and a piece about the 1968 Democratic Convention. Its players included Don Cherry and Gato Barbieri, and it became a landmark of political jazz."
+  },
+  {
+    "id": "stanley-turrentine-sugar",
+    "title": "Sugar",
+    "artist": "Stanley Turrentine",
+    "releaseDate": "1970",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Stanley Turrentine was a tenor saxophonist from Pittsburgh known for his big, bluesy tone. Sugar, released on Creed Taylor's CTI label, features George Benson, Freddie Hubbard and Ron Carter. Its long title track is a slow, soulful groove, and the album was one of CTI's biggest sellers."
   },
   {
     "id": "miles-davis-in-a-silent-way",
@@ -15497,6 +15587,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Eddie Harris was a saxophonist from Chicago who was one of the first to play an electric saxophone, using an amplifier and effects. This album includes \"Listen Here\", a funky soul-jazz groove that became a hit and was later sampled widely. He loved experimenting, and his playing was often witty and playful."
+  },
+  {
+    "id": "duke-pearson-sweet-honey-bee",
+    "title": "Sweet Honey Bee",
+    "artist": "Duke Pearson",
+    "releaseDate": "1967",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Duke Pearson was a pianist and composer from Atlanta who also worked as a producer and talent scout for Blue Note Records. Sweet Honey Bee, with Freddie Hubbard, James Spaulding and Joe Henderson, is light, melodic hard bop. Its title track has been sampled by hip-hop producers."
   },
   {
     "id": "wayne-shorter-speak-no-evil",
@@ -15707,6 +15807,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Moacir Santos was a Brazilian composer, saxophonist and arranger who taught many bossa nova musicians. Coisas, which means Things, has numbered pieces mixing Afro-Brazilian rhythms with big-band jazz. It was little known for decades but later rediscovered and is seen as a masterpiece of Brazilian jazz."
+  },
+  {
+    "id": "blue-mitchell-the-thing-to-do",
+    "title": "The Thing to Do",
+    "artist": "Blue Mitchell",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Blue Mitchell was a trumpeter from Miami who played in Horace Silver's quintet. The Thing to Do features a young Chick Corea on piano and Junior Cook on tenor sax. Its bright, catchy tunes and Latin-flavored rhythms make it a fan favorite among Blue Note records."
   },
   {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
@@ -16417,6 +16527,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Anita O'Day was a singer who had worked with Gene Krupa and Stan Kenton. On this album she sings jazz instrumentals that had won polls, such as \"Take the 'A' Train\" and \"Four Brothers\", with arrangements by Russ Garcia and Marty Paich. Her quick, rhythmic style made her a favorite of jazz fans."
+  },
+  {
+    "id": "lambert-hendricks-and-ross-sing-a-song-of-basie",
+    "title": "Sing a Song of Basie",
+    "artist": "Lambert, Hendricks & Ross",
+    "releaseDate": "1958",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lambert, Hendricks & Ross were a vocal trio of Dave Lambert, Jon Hendricks and Annie Ross. On Sing a Song of Basie, they sang arrangements of Count Basie's big band music, with words to every instrumental part, using overdubbing to sound like a whole band. It made vocalese famous."
   },
   {
     "id": "the-miles-davis-quintet-round-about-midnight",
