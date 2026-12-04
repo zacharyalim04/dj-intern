@@ -12719,6 +12719,16 @@ window.DJ_ALBUMS = [
     "history": "Run the Jewels are an American hip-hop duo made up of rapper and producer El-P from Brooklyn and rapper Killer Mike from Atlanta. Run the Jewels 3 was released as a surprise free download on Christmas Eve 2016 and mixes hard, booming beats with angry, political lyrics. Critics praised it widely."
   },
   {
+    "id": "chance-the-rapper-coloring-book",
+    "title": "Coloring Book",
+    "artist": "Chance the Rapper",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chance the Rapper is an American rapper from Chicago known for joyful, gospel-influenced music. Coloring Book was released for free online and became the first streaming-only album to win a Grammy, taking Best Rap Album. It includes \"No Problem\" and \"Blessings\" and features gospel choirs and many guests."
+  },
+  {
     "id": "travis-scott-rodeo",
     "title": "Rodeo",
     "artist": "Travis Scott",
@@ -12957,6 +12967,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "A$AP Ferg is a rapper from Harlem and a member of the A$AP Mob. Trap Lord, his debut, mixes trap beats with his energetic, varied flows. \"Shabba\", a tribute to the dancehall singer Shabba Ranks, and \"Work\" were hits, and it showed his playful personality."
+  },
+  {
+    "id": "childish-gambino-because-the-internet",
+    "title": "Because the Internet",
+    "artist": "Childish Gambino",
+    "releaseDate": "2013",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Childish Gambino is the music project of Donald Glover, an American actor, writer and musician from Georgia. Because the Internet is a concept album about loneliness and life online, released with a screenplay that tells its story. It includes \"3005\" and \"Sweatpants\" and mixes rap with R&B and experimental sounds."
   },
   {
     "id": "roc-marciano-reloaded",
@@ -13379,6 +13399,16 @@ window.DJ_ALBUMS = [
     "history": "Soulja Boy is a rapper from Atlanta who first promoted his music himself on the internet as a teenager. His debut album includes \"Crank That (Soulja Boy)\", which spread online along with its dance and became a US number one. He was one of the first stars made by the internet."
   },
   {
+    "id": "ugk-underground-kingz",
+    "title": "Underground Kingz",
+    "artist": "UGK",
+    "releaseDate": "2007",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "UGK were an American hip-hop duo from Port Arthur, Texas, made up of Bun B and Pimp C. Underground Kingz was a double album released after Pimp C came home from prison, and it debuted at number one. It includes \"International Players Anthem (I Choose You)\" with OutKast, a celebrated hit."
+  },
+  {
     "id": "clipse-hell-hath-no-fury",
     "title": "Hell Hath No Fury",
     "artist": "Clipse",
@@ -13709,6 +13739,16 @@ window.DJ_ALBUMS = [
     "history": "Masta Killa is an American rapper from Brooklyn, the last member to join the Wu-Tang Clan. No Said Date was his debut solo album, released years after Wu-Tang's peak, and features most of the other members. Its calm, soulful beats and relaxed rhymes made fans call it a return to the group's classic sound."
   },
   {
+    "id": "mos-def-the-new-danger",
+    "title": "The New Danger",
+    "artist": "Mos Def",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mos Def, later known as Yasiin Bey, is an American rapper and actor from Brooklyn. The New Danger mixes hip-hop with rock, blues and soul, featuring his band Black Jack Johnson with members of Bad Brains and Living Colour. It includes \"Sex, Love & Money\" and divided fans who wanted a straight rap album."
+  },
+  {
     "id": "jay-z-the-black-album",
     "title": "The Black Album",
     "artist": "Jay-Z",
@@ -13987,6 +14027,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Lauryn Hill is an American singer and rapper from New Jersey who rose to fame with the Fugees and her solo album The Miseducation of Lauryn Hill. MTV Unplugged No. 2.0 shows her alone with an acoustic guitar, singing raw, new songs and talking openly between them. It divided critics but is now admired by many fans."
+  },
+  {
+    "id": "nas-god-s-son",
+    "title": "God's Son",
+    "artist": "Nas",
+    "releaseDate": "2002",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nas is an American rapper from Queensbridge, New York, famous for his classic debut Illmatic. God's Son was made after the death of his mother and is one of his most personal albums. It includes \"I Can\", which samples Beethoven's \"Für Elise\", and \"Made You Look\", a hard-hitting hit."
   },
   {
     "id": "nas-stillmatic",
@@ -14537,6 +14587,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Inspectah Deck is an American rapper from Staten Island, a member of the Wu-Tang Clan praised for his sharp, complex verses, like his famous opening on \"Triumph\". Uncontrolled Substance was his debut solo album, mostly produced by himself, after a flood destroyed many beats RZA had planned for him."
+  },
+  {
+    "id": "method-man-and-redman-blackout",
+    "title": "Blackout!",
+    "artist": "Method Man & Redman",
+    "releaseDate": "1999",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Method Man of the Wu-Tang Clan and Redman from Newark, New Jersey, are two American rappers known for their funny, energetic chemistry. Blackout! was their first full album as a duo, with production by Erick Sermon, RZA and others. It includes \"Da Rockwilder\" and became a fan favorite."
   },
   {
     "id": "outkast-aquemini",
@@ -15119,6 +15179,16 @@ window.DJ_ALBUMS = [
     "history": "A Tribe Called Quest were an American hip-hop group from Queens, New York, led by Q-Tip and Phife Dawg. Beats, Rhymes and Life was their fourth album, darker and more stripped-back than earlier work, with production help from a young J Dilla. It debuted at number one on the Billboard 200."
   },
   {
+    "id": "snoop-doggy-dogg-tha-doggfather",
+    "title": "Tha Doggfather",
+    "artist": "Snoop Doggy Dogg",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Snoop Doggy Dogg is an American rapper from Long Beach, California, who became a star on Dr. Dre's The Chronic. Tha Doggfather was his second album, made after Dr. Dre left Death Row Records, with production by DJ Pooh and others. It debuted at number one, though it was less praised than his classic debut."
+  },
+  {
     "id": "the-pharcyde-labcabincalifornia",
     "title": "Labcabincalifornia",
     "artist": "The Pharcyde",
@@ -15527,6 +15597,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Shyheim is an American rapper from Staten Island who was signed as a teenager and became one of the youngest members of the Wu-Tang Clan's wider circle. AKA the Rugged Child was his debut album, with dark, Wu-style beats and tough rhymes from a young voice. It includes \"On and On\"."
+  },
+  {
+    "id": "common-resurrection",
+    "title": "Resurrection",
+    "artist": "Common",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Common is an American rapper and actor from Chicago, then known as Common Sense. Resurrection was his second album, produced mostly by No I.D., with jazzy, soulful beats. It includes \"I Used to Love H.E.R.\", a famous song that tells the story of hip-hop as if it were a woman he once loved."
   },
   {
     "id": "snoop-doggy-dogg-doggystyle",
