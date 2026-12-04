@@ -2959,6 +2959,26 @@ window.DJ_ALBUMS = [
     "history": "Ariana Grande named Eternal Sunshine after the film Eternal Sunshine of the Spotless Mind, in which a couple erases their memories of each other. She made it after her divorce, and the songs look at the end of a marriage and the public scrutiny of a new relationship. \"Yes, And?\" answers critics of her personal life, and \"We Can't Be Friends\" became a hit."
   },
   {
+    "id": "tate-mcrae-think-later",
+    "title": "Think Later",
+    "artist": "Tate McRae",
+    "releaseDate": "2023-12-08",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tate McRae is a singer and dancer from Calgary, Canada, who became famous on YouTube as a teenager and placed third on So You Think You Can Dance. Think Later is a dance-pop album about messy relationships, including \"Greedy,\" which became a worldwide hit."
+  },
+  {
+    "id": "pinkpantheress-heaven-knows",
+    "title": "Heaven Knows",
+    "artist": "PinkPantheress",
+    "releaseDate": "2023-11-10",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "PinkPantheress is a singer and producer from Bath, England, who went viral on TikTok with short songs mixing pop with drum and bass and UK garage. Heaven Knows, her debut album, includes \"Boy's a Liar Pt. 2\" with Ice Spice, which became a worldwide hit."
+  },
+  {
     "id": "taylor-swift-1989-taylor-s-version",
     "title": "1989 (Taylor's Version)",
     "artist": "Taylor Swift",
@@ -2977,6 +2997,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Troye Sivan made Something to Give Each Other after moving back to Melbourne. It celebrates queer joy, dancing and casual romance, inspired by club nights. \"Rush\" became a hit with its sweaty, energetic video, and the album was praised as his most confident work."
+  },
+  {
+    "id": "holly-humberstone-paint-my-bedroom-black",
+    "title": "Paint My Bedroom Black",
+    "artist": "Holly Humberstone",
+    "releaseDate": "2023-10-13",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Holly Humberstone is a singer-songwriter from Grantham, England, who grew up in an old house full of sisters. She won the Brit Awards' Rising Star award in 2022. Paint My Bedroom Black, her debut album, is moody pop about leaving home and growing up."
   },
   {
     "id": "chappell-roan-the-rise-and-fall-of-a-midwest-princess",
@@ -3009,6 +3039,16 @@ window.DJ_ALBUMS = [
     "history": "After the huge success of SOUR, Olivia Rodrigo wrote GUTS about growing up in public and the confusing years after turning 18. \"Vampire\" is about a manipulative older man, and \"Get Him Back!\" shows her funny side. Made again with Dan Nigro, the album leans more into punk and rock than her debut. She took it on a world arena tour in 2024."
   },
   {
+    "id": "renee-rapp-snow-angel",
+    "title": "Snow Angel",
+    "artist": "Reneé Rapp",
+    "releaseDate": "2023-08-18",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Reneé Rapp is a singer and actress from North Carolina who played Regina George in the Broadway musical Mean Girls and its 2024 film. Snow Angel, her debut album, mixes big pop ballads with funny, blunt lyrics about mental health, love and sexuality."
+  },
+  {
     "id": "jungle-volcano",
     "title": "Volcano",
     "artist": "Jungle",
@@ -3019,6 +3059,16 @@ window.DJ_ALBUMS = [
     "history": "Jungle are a London group founded by childhood friends Josh Lloyd-Watson and Tom McFarland, known for music videos full of choreographed dancing. Volcano is funky, disco-inspired dance pop. Its song \"Back on 74\" went viral and became their biggest hit."
   },
   {
+    "id": "carly-rae-jepsen-the-loveliest-time",
+    "title": "The Loveliest Time",
+    "artist": "Carly Rae Jepsen",
+    "releaseDate": "2023-07-28",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Loveliest Time is Carly Rae Jepsen's companion album to The Loneliest Time, released a year earlier. It is more playful and experimental, with disco, house and funk songs like \"Shy Boy\" and \"Psychedelic Switch.\" Critics praised it as some of her most fun music."
+  },
+  {
     "id": "kim-petras-feed-the-beast",
     "title": "Feed the Beast",
     "artist": "Kim Petras",
@@ -3027,6 +3077,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kim Petras is a German singer who moved to Los Angeles to pursue pop music. Her song \"Unholy\" with Sam Smith won a Grammy, making her the first openly transgender woman to win in a major pop category. Feed the Beast was her first major-label album."
+  },
+  {
+    "id": "maisie-peters-the-good-witch",
+    "title": "The Good Witch",
+    "artist": "Maisie Peters",
+    "releaseDate": "2023-06-23",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Maisie Peters is a singer-songwriter from Brighton, England, who started busking as a teenager and was signed by Ed Sheeran's label. The Good Witch is a breakup album told like a story, with sharp, funny lyrics. It reached number one in the UK."
   },
   {
     "id": "miley-cyrus-endless-summer-vacation",
@@ -3109,6 +3169,16 @@ window.DJ_ALBUMS = [
     "history": "Rina Sawayama is a Japanese-British singer who studied at Cambridge before turning to music. Hold the Girl is about healing from childhood pain, mixing pop with country, rock and dance music, including \"This Hell.\" She also acted in John Wick: Chapter 4."
   },
   {
+    "id": "fletcher-girl-of-my-dreams",
+    "title": "Girl of My Dreams",
+    "artist": "Fletcher",
+    "releaseDate": "2022-09-16",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fletcher is Cari Fletcher, a singer from Asbury Park, New Jersey, who appeared on The X Factor as a teenager. Girl of My Dreams, her debut album, is about queer love, breakups and self-love, including \"Becky's So Hot.\" Her open, honest songs built a loyal LGBTQ fanbase."
+  },
+  {
     "id": "sabrina-carpenter-emails-i-can-t-send",
     "title": "Emails I Can't Send",
     "artist": "Sabrina Carpenter",
@@ -3137,6 +3207,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "MUNA are a trio of queer musicians who met as students at the University of Southern California. After being dropped by a major label, they signed with Phoebe Bridgers's label, Saddest Factory. Their self-titled album includes \"Silk Chiffon,\" a joyful queer love song featuring Bridgers, which became a hit on social media."
+  },
+  {
+    "id": "conan-gray-superache",
+    "title": "Superache",
+    "artist": "Conan Gray",
+    "releaseDate": "2022-06-24",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Conan Gray is a singer-songwriter from Texas who started posting videos on YouTube as a teenager. Superache is about the pain of heartbreak and longing, with songs like \"People Watching\" and \"Memories.\" He became known as a voice for emotional Gen Z pop."
   },
   {
     "id": "harry-styles-harry-s-house",
@@ -3277,6 +3357,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Róisín Murphy is an Irish singer who first found fame in the 1990s as half of the duo Moloko. Róisín Machine, made with Sheffield producer Crooked Man, is a disco and house album built for the dance floor. Critics called it the best album of her career."
+  },
+  {
+    "id": "ava-max-heaven-and-hell",
+    "title": "Heaven & Hell",
+    "artist": "Ava Max",
+    "releaseDate": "2020-09-18",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ava Max is a singer from Virginia, born to Albanian parents, known for her asymmetrical haircut. Heaven & Hell, her debut album, includes \"Sweet but Psycho,\" which topped the charts in over 20 countries, and \"Kings & Queens.\" Its songs are full of big, dramatic choruses."
   },
   {
     "id": "jessie-ware-what-s-your-pleasure",
@@ -3707,6 +3797,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "After a run of public scandals, Justin Bieber used Purpose to rebuild his image. He worked with electronic producers Skrillex and Diplo, and the album's tropical house sound produced three US number ones: \"What Do You Mean?,\" \"Sorry\" and \"Love Yourself,\" which Ed Sheeran co-wrote. Bieber said the album was about being honest about his mistakes and his faith."
+  },
+  {
+    "id": "alessia-cara-know-it-all",
+    "title": "Know-It-All",
+    "artist": "Alessia Cara",
+    "releaseDate": "2015-11-13",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alessia Cara is a singer from Brampton, Ontario, who began posting cover songs on YouTube as a teenager. Know-It-All, her debut album, includes \"Here,\" a song about feeling awkward at a party, and \"Scars to Your Beautiful.\" She won the Grammy for Best New Artist."
   },
   {
     "id": "grimes-art-angels",
