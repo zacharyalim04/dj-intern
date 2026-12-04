@@ -12959,6 +12959,16 @@ window.DJ_ALBUMS = [
     "history": "Brad Mehldau is a pianist known for his trio recordings and for covering songs by Radiohead and the Beatles. Largo was made with producer Jon Brion, who added unusual instruments, studio effects and rock drummers. It includes versions of Radiohead's \"Paranoid Android\" and the Beatles' \"Dear Prudence.\""
   },
   {
+    "id": "anouar-brahem-le-pas-du-chat-noir",
+    "title": "Le pas du chat noir",
+    "artist": "Anouar Brahem",
+    "releaseDate": "2002",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Anouar Brahem is a Tunisian musician who plays the oud, an Arabic lute. Le pas du chat noir, released on ECM, is a quiet trio album with piano and accordion. It mixes Arabic music with jazz and European chamber music, and its slow, meditative style made it widely loved."
+  },
+  {
     "id": "diana-krall-the-look-of-love",
     "title": "The Look of Love",
     "artist": "Diana Krall",
@@ -12977,6 +12987,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Bill Frisell is a guitarist known for mixing jazz with American folk, country and blues. Good Dog, Happy Man features pedal steel guitarist Greg Leisz and includes a cover of the folk song \"Shenandoah\". Its slow, dreamy, open sound is very different from bebop and is loved by listeners who usually don't like jazz."
+  },
+  {
+    "id": "nils-petter-molv-r-khmer",
+    "title": "Khmer",
+    "artist": "Nils Petter Molvær",
+    "releaseDate": "1997",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Nils Petter Molvær is a Norwegian trumpeter. Khmer, released on ECM, mixes his echoing trumpet with electronic beats, drum and bass rhythms and ambient textures. It was very different from traditional jazz, and it helped create the Nordic future jazz movement."
+  },
+  {
+    "id": "charlie-haden-and-pat-metheny-beyond-the-missouri-sky-short-stories",
+    "title": "Beyond the Missouri Sky (Short Stories)",
+    "artist": "Charlie Haden & Pat Metheny",
+    "releaseDate": "1997",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bassist Charlie Haden and guitarist Pat Metheny both grew up in Missouri. This duet album is gentle and peaceful, inspired by the countryside where they grew up. It includes their versions of film themes and folk songs, and it won a Grammy for Best Jazz Instrumental Performance."
+  },
+  {
+    "id": "jan-garbarek-and-the-hilliard-ensemble-officium",
+    "title": "Officium",
+    "artist": "Jan Garbarek & The Hilliard Ensemble",
+    "releaseDate": "1994",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Norwegian saxophonist Jan Garbarek recorded with the Hilliard Ensemble, a British vocal group known for medieval and Renaissance music, in an Austrian monastery. Garbarek improvises over their ancient chants and choral music. The album became a surprise bestseller and one of ECM's most successful releases."
   },
   {
     "id": "cassandra-wilson-blue-light-til-dawn",
@@ -13039,6 +13079,16 @@ window.DJ_ALBUMS = [
     "history": "Hailu Mergia was a keyboardist with the Walias Band in Addis Ababa, Ethiopia. After moving to the United States, he recorded this cassette alone on accordion, keyboards and drum machine, and later worked as a taxi driver in Washington, D.C. In 2013, the label Awesome Tapes from Africa reissued it, and he returned to performing worldwide."
   },
   {
+    "id": "wynton-marsalis-black-codes-from-the-underground",
+    "title": "Black Codes (From the Underground)",
+    "artist": "Wynton Marsalis",
+    "releaseDate": "1985",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wynton Marsalis is a trumpeter from New Orleans who became the most famous jazz musician of the 1980s. Black Codes, with his brother Branford on saxophone, is complex acoustic jazz inspired by Miles Davis's 60s quintet. It won Grammys, and Marsalis later led the jazz program at Lincoln Center."
+  },
+  {
     "id": "grover-washington-jr-winelight",
     "title": "Winelight",
     "artist": "Grover Washington Jr.",
@@ -13047,6 +13097,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Grover Washington Jr. was a saxophonist from Buffalo, New York, who helped create smooth jazz. Winelight includes \"Just the Two of Us,\" sung by Bill Withers, which became a hit and won a Grammy. The song has been widely sampled and covered, including by Will Smith."
+  },
+  {
+    "id": "betty-carter-the-audience-with-betty-carter",
+    "title": "The Audience with Betty Carter",
+    "artist": "Betty Carter",
+    "releaseDate": "1980",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Betty Carter was a singer known for her daring improvisation and for discovering young musicians. This live double album, recorded in San Francisco, shows her stretching and reshaping songs with her trio. Her version of \"Sounds (Movin' On)\" lasts over 25 minutes, and many critics call it her best record."
+  },
+  {
+    "id": "spyro-gyra-morning-dance",
+    "title": "Morning Dance",
+    "artist": "Spyro Gyra",
+    "releaseDate": "1979",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Spyro Gyra are a jazz fusion band from Buffalo, New York, led by saxophonist Jay Beckenstein. Morning Dance mixes jazz with Caribbean rhythms, steel drums and pop melodies. Its title track became a hit on the pop charts, and the album helped create smooth jazz."
   },
   {
     "id": "sun-ra-lanquidity",
@@ -13077,6 +13147,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Weather Report were a jazz fusion band co-led by keyboardist Joe Zawinul and saxophonist Wayne Shorter. Heavy Weather features bassist Jaco Pastorius, whose singing, melodic fretless bass changed the instrument. Zawinul's \"Birdland\" pays tribute to the New York jazz club named after Charlie Parker. It became the best-selling album of their career."
+  },
+  {
+    "id": "chuck-mangione-feels-so-good",
+    "title": "Feels So Good",
+    "artist": "Chuck Mangione",
+    "releaseDate": "1977",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chuck Mangione is a flugelhorn player from Rochester, New York. The title track of Feels So Good, a warm, catchy tune with a guitar solo by Grant Geissman, became a big hit. The album sold millions, making it one of the most successful jazz records ever."
   },
   {
     "id": "george-benson-breezin",
@@ -13127,6 +13207,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Kenny Wheeler was a Canadian trumpeter and flugelhorn player who lived in England. Gnu High on ECM features Keith Jarrett, in one of the rare times he played as a sideman on that label, plus Dave Holland and Jack DeJohnette. Its long, lyrical compositions show Wheeler's sad, beautiful melodic style."
+  },
+  {
+    "id": "stanley-clarke-school-days",
+    "title": "School Days",
+    "artist": "Stanley Clarke",
+    "releaseDate": "1976",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Stanley Clarke is a bassist from Philadelphia who was a founding member of Return to Forever with Chick Corea. School Days showed how the bass could be a lead instrument. Its title track, with its funky, slapped bass riff, has inspired many bass players, and guests include John McLaughlin and Billy Cobham."
   },
   {
     "id": "keith-jarrett-the-koln-concert",
@@ -13197,6 +13287,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Eberhard Weber is a German bassist who played a custom electric upright bass with a singing tone. His debut on the ECM label mixes jazz with the slow, layered textures of classical and minimalist music. It was quite different from American jazz of the time and helped define the spacious ECM sound."
+  },
+  {
+    "id": "bob-james-one",
+    "title": "One",
+    "artist": "Bob James",
+    "releaseDate": "1974",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bob James is a pianist and arranger from Missouri. His first album for Creed Taylor's CTI label mixes jazz with funk and classical music. It includes \"Nautilus\", a moody track with an electric piano riff that became one of the most sampled songs in hip-hop, used by Run-DMC, Ghostface Killah and many others."
   },
   {
     "id": "herbie-hancock-head-hunters",
@@ -13439,6 +13539,16 @@ window.DJ_ALBUMS = [
     "history": "Pianist Les McCann and saxophonist Eddie Harris had barely rehearsed together before they played the Montreux Jazz Festival in Switzerland. The live recording became a hit. Its opener, \"Compared to What\", is a funky protest song about the Vietnam War and hypocrisy, and it went on to be sampled and covered many times."
   },
   {
+    "id": "herbie-mann-memphis-underground",
+    "title": "Memphis Underground",
+    "artist": "Herbie Mann",
+    "releaseDate": "1969",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Herbie Mann was a jazz flautist from Brooklyn who loved mixing jazz with music from around the world. He recorded Memphis Underground with the American Sound Studio house band in Memphis, adding guitarists Sonny Sharrock and Larry Coryell. Its mix of jazz, soul and funk was a big hit."
+  },
+  {
     "id": "louis-armstrong-what-a-wonderful-world",
     "title": "What a Wonderful World",
     "artist": "Louis Armstrong",
@@ -13517,6 +13627,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "McCoy Tyner was the pianist in John Coltrane's classic quartet. After leaving the group, he recorded The Real McCoy, his first album for Blue Note, with saxophonist Joe Henderson and drummer Elvin Jones. His powerful, chord-heavy style made him one of the most influential jazz pianists."
+  },
+  {
+    "id": "lou-donaldson-alligator-bogaloo",
+    "title": "Alligator Bogaloo",
+    "artist": "Lou Donaldson",
+    "releaseDate": "1967",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lou Donaldson was an alto saxophonist from North Carolina who recorded for Blue Note for many years. Alligator Bogaloo mixes soul jazz with funky, danceable boogaloo grooves, with Lonnie Smith on organ and George Benson on guitar. Its title track became one of his most popular songs."
+  },
+  {
+    "id": "eddie-harris-the-electrifying-eddie-harris",
+    "title": "The Electrifying Eddie Harris",
+    "artist": "Eddie Harris",
+    "releaseDate": "1967",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Eddie Harris was a saxophonist from Chicago who was one of the first to play an electric saxophone, using an amplifier and effects. This album includes \"Listen Here\", a funky soul-jazz groove that became a hit and was later sampled widely. He loved experimenting, and his playing was often witty and playful."
   },
   {
     "id": "wayne-shorter-speak-no-evil",
@@ -13697,6 +13827,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cal Tjader was a vibraphonist from St. Louis who played a key role in Latin jazz. Soul Sauce's title track is a version of \"Guachi Guaro\" by Dizzy Gillespie and Chano Pozo, and it became a hit single. The album mixes cool jazz with Afro-Cuban percussion and was one of the best-selling Latin jazz records of the 1960s."
+  },
+  {
+    "id": "the-ramsey-lewis-trio-the-in-crowd",
+    "title": "The In Crowd",
+    "artist": "The Ramsey Lewis Trio",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ramsey Lewis was a jazz pianist from Chicago. The In Crowd was recorded live at the Bohemian Caverns club in Washington, D.C. Its title track, a cover of Dobie Gray's song, became a top 5 pop hit and won a Grammy, a rare crossover for a jazz trio."
   },
   {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
@@ -13897,6 +14037,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kenny Dorham was a trumpeter from Texas who played with Charlie Parker and Art Blakey but was often overlooked. Una Mas, recorded for Blue Note, features a young Joe Henderson and Herbie Hancock. Its long title track uses a Latin rhythm, and it is often named as one of Dorham's best records."
+  },
+  {
+    "id": "paul-desmond-take-ten",
+    "title": "Take Ten",
+    "artist": "Paul Desmond",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Paul Desmond was the alto saxophonist of the Dave Brubeck Quartet and wrote its hit \"Take Five\". Take Ten, recorded with guitarist Jim Hall, plays on that title. Desmond's light, dry tone floats over bossa nova rhythms on songs like \"Alone Together\" and \"Theme from Black Orpheus\"."
   },
   {
     "id": "bill-evans-trio-waltz-for-debby",
@@ -14279,6 +14429,16 @@ window.DJ_ALBUMS = [
     "history": "Mal Waldron was Billie Holiday's last regular pianist. He recorded this album shortly after her death, and its title track, which they had written together, is played as a tribute by alto saxophonist Jackie McLean. The record is especially loved in Japan, where Waldron was a big star."
   },
   {
+    "id": "dinah-washington-what-a-diff-rence-a-day-makes",
+    "title": "What a Diff'rence a Day Makes!",
+    "artist": "Dinah Washington",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dinah Washington was a singer from Alabama who could sing jazz, blues, gospel and pop. The title track of this album, a Mexican song with English lyrics, was a big crossover hit and won a Grammy. It is one of her best-selling albums."
+  },
+  {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
     "title": "Moanin'",
     "artist": "Art Blakey and the Jazz Messengers",
@@ -14347,6 +14507,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sonny Clark was a pianist from Pennsylvania who recorded for Blue Note in the late 1950s and died at just 31. Cool Struttin', with Jackie McLean on alto sax and Art Farmer on trumpet, is relaxed, bluesy hard bop. It became hugely popular in Japan, and its cover photo of a woman's legs walking down a street is one of the most famous in jazz."
+  },
+  {
+    "id": "anita-o-day-anita-o-day-sings-the-winners",
+    "title": "Anita O'Day Sings the Winners",
+    "artist": "Anita O'Day",
+    "releaseDate": "1958",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Anita O'Day was a singer who had worked with Gene Krupa and Stan Kenton. On this album she sings jazz instrumentals that had won polls, such as \"Take the 'A' Train\" and \"Four Brothers\", with arrangements by Russ Garcia and Marty Paich. Her quick, rhythmic style made her a favorite of jazz fans."
   },
   {
     "id": "the-miles-davis-quintet-round-about-midnight",
@@ -14469,6 +14639,16 @@ window.DJ_ALBUMS = [
     "history": "Songs for Swingin' Lovers! was arranged by Nelson Riddle and is one of Frank Sinatra's most celebrated albums. It includes his famous version of Cole Porter's \"I've Got You Under My Skin,\" with a dramatic trombone solo. The whole album is built around a romantic, swinging mood."
   },
   {
+    "id": "the-modern-jazz-quartet-django",
+    "title": "Django",
+    "artist": "The Modern Jazz Quartet",
+    "releaseDate": "1956",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Modern Jazz Quartet were pianist John Lewis, vibraphonist Milt Jackson, bassist Percy Heath and drummer Kenny Clarke (later Connie Kay). They played in suits and mixed jazz with the structures of classical music. The title piece is a tribute to the Belgian Romani guitarist Django Reinhardt, and it became a jazz standard."
+  },
+  {
     "id": "frank-sinatra-in-the-wee-small-hours",
     "title": "In the Wee Small Hours",
     "artist": "Frank Sinatra",
@@ -14499,6 +14679,26 @@ window.DJ_ALBUMS = [
     "history": "Erroll Garner was a self-taught pianist from Pittsburgh who never learned to read music. This live album was recorded in a small hall in Carmel, California. His joyful, orchestral playing, with the left hand strumming like a guitar, made it one of the best-selling jazz records of the 1950s."
   },
   {
+    "id": "june-christy-something-cool",
+    "title": "Something Cool",
+    "artist": "June Christy",
+    "releaseDate": "1955",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "June Christy was a singer who first became famous with Stan Kenton's orchestra. Something Cool, arranged by Pete Rugolo, is a key album of West Coast cool jazz singing. Its title track is a story about a lonely woman talking to a stranger at a bar. The album helped popularize the jazz vocal LP."
+  },
+  {
+    "id": "julie-london-julie-is-her-name",
+    "title": "Julie Is Her Name",
+    "artist": "Julie London",
+    "releaseDate": "1955",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Julie London was an actress and singer famous for her soft, smoky voice. Her debut was recorded with just guitarist Barney Kessel and bassist Ray Leatherwood. It includes \"Cry Me a River\", which became a big hit and her signature song. The album's intimate, simple sound influenced later singers."
+  },
+  {
     "id": "chet-baker-chet-baker-sings",
     "title": "Chet Baker Sings",
     "artist": "Chet Baker",
@@ -14527,6 +14727,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "In 1953, Charlie Parker, Dizzy Gillespie, Bud Powell, Charles Mingus and Max Roach played together at Massey Hall in Toronto. The concert was poorly attended because a big boxing match was on TV the same night. Parker played a plastic saxophone and was listed on the record as \"Charlie Chan\" for contract reasons. It is often called the greatest jazz concert ever recorded."
+  },
+  {
+    "id": "peggy-lee-black-coffee",
+    "title": "Black Coffee",
+    "artist": "Peggy Lee",
+    "releaseDate": "1953",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Peggy Lee was a singer from North Dakota who sang with Benny Goodman's band. Black Coffee is a set of sultry, small-group jazz songs, with pianist Jimmy Rowles. Its cool, late-night mood made it one of the most admired jazz vocal albums. It was expanded and reissued in 1956."
   },
   {
     "id": "bud-powell-the-amazing-bud-powell",
