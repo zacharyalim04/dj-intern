@@ -20969,6 +20969,16 @@ window.DJ_ALBUMS = [
     "history": "Omah Lay is a Nigerian singer from Port Harcourt known for soft, moody Afrobeats. Boy Alone, his debut album, is about loneliness, fame and mental health. It includes \"Understand\" and \"Soso\" and mixes Afrobeats with R&B, giving it a darker, more personal feel."
   },
   {
+    "id": "moonchild-starfruit",
+    "title": "Starfruit",
+    "artist": "Moonchild",
+    "releaseDate": "2022",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Moonchild are an American soul band from Los Angeles with singer Amber Navran, who met while studying jazz at college. Starfruit has soft, jazzy neo-soul with horns and dreamy harmonies. It features guest singers and was nominated for a Grammy Award."
+  },
+  {
     "id": "silk-sonic-an-evening-with-silk-sonic",
     "title": "An Evening with Silk Sonic",
     "artist": "Silk Sonic",
@@ -21409,6 +21419,16 @@ window.DJ_ALBUMS = [
     "history": "Burna Boy is a Nigerian singer from Port Harcourt who calls his music Afro-fusion, mixing Afrobeats with reggae, dancehall and hip-hop. African Giant celebrates African pride and was nominated for a Grammy Award. It includes \"Anybody\" and \"On the Low\"."
   },
   {
+    "id": "yemi-alade-woman-of-steel",
+    "title": "Woman of Steel",
+    "artist": "Yemi Alade",
+    "releaseDate": "2019",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Yemi Alade is a Nigerian singer from Abia State known as Mama Africa, famous for her colorful style and energetic Afropop. Woman of Steel celebrates strong women and mixes Afrobeats with styles from across Africa. She sings in English, Yoruba, Igbo, French and Swahili."
+  },
+  {
     "id": "georgia-anne-muldrow-overload",
     "title": "Overload",
     "artist": "Georgia Anne Muldrow",
@@ -21497,6 +21517,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ella Mai is a singer from London who moved to the US and signed with producer Mustard's label. Her debut includes \"Boo'd Up\", a sweet love song that became a big hit and won a Grammy. Its smooth, 90s-inspired R&B made her one of the leading R&B singers of the late 2010s."
+  },
+  {
+    "id": "teyana-taylor-k-t-s-e",
+    "title": "K.T.S.E.",
+    "artist": "Teyana Taylor",
+    "releaseDate": "2018",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Teyana Taylor is an American singer, dancer and actor from Harlem, New York. K.T.S.E., short for Keep That Same Energy, was produced by Kanye West and recorded in Wyoming. It mixes soul samples with R&B, and its video for \"WTP\" celebrates New York's ballroom culture."
   },
   {
     "id": "h-e-r-h-e-r",
@@ -22029,6 +22059,16 @@ window.DJ_ALBUMS = [
     "history": "Trey Songz is an American R&B singer from Petersburg, Virginia. Ready was his breakthrough album, full of smooth, romantic R&B. It includes \"I Invented Sex\" with Drake and \"Say Aah\" with Fabolous, and it earned him Grammy nominations."
   },
   {
+    "id": "keri-hilson-in-a-perfect-world",
+    "title": "In a Perfect World...",
+    "artist": "Keri Hilson",
+    "releaseDate": "2009",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Keri Hilson is an American singer and songwriter from Georgia who wrote songs for other artists before going solo. In a Perfect World..., her debut album, mixes R&B with pop. It includes \"Knock You Down\" with Kanye West and Ne-Yo, which became her biggest hit."
+  },
+  {
     "id": "raphael-saadiq-the-way-i-see-it",
     "title": "The Way I See It",
     "artist": "Raphael Saadiq",
@@ -22209,6 +22249,36 @@ window.DJ_ALBUMS = [
     "history": "Corinne Bailey Rae is a singer and guitarist from Leeds. Her debut mixes soul, jazz and folk with her soft, warm voice. \"Put Your Records On\" and \"Like a Star\" became hits, and the album reached number one in the UK and sold millions around the world."
   },
   {
+    "id": "christina-milian-so-amazin",
+    "title": "So Amazin'",
+    "artist": "Christina Milian",
+    "releaseDate": "2006",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Christina Milian is an American singer and actor from New Jersey of Cuban heritage. So Amazin' mixes R&B with hip-hop and pop. It includes \"Say I\" with Young Jeezy, a confident, upbeat song that became one of her best-known hits."
+  },
+  {
+    "id": "cassie-cassie",
+    "title": "Cassie",
+    "artist": "Cassie",
+    "releaseDate": "2006",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cassie is an American singer and model from New London, Connecticut. Her debut album was produced mostly by Ryan Leslie and has a cool, minimal R&B sound. It includes \"Me & U\", whose sparse, hypnotic beat made it a huge hit and an influence on later R&B."
+  },
+  {
+    "id": "ciara-ciara-the-evolution",
+    "title": "Ciara: The Evolution",
+    "artist": "Ciara",
+    "releaseDate": "2006",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ciara is an American singer and dancer from Atlanta known for crunk and R&B dance songs. Ciara: The Evolution, her second album, debuted at number one in America. It includes \"Get Up\", \"Promise\" and \"Like a Boy\", and shows her strong focus on dance."
+  },
+  {
     "id": "chris-brown-chris-brown",
     "title": "Chris Brown",
     "artist": "Chris Brown",
@@ -22357,6 +22427,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Janet Jackson is an American singer and dancer from Gary, Indiana. Damita Jo, named after her middle name, explores different sides of her personality, including romance and sex. It was released shortly after her controversial Super Bowl halftime show and includes \"All Nite (Don't Stop)\" and \"I Want You\"."
+  },
+  {
+    "id": "van-hunt-van-hunt",
+    "title": "Van Hunt",
+    "artist": "Van Hunt",
+    "releaseDate": "2004",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Van Hunt is an American singer, songwriter and multi-instrumentalist from Dayton, Ohio, raised in Atlanta. His debut album mixes soul and funk with rock and new wave, influenced by Prince and Sly Stone. It includes \"Dust\" and was praised for its creative, unusual style."
   },
   {
     "id": "alicia-keys-the-diary-of-alicia-keys",
@@ -22509,6 +22589,16 @@ window.DJ_ALBUMS = [
     "history": "Goapele is an American singer from Oakland, California, whose father was a South African exile. Even Closer was first released on her family's independent label before a major label picked it up. Its song \"Closer\", a dreamy song about hope, became a big R&B hit."
   },
   {
+    "id": "kelly-rowland-simply-deep",
+    "title": "Simply Deep",
+    "artist": "Kelly Rowland",
+    "releaseDate": "2002",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kelly Rowland is an American singer from Atlanta and a member of Destiny's Child. Simply Deep, her debut solo album, mixes R&B with pop-rock. It includes \"Stole\", about the effects of violence on young people, and it reached number one in the United Kingdom."
+  },
+  {
     "id": "usher-8701",
     "title": "8701",
     "artist": "Usher",
@@ -22607,6 +22697,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Janet Jackson is an American singer and dancer from Gary, Indiana, the youngest of the Jackson family. All for You, made with producers Jimmy Jam and Terry Lewis, is a bright, playful album about love and freedom. Its title song spent seven weeks at number one in America, and it also includes \"Someone to Call My Lover\"."
+  },
+  {
+    "id": "mary-j-blige-no-more-drama",
+    "title": "No More Drama",
+    "artist": "Mary J. Blige",
+    "releaseDate": "2001",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Mary J. Blige is an American singer from the Bronx, New York, known as the Queen of Hip-Hop Soul. No More Drama is about leaving pain behind and finding happiness. It includes \"Family Affair\", a joyful dance song produced by Dr. Dre, and the title track, built on the theme from The Young and the Restless."
   },
   {
     "id": "erykah-badu-mama-s-gun",
@@ -22829,6 +22929,26 @@ window.DJ_ALBUMS = [
     "history": "Dave Hollister is an American R&B singer from Chicago who first sang with the group Blackstreet. Ghetto Hymns was his debut solo album, mixing gospel-style singing with street-wise R&B. It includes \"My Favorite Girl\", one of his best-known songs."
   },
   {
+    "id": "eric-benet-a-day-in-the-life",
+    "title": "A Day in the Life",
+    "artist": "Eric Benét",
+    "releaseDate": "1999",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Eric Benét is an American R&B singer from Milwaukee, Wisconsin. A Day in the Life has smooth, romantic soul songs. It includes \"Spend My Life with You\", a duet with Tamia that reached number one on the R&B charts and became a popular wedding song."
+  },
+  {
+    "id": "brian-mcknight-back-at-one",
+    "title": "Back at One",
+    "artist": "Brian McKnight",
+    "releaseDate": "1999",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Brian McKnight is an American R&B singer, songwriter and multi-instrumentalist from Buffalo, New York. Back at One includes its title track, a ballad in which he counts the steps of falling in love from one to five. It became his biggest hit and a favorite at weddings."
+  },
+  {
     "id": "lauryn-hill-the-miseducation-of-lauryn-hill",
     "title": "The Miseducation of Lauryn Hill",
     "artist": "Lauryn Hill",
@@ -22907,6 +23027,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Dru Hill are an American R&B vocal group from Baltimore, Maryland, with lead singer Sisqó. Enter the Dru was their second album. It includes \"How Deep Is Your Love\", a hit from the film Rush Hour, and the ballad \"These Are the Times\"."
+  },
+  {
+    "id": "faith-evans-keep-the-faith",
+    "title": "Keep the Faith",
+    "artist": "Faith Evans",
+    "releaseDate": "1998",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Faith Evans is an American R&B singer from Newark, New Jersey. Keep the Faith was her second album and her first after the death of her husband, the rapper The Notorious B.I.G. It includes \"Love Like This\", built on a sample of Chic's \"Chic Cheer\", and \"All Night Long\"."
   },
   {
     "id": "janet-jackson-the-velvet-rope",
@@ -26327,6 +26457,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Chambers Brothers were an American band of brothers from Mississippi who began as a gospel group and moved into soul and psychedelic rock. The Time Has Come includes \"Time Has Come Today\", an eleven-minute psychedelic soul jam with ticking cowbell, echo effects and wild guitar, which became a hit in a shorter version."
+  },
+  {
+    "id": "miriam-makeba-pata-pata",
+    "title": "Pata Pata",
+    "artist": "Miriam Makeba",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Miriam Makeba was a South African singer known as Mama Africa, who lived in exile for decades because she spoke out against apartheid. Pata Pata includes its title track, a cheerful dance song that became a worldwide hit and one of the most famous African songs ever recorded."
   },
   {
     "id": "sam-and-dave-hold-on-i-m-comin",
