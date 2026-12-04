@@ -9816,7 +9816,7 @@ window.DJ_ALBUMS = [
     "genre": "Pop",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Rizzle Kicks are an English duo from Brighton, Jordan Stephens and Harley Alexander-Sule. Stereo Typical, their debut album, mixes hip-hop with pop, jazz and ska. It includes \"Down with the Trumpets\" and \"Mama Do the Hump\", produced with Fatboy Slim."
+    "history": "Rizzle Kicks are an English duo from Brighton, Jordan Stephens and Harley Alexander-Sule. Stereo Typical, their debut album, mixes hip-hop with pop, jazz and ska. It includes \"Down with the Trumpets\" and \"Mama Do the Hump\", with playful lyrics and bright horns."
   },
   {
     "id": "robyn-body-talk",
