@@ -35666,7 +35666,7 @@ window.DJ_ALBUMS = [
     "genre": "Indie / Alternative",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Pulp are an English rock band from Sheffield led by singer Jarvis Cocker. More was their first album in twenty-four years, made after a successful reunion tour. It was dedicated to their late bassist Steve Mackey and reached number one in the UK."
+    "history": "Pulp are an English rock band from Sheffield led by singer Jarvis Cocker. More was their first album in twenty-four years, made after a successful reunion tour. It was made after the death of their bassist Steve Mackey and reached number one in the UK."
   },
   {
     "id": "cigarettes-after-sex-x-s",
