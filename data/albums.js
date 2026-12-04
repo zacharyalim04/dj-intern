@@ -33126,7 +33126,7 @@ window.DJ_ALBUMS = [
     "genre": "Electronic",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Erasure are an English synth-pop duo made up of singer Andy Bell and keyboardist Vince Clarke. The Circus, their second album, includes the hits \"Sometimes\" and \"Victim of Love\". It mixes catchy dance-pop with lyrics about social problems and the struggles of working people."
+    "history": "Erasure are an English synth-pop duo made up of singer Andy Bell and keyboardist Vince Clarke. The Circus, their second album, includes the hits \"Sometimes\" and \"Victim of Love\". It mixes catchy dance-pop with more serious lyrics and helped make them one of the biggest British pop acts of the late 1980s."
   },
   {
     "id": "beverly-glenn-copeland-keyboard-fantasies",
