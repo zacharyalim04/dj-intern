@@ -28019,6 +28019,16 @@ window.DJ_ALBUMS = [
     "history": "Hot Chip are an English electronic pop band from London, led by singers Alexis Taylor and Joe Goddard. Made in the Dark mixes catchy dance tracks with soft, emotional ballads. It includes \"Ready for the Floor\", a bouncy hit, and \"Made in the Dark\", a gentle piano song."
   },
   {
+    "id": "metronomy-nights-out",
+    "title": "Nights Out",
+    "artist": "Metronomy",
+    "releaseDate": "2008",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Metronomy are an English band led by Joseph Mount, who grew up in Totnes, Devon. Nights Out, their second album, is a quirky electro-pop record loosely about going out at night. It includes \"Radio Ladio\" and \"Heartbreaker\" and helped them grow from bedroom project to touring band."
+  },
+  {
     "id": "daft-punk-alive-2007",
     "title": "Alive 2007",
     "artist": "Daft Punk",
@@ -28347,6 +28357,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Hans-Peter Lindstrøm and Prins Thomas are Norwegian producers from Oslo who led a style known as space disco. Their first album together mixes slow disco grooves with long, spacey jams, live bass and guitar, and 1970s krautrock and jazz-rock influences. It became a key record of the Scandinavian nu-disco scene."
+  },
+  {
+    "id": "goldfrapp-supernature",
+    "title": "Supernature",
+    "artist": "Goldfrapp",
+    "releaseDate": "2005",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Goldfrapp are an English electronic duo made up of singer Alison Goldfrapp and composer Will Gregory. Supernature continued their move toward glam-inspired electro-pop and dance music. It includes \"Ooh La La\" and \"Ride a White Horse\" and was nominated for a Grammy for Best Electronic/Dance Album."
   },
   {
     "id": "air-talkie-walkie",
@@ -29087,6 +29107,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Underworld are an English electronic band led by Karl Hyde and Rick Smith, famous for \"Born Slippy\". Beaucoup Fish was their last album with Darren Emerson and mixes long techno tracks with Hyde's stream-of-consciousness lyrics. It includes \"Push Upstairs\", \"King of Snake\" and \"Jumbo\"."
+  },
+  {
+    "id": "lamb-fear-of-fours",
+    "title": "Fear of Fours",
+    "artist": "Lamb",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lamb are an English duo from Manchester made up of singer Lou Rhodes and producer Andy Barlow. Fear of Fours, their second album, mixes trip-hop, drum and bass and jazz with Rhodes's emotional vocals. It includes \"B Line\" and \"Softly\" and was more experimental than their debut."
   },
   {
     "id": "fatboy-slim-you-ve-come-a-long-way-baby",
@@ -30249,6 +30279,16 @@ window.DJ_ALBUMS = [
     "history": "Ministry are an American band from Chicago led by Al Jourgensen, who first played synth-pop before turning to harsh industrial music. Twitch was produced by Adrian Sherwood and is a dark, cold record of electronic beats, samples and distorted vocals. It pointed toward the heavier industrial metal sound they later became famous for."
   },
   {
+    "id": "depeche-mode-black-celebration",
+    "title": "Black Celebration",
+    "artist": "Depeche Mode",
+    "releaseDate": "1986",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Depeche Mode are an English synth-pop band from Basildon, Essex. Black Celebration has a darker, moodier sound than their earlier pop records, with heavy sampled textures and gloomy lyrics. It includes \"Stripped\" and \"A Question of Time\" and helped them build a big cult following, especially in America and Europe."
+  },
+  {
     "id": "yello-stella",
     "title": "Stella",
     "artist": "Yello",
@@ -30257,6 +30297,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Yello are a Swiss duo of Dieter Meier, a singer and wealthy artist, and Boris Blank, who builds music from samples. Stella includes \"Oh Yeah\", a slow song with Meier's deep voice, which became famous in the films Ferris Bueller's Day Off and The Secret of My Success. Their playful sound influenced house and techno."
+  },
+  {
+    "id": "new-order-low-life",
+    "title": "Low-Life",
+    "artist": "New Order",
+    "releaseDate": "1985",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "New Order are an English band formed in Manchester by the remaining members of Joy Division. Low-Life mixes guitar rock with synthesizers and dance rhythms, and was the first album to show the band members on the sleeve. It includes \"The Perfect Kiss\" and \"Sub-culture\"."
   },
   {
     "id": "art-of-noise-who-s-afraid-of-the-art-of-noise",
@@ -30287,6 +30337,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Steve Roach is an American ambient musician from California who later explored desert and tribal sounds. Structures from Silence is made of three long, slow pieces of soft, breathing synthesizer sounds. It is considered a landmark of American ambient music."
+  },
+  {
+    "id": "depeche-mode-some-great-reward",
+    "title": "Some Great Reward",
+    "artist": "Depeche Mode",
+    "releaseDate": "1984",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Depeche Mode are an English synth-pop band from Basildon, Essex, with songs mostly written by Martin Gore. Some Great Reward used sampled industrial sounds alongside synthesizers and became their international breakthrough. It includes \"People Are People\", which became a big hit in America and around Europe."
   },
   {
     "id": "new-order-power-corruption-and-lies",
@@ -30459,6 +30519,16 @@ window.DJ_ALBUMS = [
     "history": "Jean-Michel Jarre is a French electronic musician from Lyon, famous for huge outdoor concerts with lasers and fireworks. Magnetic Fields, known in French as Les Chants Magnétiques, mixes catchy synth melodies with early sampling, including sounds from the Fairlight CMI. Soon after, he became one of the first Western musicians to play concerts in China."
   },
   {
+    "id": "yellow-magic-orchestra-bgm",
+    "title": "BGM",
+    "artist": "Yellow Magic Orchestra",
+    "releaseDate": "1981",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Yellow Magic Orchestra were a Japanese electronic band made up of Haruomi Hosono, Yukihiro Takahashi and Ryuichi Sakamoto. BGM, short for background music, was darker and more experimental than their earlier pop hits. It was one of the first albums to use the Roland TR-808 drum machine."
+  },
+  {
     "id": "laurie-spiegel-the-expanding-universe",
     "title": "The Expanding Universe",
     "artist": "Laurie Spiegel",
@@ -30547,6 +30617,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Visage were an English synth-pop group led by Steve Strange, a key figure of the London New Romantic club scene, with members of Ultravox and Magazine. Their debut album includes \"Fade to Grey\", a moody, glamorous synth song with spoken French lines, which became a big hit across Europe."
+  },
+  {
+    "id": "the-human-league-travelogue",
+    "title": "Travelogue",
+    "artist": "The Human League",
+    "releaseDate": "1980",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Human League are an English synth-pop band from Sheffield. Travelogue was their second album, made by the early lineup with Martyn Ware and Ian Craig Marsh before they left to form Heaven 17. Its cold, experimental electronic songs include a cover of Mick Ronson's \"Only After Dark\"."
+  },
+  {
+    "id": "gary-numan-telekon",
+    "title": "Telekon",
+    "artist": "Gary Numan",
+    "releaseDate": "1980",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gary Numan is an English singer and synthesizer pioneer from London. Telekon was his third solo album and his second number-one album in the UK. It adds more guitar and piano to his cold electronic sound and includes the singles \"We Are Glass\" and \"I Die: You Die\"."
+  },
+  {
+    "id": "ryuichi-sakamoto-b-2-unit",
+    "title": "B-2 Unit",
+    "artist": "Ryuichi Sakamoto",
+    "releaseDate": "1980",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ryuichi Sakamoto was a Japanese composer and member of Yellow Magic Orchestra who later won an Oscar for film music. B-2 Unit, his second solo album, was partly recorded in London with dub producer Dennis Bovell. Its track \"Riot in Lagos\" became an early influence on electro and hip-hop."
   },
   {
     "id": "yellow-magic-orchestra-solid-state-survivor",
@@ -30777,6 +30877,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "La Düsseldorf were a German band from Düsseldorf led by drummer Klaus Dinger after he left Neu!. Their debut album mixes the steady motorik beat with layers of guitars, keyboards and chanted vocals, producing a joyful, euphoric sound. David Bowie praised them as a big influence."
+  },
+  {
+    "id": "vangelis-albedo-0-39",
+    "title": "Albedo 0.39",
+    "artist": "Vangelis",
+    "releaseDate": "1976",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vangelis was a Greek composer and keyboard player who later scored films like Chariots of Fire and Blade Runner. Albedo 0.39 is a space-themed album he recorded in his London studio, using synthesizers to describe planets and the Earth. Its title refers to the amount of sunlight Earth reflects."
   },
   {
     "id": "kraftwerk-radio-activity",
