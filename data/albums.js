@@ -58339,6 +58339,16 @@ window.DJ_ALBUMS = [
     "history": "Daddy Yankee is a Puerto Rican rapper and singer from San Juan, called the King of Reggaeton. Talento de Barrio was the soundtrack to a film of the same name in which he starred. It includes \"Pose\" and the title song, and mixes reggaeton with hip-hop and other Latin styles."
   },
   {
+    "id": "no-te-va-gustar-el-camino-mas-largo",
+    "title": "El Camino Más Largo",
+    "artist": "No Te Va Gustar",
+    "releaseDate": "2008",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "No Te Va Gustar are a Uruguayan rock band from Montevideo led by Emiliano Brancciari. El Camino Más Largo mixes rock with ska, reggae and murga, a style of Uruguayan carnival music. Its songs about society and love helped make them one of the most popular bands in the Río de la Plata region."
+  },
+  {
     "id": "vicente-fernandez-para-siempre",
     "title": "Para Siempre",
     "artist": "Vicente Fernández",
@@ -58499,6 +58509,26 @@ window.DJ_ALBUMS = [
     "history": "Gustavo Cerati was an Argentine singer, songwriter and guitarist, the leader of Soda Stereo. Ahí Vamos, one of his last solo albums, returned to a guitar-driven rock sound. It includes \"Crimen\" and \"La Excepción\", and it won a Latin Grammy Award."
   },
   {
+    "id": "jorge-drexler-12-segundos-de-oscuridad",
+    "title": "12 Segundos de Oscuridad",
+    "artist": "Jorge Drexler",
+    "releaseDate": "2006",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jorge Drexler is a Uruguayan singer, songwriter and doctor who won an Academy Award for \"Al Otro Lado del Río\". 12 Segundos de Oscuridad is named after the dark interval of a lighthouse's turning light. Its quiet, thoughtful songs mix folk, electronic sounds and Latin rhythms."
+  },
+  {
+    "id": "lila-downs-la-cantina",
+    "title": "La Cantina",
+    "artist": "Lila Downs",
+    "releaseDate": "2006",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lila Downs is a Mexican-American singer from Oaxaca with a powerful, flexible voice. La Cantina is a tribute to classic Mexican ranchera songs, the music played in bars and cantinas. She mixes traditional mariachi sounds with modern touches, cumbia and jazz."
+  },
+  {
     "id": "wisin-and-yandel-pa-l-mundo",
     "title": "Pa'l Mundo",
     "artist": "Wisin & Yandel",
@@ -58587,6 +58617,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Los Bunkers are a Chilean rock band from Concepción, inspired by 1960s British rock and Latin American folk. Vida de Perros has melodic guitar rock with thoughtful lyrics. It helped make them one of the most successful Chilean bands of the 2000s."
+  },
+  {
+    "id": "el-canto-del-loco-zapatillas",
+    "title": "Zapatillas",
+    "artist": "El Canto del Loco",
+    "releaseDate": "2005",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "El Canto del Loco were a Spanish pop-rock band from Madrid led by singer Dani Martín. Zapatillas has catchy, upbeat songs about youth, love and friendship. It was one of the best-selling albums in Spain in its year and made them one of the most popular Spanish bands of the 2000s."
   },
   {
     "id": "rbd-rebelde",
@@ -58897,6 +58937,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Maná are a Mexican rock band from Guadalajara. Revolución de Amor has a harder rock sound and features guitarist Carlos Santana on one song. It includes \"Ángel de Amor\" and \"Mariposa Traicionera\" and won a Grammy for Best Latin Rock/Alternative Album."
+  },
+  {
+    "id": "bersuit-vergarabat-de-la-cabeza",
+    "title": "De la Cabeza",
+    "artist": "Bersuit Vergarabat",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bersuit Vergarabat are an Argentine rock band from Buenos Aires known for mixing rock with tango, murga, cumbia and folk. De la Cabeza is a live album recorded at a time of deep economic crisis in Argentina. Its playful, angry songs about politics and society made it a huge success."
   },
   {
     "id": "celia-cruz-la-negra-tiene-tumbao",
@@ -59639,6 +59689,16 @@ window.DJ_ALBUMS = [
     "history": "Café Tacvba are a Mexican rock band from Ciudad Satélite, near Mexico City, famous for mixing rock with Mexican folk styles. Avalancha de Éxitos, meaning avalanche of hits, is an album of cover versions of songs by other Latin artists. It includes \"Chilanga Banda\" and a cover of Juan Luis Guerra's \"Ojalá Que Llueva Café\"."
   },
   {
+    "id": "soda-stereo-comfort-y-musica-para-volar",
+    "title": "Comfort y Música para Volar",
+    "artist": "Soda Stereo",
+    "releaseDate": "1996",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Soda Stereo were an Argentine rock band from Buenos Aires led by Gustavo Cerati, one of the most important bands in Spanish-language rock. Comfort y Música para Volar was recorded for the television show MTV Unplugged. Its gentle acoustic versions of their songs showed a softer, more intimate side of the band."
+  },
+  {
     "id": "shakira-pies-descalzos",
     "title": "Pies Descalzos",
     "artist": "Shakira",
@@ -60209,6 +60269,16 @@ window.DJ_ALBUMS = [
     "history": "Gilberto Santa Rosa is a Puerto Rican salsa singer known as \"El Caballero de la Salsa\". Perspectiva has elegant, romantic salsa with smooth arrangements. It helped make him one of the leading salsa singers of the 1990s, known for his clear voice and graceful style."
   },
   {
+    "id": "divididos-acariciando-lo-aspero",
+    "title": "Acariciando lo Áspero",
+    "artist": "Divididos",
+    "releaseDate": "1991",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Divididos are an Argentine rock band formed by Ricardo Mollo and Diego Arnedo, former members of Sumo. Acariciando lo Áspero mixes hard rock, funk and Argentine folk. It includes their version of \"El Arriero\" by folk singer Atahualpa Yupanqui."
+  },
+  {
     "id": "juan-luis-guerra-y-440-bachata-rosa",
     "title": "Bachata Rosa",
     "artist": "Juan Luis Guerra y 440",
@@ -60569,6 +60639,16 @@ window.DJ_ALBUMS = [
     "history": "Los Enanitos Verdes are an Argentine rock band from Mendoza led by singer Marciano Cantero. Contrarreloj was an early success for the band, with catchy new wave and pop-rock songs. It helped them become one of the most popular Argentine bands across Latin America."
   },
   {
+    "id": "sumo-llegando-los-monos",
+    "title": "Llegando los Monos",
+    "artist": "Sumo",
+    "releaseDate": "1986",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sumo were an Argentine rock band led by Luca Prodan, an Italian-born singer raised partly in Scotland who brought punk, reggae and post-punk influences to Argentina. Llegando los Monos has raw, energetic songs in both English and Spanish. The band became legends after Prodan's early death in 1987."
+  },
+  {
     "id": "hombres-g-hombres-g",
     "title": "Hombres G",
     "artist": "Hombres G",
@@ -60667,6 +60747,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Miami Sound Machine were a band from Miami led by singer Gloria Estefan. Primitive Love was their breakthrough English-language album, mixing pop with Cuban rhythms. It includes \"Conga\", which became a huge party song, and the ballad \"Words Get in the Way\"."
+  },
+  {
+    "id": "patricio-rey-y-sus-redonditos-de-ricota-gulp",
+    "title": "Gulp!",
+    "artist": "Patricio Rey y sus Redonditos de Ricota",
+    "releaseDate": "1985",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Patricio Rey y sus Redonditos de Ricota, known as Los Redondos, were an Argentine rock band led by singer Indio Solari and guitarist Skay Beilinson. Gulp!, their debut album, has poetic, mysterious lyrics and post-punk sounds. The band became famous for its independence and huge, devoted fan base."
   },
   {
     "id": "ruben-blades-y-seis-del-solar-buscando-america",
@@ -60839,6 +60929,16 @@ window.DJ_ALBUMS = [
     "history": "José José was a Mexican singer known as \"El Príncipe de la Canción\" for his romantic ballads. Secretos, written and produced by Spanish songwriter Manuel Alejandro, includes \"Lo Dudo\" and \"El Amor Acaba.\" It became one of the best-selling Spanish-language albums of all time."
   },
   {
+    "id": "virus-agujero-interior",
+    "title": "Agujero Interior",
+    "artist": "Virus",
+    "releaseDate": "1983",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Virus were an Argentine new wave band from La Plata led by singer Federico Moura. Agujero Interior mixes rock with synthesizers and danceable rhythms. The band's playful, stylish music brought new wave to Argentina in the years around the end of the military dictatorship."
+  },
+  {
     "id": "djavan-luz",
     "title": "Luz",
     "artist": "Djavan",
@@ -60877,6 +60977,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Parálisis Permanente were a Spanish punk and gothic rock band from Madrid, led by Eduardo Benavente, with Ana Curra on keyboards. El Acto was their only full album and mixes dark post-punk with shocking, provocative lyrics. Benavente died in a car accident in 1983, and the band became legendary in Spain."
+  },
+  {
+    "id": "charly-garcia-yendo-de-la-cama-al-living",
+    "title": "Yendo de la Cama al Living",
+    "artist": "Charly García",
+    "releaseDate": "1982",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Charly García is an Argentine rock musician and songwriter, one of the giants of Spanish-language rock. Yendo de la Cama al Living was his first solo album after Serú Girán. It includes \"No Bombardeen Buenos Aires\", written during the Falklands War, and \"Inconsciente Colectivo\"."
   },
   {
     "id": "los-jaivas-alturas-de-machu-picchu",
@@ -60947,6 +61057,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Emmanuel is a Mexican singer from Mexico City, the son of a bullfighter, known for romantic ballads and lively pop. Íntimamente includes \"Quiero Dormir Cansado\", a heartbroken ballad that became one of his biggest hits across Latin America. It made him one of the leading Latin pop stars of the 1980s."
+  },
+  {
+    "id": "julio-iglesias-hey",
+    "title": "Hey!",
+    "artist": "Julio Iglesias",
+    "releaseDate": "1980",
+    "genre": "Latin",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Julio Iglesias is a Spanish singer from Madrid and one of the best-selling Latin artists in history. Before music he was a goalkeeper for Real Madrid's youth team. Hey! includes its title track, a romantic ballad that became one of his best-known songs across Latin America and Europe."
   },
   {
     "id": "camaron-de-la-isla-la-leyenda-del-tiempo",
@@ -61539,6 +61659,16 @@ window.DJ_ALBUMS = [
     "history": "Milton Nascimento is a Brazilian singer and songwriter from Minas Gerais, famous for his soaring voice. Milagre dos Peixes was made during Brazil's military dictatorship, and censors banned many of its lyrics. Nascimento recorded the songs with wordless singing and vocal sounds instead, making the album strange and haunting."
   },
   {
+    "id": "camilo-sesto-algo-de-mi",
+    "title": "Algo de Mí",
+    "artist": "Camilo Sesto",
+    "releaseDate": "1973",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Camilo Sesto was a Spanish singer and songwriter from Alcoy, one of the biggest romantic pop stars in the Spanish-speaking world. Algo de Mí includes its title track, a dramatic love ballad that became one of his first big hits. He later starred in the Spanish version of Jesus Christ Superstar."
+  },
+  {
     "id": "milton-nascimento-and-lo-borges-clube-da-esquina",
     "title": "Clube da Esquina",
     "artist": "Milton Nascimento & Lô Borges",
@@ -61837,6 +61967,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Os Mutantes were a Brazilian rock band from São Paulo with Rita Lee and brothers Arnaldo Baptista and Sérgio Dias. They were part of the Tropicália movement, which mixed Brazilian music with psychedelic rock. Their third album has playful, experimental songs full of fuzz guitars and humor."
+  },
+  {
+    "id": "quilapayun-cantata-popular-santa-maria-de-iquique",
+    "title": "Cantata Popular Santa María de Iquique",
+    "artist": "Quilapayún",
+    "releaseDate": "1970",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Quilapayún are a Chilean folk group from Santiago and leading figures of the Nueva Canción Chilena movement. This cantata, written by Luis Advis, tells the story of the 1907 massacre of striking nitrate miners and their families in Iquique. It mixes narration with songs and Andean instruments."
   },
   {
     "id": "mercedes-sosa-mujeres-argentinas",
