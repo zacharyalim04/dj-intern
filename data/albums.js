@@ -17079,6 +17079,16 @@ window.DJ_ALBUMS = [
     "history": "Jody Watley is an American singer from Chicago who was a dancer on Soul Train and a singer in the group Shalamar. Her solo debut mixes R&B, dance-pop and fashion-forward style. It includes \"Looking for a New Love\" and won her the Grammy for Best New Artist."
   },
   {
+    "id": "atlantic-starr-all-in-the-name-of-love",
+    "title": "All in the Name of Love",
+    "artist": "Atlantic Starr",
+    "releaseDate": "1987",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Atlantic Starr were an American R&B group from White Plains, New York, built around the Lewis brothers. All in the Name of Love includes \"Always\", a tender wedding-style ballad sung as a duet that topped the Billboard Hot 100. It became their biggest success and a staple of slow-dance playlists."
+  },
+  {
     "id": "anita-baker-rapture",
     "title": "Rapture",
     "artist": "Anita Baker",
@@ -17309,6 +17319,16 @@ window.DJ_ALBUMS = [
     "history": "Teena Marie was a white singer from Los Angeles signed to Motown by Rick James, who became her mentor. Her first album was released without her photo, and many listeners assumed she was Black. It Must Be Magic includes \"Square Biz,\" one of the first hits to feature a female singer rapping."
   },
   {
+    "id": "ray-parker-jr-and-raydio-a-woman-needs-love",
+    "title": "A Woman Needs Love",
+    "artist": "Ray Parker Jr. & Raydio",
+    "releaseDate": "1981",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ray Parker Jr. is an American guitarist, singer and producer from Detroit who played on records by Stevie Wonder and Barry White before leading his own band Raydio. A Woman Needs Love has smooth, catchy soul and pop songs. Its title track was a big hit, and he later wrote and sang the theme for Ghostbusters."
+  },
+  {
     "id": "the-isley-brothers-the-isley-brothers-go-all-the-way",
     "title": "The Isley Brothers Go All the Way",
     "artist": "The Isley Brothers",
@@ -17357,6 +17377,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Change was a studio project created by Italian producers Jacques Fred Petrus and Mauro Malavasi, recorded in Italy and New York. The Glow of Love mixes post-disco, funk and lush strings. Its title track and \"Searching\" were sung by a young Luther Vandross, before his solo fame."
+  },
+  {
+    "id": "stephanie-mills-sweet-sensation",
+    "title": "Sweet Sensation",
+    "artist": "Stephanie Mills",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Stephanie Mills is an American singer from Brooklyn who starred as Dorothy in the Broadway musical The Wiz as a teenager. Sweet Sensation includes \"Never Knew Love Like This Before\", an upbeat disco-soul song that became a big hit and won her a Grammy. Her powerful voice made her a major R&B star."
+  },
+  {
+    "id": "lakeside-fantastic-voyage",
+    "title": "Fantastic Voyage",
+    "artist": "Lakeside",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lakeside were an American funk band from Dayton, Ohio, signed to the Solar label, who dressed as pirates on the cover of this album. Fantastic Voyage includes the title track, a bouncy funk hit that later became the basis for Coolio's 1994 hip-hop hit of the same name. Funk fans love its tight grooves."
   },
   {
     "id": "sister-sledge-we-are-family",
@@ -17539,6 +17579,16 @@ window.DJ_ALBUMS = [
     "history": "Evelyn \"Champagne\" King is an American singer from New York who was discovered while working as a cleaner at Sigma Sound Studios in Philadelphia, when a producer heard her singing. Her debut Smooth Talk includes \"Shame\", a powerful disco song that became a big hit while she was still a teenager."
   },
   {
+    "id": "slave-slave",
+    "title": "Slave",
+    "artist": "Slave",
+    "releaseDate": "1977",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Slave were an American funk band from Dayton, Ohio, the same city as the Ohio Players, Zapp and Lakeside. Their debut album includes \"Slide\", a heavy, horn-filled funk jam that became a big R&B hit. The band was led by teenage bassist Steve Washington, and their thick bass grooves inspired later funk and hip-hop."
+  },
+  {
     "id": "stevie-wonder-songs-in-the-key-of-life",
     "title": "Songs in the Key of Life",
     "artist": "Stevie Wonder",
@@ -17617,6 +17667,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Trammps were a disco and soul group from Philadelphia known for the deep bass voice of Earl Young, who was also a famous session drummer. The title track of Disco Inferno, a long party anthem about a club on fire, became a big hit after it was included in the soundtrack of Saturday Night Fever."
+  },
+  {
+    "id": "lou-rawls-all-things-in-time",
+    "title": "All Things in Time",
+    "artist": "Lou Rawls",
+    "releaseDate": "1976",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lou Rawls was an American singer from Chicago who started out singing gospel and toured with Sam Cooke. All Things in Time was his first album for Philadelphia International Records, the label of Kenny Gamble and Leon Huff. It includes \"You'll Never Find Another Love Like Mine\", the biggest hit of his career."
+  },
+  {
+    "id": "dorothy-moore-misty-blue",
+    "title": "Misty Blue",
+    "artist": "Dorothy Moore",
+    "releaseDate": "1976",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dorothy Moore is an American soul singer from Jackson, Mississippi. Misty Blue was released by the Malaco label, and its title track, a slow, aching ballad first recorded years earlier, became an unexpected crossover hit. Her emotional, bluesy singing made the song a soul classic and a lasting radio favorite."
   },
   {
     "id": "parliament-mothership-connection",
@@ -18149,6 +18219,16 @@ window.DJ_ALBUMS = [
     "history": "Eddie Kendricks was an American singer from Alabama whose high falsetto led many of the Temptations' hits. People... Hold On, his second solo album, mixes soul with funk and social themes. Its long track \"Girl You Need a Change of Mind\" became a favorite of DJs and helped shape disco."
   },
   {
+    "id": "betty-wright-i-love-the-way-you-love",
+    "title": "I Love the Way You Love",
+    "artist": "Betty Wright",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Betty Wright was an American soul singer from Miami who began recording as a young teenager. This album includes \"Clean Up Woman\", a hit she recorded at 17, about a woman who steals a careless wife's husband. Its bright, chiming guitar riff by Willie \"Little Beaver\" Hale is one of the most famous in soul."
+  },
+  {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
     "title": "There's a Riot Goin' On",
     "artist": "Sly and the Family Stone",
@@ -18277,6 +18357,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Billy Preston was an American keyboardist and singer from Houston, known as the Fifth Beatle for his playing on the Beatles' \"Get Back\". I Wrote a Simple Song mixes gospel, soul and funk, with George Harrison on guitar. It includes \"Outa-Space\", a funky organ instrumental that became a hit and won a Grammy."
+  },
+  {
+    "id": "jean-knight-mr-big-stuff",
+    "title": "Mr. Big Stuff",
+    "artist": "Jean Knight",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jean Knight is an American singer from New Orleans. She recorded \"Mr. Big Stuff\" at Malaco Studios in Jackson, Mississippi, and the song was released by Stax. Its sassy lyrics, telling off a show-off man, and its funky, strutting beat made it a huge hit. The album of the same name followed in 1971."
   },
   {
     "id": "minnie-riperton-come-to-my-garden",
