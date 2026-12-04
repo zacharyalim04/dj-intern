@@ -669,6 +669,16 @@ window.DJ_ALBUMS = [
     "history": "Brand New were a band from Long Island who began as a pop-punk group. Their third album is darker and more experimental, mixing quiet passages with loud, distorted outbursts. Songs like \"Jesus Christ\" and \"Degausser\" deal with faith, death and depression, and it became a cult classic."
   },
   {
+    "id": "the-black-angels-passover",
+    "title": "Passover",
+    "artist": "The Black Angels",
+    "releaseDate": "2006",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Black Angels are an American psychedelic rock band from Austin, Texas, named after the Velvet Underground song \"The Black Angel's Death Song\". Passover was their debut album, with droning guitars, heavy rhythms and dark songs about war and death. They helped lead a revival of 1960s-style psychedelic rock."
+  },
+  {
     "id": "panic-at-the-disco-a-fever-you-can-t-sweat-out",
     "title": "A Fever You Can't Sweat Out",
     "artist": "Panic! at the Disco",
@@ -1869,6 +1879,16 @@ window.DJ_ALBUMS = [
     "history": "Bonnie Raitt is a singer and slide guitarist from California who had played blues for years without much commercial success. Nick of Time, produced by Don Was, was recorded after she got sober. It reached number one in the US and won Album of the Year at the Grammys."
   },
   {
+    "id": "spacemen-3-playing-with-fire",
+    "title": "Playing with Fire",
+    "artist": "Spacemen 3",
+    "releaseDate": "1989",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Spacemen 3 were an English band from Rugby, led by Peter Kember, known as Sonic Boom, and Jason Pierce, who later formed Spiritualized. They built songs from one or two chords, drones and tremolo guitar. Playing with Fire mixes soft, hymn-like songs with loud, hypnotic tracks like \"Revolution\"."
+  },
+  {
     "id": "mudhoney-superfuzz-bigmuff",
     "title": "Superfuzz Bigmuff",
     "artist": "Mudhoney",
@@ -2169,6 +2189,16 @@ window.DJ_ALBUMS = [
     "history": "Naked Raygun were a punk band from Chicago known for their big, chanted \"whoa-oh\" choruses. Throb Throb, released on Homestead Records, mixes fast punk with post-punk guitars and catchy melodies. Songs like \"Rat Patrol\" made them heroes of the Chicago punk scene and influenced later pop punk bands."
   },
   {
+    "id": "tom-waits-rain-dogs",
+    "title": "Rain Dogs",
+    "artist": "Tom Waits",
+    "releaseDate": "1985",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Tom Waits is an American singer and songwriter from California, famous for his gravelly voice and odd, junkyard sound. Rain Dogs mixes blues, tango, polka and rock, with guitarist Marc Ribot and guest Keith Richards. It includes \"Downtown Train\", later a hit for Rod Stewart, and is often named among the best albums of the 1980s."
+  },
+  {
     "id": "the-replacements-let-it-be",
     "title": "Let It Be",
     "artist": "The Replacements",
@@ -2407,6 +2437,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Dream Syndicate were a band from Los Angeles led by Steve Wynn, part of the Paisley Underground scene of 1960s-inspired bands. Their debut mixes the noisy guitars of the Velvet Underground with Crazy Horse-style jams and dark lyrics. It is a cult classic of 1980s American rock."
+  },
+  {
+    "id": "xtc-english-settlement",
+    "title": "English Settlement",
+    "artist": "XTC",
+    "releaseDate": "1982",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "XTC were an English band from Swindon, led by songwriters Andy Partridge and Colin Moulding. English Settlement was a double album in Britain, with more acoustic guitars and gentle rhythms than their earlier punchy new wave. It includes \"Senses Working Overtime\", a top-ten British hit. Soon after, Partridge stopped touring because of stage fright."
   },
   {
     "id": "journey-escape",
@@ -2709,6 +2749,16 @@ window.DJ_ALBUMS = [
     "history": "Cold Chisel are an Australian rock band from Adelaide with singer Jimmy Barnes and songwriter Don Walker. East was their breakthrough album and a huge success in Australia. It includes \"Cheap Wine\" and \"Choirgirl\", and made them one of the country's biggest pub rock bands."
   },
   {
+    "id": "squeeze-argybargy",
+    "title": "Argybargy",
+    "artist": "Squeeze",
+    "releaseDate": "1980",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Squeeze were an English band from south London, led by songwriters Chris Difford and Glenn Tilbrook, often compared to Lennon and McCartney. Argybargy mixes catchy new wave with clever, detailed lyrics about everyday British life. It includes \"Pulling Mussels (From the Shell)\" and \"Another Nail in My Heart\"."
+  },
+  {
     "id": "the-clash-london-calling",
     "title": "London Calling",
     "artist": "The Clash",
@@ -2909,6 +2959,26 @@ window.DJ_ALBUMS = [
     "history": "The Germs were a Los Angeles punk band led by Darby Crash, with guitarist Pat Smear, who later played with Nirvana and Foo Fighters. (GI), produced by Joan Jett, is fast and chaotic. Crash died of an overdose in 1980, and the album became a classic of LA hardcore."
   },
   {
+    "id": "graham-parker-and-the-rumour-squeezing-out-sparks",
+    "title": "Squeezing Out Sparks",
+    "artist": "Graham Parker and the Rumour",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Graham Parker is an English singer and songwriter from London who rose with the pub rock scene, backed by his band the Rumour. Squeezing Out Sparks is sharp, angry and tightly played, with songs like \"Local Girls\" and \"Discovering Japan\". Critics praised it highly, and many see it as his best album."
+  },
+  {
+    "id": "joe-jackson-look-sharp",
+    "title": "Look Sharp!",
+    "artist": "Joe Jackson",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Joe Jackson is an English singer, pianist and songwriter who trained in classical music before joining the new wave scene. Look Sharp! was his debut album, full of punchy, witty songs driven by bass and piano. It includes \"Is She Really Going Out with Him?\", a hit in Britain and America."
+  },
+  {
     "id": "cheap-trick-cheap-trick-at-budokan",
     "title": "Cheap Trick at Budokan",
     "artist": "Cheap Trick",
@@ -3067,6 +3137,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Magazine were an English band from Manchester formed by singer Howard Devoto after he left the Buzzcocks. Real Life mixes punk with keyboards, dramatic songs and clever lyrics, and helped create post-punk. It includes \"Shot by Both Sides\", and bassist Barry Adamson later became a film composer."
+  },
+  {
+    "id": "warren-zevon-excitable-boy",
+    "title": "Excitable Boy",
+    "artist": "Warren Zevon",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Warren Zevon was an American singer and songwriter from Chicago, raised partly in California, known for dark, funny and violent story songs. Excitable Boy, co-produced by Jackson Browne, includes \"Werewolves of London\", \"Roland the Headless Thompson Gunner\" and \"Lawyers, Guns and Money\". It became his best-selling album."
+  },
+  {
+    "id": "nick-lowe-jesus-of-cool",
+    "title": "Jesus of Cool",
+    "artist": "Nick Lowe",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nick Lowe is an English singer, songwriter and producer who worked for Stiff Records, producing Elvis Costello's early albums. Jesus of Cool, his debut solo album, is full of catchy, clever pop songs, including \"I Love the Sound of Breaking Glass\". It was released in the United States as Pure Pop for Now People."
   },
   {
     "id": "queen-news-of-the-world",
@@ -3839,6 +3929,16 @@ window.DJ_ALBUMS = [
     "history": "Mott the Hoople were an English rock band led by Ian Hunter, who had been saved from breaking up when David Bowie gave them \"All the Young Dudes\". Mott, their next album, is about life in a rock band and fading fame. It includes \"All the Way from Memphis\" and \"Honaloochie Boogie\"."
   },
   {
+    "id": "little-feat-dixie-chicken",
+    "title": "Dixie Chicken",
+    "artist": "Little Feat",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Little Feat were an American rock band from Los Angeles led by singer and slide guitarist Lowell George, who had played with Frank Zappa. Dixie Chicken added New Orleans funk rhythms and piano to their mix of rock, blues and country. Its loose, swampy groove made it a favorite of musicians and fans."
+  },
+  {
     "id": "lou-reed-transformer",
     "title": "Transformer",
     "artist": "Lou Reed",
@@ -4449,6 +4549,26 @@ window.DJ_ALBUMS = [
     "history": "Syd Barrett was an English singer and guitarist who founded Pink Floyd and wrote most of their first album before leaving the band because of his mental health. The Madcap Laughs, partly produced by Roger Waters and David Gilmour, is fragile, strange and sometimes broken. It became a cult classic."
   },
   {
+    "id": "ten-years-after-cricklewood-green",
+    "title": "Cricklewood Green",
+    "artist": "Ten Years After",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ten Years After were an English blues rock band from Nottingham, led by the very fast guitarist Alvin Lee. They became famous after a wild performance of \"I'm Going Home\" at Woodstock in 1969. Cricklewood Green mixes heavy blues with psychedelic sounds and includes \"Love Like a Man\", a British hit."
+  },
+  {
+    "id": "spirit-twelve-dreams-of-dr-sardonicus",
+    "title": "Twelve Dreams of Dr. Sardonicus",
+    "artist": "Spirit",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Spirit were an American rock band from Los Angeles, featuring guitarist Randy California and his stepfather Ed Cassidy on drums. Twelve Dreams of Dr. Sardonicus mixes psychedelic rock, jazz, folk and early environmental themes, with careful studio production. It includes \"Nature's Way\" and is seen as their best album."
+  },
+  {
     "id": "the-rolling-stones-let-it-bleed",
     "title": "Let It Bleed",
     "artist": "The Rolling Stones",
@@ -4627,6 +4747,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Kevin Ayers was an English singer and songwriter and a founder of Soft Machine. Joy of a Toy, his first solo album, is whimsical and playful, mixing psychedelic pop with jazz and his deep, lazy voice. His Soft Machine bandmates Robert Wyatt and Mike Ratledge play on it."
+  },
+  {
+    "id": "quicksilver-messenger-service-happy-trails",
+    "title": "Happy Trails",
+    "artist": "Quicksilver Messenger Service",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Quicksilver Messenger Service were an American rock band from San Francisco, part of the same scene as the Grateful Dead and Jefferson Airplane. Happy Trails was recorded mostly live at the Fillmore venues and is famous for its long, twisting jam on Bo Diddley's \"Who Do You Love\". It shows off the band's dueling guitars."
   },
   {
     "id": "the-rolling-stones-beggars-banquet",
@@ -4829,6 +4959,16 @@ window.DJ_ALBUMS = [
     "history": "Family were an English band from Leicester led by singer Roger Chapman, famous for his strange, shaking vibrato. Their debut, produced by Dave Mason of Traffic, mixes psychedelic rock with folk, jazz and strings. It is a cult classic of British psychedelia."
   },
   {
+    "id": "canned-heat-boogie-with-canned-heat",
+    "title": "Boogie with Canned Heat",
+    "artist": "Canned Heat",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Canned Heat were an American blues rock band from Los Angeles, made up of devoted collectors of old blues records. Boogie with Canned Heat includes \"On the Road Again\", sung by Alan Wilson in a high, eerie voice over a droning, hypnotic beat. It became a big hit, and they later played at Woodstock."
+  },
+  {
     "id": "the-jimi-hendrix-experience-axis-bold-as-love",
     "title": "Axis: Bold as Love",
     "artist": "The Jimi Hendrix Experience",
@@ -4987,6 +5127,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Electric Prunes were a band from Los Angeles known for their studio sound effects. Their debut includes \"I Had Too Much to Dream (Last Night)\", with buzzing fuzz guitar and backwards sounds, which became a hit. It is a key record of American psychedelic rock."
+  },
+  {
+    "id": "procol-harum-procol-harum",
+    "title": "Procol Harum",
+    "artist": "Procol Harum",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Procol Harum were an English rock band from London, led by singer and pianist Gary Brooker with lyricist Keith Reid. Their debut album mixes rock, blues and classical influences, with organ and piano at the center. The American edition includes \"A Whiter Shade of Pale\", one of the best-selling singles of all time."
   },
   {
     "id": "the-beatles-revolver",
