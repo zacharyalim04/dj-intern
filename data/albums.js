@@ -18339,6 +18339,16 @@ window.DJ_ALBUMS = [
     "history": "Janelle Monáe is a singer from Kansas City, Kansas. The ArchAndroid is a concept album about Cindi Mayweather, an android who falls in love with a human. It mixes funk, soul, rock, hip-hop and classical music. Songs like \"Tightrope\", with Big Boi, made it widely praised."
   },
   {
+    "id": "maxwell-blacksummers-night",
+    "title": "BLACKsummers'night",
+    "artist": "Maxwell",
+    "releaseDate": "2009",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Maxwell is an American R&B singer and songwriter from Brooklyn, New York. BLACKsummers'night was his comeback after an eight-year break and was planned as the first part of a trilogy. It reached number one in America and includes \"Pretty Wings\", which won a Grammy for Best Male R&B Vocal Performance."
+  },
+  {
     "id": "raphael-saadiq-the-way-i-see-it",
     "title": "The Way I See It",
     "artist": "Raphael Saadiq",
@@ -18437,6 +18447,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Lloyd is an American R&B singer from New Orleans, raised in Atlanta, known for his high, sweet voice. Street Love was his second album and includes \"You\", a smooth, bouncy love song featuring rapper Lil Wayne, which became a big hit. The album reached the top of the Billboard 200 chart."
+  },
+  {
+    "id": "alicia-keys-as-i-am",
+    "title": "As I Am",
+    "artist": "Alicia Keys",
+    "releaseDate": "2007",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Alicia Keys is an American singer, songwriter and pianist from New York City. As I Am, her third studio album, debuted at number one with very large first-week sales. It includes \"No One\", one of her biggest hits, and \"Like You'll Never See Me Again\"."
   },
   {
     "id": "amy-winehouse-back-to-black",
@@ -19159,6 +19179,16 @@ window.DJ_ALBUMS = [
     "history": "Joe Thomas is an American R&B singer and producer from Georgia, raised in Alabama, known for smooth love songs. All That I Am was his second album and includes \"Don't Wanna Be a Player\" and \"All the Things (Your Man Won't Do)\", both hits. It established him as one of the top R&B balladeers of the late 1990s."
   },
   {
+    "id": "mary-j-blige-share-my-world",
+    "title": "Share My World",
+    "artist": "Mary J. Blige",
+    "releaseDate": "1997",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mary J. Blige is an American singer from New York, called the Queen of Hip-Hop Soul. Share My World was her first album without producer Sean Combs and has a brighter, more hopeful mood than her earlier records. It debuted at number one in America and includes \"Love Is All We Need\" and \"Everything\"."
+  },
+  {
     "id": "ginuwine-ginuwine-the-bachelor",
     "title": "Ginuwine...the Bachelor",
     "artist": "Ginuwine",
@@ -19709,6 +19739,16 @@ window.DJ_ALBUMS = [
     "history": "Al B. Sure! is an American singer from New York known for his soft, high falsetto, who was discovered through a talent contest connected to Quincy Jones. His debut In Effect Mode mixes new jack swing with smooth ballads. It includes \"Nite and Day\", a number-one R&B hit."
   },
   {
+    "id": "anita-baker-giving-you-the-best-that-i-got",
+    "title": "Giving You the Best That I Got",
+    "artist": "Anita Baker",
+    "releaseDate": "1988",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Anita Baker is an American soul and jazz singer from Toledo, Ohio, raised in Detroit. Giving You the Best That I Got followed her breakthrough album Rapture and reached number one on the Billboard 200. Its title song won Grammy awards for both Best R&B Song and Best Female R&B Vocal Performance."
+  },
+  {
     "id": "prince-sign-o-the-times",
     "title": "Sign o' the Times",
     "artist": "Prince",
@@ -19809,6 +19849,16 @@ window.DJ_ALBUMS = [
     "history": "Patti LaBelle is an American singer from Philadelphia famous for her huge, soaring voice, who led the group Labelle in the 1970s. Winner in You reached number one in the US. It includes \"On My Own\", a duet with Michael McDonald about a couple splitting up, which also reached number one."
   },
   {
+    "id": "luther-vandross-give-me-the-reason",
+    "title": "Give Me the Reason",
+    "artist": "Luther Vandross",
+    "releaseDate": "1986",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Luther Vandross was an American R&B singer from New York, famous for his smooth, romantic voice. Give Me the Reason was one of his most successful albums. Its title song appeared in the film Ruthless People, and it also includes \"Stop to Love\" and \"So Amazing\"."
+  },
+  {
     "id": "freddie-jackson-rock-me-tonight",
     "title": "Rock Me Tonight",
     "artist": "Freddie Jackson",
@@ -19827,6 +19877,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Alexander O'Neal is an American R&B singer from Mississippi, raised in Minneapolis, who was briefly the singer of a band that became the Time. His debut album was produced by Jimmy Jam and Terry Lewis and includes \"Innocent\" and \"If You Were Here Tonight\". His deep, powerful voice made him especially popular in Britain."
+  },
+  {
+    "id": "sade-promise",
+    "title": "Promise",
+    "artist": "Sade",
+    "releaseDate": "1985",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sade are an English band led by Nigerian-born singer Sade Adu, mixing soul, jazz and pop. Promise, their second album, reached number one in both the UK and America. Its smooth, elegant songs include \"The Sweetest Taboo\" and \"Is It a Crime\"."
   },
   {
     "id": "chaka-khan-i-feel-for-you",
@@ -19989,6 +20049,16 @@ window.DJ_ALBUMS = [
     "history": "Z.Z. Hill was an American blues and soul singer from Texas. Down Home, released by the Southern label Malaco Records, includes \"Down Home Blues\", which became an anthem in Black clubs across the South. The album stayed on the soul chart for about two years and revived Southern soul-blues."
   },
   {
+    "id": "marvin-gaye-midnight-love",
+    "title": "Midnight Love",
+    "artist": "Marvin Gaye",
+    "releaseDate": "1982",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Marvin Gaye was an American soul singer from Washington, D.C., who became a star at Motown. Midnight Love was his first album after leaving Motown for Columbia Records, made while he was living in Belgium. It used drum machines and synthesizers and includes \"Sexual Healing\", which won him his first Grammys."
+  },
+  {
     "id": "luther-vandross-never-too-much",
     "title": "Never Too Much",
     "artist": "Luther Vandross",
@@ -20127,6 +20197,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Prince was an American singer, songwriter and multi-instrumentalist from Minneapolis. Dirty Mind was his third album, recorded mostly alone in his home studio, and mixes funk, new wave and rock with bold, sexual lyrics. Its raw, stripped-down sound became the template for the Minneapolis sound."
+  },
+  {
+    "id": "stevie-wonder-hotter-than-july",
+    "title": "Hotter than July",
+    "artist": "Stevie Wonder",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Stevie Wonder is an American singer, songwriter and multi-instrumentalist from Michigan who has been blind since infancy. Hotter than July includes \"Master Blaster (Jammin')\", a tribute to Bob Marley, and \"Happy Birthday\", part of his campaign to make Martin Luther King Jr.'s birthday a national holiday in America."
   },
   {
     "id": "sister-sledge-we-are-family",
@@ -20357,6 +20437,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Floaters were an American soul vocal group from Detroit. Their debut album includes \"Float On\", an eleven-minute ballad in which each singer introduces himself with his star sign and describes the woman he wants. A shorter version became a number-one R&B hit and a hit in Britain."
+  },
+  {
+    "id": "earth-wind-and-fire-all-n-all",
+    "title": "All 'n All",
+    "artist": "Earth, Wind & Fire",
+    "releaseDate": "1977",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Earth, Wind & Fire are an American band from Chicago led by Maurice White, mixing soul, funk, jazz and African music. All 'n All was influenced by White's trip to Brazil and features Egyptian imagery on its cover. It includes \"Serpentine Fire\" and \"Fantasy\" and sold millions of copies."
   },
   {
     "id": "stevie-wonder-songs-in-the-key-of-life",
@@ -20939,6 +21029,16 @@ window.DJ_ALBUMS = [
     "history": "James Brown was an American singer and bandleader from South Carolina, known as the Godfather of Soul. The Payback was originally made as a film soundtrack but was rejected, so he released it himself. Its long, hard funk grooves, especially the title track, were later sampled by countless hip-hop producers."
   },
   {
+    "id": "curtis-mayfield-back-to-the-world",
+    "title": "Back to the World",
+    "artist": "Curtis Mayfield",
+    "releaseDate": "1973",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Curtis Mayfield was an American singer, songwriter and guitarist from Chicago who first led the Impressions. Back to the World is a concept album about soldiers returning home from the Vietnam War to a troubled America. It mixes funk and lush strings, and includes \"Future Shock\" and \"Can't Say Nothin'\"."
+  },
+  {
     "id": "stevie-wonder-talking-book",
     "title": "Talking Book",
     "artist": "Stevie Wonder",
@@ -21127,6 +21227,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Al Green is an American soul singer from Arkansas, famous for his smooth, sweet falsetto and his work with producer Willie Mitchell at Hi Records in Memphis. I'm Still in Love with You includes the title song and \"Love and Happiness\", and his cover of Kris Kristofferson's \"For the Good Times\"."
+  },
+  {
+    "id": "stevie-wonder-music-of-my-mind",
+    "title": "Music of My Mind",
+    "artist": "Stevie Wonder",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Stevie Wonder is an American singer and multi-instrumentalist from Michigan. Music of My Mind was the first album he made after winning full creative control from Motown, playing most of the instruments himself. It was made with synthesizer experts Malcolm Cecil and Robert Margouleff and includes \"Superwoman\"."
   },
   {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
@@ -21427,6 +21537,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Freda Payne is an American singer from Detroit who first worked as a jazz vocalist. Band of Gold was released by Invictus, the label of the former Motown songwriters Holland-Dozier-Holland. Its title song, about a marriage that was never fulfilled, became an international hit and reached number one in Britain."
+  },
+  {
+    "id": "aretha-franklin-spirit-in-the-dark",
+    "title": "Spirit in the Dark",
+    "artist": "Aretha Franklin",
+    "releaseDate": "1970",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Aretha Franklin was an American singer from Memphis, raised in Detroit, known as the Queen of Soul. Spirit in the Dark mixes gospel-style soul with blues and includes the title track, which feels like a church revival. It also features covers of B.B. King's \"The Thrill Is Gone\" and the Box Tops' \"The Letter\"."
   },
   {
     "id": "roberta-flack-first-take",
@@ -21807,6 +21927,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Otis Redding was an American soul singer from Georgia, one of the great voices of Stax Records in Memphis. Complete & Unbelievable: The Otis Redding Dictionary of Soul includes \"Try a Little Tenderness\", which builds from a quiet ballad into an explosive climax, and \"Fa-Fa-Fa-Fa-Fa (Sad Song)\"."
+  },
+  {
+    "id": "otis-redding-dictionary-of-soul",
+    "title": "Dictionary of Soul",
+    "artist": "Otis Redding",
+    "releaseDate": "1966",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Otis Redding was an American soul singer from Georgia who recorded for Stax Records in Memphis. Complete & Unbelievable: The Otis Redding Dictionary of Soul was the last studio album released in his lifetime. It includes his intense version of \"Try a Little Tenderness\" and \"Fa-Fa-Fa-Fa-Fa (Sad Song)\"."
   },
   {
     "id": "otis-redding-otis-blue-otis-redding-sings-soul",
