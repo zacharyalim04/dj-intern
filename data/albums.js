@@ -43426,7 +43426,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Isabel Pantoja is a Spanish singer from Seville, famous for copla and romantic ballads. Marinero de Luces was her first album after the death of her husband, the bullfighter Paquirri, and its songs, written by José Luis Perales, are full of grief and love. It became one of the best-selling albums in Spanish history."
+    "history": "Isabel Pantoja is a Spanish singer from Seville, famous for copla and romantic ballads. Marinero de Luces was her first album after the death of her husband, the bullfighter Paquirri, and its songs, written by José Luis Perales, are full of grief and love. It became one of the best-selling albums ever released in Spain."
   },
   {
     "id": "ruben-blades-y-seis-del-solar-buscando-america",
