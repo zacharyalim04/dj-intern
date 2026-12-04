@@ -7049,6 +7049,16 @@ window.DJ_ALBUMS = [
     "history": "MØ is Karen Marie Ørsted, a Danish singer who started out in punk and activist bands. Her debut album No Mythologies to Follow includes \"Don't Wanna Dance\" and \"Pilgrim.\" A year later she sang on Major Lazer and DJ Snake's \"Lean On,\" one of the most streamed songs of its time."
   },
   {
+    "id": "clean-bandit-new-eyes",
+    "title": "New Eyes",
+    "artist": "Clean Bandit",
+    "releaseDate": "2014",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Clean Bandit are an English electronic pop group formed in Cambridge, known for mixing classical strings with dance beats. New Eyes was their debut album and includes \"Rather Be\", featuring singer Jess Glynne, which topped the British charts and won a Grammy. Its catchy violin hook made it one of the biggest songs of 2014."
+  },
+  {
     "id": "one-direction-midnight-memories",
     "title": "Midnight Memories",
     "artist": "One Direction",
@@ -8077,6 +8087,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ayumi Hamasaki is a Japanese singer known as the Empress of J-pop. Her debut album A Song for ×× features lyrics she wrote herself about loneliness and growing up. It reached number one in Japan and launched her as one of the best-selling solo artists in Japanese history."
+  },
+  {
+    "id": "gabrielle-rise",
+    "title": "Rise",
+    "artist": "Gabrielle",
+    "releaseDate": "1999",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gabrielle is an English singer from London, known for her soulful voice and the eyepatch she wore early in her career. Rise was her third album, and its title track samples Bob Dylan's \"Knockin' on Heaven's Door\", one of the few times he allowed a sample of his work. The song and album both topped the British charts."
   },
   {
     "id": "cher-believe",
@@ -9579,6 +9599,16 @@ window.DJ_ALBUMS = [
     "history": "Kim Carnes is an American singer-songwriter from Los Angeles known for her husky voice. Mistaken Identity includes her synth-driven version of \"Bette Davis Eyes\", written by Jackie DeShannon and Donna Weiss, which spent nine weeks at number one in the US and won the Grammy for Record of the Year."
   },
   {
+    "id": "toni-basil-word-of-mouth",
+    "title": "Word of Mouth",
+    "artist": "Toni Basil",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Toni Basil is an American singer, dancer and choreographer who worked on films and music videos. Word of Mouth includes \"Mickey\", a peppy cheerleader chant song that became a number-one hit in the United States. Its music video, with Basil in a cheerleader uniform, was an early favorite on MTV."
+  },
+  {
     "id": "miki-matsubara-pocket-park",
     "title": "Pocket Park",
     "artist": "Miki Matsubara",
@@ -9757,6 +9787,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Lucio Battisti was an Italian singer-songwriter and one of Italy's most loved pop stars, writing with lyricist Mogol. After a trip to South America, he made Anima latina, which mixes Italian pop with Latin American rhythms, progressive rock and experimental production. It is considered one of his masterpieces."
+  },
+  {
+    "id": "barry-manilow-barry-manilow-ii",
+    "title": "Barry Manilow II",
+    "artist": "Barry Manilow",
+    "releaseDate": "1974",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Barry Manilow is an American singer, songwriter and pianist from Brooklyn, who earlier wrote advertising jingles and worked as Bette Midler's piano player. Barry Manilow II includes \"Mandy\", a dramatic ballad that became his first number-one hit and launched his career as one of the biggest stars of 1970s soft pop."
   },
   {
     "id": "elton-john-goodbye-yellow-brick-road",
@@ -10139,6 +10179,16 @@ window.DJ_ALBUMS = [
     "history": "The Shangri-Las were a girl group from Queens, New York, of two sets of sisters. Their producer, Shadow Morton, made dramatic songs full of sound effects. The title song, about a girl whose motorbike-riding boyfriend dies in a crash, topped the charts. Their tough, tragic style influenced punk bands."
   },
   {
+    "id": "tom-jones-along-came-jones",
+    "title": "Along Came Jones",
+    "artist": "Tom Jones",
+    "releaseDate": "1965",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tom Jones is a Welsh singer from Pontypridd, famous for his powerful voice and energetic stage shows. Along Came Jones was his debut album and includes \"It's Not Unusual\", a brassy, swinging song that topped the British charts and made him an international star. He went on to a career lasting more than six decades."
+  },
+  {
     "id": "the-supremes-where-did-our-love-go",
     "title": "Where Did Our Love Go",
     "artist": "The Supremes",
@@ -10187,6 +10237,36 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Barbra Streisand is an American singer and actress from Brooklyn. Her debut album, released when she was 20, is full of show tunes and standards sung with dramatic emotion. It won the Grammy for Album of the Year and launched one of the longest and most successful careers in pop."
+  },
+  {
+    "id": "lesley-gore-i-ll-cry-if-i-want-to",
+    "title": "I'll Cry If I Want To",
+    "artist": "Lesley Gore",
+    "releaseDate": "1963",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lesley Gore was an American singer from New Jersey who became a star while still in high school. Her debut album was produced by Quincy Jones and includes \"It's My Party\", a number-one hit about a girl whose boyfriend leaves her party with another girl. She later recorded \"You Don't Own Me\", an early feminist anthem."
+  },
+  {
+    "id": "the-four-seasons-sherry-and-11-others",
+    "title": "Sherry & 11 Others",
+    "artist": "The Four Seasons",
+    "releaseDate": "1962",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Four Seasons were an American vocal group from New Jersey, led by Frankie Valli and his soaring falsetto. Sherry & 11 Others was their first big album and includes \"Sherry\", written by group member Bob Gaudio, which became a number-one hit. Their story was later told in the Broadway musical Jersey Boys."
+  },
+  {
+    "id": "bobby-darin-that-s-all",
+    "title": "That's All",
+    "artist": "Bobby Darin",
+    "releaseDate": "1959",
+    "genre": "Pop",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Bobby Darin was an American singer from the Bronx who started with rock and roll hits like \"Splish Splash\" before turning to swinging big-band music. That's All includes \"Mack the Knife\", which became a huge number-one hit and won a Grammy, and \"Beyond the Sea\". It made him a rival to Frank Sinatra."
   },
   {
     "id": "clipse-let-god-sort-em-out",
