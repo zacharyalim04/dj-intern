@@ -20269,6 +20269,16 @@ window.DJ_ALBUMS = [
     "history": "Sierra Ferrell grew up in West Virginia and spent years traveling, hopping freight trains and busking in New Orleans before settling in Nashville. Her music blends old-time country, folk, gypsy jazz and bluegrass. Trail of Flowers won the Grammy for Best Americana Album, along with several other Grammys for her songs."
   },
   {
+    "id": "zach-top-cold-beer-and-country-music",
+    "title": "Cold Beer & Country Music",
+    "artist": "Zach Top",
+    "releaseDate": "2024",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Zach Top is a singer from Sunnyside, Washington, who grew up playing bluegrass with his family. His debut album brings back the sound of 90s country, with fiddles, steel guitar and honky-tonk rhythms. Songs like \"Sounds Like the Radio\" made him one of the most talked-about new country singers."
+  },
+  {
     "id": "cody-johnson-leather",
     "title": "Leather",
     "artist": "Cody Johnson",
@@ -20899,6 +20909,16 @@ window.DJ_ALBUMS = [
     "history": "Sufjan Stevens' mother, Carrie, struggled with mental illness and addiction and left him when he was a baby. After her death in 2012, he wrote Carrie & Lowell, named after her and his stepfather, Lowell Brams, who ran Stevens' record label. The quiet, mostly acoustic songs recall summers spent with them in Oregon and his attempts to make sense of grief."
   },
   {
+    "id": "punch-brothers-the-phosphorescent-blues",
+    "title": "The Phosphorescent Blues",
+    "artist": "Punch Brothers",
+    "releaseDate": "2015",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Punch Brothers are a band led by mandolin player Chris Thile, who also played in Nickel Creek. The Phosphorescent Blues was produced by T Bone Burnett and mixes bluegrass instruments with classical music, rock and pop. It includes arrangements of pieces by Debussy and Scriabin, and it is about how technology affects human connection."
+  },
+  {
     "id": "sam-hunt-montevallo",
     "title": "Montevallo",
     "artist": "Sam Hunt",
@@ -21309,6 +21329,16 @@ window.DJ_ALBUMS = [
     "history": "Devendra Banhart grew up in Venezuela and California. Rejoicing in the Hands is gentle, homemade folk with his trembling vibrato voice and acoustic guitar. It made him a leader of the freak folk movement, and he worked with singer Vashti Bunyan, whom he admired."
   },
   {
+    "id": "gretchen-wilson-here-for-the-party",
+    "title": "Here for the Party",
+    "artist": "Gretchen Wilson",
+    "releaseDate": "2004",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gretchen Wilson is a singer from Pocahontas, Illinois, who worked as a bartender before becoming famous. Her debut includes \"Redneck Woman\", a proud, rowdy anthem that topped the country chart. The album sold millions and was one of the fastest-selling country debuts of its time."
+  },
+  {
     "id": "brad-paisley-mud-on-the-tires",
     "title": "Mud on the Tires",
     "artist": "Brad Paisley",
@@ -21539,6 +21569,16 @@ window.DJ_ALBUMS = [
     "history": "Tim McGraw grew up in Louisiana and only learned as a boy that his father was baseball pitcher Tug McGraw. Everywhere includes \"It's Your Love,\" a duet with Faith Hill, whom he married the year before the album came out. The couple became one of country music's most famous partnerships."
   },
   {
+    "id": "leann-rimes-blue",
+    "title": "Blue",
+    "artist": "LeAnn Rimes",
+    "releaseDate": "1996",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "LeAnn Rimes was just 13 when her debut album came out. Its title song was written decades earlier and was said to be meant for Patsy Cline, and Rimes's voice was often compared to Cline's. The album sold millions, and Rimes became the youngest person to win the Grammy for Best New Artist."
+  },
+  {
     "id": "emmylou-harris-wrecking-ball",
     "title": "Wrecking Ball",
     "artist": "Emmylou Harris",
@@ -21559,6 +21599,16 @@ window.DJ_ALBUMS = [
     "history": "Shania Twain grew up poor in Timmins, Ontario, and after her parents died in a car crash, she supported her younger siblings by singing at a resort. The Woman in Me was made with her then-husband, rock producer Robert \"Mutt\" Lange. Its pop-rock sound and confident attitude made her a superstar and paved the way for Come On Over."
   },
   {
+    "id": "ani-difranco-not-a-pretty-girl",
+    "title": "Not a Pretty Girl",
+    "artist": "Ani DiFranco",
+    "releaseDate": "1995",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ani DiFranco is a singer-songwriter from Buffalo, New York, who refused offers from major labels and released her music on her own Righteous Babe Records. Not a Pretty Girl shows her fast, percussive guitar playing and fierce, feminist lyrics. Its title track became one of her best-known songs."
+  },
+  {
     "id": "robert-earl-keen-gringo-honeymoon",
     "title": "Gringo Honeymoon",
     "artist": "Robert Earl Keen",
@@ -21577,6 +21627,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Nanci Griffith was a Texas singer-songwriter who called her style \"folkabilly.\" Other Voices, Other Rooms is an album of songs by her favorite folk songwriters, featuring guests including Bob Dylan, Emmylou Harris and Arlo Guthrie. It won the Grammy for Best Contemporary Folk Album."
+  },
+  {
+    "id": "jimmie-dale-gilmore-spinning-around-the-sun",
+    "title": "Spinning Around the Sun",
+    "artist": "Jimmie Dale Gilmore",
+    "releaseDate": "1993",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jimmie Dale Gilmore is a singer from Lubbock, Texas, with a high, wavering voice. He was a member of the Flatlanders with Joe Ely and Butch Hancock. Spinning Around the Sun, his major-label album, mixes country with folk and rock, and includes a duet with Lucinda Williams."
   },
   {
     "id": "george-strait-pure-country",
@@ -21699,6 +21759,16 @@ window.DJ_ALBUMS = [
     "history": "Clint Black is a singer from Texas whose debut album was a huge success. It was the first debut album to have its first five singles reach number one on the country chart. Its classic honky-tonk sound, along with artists like Garth Brooks, helped begin a new boom in country music in the 1990s."
   },
   {
+    "id": "indigo-girls-indigo-girls",
+    "title": "Indigo Girls",
+    "artist": "Indigo Girls",
+    "releaseDate": "1989",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Indigo Girls are the duo of Amy Ray and Emily Saliers from Atlanta. Their major-label debut includes \"Closer to Fine\", with acoustic guitars and close harmonies, and it won the Grammy for Best Contemporary Folk Recording. They became known for their activism on environmental and LGBTQ issues."
+  },
+  {
     "id": "k-d-lang-shadowland",
     "title": "Shadowland",
     "artist": "k.d. lang",
@@ -21719,6 +21789,16 @@ window.DJ_ALBUMS = [
     "history": "Rodney Crowell is a Texas songwriter who was married to Rosanne Cash. Diamonds & Dirt was a breakthrough. It produced five number-one country hits, including \"I Couldn't Leave You If I Tried\" and a version of Harlan Howard's \"Above and Beyond\". It was a record for a country album at the time."
   },
   {
+    "id": "tracy-chapman-tracy-chapman",
+    "title": "Tracy Chapman",
+    "artist": "Tracy Chapman",
+    "releaseDate": "1988",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Tracy Chapman is a singer-songwriter from Cleveland who studied at Tufts University. Her debut includes \"Fast Car\", about a woman trying to escape poverty, which became a hit after she performed it at the Nelson Mandela 70th Birthday Tribute concert. The album sold millions and won three Grammys."
+  },
+  {
     "id": "dolly-parton-linda-ronstadt-and-emmylou-harris-trio",
     "title": "Trio",
     "artist": "Dolly Parton, Linda Ronstadt & Emmylou Harris",
@@ -21737,6 +21817,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Lyle Lovett is a Texas singer-songwriter known for mixing country with jazz, swing, folk and gospel, and for his dry humor. Pontiac includes \"If I Had a Boat\", a whimsical song about riding a pony on a boat, and darker songs about death and love. It made him popular with critics and audiences outside country music."
+  },
+  {
+    "id": "suzanne-vega-solitude-standing",
+    "title": "Solitude Standing",
+    "artist": "Suzanne Vega",
+    "releaseDate": "1987",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Suzanne Vega is a singer-songwriter from New York known for her quiet, plain voice. Solitude Standing includes \"Luka\", a song about an abused child that became a hit, and \"Tom's Diner\", sung without instruments. A dance remix of \"Tom's Diner\" later became a hit, and engineers used her voice to develop the MP3 format."
   },
   {
     "id": "randy-travis-storms-of-life",
@@ -21789,6 +21879,36 @@ window.DJ_ALBUMS = [
     "history": "The Highwaymen were a supergroup of country legends Johnny Cash, Willie Nelson, Waylon Jennings and Kris Kristofferson. Their first album's title song, written by Jimmy Webb, tells of a soul reborn as a highwayman, a sailor, a builder and a starship pilot. It reached number one on the country chart."
   },
   {
+    "id": "the-judds-why-not-me",
+    "title": "Why Not Me",
+    "artist": "The Judds",
+    "releaseDate": "1984",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Judds were the mother-and-daughter duo of Naomi and Wynonna Judd from Kentucky. Their first full album mixes country with folk and acoustic sounds, with Wynonna's powerful voice and Naomi's harmonies. Its title track and \"Mama He's Crazy\" were number-one hits, and they became one of the biggest acts of the 80s."
+  },
+  {
+    "id": "alabama-mountain-music",
+    "title": "Mountain Music",
+    "artist": "Alabama",
+    "releaseDate": "1982",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alabama were a band of cousins from Fort Payne, Alabama, who played in bars for years before becoming famous. Mountain Music mixes country with Southern rock and pop. Its title track and \"Close Enough to Perfect\" were number-one country hits, and Alabama became the most successful country band of the 1980s."
+  },
+  {
+    "id": "ricky-skaggs-waitin-for-the-sun-to-shine",
+    "title": "Waitin' for the Sun to Shine",
+    "artist": "Ricky Skaggs",
+    "releaseDate": "1981",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ricky Skaggs is a singer and mandolin player from Kentucky who played bluegrass with Ralph Stanley as a teenager. His first major-label album brought bluegrass instruments and harmonies into mainstream country music. Songs like \"Crying My Heart Out Over You\" were number-one hits, and it started the neotraditional country movement."
+  },
+  {
     "id": "george-jones-i-am-what-i-am",
     "title": "I Am What I Am",
     "artist": "George Jones",
@@ -21807,6 +21927,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Nic Jones was an English folk singer and guitarist known for his percussive, inventive playing. Penguin Eggs, an album of traditional songs, is seen as one of the best English folk records. In 1982 he was badly injured in a car crash and could no longer play, which made the album even more treasured."
+  },
+  {
+    "id": "tony-rice-manzanita",
+    "title": "Manzanita",
+    "artist": "Tony Rice",
+    "releaseDate": "1979",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tony Rice was a bluegrass guitarist from Virginia famous for his flatpicking speed and clarity. Manzanita is an acoustic album of folk and bluegrass songs, including songs by Gordon Lightfoot and Bob Dylan, with mandolinist Sam Bush and others. It is often called one of the best bluegrass albums ever made."
+  },
+  {
+    "id": "hank-williams-jr-family-tradition",
+    "title": "Family Tradition",
+    "artist": "Hank Williams Jr.",
+    "releaseDate": "1979",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Hank Williams Jr. is the son of country legend Hank Williams. For years he was pushed to sound like his father, but he found his own rowdy, Southern rock style. The title song of Family Tradition is about breaking away from his father's shadow, and it became one of his most famous songs."
+  },
+  {
+    "id": "terry-allen-lubbock-on-everything",
+    "title": "Lubbock (On Everything)",
+    "artist": "Terry Allen",
+    "releaseDate": "1979",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Terry Allen is a painter, sculptor and songwriter from Lubbock, Texas. Lubbock (On Everything) is a double album of funny, sharp country songs about small-town Texas life, art and religion. It was recorded with the Panhandle Mystery Band, and it is now considered a classic of alternative country."
   },
   {
     "id": "kenny-rogers-the-gambler",
@@ -21829,6 +21979,26 @@ window.DJ_ALBUMS = [
     "history": "After his outlaw country success, Willie Nelson surprised his label by recording Stardust, an album of old pop standards like \"Georgia on My Mind\" and \"Blue Skies.\" Producer Booker T. Jones, his neighbor in Malibu, arranged the songs. Executives expected it to fail, but it stayed on the country charts for about ten years."
   },
   {
+    "id": "joe-ely-honky-tonk-masquerade",
+    "title": "Honky Tonk Masquerade",
+    "artist": "Joe Ely",
+    "releaseDate": "1978",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Joe Ely is a singer from Lubbock, Texas, and a former member of the Flatlanders. Honky Tonk Masquerade mixes country with rock and roll and Tex-Mex sounds, with accordion player Ponty Bone and steel guitarist Lloyd Maines. The Clash became fans and took him on tour."
+  },
+  {
+    "id": "butch-hancock-west-texas-waltzes-and-dust-blown-tractor-tunes",
+    "title": "West Texas Waltzes and Dust-Blown Tractor Tunes",
+    "artist": "Butch Hancock",
+    "releaseDate": "1978",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Butch Hancock is a songwriter from Lubbock, Texas, and a member of the Flatlanders. His debut album, released on his own label, is just his voice, guitar and harmonica. His witty, poetic songs about the plains of West Texas were later covered by Emmylou Harris and others."
+  },
+  {
     "id": "townes-van-zandt-live-at-the-old-quarter-houston-texas",
     "title": "Live at the Old Quarter, Houston, Texas",
     "artist": "Townes Van Zandt",
@@ -21839,6 +22009,16 @@ window.DJ_ALBUMS = [
     "history": "Townes Van Zandt was a gifted, troubled Texas songwriter who rarely had commercial success. This live album was recorded in 1973 at a small Houston bar on a hot night, with Van Zandt alone on guitar, telling jokes between sad songs. It includes \"Pancho and Lefty,\" which Willie Nelson and Merle Haggard later made a number one hit."
   },
   {
+    "id": "crystal-gayle-we-must-believe-in-magic",
+    "title": "We Must Believe in Magic",
+    "artist": "Crystal Gayle",
+    "releaseDate": "1977",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Crystal Gayle is the younger sister of Loretta Lynn, known for her smooth voice and floor-length hair. We Must Believe in Magic includes \"Don't It Make My Brown Eyes Blue\", a jazzy country-pop ballad that became a worldwide hit and won a Grammy. It was the first album by a female country artist to sell a million copies."
+  },
+  {
     "id": "ola-belle-reed-my-epitaph",
     "title": "My Epitaph",
     "artist": "Ola Belle Reed",
@@ -21847,6 +22027,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ola Belle Reed was a banjo player and singer from North Carolina who moved to Maryland and ran country music parks with her husband. She wrote and sang mountain songs about working people. My Epitaph is a collection of her songs, including \"High on a Mountain,\" later covered by Marty Stuart and others."
+  },
+  {
+    "id": "don-williams-harmony",
+    "title": "Harmony",
+    "artist": "Don Williams",
+    "releaseDate": "1976",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Don Williams was a singer from Texas known as the Gentle Giant for his calm, deep voice and relaxed style. Harmony includes \"Till the Rivers All Run Dry\" and \"Say It Again\". His soft, simple songs made him very popular in the UK and Africa as well as the United States."
   },
   {
     "id": "bob-dylan-blood-on-the-tracks",
@@ -22439,6 +22629,16 @@ window.DJ_ALBUMS = [
     "history": "Tim Buckley was a singer-songwriter from California with an extraordinary voice that could cover several octaves. Goodbye and Hello mixes folk with psychedelic and baroque arrangements. Songs like \"Morning Glory\" made it a key album of 60s folk-rock. He died at 28, and his son Jeff Buckley became famous later."
   },
   {
+    "id": "richie-havens-mixed-bag",
+    "title": "Mixed Bag",
+    "artist": "Richie Havens",
+    "releaseDate": "1967",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Richie Havens was a singer and guitarist from Brooklyn known for his deep voice and energetic strumming. Mixed Bag includes his version of \"Just Like a Woman\" and \"Handsome Johnny\". Two years later, he opened the Woodstock festival with a long improvised performance that made him famous."
+  },
+  {
     "id": "fred-neil-fred-neil",
     "title": "Fred Neil",
     "artist": "Fred Neil",
@@ -22457,6 +22657,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Tim Hardin was a singer-songwriter from Oregon who played in the Greenwich Village folk scene. His debut album includes \"Reason to Believe\" and \"Misty Roses\", both later covered by many artists, including Rod Stewart. His soft, bluesy voice and gentle jazz-folk sound influenced many songwriters."
+  },
+  {
+    "id": "mississippi-john-hurt-today",
+    "title": "Today!",
+    "artist": "Mississippi John Hurt",
+    "releaseDate": "1966",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mississippi John Hurt was a blues guitarist and singer who made a few recordings in 1928 and then returned to farming. Folk fans found him again in 1963, and he became a star of the folk revival. Today!, made for Vanguard, shows his gentle voice and delicate, finger-picked guitar."
   },
   {
     "id": "bert-jansch-bert-jansch",
@@ -22549,6 +22759,16 @@ window.DJ_ALBUMS = [
     "history": "Buffy Sainte-Marie emerged from New York's folk scene, presented as Cree and born in Saskatchewan. It's My Way! includes \"Universal Soldier,\" an anti-war anthem, and \"Now That the Buffalo's Gone,\" about the treatment of Indigenous peoples. In 2023, a CBC investigation raised doubts about her Indigenous ancestry."
   },
   {
+    "id": "doc-watson-doc-watson",
+    "title": "Doc Watson",
+    "artist": "Doc Watson",
+    "releaseDate": "1964",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Doc Watson was a blind guitarist from Deep Gap, North Carolina, who was discovered by folk fans in the early 60s. His first solo album for Vanguard shows his fast, clean flatpicking guitar and warm voice on old country, blues and folk songs. He influenced many guitarists and won several Grammys."
+  },
+  {
     "id": "bob-dylan-the-freewheelin-bob-dylan",
     "title": "The Freewheelin' Bob Dylan",
     "artist": "Bob Dylan",
@@ -22557,6 +22777,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Bob Dylan was 21 and playing in Greenwich Village folk clubs when he recorded his second album, mostly his own songs. \"Blowin' in the Wind\" became an anthem of the civil rights movement, and \"A Hard Rain's a-Gonna Fall\" captured fears of nuclear war. The cover photo shows Dylan walking down a snowy New York street with his girlfriend Suze Rotolo, who encouraged his interest in politics."
+  },
+  {
+    "id": "pete-seeger-we-shall-overcome",
+    "title": "We Shall Overcome",
+    "artist": "Pete Seeger",
+    "releaseDate": "1963",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pete Seeger was a folk singer and banjo player who spent his life singing for workers' rights and civil rights. This live album was recorded at Carnegie Hall in June 1963. It includes the title song, which became the anthem of the civil rights movement, and songs like \"Guantanamera\" and \"Little Boxes\"."
+  },
+  {
+    "id": "bobby-bare-detroit-city-and-other-hits",
+    "title": "Detroit City and Other Hits",
+    "artist": "Bobby Bare",
+    "releaseDate": "1963",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bobby Bare is a country singer from Ohio. The title song of this album, about a man who moved north to work in a car factory and misses his home in the South, became a hit and won a Grammy. Bare later championed young songwriters like Shel Silverstein and Kris Kristofferson."
   },
   {
     "id": "peter-paul-and-mary-peter-paul-and-mary",
