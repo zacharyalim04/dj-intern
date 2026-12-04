@@ -15379,6 +15379,16 @@ window.DJ_ALBUMS = [
     "history": "Vijay Iyer is an American pianist, the son of Indian immigrants, who also earned a PhD studying music cognition. Historicity, with his trio, reworks songs by M.I.A., Stevie Wonder and Leonard Bernstein. It was nominated for a Grammy and topped several critics' polls."
   },
   {
+    "id": "melody-gardot-my-one-and-only-thrill",
+    "title": "My One and Only Thrill",
+    "artist": "Melody Gardot",
+    "releaseDate": "2009",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Melody Gardot is a singer from New Jersey who began writing songs while recovering from a serious bicycle accident that damaged her brain and spine. My One and Only Thrill, produced by Larry Klein, has lush strings and her soft, smoky voice. It sold strongly and made her an international star."
+  },
+  {
     "id": "esperanza-spalding-esperanza",
     "title": "Esperanza",
     "artist": "Esperanza Spalding",
@@ -15537,6 +15547,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bassist Charlie Haden and guitarist Pat Metheny both grew up in Missouri. This duet album is gentle and peaceful, inspired by the countryside where they grew up. It includes their versions of film themes and folk songs, and it won a Grammy for Best Jazz Instrumental Performance."
+  },
+  {
+    "id": "tomasz-stanko-litania-music-of-krzysztof-komeda",
+    "title": "Litania: Music of Krzysztof Komeda",
+    "artist": "Tomasz Stańko",
+    "releaseDate": "1997",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tomasz Stańko was a Polish trumpeter famous for his dark, smoky tone. As a young man he played with pianist and film composer Krzysztof Komeda. On Litania, recorded for ECM with Bobo Stenson and others, he plays Komeda's music, including the theme from Rosemary's Baby."
   },
   {
     "id": "medeski-martin-and-wood-shack-man",
@@ -15739,6 +15759,16 @@ window.DJ_ALBUMS = [
     "history": "Chuck Mangione is a flugelhorn player from Rochester, New York. The title track of Feels So Good, a warm, catchy tune with a guitar solo by Grant Geissman, became a big hit. The album sold millions, making it one of the most successful jazz records ever."
   },
   {
+    "id": "egberto-gismonti-danca-das-cabecas",
+    "title": "Dança das cabeças",
+    "artist": "Egberto Gismonti",
+    "releaseDate": "1977",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Egberto Gismonti is a Brazilian guitarist and pianist who studied classical music in Paris. Dança das cabeças, recorded for ECM with percussionist Naná Vasconcelos, mixes Brazilian folk, jazz and classical music with the sounds of the Amazon rainforest. It won awards in Europe and introduced Gismonti to the world."
+  },
+  {
     "id": "george-benson-breezin",
     "title": "Breezin'",
     "artist": "George Benson",
@@ -15797,6 +15827,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Stanley Clarke is a bassist from Philadelphia who was a founding member of Return to Forever with Chick Corea. School Days showed how the bass could be a lead instrument. Its title track, with its funky, slapped bass riff, has inspired many bass players, and guests include John McLaughlin and Billy Cobham."
+  },
+  {
+    "id": "ryo-fukui-scenery",
+    "title": "Scenery",
+    "artist": "Ryo Fukui",
+    "releaseDate": "1976",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ryo Fukui was a jazz pianist from Hokkaido, Japan, who taught himself to play in his twenties. His debut, Scenery, is a trio album of standards played with lyrical, flowing piano. It was little known outside Japan for decades, but online sharing made it a cult favorite with young listeners."
   },
   {
     "id": "keith-jarrett-the-koln-concert",
@@ -15967,6 +16007,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Chick Corea was a jazz pianist from Massachusetts who played with Miles Davis. Return to Forever, recorded for ECM, features Brazilian singer Flora Purim and percussionist Airto Moreira, mixing jazz with Latin music and electric piano. Its name became the name of his famous fusion band."
+  },
+  {
+    "id": "hugh-masekela-home-is-where-the-music-is",
+    "title": "Home Is Where the Music Is",
+    "artist": "Hugh Masekela",
+    "releaseDate": "1972",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hugh Masekela was a trumpeter from South Africa who went into exile because of apartheid. This album, recorded in London with South African musicians including saxophonist Dudu Pukwana, mixes jazz with South African township music. Its warm, emotional sound is about longing for home."
   },
   {
     "id": "alice-coltrane-journey-in-satchidananda",
@@ -16399,6 +16449,16 @@ window.DJ_ALBUMS = [
     "history": "Gábor Szabó was a Hungarian guitarist who fled to the US after the 1956 uprising. Spellbinder mixes jazz with Hungarian folk, Indian music and pop. Its track \"Gypsy Queen\" was later turned into part of Santana's \"Black Magic Woman/Gypsy Queen\", and its exotic sound influenced rock guitarists."
   },
   {
+    "id": "krzysztof-komeda-astigmatic",
+    "title": "Astigmatic",
+    "artist": "Krzysztof Komeda",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Krzysztof Komeda was a Polish pianist and composer who wrote the music for Roman Polański's films, including Rosemary's Baby. Astigmatic, recorded with Tomasz Stańko and others, is long, moody and modern. It is often called the greatest Polish jazz album, and it helped Polish jazz find its own voice."
+  },
+  {
     "id": "herbie-hancock-maiden-voyage",
     "title": "Maiden Voyage",
     "artist": "Herbie Hancock",
@@ -16529,6 +16589,16 @@ window.DJ_ALBUMS = [
     "history": "Blue Mitchell was a trumpeter from Miami who played in Horace Silver's quintet. The Thing to Do features a young Chick Corea on piano and Junior Cook on tenor sax. Its bright, catchy tunes and Latin-flavored rhythms make it a fan favorite among Blue Note records."
   },
   {
+    "id": "stan-tracey-under-milk-wood",
+    "title": "Under Milk Wood",
+    "artist": "Stan Tracey",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Stan Tracey was an English pianist who was the house pianist at Ronnie Scott's club in London. Under Milk Wood is a suite inspired by Dylan Thomas's radio play about a Welsh village. Its track \"Starless and Bible Black\", with saxophonist Bobby Wellins, is often called one of the most beautiful British jazz recordings."
+  },
+  {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
     "title": "Getz/Gilberto",
     "artist": "Stan Getz & João Gilberto",
@@ -16607,6 +16677,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Grachan Moncur III was a trombonist whose debut as a leader featured Jackie McLean, Lee Morgan, Bobby Hutcherson and Tony Williams. Its compositions are moody and unusual, using space and dark harmonies instead of standard song forms. It is seen as one of the most adventurous records Blue Note released in the 1960s."
+  },
+  {
+    "id": "shirley-scott-queen-of-the-organ",
+    "title": "Queen of the Organ",
+    "artist": "Shirley Scott",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Shirley Scott was an organist from Philadelphia, known as the Queen of the Organ. This live album was recorded with her husband, saxophonist Stanley Turrentine, for Impulse!. Its warm, bluesy soul jazz shows her swinging, groovy style on the Hammond B-3 organ."
   },
   {
     "id": "charles-mingus-the-black-saint-and-the-sinner-lady",
@@ -16937,6 +17017,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Lee Konitz was an alto saxophonist from Chicago known for his cool, light tone. Motion is a trio album with drummer Elvin Jones and bassist Sonny Dallas, playing well-known standards without stating the melodies. Konitz improvises long, flowing lines from start to finish, and many saxophonists study it."
+  },
+  {
+    "id": "jack-mcduff-the-honeydripper",
+    "title": "The Honeydripper",
+    "artist": "Jack McDuff",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jack McDuff was an organist from Illinois who led groups that included young guitarists like George Benson. The Honeydripper, with saxophonist Jimmy Forrest and guitarist Grant Green, is relaxed, bluesy soul jazz. Its title track and swinging grooves made it a favorite of organ jazz fans."
   },
   {
     "id": "miles-davis-sketches-of-spain",
