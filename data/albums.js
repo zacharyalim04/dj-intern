@@ -4939,6 +4939,16 @@ window.DJ_ALBUMS = [
     "history": "Quicksilver Messenger Service were an American rock band from San Francisco, part of the same scene as the Grateful Dead and Jefferson Airplane. Happy Trails was recorded mostly live at the Fillmore venues and is famous for its long, twisting jam on Bo Diddley's \"Who Do You Love\". It shows off the band's dueling guitars."
   },
   {
+    "id": "procol-harum-a-salty-dog",
+    "title": "A Salty Dog",
+    "artist": "Procol Harum",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Procol Harum were an English rock band from London, led by singer and pianist Gary Brooker with lyricist Keith Reid. A Salty Dog is a sea-themed album mixing rock, blues and orchestral arrangements. Its title song, with seagull sounds and a full orchestra, is often named their finest moment after \"A Whiter Shade of Pale\"."
+  },
+  {
     "id": "the-rolling-stones-beggars-banquet",
     "title": "Beggars Banquet",
     "artist": "The Rolling Stones",
@@ -5147,6 +5157,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Canned Heat were an American blues rock band from Los Angeles, made up of devoted collectors of old blues records. Boogie with Canned Heat includes \"On the Road Again\", sung by Alan Wilson in a high, eerie voice over a droning, hypnotic beat. It became a big hit, and they later played at Woodstock."
+  },
+  {
+    "id": "tomorrow-tomorrow",
+    "title": "Tomorrow",
+    "artist": "Tomorrow",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tomorrow were an English psychedelic band from London, featuring singer Keith West and guitarist Steve Howe, who later joined Yes. Their only album includes \"My White Bicycle\", a swirling psychedelic song inspired by a free bicycle scheme in Amsterdam. It is now a collector's favorite of British psychedelia."
+  },
+  {
+    "id": "the-idle-race-the-birthday-party",
+    "title": "The Birthday Party",
+    "artist": "The Idle Race",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Idle Race were an English band from Birmingham, led by a young Jeff Lynne, who later formed Electric Light Orchestra. The Birthday Party was their debut album and is full of whimsical, Beatles-inspired pop songs with clever studio touches. It flopped at the time but is now admired by pop fans."
+  },
+  {
+    "id": "the-nice-the-thoughts-of-emerlist-davjack",
+    "title": "The Thoughts of Emerlist Davjack",
+    "artist": "The Nice",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Nice were an English rock band led by organist Keith Emerson, who later formed Emerson, Lake & Palmer. Their debut album mixes psychedelic rock with classical and jazz ideas, led by Emerson's wild, showy organ playing. It helped lay the groundwork for progressive rock."
   },
   {
     "id": "the-jimi-hendrix-experience-axis-bold-as-love",
@@ -5359,6 +5399,36 @@ window.DJ_ALBUMS = [
     "history": "Vanilla Fudge were an American rock band from Long Island, New York, known for slowing down other people's songs into heavy, dramatic, organ-drenched versions. Their debut album is made of covers, including a long, psychedelic take on the Supremes' \"You Keep Me Hangin' On\", which became a hit. They influenced early heavy metal."
   },
   {
+    "id": "the-hollies-butterfly",
+    "title": "Butterfly",
+    "artist": "The Hollies",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Hollies were an English rock band from Manchester known for bright, high vocal harmonies. Butterfly is their most psychedelic album, with dreamy songs, orchestras and studio effects. It was the last album with Graham Nash before he left to form Crosby, Stills & Nash. Fans now see it as an overlooked gem."
+  },
+  {
+    "id": "kaleidoscope-tangerine-dream",
+    "title": "Tangerine Dream",
+    "artist": "Kaleidoscope",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kaleidoscope were an English psychedelic band from London, not to be confused with an American band of the same name. Tangerine Dream was their debut album, with gentle, whimsical songs full of fairy-tale imagery and swirling guitars. It sold poorly at the time but is now prized by fans of British psychedelic pop."
+  },
+  {
+    "id": "blossom-toes-we-are-ever-so-clean",
+    "title": "We Are Ever So Clean",
+    "artist": "Blossom Toes",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Blossom Toes were an English psychedelic band from London, managed by Giorgio Gomelsky, who also worked with the Yardbirds. We Are Ever So Clean is a playful, whimsical album full of odd sounds, orchestras and very English humor. It sold little at the time but later became a cult classic of British psychedelia."
+  },
+  {
     "id": "the-beatles-revolver",
     "title": "Revolver",
     "artist": "The Beatles",
@@ -5439,6 +5509,16 @@ window.DJ_ALBUMS = [
     "history": "The Seeds were a band from Los Angeles led by singer Sky Saxon. Their debut is simple, raw garage rock with droning organ and Saxon's sneering voice. It includes \"Pushin' Too Hard\", which became a hit and a classic of 1960s garage and flower-power rock."
   },
   {
+    "id": "the-spencer-davis-group-autumn-66",
+    "title": "Autumn '66",
+    "artist": "The Spencer Davis Group",
+    "releaseDate": "1966",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Spencer Davis Group were an English rhythm and blues band from Birmingham, featuring the teenage singer and organist Steve Winwood. Autumn '66 includes \"Somebody Help Me\", a number-one British hit, and shows off Winwood's powerful, soulful voice. He later went on to form Traffic and Blind Faith."
+  },
+  {
     "id": "the-beatles-rubber-soul",
     "title": "Rubber Soul",
     "artist": "The Beatles",
@@ -5517,6 +5597,26 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Jerry Lee Lewis was an American rock and roll pianist and singer from Louisiana, nicknamed the Killer. Live at the Star Club, Hamburg, recorded with the British band the Nashville Teens, captures him pounding the piano at furious speed. It is often called one of the greatest live rock and roll albums ever."
+  },
+  {
+    "id": "the-dave-clark-five-glad-all-over",
+    "title": "Glad All Over",
+    "artist": "The Dave Clark Five",
+    "releaseDate": "1964",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Dave Clark Five were an English beat group from Tottenham in north London, led by drummer Dave Clark. Glad All Over was their first American album and includes the title song, a stomping hit with pounding drums that knocked the Beatles' \"I Want to Hold Your Hand\" from the top of the British charts."
+  },
+  {
+    "id": "the-searchers-meet-the-searchers",
+    "title": "Meet the Searchers",
+    "artist": "The Searchers",
+    "releaseDate": "1963",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Searchers were an English beat group from Liverpool, part of the Merseybeat scene alongside the Beatles. Meet the Searchers was their debut album and includes \"Sweets for My Sweet\", a number-one hit in Britain. Their jangling, chiming twelve-string guitar sound later influenced the Byrds and folk rock."
   },
   {
     "id": "dick-dale-and-his-del-tones-surfers-choice",
