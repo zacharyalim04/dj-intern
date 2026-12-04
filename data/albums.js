@@ -49,6 +49,96 @@ window.DJ_ALBUMS = [
     "history": "MJ Lenderman is a singer and guitarist from Asheville, North Carolina, who also plays in the band Wednesday. Manning Fireworks is full of funny and sad songs about loser characters, with fuzzy guitars inspired by Neil Young. It includes \"She's Leaving You\" and \"Wristwatch.\""
   },
   {
+    "id": "fat-dog-woof",
+    "title": "Woof.",
+    "artist": "Fat Dog",
+    "releaseDate": "2024-09-06",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fat Dog are a London band known for chaotic live shows that mix punk, techno, klezmer and rave. Woof., their debut album on Domino, is wild and funny, full of pounding beats, saxophone and shouted vocals. They built a following through word of mouth before releasing any music."
+  },
+  {
+    "id": "wunderhorse-midas",
+    "title": "Midas",
+    "artist": "Wunderhorse",
+    "releaseDate": "2024-08-30",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Wunderhorse is a band led by Jacob Slater, a former punk singer who also acted in the TV series Pistol about the Sex Pistols. Midas is loud, emotional guitar rock inspired by 1990s alternative bands. It was recorded live with the band playing together in a studio."
+  },
+  {
+    "id": "english-teacher-this-could-be-texas",
+    "title": "This Could Be Texas",
+    "artist": "English Teacher",
+    "releaseDate": "2024-04-12",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "English Teacher are a band from Leeds, England, led by singer Lily Fontaine, who writes witty lyrics about small-town life, race and the north of England. This Could Be Texas, their debut album, won the Mercury Prize. It mixes post-punk with art rock and piano ballads."
+  },
+  {
+    "id": "idles-tangk",
+    "title": "Tangk",
+    "artist": "Idles",
+    "releaseDate": "2024-02-16",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Idles are a band from Bristol, England, known for loud, political punk. Tangk, co-produced by Nigel Godrich and Kenny Beats, is softer and more about love than their earlier albums. It includes \"Dancer,\" featuring James Murphy and Nancy Whang of LCD Soundsystem."
+  },
+  {
+    "id": "the-last-dinner-party-prelude-to-ecstasy",
+    "title": "Prelude to Ecstasy",
+    "artist": "The Last Dinner Party",
+    "releaseDate": "2024-02-02",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Last Dinner Party are a London band known for their theatrical, Victorian-inspired outfits and dramatic songs. Prelude to Ecstasy, produced by James Ford, includes \"Nothing Matters\" and \"Sinner.\" It debuted at number one in the UK and they won the Brit Awards' Rising Star prize."
+  },
+  {
+    "id": "the-smile-wall-of-eyes",
+    "title": "Wall of Eyes",
+    "artist": "The Smile",
+    "releaseDate": "2024-01-26",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Smile are Thom Yorke and Jonny Greenwood of Radiohead with jazz drummer Tom Skinner of Sons of Kemet. Wall of Eyes, produced by Sam Petts-Davies, mixes jazzy rhythms, strings and tense guitar rock. It includes \"Bending Hectic,\" an eight-minute song that builds to a loud climax."
+  },
+  {
+    "id": "sprints-letter-to-self",
+    "title": "Letter to Self",
+    "artist": "Sprints",
+    "releaseDate": "2024-01-05",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sprints are a band from Dublin, Ireland, led by Karla Chubb, who writes intense songs about anxiety, sexuality and self-doubt. Letter to Self, their debut album, mixes post-punk with grunge and garage rock. Critics praised its raw, cathartic energy."
+  },
+  {
+    "id": "nation-of-language-strange-disciple",
+    "title": "Strange Disciple",
+    "artist": "Nation of Language",
+    "releaseDate": "2023-09-15",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Nation of Language are a trio from Brooklyn who play synth-pop inspired by 1980s bands like Orchestral Manoeuvres in the Dark. Strange Disciple, their third album, is about obsession and relationships. Singer Ian Richard Devaney is known for his passionate, dramatic dancing on stage."
+  },
+  {
+    "id": "the-hives-the-death-of-randy-fitzsimmons",
+    "title": "The Death of Randy Fitzsimmons",
+    "artist": "The Hives",
+    "releaseDate": "2023-08-11",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Hives are a garage rock band from Fagersta, Sweden, known for matching suits and singer Pelle Almqvist's wild energy. Their first album in eleven years is a story about the death of Randy Fitzsimmons, a mysterious figure they claim writes their songs. It includes \"Bogus Operandi.\""
+  },
+  {
     "id": "geese-3d-country",
     "title": "3D Country",
     "artist": "Geese",
@@ -129,6 +219,26 @@ window.DJ_ALBUMS = [
     "history": "Arctic Monkeys are a band from Sheffield, England, led by Alex Turner. The Car continues the smooth, orchestral lounge sound of Tranquility Base Hotel & Casino, with strings and soft funk instead of loud guitars. It includes \"There'd Better Be a Mirrorball\" and \"Body Paint.\""
   },
   {
+    "id": "gilla-band-most-normal",
+    "title": "Most Normal",
+    "artist": "Gilla Band",
+    "releaseDate": "2022-10-07",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gilla Band, formerly known as Girl Band, are a noise rock band from Dublin known for harsh, abrasive sounds made by guitar effects and drum machines. Most Normal is their third album, full of strange, unsettling songs. Singer Dara Kiely's lyrics are absurd and darkly funny."
+  },
+  {
+    "id": "viagra-boys-cave-world",
+    "title": "Cave World",
+    "artist": "Viagra Boys",
+    "releaseDate": "2022-07-08",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Viagra Boys are a band from Stockholm led by American-born singer Sebastian Murphy, a former skateboarder covered in tattoos. Cave World is a funny, chaotic post-punk album mocking conspiracy theories, internet culture and macho men. Their live shows are known for being wild."
+  },
+  {
     "id": "horsegirl-versions-of-modern-performance",
     "title": "Versions of Modern Performance",
     "artist": "Horsegirl",
@@ -157,6 +267,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Drug Church are a band from Albany, New York, led by Patrick Kindlon, known for sarcastic, funny lyrics about everyday life. Hygiene mixes hardcore punk with catchy 1990s alternative rock. It includes \"Million Miles of Fun\" and \"Detective Lieutenant.\""
+  },
+  {
+    "id": "amyl-and-the-sniffers-comfort-to-me",
+    "title": "Comfort to Me",
+    "artist": "Amyl and the Sniffers",
+    "releaseDate": "2021-09-10",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Amyl and the Sniffers are a punk band from Melbourne, Australia, led by Amy Taylor, known for her mullet and fierce stage energy. Comfort to Me was written during lockdown and mixes pub rock and punk with lyrics about confidence, anger and love. It won an ARIA Award."
   },
   {
     "id": "turnstile-glow-on",
@@ -669,6 +789,16 @@ window.DJ_ALBUMS = [
     "history": "blink-182 formed in the suburbs of San Diego and were known for juvenile humor and catchy pop punk. Enema of the State was their first album with drummer Travis Barker. The video for \"All the Small Things\" parodied boy bands and pop stars, and \"What's My Age Again?\" showed them running naked through the streets."
   },
   {
+    "id": "spiritualized-ladies-and-gentlemen-we-are-floating-in-space",
+    "title": "Ladies and Gentlemen We Are Floating in Space",
+    "artist": "Spiritualized",
+    "releaseDate": "1997-06-16",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Spiritualized is the band of Jason Pierce, formerly of Spacemen 3. Ladies and Gentlemen We Are Floating in Space mixes space rock, gospel, free jazz and orchestras into a huge, emotional album about heartbreak. Its original packaging looked like a box of prescription pills."
+  },
+  {
     "id": "foo-fighters-the-colour-and-the-shape",
     "title": "The Colour and the Shape",
     "artist": "Foo Fighters",
@@ -699,6 +829,16 @@ window.DJ_ALBUMS = [
     "history": "Nick Cave was known for violent, dark songs, but The Boatman's Call is a quiet album of piano ballads written after the end of relationships with Brazilian journalist Viviane Carneiro and with PJ Harvey. \"Into My Arms\" is a love song that begins by doubting God's existence. He sang it at the funeral of his friend Michael Hutchence."
   },
   {
+    "id": "failure-fantastic-planet",
+    "title": "Fantastic Planet",
+    "artist": "Failure",
+    "releaseDate": "1996-08-13",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Failure are a band from Los Angeles whose music mixes heavy alternative rock with space themes and lush production. Fantastic Planet, their third album, includes \"Stuck on You\" and \"The Nurse Who Loved Me,\" later covered by A Perfect Circle. It became a cult classic."
+  },
+  {
     "id": "oasis-what-s-the-story-morning-glory",
     "title": "(What's the Story) Morning Glory?",
     "artist": "Oasis",
@@ -727,6 +867,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Yo La Tengo were formed in Hoboken, New Jersey, by the married couple Ira Kaplan and Georgia Hubley, later joined by bassist James McNew. Their name means \"I've got it\" in Spanish, from a baseball story. Electr-O-Pura mixes gentle pop songs with noisy guitar jams. The band became beloved for their decades-long consistency."
+  },
+  {
+    "id": "hum-you-d-prefer-an-astronaut",
+    "title": "You'd Prefer an Astronaut",
+    "artist": "Hum",
+    "releaseDate": "1995",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Hum are a band from Champaign, Illinois, known for crushing, heavy guitars combined with dreamy melodies and lyrics about space and science. You'd Prefer an Astronaut includes \"Stars,\" which became an alternative radio hit. They later influenced many heavy shoegaze bands."
   },
   {
     "id": "nirvana-mtv-unplugged-in-new-york",
@@ -1107,6 +1257,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Bon Jovi were a New Jersey band that had not quite broken through when they teamed up with songwriter Desmond Child, who co-wrote \"You Give Love a Bad Name\" and \"Livin' on a Prayer.\" The second song tells the story of Tommy and Gina, a working-class couple holding on through hard times. To choose the songs, the band played demos to local teenagers and let their reactions decide the track list. The original cover showed a woman in a wet T-shirt, but it was swapped for a wet garbage bag with the title written on it. The album made them one of the biggest bands in the world."
+  },
+  {
+    "id": "the-jesus-and-mary-chain-psychocandy",
+    "title": "Psychocandy",
+    "artist": "The Jesus and Mary Chain",
+    "releaseDate": "1985-11-18",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Jesus and Mary Chain are a band from East Kilbride, Scotland, led by brothers Jim and William Reid. Psychocandy, their debut album, combined sweet 1960s pop melodies with harsh guitar feedback and noise. It includes \"Just Like Honey\" and helped inspire shoegaze."
   },
   {
     "id": "the-fall-this-nation-s-saving-grace",
