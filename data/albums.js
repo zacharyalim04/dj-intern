@@ -27359,6 +27359,16 @@ window.DJ_ALBUMS = [
     "history": "Loathe are a band from Liverpool, England, who mix crushing metalcore with dreamy shoegaze inspired by Deftones. I Let It In and It Took Everything moves between brutal screams and soft ambient songs like \"Two-Way Mirror.\" It became a word-of-mouth favorite online."
   },
   {
+    "id": "thou-and-emma-ruth-rundle-may-our-chambers-be-full",
+    "title": "May Our Chambers Be Full",
+    "artist": "Thou & Emma Ruth Rundle",
+    "releaseDate": "2020",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Thou are a sludge metal band from Baton Rouge, Louisiana, and Emma Ruth Rundle is a singer-songwriter. This collaboration mixes Thou's crushing riffs with Rundle's haunting voice and grunge-style melodies. It was praised as one of the best metal albums of 2020."
+  },
+  {
     "id": "blood-incantation-hidden-history-of-the-human-race",
     "title": "Hidden History of the Human Race",
     "artist": "Blood Incantation",
@@ -27539,6 +27549,36 @@ window.DJ_ALBUMS = [
     "history": "Amenra are a Belgian band known for their intense, ritual-like live shows. Mass VI is part of a series of albums written during times of personal pain and loss. It moves from quiet, sorrowful passages to crushing, heavy sections with screamed vocals. They are central to the Church of Ra collective."
   },
   {
+    "id": "myrkur-mareridt",
+    "title": "Mareridt",
+    "artist": "Myrkur",
+    "releaseDate": "2017",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Myrkur is Amalie Bruun, a Danish musician who mixes black metal with Scandinavian folk music. Mareridt, meaning nightmare, was inspired by her own nightmares. It mixes harsh screams with beautiful, choral singing and folk instruments, and Chelsea Wolfe sings on one track."
+  },
+  {
+    "id": "chelsea-wolfe-hiss-spun",
+    "title": "Hiss Spun",
+    "artist": "Chelsea Wolfe",
+    "releaseDate": "2017",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Chelsea Wolfe is a singer-songwriter from California who mixes gothic rock, doom metal and folk. Hiss Spun, produced by Kurt Ballou of Converge, is her heaviest album, with distorted guitars and her haunting voice. It features Troy Van Leeuwen of Queens of the Stone Age."
+  },
+  {
+    "id": "leprous-malina",
+    "title": "Malina",
+    "artist": "Leprous",
+    "releaseDate": "2017",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Leprous are a progressive metal band from Norway led by singer Einar Solberg. Malina is less heavy than their earlier albums and focuses on emotional songs with Solberg's powerful voice. \"From the Flame\" and \"Stuck\" made it popular with fans of progressive music."
+  },
+  {
     "id": "khemmis-hunted",
     "title": "Hunted",
     "artist": "Khemmis",
@@ -27577,6 +27617,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Oathbreaker are a band from Ghent, Belgium, led by singer Caro Tanghe. Rheia mixes black metal and hardcore with haunting, clean singing. The opener begins with just her voice before exploding into fury. The album was praised for its emotional power and personal lyrics."
+  },
+  {
+    "id": "nails-you-will-never-be-one-of-us",
+    "title": "You Will Never Be One of Us",
+    "artist": "Nails",
+    "releaseDate": "2016",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Nails are a hardcore and grindcore band from California led by Todd Jones. You Will Never Be One of Us is short, extremely fast and violent, with heavy distortion and powerful drumming. Its songs are mostly under two minutes, and it was praised as one of the heaviest records of its year."
   },
   {
     "id": "baroness-purple",
@@ -27657,6 +27707,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Thy Art Is Murder are a deathcore band from Sydney, Australia, known for brutal breakdowns and singer CJ McMahon's deep growls. Holy War is about religion, war and violence. It reached the top five of the Australian album chart, rare for such extreme music."
+  },
+  {
+    "id": "elder-lore",
+    "title": "Lore",
+    "artist": "Elder",
+    "releaseDate": "2015",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Elder are a band from Massachusetts who mix stoner rock with progressive rock and psychedelia. Lore has long songs that move through heavy riffs, melodic guitar solos and calm passages. It was praised as one of the best stoner rock albums of the 2010s."
   },
   {
     "id": "yob-clearing-the-path-to-ascend",
@@ -27749,6 +27809,26 @@ window.DJ_ALBUMS = [
     "history": "Bring Me the Horizon started as a deathcore band from Sheffield. Before Sempiternal, singer Oli Sykes was addicted to ketamine and went to rehab, and the album is about that struggle. Keyboardist Jordan Fish joined and added electronic textures. Songs like \"Can You Feel My Heart\" and \"Shadow Moses\" made them one of the biggest bands in modern metal."
   },
   {
+    "id": "windhand-soma",
+    "title": "Soma",
+    "artist": "Windhand",
+    "releaseDate": "2013",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Windhand are a doom metal band from Richmond, Virginia, with singer Dorthia Cottrell. Soma is slow, fuzzy and hypnotic, with her voice floating over heavy riffs. Its last song lasts half an hour. It was released by Relapse and made them leaders of the new doom scene."
+  },
+  {
+    "id": "haken-the-mountain",
+    "title": "The Mountain",
+    "artist": "Haken",
+    "releaseDate": "2013",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Haken are a progressive metal band from London. The Mountain is an ambitious album about struggle and self-discovery, mixing complex metal with a cappella singing, jazz and gentle passages. Songs like \"Cockroach King\" made it a favorite of progressive metal fans."
+  },
+  {
     "id": "om-advaitic-songs",
     "title": "Advaitic Songs",
     "artist": "Om",
@@ -27807,6 +27887,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Trivium are a metal band from Orlando, Florida, led by Matt Heafy, who formed the band as a teenager. In Waves mixes thrash and metalcore with big, catchy choruses, and its title track became one of their most popular songs. Heafy later became a popular streamer."
+  },
+  {
+    "id": "liturgy-aesthethica",
+    "title": "Aesthethica",
+    "artist": "Liturgy",
+    "releaseDate": "2011",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Liturgy are a band from Brooklyn led by Haela Hunt-Hendrix, who called their style \"transcendental black metal\". Aesthethica mixes black metal's fast blast beats with minimalist repetition and long, building riffs. It divided black metal fans but was praised by critics."
+  },
+  {
+    "id": "tesseract-one",
+    "title": "One",
+    "artist": "TesseracT",
+    "releaseDate": "2011",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "TesseracT are a progressive metal band from Milton Keynes, England, and leaders of the djent scene. One, their debut, mixes complex, rhythmic guitar riffs with soaring clean vocals and atmospheric passages. It includes the six-part \"Concealing Fate\"."
   },
   {
     "id": "ghost-opus-eponymous",
@@ -27877,6 +27977,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Mastodon were from Atlanta, and Crack the Skye is a concept album combining astral travel, Russian history and Rasputin. It was dedicated to drummer Brann Dailor's sister, Skye, who died by suicide as a teenager. The progressive, emotional album became their most acclaimed."
+  },
+  {
+    "id": "karnivool-sound-awake",
+    "title": "Sound Awake",
+    "artist": "Karnivool",
+    "releaseDate": "2009",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Karnivool are a progressive rock and metal band from Perth, Australia. Sound Awake mixes heavy riffs with complex rhythms and Ian Kenny's melodic vocals. Songs like \"Simple Boy\" and \"New Day\" made it a big success in Australia, and fans compared them to Tool."
   },
   {
     "id": "amon-amarth-twilight-of-the-thunder-god",
@@ -28047,6 +28157,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Breaking Benjamin are a band from Wilkes-Barre, Pennsylvania, led by Benjamin Burnley, who has a fear of flying. Phobia mixes alternative metal with melodic choruses, and songs like \"The Diary of Jane\" became big rock radio hits. The album went platinum."
+  },
+  {
+    "id": "warning-watching-from-a-distance",
+    "title": "Watching from a Distance",
+    "artist": "Warning",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Warning were an English doom metal band led by Patrick Walker. Watching from a Distance has five long, slow songs with heavy guitars and Walker's sad, emotional vocals about lost love. It is often called one of the most moving doom metal albums."
   },
   {
     "id": "bullet-for-my-valentine-the-poison",
@@ -29659,6 +29779,16 @@ window.DJ_ALBUMS = [
     "history": "Possessed were a band from the San Francisco Bay Area, whose members were still teenagers. Seven Churches is fast, raw and dark, and its closing song, \"Death Metal\", gave the death metal genre its name. Singer Jeff Becerra later became paralyzed after a robbery, but he continued the band."
   },
   {
+    "id": "destruction-infernal-overkill",
+    "title": "Infernal Overkill",
+    "artist": "Destruction",
+    "releaseDate": "1985",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Destruction are a German thrash metal band from Lörrach, near the Swiss border. Infernal Overkill, their first full album, is fast, raw and aggressive, with Schmier's shrieked vocals. Along with Kreator and Sodom, they formed the big three of German thrash."
+  },
+  {
     "id": "mercyful-fate-don-t-break-the-oath",
     "title": "Don't Break the Oath",
     "artist": "Mercyful Fate",
@@ -29937,6 +30067,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Diamond Head were a band from Stourbridge, England, part of the New Wave of British Heavy Metal. Their first album was released in a plain white sleeve on their own label. It never sold widely, but Metallica covered several of its songs, including \"Am I Evil?\", which made the band famous among metal fans."
+  },
+  {
+    "id": "angel-witch-angel-witch",
+    "title": "Angel Witch",
+    "artist": "Angel Witch",
+    "releaseDate": "1980",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Angel Witch were a London band, part of the New Wave of British Heavy Metal, led by guitarist and singer Kevin Heybourne. Their debut, with occult themes and catchy, fast riffs, includes the title song, which became an anthem of the scene. It has a cover painting by John Martin."
   },
   {
     "id": "rainbow-rising",
