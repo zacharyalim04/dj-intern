@@ -21249,6 +21249,16 @@ window.DJ_ALBUMS = [
     "history": "Prince was an American singer and multi-instrumentalist from Minneapolis. Around the World in a Day followed his huge album Purple Rain and surprised fans with its colorful, psychedelic sound. It includes \"Raspberry Beret\" and \"Pop Life\" and reached number one in America."
   },
   {
+    "id": "stevie-wonder-in-square-circle",
+    "title": "In Square Circle",
+    "artist": "Stevie Wonder",
+    "releaseDate": "1985",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Stevie Wonder is an American singer and multi-instrumentalist from Michigan, blind since infancy. In Square Circle is a polished 1980s album made with synthesizers and drum machines. It includes \"Part-Time Lover\", a number-one hit in America, and \"Overjoyed\", and won a Grammy."
+  },
+  {
     "id": "chaka-khan-i-feel-for-you",
     "title": "I Feel for You",
     "artist": "Chaka Khan",
@@ -21467,6 +21477,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Prince was an American singer, songwriter and multi-instrumentalist from Minneapolis. Controversy, his fourth album, mixes funk, rock and new wave with lyrics about sex, religion and politics. He played almost all the instruments himself, and the title song asks listeners about the rumors and questions surrounding him."
+  },
+  {
+    "id": "marvin-gaye-in-our-lifetime",
+    "title": "In Our Lifetime",
+    "artist": "Marvin Gaye",
+    "releaseDate": "1981",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Marvin Gaye was an American soul singer from Washington, D.C. In Our Lifetime was his last album for Motown, finished while he lived in London and released without his approval. It is a concept album about good and evil, love and death, and includes \"Praise\" and \"Heavy Love Affair\"."
   },
   {
     "id": "the-isley-brothers-the-isley-brothers-go-all-the-way",
@@ -21839,6 +21859,16 @@ window.DJ_ALBUMS = [
     "history": "Earth, Wind & Fire are an American band from Chicago led by Maurice White, mixing soul, funk, jazz and African music. All 'n All was influenced by White's trip to Brazil and features Egyptian imagery on its cover. It includes \"Serpentine Fire\" and \"Fantasy\" and sold millions of copies."
   },
   {
+    "id": "al-green-the-belle-album",
+    "title": "The Belle Album",
+    "artist": "Al Green",
+    "releaseDate": "1977",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Al Green is an American soul singer from Arkansas who became a pastor in Memphis. The Belle Album was the first album he produced himself after leaving producer Willie Mitchell. He plays guitar on it, and its songs are about the pull between his love of God and earthly love."
+  },
+  {
     "id": "stevie-wonder-songs-in-the-key-of-life",
     "title": "Songs in the Key of Life",
     "artist": "Stevie Wonder",
@@ -22097,6 +22127,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Tavares were an American R&B group of five brothers from New Bedford, Massachusetts, of Cape Verdean heritage. In the City includes \"It Only Takes a Minute\", a bouncy, upbeat hit later covered by Take That. The brothers went on to have even bigger success with \"Heaven Must Be Missing an Angel\" and the disco classic \"More Than a Woman\"."
+  },
+  {
+    "id": "the-isley-brothers-the-heat-is-on",
+    "title": "The Heat Is On",
+    "artist": "The Isley Brothers",
+    "releaseDate": "1975",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Isley Brothers are an American family band from Cincinnati, Ohio, who have made music for over sixty years. The Heat Is On has one side of hard funk and one side of slow soul ballads. It includes \"Fight the Power\" and became their first number-one album in America."
   },
   {
     "id": "labelle-nightbirds",
@@ -22429,6 +22469,16 @@ window.DJ_ALBUMS = [
     "history": "Curtis Mayfield was an American singer, songwriter and guitarist from Chicago who first led the Impressions. Back to the World is a concept album about soldiers returning home from the Vietnam War to a troubled America. It mixes funk and lush strings, and includes \"Future Shock\" and \"Can't Say Nothin'\"."
   },
   {
+    "id": "roberta-flack-killing-me-softly",
+    "title": "Killing Me Softly",
+    "artist": "Roberta Flack",
+    "releaseDate": "1973",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Roberta Flack was an American singer and pianist from North Carolina. Killing Me Softly is a gentle, jazzy soul album. Its title song, \"Killing Me Softly with His Song\", spent weeks at number one in America and won the Grammy for Record of the Year."
+  },
+  {
     "id": "stevie-wonder-talking-book",
     "title": "Talking Book",
     "artist": "Stevie Wonder",
@@ -22629,6 +22679,46 @@ window.DJ_ALBUMS = [
     "history": "Stevie Wonder is an American singer and multi-instrumentalist from Michigan. Music of My Mind was the first album he made after winning full creative control from Motown, playing most of the instruments himself. It was made with synthesizer experts Malcolm Cecil and Robert Margouleff and includes \"Superwoman\"."
   },
   {
+    "id": "marvin-gaye-trouble-man",
+    "title": "Trouble Man",
+    "artist": "Marvin Gaye",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Marvin Gaye was an American soul singer from Washington, D.C. Trouble Man is the soundtrack to a crime film of the same name, and most of it is instrumental jazz-funk that he composed and produced. Its title song, one of the few with vocals, became a top-ten hit in America."
+  },
+  {
+    "id": "aretha-franklin-amazing-grace",
+    "title": "Amazing Grace",
+    "artist": "Aretha Franklin",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Aretha Franklin was an American singer known as the Queen of Soul, who grew up singing in her father's church. Amazing Grace was recorded live over two nights at a Baptist church in Los Angeles with the Rev. James Cleveland and a gospel choir. It became the best-selling live gospel album of all time."
+  },
+  {
+    "id": "donny-hathaway-live",
+    "title": "Live",
+    "artist": "Donny Hathaway",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Donny Hathaway was an American soul singer, pianist and songwriter from Chicago. Live was recorded at clubs in Los Angeles and New York, and captures the warm energy of his concerts and his audience singing along. It includes \"The Ghetto\" and a cover of Marvin Gaye's \"What's Going On\"."
+  },
+  {
+    "id": "the-temptations-all-directions",
+    "title": "All Directions",
+    "artist": "The Temptations",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Temptations are an American vocal group from Detroit who recorded for Motown. All Directions was produced by Norman Whitfield, who gave them a dark, psychedelic soul sound. It includes \"Papa Was a Rollin' Stone\", a long, moody song that reached number one in America and won Grammys."
+  },
+  {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
     "title": "There's a Riot Goin' On",
     "artist": "Sly and the Family Stone",
@@ -22807,6 +22897,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Isaac Hayes was an American singer, songwriter and producer from Tennessee who co-wrote many Stax hits with David Porter. Black Moses is a double album of long, lush, orchestral soul covers. It came with a famous fold-out cover in the shape of a cross showing Hayes in robes, and it influenced later slow-jam soul."
+  },
+  {
+    "id": "stevie-wonder-where-i-m-coming-from",
+    "title": "Where I'm Coming From",
+    "artist": "Stevie Wonder",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Stevie Wonder is an American singer, songwriter and multi-instrumentalist from Michigan. Where I'm Coming From was the first album he produced himself, written with his first wife, Syreeta Wright. It points toward his later classics with personal and political songs, and includes \"If You Really Love Me\"."
+  },
+  {
+    "id": "isaac-hayes-shaft",
+    "title": "Shaft",
+    "artist": "Isaac Hayes",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Isaac Hayes was an American singer, songwriter and composer from Tennessee who worked at Stax Records. Shaft is the soundtrack to the detective film of the same name. Its title song, with its famous wah-wah guitar, won an Oscar for Best Original Song, and it reached number one in America."
+  },
+  {
+    "id": "curtis-mayfield-roots",
+    "title": "Roots",
+    "artist": "Curtis Mayfield",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Curtis Mayfield was an American singer, songwriter and guitarist from Chicago who first led the Impressions. Roots, his second solo album, mixes soul, funk and lush orchestral arrangements with messages about Black pride and hope. It includes \"Get Down\" and \"We Got to Have Peace\"."
   },
   {
     "id": "minnie-riperton-come-to-my-garden",
@@ -23087,6 +23207,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Intruders were an American soul vocal group from Philadelphia, among the first acts produced by Kenny Gamble and Leon Huff. Cowboys to Girls includes the title song, a sweet, nostalgic song about growing up from playing cowboys to dating girls, which became a big hit and helped launch the Philadelphia soul sound."
+  },
+  {
+    "id": "aretha-franklin-aretha-now",
+    "title": "Aretha Now",
+    "artist": "Aretha Franklin",
+    "releaseDate": "1968",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Aretha Franklin was an American singer from Memphis, raised in Detroit, known as the Queen of Soul. Aretha Now, recorded with producer Jerry Wexler in New York, includes \"Think\", one of her most famous songs, and \"I Say a Little Prayer\", a hit cover of a Dionne Warwick song."
   },
   {
     "id": "aretha-franklin-i-never-loved-a-man-the-way-i-love-you",
