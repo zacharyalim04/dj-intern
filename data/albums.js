@@ -2419,6 +2419,16 @@ window.DJ_ALBUMS = [
     "history": "Let's Active were an American jangle-pop band from North Carolina, led by Mitch Easter, who also co-produced R.E.M.'s early records. Cypress was their first full album, with bright, jangly guitars, catchy melodies and careful studio layers. It is a favorite of fans of 1980s college rock."
   },
   {
+    "id": "u2-the-unforgettable-fire",
+    "title": "The Unforgettable Fire",
+    "artist": "U2",
+    "releaseDate": "1984",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "U2 are an Irish rock band from Dublin. The Unforgettable Fire was their first album produced by Brian Eno and Daniel Lanois, giving it a more atmospheric, experimental sound. It includes \"Pride (In the Name of Love)\", a tribute to Martin Luther King Jr., and \"Bad\"."
+  },
+  {
     "id": "the-police-synchronicity",
     "title": "Synchronicity",
     "artist": "The Police",
@@ -2467,6 +2477,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "R.E.M. were an American rock band from Athens, Georgia, led by singer Michael Stipe. Murmur was their debut album, with jangly guitars, mysterious, half-heard lyrics and a dreamy Southern sound. It was named album of the year by Rolling Stone and helped create college rock and American indie music."
+  },
+  {
+    "id": "u2-war",
+    "title": "War",
+    "artist": "U2",
+    "releaseDate": "1983",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "U2 are an Irish rock band from Dublin led by singer Bono and guitarist the Edge. War, their third album, is more political and aggressive than their earlier records. It includes \"Sunday Bloody Sunday\" and \"New Year's Day\" and became their first number-one album in the UK."
   },
   {
     "id": "mission-of-burma-vs",
@@ -2769,6 +2789,26 @@ window.DJ_ALBUMS = [
     "history": "38 Special were an American Southern rock band from Jacksonville, Florida, co-founded by Donnie Van Zant, brother of Lynyrd Skynyrd's Ronnie Van Zant. Wild-Eyed Southern Boys mixes Southern rock with catchy pop hooks and includes \"Hold On Loosely\", their biggest hit."
   },
   {
+    "id": "the-rolling-stones-tattoo-you",
+    "title": "Tattoo You",
+    "artist": "The Rolling Stones",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Rolling Stones are an English rock band from London led by Mick Jagger and Keith Richards. Tattoo You was largely built from unfinished songs left over from earlier sessions. It includes \"Start Me Up\", one of their best-known songs, and spent nine weeks at number one in America."
+  },
+  {
+    "id": "the-police-ghost-in-the-machine",
+    "title": "Ghost in the Machine",
+    "artist": "The Police",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Police were an English rock band from London made up of Sting, Andy Summers and Stewart Copeland. Ghost in the Machine added horns and synthesizers to their reggae-influenced rock. It includes \"Every Little Thing She Does Is Magic\" and \"Spirits in the Material World\" and reached number one in the UK."
+  },
+  {
     "id": "talking-heads-remain-in-light",
     "title": "Remain in Light",
     "artist": "Talking Heads",
@@ -2947,6 +2987,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Clash were an English punk band from London. Sandinista! is a sprawling triple album that goes far beyond punk, mixing reggae, dub, funk, gospel, jazz and early hip-hop. It was sold at a low price at the band's insistence. Its title honors the Sandinista rebels of Nicaragua."
+  },
+  {
+    "id": "bruce-springsteen-the-river",
+    "title": "The River",
+    "artist": "Bruce Springsteen",
+    "releaseDate": "1980",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bruce Springsteen is an American rock singer and songwriter from New Jersey who leads the E Street Band. The River is a double album that mixes fun bar-band rock songs with sad stories about growing up and working life. It includes \"Hungry Heart\", his first top-ten single in America."
   },
   {
     "id": "the-clash-london-calling",
@@ -3239,6 +3289,16 @@ window.DJ_ALBUMS = [
     "history": "The Cars were an American new wave band from Boston, led by singer and songwriter Ric Ocasek. Candy-O was their second album and includes \"Let's Go\", a catchy hit. Its cover was painted by Alberto Vargas, famous for his pin-up art, and the album went to number three in America."
   },
   {
+    "id": "led-zeppelin-in-through-the-out-door",
+    "title": "In Through the Out Door",
+    "artist": "Led Zeppelin",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Led Zeppelin were an English rock band from London. In Through the Out Door was their last studio album released before drummer John Bonham's death in 1980. Keyboardist John Paul Jones played a bigger role, using synthesizers, and it includes \"All My Love\" and \"Fool in the Rain\"."
+  },
+  {
     "id": "cheap-trick-cheap-trick-at-budokan",
     "title": "Cheap Trick at Budokan",
     "artist": "Cheap Trick",
@@ -3507,6 +3567,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Talking Heads were an American new wave band from New York, led by singer David Byrne. More Songs About Buildings and Food was their first album produced by Brian Eno and adds more funk and rhythm to their nervous, quirky sound. It includes their cover of Al Green's \"Take Me to the River\", their first hit."
+  },
+  {
+    "id": "ac-dc-powerage",
+    "title": "Powerage",
+    "artist": "AC/DC",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "AC/DC are an Australian rock band formed in Sydney by brothers Malcolm and Angus Young. Powerage was their first album with bassist Cliff Williams and one of their last with singer Bon Scott. Though less famous than their other albums, its tough riffs, like \"Sin City\" and \"Down Payment Blues\", are loved by many musicians."
   },
   {
     "id": "queen-news-of-the-world",
@@ -4039,6 +4109,16 @@ window.DJ_ALBUMS = [
     "history": "The Outlaws were an American Southern rock band from Tampa, Florida, famous for their three-guitar attack and country-rock harmonies. Their debut album includes \"There Goes Another Love Song\" and \"Green Grass and High Tides\", a long guitar epic that became a staple of rock radio and their live shows."
   },
   {
+    "id": "neil-young-tonight-s-the-night",
+    "title": "Tonight's the Night",
+    "artist": "Neil Young",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Neil Young is a Canadian singer-songwriter known for both gentle folk songs and loud rock. Tonight's the Night is a dark, raw album about the drug deaths of roadie Bruce Berry and Crazy Horse guitarist Danny Whitten. It was recorded in 1973 but held back for two years because of its gloomy mood."
+  },
+  {
     "id": "queen-sheer-heart-attack",
     "title": "Sheer Heart Attack",
     "artist": "Queen",
@@ -4157,6 +4237,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cockney Rebel were an English band from London led by singer Steve Harley, known for his theatrical style. The Psychomodo mixes glam rock with violin, keyboards and cabaret drama, without a lead guitarist. It includes \"Mr. Soft\" and was a hit in the UK."
+  },
+  {
+    "id": "david-bowie-diamond-dogs",
+    "title": "Diamond Dogs",
+    "artist": "David Bowie",
+    "releaseDate": "1974",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "David Bowie was an English singer and songwriter from London. Diamond Dogs grew partly out of a plan to make a musical based on George Orwell's novel Nineteen Eighty-Four. Its dark vision of a ruined future city includes \"Rebel Rebel\" and \"1984\", and Bowie played much of the lead guitar himself."
   },
   {
     "id": "the-who-quadrophenia",
@@ -4377,6 +4467,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Joe Walsh is an American guitarist and singer from Kansas, raised in Ohio and New Jersey, known for his humor and slide guitar. This was his second solo album and includes \"Rocky Mountain Way\", a big hit famous for its talk box guitar solo. He joined the Eagles a few years later."
+  },
+  {
+    "id": "david-bowie-aladdin-sane",
+    "title": "Aladdin Sane",
+    "artist": "David Bowie",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "David Bowie was an English singer and songwriter from London who constantly changed his style and image. Aladdin Sane was written mostly while touring America and was his first number-one album in the UK. Its famous cover shows him with a lightning bolt across his face, and it includes \"The Jean Genie\" and \"Drive-In Saturday\"."
   },
   {
     "id": "lou-reed-transformer",
@@ -6059,6 +6159,16 @@ window.DJ_ALBUMS = [
     "history": "Manfred Mann were an English band from London, named after their South African-born keyboard player, with Paul Jones as singer. Their debut album mixes rhythm and blues, jazz and soul covers with a tight, organ-driven sound. They soon had big hits like \"Do Wah Diddy Diddy\" and \"Pretty Flamingo\"."
   },
   {
+    "id": "the-beatles-beatles-for-sale",
+    "title": "Beatles for Sale",
+    "artist": "The Beatles",
+    "releaseDate": "1964",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Beatles were an English rock band from Liverpool. Beatles for Sale was their fourth album, recorded quickly between tours during the height of Beatlemania. It has a more tired, folk- and country-influenced mood, with songs like \"No Reply\" and \"I'm a Loser\" and covers of Chuck Berry and Buddy Holly."
+  },
+  {
     "id": "the-searchers-meet-the-searchers",
     "title": "Meet the Searchers",
     "artist": "The Searchers",
@@ -6067,6 +6177,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Searchers were an English beat group from Liverpool, part of the Merseybeat scene alongside the Beatles. Meet the Searchers was their debut album and includes \"Sweets for My Sweet\", a number-one hit in Britain. Their jangling, chiming twelve-string guitar sound later influenced the Byrds and folk rock."
+  },
+  {
+    "id": "the-beatles-with-the-beatles",
+    "title": "With the Beatles",
+    "artist": "The Beatles",
+    "releaseDate": "1963",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Beatles were an English rock band from Liverpool made up of John Lennon, Paul McCartney, George Harrison and Ringo Starr. With the Beatles was their second album, with a famous black-and-white cover photo by Robert Freeman. It includes \"All My Loving\" and Harrison's first song, \"Don't Bother Me\"."
   },
   {
     "id": "dick-dale-and-his-del-tones-surfers-choice",
