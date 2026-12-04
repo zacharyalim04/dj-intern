@@ -5909,6 +5909,16 @@ window.DJ_ALBUMS = [
     "history": "Jessie J is a singer from Essex, England, who wrote songs for Miley Cyrus and others before going solo. Her debut includes \"Price Tag\", with B.o.B, which topped the UK chart, and \"Domino\". Her powerful voice and bold, quirky style made her one of Britain's biggest new stars of 2011."
   },
   {
+    "id": "john-maus-we-must-become-the-pitiless-censors-of-ourselves",
+    "title": "We Must Become the Pitiless Censors of Ourselves",
+    "artist": "John Maus",
+    "releaseDate": "2011",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "John Maus is a musician from Minnesota who studied philosophy. This album is dark, catchy synth-pop with deep, echoing vocals, inspired by 80s music and medieval church music. Songs like \"Believer\" and \"Hey Moon\" made him a cult favorite of the indie scene."
+  },
+  {
     "id": "robyn-body-talk",
     "title": "Body Talk",
     "artist": "Robyn",
@@ -6529,6 +6539,16 @@ window.DJ_ALBUMS = [
     "history": "*NSYNC, featuring Justin Timberlake, fought a legal battle to escape their manager Lou Pearlman, who was later convicted of fraud. The album's title and puppet-string cover refer to their newfound freedom. It sold 2.4 million copies in its first week in the US, a record that stood for 15 years until Adele's 25."
   },
   {
+    "id": "craig-david-born-to-do-it",
+    "title": "Born to Do It",
+    "artist": "Craig David",
+    "releaseDate": "2000",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Craig David is a singer from Southampton, England, who rose through the UK garage scene. His debut includes \"Fill Me In\" and \"7 Days\", which mix R&B with the skipping rhythms of 2-step garage. It sold millions and made him one of the biggest British stars of the early 2000s."
+  },
+  {
     "id": "christina-aguilera-christina-aguilera",
     "title": "Christina Aguilera",
     "artist": "Christina Aguilera",
@@ -6567,6 +6587,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Dido is a singer from London. Her debut album became a huge success after Eminem sampled her song \"Thank You\" on \"Stan\". Songs like \"Here with Me\" and \"Hunter\" made it one of the best-selling albums of the early 2000s, with over 20 million copies sold."
+  },
+  {
+    "id": "jennifer-lopez-on-the-6",
+    "title": "On the 6",
+    "artist": "Jennifer Lopez",
+    "releaseDate": "1999",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jennifer Lopez was already a famous actor when she released her debut album, named after the subway line she rode from the Bronx. It mixes pop, R&B and Latin music. \"If You Had My Love\" topped the US chart, and \"Waiting for Tonight\" became a dance anthem for the new millennium."
   },
   {
     "id": "cher-believe",
@@ -6669,6 +6699,16 @@ window.DJ_ALBUMS = [
     "history": "Natalie Imbruglia is an Australian singer who first became famous as an actor in the soap opera Neighbours. Her debut album includes \"Torn\", a cover of a song by the band Ednaswap, which became a worldwide hit. It sold millions and was nominated for Grammys."
   },
   {
+    "id": "sarah-mclachlan-surfacing",
+    "title": "Surfacing",
+    "artist": "Sarah McLachlan",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Sarah McLachlan is a Canadian singer-songwriter from Halifax, Nova Scotia. Surfacing includes \"Building a Mystery\" and \"Angel\", a gentle piano ballad about addiction that became famous in TV adverts for animal charities. The same year she founded Lilith Fair, a touring festival of female artists."
+  },
+  {
     "id": "spice-girls-spice",
     "title": "Spice",
     "artist": "Spice Girls",
@@ -6699,6 +6739,16 @@ window.DJ_ALBUMS = [
     "history": "Everything but the Girl were the duo of Tracey Thorn and Ben Watt from Hull. After a remix of their song \"Missing\" became a worldwide dance hit, they changed their sound. Walking Wounded mixes Thorn's sad, cool voice with drum and bass and trip-hop beats."
   },
   {
+    "id": "celine-dion-falling-into-you",
+    "title": "Falling into You",
+    "artist": "Celine Dion",
+    "releaseDate": "1996",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Celine Dion is a singer from Quebec, Canada, famous for her powerful voice. Falling into You includes \"Because You Loved Me\" and \"It's All Coming Back to Me Now\", written by Jim Steinman. It sold over 30 million copies and won Album of the Year at the Grammys."
+  },
+  {
     "id": "dubstar-disgraceful",
     "title": "Disgraceful",
     "artist": "Dubstar",
@@ -6707,6 +6757,46 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Dubstar were a trio from Newcastle with singer Sarah Blackwood, produced by Stephen Hague, who had worked with the Pet Shop Boys. Their debut is melancholy, northern English synth-pop with dry, witty lyrics, including the hits \"Stars\" and \"Not So Manic Now\", a song based on a real local news story."
+  },
+  {
+    "id": "jewel-pieces-of-you",
+    "title": "Pieces of You",
+    "artist": "Jewel",
+    "releaseDate": "1995",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Jewel Kilcher is a singer from Alaska who lived in her van while performing in San Diego coffee shops. Her debut album, partly recorded live, includes \"Who Will Save Your Soul\", \"You Were Meant for Me\" and \"Foolish Games\". It sold over 12 million copies."
+  },
+  {
+    "id": "natalie-merchant-tigerlily",
+    "title": "Tigerlily",
+    "artist": "Natalie Merchant",
+    "releaseDate": "1995",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Natalie Merchant was the singer of 10,000 Maniacs before going solo. Tigerlily, her solo debut, includes \"Carnival\", \"Wonder\" and \"Jealousy\". Its thoughtful, folk-pop songs made it a multi-platinum hit, and \"Wonder\" is about a child with a disability who amazes everyone."
+  },
+  {
+    "id": "joan-osborne-relish",
+    "title": "Relish",
+    "artist": "Joan Osborne",
+    "releaseDate": "1995",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Joan Osborne is a singer from Kentucky who began singing blues in New York clubs. Relish includes \"One of Us\", written by Eric Bazilian, which asks what it would be like if God were an ordinary person. The song was a big hit and was nominated for several Grammys."
+  },
+  {
+    "id": "seal-seal",
+    "title": "Seal",
+    "artist": "Seal",
+    "releaseDate": "1994",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Seal is a singer from London of Nigerian and Brazilian heritage. His second album, also called Seal, was produced by Trevor Horn. It includes \"Kiss from a Rose\", which became a huge hit after it was used in the film Batman Forever and won three Grammys, including Record of the Year."
   },
   {
     "id": "bjork-debut",
@@ -6729,6 +6819,16 @@ window.DJ_ALBUMS = [
     "history": "janet. was Janet Jackson's first album after leaving her father's influence, exploring sensuality and intimacy. Its Rolling Stone cover photo, showing her topless with her husband's hands covering her chest, became famous. \"That's the Way Love Goes\" spent eight weeks at number one."
   },
   {
+    "id": "mariah-carey-music-box",
+    "title": "Music Box",
+    "artist": "Mariah Carey",
+    "releaseDate": "1993",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Mariah Carey is a singer from Long Island famous for her five-octave range and whistle notes. Music Box includes \"Dreamlover\", \"Hero\" and a cover of Badfinger's \"Without You\". It sold over 28 million copies, one of the best-selling albums ever."
+  },
+  {
     "id": "annie-lennox-diva",
     "title": "Diva",
     "artist": "Annie Lennox",
@@ -6747,6 +6847,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ace of Base are a group from Gothenburg, Sweden, formed by siblings and a friend. Happy Nation, released in America as The Sign, mixes pop with reggae rhythms. It includes \"All That She Wants\" and \"The Sign,\" and became one of the best-selling debut albums ever."
+  },
+  {
+    "id": "tori-amos-little-earthquakes",
+    "title": "Little Earthquakes",
+    "artist": "Tori Amos",
+    "releaseDate": "1992",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tori Amos is a singer and pianist from North Carolina who began studying piano at a young age. Little Earthquakes, her solo debut, is built around her piano and frank songs about religion, sexuality and her own sexual assault, in \"Me and a Gun\", sung without instruments. It made her a cult favorite."
   },
   {
     "id": "michael-jackson-dangerous",
@@ -6809,6 +6919,16 @@ window.DJ_ALBUMS = [
     "history": "Wilson Phillips were Carnie and Wendy Wilson, daughters of Brian Wilson of the Beach Boys, and Chynna Phillips, daughter of John and Michelle Phillips of the Mamas & the Papas. Their debut, full of sweet three-part harmonies, produced three number-one singles, including \"Hold On\", and became one of the best-selling albums by a female group."
   },
   {
+    "id": "sinead-o-connor-i-do-not-want-what-i-haven-t-got",
+    "title": "I Do Not Want What I Haven't Got",
+    "artist": "Sinéad O'Connor",
+    "releaseDate": "1990",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Sinéad O'Connor was an Irish singer known for her shaved head and outspoken views. Her second album includes her version of Prince's \"Nothing Compares 2 U\", with a famous video of her face in close-up as she cries. It topped charts worldwide, and she later became famous for protesting against abuse in the Catholic Church."
+  },
+  {
     "id": "the-blue-nile-hats",
     "title": "Hats",
     "artist": "The Blue Nile",
@@ -6837,6 +6957,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Like a Prayer is Madonna's most personal album, touching on her Catholic upbringing, her mother's death when she was five, and her divorce from Sean Penn. The title track's video, featuring burning crosses and a Black saint, caused outrage, and Pepsi cancelled an advertising deal with her."
+  },
+  {
+    "id": "julee-cruise-floating-into-the-night",
+    "title": "Floating into the Night",
+    "artist": "Julee Cruise",
+    "releaseDate": "1989",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Julee Cruise was a singer from Iowa who worked with director David Lynch and composer Angelo Badalamenti. Floating into the Night has dreamy, slow songs with her airy, soft voice. \"Falling\" became the theme music of the TV series Twin Peaks, in which she also appeared."
   },
   {
     "id": "roxette-look-sharp",
@@ -6897,6 +7027,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Mylène Farmer is a French-Canadian singer who became one of the biggest stars in France. Ainsi soit je... was made with composer Laurent Boutonnat and mixes dark, literary lyrics with dramatic synth-pop. Songs like \"Pourvu qu'elles soient douces\" were hits, and the album sold millions in France."
+  },
+  {
+    "id": "enya-watermark",
+    "title": "Watermark",
+    "artist": "Enya",
+    "releaseDate": "1988",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Enya is an Irish singer and musician from Donegal who was briefly part of her family's band Clannad. Watermark is built from many layers of her own voice and soft keyboards. \"Orinoco Flow\" topped the UK chart, and the album sold millions, creating a popular new style of new age pop."
   },
   {
     "id": "george-michael-faith",
@@ -7237,6 +7377,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Huey Lewis and the News were a band from San Francisco. Sports mixes rock, pop and doo-wop influences with catchy, feel-good choruses. Songs like \"I Want a New Drug\", \"The Heart of Rock & Roll\" and \"If This Is It\" made it a number-one album that sold millions."
+  },
+  {
+    "id": "virginia-astley-from-gardens-where-we-feel-secure",
+    "title": "From Gardens Where We Feel Secure",
+    "artist": "Virginia Astley",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Virginia Astley is an English musician who recorded this album of gentle instrumental music on piano and flute, mixed with recordings of the English countryside, birdsong and church bells. It follows a single summer day. It was little known at first but later became a cult favorite of ambient fans."
   },
   {
     "id": "michael-jackson-thriller",
