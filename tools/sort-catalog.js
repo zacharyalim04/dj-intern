@@ -24,7 +24,7 @@ for (const a of albums) {
   ids.add(a.id);
   if (!genres.includes(a.genre)) problems.push(`${tag}: unknown genre "${a.genre}"`);
   if (!binKeys.has(a.popularity)) problems.push(`${tag}: unknown popularity "${a.popularity}"`);
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(a.releaseDate)) problems.push(`${tag}: releaseDate must be YYYY-MM-DD`);
+  if (!/^\d{4}(-\d{2}-\d{2})?$/.test(a.releaseDate)) problems.push(`${tag}: releaseDate must be YYYY-MM-DD or YYYY`);
 }
 
 const counts = Object.fromEntries(genres.map((g) => [g, albums.filter((a) => a.genre === g).length]));
