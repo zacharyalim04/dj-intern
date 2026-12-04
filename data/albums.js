@@ -10669,6 +10669,46 @@ window.DJ_ALBUMS = [
     "history": "Ghost is led by Swedish musician Tobias Forge, who performs as a series of satanic popes and keeps the rest of the band anonymous behind masks. Skeletá introduced a new character, Papa V Perpetua, and leans into the big hooks and keyboards of 1980s arena rock. Forge described it as a more introspective record. The band's tour that year banned phones in the audience."
   },
   {
+    "id": "knocked-loose-you-won-t-go-before-you-re-supposed-to",
+    "title": "You Won't Go Before You're Supposed To",
+    "artist": "Knocked Loose",
+    "releaseDate": "2024-05-10",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Knocked Loose are a hardcore band from Oldham County, Kentucky. Their third album includes \"Suffocate,\" featuring Poppy, which earned a Grammy nomination. Their performance on The Tonight Show with Jimmy Fallon introduced their brutal sound to a wide TV audience."
+  },
+  {
+    "id": "sleep-token-take-me-back-to-eden",
+    "title": "Take Me Back to Eden",
+    "artist": "Sleep Token",
+    "releaseDate": "2023-05-19",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Sleep Token are an anonymous British band whose members wear masks and claim to worship an ancient deity called Sleep. Their leader, known only as Vessel, sings songs that mix metal with R&B, pop and electronic music. Take Me Back to Eden spread rapidly on TikTok and made them one of the fastest-rising bands in rock."
+  },
+  {
+    "id": "ghost-impera",
+    "title": "Impera",
+    "artist": "Ghost",
+    "releaseDate": "2022-03-11",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ghost are a Swedish band whose members perform in masks and robes, led by Tobias Forge in the role of a series of evil popes. Impera is a concept album about the rise and fall of empires, with songs like \"Spillways.\" Its theatrical shows and catchy songs have brought metal to a younger audience."
+  },
+  {
+    "id": "bad-omens-the-death-of-peace-of-mind",
+    "title": "The Death of Peace of Mind",
+    "artist": "Bad Omens",
+    "releaseDate": "2022-02-25",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Bad Omens are a band from Richmond, Virginia, led by singer Noah Sebastian. The Death of Peace of Mind blends metalcore with electronic music and R&B. Its title track went viral on TikTok months after release, turning the band into stars and introducing many young listeners to heavy music."
+  },
+  {
     "id": "spiritbox-eternal-blue",
     "title": "Eternal Blue",
     "artist": "Spiritbox",
@@ -10689,6 +10729,16 @@ window.DJ_ALBUMS = [
     "history": "Bell Witch are a duo from Seattle who play extremely slow funeral doom metal with bass, drums and organ. Mirror Reaper is a single song of about 83 minutes. It was made after the death of their former drummer, Adrian Guerra, in 2016, and it includes vocals he recorded before he died. It is a meditation on grief and memory."
   },
   {
+    "id": "gojira-magma",
+    "title": "Magma",
+    "artist": "Gojira",
+    "releaseDate": "2016-06-17",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gojira are a French band from the Basque coast, led by brothers Joe and Mario Duplantier, known for environmental themes. Magma was written after the death of the brothers' mother, and it is shorter and more emotional than their earlier albums. In 2024, Gojira performed at the opening ceremony of the Paris Olympics."
+  },
+  {
     "id": "bring-me-the-horizon-that-s-the-spirit",
     "title": "That's the Spirit",
     "artist": "Bring Me the Horizon",
@@ -10697,6 +10747,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Bring Me the Horizon formed in Sheffield, England, as a brutal deathcore band. Singer Oli Sykes went to rehab for ketamine addiction before the band made That's the Spirit, and keyboardist Jordan Fish helped them move toward arena rock with electronic textures. Songs like \"Throne\" and \"Drown\" brought them a far bigger audience."
+  },
+  {
+    "id": "mg-a-exercises-in-futility",
+    "title": "Exercises in Futility",
+    "artist": "Mgła",
+    "releaseDate": "2015-09-04",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mgła are a black metal band from Kraków, Poland, who perform with their faces hidden and give few interviews. Exercises in Futility is a set of six songs about nihilism and despair, with melodic, hypnotic guitar and drumming. It became one of the most praised black metal albums of the decade."
   },
   {
     "id": "ghost-meliora",
@@ -10759,6 +10819,16 @@ window.DJ_ALBUMS = [
     "history": "Sunn O))) are Stephen O'Malley and Greg Anderson, who play extremely slow, loud drones with guitars tuned very low, performing in monk-like robes and thick fog. Monoliths & Dimensions expanded their sound with a women's choir, brass, strings and the voice of Hungarian singer Attila Csihar. It brought drone metal to the attention of classical and art music fans."
   },
   {
+    "id": "mastodon-crack-the-skye",
+    "title": "Crack the Skye",
+    "artist": "Mastodon",
+    "releaseDate": "2009-03-24",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mastodon were from Atlanta, and Crack the Skye is a concept album combining astral travel, Russian history and Rasputin. It was dedicated to drummer Brann Dailor's sister, Skye, who died by suicide as a teenager. The progressive, emotional album became their most acclaimed."
+  },
+  {
     "id": "wolves-in-the-throne-room-two-hunters",
     "title": "Two Hunters",
     "artist": "Wolves in the Throne Room",
@@ -10769,6 +10839,16 @@ window.DJ_ALBUMS = [
     "history": "Wolves in the Throne Room are brothers Aaron and Nathan Weaver from Olympia, Washington, who lived on a farm and drew inspiration from the forests of the Pacific Northwest. Two Hunters mixes black metal with long, atmospheric passages and guest female vocals. Their environmental, anti-industrial outlook helped start a style called Cascadian black metal."
   },
   {
+    "id": "alcest-souvenirs-d-un-autre-monde",
+    "title": "Souvenirs d'un autre monde",
+    "artist": "Alcest",
+    "releaseDate": "2007-08-13",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Alcest is the project of French musician Neige, who said he had visions of a fairy-like other world as a child. Souvenirs d'un autre monde mixes black metal with shoegaze, creating a dreamy, wistful sound. It helped create the genre later called blackgaze, which influenced bands like Deafheaven."
+  },
+  {
     "id": "linkin-park-minutes-to-midnight",
     "title": "Minutes to Midnight",
     "artist": "Linkin Park",
@@ -10777,6 +10857,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "After two huge nu-metal albums, Linkin Park spent over a year working with producer Rick Rubin and threw away much of the material they wrote. Minutes to Midnight moves toward alternative rock and ballads, with songs about war and politics. \"What I've Done\" appeared in the first Transformers film, and \"Shadow of the Day\" showed their gentler side."
+  },
+  {
+    "id": "bullet-for-my-valentine-the-poison",
+    "title": "The Poison",
+    "artist": "Bullet for My Valentine",
+    "releaseDate": "2005-10-03",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bullet for My Valentine were a Welsh band from Bridgend who mixed metalcore with classic heavy metal guitar solos. The Poison, their debut, includes \"Tears Don't Fall\" and \"All These Things I Hate.\" They became one of the leading bands of the 2000s metalcore wave."
   },
   {
     "id": "gojira-from-mars-to-sirius",
@@ -10799,6 +10889,26 @@ window.DJ_ALBUMS = [
     "history": "Avenged Sevenfold came from Huntington Beach, California, and began as a metalcore band. For City of Evil, singer M. Shadows took vocal lessons and dropped his screaming for full singing, while guitarist Synyster Gates played elaborate, classic heavy metal solos. \"Bat Country,\" whose title comes from Fear and Loathing in Las Vegas, became their breakthrough hit."
   },
   {
+    "id": "system-of-a-down-mezmerize",
+    "title": "Mezmerize",
+    "artist": "System of a Down",
+    "releaseDate": "2005-05-17",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "System of a Down were Armenian American musicians from Los Angeles, and they often wrote about the Armenian genocide and US politics. Mezmerize, the first half of a double album completed by Hypnotize, includes \"B.Y.O.B.,\" an anti-war song, which won a Grammy. Both halves debuted at number one the same year."
+  },
+  {
+    "id": "boris-pink",
+    "title": "Pink",
+    "artist": "Boris",
+    "releaseDate": "2005",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Boris are a Japanese trio from Tokyo who mix heavy drone, stoner rock and punk. Pink, their best-known album, combines fuzzy rock songs with towering walls of guitar noise. Its release in the US on Southern Lord made them cult heroes abroad, and they later collaborated with Sunn O)))."
+  },
+  {
     "id": "isis-panopticon",
     "title": "Panopticon",
     "artist": "Isis",
@@ -10819,6 +10929,26 @@ window.DJ_ALBUMS = [
     "history": "Mastodon formed in Atlanta, and their second album is a concept album based on Herman Melville's novel Moby-Dick, which singer and bassist Troy Sanders and guitarist Brent Hinds connected to their own struggles. \"Blood and Thunder,\" with a guest appearance by Neurosis's Scott Kelly, became an anthem. The album helped make progressive sludge metal popular."
   },
   {
+    "id": "lamb-of-god-ashes-of-the-wake",
+    "title": "Ashes of the Wake",
+    "artist": "Lamb of God",
+    "releaseDate": "2004-08-31",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lamb of God were from Richmond, Virginia, and played aggressive groove metal. Ashes of the Wake was their first album on a major label and includes lyrics criticizing the Iraq War. Its title track features guest guitarists Alex Skolnick of Testament and Chris Poland of Megadeth."
+  },
+  {
+    "id": "nightwish-once",
+    "title": "Once",
+    "artist": "Nightwish",
+    "releaseDate": "2004-06-07",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nightwish were a Finnish band led by keyboardist Tuomas Holopainen, mixing heavy metal with orchestra, choirs and the operatic voice of Tarja Turunen. Once was recorded with the London Session Orchestra and includes \"Nemo,\" their biggest hit. Turunen was fired from the band by letter after the tour."
+  },
+  {
     "id": "slipknot-vol-3-the-subliminal-verses",
     "title": "Vol. 3: (The Subliminal Verses)",
     "artist": "Slipknot",
@@ -10827,6 +10957,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Slipknot are a nine-member band from Des Moines, Iowa, who perform in masks and matching jumpsuits. For their third album, they worked with producer Rick Rubin in a Los Angeles mansion once linked to Harry Houdini, which the band said was haunted. The album added melody and acoustic moments, and \"Before I Forget\" won a Grammy."
+  },
+  {
+    "id": "killswitch-engage-the-end-of-heartache",
+    "title": "The End of Heartache",
+    "artist": "Killswitch Engage",
+    "releaseDate": "2004-05-11",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Killswitch Engage were from Massachusetts and helped define metalcore, mixing screamed and clean vocals. The End of Heartache was the first album with singer Howard Jones, and its title track appeared in the film Resident Evil: Apocalypse and was nominated for a Grammy."
   },
   {
     "id": "linkin-park-meteora",
@@ -10847,6 +10987,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Amy Lee and Ben Moody met as teenagers at a youth camp in Little Rock, Arkansas, when Moody heard her playing Meat Loaf on the piano. Their label insisted on adding a male rap vocal to \"Bring Me to Life,\" sung by Paul McCoy of 12 Stones. Moody quit in the middle of the tour that followed. Fallen's gothic mix of piano, strings and heavy guitars sold millions, and the band won the Grammy for Best New Artist."
+  },
+  {
+    "id": "sleep-dopesmoker",
+    "title": "Dopesmoker",
+    "artist": "Sleep",
+    "releaseDate": "2003",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Sleep were a doom metal trio from San Jose who signed to a major label and recorded a single hour-long song about marijuana smokers on a pilgrimage. The label refused to release it, and the band broke up. The full recording was finally released in 2003 as Dopesmoker, and it became a doom metal monument."
   },
   {
     "id": "agalloch-the-mantle",
@@ -10887,6 +11037,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Converge came from the Boston area, and Jane Doe is a chaotic, emotional album about the end of singer Jacob Bannon's relationship. It mixes hardcore punk and metal with sudden time changes and harsh screaming. Bannon, a graphic artist, designed the famous cover of a pale woman's face. It became a landmark of metalcore."
+  },
+  {
+    "id": "slipknot-iowa",
+    "title": "Iowa",
+    "artist": "Slipknot",
+    "releaseDate": "2001-08-28",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Iowa, named after Slipknot's home state, is one of the heaviest albums ever to reach the top three in the US. The band said they were in a dark place during recording, with drug problems and internal conflicts. Singer Corey Taylor has said he was suicidal at the time. Songs like \"People = Shit\" and \"Left Behind\" captured that anger."
   },
   {
     "id": "tool-lateralus",
@@ -11019,6 +11179,16 @@ window.DJ_ALBUMS = [
     "history": "Korn came from Bakersfield, California, and singer Jonathan Davis wrote raw songs about childhood abuse and bullying. Follow the Leader was the album that made them stars, with \"Freak on a Leash,\" whose animated video won a Grammy. The CD starts with 12 short silent tracks, so the music begins on track 13. It helped turn nu metal into a mainstream sensation."
   },
   {
+    "id": "system-of-a-down-system-of-a-down",
+    "title": "System of a Down",
+    "artist": "System of a Down",
+    "releaseDate": "1998-06-30",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "System of a Down's debut was produced by Rick Rubin and introduced their mix of aggressive metal, Armenian folk melodies and absurd humor. Singer Serj Tankian's voice swung from operatic to manic. \"Sugar\" and \"Spiders\" made the band known, and they opened for Slayer and Metallica."
+  },
+  {
     "id": "gorguts-obscura",
     "title": "Obscura",
     "artist": "Gorguts",
@@ -11047,6 +11217,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Rammstein's second album, Sehnsucht, meaning \"longing,\" made them known outside Germany. Director David Lynch used two of their songs in his film Lost Highway. \"Du hast\" plays with the German words for \"you have\" and \"you hate,\" building to a wedding vow refused. Its booming, industrial sound became known as Neue Deutsche Härte."
+  },
+  {
+    "id": "type-o-negative-october-rust",
+    "title": "October Rust",
+    "artist": "Type O Negative",
+    "releaseDate": "1996-08-20",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Type O Negative were a Brooklyn band led by Peter Steele, a towering bassist with a deep voice who also worked for the New York City parks department. October Rust mixes gothic rock with doom metal and dark humor, including a cover of Neil Young's \"Cinnamon Girl.\" Steele died in 2010."
   },
   {
     "id": "neurosis-through-silver-in-blood",
@@ -11079,6 +11259,16 @@ window.DJ_ALBUMS = [
     "history": "Ænima is dedicated to comedian Bill Hicks, whom the band admired and who died of cancer in 1994. The title is a pun combining Carl Jung's idea of the anima with an enema. The title track imagines Los Angeles being washed into the ocean in a disaster. The album won the band a Grammy for Best Metal Performance for \"Ænema.\""
   },
   {
+    "id": "at-the-gates-slaughter-of-the-soul",
+    "title": "Slaughter of the Soul",
+    "artist": "At the Gates",
+    "releaseDate": "1995-11-14",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "At the Gates were from Gothenburg, Sweden, and Slaughter of the Soul helped define the \"Gothenburg sound\" of melodic death metal, combining fast, catchy guitar harmonies with harsh vocals. The band broke up soon after, but the album became a blueprint for metalcore bands in the US."
+  },
+  {
     "id": "death-symbolic",
     "title": "Symbolic",
     "artist": "Death",
@@ -11109,6 +11299,16 @@ window.DJ_ALBUMS = [
     "history": "Korn came from Bakersfield, California, and helped invent nu metal with seven-string guitars tuned very low and hip-hop rhythms. Singer Jonathan Davis had worked at a coroner's office, and the album deals with bullying and childhood abuse. The final track, \"Daddy,\" ends with Davis breaking down in tears, and he has rarely performed it."
   },
   {
+    "id": "kyuss-welcome-to-sky-valley",
+    "title": "Welcome to Sky Valley",
+    "artist": "Kyuss",
+    "releaseDate": "1994-06-28",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kyuss were from Palm Desert, California, where they played \"generator parties\" in the desert, powering their amps with gasoline generators. Welcome to Sky Valley is heavy, fuzzy and psychedelic, and helped define stoner rock. Guitarist Josh Homme later formed Queens of the Stone Age."
+  },
+  {
     "id": "mayhem-de-mysteriis-dom-sathanas",
     "title": "De Mysteriis Dom Sathanas",
     "artist": "Mayhem",
@@ -11117,6 +11317,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Mayhem were at the center of Norway's early black metal scene, which was linked to church burnings and violence. Their singer Dead died by suicide in 1991, and in 1993 guitarist Euronymous was murdered by Varg Vikernes, who plays bass on this album. Euronymous's family asked that Vikernes's parts be removed, but they stayed. It is considered a defining black metal record."
+  },
+  {
+    "id": "pantera-far-beyond-driven",
+    "title": "Far Beyond Driven",
+    "artist": "Pantera",
+    "releaseDate": "1994-03-22",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pantera were a Texas band who began as a glam metal group before reinventing themselves with a heavier groove metal sound. Far Beyond Driven, one of the heaviest albums ever to debut at number one in the US, includes a cover of Black Sabbath's \"Planet Caravan.\" Guitarist Dimebag Darrell was shot and killed on stage in 2004."
   },
   {
     "id": "emperor-in-the-nightside-eclipse",
@@ -11139,6 +11349,46 @@ window.DJ_ALBUMS = [
     "history": "Darkthrone were part of the early 1990s Norwegian black metal scene. By Transilvanian Hunger, the band had shrunk to a duo, and drummer Fenriz played all the instruments. Its hypnotic, deliberately raw sound, recorded on a home four-track, became a model for black metal. The album's original sleeve carried an anti-Semitic phrase that the band later apologized for."
   },
   {
+    "id": "sepultura-chaos-a-d",
+    "title": "Chaos A.D.",
+    "artist": "Sepultura",
+    "releaseDate": "1993-10-19",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sepultura were a Brazilian band from Belo Horizonte, led by brothers Max and Igor Cavalera. Chaos A.D. slowed down their thrash metal and added tribal drums and political lyrics about Brazilian prisons and social injustice, including a massacre at Carandiru prison. It paved the way for their landmark album Roots."
+  },
+  {
+    "id": "carcass-heartwork",
+    "title": "Heartwork",
+    "artist": "Carcass",
+    "releaseDate": "1993-10-18",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Carcass were from Liverpool and started out as a gory grindcore band, with lyrics full of medical terms. On Heartwork, they moved toward melodic death metal, with catchy riffs and guitar solos. Its cover features a sculpture by H.R. Giger. It influenced the melodic death metal of Sweden."
+  },
+  {
+    "id": "melvins-houdini",
+    "title": "Houdini",
+    "artist": "Melvins",
+    "releaseDate": "1993-09-21",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Melvins were a band from Montesano, Washington, led by Buzz Osborne, who introduced Kurt Cobain to punk rock. Their slow, sludgy sound influenced grunge. Houdini, their first album for a major label, was partly produced by Cobain. They have remained cult favorites, releasing dozens of albums."
+  },
+  {
+    "id": "cynic-focus",
+    "title": "Focus",
+    "artist": "Cynic",
+    "releaseDate": "1993-09-14",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cynic were a band from Miami who mixed death metal with jazz fusion and robotic, vocoder-treated vocals. Focus was so ahead of its time that many metal fans did not know what to make of it. The band broke up soon after. Two members later came out as gay, rare in metal at the time."
+  },
+  {
     "id": "rage-against-the-machine-rage-against-the-machine",
     "title": "Rage Against the Machine",
     "artist": "Rage Against the Machine",
@@ -11147,6 +11397,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Rage Against the Machine fused metal riffs with hip-hop and radical politics. Its cover is a photo of Vietnamese monk Thích Quảng Đức burning himself to death in 1963 to protest the persecution of Buddhists. Guitarist Tom Morello created DJ-like sounds with his guitar. In 2009 a fan campaign made \"Killing in the Name\" the UK's Christmas number one."
+  },
+  {
+    "id": "cannibal-corpse-tomb-of-the-mutilated",
+    "title": "Tomb of the Mutilated",
+    "artist": "Cannibal Corpse",
+    "releaseDate": "1992-09-22",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cannibal Corpse were a death metal band from Buffalo, New York, known for gory lyrics and graphic covers. Tomb of the Mutilated was banned in several countries. The band appeared in the film Ace Ventura: Pet Detective, after Jim Carrey, a fan, requested them. They became the best-selling death metal band ever."
+  },
+  {
+    "id": "megadeth-countdown-to-extinction",
+    "title": "Countdown to Extinction",
+    "artist": "Megadeth",
+    "releaseDate": "1992-07-14",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Countdown to Extinction was Megadeth's most commercial album, with shorter, catchier songs and polished production. Its title track, about the hunting of endangered animals, won an award from the Humane Society. \"Symphony of Destruction\" became a hit. It reached number two in the US."
+  },
+  {
+    "id": "dream-theater-images-and-words",
+    "title": "Images and Words",
+    "artist": "Dream Theater",
+    "releaseDate": "1992-07-07",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dream Theater were formed by students at Berklee College of Music, including guitarist John Petrucci and drummer Mike Portnoy. Images and Words was their first album with singer James LaBrie, and \"Pull Me Under\" became an unlikely MTV hit. Its complex, technical songs made them leaders of progressive metal."
   },
   {
     "id": "iron-maiden-fear-of-the-dark",
@@ -11169,6 +11449,16 @@ window.DJ_ALBUMS = [
     "history": "Pantera started as a glam metal band in Texas before reinventing themselves with a harder, groove-based sound. Vulgar Display of Power features the crushing riffs of guitarist Dimebag Darrell and the shouts of Phil Anselmo, on songs like \"Walk\" and \"Mouth for War\". The cover shows a man being punched in the face. Dimebag was shot and killed on stage in 2004."
   },
   {
+    "id": "ozzy-osbourne-no-more-tears",
+    "title": "No More Tears",
+    "artist": "Ozzy Osbourne",
+    "releaseDate": "1991-09-17",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "No More Tears was made after Ozzy Osbourne got sober. Guitarist Zakk Wylde wrote much of the music, and Lemmy of Motörhead co-wrote several songs, including \"Mama, I'm Coming Home,\" a ballad to Ozzy's wife Sharon. The title track, with its long instrumental section, became one of Ozzy's best-known songs."
+  },
+  {
     "id": "metallica-metallica",
     "title": "Metallica",
     "artist": "Metallica",
@@ -11177,6 +11467,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "For their fifth album, known as the Black Album for its all-black cover, Metallica hired producer Bob Rock and slowed down to make heavier, groovier songs with room to breathe. The long, tense sessions coincided with divorces for several members. Longtime fans accused them of selling out, but \"Enter Sandman,\" \"The Unforgiven\" and \"Nothing Else Matters\" turned Metallica into one of the biggest bands on Earth."
+  },
+  {
+    "id": "slayer-seasons-in-the-abyss",
+    "title": "Seasons in the Abyss",
+    "artist": "Slayer",
+    "releaseDate": "1990-10-09",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Seasons in the Abyss combined the speed of Slayer's Reign in Blood with the slower, heavier style of South of Heaven. It includes \"Dead Skin Mask,\" about serial killer Ed Gein, and \"War Ensemble.\" The title track's video was filmed at the pyramids in Egypt."
   },
   {
     "id": "megadeth-rust-in-peace",
@@ -11219,6 +11519,26 @@ window.DJ_ALBUMS = [
     "history": "Godflesh were Justin Broadrick, a former member of Napalm Death, and bassist G.C. Green, from Birmingham, England. They used a drum machine instead of a drummer, creating cold, mechanical, crushing music. Streetcleaner is a bleak album that helped invent industrial metal and influenced bands like Korn and Fear Factory."
   },
   {
+    "id": "motley-crue-dr-feelgood",
+    "title": "Dr. Feelgood",
+    "artist": "Mötley Crüe",
+    "releaseDate": "1989-09-01",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mötley Crüe were a Los Angeles band famous for wild excess. Bassist Nikki Sixx nearly died of a heroin overdose in 1987, and the band got sober before recording Dr. Feelgood with producer Bob Rock. It became their only US number one album, with hits like \"Kickstart My Heart,\" inspired by Sixx's overdose."
+  },
+  {
+    "id": "morbid-angel-altars-of-madness",
+    "title": "Altars of Madness",
+    "artist": "Morbid Angel",
+    "releaseDate": "1989-05-12",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Morbid Angel were a death metal band from Tampa, Florida, which became a center of the genre. Altars of Madness, their debut, combined blistering speed with complex guitar work by Trey Azagthoth. It is considered one of the most influential death metal albums ever made."
+  },
+  {
     "id": "bathory-blood-fire-death",
     "title": "Blood Fire Death",
     "artist": "Bathory",
@@ -11237,6 +11557,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "...And Justice for All was Metallica's first album after bassist Cliff Burton's death, with new bassist Jason Newsted, whose bass is famously almost inaudible in the mix. The songs attack corruption, censorship and war. \"One,\" inspired by Dalton Trumbo's novel Johnny Got His Gun about a badly wounded soldier, was Metallica's first music video and won a Grammy."
+  },
+  {
+    "id": "voivod-dimension-hatross",
+    "title": "Dimension Hatröss",
+    "artist": "Voivod",
+    "releaseDate": "1988-06-13",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Voivod were a band from Jonquière, Quebec, who mixed thrash metal with progressive rock and science fiction. Dimension Hatröss is a concept album about a scientist who creates a universe in his lab. Drummer Away drew the band's artwork. Guitarist Piggy's unusual chords inspired many experimental metal musicians."
+  },
+  {
+    "id": "napalm-death-scum",
+    "title": "Scum",
+    "artist": "Napalm Death",
+    "releaseDate": "1987-07-01",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Napalm Death formed in Birmingham, England, and invented grindcore, an extreme mix of hardcore punk and metal with very short songs and blast beats. Scum includes \"You Suffer,\" which lasts about one second and is listed by Guinness as the shortest song ever recorded. Its lyrics attacked capitalism and racism."
+  },
+  {
+    "id": "king-diamond-abigail",
+    "title": "Abigail",
+    "artist": "King Diamond",
+    "releaseDate": "1987-06-23",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "After Mercyful Fate split, King Diamond started his own band. Abigail is a horror concept album set in 1845, about a couple who move into a mansion and are haunted by the ghost of a stillborn child. Its theatrical storytelling and falsetto vocals made it a landmark of horror metal."
   },
   {
     "id": "anthrax-among-the-living",
@@ -11259,6 +11609,16 @@ window.DJ_ALBUMS = [
     "history": "Slayer signed with Rick Rubin's Def Jam label, home to rappers like the Beastie Boys, and Rubin gave the thrash band a clean, punishing sound. Reign in Blood blasts through ten songs in under 29 minutes. Its opener, \"Angel of Death,\" describes the crimes of Nazi doctor Josef Mengele, which led to accusations of Nazi sympathy that the band denied. Columbia refused to distribute it."
   },
   {
+    "id": "megadeth-peace-sells-but-who-s-buying",
+    "title": "Peace Sells... but Who's Buying?",
+    "artist": "Megadeth",
+    "releaseDate": "1986-09-19",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dave Mustaine formed Megadeth after being fired from Metallica in 1983, determined to play faster and heavier. Peace Sells... but Who's Buying? mixes thrash metal with political lyrics. The title track's bass line was used as the theme of MTV News. The cover shows the band's skeletal mascot, Vic Rattlehead, in front of the United Nations building."
+  },
+  {
     "id": "candlemass-epicus-doomicus-metallicus",
     "title": "Epicus Doomicus Metallicus",
     "artist": "Candlemass",
@@ -11279,6 +11639,16 @@ window.DJ_ALBUMS = [
     "history": "Metallica's third album is about control: by drugs in the title track, by war, by religion and by the people in power. It was recorded in Copenhagen, Denmark, with producer Flemming Rasmussen. Six months after its release, bassist Cliff Burton was killed when the band's tour bus crashed in Sweden. In 2022, \"Master of Puppets\" was featured in Stranger Things, and a new generation discovered it."
   },
   {
+    "id": "saint-vitus-born-too-late",
+    "title": "Born Too Late",
+    "artist": "Saint Vitus",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Saint Vitus were a doom metal band from Los Angeles who played slow, Black Sabbath-style riffs at a time when metal was getting faster. Born Too Late was their first album with singer Scott \"Wino\" Weinrich, and its title track became an anthem for outsiders who felt they belonged to another era."
+  },
+  {
     "id": "celtic-frost-to-mega-therion",
     "title": "To Mega Therion",
     "artist": "Celtic Frost",
@@ -11287,6 +11657,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Celtic Frost were a Swiss band led by Tom G. Warrior, who had previously played in the crude band Hellhammer. To Mega Therion features a cover by Swiss artist H.R. Giger, who designed the creature in the film Alien, and adds French horn and timpani to dark, heavy metal. It influenced death metal and black metal."
+  },
+  {
+    "id": "pentagram-relentless",
+    "title": "Relentless",
+    "artist": "Pentagram",
+    "releaseDate": "1985",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pentagram were formed in Virginia in 1971 by singer Bobby Liebling and were among the first American doom metal bands, but they struggled for years without releasing an album. Relentless, their first, finally came out in 1985. Liebling's long battle with addiction was shown in the documentary Last Days Here."
   },
   {
     "id": "iron-maiden-powerslave",
@@ -11309,6 +11689,16 @@ window.DJ_ALBUMS = [
     "history": "Ride the Lightning was recorded in Copenhagen when Metallica were young and broke. They expanded their thrash sound with acoustic guitars and longer songs. \"Fade to Black\" was written after their gear was stolen and is one of the first metal ballads about suicide. \"For Whom the Bell Tolls\" takes its title from Ernest Hemingway's novel about the Spanish Civil War."
   },
   {
+    "id": "mercyful-fate-melissa",
+    "title": "Melissa",
+    "artist": "Mercyful Fate",
+    "releaseDate": "1983-10-30",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mercyful Fate were a Danish band led by King Diamond, who wore black and white face paint and sang in a dramatic falsetto. Melissa, their debut album, is full of occult themes and complex twin-guitar riffs. Metallica later recorded a medley of their songs, and the band influenced black metal."
+  },
+  {
     "id": "metallica-kill-em-all",
     "title": "Kill 'Em All",
     "artist": "Metallica",
@@ -11329,6 +11719,26 @@ window.DJ_ALBUMS = [
     "history": "Ronnie James Dio sang with Rainbow and Black Sabbath before starting his own band. Holy Diver is full of fantasy imagery of dragons, rainbows and demons, delivered in his powerful voice. Dio popularized the \"devil horns\" hand gesture in metal, which he said he learned from his Italian grandmother as a way to ward off the evil eye."
   },
   {
+    "id": "iron-maiden-piece-of-mind",
+    "title": "Piece of Mind",
+    "artist": "Iron Maiden",
+    "releaseDate": "1983-05-16",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Piece of Mind was Iron Maiden's first album with drummer Nicko McBrain. It includes \"The Trooper,\" about the Charge of the Light Brigade in the Crimean War, and songs inspired by the films Where Eagles Dare and Quest for Fire and Frank Herbert's novel Dune. The band's interest in history and literature set them apart from other metal bands."
+  },
+  {
+    "id": "judas-priest-screaming-for-vengeance",
+    "title": "Screaming for Vengeance",
+    "artist": "Judas Priest",
+    "releaseDate": "1982-07-17",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Judas Priest were from Birmingham, England, and helped create the leather-and-studs look of heavy metal. Screaming for Vengeance includes \"You've Got Another Thing Comin',\" which became their biggest American hit. Singer Rob Halford later came out as gay in 1998, a brave move in the metal world."
+  },
+  {
     "id": "iron-maiden-the-number-of-the-beast",
     "title": "The Number of the Beast",
     "artist": "Iron Maiden",
@@ -11337,6 +11747,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Number of the Beast was Iron Maiden's first album with singer Bruce Dickinson, whose operatic voice made them stars. Bassist Steve Harris wrote the title track after a nightmare he had following a late-night viewing of Damien: Omen II. Religious groups in the US accused the band of satanism and burned their records, which only boosted their fame. \"Run to the Hills\" tells of the conquest of Native Americans."
+  },
+  {
+    "id": "venom-black-metal",
+    "title": "Black Metal",
+    "artist": "Venom",
+    "releaseDate": "1982",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Venom were a band from Newcastle, England, who played raw, crude heavy metal with Satanic imagery, partly as a joke. Their second album gave a name to an entire genre, black metal. Their primitive sound and image influenced thrash bands like Metallica and the Norwegian black metal scene."
   },
   {
     "id": "motorhead-ace-of-spades",
@@ -11359,6 +11779,16 @@ window.DJ_ALBUMS = [
     "history": "After being fired from Black Sabbath for his drinking and drug use, Ozzy Osbourne was rescued by Sharon Arden, who managed him and later became his wife. He formed a new band with young guitar prodigy Randy Rhoads, whose classical-influenced playing defined songs like \"Crazy Train\" and \"Mr. Crowley.\" Rhoads was killed in a plane crash in 1982 at age 25."
   },
   {
+    "id": "black-sabbath-heaven-and-hell",
+    "title": "Heaven and Hell",
+    "artist": "Black Sabbath",
+    "releaseDate": "1980-04-25",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "After Black Sabbath fired Ozzy Osbourne in 1979, they hired Ronnie James Dio, who had sung with Rainbow. Heaven and Hell brought a more epic, melodic style to the band, and Dio popularized the \"devil horns\" hand gesture, which he said came from his Italian grandmother's sign against the evil eye."
+  },
+  {
     "id": "judas-priest-british-steel",
     "title": "British Steel",
     "artist": "Judas Priest",
@@ -11367,6 +11797,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Judas Priest recorded British Steel at Tittenhurst Park, the English country house that once belonged to John Lennon and was then owned by Ringo Starr. They used breaking glass, cutlery and other household objects as sound effects. The album's short, punchy songs, like \"Breaking the Law\" and \"Living After Midnight,\" made it their commercial breakthrough and a key record of the New Wave of British Heavy Metal."
+  },
+  {
+    "id": "iron-maiden-iron-maiden",
+    "title": "Iron Maiden",
+    "artist": "Iron Maiden",
+    "releaseDate": "1980-04-14",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Iron Maiden were founded in east London by bassist Steve Harris, who wrote most of their songs. Their debut, with singer Paul Di'Anno, mixes punk energy with galloping twin-guitar metal. Its cover introduced Eddie, the zombie mascot who appears on all of their albums. It helped launch the New Wave of British Heavy Metal."
   },
   {
     "id": "black-sabbath-master-of-reality",
