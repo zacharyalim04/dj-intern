@@ -29559,6 +29559,16 @@ window.DJ_ALBUMS = [
     "history": "The Raveonettes are a Danish rock duo from Copenhagen, made up of Sune Rose Wagner and Sharin Foo. Chain Gang of Love mixes 1950s and 1960s pop melodies and close harmonies with loud, fuzzy noise in the style of the Jesus and Mary Chain. Every song on it was written in the key of B-flat major."
   },
   {
+    "id": "the-long-winters-when-i-pretend-to-fall",
+    "title": "When I Pretend to Fall",
+    "artist": "The Long Winters",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Long Winters are an American indie rock band from Seattle led by singer and songwriter John Roderick, who had played with Harvey Danger. When I Pretend to Fall is full of catchy, witty power-pop songs with horns and strings. It includes \"Cinnamon\" and became a favorite of the Seattle indie scene."
+  },
+  {
     "id": "broken-social-scene-you-forgot-it-in-people",
     "title": "You Forgot It in People",
     "artist": "Broken Social Scene",
@@ -29637,6 +29647,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Idlewild are a Scottish rock band from Edinburgh, led by singer Roddy Woomble. They started out with noisy, punky songs and grew more melodic and literary over time. The Remote Part was their most successful album, with singles like \"American English\", and it ends with a poem read by the Scottish poet Edwin Morgan."
+  },
+  {
+    "id": "carissa-s-wierd-songs-about-leaving",
+    "title": "Songs About Leaving",
+    "artist": "Carissa's Wierd",
+    "releaseDate": "2002",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Carissa's Wierd were an American indie band from Seattle, built around Jenn Ghetto and Mat Brooke, who later co-founded Band of Horses. Their name was spelled wrong on purpose. Songs About Leaving is slow, sad and quiet, with violin, soft guitars and hushed voices, and became a cult favorite after the band split."
+  },
+  {
+    "id": "pedro-the-lion-control",
+    "title": "Control",
+    "artist": "Pedro the Lion",
+    "releaseDate": "2002",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pedro the Lion is the project of David Bazan, an American singer and songwriter from Seattle. Control is a concept album about a marriage destroyed by an affair, ending in violence, with blunt lyrics about work, money, faith and betrayal. Its heavy, dark guitar sound was louder than his earlier quiet records."
+  },
+  {
+    "id": "nada-surf-let-go",
+    "title": "Let Go",
+    "artist": "Nada Surf",
+    "releaseDate": "2002",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nada Surf are an American rock band from New York who had a 1990s hit with \"Popular\" and were then dropped by their label. Let Go was their comeback album, released independently first, with gentle, melodic songs like \"Inside of Love\" and \"Blizzard of '77\". Critics praised it and it gave them a lasting second career."
   },
   {
     "id": "the-microphones-the-glow-pt-2",
@@ -29759,6 +29799,16 @@ window.DJ_ALBUMS = [
     "history": "Les Savy Fav are a band formed at an art school in Providence, Rhode Island, famous for singer Tim Harrington's wild live shows. Go Forth, released on their own label Frenchkiss, mixes angular post-punk guitars with catchy hooks. It is a cult favorite of 2000s indie rock."
   },
   {
+    "id": "the-appleseed-cast-low-level-owl-volume-i",
+    "title": "Low Level Owl: Volume I",
+    "artist": "The Appleseed Cast",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Appleseed Cast are an American indie rock band from Lawrence, Kansas, who began as an emo band. Low Level Owl was released in two volumes and moved them toward long, atmospheric post-rock, with layered guitars, ambient interludes and soft vocals. It became an important record for emo fans exploring post-rock."
+  },
+  {
     "id": "radiohead-kid-a",
     "title": "Kid A",
     "artist": "Radiohead",
@@ -29849,6 +29899,16 @@ window.DJ_ALBUMS = [
     "history": "The Dandy Warhols are an American rock band from Portland, Oregon, led by singer Courtney Taylor-Taylor. Thirteen Tales from Urban Bohemia mixes psychedelic rock, garage rock and country. Its song \"Bohemian Like You\" became a big hit in Britain after it was used in a mobile phone advert."
   },
   {
+    "id": "death-cab-for-cutie-we-have-the-facts-and-we-re-voting-yes",
+    "title": "We Have the Facts and We're Voting Yes",
+    "artist": "Death Cab for Cutie",
+    "releaseDate": "2000",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Death Cab for Cutie are an American indie rock band from Bellingham, Washington, led by singer Ben Gibbard. We Have the Facts and We're Voting Yes was their second album, with sad, careful songs about relationships and small towns. It helped build the loyal following that later made them a major-label success."
+  },
+  {
     "id": "american-football-american-football",
     "title": "American Football",
     "artist": "American Football",
@@ -29917,6 +29977,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Beulah were a band from San Francisco led by Miles Kurosky and connected to the Elephant 6 collective. When Your Heartstrings Break mixes sunny 1960s-style pop with horns, strings and bittersweet lyrics. It is a cult favorite of late-1990s indie pop."
+  },
+  {
+    "id": "elf-power-a-dream-in-sound",
+    "title": "A Dream in Sound",
+    "artist": "Elf Power",
+    "releaseDate": "1999",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Elf Power are an American indie rock band from Athens, Georgia, part of the Elephant 6 collective alongside Neutral Milk Hotel and the Olivia Tremor Control. A Dream in Sound mixes fuzzy, catchy pop songs with psychedelic sounds and fantasy-themed lyrics. It became one of their best-known albums."
   },
   {
     "id": "silver-jews-american-water",
@@ -30167,6 +30237,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Promise Ring were a band from Milwaukee, Wisconsin, led by singer Davey von Bohlen. Nothing Feels Good, released by Jade Tree and produced by J. Robbins, mixes emo with bright, poppy guitars and wordplay. It is one of the key albums of the 1990s emo scene."
+  },
+  {
+    "id": "rainer-maria-past-worn-searching",
+    "title": "Past Worn Searching",
+    "artist": "Rainer Maria",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Rainer Maria were an American indie rock band from Madison, Wisconsin, named after the poet Rainer Maria Rilke. Past Worn Searching was their debut album, with bassist Caithlin De Marrais and guitarist Kyle Fischer trading emotional vocals over loud, tangled guitars. It is a favorite of fans of 1990s midwestern emo."
   },
   {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
@@ -30787,6 +30867,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Medicine were a band from Los Angeles led by Brad Laner, signed to Rick Rubin's label Def American. Shot Forth Self Living is extremely noisy shoegaze, with sweet vocals buried under distorted guitars. The band appeared in the film The Crow and is now a cult favorite."
+  },
+  {
+    "id": "lungfish-talking-songs-for-walking",
+    "title": "Talking Songs for Walking",
+    "artist": "Lungfish",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lungfish were an American band from Baltimore, signed to Ian MacKaye's Dischord Records. Led by singer Daniel Higgs, they played simple, repeating guitar riffs that slowly built into hypnotic grooves. Talking Songs for Walking was their second album and shows the trance-like, almost spiritual sound they became known for."
   },
   {
     "id": "my-bloody-valentine-loveless",
