@@ -48786,7 +48786,7 @@ window.DJ_ALBUMS = [
     "genre": "Metal",
     "popularity": "rising",
     "addedOn": "2026-12-04",
-    "history": "Architects are an English metalcore band from Brighton. Lost Forever // Lost Together has heavy riffs and angry lyrics about religion, politics and the environment. It was the last album with guitarist Tom Searle, who died of cancer in 2016, and is one of their most praised records."
+    "history": "Architects are an English metalcore band from Brighton. Lost Forever // Lost Together has heavy riffs and angry lyrics about religion, politics and the environment. Guitarist Tom Searle, its main songwriter, died of cancer two years later, and it remains one of their most praised records."
   },
   {
     "id": "avenged-sevenfold-hail-to-the-king",
