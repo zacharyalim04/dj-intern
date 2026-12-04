@@ -58096,7 +58096,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Eddie Santiago is a Puerto Rican salsa singer known as \"El Rey de la Salsa Romántica\". Atrevido y Diferente was his debut solo album and helped make salsa romántica, a smoother, love-focused style of salsa, very popular. It includes \"Tú Me Quemas\"."
+    "history": "Eddie Santiago is a Puerto Rican salsa singer known as \"El Rey de la Salsa Romántica\". Atrevido y Diferente was his debut solo album and helped make salsa romántica, a smoother, love-focused style of salsa, very popular across Latin America in the late 1980s."
   },
   {
     "id": "hombres-g-hombres-g",
