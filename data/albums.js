@@ -619,6 +619,16 @@ window.DJ_ALBUMS = [
     "history": "Muse's fourth album reflects singer Matt Bellamy's interest in politics, conspiracy theories and space. It mixes their bombastic rock with dance beats, Italian Western soundtracks and funk. \"Knights of Cydonia\" is named after a region of Mars, and \"Supermassive Black Hole\" became famous after it appeared in the film Twilight. \"Starlight\" turned into one of the band's most loved sing-alongs."
   },
   {
+    "id": "brand-new-the-devil-and-god-are-raging-inside-me",
+    "title": "The Devil and God Are Raging Inside Me",
+    "artist": "Brand New",
+    "releaseDate": "2006",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Brand New were a band from Long Island who began as a pop-punk group. Their third album is darker and more experimental, mixing quiet passages with loud, distorted outbursts. Songs like \"Jesus Christ\" and \"Degausser\" deal with faith, death and depression, and it became a cult classic."
+  },
+  {
     "id": "panic-at-the-disco-a-fever-you-can-t-sweat-out",
     "title": "A Fever You Can't Sweat Out",
     "artist": "Panic! at the Disco",
@@ -749,6 +759,16 @@ window.DJ_ALBUMS = [
     "history": "Les Rallizes Dénudés were a mysterious Japanese band led by Takashi Mizutani, who played extremely loud, feedback-drenched psychedelic rock and avoided official releases. Their original bassist, Moriaki Wakabayashi, took part in the 1970 hijacking of a Japan Airlines flight to North Korea. This collection of live recordings from the 1970s, released as a bootleg, became the band's best-known record."
   },
   {
+    "id": "taking-back-sunday-tell-all-your-friends",
+    "title": "Tell All Your Friends",
+    "artist": "Taking Back Sunday",
+    "releaseDate": "2002",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Taking Back Sunday are a band from Long Island. Their debut album mixes emo and pop-punk with dramatic dual vocals and bitter lyrics about friendship and betrayal, including a famous feud with the band Brand New. Songs like \"Cute Without the 'E' (Cut from the Team)\" became emo classics."
+  },
+  {
     "id": "the-white-stripes-white-blood-cells",
     "title": "White Blood Cells",
     "artist": "The White Stripes",
@@ -767,6 +787,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Pärson Sound were a Swedish collective led by Bo Anders Persson, who were inspired by minimalist composer Terry Riley after he visited Stockholm in 1967. They played long, droning, hypnotic jams in museums and parks. Their recordings from 1967 and 1968 were not released until 2001. The band later evolved into International Harvester and Träd, Gräs och Stenar, key names in Swedish experimental rock."
+  },
+  {
+    "id": "jimmy-eat-world-bleed-american",
+    "title": "Bleed American",
+    "artist": "Jimmy Eat World",
+    "releaseDate": "2001",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jimmy Eat World are a band from Mesa, Arizona. Bleed American was briefly retitled after the September 11 attacks. It includes \"The Middle\", an encouraging song about not fitting in, which became a big hit. It helped bring emo music into the mainstream."
   },
   {
     "id": "coldplay-parachutes",
@@ -809,6 +839,16 @@ window.DJ_ALBUMS = [
     "history": "blink-182 formed in the suburbs of San Diego and were known for juvenile humor and catchy pop punk. Enema of the State was their first album with drummer Travis Barker. The video for \"All the Small Things\" parodied boy bands and pop stars, and \"What's My Age Again?\" showed them running naked through the streets."
   },
   {
+    "id": "incubus-make-yourself",
+    "title": "Make Yourself",
+    "artist": "Incubus",
+    "releaseDate": "1999",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Incubus are a band from Calabasas, California, led by Brandon Boyd. Make Yourself moved away from their funk-metal roots to a more melodic sound. Songs like \"Drive\", an acoustic ballad about fear, and \"Pardon Me\" made it their breakthrough, and the album went double platinum."
+  },
+  {
     "id": "refused-the-shape-of-punk-to-come",
     "title": "The Shape of Punk to Come",
     "artist": "Refused",
@@ -817,6 +857,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Refused were a hardcore punk band from Umeå, Sweden. The Shape of Punk to Come mixes hardcore with jazz, electronic music and strings, and its lyrics call for revolution. The band broke up soon after it came out, but the album became hugely influential, especially the song \"New Noise\"."
+  },
+  {
+    "id": "goo-goo-dolls-dizzy-up-the-girl",
+    "title": "Dizzy Up the Girl",
+    "artist": "Goo Goo Dolls",
+    "releaseDate": "1998",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Goo Goo Dolls are a band from Buffalo, New York, who began as a punk band. Dizzy Up the Girl includes \"Iris\", a song written for the film City of Angels, which spent 18 weeks at number one on the Billboard airplay chart. The album also includes \"Slide\" and \"Black Balloon\", and it sold millions."
   },
   {
     "id": "spiritualized-ladies-and-gentlemen-we-are-floating-in-space",
@@ -859,6 +909,16 @@ window.DJ_ALBUMS = [
     "history": "Nick Cave was known for violent, dark songs, but The Boatman's Call is a quiet album of piano ballads written after the end of relationships with Brazilian journalist Viviane Carneiro and with PJ Harvey. \"Into My Arms\" is a love song that begins by doubting God's existence. He sang it at the funeral of his friend Michael Hutchence."
   },
   {
+    "id": "third-eye-blind-third-eye-blind",
+    "title": "Third Eye Blind",
+    "artist": "Third Eye Blind",
+    "releaseDate": "1997",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Third Eye Blind are a band from San Francisco led by Stephan Jenkins. Their debut includes \"Semi-Charmed Life\", a catchy song whose bright sound hides lyrics about crystal meth. It also includes \"Jumper\" and \"How's It Going to Be\", and it sold millions."
+  },
+  {
     "id": "failure-fantastic-planet",
     "title": "Fantastic Planet",
     "artist": "Failure",
@@ -867,6 +927,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Failure are a band from Los Angeles whose music mixes heavy alternative rock with space themes and lush production. Fantastic Planet, their third album, includes \"Stuck on You\" and \"The Nurse Who Loved Me,\" later covered by A Perfect Circle. It became a cult classic."
+  },
+  {
+    "id": "matchbox-twenty-yourself-or-someone-like-you",
+    "title": "Yourself or Someone Like You",
+    "artist": "Matchbox Twenty",
+    "releaseDate": "1996",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Matchbox Twenty are a band from Orlando, Florida, led by Rob Thomas. Their debut album includes \"Push\", \"3AM\" and \"Real World\", all hits on rock and pop radio. It sold millions, and Thomas later co-wrote and sang Santana's huge hit \"Smooth\"."
   },
   {
     "id": "oasis-what-s-the-story-morning-glory",
@@ -1019,6 +1089,26 @@ window.DJ_ALBUMS = [
     "history": "Drive Like Jehu were a San Diego band with Rick Froberg and John Reis, who also led Rocket from the Crypt. Yank Crime is tense and intricate, with long songs built from interlocking guitars. It influenced many post-hardcore bands, and Froberg died in 2023."
   },
   {
+    "id": "live-throwing-copper",
+    "title": "Throwing Copper",
+    "artist": "Live",
+    "releaseDate": "1994",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Live were a band from York, Pennsylvania, led by Ed Kowalczyk. Throwing Copper, produced by Jerry Harrison of Talking Heads, includes \"Lightning Crashes\", \"I Alone\" and \"Selling the Drama\". It slowly climbed to number one on the US chart and sold millions."
+  },
+  {
+    "id": "bush-sixteen-stone",
+    "title": "Sixteen Stone",
+    "artist": "Bush",
+    "releaseDate": "1994",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bush are a London band led by Gavin Rossdale. Their debut album was influenced by the grunge sound of Nirvana and Pearl Jam. It was much more successful in the US than in Britain, with hits like \"Glycerine\", \"Comedown\" and \"Machinehead\", and it sold millions."
+  },
+  {
     "id": "pearl-jam-vs",
     "title": "Vs.",
     "artist": "Pearl Jam",
@@ -1057,6 +1147,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Bikini Kill were a band from Olympia, Washington, led by Kathleen Hanna. They were central to riot grrrl, a feminist punk movement. Pussy Whipped includes \"Rebel Girl\", which became the movement's anthem. Their songs attacked sexism and sexual violence, and Hanna later formed Le Tigre."
+  },
+  {
+    "id": "counting-crows-august-and-everything-after",
+    "title": "August and Everything After",
+    "artist": "Counting Crows",
+    "releaseDate": "1993",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Counting Crows are a band from Berkeley, California, led by singer Adam Duritz. Their debut, produced by T Bone Burnett, mixes rock with folk and soul influences. \"Mr. Jones\" became a hit, about wanting to be famous, and the album sold millions."
   },
   {
     "id": "stone-temple-pilots-core",
@@ -1439,6 +1539,26 @@ window.DJ_ALBUMS = [
     "history": "Squirrel Bait were teenagers from Louisville, Kentucky, who played melodic, noisy punk influenced by Hüsker Dü. Their debut was released while some members were still in high school. Members later formed influential bands including Slint and Bastro."
   },
   {
+    "id": "john-mellencamp-scarecrow",
+    "title": "Scarecrow",
+    "artist": "John Mellencamp",
+    "releaseDate": "1985",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "John Mellencamp is a rock singer from Seymour, Indiana. Scarecrow is about the struggles of farmers and small towns in the American Midwest during the farm crisis of the 1980s. Songs like \"Small Town\" and \"R.O.C.K. in the U.S.A.\" were hits, and he helped found the Farm Aid concerts."
+  },
+  {
+    "id": "the-cult-love",
+    "title": "Love",
+    "artist": "The Cult",
+    "releaseDate": "1985",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Cult are an English band led by singer Ian Astbury and guitarist Billy Duffy. Love mixes gothic rock with psychedelic and hard rock. Its single \"She Sells Sanctuary\", with Duffy's swirling guitar, became their most famous song and is still a favorite at rock clubs."
+  },
+  {
     "id": "the-replacements-let-it-be",
     "title": "Let It Be",
     "artist": "The Replacements",
@@ -1519,6 +1639,16 @@ window.DJ_ALBUMS = [
     "history": "Hoodoo Gurus are a band from Sydney, Australia, who mix garage rock, power pop and 1960s surf music with funny lyrics about pop culture. Stoneage Romeos, their debut album, includes \"I Want You Back\" and \"Leilani.\""
   },
   {
+    "id": "bryan-adams-reckless",
+    "title": "Reckless",
+    "artist": "Bryan Adams",
+    "releaseDate": "1984",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Bryan Adams is a Canadian singer from Kingston, Ontario. Reckless includes \"Summer of '69\", \"Run to You\" and \"Heaven\", which went to number one. It became the first Canadian album to sell a million copies in Canada and sold millions worldwide."
+  },
+  {
     "id": "the-police-synchronicity",
     "title": "Synchronicity",
     "artist": "The Police",
@@ -1537,6 +1667,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "ZZ Top were a Texas blues-rock trio whose two long-bearded members became famous images, while their drummer, ironically named Frank Beard, was clean-shaven. Eliminator added synthesizers and drum machines to their boogie rock. Its videos, featuring a red 1933 Ford hot rod, made them MTV stars."
+  },
+  {
+    "id": "billy-idol-rebel-yell",
+    "title": "Rebel Yell",
+    "artist": "Billy Idol",
+    "releaseDate": "1983",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Billy Idol had been the singer of the London punk band Generation X before moving to New York. Rebel Yell, made with guitarist Steve Stevens, mixes punk attitude with hard rock and synthesizers. Its title track and \"Eyes Without a Face\" were hits on MTV, where his sneer and spiky hair became famous."
   },
   {
     "id": "mission-of-burma-vs",
@@ -2389,6 +2529,16 @@ window.DJ_ALBUMS = [
     "history": "Blue Öyster Cult are a hard rock band from Long Island, New York, known for mysterious, sci-fi and occult lyrics. Agents of Fortune includes \"(Don't Fear) The Reaper,\" which became their biggest hit and later inspired Saturday Night Live's famous \"more cowbell\" sketch."
   },
   {
+    "id": "bob-seger-and-the-silver-bullet-band-night-moves",
+    "title": "Night Moves",
+    "artist": "Bob Seger & the Silver Bullet Band",
+    "releaseDate": "1976",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bob Seger was a Detroit rocker who played for years without national success. Night Moves was his breakthrough. Its title track, a nostalgic song about teenage romance, became a big hit, and \"Mainstreet\" and \"Rock and Roll Never Forgets\" became rock radio staples."
+  },
+  {
     "id": "patti-smith-horses",
     "title": "Horses",
     "artist": "Patti Smith",
@@ -2949,6 +3099,26 @@ window.DJ_ALBUMS = [
     "history": "Free were an English blues-rock band with singer Paul Rodgers and guitarist Paul Kossoff, all still teenagers or barely out of their teens. Fire and Water includes \"All Right Now\", with its famous guitar riff, which became a worldwide hit. Rodgers later formed Bad Company and sang with Queen."
   },
   {
+    "id": "traffic-john-barleycorn-must-die",
+    "title": "John Barleycorn Must Die",
+    "artist": "Traffic",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Traffic were an English band led by Steve Winwood. This album was meant to be a Winwood solo record but became a Traffic reunion. It mixes jazz, folk and rock, and its title track is a traditional English folk song about barley being turned into beer. It was their most successful album in America."
+  },
+  {
+    "id": "mountain-climbing",
+    "title": "Climbing!",
+    "artist": "Mountain",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mountain were an American band led by guitarist Leslie West, known for his huge guitar tone, and bassist Felix Pappalardi, who had produced Cream. Climbing! includes \"Mississippi Queen\", with its famous cowbell intro and heavy riff, which became a rock radio classic."
+  },
+  {
     "id": "the-rolling-stones-let-it-bleed",
     "title": "Let It Bleed",
     "artist": "The Rolling Stones",
@@ -3229,6 +3399,46 @@ window.DJ_ALBUMS = [
     "history": "Fifty Foot Hose formed in San Francisco around Cork Marcheschi, an artist who built homemade electronic instruments and noise makers. Their only album, Cauldron, mixes psychedelic rock songs with experimental electronic collages, years before synthesizers became common in rock. It sold little at the time, but collectors later rediscovered it as an early link between psychedelia and electronic music."
   },
   {
+    "id": "small-faces-ogdens-nut-gone-flake",
+    "title": "Ogdens' Nut Gone Flake",
+    "artist": "Small Faces",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Small Faces were a London mod band led by singer Steve Marriott. Ogdens' Nut Gone Flake came in a round sleeve shaped like a tobacco tin. Its second side tells a fairy-tale story narrated by comedian Stanley Unwin in his made-up language. It topped the UK chart, and \"Lazy Sunday\" was a hit."
+  },
+  {
+    "id": "steppenwolf-steppenwolf",
+    "title": "Steppenwolf",
+    "artist": "Steppenwolf",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Steppenwolf were a band formed in Los Angeles by German-born Canadian singer John Kay. Their debut includes \"Born to Be Wild\", which used the phrase \"heavy metal thunder\" and became the biker anthem of the film Easy Rider. It also includes \"The Pusher\", a song about drug dealers."
+  },
+  {
+    "id": "iron-butterfly-in-a-gadda-da-vida",
+    "title": "In-A-Gadda-Da-Vida",
+    "artist": "Iron Butterfly",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Iron Butterfly were a band from San Diego. The title track of this album lasts 17 minutes and takes up a whole side, with a long drum solo and a heavy organ riff. Its title is said to be a slurred version of \"In the Garden of Eden\". It sold millions and helped invent hard rock."
+  },
+  {
+    "id": "big-brother-and-the-holding-company-cheap-thrills",
+    "title": "Cheap Thrills",
+    "artist": "Big Brother & the Holding Company",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Big Brother & the Holding Company were a San Francisco band whose singer was Janis Joplin. Cheap Thrills includes \"Piece of My Heart\" and \"Summertime\", and its cover was drawn by the underground cartoonist Robert Crumb. It topped the US chart for eight weeks, and Joplin left the band soon after."
+  },
+  {
     "id": "the-jimi-hendrix-experience-axis-bold-as-love",
     "title": "Axis: Bold as Love",
     "artist": "The Jimi Hendrix Experience",
@@ -3329,6 +3539,16 @@ window.DJ_ALBUMS = [
     "history": "Jefferson Airplane were a San Francisco band central to the psychedelic movement. Surrealistic Pillow was their first album with singer Grace Slick. It includes \"Somebody to Love\" and \"White Rabbit\", a song comparing drug trips to Alice in Wonderland. It became a soundtrack of the Summer of Love."
   },
   {
+    "id": "the-moody-blues-days-of-future-passed",
+    "title": "Days of Future Passed",
+    "artist": "The Moody Blues",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Moody Blues were a band from Birmingham, England. Days of Future Passed combines rock songs with orchestral music played by the London Festival Orchestra, following a single day from dawn to night. It includes \"Nights in White Satin\", and it helped create symphonic and progressive rock."
+  },
+  {
     "id": "the-beatles-revolver",
     "title": "Revolver",
     "artist": "The Beatles",
@@ -3377,6 +3597,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Music Machine were a Los Angeles garage band led by Sean Bonniwell. They dressed all in black, dyed their hair black and each wore a single black glove. Their hit \"Talk Talk\" is a short, fuzzy, angry song about alienation. They are now seen as forerunners of punk."
+  },
+  {
+    "id": "the-yardbirds-roger-the-engineer",
+    "title": "Roger the Engineer",
+    "artist": "The Yardbirds",
+    "releaseDate": "1966",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Yardbirds were an English band whose guitarists included Eric Clapton, Jeff Beck and Jimmy Page. Roger the Engineer, named after the cartoon of their sound engineer on the cover, was their only album of all-original songs. Beck's inventive guitar playing on songs like \"Over Under Sideways Down\" made it influential."
   },
   {
     "id": "the-beatles-rubber-soul",
@@ -3429,6 +3659,26 @@ window.DJ_ALBUMS = [
     "history": "A Hard Day's Night was the soundtrack to the Beatles' first film, a comedy about a day in their hectic lives. It was their first album made up entirely of songs by John Lennon and Paul McCartney. The title came from a phrase Ringo Starr used after a long day, and the album's opening chord is one of the most famous sounds in rock."
   },
   {
+    "id": "dick-dale-and-his-del-tones-surfers-choice",
+    "title": "Surfers' Choice",
+    "artist": "Dick Dale and His Del-Tones",
+    "releaseDate": "1962",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dick Dale was a guitarist from Southern California known as the King of the Surf Guitar. He played with fast, tremolo-picked notes and heavy reverb, inspired by the sound of waves and his Lebanese heritage. Surfers' Choice includes \"Misirlou\", which became famous again in the film Pulp Fiction."
+  },
+  {
+    "id": "the-ventures-walk-don-t-run",
+    "title": "Walk, Don't Run",
+    "artist": "The Ventures",
+    "releaseDate": "1960",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Ventures were a guitar band from Tacoma, Washington, who played only instrumentals. The title track, a cover of a jazz tune by Johnny Smith, became a top 5 hit. Their twangy, clean guitar sound influenced surf rock and many later guitarists, and they became especially popular in Japan."
+  },
+  {
     "id": "chuck-berry-chuck-berry-is-on-top",
     "title": "Chuck Berry Is on Top",
     "artist": "Chuck Berry",
@@ -3437,6 +3687,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Chuck Berry was a singer and guitarist from St. Louis whose guitar riffs, duck walk and clever lyrics about teenage life helped invent rock and roll. This album on Chess Records collects many of his classic singles, including \"Johnny B. Goode\", \"Maybellene\", \"Roll Over Beethoven\" and \"Carol\". Almost every rock guitarist since has learned from these songs."
+  },
+  {
+    "id": "bo-diddley-bo-diddley",
+    "title": "Bo Diddley",
+    "artist": "Bo Diddley",
+    "releaseDate": "1958",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Bo Diddley was a singer and guitarist from Mississippi who grew up in Chicago. His debut album on Chess Records collects early singles like \"Bo Diddley\" and \"I'm a Man\". His shuffling, African-influenced rhythm, known as the Bo Diddley beat, and his homemade rectangular guitar influenced the Rolling Stones, Buddy Holly and countless others."
   },
   {
     "id": "the-crickets-the-chirping-crickets",
