@@ -919,6 +919,16 @@ window.DJ_ALBUMS = [
     "history": "3 Doors Down are a band from Escatawpa, Mississippi. Their debut includes \"Kryptonite\", written by singer Brad Arnold when he was 15, which became a big hit. It also includes \"Loser\" and \"Be Like That\", and the album sold millions."
   },
   {
+    "id": "powderfinger-odyssey-number-five",
+    "title": "Odyssey Number Five",
+    "artist": "Powderfinger",
+    "releaseDate": "2000",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Powderfinger were an Australian rock band from Brisbane led by singer Bernard Fanning. Odyssey Number Five became one of the best-selling Australian albums of its time. It includes \"My Happiness\", which also became a hit in the US, and won many awards in Australia."
+  },
+  {
     "id": "red-hot-chili-peppers-californication",
     "title": "Californication",
     "artist": "Red Hot Chili Peppers",
@@ -1057,6 +1067,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Everclear are a band from Portland, Oregon, led by Art Alexakis. So Much for the Afterglow mixes catchy rock with dark lyrics about broken families. \"Father of Mine\", about Alexakis's absent father, and \"I Will Buy You a New Life\" became hits."
+  },
+  {
+    "id": "our-lady-peace-clumsy",
+    "title": "Clumsy",
+    "artist": "Our Lady Peace",
+    "releaseDate": "1997",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Our Lady Peace are a rock band from Toronto led by Raine Maida, known for his high, yelping voice. Clumsy was their biggest album and sold millions. It includes \"Superman's Dead\" and the title track, both big hits in Canada and on US rock radio."
   },
   {
     "id": "failure-fantastic-planet",
@@ -1399,6 +1419,16 @@ window.DJ_ALBUMS = [
     "history": "Toadies are a rock band from Fort Worth, Texas, led by Vaden Todd Lewis. Rubberneck is dark and twitchy, with lyrics about murder, madness and Southern gothic themes. Its single \"Possum Kingdom\", about a sinister invitation by a lake, became a hit on rock radio."
   },
   {
+    "id": "sloan-twice-removed",
+    "title": "Twice Removed",
+    "artist": "Sloan",
+    "releaseDate": "1994",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sloan are a band from Halifax, Nova Scotia, in which all four members write and sing. Twice Removed moved away from their earlier noisy sound toward catchy, Beatles-influenced power pop. Their label barely promoted it, but it is often voted one of the best Canadian albums ever."
+  },
+  {
     "id": "pearl-jam-vs",
     "title": "Vs.",
     "artist": "Pearl Jam",
@@ -1579,6 +1609,16 @@ window.DJ_ALBUMS = [
     "history": "The Lemonheads are a Boston band led by Evan Dando. It's a Shame About Ray is short and catchy, with jangly guitars and sweet melodies. Its title track and a cover of Simon & Garfunkel's \"Mrs. Robinson\", added later, became hits, and Dando became a heartthrob of 90s alternative rock."
   },
   {
+    "id": "the-tragically-hip-fully-completely",
+    "title": "Fully Completely",
+    "artist": "The Tragically Hip",
+    "releaseDate": "1992",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Tragically Hip were a rock band from Kingston, Ontario, led by poetic singer Gord Downie, and one of the most loved bands in Canada. Fully Completely includes \"Courage\" and \"Fifty Mission Cap\", about hockey player Bill Barilko. It sold over a million copies in Canada."
+  },
+  {
     "id": "u2-achtung-baby",
     "title": "Achtung Baby",
     "artist": "U2",
@@ -1687,6 +1727,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Spin Doctors are an American band from New York who came out of the jam band scene of the city's bars. Pocket Full of Kryptonite sold millions after a slow start. It includes \"Two Princes\" and \"Little Miss Can't Be Wrong\", two catchy, funky hits of the early 1990s."
+  },
+  {
+    "id": "crowded-house-woodface",
+    "title": "Woodface",
+    "artist": "Crowded House",
+    "releaseDate": "1991",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Crowded House are a band formed in Melbourne by New Zealander Neil Finn. On Woodface his brother Tim Finn joined, adding close harmonies. It includes \"Weather with You\", \"Fall at Your Feet\" and \"Four Seasons in One Day\", and was a big success in Britain and Australia."
   },
   {
     "id": "fugazi-repeater",
@@ -2039,6 +2089,16 @@ window.DJ_ALBUMS = [
     "history": "Marillion are an English progressive rock band whose singer at the time was Fish. Misplaced Childhood is a concept album about lost love and childhood. It includes \"Kayleigh\" and \"Lavender\", which were big hits in the UK, and the album reached number one."
   },
   {
+    "id": "the-outfield-play-deep",
+    "title": "Play Deep",
+    "artist": "The Outfield",
+    "releaseDate": "1985",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Outfield were an English rock band from London who were much more popular in the US than at home. Their debut Play Deep sold millions in America. It includes \"Your Love\", with its famous opening line \"Josie's on a vacation far away\", which became a classic of 1980s rock radio."
+  },
+  {
     "id": "the-replacements-let-it-be",
     "title": "Let It Be",
     "artist": "The Replacements",
@@ -2247,6 +2307,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Survivor are an American rock band from Chicago. Sylvester Stallone asked them to write a song for the film Rocky III, and \"Eye of the Tiger\", with its punchy guitar riff, spent weeks at number one and won a Grammy. It became one of the most famous workout and sports songs ever."
+  },
+  {
+    "id": "asia-asia",
+    "title": "Asia",
+    "artist": "Asia",
+    "releaseDate": "1982",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Asia were an English supergroup of singer and bassist John Wetton, guitarist Steve Howe of Yes, keyboardist Geoff Downes of the Buggles and drummer Carl Palmer. Their debut mixes progressive rock skill with short, catchy songs. It includes \"Heat of the Moment\" and was the best-selling album of 1982 in the US."
   },
   {
     "id": "journey-escape",
@@ -2527,6 +2597,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "REO Speedwagon are an American rock band from Champaign, Illinois, led by singer Kevin Cronin. Hi Infidelity spent weeks at number one in the US and sold millions. It includes the power ballad \"Keep On Loving You\", a number-one hit, and \"Take It on the Run\"."
+  },
+  {
+    "id": "cold-chisel-east",
+    "title": "East",
+    "artist": "Cold Chisel",
+    "releaseDate": "1980",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cold Chisel are an Australian rock band from Adelaide with singer Jimmy Barnes and songwriter Don Walker. East was their breakthrough album and a huge success in Australia. It includes \"Cheap Wine\" and \"Choirgirl\", and made them one of the country's biggest pub rock bands."
   },
   {
     "id": "the-clash-london-calling",
@@ -3049,6 +3129,16 @@ window.DJ_ALBUMS = [
     "history": "The Damned were a London band and the first British punk band to release a single, \"New Rose\". Their debut, produced by Nick Lowe, was the first album by a British punk band. It is fast and chaotic, and its cover shows the band covered in food after a pie fight."
   },
   {
+    "id": "the-stranglers-rattus-norvegicus",
+    "title": "Rattus Norvegicus",
+    "artist": "The Stranglers",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Stranglers are an English band from Guildford who became part of the punk scene, though they were older and more musical than most punk bands. Their debut mixes punk with Dave Greenfield's swirling keyboards. It includes \"Peaches\" and \"Hanging Around\", and was a big success in the UK."
+  },
+  {
     "id": "eagles-hotel-california",
     "title": "Hotel California",
     "artist": "Eagles",
@@ -3187,6 +3277,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Steve Miller Band were led by guitarist Steve Miller from Wisconsin. Fly Like an Eagle mixes rock and blues with synthesizers and spacey sounds. Its title track, \"Rock'n Me\" and \"Take the Money and Run\" became classic rock radio staples, and the album sold millions."
+  },
+  {
+    "id": "peter-frampton-frampton-comes-alive",
+    "title": "Frampton Comes Alive!",
+    "artist": "Peter Frampton",
+    "releaseDate": "1976",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Peter Frampton is an English guitarist and singer who first played in the band Humble Pie. Frampton Comes Alive! is a double live album that became one of the best-selling live albums ever. It includes \"Show Me the Way\" and \"Do You Feel Like We Do\", where he uses a talk box to make his guitar talk."
   },
   {
     "id": "patti-smith-horses",
@@ -3337,6 +3437,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Bad Company were a supergroup formed by Paul Rodgers and Simon Kirke from Free, Mick Ralphs from Mott the Hoople and Boz Burrell from King Crimson. Their debut was the first album on Led Zeppelin's Swan Song label. Songs like \"Can't Get Enough\" made it a number-one album in the US."
+  },
+  {
+    "id": "bachman-turner-overdrive-not-fragile",
+    "title": "Not Fragile",
+    "artist": "Bachman-Turner Overdrive",
+    "releaseDate": "1974",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bachman-Turner Overdrive were a Canadian hard rock band from Winnipeg led by Randy Bachman, formerly of The Guess Who. Not Fragile reached number one in the US. It includes \"You Ain't Seen Nothing Yet\", with its stuttering vocals, and \"Roll On Down the Highway\"."
+  },
+  {
+    "id": "sweet-desolation-boulevard",
+    "title": "Desolation Boulevard",
+    "artist": "Sweet",
+    "releaseDate": "1974",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sweet were an English glam rock band known for high vocal harmonies and heavy guitars. Desolation Boulevard includes \"The Six Teens\", and its US version added \"The Ballroom Blitz\" and \"Fox on the Run\", which became big hits in America. Their sound influenced later hard rock and metal bands."
   },
   {
     "id": "the-who-quadrophenia",
@@ -3597,6 +3717,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Wishbone Ash are an English rock band famous for their twin lead guitars, played by Andy Powell and Ted Turner. Argus mixes hard rock with folk and medieval themes about warriors and kings. Its harmonized guitar parts influenced bands like Iron Maiden and Thin Lizzy."
+  },
+  {
+    "id": "status-quo-piledriver",
+    "title": "Piledriver",
+    "artist": "Status Quo",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Status Quo are an English rock band from London known for their pounding boogie rock and denim jeans. Piledriver was their first album on Vertigo Records and set their style of simple, heavy, head-nodding rock. It includes \"Paper Plane\" and made them one of the biggest bands in Britain."
+  },
+  {
+    "id": "slade-slayed",
+    "title": "Slayed?",
+    "artist": "Slade",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Slade were an English glam rock band from Wolverhampton led by singer Noddy Holder, known for his loud voice and top hat. Slayed? reached number one in the UK. It includes \"Mama Weer All Crazee Now\" and \"Gudbuy T'Jane\", whose misspelled titles were part of the band's style."
   },
   {
     "id": "david-bowie-hunky-dory",
@@ -3959,6 +4099,16 @@ window.DJ_ALBUMS = [
     "history": "Soft Machine were an English band from Canterbury who mixed rock with jazz. Third is a double album with just four long pieces, one per side, mixing jazz improvisation, electronic tape effects and Robert Wyatt's singing on \"Moon in June\". It became their best-selling album."
   },
   {
+    "id": "the-guess-who-american-woman",
+    "title": "American Woman",
+    "artist": "The Guess Who",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Guess Who were a Canadian rock band from Winnipeg with singer Burton Cummings and guitarist Randy Bachman. American Woman includes its title track, a heavy rock song that became the first number-one hit in the US by a Canadian band, and the ballad \"No Sugar Tonight/New Mother Nature\"."
+  },
+  {
     "id": "the-rolling-stones-let-it-bleed",
     "title": "Let It Bleed",
     "artist": "The Rolling Stones",
@@ -4297,6 +4447,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Blood, Sweat & Tears are an American band from New York that mixes rock with jazz horns. Their second album, with new singer David Clayton-Thomas, reached number one and won the Grammy for Album of the Year. It includes \"Spinning Wheel\", \"You've Made Me So Very Happy\" and \"And When I Die\"."
+  },
+  {
+    "id": "the-pretty-things-s-f-sorrow",
+    "title": "S.F. Sorrow",
+    "artist": "The Pretty Things",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Pretty Things were an English band from London who started as a wild R&B group. S.F. Sorrow, recorded at Abbey Road Studios, is one of the first rock operas, telling the life story of a man named Sebastian F. Sorrow. It came out before The Who's Tommy and influenced it."
   },
   {
     "id": "the-jimi-hendrix-experience-axis-bold-as-love",
