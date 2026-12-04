@@ -5149,6 +5149,16 @@ window.DJ_ALBUMS = [
     "history": "MUNA are a Los Angeles trio of Katie Gavin, Josette Maskin and Naomi McPherson who met at the University of Southern California. Their major-label debut on RCA is dark, glossy synth-pop that describes itself as queer pop made for the dancefloor. \"I Know a Place\" became an anthem of LGBTQ safe spaces."
   },
   {
+    "id": "iu-palette",
+    "title": "Palette",
+    "artist": "IU",
+    "releaseDate": "2017",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "IU is Lee Ji-eun, a South Korean singer, songwriter and actor. Palette was written as she turned 25 and is about growing up and knowing herself better. It includes songs with G-Dragon and Oh Hyuk, and it won major Korean music awards, including Album of the Year."
+  },
+  {
     "id": "bruno-mars-24k-magic",
     "title": "24K Magic",
     "artist": "Bruno Mars",
@@ -5247,6 +5257,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Little Mix were a British girl group formed on The X Factor in 2011, the first group to win the show. Glory Days was their most successful album, reaching number one in the UK. It includes \"Shout Out to My Ex\", a cheeky breakup anthem, and \"Touch\"."
+  },
+  {
+    "id": "big-bang-made",
+    "title": "Made",
+    "artist": "Big Bang",
+    "releaseDate": "2016",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Big Bang are a South Korean boy band led by G-Dragon, who wrote and produced much of their music. Made collects singles released over the previous year, including \"Bang Bang Bang\" and \"Loser\". The singles topped Korean charts, and they helped bring K-pop to a global audience."
   },
   {
     "id": "troye-sivan-blue-neighbourhood",
@@ -5577,6 +5597,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Stromae is Paul Van Haver, a Belgian singer and producer whose stage name is \"maestro\" with the syllables swapped. Racine carrée mixes electronic dance music with sad, thoughtful lyrics about cancer, absent fathers and social media. Songs like \"Papaoutai\" and \"Formidable\" became huge hits across the French-speaking world."
+  },
+  {
+    "id": "f-x-pink-tape",
+    "title": "Pink Tape",
+    "artist": "f(x)",
+    "releaseDate": "2013",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "f(x) were a South Korean girl group known for experimental, quirky K-pop. Pink Tape, their second album, mixes electronic pop, R&B and rock. Songs like \"Rum Pum Pum Pum\" and \"Shadow\" made it critically praised, and some Western critics called it one of the best K-pop albums ever."
   },
   {
     "id": "ellie-goulding-halcyon",
@@ -6109,6 +6139,26 @@ window.DJ_ALBUMS = [
     "history": "Annie is Anne Lilia Berge Strand from Bergen, Norway. Her debut album Anniemal, made with producers Richard X and Röyksopp, includes \"Heartbeat\" and \"Chewing Gum.\" It became a favorite of music critics and helped inspire a wave of smart, independent dance-pop in the 2000s."
   },
   {
+    "id": "james-blunt-back-to-bedlam",
+    "title": "Back to Bedlam",
+    "artist": "James Blunt",
+    "releaseDate": "2004",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "James Blunt is an English singer who served in the British Army in Kosovo before becoming a musician. His debut includes \"You're Beautiful\", a soft ballad about seeing an ex on the London Underground, which topped charts worldwide. It became one of the best-selling albums of the 2000s in the UK."
+  },
+  {
+    "id": "kt-tunstall-eye-to-the-telescope",
+    "title": "Eye to the Telescope",
+    "artist": "KT Tunstall",
+    "releaseDate": "2004",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "KT Tunstall is a Scottish singer-songwriter. Her debut became a hit after she performed \"Black Horse and the Cherry Tree\" alone with a loop pedal on the TV show Later... with Jools Holland. \"Suddenly I See\" was used in the film The Devil Wears Prada."
+  },
+  {
     "id": "mandy-moore-coverage",
     "title": "Coverage",
     "artist": "Mandy Moore",
@@ -6309,6 +6359,16 @@ window.DJ_ALBUMS = [
     "history": "Britney Spears grew up in Kentwood, Louisiana, and was a Mickey Mouse Club cast member as a child. Her debut's title song was written by Max Martin and had been turned down by TLC. Spears herself came up with the idea of dressing in a school uniform for the video. The album made her the biggest new pop star of the late 1990s."
   },
   {
+    "id": "dido-no-angel",
+    "title": "No Angel",
+    "artist": "Dido",
+    "releaseDate": "1999",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Dido is a singer from London. Her debut album became a huge success after Eminem sampled her song \"Thank You\" on \"Stan\". Songs like \"Here with Me\" and \"Hunter\" made it one of the best-selling albums of the early 2000s, with over 20 million copies sold."
+  },
+  {
     "id": "cher-believe",
     "title": "Believe",
     "artist": "Cher",
@@ -6399,6 +6459,16 @@ window.DJ_ALBUMS = [
     "history": "All Saints were a British girl group, named after the street in London where their recording studio was. Their debut includes \"Never Ever\", a slow song with a spoken intro that sold over a million copies in the UK, and a cover of the Red Hot Chili Peppers' \"Under the Bridge\". They were seen as a cooler alternative to the Spice Girls."
   },
   {
+    "id": "natalie-imbruglia-left-of-the-middle",
+    "title": "Left of the Middle",
+    "artist": "Natalie Imbruglia",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Natalie Imbruglia is an Australian singer who first became famous as an actor in the soap opera Neighbours. Her debut album includes \"Torn\", a cover of a song by the band Ednaswap, which became a worldwide hit. It sold millions and was nominated for Grammys."
+  },
+  {
     "id": "spice-girls-spice",
     "title": "Spice",
     "artist": "Spice Girls",
@@ -6417,6 +6487,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Cardigans were a Swedish band led by singer Nina Persson. First Band on the Moon includes \"Lovefool,\" a sweet, catchy song that became a worldwide hit after it was used in Baz Luhrmann's film Romeo + Juliet. The album also includes a lounge cover of Black Sabbath's \"Iron Man.\""
+  },
+  {
+    "id": "everything-but-the-girl-walking-wounded",
+    "title": "Walking Wounded",
+    "artist": "Everything but the Girl",
+    "releaseDate": "1996",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Everything but the Girl were the duo of Tracey Thorn and Ben Watt from Hull. After a remix of their song \"Missing\" became a worldwide dance hit, they changed their sound. Walking Wounded mixes Thorn's sad, cool voice with drum and bass and trip-hop beats."
   },
   {
     "id": "dubstar-disgraceful",
@@ -6487,6 +6567,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Saint Etienne were music journalists Bob Stanley and Pete Wiggs, joined by singer Sarah Cracknell. Named after a French football club, their debut mixes 1960s pop, dance music and samples from old films. \"Only Love Can Break Your Heart\" turned a Neil Young song into a house track. It captured a playful, nostalgic London in the early 1990s."
+  },
+  {
+    "id": "simply-red-stars",
+    "title": "Stars",
+    "artist": "Simply Red",
+    "releaseDate": "1991",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Simply Red are a band from Manchester led by singer Mick Hucknall, known for his red hair. Stars mixes soul, pop and jazz. Songs like \"Something Got Me Started\" and \"For Your Babies\" made it the best-selling album in the UK in both 1991 and 1992."
   },
   {
     "id": "george-michael-listen-without-prejudice-vol-1",
@@ -6939,6 +7029,16 @@ window.DJ_ALBUMS = [
     "history": "Spandau Ballet were a London band that came from the New Romantic club scene. Their third album moved from synth-based music toward smooth, soulful pop. Its title track became a number one in the UK, and \"Gold\" became a famous anthem. Songwriter Gary Kemp wrote the songs."
   },
   {
+    "id": "huey-lewis-and-the-news-sports",
+    "title": "Sports",
+    "artist": "Huey Lewis and the News",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Huey Lewis and the News were a band from San Francisco. Sports mixes rock, pop and doo-wop influences with catchy, feel-good choruses. Songs like \"I Want a New Drug\", \"The Heart of Rock & Roll\" and \"If This Is It\" made it a number-one album that sold millions."
+  },
+  {
     "id": "michael-jackson-thriller",
     "title": "Thriller",
     "artist": "Michael Jackson",
@@ -7019,6 +7119,16 @@ window.DJ_ALBUMS = [
     "history": "ABC were a band from Sheffield led by singer Martin Fry. The Lexicon of Love was produced by Trevor Horn and full of lush strings and glossy production. Songs like \"Poison Arrow\" and \"The Look of Love\" are about failed romance, and the album reached number one in the UK."
   },
   {
+    "id": "dexys-midnight-runners-too-rye-ay",
+    "title": "Too-Rye-Ay",
+    "artist": "Dexys Midnight Runners",
+    "releaseDate": "1982",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dexys Midnight Runners were a band from Birmingham, England, led by Kevin Rowland. Too-Rye-Ay mixes soul with Irish folk fiddles and banjos. Its single \"Come On Eileen\" became a worldwide number one and is still played at parties and weddings."
+  },
+  {
     "id": "japan-tin-drum",
     "title": "Tin Drum",
     "artist": "Japan",
@@ -7089,6 +7199,16 @@ window.DJ_ALBUMS = [
     "history": "Orchestral Manoeuvres in the Dark, known as OMD, are a synth-pop band from the Wirral, near Liverpool. Architecture & Morality uses choral sounds from a Mellotron. It includes two songs about Joan of Arc and \"Souvenir\", which became hits, and it sold millions in Europe."
   },
   {
+    "id": "men-at-work-business-as-usual",
+    "title": "Business as Usual",
+    "artist": "Men at Work",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Men at Work were an Australian band led by Colin Hay. Their debut includes \"Down Under\", a funny, flute-filled song about Australians abroad, and \"Who Can It Be Now?\". Both topped the US chart, and the album spent 15 weeks at number one in America."
+  },
+  {
     "id": "miki-matsubara-pocket-park",
     "title": "Pocket Park",
     "artist": "Miki Matsubara",
@@ -7127,6 +7247,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "The Bee Gees were brothers Barry, Robin and Maurice Gibb. After the huge success of the Saturday Night Fever soundtrack, Spirits Having Flown continued their falsetto disco sound with \"Tragedy\" and \"Too Much Heaven,\" whose royalties they donated to UNICEF. All three singles reached number one."
+  },
+  {
+    "id": "christopher-cross-christopher-cross",
+    "title": "Christopher Cross",
+    "artist": "Christopher Cross",
+    "releaseDate": "1979",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Christopher Cross is a singer from San Antonio, Texas, with a soft, high voice. His debut album includes \"Sailing\" and \"Ride Like the Wind\", with Michael McDonald. It won five Grammys, including Album of the Year and Best New Artist, and became a classic of soft rock."
   },
   {
     "id": "kate-bush-the-kick-inside",
@@ -7169,6 +7299,16 @@ window.DJ_ALBUMS = [
     "history": "ABBA were two Swedish couples: Agnetha Fältskog and Björn Ulvaeus, and Benny Andersson and Anni-Frid Lyngstad. They became famous by winning the 1974 Eurovision Song Contest with \"Waterloo.\" Arrival includes \"Dancing Queen,\" their only US number one, and \"Knowing Me, Knowing You.\" The cover shows the band in a helicopter."
   },
   {
+    "id": "boz-scaggs-silk-degrees",
+    "title": "Silk Degrees",
+    "artist": "Boz Scaggs",
+    "releaseDate": "1976",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Boz Scaggs is a singer from Ohio who played with the Steve Miller Band. Silk Degrees mixes soft rock with soul and disco, backed by musicians who later formed Toto. Songs like \"Lowdown\" and \"Lido Shuffle\" made it a big hit, and it is a key album of what later came to be called yacht rock."
+  },
+  {
     "id": "sparks-kimono-my-house",
     "title": "Kimono My House",
     "artist": "Sparks",
@@ -7177,6 +7317,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sparks are brothers Ron and Russell Mael from Los Angeles, who found more success after moving to Britain. Ron writes witty, strange songs on keyboards with a stern face, while Russell sings in a soaring falsetto. \"This Town Ain't Big Enough for Both of Us\" became a big UK hit, and their quirky style influenced new wave and synth-pop."
+  },
+  {
+    "id": "linda-ronstadt-heart-like-a-wheel",
+    "title": "Heart Like a Wheel",
+    "artist": "Linda Ronstadt",
+    "releaseDate": "1974",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Linda Ronstadt was a singer from Tucson, Arizona, who mixed rock, pop and country. Heart Like a Wheel, produced by Peter Asher, made her a superstar. It includes \"You're No Good\", which topped the US chart, and \"When Will I Be Loved\". She became one of the best-selling female singers of the 1970s."
   },
   {
     "id": "elton-john-goodbye-yellow-brick-road",
@@ -7227,6 +7377,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Todd Rundgren played every instrument and sang every part on three of the four sides of this double album, then recorded the last side live in the studio with a band. Songs like \"I Saw the Light\" and \"Hello It's Me\" became hits. In one track he talks directly to listeners about studio sounds. It made him a pioneer of the one-man studio album."
+  },
+  {
+    "id": "carly-simon-no-secrets",
+    "title": "No Secrets",
+    "artist": "Carly Simon",
+    "releaseDate": "1972",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Carly Simon is a singer-songwriter from New York. No Secrets, produced by Richard Perry, includes \"You're So Vain\", a sharp song about a self-obsessed ex-lover. People have argued for decades about who it is about, and Mick Jagger sings backing vocals. The single and the album both reached number one in the US."
   },
   {
     "id": "serge-gainsbourg-histoire-de-melody-nelson",
