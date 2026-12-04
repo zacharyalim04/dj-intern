@@ -19589,6 +19589,16 @@ window.DJ_ALBUMS = [
     "history": "After his band and a relationship both fell apart, and after a long illness, Justin Vernon retreated to his father's hunting cabin in northern Wisconsin for the winter. Alone there, he recorded the songs that became For Emma, Forever Ago, stacking his own falsetto into a ghostly choir. The name Bon Iver comes from a misspelling of the French \"bon hiver,\" meaning good winter, a greeting he heard on the TV show Northern Exposure. He first self-released the album in 2007, and its reissue by Jagjaguwar in 2008 made the cabin story a modern folk legend."
   },
   {
+    "id": "robert-plant-and-alison-krauss-raising-sand",
+    "title": "Raising Sand",
+    "artist": "Robert Plant & Alison Krauss",
+    "releaseDate": "2007",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Robert Plant, the former singer of Led Zeppelin, and bluegrass singer and fiddler Alison Krauss came together for this album produced by T Bone Burnett. It covers old country, blues and folk songs with moody, spare arrangements. The surprising pairing won five Grammys, including Album of the Year."
+  },
+  {
     "id": "dixie-chicks-taking-the-long-way",
     "title": "Taking the Long Way",
     "artist": "Dixie Chicks",
@@ -19607,6 +19617,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Sibylle Baier was a German actress who appeared in Wim Wenders' film Alice in the Cities. In the early 1970s, she recorded gentle songs on a reel-to-reel tape recorder at home and then forgot about them as she raised a family. Decades later, her son made CDs of the tapes for relatives and passed one to J Mascis, which led to the album's release in 2006."
+  },
+  {
+    "id": "alela-diane-the-pirate-s-gospel",
+    "title": "The Pirate's Gospel",
+    "artist": "Alela Diane",
+    "releaseDate": "2006",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Alela Diane is a singer-songwriter from Nevada City, California, the same town as Joanna Newsom. Her debut was first self-released, then reissued by the Holocene label. It is simple, haunting folk sung over acoustic guitar, and her clear voice and old-fashioned style were often compared to traditional Appalachian music."
   },
   {
     "id": "carrie-underwood-some-hearts",
@@ -19647,6 +19667,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Iron & Wine is Sam Beam, a singer-songwriter from South Carolina who was teaching film in Miami when he started recording songs at home. Our Endless Numbered Days, his first album in a real studio, includes \"Naked as We Came.\" His whispery voice became his trademark."
+  },
+  {
+    "id": "devendra-banhart-rejoicing-in-the-hands",
+    "title": "Rejoicing in the Hands",
+    "artist": "Devendra Banhart",
+    "releaseDate": "2004",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Devendra Banhart grew up in Venezuela and California. Rejoicing in the Hands is gentle, homemade folk with his trembling vibrato voice and acoustic guitar. It made him a leader of the freak folk movement, and he worked with singer Vashti Bunyan, whom he admired."
   },
   {
     "id": "brad-paisley-mud-on-the-tires",
@@ -19749,6 +19779,16 @@ window.DJ_ALBUMS = [
     "history": "Alan Jackson grew up in Newnan, Georgia. Drive includes \"Where Were You (When the World Stopped Turning),\" written after the September 11 attacks, which he first performed at the Country Music Association Awards. The title song is a tribute to his father, who taught him to drive."
   },
   {
+    "id": "patty-griffin-1000-kisses",
+    "title": "1000 Kisses",
+    "artist": "Patty Griffin",
+    "releaseDate": "2002",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Patty Griffin is a singer-songwriter from Maine whose songs have been covered by the Dixie Chicks and Emmylou Harris. 1000 Kisses was recorded quickly and simply with her band. It includes original songs about relationships and a version of \"Mil Besos\". Her powerful, emotional voice made it a fan favorite."
+  },
+  {
     "id": "drive-by-truckers-southern-rock-opera",
     "title": "Southern Rock Opera",
     "artist": "Drive-By Truckers",
@@ -19777,6 +19817,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Emmylou Harris began her career singing with Gram Parsons, and after his death she carried on his vision of country rock. For decades she mostly sang other people's songs, but Red Dirt Girl was her first album of mostly original songs since The Ballad of Sally Rose in 1985. The title song tells the story of a girl from a poor Alabama town whose life goes wrong. It won a Grammy."
+  },
+  {
+    "id": "lee-ann-womack-i-hope-you-dance",
+    "title": "I Hope You Dance",
+    "artist": "Lee Ann Womack",
+    "releaseDate": "2000",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lee Ann Womack is a singer from Jacksonville, Texas. The title song of this album, sung with the band Sons of the Desert, is an inspirational ballad about taking chances in life. It was a crossover hit, became a popular graduation song and won the Country Music Association award for Song of the Year."
   },
   {
     "id": "faith-hill-breathe",
@@ -19909,6 +19959,16 @@ window.DJ_ALBUMS = [
     "history": "Pure Country is the soundtrack to a film in which George Strait starred as a country star tired of flashy arena shows. It includes \"I Cross My Heart,\" which became one of the most popular wedding songs in country music. It became Strait's best-selling album, and he went on to set records for number one hits."
   },
   {
+    "id": "mary-chapin-carpenter-come-on-come-on",
+    "title": "Come On Come On",
+    "artist": "Mary Chapin Carpenter",
+    "releaseDate": "1992",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mary Chapin Carpenter is a singer-songwriter from New Jersey who grew up partly in Tokyo. Come On Come On was her biggest album, mixing country, folk and rock. It includes \"Passionate Kisses\", written by Lucinda Williams, which won a Grammy, and \"He Thinks He'll Keep Her\", about a housewife who leaves her marriage."
+  },
+  {
     "id": "reba-mcentire-for-my-broken-heart",
     "title": "For My Broken Heart",
     "artist": "Reba McEntire",
@@ -19949,6 +20009,16 @@ window.DJ_ALBUMS = [
     "history": "Alan Jackson grew up in Newnan, Georgia, and worked in the mailroom at The Nashville Network while trying to break into music. His wife met Glen Campbell at an airport and asked for help, which led to his first record deal. Don't Rock the Jukebox is pure traditional country, a reaction against pop crossover."
   },
   {
+    "id": "trisha-yearwood-trisha-yearwood",
+    "title": "Trisha Yearwood",
+    "artist": "Trisha Yearwood",
+    "releaseDate": "1991",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Trisha Yearwood is a singer from Georgia. Her debut album includes \"She's in Love with the Boy\", which made her the first woman in country music history to have a debut single reach number one. The album sold millions, and she later married Garth Brooks."
+  },
+  {
     "id": "garth-brooks-no-fences",
     "title": "No Fences",
     "artist": "Garth Brooks",
@@ -19979,6 +20049,46 @@ window.DJ_ALBUMS = [
     "history": "Blaze Foley was a Texas songwriter who lived in poverty, sometimes sleeping in a treehouse, and decorated his clothes and boots with duct tape. He was a close friend of Townes Van Zandt. This live album was recorded at a small Austin club shortly before Foley was shot and killed in 1989. His song \"If I Could Only Fly\" was later recorded by Merle Haggard."
   },
   {
+    "id": "vince-gill-when-i-call-your-name",
+    "title": "When I Call Your Name",
+    "artist": "Vince Gill",
+    "releaseDate": "1989",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Vince Gill is a singer and guitarist from Oklahoma who had played in the band Pure Prairie League. This album made him a country star. Its title song, a sad ballad with harmony vocals by Patty Loveless, won the Country Music Association award for Single of the Year and a Grammy."
+  },
+  {
+    "id": "clint-black-killin-time",
+    "title": "Killin' Time",
+    "artist": "Clint Black",
+    "releaseDate": "1989",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Clint Black is a singer from Texas whose debut album was a huge success. It was the first debut album to have its first five singles reach number one on the country chart. Its classic honky-tonk sound, along with artists like Garth Brooks, helped begin a new boom in country music in the 1990s."
+  },
+  {
+    "id": "k-d-lang-shadowland",
+    "title": "Shadowland",
+    "artist": "k.d. lang",
+    "releaseDate": "1988",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "k.d. lang is a Canadian singer from Alberta known for her powerful, rich voice. Shadowland was produced in Nashville by Owen Bradley, who had produced Patsy Cline. Its lush, old-fashioned arrangements include a medley with country legends Loretta Lynn, Kitty Wells and Brenda Lee. It was a big step in her career."
+  },
+  {
+    "id": "rodney-crowell-diamonds-and-dirt",
+    "title": "Diamonds & Dirt",
+    "artist": "Rodney Crowell",
+    "releaseDate": "1988",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rodney Crowell is a Texas songwriter who was married to Rosanne Cash. Diamonds & Dirt was a breakthrough. It produced five number-one country hits, including \"I Couldn't Leave You If I Tried\" and a version of Harlan Howard's \"Above and Beyond\". It was a record for a country album at the time."
+  },
+  {
     "id": "dolly-parton-linda-ronstadt-and-emmylou-harris-trio",
     "title": "Trio",
     "artist": "Dolly Parton, Linda Ronstadt & Emmylou Harris",
@@ -19987,6 +20097,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Dolly Parton, Linda Ronstadt and Emmylou Harris were friends who had tried to record together for a decade, but busy schedules and label disputes kept getting in the way. When Trio finally came out, their close three-part harmonies on old folk and country songs made it a big success. It won a Grammy, and they released a second album years later."
+  },
+  {
+    "id": "lyle-lovett-pontiac",
+    "title": "Pontiac",
+    "artist": "Lyle Lovett",
+    "releaseDate": "1987",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lyle Lovett is a Texas singer-songwriter known for mixing country with jazz, swing, folk and gospel, and for his dry humor. Pontiac includes \"If I Had a Boat\", a whimsical song about riding a pony on a boat, and darker songs about death and love. It made him popular with critics and audiences outside country music."
   },
   {
     "id": "randy-travis-storms-of-life",
@@ -20009,6 +20129,16 @@ window.DJ_ALBUMS = [
     "history": "Steve Earle grew up in Texas, ran away from home as a teen to follow Townes Van Zandt, and spent years as a Nashville songwriter. Guitar Town brought rock and roll energy and working-class stories to country, and it became an early landmark of what was later called Americana."
   },
   {
+    "id": "dwight-yoakam-guitars-cadillacs-etc-etc",
+    "title": "Guitars, Cadillacs, Etc., Etc.",
+    "artist": "Dwight Yoakam",
+    "releaseDate": "1986",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dwight Yoakam is a singer from Kentucky who couldn't break into Nashville and instead played the punk and rock clubs of Los Angeles. His debut brought back the twangy Bakersfield sound of Buck Owens. His cover of Johnny Horton's \"Honky Tonk Man\" was a hit, and his tight jeans and cowboy hat became his image."
+  },
+  {
     "id": "emmylou-harris-the-ballad-of-sally-rose",
     "title": "The Ballad of Sally Rose",
     "artist": "Emmylou Harris",
@@ -20019,6 +20149,16 @@ window.DJ_ALBUMS = [
     "history": "The Ballad of Sally Rose is a concept album about a singer who falls in love with an older musician who dies, loosely based on Emmylou Harris's own relationship with Gram Parsons. It was the first album she wrote herself, co-writing songs with her husband Paul Kennerley. It sold poorly but is admired as a personal, ambitious work."
   },
   {
+    "id": "the-highwaymen-highwayman",
+    "title": "Highwayman",
+    "artist": "The Highwaymen",
+    "releaseDate": "1985",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Highwaymen were a supergroup of country legends Johnny Cash, Willie Nelson, Waylon Jennings and Kris Kristofferson. Their first album's title song, written by Jimmy Webb, tells of a soul reborn as a highwayman, a sailor, a builder and a starship pilot. It reached number one on the country chart."
+  },
+  {
     "id": "george-jones-i-am-what-i-am",
     "title": "I Am What I Am",
     "artist": "George Jones",
@@ -20027,6 +20167,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "George Jones was considered by many the greatest country singer, but he struggled with alcohol, and his habit of missing concerts gave him the nickname \"No Show Jones.\" I Am What I Am includes \"He Stopped Loving Her Today,\" about a man whose love ends only when he dies, often named the greatest country song ever."
+  },
+  {
+    "id": "nic-jones-penguin-eggs",
+    "title": "Penguin Eggs",
+    "artist": "Nic Jones",
+    "releaseDate": "1980",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Nic Jones was an English folk singer and guitarist known for his percussive, inventive playing. Penguin Eggs, an album of traditional songs, is seen as one of the best English folk records. In 1982 he was badly injured in a car crash and could no longer play, which made the album even more treasured."
   },
   {
     "id": "kenny-rogers-the-gambler",
@@ -20119,6 +20269,16 @@ window.DJ_ALBUMS = [
     "history": "Joan Baez is a folk singer and activist from New York who sang at the 1963 March on Washington. Diamonds & Rust mixes folk with pop and jazz, and its title track is a bittersweet song about her past romance with Bob Dylan. It became one of her best-selling albums."
   },
   {
+    "id": "jessi-colter-i-m-jessi-colter",
+    "title": "I'm Jessi Colter",
+    "artist": "Jessi Colter",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jessi Colter was a singer, pianist and songwriter from Arizona, married to outlaw country star Waylon Jennings. Her major-label debut includes \"I'm Not Lisa\", a heartbreaking ballad that became a number-one country hit. She was the only woman on the famous 1976 outlaw country album Wanted! The Outlaws."
+  },
+  {
     "id": "dolly-parton-jolene",
     "title": "Jolene",
     "artist": "Dolly Parton",
@@ -20167,6 +20327,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Richard Thompson was the guitarist of Fairport Convention, and he made this album with his wife, singer Linda Thompson. It mixes English folk with rock, and the songs are bleak and witty, about working people and nights out. It sold poorly but became one of the most acclaimed British folk-rock albums."
+  },
+  {
+    "id": "gene-clark-no-other",
+    "title": "No Other",
+    "artist": "Gene Clark",
+    "releaseDate": "1974",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gene Clark was a founding member of the Byrds who wrote several of their early hits. No Other, his solo album, was lavishly produced by Thomas Jefferson Kaye, mixing country rock with gospel, soul and cosmic lyrics. It flopped and ended his deal with Asylum Records, but it later became a cult classic."
   },
   {
     "id": "waylon-jennings-honky-tonk-heroes",
@@ -20359,6 +20529,16 @@ window.DJ_ALBUMS = [
     "history": "Sandy Denny was an English singer who sang with Fairport Convention and on Led Zeppelin's \"The Battle of Evermore.\" The North Star Grassman and the Ravens, her first solo album, includes \"Late November.\" She died in 1978 at age 31."
   },
   {
+    "id": "tom-t-hall-in-search-of-a-song",
+    "title": "In Search of a Song",
+    "artist": "Tom T. Hall",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tom T. Hall was a Kentucky songwriter nicknamed the Storyteller. For this album he traveled back to his home area and wrote songs about the people and places he saw. Songs like \"The Year That Clayton Delaney Died\" are plain-spoken, detailed and touching, and they influenced later songwriters such as John Prine."
+  },
+  {
     "id": "cat-stevens-tea-for-the-tillerman",
     "title": "Tea for the Tillerman",
     "artist": "Cat Stevens",
@@ -20437,6 +20617,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ladies of the Canyon is named after Laurel Canyon in Los Angeles, where Joni Mitchell lived among musicians. It includes \"Big Yellow Taxi,\" written after seeing a parking lot in Hawaii, and \"Woodstock,\" about the festival she missed. Crosby, Stills, Nash & Young had a hit with their version of \"Woodstock.\""
+  },
+  {
+    "id": "lee-hazlewood-cowboy-in-sweden",
+    "title": "Cowboy in Sweden",
+    "artist": "Lee Hazlewood",
+    "releaseDate": "1970",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lee Hazlewood was a producer and singer from Oklahoma, famous for his work with Nancy Sinatra. He moved to Sweden to avoid his son being drafted for the Vietnam War and made a TV film there. This soundtrack mixes his deep, lazy voice with lush, strange country-pop arrangements, and it has a cult following."
   },
   {
     "id": "nick-drake-five-leaves-left",
@@ -20609,6 +20799,36 @@ window.DJ_ALBUMS = [
     "history": "Judy Collins was a classically trained pianist from Denver who became a leading folk singer. Wildflowers features orchestral arrangements by Joshua Rifkin and includes her version of Joni Mitchell's \"Both Sides, Now,\" which became a hit and won a Grammy before Mitchell had released her own."
   },
   {
+    "id": "tim-buckley-goodbye-and-hello",
+    "title": "Goodbye and Hello",
+    "artist": "Tim Buckley",
+    "releaseDate": "1967",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tim Buckley was a singer-songwriter from California with an extraordinary voice that could cover several octaves. Goodbye and Hello mixes folk with psychedelic and baroque arrangements. Songs like \"Morning Glory\" made it a key album of 60s folk-rock. He died at 28, and his son Jeff Buckley became famous later."
+  },
+  {
+    "id": "fred-neil-fred-neil",
+    "title": "Fred Neil",
+    "artist": "Fred Neil",
+    "releaseDate": "1966",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fred Neil was a folk singer from the Greenwich Village scene in New York, known for his deep, warm baritone. This album includes \"Everybody's Talkin'\", which Harry Nilsson covered for the film Midnight Cowboy, and the song became a big hit. Neil himself avoided fame and later worked to protect dolphins."
+  },
+  {
+    "id": "tim-hardin-tim-hardin-1",
+    "title": "Tim Hardin 1",
+    "artist": "Tim Hardin",
+    "releaseDate": "1966",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tim Hardin was a singer-songwriter from Oregon who played in the Greenwich Village folk scene. His debut album includes \"Reason to Believe\" and \"Misty Roses\", both later covered by many artists, including Rod Stewart. His soft, bluesy voice and gentle jazz-folk sound influenced many songwriters."
+  },
+  {
     "id": "bert-jansch-bert-jansch",
     "title": "Bert Jansch",
     "artist": "Bert Jansch",
@@ -20669,6 +20889,16 @@ window.DJ_ALBUMS = [
     "history": "Phil Ochs was a folk singer who called himself a \"singing journalist,\" writing songs about the news. I Ain't Marching Anymore became an anthem of the anti-Vietnam War movement. Ochs struggled with depression and bipolar disorder and died in 1976."
   },
   {
+    "id": "davy-graham-folk-blues-and-beyond",
+    "title": "Folk, Blues and Beyond",
+    "artist": "Davy Graham",
+    "releaseDate": "1965",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Davy Graham was an English guitarist who developed the DADGAD tuning and mixed British folk with blues, jazz and Middle Eastern music. Folk, Blues and Beyond covers songs from many traditions. His playing influenced Bert Jansch, John Renbourn and Jimmy Page, and he is a key figure of the British folk revival."
+  },
+  {
     "id": "shirley-collins-and-davy-graham-folk-roots-new-routes",
     "title": "Folk Roots, New Routes",
     "artist": "Shirley Collins & Davy Graham",
@@ -20719,6 +20949,16 @@ window.DJ_ALBUMS = [
     "history": "In 1961 Patsy Cline was nearly killed in a head-on car crash, and she recorded \"Crazy,\" written by a young Willie Nelson, while still recovering, on crutches. Producer Owen Bradley surrounded her powerful voice with smooth strings and backing singers in the new Nashville Sound. Showcase also includes \"I Fall to Pieces.\" Cline died in a plane crash in 1963 at age 30."
   },
   {
+    "id": "flatt-and-scruggs-foggy-mountain-banjo",
+    "title": "Foggy Mountain Banjo",
+    "artist": "Flatt & Scruggs",
+    "releaseDate": "1961",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lester Flatt and Earl Scruggs had played in Bill Monroe's band, where Scruggs' fast, three-finger banjo picking helped define bluegrass. Foggy Mountain Banjo is an instrumental album built around his playing. Their music later reached millions through the TV show The Beverly Hillbillies and the film Bonnie and Clyde."
+  },
+  {
     "id": "joan-baez-joan-baez",
     "title": "Joan Baez",
     "artist": "Joan Baez",
@@ -20727,6 +20967,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Joan Baez was 19 when she recorded her debut album of traditional ballads, accompanied only by her guitar and a second guitarist. Her pure soprano voice made her a star of the folk revival. She later introduced a young Bob Dylan to wider audiences and became known for her activism in the civil rights and anti-war movements."
+  },
+  {
+    "id": "marty-robbins-gunfighter-ballads-and-trail-songs",
+    "title": "Gunfighter Ballads and Trail Songs",
+    "artist": "Marty Robbins",
+    "releaseDate": "1959",
+    "genre": "Country / Folk",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Marty Robbins was a country singer from Arizona who loved Western films. This album retold Old West stories in songs about cowboys, outlaws and gunfights. \"El Paso\", about a cowboy who dies for the love of a Mexican girl, became a number-one pop and country hit and won the first Grammy for a country song."
   },
   {
     "id": "elizabeth-cotten-folksongs-and-instrumentals-with-guitar",
