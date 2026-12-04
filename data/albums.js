@@ -19559,6 +19559,16 @@ window.DJ_ALBUMS = [
     "history": "Courtney Barnett is from Melbourne and known for her deadpan, conversational lyrics. Her debut album turns everyday life into witty stories, like \"Avant Gardener,\" about having an allergic reaction while gardening, and \"Depreston,\" about house-hunting in the suburbs. She was nominated for the Grammy for Best New Artist."
   },
   {
+    "id": "unknown-mortal-orchestra-multi-love",
+    "title": "Multi-Love",
+    "artist": "Unknown Mortal Orchestra",
+    "releaseDate": "2015",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Unknown Mortal Orchestra is led by Ruban Nielson, a New Zealand musician living in Portland, Oregon. Multi-Love was inspired by a polyamorous relationship he had with his wife and another woman. It mixes psychedelic rock with funk, soul and disco, and its title track became a favorite."
+  },
+  {
     "id": "grouper-ruins",
     "title": "Ruins",
     "artist": "Grouper",
@@ -19637,6 +19647,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Perfume Genius is Mike Hadreas, a singer from Seattle. Too Bright is bolder and angrier than his earlier quiet piano songs. Its single \"Queen\" is a defiant song about being gay, with the line \"No family is safe when I sashay\". It was produced with Adrian Utley of Portishead."
+  },
+  {
+    "id": "ought-more-than-any-other-day",
+    "title": "More Than Any Other Day",
+    "artist": "Ought",
+    "releaseDate": "2014",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ought were a band formed in Montreal during the 2012 Quebec student protests. Their debut on Constellation Records is nervy, wiry post-punk with Tim Darcy's half-spoken vocals. The title track, about choosing between types of milk, captured anxiety about everyday choices."
   },
   {
     "id": "lorde-pure-heroine",
@@ -19787,6 +19807,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "alt-J are a band from Leeds named after the keyboard shortcut that makes the Greek letter delta on a Mac. Their debut mixes folk, electronic and indie rock with odd vocals. Songs like \"Breezeblocks\" and \"Tessellate\" made it a hit, and it won the Mercury Prize."
+  },
+  {
+    "id": "cloud-nothings-attack-on-memory",
+    "title": "Attack on Memory",
+    "artist": "Cloud Nothings",
+    "releaseDate": "2012",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cloud Nothings began as Dylan Baldi's bedroom recording project in Cleveland. Attack on Memory, recorded with Steve Albini, swapped his catchy lo-fi pop for raw, angry post-hardcore. Songs like \"Wasted Days\" and \"Stay Useless\" made it one of the most praised rock albums of 2012."
   },
   {
     "id": "real-estate-days",
@@ -19969,6 +19999,16 @@ window.DJ_ALBUMS = [
     "history": "Young the Giant are a band from Irvine, California, with lead singer Sameer Gadhia. Their debut includes \"My Body\" and \"Cough Syrup\", which became hits on alternative radio. Its big choruses and Gadhia's soaring voice made them one of the leading American indie bands of the early 2010s."
   },
   {
+    "id": "titus-andronicus-the-monitor",
+    "title": "The Monitor",
+    "artist": "Titus Andronicus",
+    "releaseDate": "2010",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Titus Andronicus are a punk band from New Jersey led by Patrick Stickles. The Monitor is a concept album that compares his move from New Jersey to Boston with the American Civil War, with readings from Abraham Lincoln and Walt Whitman. Its long, anthemic songs made it a modern indie classic."
+  },
+  {
     "id": "the-xx-xx",
     "title": "xx",
     "artist": "The xx",
@@ -20077,6 +20117,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Wild Beasts were a band from Kendal, England, known for Hayden Thorpe's high, theatrical voice. Two Dancers mixes art-rock with dancey rhythms and lyrics about masculinity, sex and violence. It was nominated for the Mercury Prize and is often seen as their best album."
+  },
+  {
+    "id": "local-natives-gorilla-manor",
+    "title": "Gorilla Manor",
+    "artist": "Local Natives",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Local Natives are a band from Los Angeles, named after the house in Orange County where they lived and recorded. Their debut mixes indie rock with three-part harmonies and busy, tribal drumming. Songs like \"Sun Hands\" and \"Airplanes\" made it a breakthrough."
   },
   {
     "id": "vampire-weekend-vampire-weekend",
@@ -20229,6 +20279,26 @@ window.DJ_ALBUMS = [
     "history": "Klaxons were a London band who were linked to the \"new rave\" scene, a mix of indie rock and dance music. Their debut includes \"Golden Skans\" and \"Atlantis to Interzone\". It won the Mercury Prize in 2007, beating Arctic Monkeys and Amy Winehouse."
   },
   {
+    "id": "tegan-and-sara-the-con",
+    "title": "The Con",
+    "artist": "Tegan and Sara",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tegan and Sara are identical twin sisters from Calgary, Canada. The Con was produced by Chris Walla of Death Cab for Cutie and has short, intense songs about breakups and their grandmother's death. Its emotional, quirky style made it their breakthrough, and they became LGBTQ icons."
+  },
+  {
+    "id": "feist-the-reminder",
+    "title": "The Reminder",
+    "artist": "Feist",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Feist is Leslie Feist, a Canadian singer who also played with Broken Social Scene. The Reminder includes \"1234\", a cheerful song that became a hit after it was used in an Apple iPod advert. It also includes \"I Feel It All\", and the album was nominated for four Grammys."
+  },
+  {
     "id": "joanna-newsom-ys",
     "title": "Ys",
     "artist": "Joanna Newsom",
@@ -20307,6 +20377,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Kooks are a band from Brighton, England, who formed at music school. Their debut album is catchy, guitar-driven indie pop influenced by the Beatles and the Rolling Stones. Songs like \"Naïve\" and \"She Moves in Her Own Way\" made it a big hit in the UK."
+  },
+  {
+    "id": "band-of-horses-everything-all-the-time",
+    "title": "Everything All the Time",
+    "artist": "Band of Horses",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Band of Horses are a band from Seattle led by Ben Bridwell. Their debut on Sub Pop mixes reverb-heavy guitars with Bridwell's high, echoing voice. \"The Funeral\" became their most famous song, used in many films, adverts and TV shows."
+  },
+  {
+    "id": "midlake-the-trials-of-van-occupanther",
+    "title": "The Trials of Van Occupanther",
+    "artist": "Midlake",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Midlake are a band from Denton, Texas, who met as jazz students. The Trials of Van Occupanther is a soft-rock album inspired by 70s bands like Fleetwood Mac and America, with lyrics about life in an imaginary 19th-century village. \"Roscoe\" became their best-known song."
   },
   {
     "id": "wolf-parade-apologies-to-the-queen-mary",
@@ -20459,6 +20549,16 @@ window.DJ_ALBUMS = [
     "history": "Editors are a band from Birmingham, England, led by singer Tom Smith, known for his deep voice. Their debut is dark, driving post-punk revival with songs like \"Munich\" and \"Blood\". Its sound was often compared to Joy Division and Interpol, and it was nominated for the Mercury Prize."
   },
   {
+    "id": "metric-live-it-out",
+    "title": "Live It Out",
+    "artist": "Metric",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Metric are a Canadian band led by singer Emily Haines, who also played with Broken Social Scene. Live It Out mixes new wave synths with garage rock guitars. Songs like \"Monster Hospital\", which samples \"I Fought the Law\", and \"Poster of a Girl\" made it popular."
+  },
+  {
     "id": "interpol-antics",
     "title": "Antics",
     "artist": "Interpol",
@@ -20539,6 +20639,16 @@ window.DJ_ALBUMS = [
     "history": "The Walkmen were a New York band formed from members of Jonathan Fire*Eater and the Recoys. Bows + Arrows includes \"The Rat\", a furious song with crashing drums and Hamilton Leithauser's raw, yelling vocals, about a bitter ex-friend. It is often named one of the best songs of the 2000s."
   },
   {
+    "id": "stars-set-yourself-on-fire",
+    "title": "Set Yourself on Fire",
+    "artist": "Stars",
+    "releaseDate": "2004",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Stars are a band from Montreal with two singers, Torquil Campbell and Amy Millan. Set Yourself on Fire mixes indie pop with lush strings, horns and electronic sounds. Songs like \"Your Ex-Lover Is Dead\" made it their best-known album and a favorite of the Canadian indie boom."
+  },
+  {
     "id": "sun-kil-moon-ghosts-of-the-great-highway",
     "title": "Ghosts of the Great Highway",
     "artist": "Sun Kil Moon",
@@ -20617,6 +20727,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Unicorns were a band from Montreal whose only full album is playful, messy and catchy, with songs about death and ghosts. Their wild live shows and homemade sound made them a cult favorite. They broke up the next year, and members went on to form Islands."
+  },
+  {
+    "id": "the-rapture-echoes",
+    "title": "Echoes",
+    "artist": "The Rapture",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Rapture were a New York band central to the early 2000s dance-punk scene. Echoes, produced by DFA's James Murphy and Tim Goldsworthy, mixes jagged post-punk guitars with disco beats and cowbell. \"House of Jealous Lovers\" became an anthem of indie dance clubs."
+  },
+  {
+    "id": "explosions-in-the-sky-the-earth-is-not-a-cold-dead-place",
+    "title": "The Earth Is Not a Cold Dead Place",
+    "artist": "Explosions in the Sky",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Explosions in the Sky are an instrumental band from Austin, Texas. This album has five long pieces that build slowly from soft, chiming guitars to huge, emotional climaxes. Their music was used in the film and TV series Friday Night Lights, which brought them a wider audience."
   },
   {
     "id": "broken-social-scene-you-forgot-it-in-people",
@@ -20809,6 +20939,16 @@ window.DJ_ALBUMS = [
     "history": "Duster were a San Jose trio who recorded their hazy, lo-fi rock in a home studio. Contemporary Movement was their second and, for years, last album. It barely sold at the time, but streaming made them cult heroes of slowcore two decades later, leading to a reunion."
   },
   {
+    "id": "godspeed-you-black-emperor-lift-your-skinny-fists-like-antennas-to-heaven",
+    "title": "Lift Your Skinny Fists Like Antennas to Heaven",
+    "artist": "Godspeed You! Black Emperor",
+    "releaseDate": "2000",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Godspeed You! Black Emperor are a large collective from Montreal. This double album has four long pieces mixing strings, guitars and field recordings, including interviews with ordinary people. Its slow, cinematic, political music made it one of the most important post-rock albums."
+  },
+  {
     "id": "american-football-american-football",
     "title": "American Football",
     "artist": "American Football",
@@ -20847,6 +20987,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Dismemberment Plan were a band from Washington, D.C. Emergency & I mixes indie rock with funk, electronic beats and hip-hop rhythms. Travis Morrison's lyrics are funny and anxious, about loneliness and city life, on songs like \"What Do You Want Me to Say?\". It is often listed among the best indie albums of its decade."
+  },
+  {
+    "id": "sigur-ros-ag-tis-byrjun",
+    "title": "Ágætis byrjun",
+    "artist": "Sigur Rós",
+    "releaseDate": "1999",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sigur Rós are a band from Iceland led by singer Jónsi, who plays guitar with a cello bow. Ágætis byrjun, meaning A Good Beginning, mixes slow, dreamy rock with strings and his falsetto voice, sometimes singing in a made-up language. It made them famous around the world."
   },
   {
     "id": "silver-jews-american-water",
@@ -21007,6 +21157,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Built to Spill are a band from Boise, Idaho, led by guitarist Doug Martsch. Perfect from Now On, their first album on a major label, has long, winding songs with layered guitars and lyrics about big philosophical questions. It became a model for 1990s indie rock."
+  },
+  {
+    "id": "mogwai-young-team",
+    "title": "Young Team",
+    "artist": "Mogwai",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mogwai are an instrumental band from Glasgow. Their debut mixes quiet, gentle passages with sudden explosions of loud, distorted guitar. Tracks like \"Like Herod\" and \"Mogwai Fear Satan\" made them leaders of post-rock, and their live shows were known for being extremely loud."
+  },
+  {
+    "id": "the-verve-urban-hymns",
+    "title": "Urban Hymns",
+    "artist": "The Verve",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Verve were a band from Wigan, England, led by Richard Ashcroft. Urban Hymns includes \"Bitter Sweet Symphony\", built on an orchestral sample of a Rolling Stones song that led to a famous legal battle, plus \"The Drugs Don't Work\" and \"Lucky Man\". It sold millions and was one of the defining albums of Britpop."
   },
   {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
@@ -21329,6 +21499,26 @@ window.DJ_ALBUMS = [
     "history": "Belly were a band from Rhode Island formed by Tanya Donelly, who had been in Throwing Muses and the Breeders. Their debut is dreamy, catchy guitar pop with dark, fairy-tale lyrics. The single \"Feed the Tree\" became a hit on alternative radio and MTV, and the album went gold."
   },
   {
+    "id": "swervedriver-mezcal-head",
+    "title": "Mezcal Head",
+    "artist": "Swervedriver",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Swervedriver are a band from Oxford who mixed shoegaze with heavier rock riffs inspired by American bands. Mezcal Head is full of songs about cars, driving and travel, with huge, layered guitars. \"Duel\" became a favorite, and the album is seen as one of the best of the shoegaze era."
+  },
+  {
+    "id": "liz-phair-exile-in-guyville",
+    "title": "Exile in Guyville",
+    "artist": "Liz Phair",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Liz Phair is a singer-songwriter from Chicago. Her debut album was presented as a song-by-song reply to the Rolling Stones' Exile on Main St. Its frank, funny lyrics about sex and relationships, and its lo-fi sound, made it a landmark of 90s indie rock and one of the most praised albums of its year."
+  },
+  {
     "id": "r-e-m-automatic-for-the-people",
     "title": "Automatic for the People",
     "artist": "R.E.M.",
@@ -21347,6 +21537,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pavement came from Stockton, California, and their debut album was recorded cheaply in the home studio of their eccentric original drummer, Gary Young. Its sloppy, noisy guitars and Stephen Malkmus's cryptic lyrics defined 1990s lo-fi indie rock. It sounded deliberately casual, which became part of its charm."
+  },
+  {
+    "id": "lush-spooky",
+    "title": "Spooky",
+    "artist": "Lush",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lush were a London band led by singers and guitarists Miki Berenyi and Emma Anderson. Spooky, their first full album, was produced by Robin Guthrie of the Cocteau Twins. Its swirling, dreamy guitars and soft vocals made it a key shoegaze album, with songs like \"For Love\"."
   },
   {
     "id": "my-bloody-valentine-loveless",
