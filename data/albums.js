@@ -14249,6 +14249,16 @@ window.DJ_ALBUMS = [
     "history": "Porter Robinson was a teenage EDM star from North Carolina who grew tired of the genre's loud drops. Worlds is inspired by anime, video games and online friendships, with emotional melodies and vocaloid singers. It became a beloved album for fans who connected with its nostalgia for digital worlds."
   },
   {
+    "id": "todd-terje-it-s-album-time",
+    "title": "It's Album Time",
+    "artist": "Todd Terje",
+    "releaseDate": "2014-04-07",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Todd Terje is a Norwegian producer known for funny, cheerful disco. His debut album includes the hit \"Inspector Norse\" and a slow cover of Robert Palmer's \"Johnny and Mary\" sung by Bryan Ferry. Its bright, retro synth tunes made it one of the most-loved dance albums of 2014."
+  },
+  {
     "id": "objekt-flatland",
     "title": "Flatland",
     "artist": "Objekt",
@@ -14437,6 +14447,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lone is Matt Cutler, a producer from Nottingham, England. Galaxy Garden, released on the Belgian label R&S Records, is colorful, rave-inspired music mixing breakbeats, house and lush synths, including \"Crystal Caverns 1991.\" Critics compared its bright sound to early-1990s rave."
+  },
+  {
+    "id": "mala-mala-in-cuba",
+    "title": "Mala in Cuba",
+    "artist": "Mala",
+    "releaseDate": "2012",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mala is Mark Lawrence, one of the founders of dubstep in South London. In 2011 he went to Havana, where he recorded Cuban musicians playing traditional styles. Back in London, he combined those recordings with his slow, deep bass beats. The album was released on Gilles Peterson's Brownswood label."
+  },
+  {
+    "id": "daphni-jiaolong",
+    "title": "Jiaolong",
+    "artist": "Daphni",
+    "releaseDate": "2012",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Daphni is the dance-music project of Dan Snaith, also known as Caribou. Jiaolong, made for DJ sets, is built from loops of African, Turkish and Latin funk records combined with raw, quirky house rhythms. \"Ye Ye\" became a favorite of DJs, and the album showed a more playful side of Snaith."
   },
   {
     "id": "oneohtrix-point-never-replica",
@@ -14629,6 +14659,16 @@ window.DJ_ALBUMS = [
     "history": "Netsky is Boris Daenen, a drum and bass producer from Belgium signed to London's Hospital Records. His self-titled debut album is upbeat, melodic liquid drum and bass. He became one of the most popular drum and bass producers of the 2010s."
   },
   {
+    "id": "pantha-du-prince-black-noise",
+    "title": "Black Noise",
+    "artist": "Pantha du Prince",
+    "releaseDate": "2010",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pantha du Prince is Hendrik Weber, a German producer. Black Noise was inspired by a trip to a Swiss mountain valley that was later destroyed by a landslide. It mixes minimal techno with field recordings and the sounds of bells. Panda Bear of Animal Collective sings on \"Stick to My Side\"."
+  },
+  {
     "id": "deadmau5-for-lack-of-a-better-name",
     "title": "For Lack of a Better Name",
     "artist": "deadmau5",
@@ -14689,6 +14729,16 @@ window.DJ_ALBUMS = [
     "history": "Cut Copy are a band from Melbourne, Australia, led by Dan Whitford, who mix dance music with synth-pop and indie rock. In Ghost Colours, produced by Tim Goldsworthy of DFA Records, includes \"Lights and Music\" and \"Hearts on Fire.\" It reached number one in Australia."
   },
   {
+    "id": "lindstr-m-where-you-go-i-go-too",
+    "title": "Where You Go I Go Too",
+    "artist": "Lindstrøm",
+    "releaseDate": "2008",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hans-Peter Lindstrøm is a Norwegian producer of space disco, a slow, cosmic form of dance music. His debut album has just three long tracks, the first nearly half an hour long, built from layers of synths, guitars and steady disco beats. It is a key album of the Scandinavian nu-disco scene."
+  },
+  {
     "id": "daft-punk-alive-2007",
     "title": "Alive 2007",
     "artist": "Daft Punk",
@@ -14737,6 +14787,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "James Murphy was a producer and DJ who co-founded DFA Records in New York and started LCD Soundsystem in his thirties. Sound of Silver mixes dance-punk with heartfelt songs about aging, friendship and grief. \"All My Friends\" builds from a repeating piano riff into one of the most emotional songs of its decade, and \"Someone Great\" mourns the death of a loved one."
+  },
+  {
+    "id": "apparat-walls",
+    "title": "Walls",
+    "artist": "Apparat",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Apparat is Sascha Ring, a Berlin producer who later formed Moderat with Modeselektor. Walls mixes glitchy electronic beats with strings, guitars and soft vocals. Its emotional, cinematic sound brought him a wider audience, and it is often considered his best solo album."
   },
   {
     "id": "hot-chip-the-warning",
@@ -14819,6 +14879,16 @@ window.DJ_ALBUMS = [
     "history": "LCD Soundsystem was led by James Murphy, a New York producer who co-founded the DFA label. The debut includes \"Daft Punk Is Playing at My House\" and the earlier single \"Losing My Edge,\" a funny song about a hipster afraid of becoming uncool. It mixes dance-punk with deadpan humor."
   },
   {
+    "id": "isolee-we-are-monster",
+    "title": "We Are Monster",
+    "artist": "Isolée",
+    "releaseDate": "2005",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Isolée is Rajko Müller, a German producer of microhouse, a kind of house music made from tiny, detailed sounds. We Are Monster is full of crackling textures, odd melodies and gently shifting rhythms. Critics praised it as one of the best electronic records of its year."
+  },
+  {
     "id": "air-talkie-walkie",
     "title": "Talkie Walkie",
     "artist": "Air",
@@ -14827,6 +14897,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Air are the French duo Nicolas Godin and Jean-Benoît Dunckel. Talkie Walkie, produced with Nigel Godrich, returned to their dreamy, romantic sound. \"Alone in Kyoto\" was used in Sofia Coppola's film Lost in Translation, and \"Cherry Blossom Girl\" became a favorite."
+  },
+  {
+    "id": "mylo-destroy-rock-and-roll",
+    "title": "Destroy Rock & Roll",
+    "artist": "Mylo",
+    "releaseDate": "2004",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mylo is Myles MacInnes, a Scottish producer who made his debut album on a laptop in his bedroom. It mixes house beats with samples of 80s pop songs. The title track lists dozens of pop stars' names taken from an American religious radio rant against rock music. \"In My Arms\", which samples Kim Carnes and Boy Meets Girl, became a hit."
   },
   {
     "id": "four-tet-rounds",
@@ -14847,6 +14927,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Postal Service were Ben Gibbard of Death Cab for Cutie and producer Jimmy Tamborello, who created Give Up by sending recordings back and forth through the mail. The album mixes glitchy electronic beats with indie pop, and \"Such Great Heights\" became widely used in ads. The US Postal Service sent them a cease-and-desist letter, then made a deal instead."
+  },
+  {
+    "id": "ricardo-villalobos-alcachofa",
+    "title": "Alcachofa",
+    "artist": "Ricardo Villalobos",
+    "releaseDate": "2003",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ricardo Villalobos is a Chilean-born DJ and producer who grew up in Germany. His debut album is a classic of minimal techno, with odd, clicking rhythms, strange vocals and tracks that seem to wander without ever settling. Songs like \"Easy Lee\" made it one of the most influential dance records of the 2000s."
+  },
+  {
+    "id": "benny-benassi-hypnotica",
+    "title": "Hypnotica",
+    "artist": "Benny Benassi",
+    "releaseDate": "2003",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Benny Benassi is an Italian DJ and producer. Hypnotica includes \"Satisfaction\", a hit built on a buzzing, distorted synth line and a robotic voice. Its sound influenced the electro house style of the 2000s, and its video featured models using power tools."
   },
   {
     "id": "moby-18",
@@ -14929,6 +15029,16 @@ window.DJ_ALBUMS = [
     "history": "Zero 7 are Henry Binns and Sam Hardaker, two London producers who worked as studio engineers. Simple Things is lush, gentle downtempo music, with a then-unknown Sia singing on \"Destiny\" and \"Distractions.\" It was nominated for the Mercury Prize."
   },
   {
+    "id": "herbert-bodily-functions",
+    "title": "Bodily Functions",
+    "artist": "Herbert",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Herbert is the English producer Matthew Herbert, who builds music from unusual recorded sounds such as body noises, household objects and food. Bodily Functions mixes deep house with jazz piano and the voice of singer Dani Siciliano. Its warm, intimate songs show how experimental methods can make music that is still easy to enjoy."
+  },
+  {
     "id": "the-avalanches-since-i-left-you",
     "title": "Since I Left You",
     "artist": "The Avalanches",
@@ -14989,6 +15099,36 @@ window.DJ_ALBUMS = [
     "history": "Thievery Corporation are Rob Garza and Eric Hilton, a duo from Washington, D.C., who mix downtempo electronic music with bossa nova, dub and Indian music. The Mirror Conspiracy includes \"Lebanese Blonde,\" which appeared in the film Garden State."
   },
   {
+    "id": "amon-tobin-supermodified",
+    "title": "Supermodified",
+    "artist": "Amon Tobin",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Amon Tobin is a Brazilian producer who lived in Brighton and later Montreal. Supermodified, released on Ninja Tune, builds dense, cinematic music from jazz and film-music samples, mixed with complex drum and bass rhythms. Tracks like \"Four Ton Mantis\" showed how far sampling could go."
+  },
+  {
+    "id": "moloko-things-to-make-and-do",
+    "title": "Things to Make and Do",
+    "artist": "Moloko",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Moloko were the Sheffield duo of singer Róisín Murphy and producer Mark Brydon. Their third album includes \"Sing It Back\", which became a big hit after a remix by Boris Dlugosch, and \"The Time Is Now\". Mixing disco, funk and house, it reached the UK top 3, and Murphy later had an acclaimed solo career."
+  },
+  {
+    "id": "goldfrapp-felt-mountain",
+    "title": "Felt Mountain",
+    "artist": "Goldfrapp",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Goldfrapp are the duo of singer Alison Goldfrapp and composer Will Gregory. Their debut album is slow and cinematic, with lush strings, whistling and spooky electronics, inspired by old film soundtracks and cabaret. It was nominated for the Mercury Prize, and later albums went in a more dance-pop direction."
+  },
+  {
     "id": "the-chemical-brothers-surrender",
     "title": "Surrender",
     "artist": "The Chemical Brothers",
@@ -15027,6 +15167,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Drexciya were a Detroit duo, James Stinson and Gerald Donald, who stayed anonymous. Their electro tracks built a myth about an underwater nation founded by the children of pregnant African women thrown overboard from slave ships. Neptune's Lair is their most complete album. Stinson died in 2002, and their mythology later inspired novels and art."
+  },
+  {
+    "id": "groove-armada-vertigo",
+    "title": "Vertigo",
+    "artist": "Groove Armada",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Groove Armada are the English duo of Tom Findlay and Andy Cato. Vertigo mixes house, big beat, dub and soul samples in a relaxed, sunny way. The slow ballad \"At the River\", built on a Patti Page sample, became a chill-out classic. \"I See You Baby\", with singer Gram'ma Funk, was used in a famous car advert."
+  },
+  {
+    "id": "cassius-1999",
+    "title": "1999",
+    "artist": "Cassius",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cassius were the French duo of Philippe Zdar and Hubert Blanc-Francard, part of the French touch house scene along with Daft Punk. Their debut album mixes filtered disco loops with hip-hop beats. The title track \"Cassius 1999\" was a hit across Europe and is still loved on French dancefloors."
+  },
+  {
+    "id": "eiffel-65-europop",
+    "title": "Europop",
+    "artist": "Eiffel 65",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Eiffel 65 were an Italian group from Turin. Their debut includes \"Blue (Da Ba Dee)\", a catchy song with a pitched, robotic vocal about a man living in a blue world. It became a hit in many countries and is one of the best-known dance songs of the late 1990s."
   },
   {
     "id": "fatboy-slim-you-ve-come-a-long-way-baby",
@@ -15199,6 +15369,16 @@ window.DJ_ALBUMS = [
     "history": "Photek is Rupert Parkes, a producer from Ipswich, England, known for precise, detailed drum and bass inspired by martial arts films and jazz. Modus Operandi, his debut album, was nominated for the Mercury Prize. He later composed music for films and TV."
   },
   {
+    "id": "the-crystal-method-vegas",
+    "title": "Vegas",
+    "artist": "The Crystal Method",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Crystal Method are Ken Jordan and Scott Kirkland from Las Vegas. Their debut album is a key record of big beat, mixing breakbeats, rock guitars and heavy bass. Tracks like \"Busy Child\" and \"Keep Hope Alive\" were used in films, games and adverts, and the album went platinum in the US."
+  },
+  {
     "id": "aphex-twin-richard-d-james-album",
     "title": "Richard D. James Album",
     "artist": "Aphex Twin",
@@ -15247,6 +15427,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "LTJ Bukem is Danny Williamson, a DJ and producer from Watford, England, who ran the label Good Looking Records. Logical Progression is a compilation of his smooth, jazzy drum and bass, often called \"atmospheric\" or \"intelligent\" drum and bass. It includes \"Horizons.\""
+  },
+  {
+    "id": "lamb-lamb",
+    "title": "Lamb",
+    "artist": "Lamb",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lamb are a Manchester duo of singer Lou Rhodes and producer Andy Barlow. Their debut mixes trip-hop with drum and bass beats, jazz and strings. The single \"Gorecki\" uses part of Henryk Górecki's Third Symphony, and its sweeping, romantic sound made it one of the best-loved trip-hop songs."
+  },
+  {
+    "id": "sneaker-pimps-becoming-x",
+    "title": "Becoming X",
+    "artist": "Sneaker Pimps",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sneaker Pimps were an English band from Hartlepool with singer Kelli Dayton. Their debut album is dark, moody trip-hop. \"6 Underground\", which samples John Barry's music for the James Bond film Thunderball, became their biggest hit. Dayton left after this album, and the band took a darker direction."
   },
   {
     "id": "autechre-tri-repetae",
@@ -15329,6 +15529,16 @@ window.DJ_ALBUMS = [
     "history": "Basic Channel were Berlin producers Moritz von Oswald and Mark Ernestus, who created dub techno by mixing Detroit techno with the echo and space of Jamaican dub. BCD collects their early releases. Their hypnotic, foggy sound influenced generations of producers."
   },
   {
+    "id": "dj-krush-meiso",
+    "title": "Meiso",
+    "artist": "DJ Krush",
+    "releaseDate": "1995",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "DJ Krush is a Japanese DJ and producer from Tokyo who was inspired to make hip-hop after seeing the film Wild Style. Meiso, which means meditation, is slow, dark instrumental hip-hop with jazz samples, scratching and moody atmospheres. Guest rappers include Black Thought and Malik B. of the Roots, and Mos Def appears on a later track."
+  },
+  {
     "id": "massive-attack-protection",
     "title": "Protection",
     "artist": "Massive Attack",
@@ -15407,6 +15617,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Larry Heard is a Chicago producer who, as Mr. Fingers, made \"Can You Feel It,\" one of the first deep house records. Sceneries Not Songs is a calm, jazzy collection of instrumental tracks meant to paint pictures in sound. He is considered a pioneer of soulful, emotional house music."
+  },
+  {
+    "id": "robert-hood-minimal-nation",
+    "title": "Minimal Nation",
+    "artist": "Robert Hood",
+    "releaseDate": "1994",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Robert Hood is a Detroit techno producer who was an early member of the group Underground Resistance. Minimal Nation, released on his own M-Plant label, stripped techno down to bare, repetitive patterns and steady drums. It helped create the minimal techno style that spread to Berlin and the rest of Europe."
   },
   {
     "id": "orbital-orbital-2",
@@ -15757,6 +15977,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Harmonia was a supergroup of Cluster's Roedelius and Moebius with Michael Rother of Neu!, formed in the farmhouse in Forst. Musik von Harmonia blends gentle guitars, drum machines and synthesizers. Brian Eno called them the most important rock band in the world at the time."
+  },
+  {
+    "id": "isao-tomita-snowflakes-are-dancing",
+    "title": "Snowflakes Are Dancing",
+    "artist": "Isao Tomita",
+    "releaseDate": "1974",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Isao Tomita was a Japanese composer who turned piano pieces by Claude Debussy into lush synthesizer arrangements using a Moog. He spent months programming sounds that imitated whistles, bells and voices. Snowflakes Are Dancing was nominated for four Grammy Awards and became a bestseller in the United States."
+  },
+  {
+    "id": "wendy-carlos-switched-on-bach",
+    "title": "Switched-On Bach",
+    "artist": "Wendy Carlos",
+    "releaseDate": "1968",
+    "genre": "Electronic",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Wendy Carlos recorded pieces by Johann Sebastian Bach on a Moog synthesizer, building each part one note at a time on tape. At the time, few people had heard a synthesizer. The album became one of the first classical records to sell a million copies, won three Grammys and made the Moog famous around the world."
+  },
+  {
+    "id": "perrey-and-kingsley-the-in-sound-from-way-out",
+    "title": "The In Sound from Way Out!",
+    "artist": "Perrey and Kingsley",
+    "releaseDate": "1966",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jean-Jacques Perrey and Gershon Kingsley made this album by cutting and splicing tape loops and early electronic sounds into playful, catchy tunes. It was one of the first pop records to use electronic music. Its tracks have been used in cartoons, commercials and TV shows, and the Beastie Boys borrowed its title for an album."
   },
   {
     "id": "cigarettes-after-sex-x-s",
