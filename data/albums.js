@@ -13666,7 +13666,7 @@ window.DJ_ALBUMS = [
     "genre": "Hip-Hop",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Kool G Rap is an American rapper from Queens, New York, admired for his dense, fast rhymes and vivid crime stories. 4,5,6 was his first solo album after he split with DJ Polo. It features guests including Nas and Mobb Deep and helped shape the mafia-themed style later used by many New York rappers."
+    "history": "Kool G Rap is an American rapper from Queens, New York, admired for his dense, fast rhymes and vivid crime stories. 4,5,6 was his first solo album after he split with DJ Polo. It includes \"Fast Life\" with Nas and helped shape the mafia-themed style later used by many New York rappers."
   },
   {
     "id": "o-c-word-life",
