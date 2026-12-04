@@ -30409,6 +30409,16 @@ window.DJ_ALBUMS = [
     "history": "Kavinsky is the stage name of French electronic producer Vincent Belorgey, famous for \"Nightcall\" from the film Drive. Reborn was his second album, released ten years after his debut OutRun. It continues his retro 1980s synthwave sound and includes \"Renegade\" with Cautious Clay."
   },
   {
+    "id": "bonobo-fragments",
+    "title": "Fragments",
+    "artist": "Bonobo",
+    "releaseDate": "2022",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bonobo is the stage name of English producer Simon Green. Fragments mixes downtempo electronic music with harps, strings and dance beats. It features singers including Jamila Woods and Joji, and was nominated for a Grammy for Best Dance/Electronic Album."
+  },
+  {
     "id": "porter-robinson-nurture",
     "title": "Nurture",
     "artist": "Porter Robinson",
@@ -30439,6 +30449,16 @@ window.DJ_ALBUMS = [
     "history": "Bicep are a Northern Irish electronic duo from Belfast, made up of Matt McBriar and Andy Ferguson, who first became known through their music blog. Isles mixes warm, nostalgic rave sounds with samples of singers from around the world. It includes \"Atlas\" and \"Apricots\" and reached the top three in Britain."
   },
   {
+    "id": "jon-hopkins-music-for-psychedelic-therapy",
+    "title": "Music for Psychedelic Therapy",
+    "artist": "Jon Hopkins",
+    "releaseDate": "2021",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jon Hopkins is an English electronic musician and producer from London. Music for Psychedelic Therapy is an ambient album without beats, inspired by a trip to an Ecuadorian cave and by research into psychedelic therapy. It flows as one long, calming piece of music."
+  },
+  {
     "id": "the-avalanches-we-will-always-love-you",
     "title": "We Will Always Love You",
     "artist": "The Avalanches",
@@ -30467,6 +30487,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Four Tet is the alias of Kieran Hebden, an English electronic producer from London. Sixteen Oceans mixes soft, glowing ambient pieces with bright, melodic dance tracks built from chopped samples, harps and field recordings. It includes \"Baby\", with vocals from Ellie Goulding, and was released just as the pandemic began."
+  },
+  {
+    "id": "squarepusher-be-up-a-hello",
+    "title": "Be Up a Hello",
+    "artist": "Squarepusher",
+    "releaseDate": "2020",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Squarepusher is the stage name of English electronic musician Tom Jenkinson, known for fast drum and bass rhythms and virtuoso bass playing. Be Up a Hello returned to the old analog equipment he used early in his career. It was dedicated to a friend who had died and includes \"Terminal Slam\"."
+  },
+  {
+    "id": "disclosure-energy",
+    "title": "Energy",
+    "artist": "Disclosure",
+    "releaseDate": "2020",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Disclosure are an English electronic duo made up of brothers Guy and Howard Lawrence from Reigate, Surrey. Energy is a bright, upbeat house album with guests including Kelis, Common, Aminé and Channel Tres. The album was nominated for a Grammy for Best Dance/Electronic Album."
   },
   {
     "id": "madeon-good-faith",
@@ -30559,6 +30599,16 @@ window.DJ_ALBUMS = [
     "history": "100 gecs are the duo of Dylan Brady and Laura Les from St. Louis, who made their debut by sending files to each other. 1000 gecs is a short, chaotic album mixing pop, ska, dubstep, emo and nightcore with Auto-Tuned vocals. It became a key album of hyperpop, and \"money machine\" went viral."
   },
   {
+    "id": "the-chemical-brothers-no-geography",
+    "title": "No Geography",
+    "artist": "The Chemical Brothers",
+    "releaseDate": "2019",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Chemical Brothers are an English electronic duo from Manchester made up of Tom Rowlands and Ed Simons. No Geography was made using old analog equipment from their early days and has a playful, energetic sound. It won the Grammy for Best Dance/Electronic Album and includes \"Got to Keep On\"."
+  },
+  {
     "id": "alan-walker-different-world",
     "title": "Different World",
     "artist": "Alan Walker",
@@ -30647,6 +30697,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ólafur Arnalds is an Icelandic composer and musician known for mixing classical music with electronic sounds. re:member was made using Stratus, a piano system he developed that plays extra notes automatically in response to his playing. Its title track mixes piano, strings and electronic beats."
+  },
+  {
+    "id": "the-prodigy-no-tourists",
+    "title": "No Tourists",
+    "artist": "The Prodigy",
+    "releaseDate": "2018",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Prodigy are an English electronic band from Braintree, Essex, led by producer Liam Howlett. No Tourists was their last album with Keith Flint before his death in 2019. It reached number one in the UK and includes \"Need Some1\" and \"Light Up the Sky\"."
   },
   {
     "id": "odesza-a-moment-apart",
@@ -31419,6 +31479,16 @@ window.DJ_ALBUMS = [
     "history": "Breakbot is the stage name of French producer Thibaut Berland, signed to the Ed Banger label. By Your Side mixes French house with 1970s and 1980s funk and disco. It includes \"Baby I'm Yours\" with singer Irfane, whose hand-drawn animated video became popular online."
   },
   {
+    "id": "orbital-wonky",
+    "title": "Wonky",
+    "artist": "Orbital",
+    "releaseDate": "2012",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Orbital are an English electronic duo made up of brothers Phil and Paul Hartnoll. Wonky was their first album after reuniting and was produced with Flood. It includes \"New France\" with singer Zola Jesus and the title track with rapper Lady Leshurr."
+  },
+  {
     "id": "oneohtrix-point-never-replica",
     "title": "Replica",
     "artist": "Oneohtrix Point Never",
@@ -31909,6 +31979,16 @@ window.DJ_ALBUMS = [
     "history": "Moby is an American electronic musician from New York, famous for his album Play. Wait for Me is a quiet, sad album that he recorded mostly in his bedroom studio, inspired by a talk given by film director David Lynch. Lynch also directed the video for its song \"Shot in the Back of the Head\"."
   },
   {
+    "id": "basement-jaxx-scars",
+    "title": "Scars",
+    "artist": "Basement Jaxx",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Basement Jaxx are an English electronic duo from London made up of Felix Buxton and Simon Ratcliffe. Scars mixes house music with pop and features many guest singers, including Yoko Ono, Santigold, Kelis and Lightspeed Champion. It includes \"Raindrops\"."
+  },
+  {
     "id": "deadmau5-random-album-title",
     "title": "Random Album Title",
     "artist": "deadmau5",
@@ -32219,6 +32299,16 @@ window.DJ_ALBUMS = [
     "history": "Air are a French electronic duo from Versailles made up of Nicolas Godin and Jean-Benoît Dunckel. Pocket Symphony is a quiet, gentle album influenced by Japanese instruments, which Godin learned to play. It features guest vocals from Jarvis Cocker of Pulp and Neil Hannon of the Divine Comedy."
   },
   {
+    "id": "underworld-oblivion-with-bells",
+    "title": "Oblivion with Bells",
+    "artist": "Underworld",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Underworld are an English electronic group made up of Karl Hyde and Rick Smith. Oblivion with Bells mixes moody ambient pieces with driving dance tracks. It includes \"Crocodile\" and \"Beautiful Burnout\", and has Karl Hyde's usual poetic, half-spoken lyrics."
+  },
+  {
     "id": "hot-chip-the-warning",
     "title": "The Warning",
     "artist": "Hot Chip",
@@ -32489,6 +32579,16 @@ window.DJ_ALBUMS = [
     "history": "Zero 7 are an English electronic duo from London made up of Henry Binns and Sam Hardaker, known for soft, soulful downtempo music. When It Falls was their second album, with guest singers including Sia and Mozez. Its smooth, warm grooves made it a favorite for relaxed, late-night listening."
   },
   {
+    "id": "fatboy-slim-palookaville",
+    "title": "Palookaville",
+    "artist": "Fatboy Slim",
+    "releaseDate": "2004",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fatboy Slim is the stage name of English DJ Norman Cook, formerly of the Housemartins. Palookaville mixes big beat with funk, pop and more songs with vocals than his earlier albums. It includes \"Wonderful Night\" with Lateef the Truthspeaker and a cover of the Steve Miller Band's \"The Joker\" with Bootsy Collins."
+  },
+  {
     "id": "four-tet-rounds",
     "title": "Rounds",
     "artist": "Four Tet",
@@ -32739,6 +32839,16 @@ window.DJ_ALBUMS = [
     "history": "Underworld are an English electronic group made up of Karl Hyde and Rick Smith. A Hundred Days Off was their first album after Darren Emerson left the group. It has a softer, more melodic sound and includes \"Two Months Off\", a dreamy dance track."
   },
   {
+    "id": "groove-armada-lovebox",
+    "title": "Lovebox",
+    "artist": "Groove Armada",
+    "releaseDate": "2002",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Groove Armada are an English electronic duo made up of Tom Findlay and Andy Cato. Lovebox mixes house, rock, soul and hip-hop, and shares its name with their popular London music festival. It includes \"Easy\" with Sunshine Anderson and \"Purple Haze\"."
+  },
+  {
     "id": "aphex-twin-drukqs",
     "title": "Drukqs",
     "artist": "Aphex Twin",
@@ -32897,6 +33007,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Depeche Mode are an English electronic band from Basildon. Exciter was produced by Mark Bell of the electronic group LFO and has a quieter, more minimal sound with glitchy electronic details. It includes \"Dream On\" and \"I Feel Loved\"."
+  },
+  {
+    "id": "faithless-outrospective",
+    "title": "Outrospective",
+    "artist": "Faithless",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Faithless are an English electronic band from London made up of Maxi Jazz, Sister Bliss and Rollo. Outrospective mixes house music with chilled songs and thoughtful lyrics. It includes \"We Come 1\", one of their biggest dance hits, and \"Muhammad Ali\"."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -33607,6 +33727,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Depeche Mode are an English electronic band from Basildon, Essex. Ultra was their first album after Alan Wilder left and after singer Dave Gahan's recovery from drug addiction. Produced by Tim Simenon of Bomb the Bass, its dark, moody sound includes \"Barrel of a Gun\" and \"It's No Good\"."
+  },
+  {
+    "id": "portishead-portishead",
+    "title": "Portishead",
+    "artist": "Portishead",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Portishead are an English trip-hop band from Bristol made up of singer Beth Gibbons, Geoff Barrow and Adrian Utley. Their second album is darker and harsher than their famous debut Dummy, with scratched records and haunting strings. It includes \"All Mine\" and \"Only You\"."
   },
   {
     "id": "aphex-twin-richard-d-james-album",
