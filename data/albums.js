@@ -22529,6 +22529,16 @@ window.DJ_ALBUMS = [
     "history": "Melvin Sparks was an American jazz and funk guitarist from Houston who played with Lou Donaldson, Jack McDuff and other organ groups. Sparks! was his first album as a leader, recorded for Prestige, and mixes soul jazz with funky guitar riffs. He became a respected figure in soul jazz and later jam-band circles."
   },
   {
+    "id": "ahmad-jamal-trio-the-awakening",
+    "title": "The Awakening",
+    "artist": "Ahmad Jamal Trio",
+    "releaseDate": "1970",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ahmad Jamal was an American jazz pianist from Pittsburgh, famous for his use of space and silence, which deeply influenced Miles Davis. The Awakening was recorded for Impulse! with his trio and mixes elegant standards with moody, open originals. Its tracks were later sampled by hip-hop producers for artists including Nas."
+  },
+  {
     "id": "miles-davis-in-a-silent-way",
     "title": "In a Silent Way",
     "artist": "Miles Davis",
@@ -22819,6 +22829,16 @@ window.DJ_ALBUMS = [
     "history": "Pat Martino was an American guitarist from Philadelphia known for his fast, flowing lines. El Hombre, his first album as a leader, recorded for Prestige, is soul jazz with organ and Latin percussion. In 1980 he lost his memory after brain surgery and had to relearn the guitar."
   },
   {
+    "id": "cedar-walton-cedar",
+    "title": "Cedar!",
+    "artist": "Cedar Walton",
+    "releaseDate": "1967",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cedar Walton was an American jazz pianist from Dallas who played with Art Blakey's Jazz Messengers and wrote standards like \"Bolivia\" and \"Firm Roots\". Cedar! was his first album as a leader, recorded for Prestige with trumpeter Kenny Dorham and saxophonist Junior Cook. It shows his elegant hard-bop style."
+  },
+  {
     "id": "wayne-shorter-speak-no-evil",
     "title": "Speak No Evil",
     "artist": "Wayne Shorter",
@@ -23099,6 +23119,16 @@ window.DJ_ALBUMS = [
     "history": "Big John Patton was an American jazz organist from Kansas City who played with Lou Donaldson before recording for Blue Note. Let 'Em Roll features Bobby Hutcherson on vibraphone and Grant Green on guitar, an unusual mix with the organ. Its relaxed, grooving sound is a highlight of Blue Note's soul-jazz era."
   },
   {
+    "id": "duke-pearson-wahoo",
+    "title": "Wahoo!",
+    "artist": "Duke Pearson",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Duke Pearson was an American jazz pianist, composer and producer from Atlanta who later worked as a producer for Blue Note. Wahoo! is a hard-bop album with a strong lineup, including Donald Byrd and Joe Henderson. Its catchy, Latin-tinged tunes show his gift for writing melodies."
+  },
+  {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
     "title": "Getz/Gilberto",
     "artist": "Stan Getz & João Gilberto",
@@ -23217,6 +23247,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Chico Hamilton was an American jazz drummer from Los Angeles, a leader of West Coast jazz who discovered many young talents. Man from Two Worlds was recorded for Impulse! and features saxophonist Charles Lloyd, who also wrote much of the music. It mixes hard bop with Latin and modal ideas."
+  },
+  {
+    "id": "andrew-hill-black-fire",
+    "title": "Black Fire",
+    "artist": "Andrew Hill",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Andrew Hill was an American jazz pianist and composer from Chicago, known for unusual, complex compositions. Black Fire was his first album for Blue Note, with saxophonist Joe Henderson, bassist Richard Davis and drummer Roy Haynes. Its tricky rhythms and dark harmonies marked him as one of jazz's most original voices."
   },
   {
     "id": "charles-mingus-the-black-saint-and-the-sinner-lady",
@@ -23557,6 +23597,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Don Wilkerson was an American tenor saxophonist from Louisiana, raised in Texas, who played in Ray Charles's band. Preach Brother! was recorded for Blue Note with guitarist Grant Green and has a rough, gospel-flavored, rhythm-and-blues style. It later became a favorite of soul-jazz collectors and DJs."
+  },
+  {
+    "id": "vince-guaraldi-trio-jazz-impressions-of-black-orpheus",
+    "title": "Jazz Impressions of Black Orpheus",
+    "artist": "Vince Guaraldi Trio",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Vince Guaraldi was an American jazz pianist from San Francisco, later famous for his music for the Peanuts TV specials. This album plays songs from the Brazilian film Black Orpheus. It also includes his own tune \"Cast Your Fate to the Wind\", which became a surprise hit and won a Grammy."
   },
   {
     "id": "miles-davis-someday-my-prince-will-come",
@@ -23979,6 +24029,16 @@ window.DJ_ALBUMS = [
     "history": "Zoot Sims was an American tenor saxophonist from California who first became famous in Woody Herman's big band. Down Home was recorded for the Bethlehem label with pianist Dave McKenna and is a relaxed, swinging album of standards and blues. His warm, easygoing tone is at its best here."
   },
   {
+    "id": "barry-harris-at-the-jazz-workshop",
+    "title": "At the Jazz Workshop",
+    "artist": "Barry Harris",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Barry Harris was an American jazz pianist from Detroit who became one of the most respected teachers of bebop. At the Jazz Workshop was recorded live at a club in San Francisco for Riverside, with bassist Sam Jones and drummer Louis Hayes. It shows his clean, flowing style rooted in Bud Powell and Charlie Parker."
+  },
+  {
     "id": "the-dave-brubeck-quartet-time-out",
     "title": "Time Out",
     "artist": "The Dave Brubeck Quartet",
@@ -24287,6 +24347,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Eddie \"Lockjaw\" Davis was an American tenor saxophonist from New York, known for his big, gruff, bluesy sound and his years with Count Basie. The Cookbook was recorded for Prestige with organist Shirley Scott, and its greasy, soulful grooves helped create the tenor-and-organ soul-jazz style."
+  },
+  {
+    "id": "sonny-clark-sonny-clark-trio",
+    "title": "Sonny Clark Trio",
+    "artist": "Sonny Clark",
+    "releaseDate": "1958",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sonny Clark was an American jazz pianist from Pennsylvania, known for his bluesy, swinging hard-bop style. Sonny Clark Trio was recorded for Blue Note with bassist Paul Chambers and drummer Philly Joe Jones and is made of bebop tunes and standards. Its crisp, joyful playing makes it a classic piano-trio album."
   },
   {
     "id": "the-miles-davis-quintet-round-about-midnight",
@@ -24647,6 +24717,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Peggy Lee was a singer from North Dakota who sang with Benny Goodman's band. Black Coffee is a set of sultry, small-group jazz songs, with pianist Jimmy Rowles. Its cool, late-night mood made it one of the most admired jazz vocal albums. It was expanded and reissued in 1956."
+  },
+  {
+    "id": "the-dave-brubeck-quartet-jazz-at-oberlin",
+    "title": "Jazz at Oberlin",
+    "artist": "The Dave Brubeck Quartet",
+    "releaseDate": "1953",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Dave Brubeck Quartet was an American jazz group led by pianist Dave Brubeck with alto saxophonist Paul Desmond. Jazz at Oberlin was recorded live at a concert at Oberlin College in Ohio and helped make jazz popular with college students. It is admired for the inventive interplay between Brubeck and Desmond."
   },
   {
     "id": "bud-powell-the-amazing-bud-powell",
