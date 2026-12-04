@@ -46676,7 +46676,7 @@ window.DJ_ALBUMS = [
     "genre": "Country / Folk",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Ricky Skaggs is an American singer and mandolin player from Kentucky who was a country star in the 1980s. Bluegrass Rules! marked his return to bluegrass music with his band Kentucky Thunder. It has classic bluegrass songs played with great speed and skill and won a Grammy Award."
+    "history": "Ricky Skaggs is an American singer and mandolin player from Kentucky who was a country star in the 1980s. Bluegrass Rules! marked his return to bluegrass music with his band Kentucky Thunder. It has classic bluegrass songs played with great speed and skill, and it brought many country fans to bluegrass."
   },
   {
     "id": "leann-rimes-blue",
