@@ -31696,7 +31696,7 @@ window.DJ_ALBUMS = [
     "genre": "Indie / Alternative",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Gene were an English band from London led by singer Martin Rossiter, often compared to the Smiths for their jangly guitars and dramatic, romantic lyrics. Olympian was their debut album and includes the title track and \"Sleep Well Tonight\". It won them the Brit Award for best newcomer and a loyal fan base."
+    "history": "Gene were an English band from London led by singer Martin Rossiter, often compared to the Smiths for their jangly guitars and dramatic, romantic lyrics. Olympian was their debut album and includes the title track and \"Sleep Well Tonight\". It reached the British top ten and won them a loyal fan base."
   },
   {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
