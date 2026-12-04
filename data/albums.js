@@ -12539,6 +12539,16 @@ window.DJ_ALBUMS = [
     "history": "AJ Tracey is an English rapper and producer from Ladbroke Grove, West London. His independently released debut album mixes grime, UK rap, trap and garage. It includes \"Ladbroke Grove\", a tribute to UK garage that became one of the biggest hits of 2019, and \"Butterflies\"."
   },
   {
+    "id": "freddie-gibbs-and-madlib-bandana",
+    "title": "Bandana",
+    "artist": "Freddie Gibbs & Madlib",
+    "releaseDate": "2019",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Freddie Gibbs is an American rapper from Gary, Indiana, and Madlib is a producer from Oxnard, California. Bandana was their second album together, following Piñata. Madlib reportedly made many of the beats on an iPad, and it includes guests Pusha T, Killer Mike, Yasiin Bey and Black Thought."
+  },
+  {
     "id": "21-savage-i-am-i-was",
     "title": "i am > i was",
     "artist": "21 Savage",
@@ -13727,6 +13737,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pimp C was an American rapper and producer from Port Arthur, Texas, one half of UGK with Bun B. Pimpalation was released after he came home from prison and features many Southern rappers. Its soulful, bluesy production and his bold, colorful personality made it a fan favorite, a year before his death in 2007."
+  },
+  {
+    "id": "ghostface-killah-fishscale",
+    "title": "Fishscale",
+    "artist": "Ghostface Killah",
+    "releaseDate": "2006",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ghostface Killah is an American rapper from Staten Island, New York, and a member of the Wu-Tang Clan. Fishscale is full of vivid crime stories and soul samples, with producers including Pete Rock, J Dilla and MF Doom. It includes \"Back Like That\" with Ne-Yo and reached the top five in America."
   },
   {
     "id": "lil-wayne-tha-carter-ii",
@@ -15439,6 +15459,16 @@ window.DJ_ALBUMS = [
     "history": "Snoop Doggy Dogg is an American rapper from Long Beach, California, who became a star on Dr. Dre's The Chronic. Tha Doggfather was his second album, made after Dr. Dre left Death Row Records, with production by DJ Pooh and others. It debuted at number one, though it was less praised than his classic debut."
   },
   {
+    "id": "the-roots-illadelph-halflife",
+    "title": "Illadelph Halflife",
+    "artist": "The Roots",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Roots are an American hip-hop band from Philadelphia led by rapper Black Thought and drummer Questlove. Illadelph Halflife, their third album, has a darker, harder sound than their earlier jazzy records. It includes \"What They Do\", whose video made fun of the clichés of rap videos."
+  },
+  {
     "id": "the-pharcyde-labcabincalifornia",
     "title": "Labcabincalifornia",
     "artist": "The Pharcyde",
@@ -15857,6 +15887,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Common is an American rapper and actor from Chicago, then known as Common Sense. Resurrection was his second album, produced mostly by No I.D., with jazzy, soulful beats. It includes \"I Used to Love H.E.R.\", a famous song that tells the story of hip-hop as if it were a woman he once loved."
+  },
+  {
+    "id": "gang-starr-hard-to-earn",
+    "title": "Hard to Earn",
+    "artist": "Gang Starr",
+    "releaseDate": "1994",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gang Starr were an American hip-hop duo made up of rapper Guru and producer DJ Premier. Hard to Earn has a rougher, harder sound than their earlier jazz-influenced albums, built on Premier's scratched hooks. It includes \"Mass Appeal\" and \"DWYCK\" featuring Nice & Smooth."
   },
   {
     "id": "snoop-doggy-dogg-doggystyle",
@@ -16339,6 +16379,16 @@ window.DJ_ALBUMS = [
     "history": "De La Soul were an American hip-hop trio from Long Island, New York, famous for their playful, creative style. De La Soul Is Dead was a darker, more sarcastic follow-up to their hippie-like debut, with a cover showing a broken daisy pot. It includes skits and songs that reject the \"hippie\" label given to them."
   },
   {
+    "id": "ice-t-o-g-original-gangster",
+    "title": "O.G. Original Gangster",
+    "artist": "Ice-T",
+    "releaseDate": "1991",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ice-T is an American rapper and actor from New Jersey who grew up in Los Angeles. O.G. Original Gangster is one of his best-known albums, mixing West Coast gangsta rap with social commentary. It includes the title track and \"New Jack Hustle\", and introduced his metal band Body Count on one song."
+  },
+  {
     "id": "brand-nubian-one-for-all",
     "title": "One for All",
     "artist": "Brand Nubian",
@@ -16457,6 +16507,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "LL Cool J is an American rapper and actor from Queens, New York, one of the first stars of Def Jam Records. Mama Said Knock You Out was his comeback album, produced mostly by Marley Marl. Its title song, a furious answer to critics who said he was finished, became one of his most famous songs and won a Grammy."
+  },
+  {
+    "id": "eric-b-and-rakim-let-the-rhythm-hit-em",
+    "title": "Let the Rhythm Hit 'Em",
+    "artist": "Eric B. & Rakim",
+    "releaseDate": "1990",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Eric B. & Rakim were an American hip-hop duo from Long Island, New York, made up of DJ Eric B. and rapper Rakim. Let the Rhythm Hit 'Em, their third album, has a darker, more serious tone, with Rakim's calm, complex rhymes. It includes \"In the Ghetto\" and the title track."
+  },
+  {
+    "id": "epmd-business-as-usual",
+    "title": "Business as Usual",
+    "artist": "EPMD",
+    "releaseDate": "1990",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "EPMD were an American hip-hop duo from Long Island, New York, made up of Erick Sermon and Parrish Smith. Business as Usual, their third album, kept their laid-back, funky style based on old funk samples. It introduced rapper Redman, who appears on \"Hardcore\" and \"Brothers on My Jock\"."
   },
   {
     "id": "queen-latifah-all-hail-the-queen",
@@ -16729,6 +16799,16 @@ window.DJ_ALBUMS = [
     "history": "Too $hort is an American rapper from Oakland, California, who began by selling homemade tapes from the trunk of his car. Life Is... Too $hort was his first album for Jive Records and went platinum, bringing slow, bass-heavy Bay Area rap to a national audience. His laid-back, foul-mouthed style influenced West Coast rap."
   },
   {
+    "id": "boogie-down-productions-by-all-means-necessary",
+    "title": "By All Means Necessary",
+    "artist": "Boogie Down Productions",
+    "releaseDate": "1988",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Boogie Down Productions were an American hip-hop group from the Bronx led by KRS-One. By All Means Necessary was made after the death of the group's DJ, Scott La Rock, and moved toward conscious, political rap. It includes \"My Philosophy\" and \"Stop the Violence\", and its cover copies a famous photo of Malcolm X."
+  },
+  {
     "id": "eric-b-and-rakim-paid-in-full",
     "title": "Paid in Full",
     "artist": "Eric B. & Rakim",
@@ -16757,6 +16837,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kool Moe Dee is a rapper from Harlem who first became famous in the Treacherous Three. How Ya Like Me Now went platinum, and its title track was an attack on LL Cool J that began one of hip-hop's famous feuds. He was known for his sunglasses and his skillful, complex rhymes."
+  },
+  {
+    "id": "public-enemy-yo-bum-rush-the-show",
+    "title": "Yo! Bum Rush the Show",
+    "artist": "Public Enemy",
+    "releaseDate": "1987",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Public Enemy are an American hip-hop group from Long Island, New York, led by Chuck D with hype man Flavor Flav. Yo! Bum Rush the Show was their debut album on Def Jam, produced with the team that later became the Bomb Squad. Its hard, noisy beats and political lyrics set up their later classics."
   },
   {
     "id": "beastie-boys-licensed-to-ill",
