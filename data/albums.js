@@ -46989,6 +46989,16 @@ window.DJ_ALBUMS = [
     "history": "Knocked Loose are a hardcore band from Oldham County, Kentucky. Their third album includes \"Suffocate,\" featuring Poppy, which earned a Grammy nomination. Their performance on The Tonight Show with Jimmy Fallon introduced their brutal sound to a wide TV audience."
   },
   {
+    "id": "judas-priest-invincible-shield",
+    "title": "Invincible Shield",
+    "artist": "Judas Priest",
+    "releaseDate": "2024",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Judas Priest are an English heavy metal band from Birmingham led by singer Rob Halford. Invincible Shield was released when Halford was in his seventies and was praised as one of their strongest later albums. It includes \"Panic Attack\" and \"Crown of Horns\"."
+  },
+  {
     "id": "sleep-token-take-me-back-to-eden",
     "title": "Take Me Back to Eden",
     "artist": "Sleep Token",
@@ -47099,6 +47109,16 @@ window.DJ_ALBUMS = [
     "history": "Megadeth are an American thrash metal band from Los Angeles led by Dave Mustaine. The Sick, the Dying... and the Dead! was made after Mustaine recovered from throat cancer. Its songs are about disease, death and survival, and it features bassist Steve Di Giorgio and drummer Dirk Verbeuren."
   },
   {
+    "id": "ozzy-osbourne-patient-number-9",
+    "title": "Patient Number 9",
+    "artist": "Ozzy Osbourne",
+    "releaseDate": "2022",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ozzy Osbourne was an English singer from Birmingham, famous as the voice of Black Sabbath. Patient Number 9 was produced by Andrew Watt and features guitarists including Jeff Beck, Eric Clapton, Tony Iommi and Zakk Wylde. It won the Grammy for Best Rock Album."
+  },
+  {
     "id": "archspire-bleed-the-future",
     "title": "Bleed the Future",
     "artist": "Archspire",
@@ -47157,6 +47177,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Frozen Soul are a death metal band from Fort Worth, Texas, whose songs are about winter, ice and freezing to death. Crypt of Ice, their debut album on Century Media, is slow and crushing, inspired by bands like Bolt Thrower. They became known for heavy, mosh-friendly riffs."
+  },
+  {
+    "id": "mastodon-hushed-and-grim",
+    "title": "Hushed and Grim",
+    "artist": "Mastodon",
+    "releaseDate": "2021",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mastodon are an American heavy metal band from Atlanta, Georgia. Hushed and Grim is a long double album dedicated to their late manager Nick John, who died of cancer. Its songs are about death, grief and the afterlife, and it includes \"Pushing the Tides\"."
   },
   {
     "id": "ulcerate-stare-into-death-and-be-still",
@@ -47277,6 +47307,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Gatecreeper are a death metal band from Arizona whose heavy, groovy riffs are inspired by Swedish death metal. Deserted, their second album, was released on Relapse Records. The title and artwork reflect the band's desert home, and it earned praise for its crushing, catchy songs."
+  },
+  {
+    "id": "tool-fear-inoculum",
+    "title": "Fear Inoculum",
+    "artist": "Tool",
+    "releaseDate": "2019",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Tool are an American progressive metal band from Los Angeles with singer Maynard James Keenan. Fear Inoculum was their first album in thirteen years and has long, complex songs, most over ten minutes. It debuted at number one in America, and \"7empest\" won a Grammy for Best Metal Performance."
+  },
+  {
+    "id": "slipknot-we-are-not-your-kind",
+    "title": "We Are Not Your Kind",
+    "artist": "Slipknot",
+    "releaseDate": "2019",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Slipknot are an American heavy metal band from Des Moines, Iowa, famous for their masks. We Are Not Your Kind mixes their heavy, aggressive sound with experimental and atmospheric moments. It debuted at number one in America and includes \"Unsainted\"."
   },
   {
     "id": "architects-holy-hell",
@@ -47699,6 +47749,16 @@ window.DJ_ALBUMS = [
     "history": "Behemoth are a Polish band led by Adam \"Nergal\" Darski. The Satanist was their first album after Nergal recovered from leukemia, with a bone marrow transplant. It is slower and more atmospheric than earlier albums, with horns and grand, dark arrangements, and it was widely praised as their best work."
   },
   {
+    "id": "opeth-pale-communion",
+    "title": "Pale Communion",
+    "artist": "Opeth",
+    "releaseDate": "2014",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Opeth are a Swedish progressive metal band from Stockholm led by Mikael Åkerfeldt. Pale Communion continues their move toward 1970s progressive rock, with organs, Mellotron and string arrangements. It was their first album with keyboardist Joakim Svalberg and includes \"Cusp of Eternity\"."
+  },
+  {
     "id": "avenged-sevenfold-hail-to-the-king",
     "title": "Hail to the King",
     "artist": "Avenged Sevenfold",
@@ -47817,6 +47877,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Deftones are an American alternative metal band from Sacramento, led by singer Chino Moreno. Koi No Yokan, a Japanese phrase about the feeling of love to come, mixes crushing, heavy guitars with dreamy, shoegaze-like atmospheres. It includes \"Tempest\" and \"Rosemary\" and is one of their most praised albums."
+  },
+  {
+    "id": "testament-dark-roots-of-earth",
+    "title": "Dark Roots of Earth",
+    "artist": "Testament",
+    "releaseDate": "2012",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Testament are an American thrash metal band from the San Francisco Bay Area with singer Chuck Billy. Dark Roots of Earth features drummer Gene Hoglan and reached the top twenty in America, their highest chart position. It includes \"Native Blood\", about Billy's Native American heritage."
   },
   {
     "id": "trivium-in-waves",
@@ -48017,6 +48087,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Alcest are a French band from Bagnols-sur-Cèze led by Neige, who mixes black metal with shoegaze. Écailles de lune, meaning moon scales, has long, dreamy songs that move from gentle, shimmering guitars to harsh shrieks and back. It helped create the blackgaze style that later influenced Deafheaven."
+  },
+  {
+    "id": "iron-maiden-the-final-frontier",
+    "title": "The Final Frontier",
+    "artist": "Iron Maiden",
+    "releaseDate": "2010",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Iron Maiden are an English heavy metal band from London led by bassist Steve Harris and singer Bruce Dickinson. The Final Frontier has a space theme and long, progressive songs, and reached number one in many countries. It includes \"El Dorado\", which won the Grammy for Best Metal Performance, their first Grammy win."
   },
   {
     "id": "baroness-blue-record",
@@ -48327,6 +48407,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Electric Wizard are an English doom metal band from Dorset, known for extremely heavy, fuzzy riffs and themes from horror films and the occult. Witchcult Today was recorded with old, vintage equipment and has a slightly warmer sound than their earlier albums. It is one of their most popular records."
+  },
+  {
+    "id": "megadeth-united-abominations",
+    "title": "United Abominations",
+    "artist": "Megadeth",
+    "releaseDate": "2007",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Megadeth are an American thrash metal band from Los Angeles led by Dave Mustaine. United Abominations is a political album criticizing the United Nations and world governments. It includes a new version of \"A Tout le Monde\" sung with Cristina Scabbia of Lacuna Coil."
   },
   {
     "id": "mastodon-blood-mountain",
@@ -48769,6 +48859,16 @@ window.DJ_ALBUMS = [
     "history": "Megadeth are an American thrash metal band from Los Angeles. The System Has Failed was planned as a Dave Mustaine solo album after a nerve injury in his arm forced him to relearn the guitar. It returned to a heavier sound and includes \"Die Dead Enough\" and \"Kick the Chair\"."
   },
   {
+    "id": "exodus-tempo-of-the-damned",
+    "title": "Tempo of the Damned",
+    "artist": "Exodus",
+    "releaseDate": "2004",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Exodus are an American thrash metal band from the San Francisco Bay Area, one of the first thrash bands. Tempo of the Damned was their comeback album, the last with singer Steve \"Zetro\" Souza for many years. Its fast, aggressive songs include \"Shroud of Urine\" and \"Blacklist\"."
+  },
+  {
     "id": "linkin-park-meteora",
     "title": "Meteora",
     "artist": "Linkin Park",
@@ -49107,6 +49207,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Slayer were an American thrash metal band from California. God Hates Us All is one of their angriest albums, with fast, aggressive songs about religion, violence and hate. It was released on September 11, 2001, and includes \"Disciple\", which was nominated for a Grammy."
+  },
+  {
+    "id": "kreator-violent-revolution",
+    "title": "Violent Revolution",
+    "artist": "Kreator",
+    "releaseDate": "2001",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kreator are a German thrash metal band from Essen led by Mille Petrozza. Violent Revolution marked their return to fast thrash after several experimental albums in the 1990s. It was their first album with Finnish guitarist Sami Yli-Sirniö and includes \"Reconquering the Throne\"."
   },
   {
     "id": "linkin-park-hybrid-theory",
@@ -50839,6 +50949,16 @@ window.DJ_ALBUMS = [
     "history": "Obituary are an American death metal band from Tampa, Florida, with singer John Tardy. Cause of Death, their second album, was recorded with guitarist James Murphy and produced by Scott Burns. It has slow, heavy grooves and includes a cover of Celtic Frost's \"Circle of the Tyrants\"."
   },
   {
+    "id": "black-sabbath-tyr",
+    "title": "Tyr",
+    "artist": "Black Sabbath",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Black Sabbath were an English heavy metal band from Birmingham led by guitarist Tony Iommi. Tyr, sung by Tony Martin, is loosely based on Norse mythology, named after the Norse god of war. It mixes heavy riffs with keyboards and epic, atmospheric songs."
+  },
+  {
     "id": "godflesh-streetcleaner",
     "title": "Streetcleaner",
     "artist": "Godflesh",
@@ -51347,6 +51467,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sodom are a German thrash metal band from Gelsenkirchen led by singer and bassist Tom Angelripper. Persecution Mania was their first full album with guitarist Frank Blackfire. Its fast, raw songs include \"Nuclear Winter\" and \"Christ Passion\", and it helped define Teutonic thrash."
+  },
+  {
+    "id": "black-sabbath-the-eternal-idol",
+    "title": "The Eternal Idol",
+    "artist": "Black Sabbath",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Black Sabbath were an English heavy metal band from Birmingham. The Eternal Idol was the first album with singer Tony Martin, who replaced vocals originally recorded by Ray Gillen. Its title and cover were inspired by a sculpture by Auguste Rodin."
   },
   {
     "id": "slayer-reign-in-blood",
