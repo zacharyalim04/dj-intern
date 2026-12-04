@@ -30979,6 +30979,16 @@ window.DJ_ALBUMS = [
     "history": "Depeche Mode are an English electronic band from Basildon, Essex. Memento Mori, Latin for \"remember you must die\", was their first album after the death of founding member Andy Fletcher in 2022. Made by Dave Gahan and Martin Gore as a duo, it includes \"Ghosts Again\" and reached number one in several countries."
   },
   {
+    "id": "barry-can-t-swim-when-will-we-land",
+    "title": "When Will We Land?",
+    "artist": "Barry Can't Swim",
+    "releaseDate": "2023",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Barry Can't Swim is the stage name of Joshua Mainnie, a Scottish electronic producer from Edinburgh. When Will We Land? was his debut album, mixing house beats with jazz, soul and samples of voices. It was nominated for the Mercury Prize and made him a popular live act."
+  },
+  {
     "id": "beyonce-renaissance",
     "title": "Renaissance",
     "artist": "Beyoncé",
@@ -31349,6 +31359,16 @@ window.DJ_ALBUMS = [
     "history": "The Prodigy are an English electronic band from Braintree, Essex, led by producer Liam Howlett. No Tourists was their last album with Keith Flint before his death in 2019. It reached number one in the UK and includes \"Need Some1\" and \"Light Up the Sky\"."
   },
   {
+    "id": "rufus-du-sol-solace",
+    "title": "Solace",
+    "artist": "Rüfüs Du Sol",
+    "releaseDate": "2018",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Rüfüs Du Sol are an Australian electronic trio from Sydney. Solace was written and recorded after they moved to Los Angeles, and it has a darker, more emotional sound than their earlier albums. Its moody house songs mix live instruments, deep beats and longing vocals, and they became a big live act."
+  },
+  {
     "id": "odesza-a-moment-apart",
     "title": "A Moment Apart",
     "artist": "ODESZA",
@@ -31699,6 +31719,16 @@ window.DJ_ALBUMS = [
     "history": "Max Richter is a German-born British composer known for mixing classical music with electronic sounds. Sleep is an eight-hour piece meant to be listened to while sleeping, made with advice from a neuroscientist. It has been performed at overnight concerts where the audience sleeps in beds."
   },
   {
+    "id": "arca-mutant",
+    "title": "Mutant",
+    "artist": "Arca",
+    "releaseDate": "2015",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Arca is a Venezuelan producer and singer who has worked with Björk and Kanye West. Mutant, her second album, is a wild, shifting collection of short pieces full of strange, twisted electronic sounds. It mixes beauty and harshness, and it was praised for its daring and originality."
+  },
+  {
     "id": "calvin-harris-motion",
     "title": "Motion",
     "artist": "Calvin Harris",
@@ -31817,6 +31847,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Flight Facilities are an Australian electronic duo from Sydney made up of Hugo Gruzman and James Lyell. Down to Earth, their debut album, mixes disco, house and pop with guest singers. It includes \"Crave You\" with Giselle and \"Clair de Lune\" with Christine Hoberg."
+  },
+  {
+    "id": "tycho-awake",
+    "title": "Awake",
+    "artist": "Tycho",
+    "releaseDate": "2014",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Tycho is the music project of Scott Hansen, an American producer and designer from San Francisco. Awake was recorded as a full band, with live guitar, bass and drums mixed with synthesizers. Its warm, sunny instrumental music is calm but driving, like a drive along the coast."
   },
   {
     "id": "gesaffelstein-aleph",
@@ -33039,6 +33079,36 @@ window.DJ_ALBUMS = [
     "history": "Trentemøller is the alias of Anders Trentemøller, a Danish producer from Copenhagen who started out making minimal techno for clubs. The Last Resort was his debut album and is slower and darker, mixing soft beats, guitars, eerie melodies and cinematic moods. Critics praised it, and it became a favorite for late-night listening."
   },
   {
+    "id": "cut-chemist-the-audience-s-listening",
+    "title": "The Audience's Listening",
+    "artist": "Cut Chemist",
+    "releaseDate": "2006",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cut Chemist is an American DJ and producer from Los Angeles, known as a member of Jurassic 5 and Ozomatli. The Audience's Listening, his debut solo album, is built from many samples cut and pasted together, mixing hip-hop, funk, Latin music and breakbeats."
+  },
+  {
+    "id": "above-and-beyond-tri-state",
+    "title": "Tri-State",
+    "artist": "Above & Beyond",
+    "releaseDate": "2006",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Above & Beyond are an English trance group from London. Tri-State was their debut album, mixing emotional vocal trance with instrumental pieces. It includes \"Alone Tonight\" and \"Good for Me\", sung by Zoë Johnston, and helped build their large worldwide fan base."
+  },
+  {
+    "id": "skream-skream",
+    "title": "Skream!",
+    "artist": "Skream",
+    "releaseDate": "2006",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Skream is an English producer from Croydon in south London, one of the founders of dubstep. Skream! was his debut album and one of the first full-length dubstep albums. Its deep, wobbling bass lines, sparse beats and dark moods helped spread the style beyond London clubs."
+  },
+  {
     "id": "pendulum-hold-your-colour",
     "title": "Hold Your Colour",
     "artist": "Pendulum",
@@ -33349,6 +33419,16 @@ window.DJ_ALBUMS = [
     "history": "Kraftwerk were a German electronic band from Düsseldorf who helped invent electronic pop. Tour de France Soundtracks was their first album of new music in seventeen years. Inspired by the famous bicycle race and member Ralf Hütter's love of cycling, it reached number one in Germany."
   },
   {
+    "id": "armin-van-buuren-76",
+    "title": "76",
+    "artist": "Armin van Buuren",
+    "releaseDate": "2003",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Armin van Buuren is a Dutch trance DJ and producer from Leiden, known for his radio show A State of Trance. 76 was his debut album, named after the year he was born. It includes \"Burned with Desire\" with singer Justine Suissa and mixes uplifting trance with vocal songs."
+  },
+  {
     "id": "moby-18",
     "title": "18",
     "artist": "Moby",
@@ -33657,6 +33737,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Faithless are an English electronic band from London made up of Maxi Jazz, Sister Bliss and Rollo. Outrospective mixes house music with chilled songs and thoughtful lyrics. It includes \"We Come 1\", one of their biggest dance hits, and \"Muhammad Ali\"."
+  },
+  {
+    "id": "tiesto-in-my-memory",
+    "title": "In My Memory",
+    "artist": "Tiësto",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tiësto is a Dutch DJ and producer from Breda, one of the most famous trance artists in the world. In My Memory was his debut album. It includes the title track and \"Urban Train\", and its uplifting trance sound helped him become one of the biggest DJs of the 2000s."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -34179,6 +34269,16 @@ window.DJ_ALBUMS = [
     "history": "Faithless are an English electronic band from London made up of Maxi Jazz, Sister Bliss and Rollo. Sunday 8PM, their second album, is named after the quiet end of the weekend. It includes the house anthem \"God Is a DJ\" and the calm \"Bring My Family Back\"."
   },
   {
+    "id": "goldie-saturnz-return",
+    "title": "Saturnz Return",
+    "artist": "Goldie",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Goldie is a British drum-and-bass producer and DJ from Wolverhampton. Saturnz Return was a huge, ambitious double album. It opens with \"Mother\", a piece over an hour long, and features guests including David Bowie on \"Truth\" and Noel Gallagher of Oasis on \"Temper Temper\"."
+  },
+  {
     "id": "the-prodigy-the-fat-of-the-land",
     "title": "The Fat of the Land",
     "artist": "The Prodigy",
@@ -34377,6 +34477,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Portishead are an English trip-hop band from Bristol made up of singer Beth Gibbons, Geoff Barrow and Adrian Utley. Their second album is darker and harsher than their famous debut Dummy, with scratched records and haunting strings. It includes \"All Mine\" and \"Only You\"."
+  },
+  {
+    "id": "bt-escm",
+    "title": "ESCM",
+    "artist": "BT",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "BT, Brian Transeau, is an American electronic producer from Maryland. ESCM mixes trance, breakbeat and orchestral sounds with detailed studio work. It includes \"Flaming June\", one of his best-known trance songs, and shows the careful, technical style he became known for."
   },
   {
     "id": "aphex-twin-richard-d-james-album",
@@ -35107,6 +35217,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Erasure are an English synth-pop duo made up of Andy Bell and Vince Clarke. Chorus was made using vintage analog synthesizers and reached number one in the UK. It includes \"Love to Hate You\" and \"Breath of Life\"."
+  },
+  {
+    "id": "808-state-ex-el",
+    "title": "Ex:El",
+    "artist": "808 State",
+    "releaseDate": "1991",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "808 State are an English electronic group from Manchester who were pioneers of acid house. Ex:El mixes techno and house with pop songs and features guest singers, including Bernard Sumner of New Order and Björk. It was one of the first electronic albums to reach the British top five."
   },
   {
     "id": "depeche-mode-violator",
@@ -35867,6 +35987,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Vangelis was a Greek composer and keyboard player who later scored films like Chariots of Fire and Blade Runner. China is a concept album inspired by Chinese culture and music, played on synthesizers and Asian instruments. It includes \"Chung Kuo\" and \"The Little Fete\"."
+  },
+  {
+    "id": "giorgio-moroder-e-mc2",
+    "title": "E=MC²",
+    "artist": "Giorgio Moroder",
+    "releaseDate": "1979",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Giorgio Moroder is an Italian producer famous for his electronic disco songs with Donna Summer. E=MC² was promoted as the first electronic live-to-digital album, recorded straight to digital tape. Its pulsing synthesizer disco helped shape later electronic dance music."
   },
   {
     "id": "kraftwerk-the-man-machine",
