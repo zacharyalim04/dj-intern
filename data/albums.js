@@ -47956,7 +47956,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Sech is a Panamanian reggaeton singer from Río Abajo, Panama City, known for his smooth, melodic voice. 1 of 1, his second album, mixes reggaeton with romantic R&B sounds. It features guests including Daddy Yankee, Ozuna and J Balvin, and includes \"Relación\"."
+    "history": "Sech is a Panamanian reggaeton singer from Río Abajo, Panama City, known for his smooth, melodic voice. 1 of 1, his second album, mixes reggaeton with romantic R&B sounds. It includes \"Relación\", whose remix became a worldwide hit."
   },
   {
     "id": "becky-g-mala-santa",
@@ -48146,7 +48146,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Nicky Jam is an American reggaeton singer born in Boston and raised partly in Puerto Rico and Colombia. Íntimo mixes reggaeton with romantic pop and features guests including Ozuna, Anuel AA and Romeo Santos. It includes \"Atrévete\" with Sech."
+    "history": "Nicky Jam is an American reggaeton singer born in Boston and raised partly in Puerto Rico and Colombia. Íntimo mixes reggaeton with romantic pop and features guests including Ozuna and Anuel AA. It includes \"Atrévete\" with Sech."
   },
   {
     "id": "sebastian-yatra-fantasia",
@@ -48466,7 +48466,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Jesse & Joy are a Mexican pop duo from Mexico City made up of brother and sister Jesse and Joy Huerta. Un Besito Más is a romantic pop album that won a Grammy for Best Latin Pop Album. It includes \"Ecos de Amor\" and the title song with Juan Luis Guerra."
+    "history": "Jesse & Joy are a Mexican pop duo from Mexico City made up of brother and sister Jesse and Joy Huerta. Un Besito Más is a romantic pop album that won a Grammy for Best Latin Pop Album. It includes the title song with Juan Luis Guerra."
   },
   {
     "id": "ana-tijoux-vengo",
@@ -48776,7 +48776,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Daddy Yankee is a Puerto Rican rapper and singer from San Juan, called the King of Reggaeton. Talento de Barrio was the soundtrack to a film of the same name in which he starred. It includes \"Somos de Calle\" and the title song, and mixes reggaeton with hip-hop and other Latin styles."
+    "history": "Daddy Yankee is a Puerto Rican rapper and singer from San Juan, called the King of Reggaeton. Talento de Barrio was the soundtrack to a film of the same name in which he starred. It includes \"Pose\" and the title song, and mixes reggaeton with hip-hop and other Latin styles."
   },
   {
     "id": "vicente-fernandez-para-siempre",
