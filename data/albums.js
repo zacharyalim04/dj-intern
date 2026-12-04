@@ -8419,6 +8419,16 @@ window.DJ_ALBUMS = [
     "history": "Mabel is a British-Swedish singer and songwriter, and the daughter of singer Neneh Cherry. High Expectations, her debut album, mixes pop with R&B and dance music. It includes \"Don't Call Me Up\", a breakup song that became a big hit in the United Kingdom, and \"Mad Love\"."
   },
   {
+    "id": "dermot-kennedy-without-fear",
+    "title": "Without Fear",
+    "artist": "Dermot Kennedy",
+    "releaseDate": "2019",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dermot Kennedy is an Irish singer and songwriter from Dublin who started as a busker. Without Fear, his debut album, mixes folk-style singing with hip-hop beats. It includes \"Outnumbered\" and \"Power Over Me\" and reached number one in Ireland and the United Kingdom."
+  },
+  {
     "id": "sabrina-carpenter-singular-act-i",
     "title": "Singular: Act I",
     "artist": "Sabrina Carpenter",
@@ -8567,6 +8577,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Shawn Mendes is a Canadian singer-songwriter from Pickering, Ontario. His self-titled third album has a more grown-up sound mixing pop, soul and rock. It includes \"In My Blood\" and \"Youth\" with Khalid, and debuted at number one in America."
+  },
+  {
+    "id": "calum-scott-only-human",
+    "title": "Only Human",
+    "artist": "Calum Scott",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Calum Scott is an English singer and songwriter from Hull who first became known on the talent show Britain's Got Talent. Only Human, his debut album, has emotional pop ballads. It includes his slow cover of Robyn's \"Dancing On My Own\" and \"You Are the Reason\"."
   },
   {
     "id": "charli-xcx-pop-2",
@@ -9429,6 +9449,16 @@ window.DJ_ALBUMS = [
     "history": "Gotye is the stage name of Wouter De Backer, a Belgian-born Australian musician who builds songs from samples. Making Mirrors includes \"Somebody That I Used to Know\" with Kimbra, a breakup duet that became a worldwide number one and won the Grammy for Record of the Year."
   },
   {
+    "id": "olly-murs-in-case-you-didn-t-know",
+    "title": "In Case You Didn't Know",
+    "artist": "Olly Murs",
+    "releaseDate": "2011",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Olly Murs is an English singer from Essex who finished second on The X Factor in 2009. In Case You Didn't Know reached number one in the United Kingdom. It includes \"Heart Skips a Beat\" with Rizzle Kicks and \"Dance with Me Tonight\", both number-one hits."
+  },
+  {
     "id": "robyn-body-talk",
     "title": "Body Talk",
     "artist": "Robyn",
@@ -9627,6 +9657,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Paolo Nutini is a Scottish singer and songwriter from Paisley, with an Italian family background. Sunny Side Up mixes folk, soul, ska and old-time music. It includes \"Candy\" and \"Pencil Full of Lead\", and it reached number one in the United Kingdom."
+  },
+  {
+    "id": "jls-jls",
+    "title": "JLS",
+    "artist": "JLS",
+    "releaseDate": "2009",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "JLS are an English boy band who finished second on the talent show The X Factor in 2008. Their debut album mixes pop and R&B with dance beats. It includes \"Beat Again\" and \"Everybody in Love\", both number-one hits, and it reached number one in the United Kingdom."
   },
   {
     "id": "beyonce-i-am-sasha-fierce",
@@ -9919,6 +9959,16 @@ window.DJ_ALBUMS = [
     "history": "Aly & AJ are an American pop duo of sisters, Alyson and Amanda Michalka, who were also Disney Channel actresses. Insomniatic includes \"Potential Breakup Song\", a sassy, synth-heavy pop song that became a big hit. Years later the song went viral again, and they re-recorded it with an explicit version."
   },
   {
+    "id": "scouting-for-girls-scouting-for-girls",
+    "title": "Scouting for Girls",
+    "artist": "Scouting for Girls",
+    "releaseDate": "2007",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Scouting for Girls are an English pop-rock band from London led by singer and pianist Roy Stride. Their debut album has catchy, cheerful piano-led pop songs. It includes \"She's So Lovely\" and \"Elvis Ain't Dead\" and reached number one in the United Kingdom."
+  },
+  {
     "id": "taylor-swift-taylor-swift",
     "title": "Taylor Swift",
     "artist": "Taylor Swift",
@@ -10189,6 +10239,16 @@ window.DJ_ALBUMS = [
     "history": "Joss Stone is an English soul singer from Devon who became famous as a teenager for her big, mature voice. Mind Body & Soul, her second album, includes more of her own songs. It includes \"You Had Me\" and reached number one in the United Kingdom."
   },
   {
+    "id": "emma-bunton-free-me",
+    "title": "Free Me",
+    "artist": "Emma Bunton",
+    "releaseDate": "2004",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Emma Bunton is an English singer, known as Baby Spice in the Spice Girls. Free Me, her second solo album, has a warm, 1960s-inspired sound with Latin and bossa nova touches. It includes \"Maybe\" and the title track \"Free Me\"."
+  },
+  {
     "id": "mandy-moore-coverage",
     "title": "Coverage",
     "artist": "Mandy Moore",
@@ -10329,6 +10389,16 @@ window.DJ_ALBUMS = [
     "history": "Robbie Williams is an English singer from Stoke-on-Trent, formerly a member of Take That. Escapology was recorded mostly in Los Angeles after he signed a very large record deal with EMI. It includes \"Feel\", one of his best-known songs, and reached number one in the UK."
   },
   {
+    "id": "will-young-from-now-on",
+    "title": "From Now On",
+    "artist": "Will Young",
+    "releaseDate": "2002",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Will Young is an English singer who won the first series of the talent show Pop Idol in 2002. From Now On, his debut album, reached number one in the United Kingdom. It includes \"Anything Is Possible\" and \"Evergreen\", released together as one of the fastest-selling singles in British history."
+  },
+  {
     "id": "shakira-laundry-service",
     "title": "Laundry Service",
     "artist": "Shakira",
@@ -10419,6 +10489,26 @@ window.DJ_ALBUMS = [
     "history": "NSYNC were an American boy band formed in Orlando, Florida, with Justin Timberlake and JC Chasez as lead singers. Celebrity, their last album, has more R&B and electronic sounds, and the members co-wrote many songs. It includes \"Pop\", \"Gone\" and \"Girlfriend\"."
   },
   {
+    "id": "natalie-imbruglia-white-lilies-island",
+    "title": "White Lilies Island",
+    "artist": "Natalie Imbruglia",
+    "releaseDate": "2001",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Natalie Imbruglia is an Australian singer and actor who first became known on the soap opera Neighbours. White Lilies Island, her second album, named after a place by the River Thames near her home, has gentle, thoughtful pop-rock. It includes \"That Day\" and \"Wrong Impression\"."
+  },
+  {
+    "id": "blue-all-rise",
+    "title": "All Rise",
+    "artist": "Blue",
+    "releaseDate": "2001",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Blue are an English boy band from London. All Rise, their debut album, mixes pop and R&B with smooth harmonies. It includes the title track, \"Too Close\" and \"If You Come Back\", which reached number one in the United Kingdom."
+  },
+  {
     "id": "robbie-williams-sing-when-you-re-winning",
     "title": "Sing When You're Winning",
     "artist": "Robbie Williams",
@@ -10507,6 +10597,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Atomic Kitten were an English girl group from Liverpool. Right Now was their debut album, and it was re-released after singer Kerry Katona left and Jenny Frost joined. The new version added \"Whole Again\", a ballad that became a number-one hit in the United Kingdom."
+  },
+  {
+    "id": "anastacia-not-that-kind",
+    "title": "Not That Kind",
+    "artist": "Anastacia",
+    "releaseDate": "2000",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Anastacia is an American singer from Chicago with a powerful, soulful voice, especially popular in Europe. Not That Kind, her debut album, mixes pop, soul and dance music. It includes \"I'm Outta Love\", which became a big hit across Europe and Australia."
   },
   {
     "id": "christina-aguilera-christina-aguilera",
@@ -10607,6 +10707,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "S Club 7 were a British pop group put together for their own children's television series, Miami 7. S Club was their debut album, full of bright, catchy pop for young fans. It includes \"Bring It All Back\", a number-one hit in the United Kingdom, and \"S Club Party\"."
+  },
+  {
+    "id": "geri-halliwell-schizophonic",
+    "title": "Schizophonic",
+    "artist": "Geri Halliwell",
+    "releaseDate": "1999",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Geri Halliwell is an English singer, known as Ginger Spice in the Spice Girls. Schizophonic was her first solo album after leaving the group in 1998. It includes \"Mi Chico Latino\", \"Lift Me Up\" and \"Bag It Up\", all number-one hits in the United Kingdom."
   },
   {
     "id": "cher-believe",
@@ -10949,6 +11059,16 @@ window.DJ_ALBUMS = [
     "history": "Michael Jackson was an American singer from Gary, Indiana, called the King of Pop. HIStory is a double album, with one disc of greatest hits and one of new songs. The new songs include \"Scream\", a duet with his sister Janet, \"You Are Not Alone\" and \"Earth Song\", a big hit in Europe."
   },
   {
+    "id": "boyzone-said-and-done",
+    "title": "Said and Done",
+    "artist": "Boyzone",
+    "releaseDate": "1995",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Boyzone are an Irish boy band from Dublin, with singers Ronan Keating and Stephen Gately. Said and Done, their debut album, reached number one in the United Kingdom. It includes their cover of the Osmonds' \"Love Me for a Reason\", their first big hit."
+  },
+  {
     "id": "seal-seal",
     "title": "Seal",
     "artist": "Seal",
@@ -11047,6 +11167,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Ace of Base were a Swedish pop group from Gothenburg who mixed pop with reggae rhythms. The Sign, the American version of their debut album, became one of the best-selling debut albums ever. It includes \"All That She Wants\", \"The Sign\" and \"Don't Turn Around\"."
+  },
+  {
+    "id": "east-17-walthamstow",
+    "title": "Walthamstow",
+    "artist": "East 17",
+    "releaseDate": "1993",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "East 17 were an English boy band from Walthamstow in east London, with a tougher street style than other boy bands. Walthamstow, their debut album named after their hometown, mixes pop with dance and hip-hop beats. It includes \"House of Love\" and \"Deep\"."
   },
   {
     "id": "annie-lennox-diva",
