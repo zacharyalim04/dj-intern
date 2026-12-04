@@ -5149,6 +5149,16 @@ window.DJ_ALBUMS = [
     "history": "Armand Hammer are New York rappers billy woods and ELUCID, whose dense, poetic lyrics deal with history, colonialism and violence. Haram, produced entirely by The Alchemist, is named after the Arabic word for forbidden, and its cover featured an image of skinned pig heads that was censored on streaming services. It was hailed as one of the best rap albums of the year."
   },
   {
+    "id": "navy-blue-navy-s-reprise",
+    "title": "Navy's Reprise",
+    "artist": "Navy Blue",
+    "releaseDate": "2021",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Navy Blue is Sage Elsesser, a Los Angeles rapper and producer who was also a professional skateboarder and model. Navy's Reprise is quiet, soulful rap over soft samples, with personal lyrics about family, faith and healing. He is a key figure in the young underground scene around MIKE and Earl Sweatshirt."
+  },
+  {
     "id": "playboi-carti-whole-lotta-red",
     "title": "Whole Lotta Red",
     "artist": "Playboi Carti",
@@ -5219,6 +5229,26 @@ window.DJ_ALBUMS = [
     "history": "Westside Gunn is a rapper from Buffalo, New York, who co-founded Griselda Records with his brother Conway the Machine. Inspired by a trip to Paris Fashion Week, Pray for Paris mixes gritty street rap with luxury fashion references. Its cover was designed by Virgil Abloh, and it features Tyler, the Creator, Joey Bada$$ and Freddie Gibbs."
   },
   {
+    "id": "jay-electronica-a-written-testimony",
+    "title": "A Written Testimony",
+    "artist": "Jay Electronica",
+    "releaseDate": "2020-03-13",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jay Electronica is a rapper from New Orleans who became famous in 2009 with \"Exhibit C\" but did not release a debut album for over a decade. A Written Testimony finally arrived in 2020, with Jay-Z rapping on most songs. It deals with faith and the Nation of Islam."
+  },
+  {
+    "id": "boldy-james-and-the-alchemist-the-price-of-tea-in-china",
+    "title": "The Price of Tea in China",
+    "artist": "Boldy James & The Alchemist",
+    "releaseDate": "2020-02-07",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Boldy James is a rapper from Detroit known for his calm, detailed storytelling about the street life he lived. The Price of Tea in China is entirely produced by The Alchemist, who has worked with Mobb Deep and Earl Sweatshirt. It made Boldy one of the most respected underground rappers."
+  },
+  {
     "id": "mac-miller-circles",
     "title": "Circles",
     "artist": "Mac Miller",
@@ -5227,6 +5257,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Mac Miller was working on Circles, a companion to Swimming, when he died in 2018. Producer Jon Brion, who had worked closely with him, finished the album using his recordings and notes. Its gentle, folk-tinged songs about self-acceptance felt like a farewell, and fans embraced it as a moving final statement."
+  },
+  {
+    "id": "pink-siifu-negro",
+    "title": "NEGRO",
+    "artist": "Pink Siifu",
+    "releaseDate": "2020",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pink Siifu is a rapper from Birmingham, Alabama, who often changes styles between albums. NEGRO is a loud, angry album mixing rap with punk, noise and free jazz, protesting racism and police violence. It is very different from his softer, soulful earlier music."
+  },
+  {
+    "id": "che-noir-as-god-intended",
+    "title": "As God Intended",
+    "artist": "Che Noir",
+    "releaseDate": "2020",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Che Noir is a rapper and producer from Buffalo, New York, connected to the Griselda crew. As God Intended features Griselda's Benny the Butcher and others over gritty, soulful beats. She is known for her vivid storytelling and calm, cool flow."
   },
   {
     "id": "post-malone-hollywood-s-bleeding",
@@ -5307,6 +5357,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Mavi is a rapper from Charlotte, North Carolina, who recorded his debut album while studying at Howard University. Let the Sun Talk is full of thoughtful verses about Black identity, family and growing up, delivered in a calm, flowing style over soulful beats. It earned praise from critics and fellow rappers."
+  },
+  {
+    "id": "your-old-droog-jewelry",
+    "title": "Jewelry",
+    "artist": "Your Old Droog",
+    "releaseDate": "2019",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Your Old Droog is a Ukrainian-born rapper from Coney Island, Brooklyn. When he first appeared, some fans believed he was actually Nas rapping under a fake name. Jewelry is about his Jewish identity, mixing clever rhymes with references to his heritage."
   },
   {
     "id": "21-savage-i-am-i-was",
@@ -5439,6 +5499,16 @@ window.DJ_ALBUMS = [
     "history": "Barrington Hendricks, known as JPEGMAFIA, grew up between New York and Alabama and served in the US Air Force, including in Iraq. Veteran mixes harsh, glitchy beats with internet humor and sharp political commentary. He produced it himself, and its chaotic energy made him one of the most original voices in experimental rap."
   },
   {
+    "id": "rapsody-laila-s-wisdom",
+    "title": "Laila's Wisdom",
+    "artist": "Rapsody",
+    "releaseDate": "2017-09-22",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Rapsody is a rapper from Snow Hill, North Carolina, signed to producer 9th Wonder's label Jamla. Laila's Wisdom, named after her grandmother, features Kendrick Lamar, Anderson .Paak and Black Thought. It was nominated for the Grammy for Best Rap Album."
+  },
+  {
     "id": "open-mike-eagle-brick-body-kids-still-daydream",
     "title": "Brick Body Kids Still Daydream",
     "artist": "Open Mike Eagle",
@@ -5477,6 +5547,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "4:44 is Jay-Z's most personal album, a response to his wife Beyoncé's Lemonade, which hinted at his infidelity. On the title track, named after the time he woke up to write it, he apologizes to her. Produced entirely by No I.D., the album also discusses Black wealth, his mother's coming out, and his past mistakes."
+  },
+  {
+    "id": "vince-staples-big-fish-theory",
+    "title": "Big Fish Theory",
+    "artist": "Vince Staples",
+    "releaseDate": "2017-06-23",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vince Staples is a rapper from Long Beach, California, known for his dry humor and sharp lyrics. Big Fish Theory mixes rap with electronic music, house and UK garage, with production from SOPHIE and Flume. Kendrick Lamar appears on \"Yeah Right.\""
   },
   {
     "id": "kendrick-lamar-damn",
@@ -5757,6 +5837,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "A$AP Rocky is from Harlem and leads the A$AP Mob collective. His debut album debuted at number one and mixes New York rap with the slowed-down sounds of Houston and Memphis. \"F**kin' Problems,\" with Drake, 2 Chainz and Kendrick Lamar, became a huge hit, and Skrillex produced one track."
+  },
+  {
+    "id": "roc-marciano-reloaded",
+    "title": "Reloaded",
+    "artist": "Roc Marciano",
+    "releaseDate": "2012-11-13",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Roc Marciano is a rapper from Hempstead, Long Island, who was once part of Busta Rhymes's Flipmode Squad. He produces most of his own music with dusty, drumless samples. Reloaded is full of clever, luxurious street rhymes and helped inspire the Griselda movement."
   },
   {
     "id": "kendrick-lamar-gkmc",
