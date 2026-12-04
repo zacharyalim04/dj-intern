@@ -36829,6 +36829,16 @@ window.DJ_ALBUMS = [
     "history": "Bongripper are an American instrumental doom metal band from Chicago, known for jokey titles and extremely heavy, slow songs. Satan Worshipping Doom is made of very long pieces built from huge, crushing riffs, with no vocals at all. The band released it themselves, and it became a favorite in the underground doom scene."
   },
   {
+    "id": "watain-lawless-darkness",
+    "title": "Lawless Darkness",
+    "artist": "Watain",
+    "releaseDate": "2010",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Watain are a Swedish black metal band from Uppsala, known for intense, ritual-like live shows with fire and animal remains. Lawless Darkness has long, epic songs with fast black metal and melodic guitar leads, ending with the nearly fifteen-minute \"Waters of Ain\". It brought them to a much wider audience."
+  },
+  {
     "id": "baroness-blue-record",
     "title": "Blue Record",
     "artist": "Baroness",
@@ -37059,6 +37069,16 @@ window.DJ_ALBUMS = [
     "history": "Primordial are an Irish metal band from Skerries, near Dublin, led by singer Alan Averill. They mix black metal, folk melodies and huge, slow riffs with songs about Irish history and struggle. To the Nameless Dead is one of their most praised albums, with dramatic, mournful vocals and long, marching songs."
   },
   {
+    "id": "turisas-the-varangian-way",
+    "title": "The Varangian Way",
+    "artist": "Turisas",
+    "releaseDate": "2007",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Turisas are a Finnish folk metal band from Hämeenlinna, known for wearing war paint and fur on stage. The Varangian Way is a concept album following Viking travelers on a journey from Scandinavia toward Constantinople. It mixes metal with orchestras, choirs, accordion and violin, and sounds like a film soundtrack."
+  },
+  {
     "id": "mastodon-blood-mountain",
     "title": "Blood Mountain",
     "artist": "Mastodon",
@@ -37259,6 +37279,16 @@ window.DJ_ALBUMS = [
     "history": "Municipal Waste are an American crossover thrash band from Richmond, Virginia, known for short, fast songs about partying, skateboarding and horror movies. Hazardous Mutation was their first album for Earache Records and helped spark a revival of 1980s-style thrash among young metal fans in the 2000s."
   },
   {
+    "id": "moonsorrow-verisakeet",
+    "title": "Verisäkeet",
+    "artist": "Moonsorrow",
+    "releaseDate": "2005",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Moonsorrow are a Finnish folk and black metal band from Helsinki, sung in Finnish, led by cousins Ville and Henri Sorvali. Verisäkeet, meaning blood verses, has five very long songs mixing black metal, folk melodies, choirs and nature sounds. Fans see it as one of the greatest pagan metal albums."
+  },
+  {
     "id": "isis-panopticon",
     "title": "Panopticon",
     "artist": "Isis",
@@ -37399,6 +37429,16 @@ window.DJ_ALBUMS = [
     "history": "Deathspell Omega are a mysterious French black metal band who never play live and rarely reveal who is in the band. Si monumentum requires, circumspice was the start of a trilogy of albums about God, Satan and humanity. It mixes chaotic, dissonant black metal with choirs and religious chants."
   },
   {
+    "id": "finntroll-nattfodd",
+    "title": "Nattfödd",
+    "artist": "Finntroll",
+    "releaseDate": "2004",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Finntroll are a Finnish folk metal band from Helsinki who sing in Swedish and mix black metal with humppa, a fast Finnish polka-like dance music. Nattfödd includes \"Trollhammaren\", a catchy, bouncy song that became their most famous track. Their fun, trollish image made them popular across Europe."
+  },
+  {
     "id": "linkin-park-meteora",
     "title": "Meteora",
     "artist": "Linkin Park",
@@ -37457,6 +37497,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Agoraphobic Nosebleed are an American grindcore band from Massachusetts, led by guitarist Scott Hull of Pig Destroyer, who uses a drum machine instead of a drummer. Altered States of America packs 100 songs into about 20 minutes and was released on a tiny three-inch CD. It is famous as one of the most extreme records ever made."
+  },
+  {
+    "id": "enslaved-below-the-lights",
+    "title": "Below the Lights",
+    "artist": "Enslaved",
+    "releaseDate": "2003",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Enslaved are a Norwegian metal band from Haugesund who started in black metal and moved toward progressive metal. Below the Lights mixes harsh black metal with psychedelic passages, flute and long, winding songs about Norse myth. It marked their move into the progressive sound they later became famous for."
+  },
+  {
+    "id": "korpiklaani-spirit-of-the-forest",
+    "title": "Spirit of the Forest",
+    "artist": "Korpiklaani",
+    "releaseDate": "2003",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Korpiklaani are a Finnish folk metal band from Lahti whose name means clan of the forest. Spirit of the Forest was their debut album, mixing metal guitars with accordion, fiddle and joik-style singing. They became famous for cheerful drinking songs and for bringing folk dance music into heavy metal."
   },
   {
     "id": "agalloch-the-mantle",
@@ -37657,6 +37717,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pig Destroyer are an American grindcore band from Alexandria, Virginia, led by singer and lyricist J.R. Hayes and guitarist Scott Hull. Prowler in the Yard was released by Relapse Records and is a dark concept album about a stalker and a broken relationship. Its short, savage songs made it a modern grindcore classic."
+  },
+  {
+    "id": "ensiferum-ensiferum",
+    "title": "Ensiferum",
+    "artist": "Ensiferum",
+    "releaseDate": "2001",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ensiferum are a Finnish folk metal band from Helsinki whose name is Latin for sword-bearing. Their debut album mixes melodic death metal and power metal with Finnish folk melodies, choirs and heroic, Viking-themed lyrics. Its fast, catchy songs helped start the folk metal boom of the 2000s."
   },
   {
     "id": "linkin-park-hybrid-theory",
@@ -38247,6 +38317,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Moonspell are a Portuguese gothic metal band from near Lisbon led by singer Fernando Ribeiro. Irreligious mixes heavy guitars with keyboards, dark romantic lyrics and growled and spoken vocals. Songs like \"Opium\" made it a hit in Portugal and in the European gothic metal scene."
+  },
+  {
+    "id": "dark-funeral-the-secrets-of-the-black-arts",
+    "title": "The Secrets of the Black Arts",
+    "artist": "Dark Funeral",
+    "releaseDate": "1996",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dark Funeral are a Swedish black metal band from Stockholm, known for extremely fast, relentless playing. The Secrets of the Black Arts was their debut album, full of blast-beat drumming and cold, buzzing guitar melodies. It became a classic of Swedish black metal and a model for very fast, aggressive bands."
   },
   {
     "id": "dark-tranquillity-the-gallery",
@@ -38897,6 +38977,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Blasphemy are a Canadian band from Burnaby, British Columbia. Fallen Angel of Doom is noisy, chaotic and extremely fast, mixing black metal, death metal and grindcore. It created the style later called war metal and influenced many underground extreme metal bands."
+  },
+  {
+    "id": "bathory-hammerheart",
+    "title": "Hammerheart",
+    "artist": "Bathory",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bathory was a Swedish metal project led by Quorthon, who helped create black metal in the 1980s. Hammerheart left raw black metal behind for slow, epic songs about Norse myth and Viking history, with choirs, sound effects and huge, marching riffs. It is often credited with creating Viking metal."
   },
   {
     "id": "godflesh-streetcleaner",
