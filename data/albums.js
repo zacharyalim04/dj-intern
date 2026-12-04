@@ -16619,6 +16619,26 @@ window.DJ_ALBUMS = [
     "history": "Millie Jackson is an American soul singer from Georgia known for her frank, funny and sexy lyrics. Caught Up is a concept album: the first side is told by a woman having an affair with a married man, and the second side by the wife. It includes a long version of \"(If Loving You Is Wrong) I Don't Want to Be Right\"."
   },
   {
+    "id": "syreeta-stevie-wonder-presents-syreeta",
+    "title": "Stevie Wonder Presents Syreeta",
+    "artist": "Syreeta",
+    "releaseDate": "1974",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Syreeta Wright was an American singer and songwriter from Pittsburgh who co-wrote songs with Stevie Wonder and was briefly married to him. This album, produced by Wonder after their divorce, mixes soul with synthesizers and gentle, dreamy songs. It includes \"Your Kiss Is Sweet\", a hit in the UK."
+  },
+  {
+    "id": "shirley-brown-woman-to-woman",
+    "title": "Woman to Woman",
+    "artist": "Shirley Brown",
+    "releaseDate": "1974",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Shirley Brown is an American soul singer from Arkansas. The title track of Woman to Woman begins with her calling the other woman in her man's life, speaking before she sings. It became a number-one R&B hit and one of the last big hits for the Stax label before it went bankrupt."
+  },
+  {
     "id": "marvin-gaye-let-s-get-it-on",
     "title": "Let's Get It On",
     "artist": "Marvin Gaye",
@@ -16727,6 +16747,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "MFSB were the house band of Philadelphia International Records, the label of producers Kenny Gamble and Leon Huff. They played on hits by the O'Jays and Harold Melvin & the Blue Notes. Love Is the Message includes \"TSOP (The Sound of Philadelphia)\", the theme of the TV show Soul Train and a US number one."
+  },
+  {
+    "id": "lamont-dozier-out-here-on-my-own",
+    "title": "Out Here on My Own",
+    "artist": "Lamont Dozier",
+    "releaseDate": "1973",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lamont Dozier was an American songwriter and producer from Detroit, part of the trio Holland–Dozier–Holland, who wrote many of Motown's biggest hits for the Supremes and Four Tops. Out Here on My Own was his first solo album after leaving Motown, and includes \"Trying to Hold On to My Woman\"."
+  },
+  {
+    "id": "o-v-wright-memphis-unlimited",
+    "title": "Memphis Unlimited",
+    "artist": "O.V. Wright",
+    "releaseDate": "1973",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "O.V. Wright was an American soul singer from Tennessee with a raw, gospel-trained voice, known as one of the greatest deep soul singers. Memphis Unlimited was produced by Willie Mitchell, who also worked with Al Green. Though never a big star, Wright influenced many singers and is loved by soul collectors."
   },
   {
     "id": "stevie-wonder-talking-book",
@@ -16969,6 +17009,26 @@ window.DJ_ALBUMS = [
     "history": "Hound Dog Taylor was an American blues slide guitarist from Mississippi who played in Chicago's bars and was born with six fingers on each hand. Bruce Iglauer started Alligator Records just to release this loud, raw, joyful album, which became the label's first record."
   },
   {
+    "id": "bobby-womack-communication",
+    "title": "Communication",
+    "artist": "Bobby Womack",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bobby Womack was an American singer, songwriter and guitarist from Cleveland who started in his family gospel group and played guitar for Sam Cooke. Communication mixes gritty soul with his own songs and covers of pop hits. It includes \"That's the Way I Feel About Cha\", which became one of his first big solo hits."
+  },
+  {
+    "id": "margie-joseph-margie-joseph-makes-a-new-impression",
+    "title": "Margie Joseph Makes a New Impression",
+    "artist": "Margie Joseph",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Margie Joseph is an American soul singer from Mississippi who recorded for Stax's Volt label. Her debut album mixes deep Southern soul with her powerful, churchy voice. It includes a slow, dramatic version of the Supremes' \"Stop! In the Name of Love\"."
+  },
+  {
     "id": "minnie-riperton-come-to-my-garden",
     "title": "Come to My Garden",
     "artist": "Minnie Riperton",
@@ -17089,6 +17149,16 @@ window.DJ_ALBUMS = [
     "history": "The Temptations were Motown's top male vocal group. Producer Norman Whitfield pushed them toward psychedelic soul, with fuzz guitars, wah-wah effects and lyrics about drugs and social problems. The title track, about escaping poverty, won Motown's first Grammy, and it began the group's psychedelic era."
   },
   {
+    "id": "mavis-staples-mavis-staples",
+    "title": "Mavis Staples",
+    "artist": "Mavis Staples",
+    "releaseDate": "1969",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mavis Staples is an American singer from Chicago and the lead voice of her family's gospel and soul group, the Staple Singers. Her first solo album, released by Stax's Volt label, shows off her deep, warm voice on soul songs and ballads. She went on to a long solo career and won several Grammys."
+  },
+  {
     "id": "aretha-franklin-lady-soul",
     "title": "Lady Soul",
     "artist": "Aretha Franklin",
@@ -17117,6 +17187,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Dr. John was the stage name of Mac Rebennack, a New Orleans session musician. Gris-Gris, recorded in Los Angeles, mixes New Orleans R&B with voodoo imagery, chanting and swampy psychedelic sounds. Songs like \"I Walk on Guilded Splinters\" made it a cult classic, and he became a legend of New Orleans music."
+  },
+  {
+    "id": "jerry-butler-the-ice-man-cometh",
+    "title": "The Ice Man Cometh",
+    "artist": "Jerry Butler",
+    "releaseDate": "1968",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jerry Butler is an American soul singer from Chicago, nicknamed the Ice Man for his smooth, cool voice, who first sang with the Impressions. The Ice Man Cometh was produced by Kenny Gamble and Leon Huff before they founded Philadelphia International. It includes \"Hey, Western Union Man\" and \"Never Give You Up\"."
   },
   {
     "id": "aretha-franklin-i-never-loved-a-man-the-way-i-love-you",
@@ -17189,6 +17269,16 @@ window.DJ_ALBUMS = [
     "history": "Magic Sam was an American blues guitarist and singer from Mississippi who became a star of Chicago's West Side blues. West Side Soul, released by Delmark Records, mixes blues with soul and his tremolo-heavy guitar. It includes \"Sweet Home Chicago\". He died of a heart attack in 1969 at age 32."
   },
   {
+    "id": "jackie-wilson-higher-and-higher",
+    "title": "Higher and Higher",
+    "artist": "Jackie Wilson",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Jackie Wilson was an American singer from Detroit known as Mr. Excitement for his wild dancing and powerful voice, who influenced Elvis Presley and Michael Jackson. Higher and Higher includes \"(Your Love Keeps Lifting Me) Higher and Higher\", recorded in Chicago, which became one of the most famous soul songs ever."
+  },
+  {
     "id": "sam-and-dave-hold-on-i-m-comin",
     "title": "Hold On, I'm Comin'",
     "artist": "Sam & Dave",
@@ -17217,6 +17307,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Percy Sledge was a hospital worker from Alabama when he recorded his first single. \"When a Man Loves a Woman\", a slow, emotional ballad with an organ and horns, went to number one on both the pop and R&B charts. It was the first number-one hit recorded in Muscle Shoals, Alabama."
+  },
+  {
+    "id": "james-carr-you-got-my-mind-messed-up",
+    "title": "You Got My Mind Messed Up",
+    "artist": "James Carr",
+    "releaseDate": "1966",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "James Carr was an American soul singer from Mississippi who recorded for the small Memphis label Goldwax. You Got My Mind Messed Up includes \"The Dark End of the Street\", a sad song about a secret love affair that became a soul classic. His career was cut short by mental illness."
   },
   {
     "id": "otis-redding-otis-blue-otis-redding-sings-soul",
@@ -38916,7 +39016,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "We All Together were a band from Lima, Peru, led by Carlos Guerrero. Their debut, sung in English, is sweet, melodic pop rock inspired by the Beatles and Badfinger, including covers of songs by Paul McCartney and Badfinger. Long forgotten, it was later reissued and found fans around the world."
+    "history": "We All Together were a band from Lima, Peru, led by Carlos Guerrero. Their debut, sung in English, is sweet, melodic pop rock inspired by the Beatles and Badfinger. Long forgotten, it was later reissued and found fans around the world."
   },
   {
     "id": "victor-jara-el-derecho-de-vivir-en-paz",
