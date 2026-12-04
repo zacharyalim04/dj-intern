@@ -7859,6 +7859,16 @@ window.DJ_ALBUMS = [
     "history": "Lana Del Rey is an American singer-songwriter from New York known for her dreamy, nostalgic style. This long album mixes piano ballads, gospel and hip-hop with personal lyrics about family, faith and legacy. It includes \"A&W\" and the title song, and features Jon Batiste and Father John Misty."
   },
   {
+    "id": "kylie-minogue-tension",
+    "title": "Tension",
+    "artist": "Kylie Minogue",
+    "releaseDate": "2023",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kylie Minogue is an Australian pop singer and one of the best-selling female artists of all time. Tension has catchy, club-ready dance-pop. It includes \"Padam Padam\", which became a viral hit and won a Grammy Award, her first in nearly twenty years."
+  },
+  {
     "id": "taylor-swift-midnights",
     "title": "Midnights",
     "artist": "Taylor Swift",
@@ -8157,6 +8167,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Becky Hill is an English singer and songwriter from Worcestershire who first became known on the talent show The Voice UK. Only Honest on the Weekend, her debut album, is full of dance-pop songs made for clubs. It includes \"Remember\" with David Guetta."
+  },
+  {
+    "id": "abba-voyage",
+    "title": "Voyage",
+    "artist": "ABBA",
+    "releaseDate": "2021",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "ABBA are a Swedish pop group who became one of the best-selling acts in history in the 1970s. Voyage was their first album in forty years. It includes \"I Still Have Faith in You\" and \"Don't Shut Me Down\", and its release came with a concert show in London using digital avatars of the band."
   },
   {
     "id": "bree-runway-2000and4eva",
@@ -8567,6 +8587,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Dermot Kennedy is an Irish singer and songwriter from Dublin who started as a busker. Without Fear, his debut album, mixes folk-style singing with hip-hop beats. It includes \"Outnumbered\" and \"Power Over Me\" and reached number one in Ireland and the United Kingdom."
+  },
+  {
+    "id": "mahmood-gioventu-bruciata",
+    "title": "Gioventù bruciata",
+    "artist": "Mahmood",
+    "releaseDate": "2019",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mahmood is an Italian singer and songwriter from Milan with Egyptian and Sardinian roots. Gioventù bruciata, his debut album, mixes pop with R&B, hip-hop and Arabic influences. It includes \"Soldi\", which won the Sanremo Music Festival and came second at Eurovision."
   },
   {
     "id": "sabrina-carpenter-singular-act-i",
@@ -8999,6 +9029,16 @@ window.DJ_ALBUMS = [
     "history": "Big Bang are a South Korean boy band led by G-Dragon, who wrote and produced much of their music. Made collects singles released over the previous year, including \"Bang Bang Bang\" and \"Loser\". The singles topped Korean charts, and they helped bring K-pop to a global audience."
   },
   {
+    "id": "aurora-all-my-demons-greeting-me-as-a-friend",
+    "title": "All My Demons Greeting Me as a Friend",
+    "artist": "Aurora",
+    "releaseDate": "2016",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Aurora is a Norwegian singer and songwriter from Bergen with a soft, ethereal voice. Her debut album mixes electronic pop with folk and dreamy, nature-inspired lyrics. It includes \"Runaway\", which later found a huge audience online, and \"Running with the Wolves\"."
+  },
+  {
     "id": "troye-sivan-blue-neighbourhood",
     "title": "Blue Neighbourhood",
     "artist": "Troye Sivan",
@@ -9409,6 +9449,16 @@ window.DJ_ALBUMS = [
     "history": "Tom Odell is an English singer, songwriter and pianist from Sussex. Long Way Down, his debut album, has emotional piano-led songs about love and heartbreak. It reached number one in the United Kingdom and includes \"Another Love\", which later found a huge new audience on social media."
   },
   {
+    "id": "helene-fischer-farbenspiel",
+    "title": "Farbenspiel",
+    "artist": "Helene Fischer",
+    "releaseDate": "2013",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Helene Fischer is a German singer born in Siberia who moved to Germany as a child and became the biggest star of Schlager, German pop music. Farbenspiel includes \"Atemlos durch die Nacht\", an upbeat dance-pop song that became a huge hit in Germany and a party anthem."
+  },
+  {
     "id": "ellie-goulding-halcyon",
     "title": "Halcyon",
     "artist": "Ellie Goulding",
@@ -9487,6 +9537,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Rihanna is a singer from Barbados and one of the best-selling artists of all time. Unapologetic, her seventh album, mixes pop, R&B, dubstep and dancehall. It includes \"Diamonds\", written with Sia, and \"Stay\" with Mikky Ekko, and was her first number-one album in America."
+  },
+  {
+    "id": "loreen-heal",
+    "title": "Heal",
+    "artist": "Loreen",
+    "releaseDate": "2012",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Loreen is a Swedish singer of Moroccan Berber heritage from Stockholm. Heal, her debut album, mixes dance-pop with emotional ballads. It includes \"Euphoria\", which won the Eurovision Song Contest in 2012 and became a big hit across Europe."
   },
   {
     "id": "kelly-clarkson-stronger",
@@ -9597,6 +9657,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Olly Murs is an English singer from Essex who finished second on The X Factor in 2009. In Case You Didn't Know reached number one in the United Kingdom. It includes \"Heart Skips a Beat\" with Rizzle Kicks and \"Dance with Me Tonight\", both number-one hits."
+  },
+  {
+    "id": "lykke-li-wounded-rhymes",
+    "title": "Wounded Rhymes",
+    "artist": "Lykke Li",
+    "releaseDate": "2011",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lykke Li is a Swedish singer and songwriter from Ystad. Wounded Rhymes, her second album, has darker, moodier songs with heavy drums and echoing vocals. It includes \"I Follow Rivers\", which became a big hit across Europe after a remix by the Magician."
   },
   {
     "id": "robyn-body-talk",
@@ -9807,6 +9877,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "JLS are an English boy band who finished second on the talent show The X Factor in 2008. Their debut album mixes pop and R&B with dance beats. It includes \"Beat Again\" and \"Everybody in Love\", both number-one hits, and it reached number one in the United Kingdom."
+  },
+  {
+    "id": "cheryl-3-words",
+    "title": "3 Words",
+    "artist": "Cheryl",
+    "releaseDate": "2009",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cheryl is an English singer from Newcastle, first famous as a member of Girls Aloud and a judge on The X Factor. 3 Words, her debut solo album, was made largely with will.i.am. It includes \"Fight for This Love\", which reached number one in the United Kingdom."
   },
   {
     "id": "beyonce-i-am-sasha-fierce",
@@ -10259,6 +10339,16 @@ window.DJ_ALBUMS = [
     "history": "Girls Aloud were a British-Irish girl group formed on the television show Popstars: The Rivals. Chemistry, made with the production team Xenomania, has inventive pop songs with surprising structures. It includes \"Biology\", which switches between several different sections, and \"Wake Me Up\"."
   },
   {
+    "id": "rachel-stevens-come-and-get-it",
+    "title": "Come and Get It",
+    "artist": "Rachel Stevens",
+    "releaseDate": "2005",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rachel Stevens is an English singer from London, first famous as a member of the group S Club 7. Come and Get It, her second solo album, has slick, inventive dance-pop. It includes \"Some Girls\" and \"I Said Never Again (But Here We Are)\", and it is admired by pop fans."
+  },
+  {
     "id": "kelly-clarkson-breakaway",
     "title": "Breakaway",
     "artist": "Kelly Clarkson",
@@ -10539,6 +10629,16 @@ window.DJ_ALBUMS = [
     "history": "Will Young is an English singer who won the first series of the talent show Pop Idol in 2002. From Now On, his debut album, reached number one in the United Kingdom. It includes \"Anything Is Possible\" and \"Evergreen\", released together as one of the fastest-selling singles in British history."
   },
   {
+    "id": "herbert-gronemeyer-mensch",
+    "title": "Mensch",
+    "artist": "Herbert Grönemeyer",
+    "releaseDate": "2002",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Herbert Grönemeyer is a German singer, songwriter and actor from Bochum. Mensch was written after the deaths of his wife and his brother, and its songs deal with grief and hope. It became one of the best-selling albums in German history."
+  },
+  {
     "id": "shakira-laundry-service",
     "title": "Laundry Service",
     "artist": "Shakira",
@@ -10647,6 +10747,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Blue are an English boy band from London. All Rise, their debut album, mixes pop and R&B with smooth harmonies. It includes the title track, \"Too Close\" and \"If You Come Back\", which reached number one in the United Kingdom."
+  },
+  {
+    "id": "tiziano-ferro-rosso-relativo",
+    "title": "Rosso relativo",
+    "artist": "Tiziano Ferro",
+    "releaseDate": "2001",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tiziano Ferro is an Italian singer and songwriter from Latina known for mixing pop with R&B. Rosso relativo, his debut album, was a hit across Europe and Latin America. It includes \"Perdono\", also known as \"Xdono\", which became a big international hit."
   },
   {
     "id": "robbie-williams-sing-when-you-re-winning",
@@ -10897,6 +11007,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Alanis Morissette is a Canadian-American singer and songwriter. Supposed Former Infatuation Junkie followed her huge album Jagged Little Pill and debuted at number one in America. Its long, wordy songs are about self-discovery and travel, and it includes the gentle single \"Thank U\"."
+  },
+  {
+    "id": "the-cardigans-gran-turismo",
+    "title": "Gran Turismo",
+    "artist": "The Cardigans",
+    "releaseDate": "1998",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Cardigans are a Swedish band from Jönköping with singer Nina Persson. Gran Turismo has a darker, cooler electronic sound than their sunny earlier albums. It includes \"My Favourite Game\" and \"Erase/Rewind\", and it was a big success across Europe."
   },
   {
     "id": "kylie-minogue-impossible-princess",
@@ -11209,6 +11329,16 @@ window.DJ_ALBUMS = [
     "history": "Boyzone are an Irish boy band from Dublin, with singers Ronan Keating and Stephen Gately. Said and Done, their debut album, reached number one in the United Kingdom. It includes their cover of the Osmonds' \"Love Me for a Reason\", their first big hit."
   },
   {
+    "id": "celine-dion-d-eux",
+    "title": "D'eux",
+    "artist": "Celine Dion",
+    "releaseDate": "1995",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Celine Dion is a Canadian singer from Charlemagne, Quebec, famous for her powerful voice. D'eux, sung in French, was written and produced mostly by French songwriter Jean-Jacques Goldman. It became the best-selling French-language album of all time and includes \"Pour que tu m'aimes encore\"."
+  },
+  {
     "id": "seal-seal",
     "title": "Seal",
     "artist": "Seal",
@@ -11317,6 +11447,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "East 17 were an English boy band from Walthamstow in east London, with a tougher street style than other boy bands. Walthamstow, their debut album named after their hometown, mixes pop with dance and hip-hop beats. It includes \"House of Love\" and \"Deep\"."
+  },
+  {
+    "id": "eros-ramazzotti-tutte-storie",
+    "title": "Tutte storie",
+    "artist": "Eros Ramazzotti",
+    "releaseDate": "1993",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Eros Ramazzotti is an Italian pop singer from Rome, popular across Europe and Latin America. Tutte storie was released in both Italian and Spanish versions. It includes \"Cose della vita\", one of his best-known songs, and became one of his most successful albums."
   },
   {
     "id": "annie-lennox-diva",
