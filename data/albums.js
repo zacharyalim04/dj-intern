@@ -24129,6 +24129,16 @@ window.DJ_ALBUMS = [
     "history": "Baths is Will Wiesenfeld, a producer and singer from Los Angeles who studied classical piano. Cerulean mixes glitchy beats, samples and his high, soft voice, with joyful and sad songs. It was praised as a highlight of the Los Angeles beat scene."
   },
   {
+    "id": "olafur-arnalds-and-they-have-escaped-the-weight-of-darkness",
+    "title": "...And They Have Escaped the Weight of Darkness",
+    "artist": "Ólafur Arnalds",
+    "releaseDate": "2010",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ólafur Arnalds is an Icelandic composer and multi-instrumentalist who once played drums in hardcore and metal bands. This album mixes soft piano, strings and subtle electronics into slow, emotional pieces. It helped define the neo-classical sound that later became popular on streaming playlists."
+  },
+  {
     "id": "deadmau5-for-lack-of-a-better-name",
     "title": "For Lack of a Better Name",
     "artist": "deadmau5",
@@ -24659,6 +24669,16 @@ window.DJ_ALBUMS = [
     "history": "Tiësto is Tijs Verwest, a Dutch DJ who became the world's most famous trance DJ. He played at the opening ceremony of the 2004 Athens Olympics. Just Be includes \"Adagio for Strings\", a trance version of Samuel Barber's classical piece, and \"Traffic\". It sold strongly around the world."
   },
   {
+    "id": "max-richter-the-blue-notebooks",
+    "title": "The Blue Notebooks",
+    "artist": "Max Richter",
+    "releaseDate": "2004",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Max Richter is a German-born British composer who mixes classical strings and piano with electronic sounds. The Blue Notebooks includes readings by the actress Tilda Swinton from Franz Kafka and Czesław Miłosz. Its piece \"On the Nature of Daylight\" became famous after appearing in many films and TV shows."
+  },
+  {
     "id": "four-tet-rounds",
     "title": "Rounds",
     "artist": "Four Tet",
@@ -24707,6 +24727,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ellen Allien is a German DJ and producer from Berlin who founded the label BPitch Control. Berlinette is a love letter to her city, mixing electro and techno with her own cool, half-spoken vocals. It captured the spirit of Berlin's club scene after the fall of the Wall."
+  },
+  {
+    "id": "bonobo-dial-m-for-monkey",
+    "title": "Dial 'M' for Monkey",
+    "artist": "Bonobo",
+    "releaseDate": "2003",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bonobo is the alias of Simon Green, an English producer and multi-instrumentalist from Brighton. Dial 'M' for Monkey was his first album for the label Ninja Tune and mixes jazzy samples, live instruments and laid-back downtempo beats. Its gentle, warm grooves made it a favorite for late-night listening."
   },
   {
     "id": "moby-18",
@@ -24777,6 +24807,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Paul Oakenfold is an English DJ who helped bring acid house to Britain after visiting Ibiza in 1987. Bunkka was his first artist album, mixing trance with rock and pop guests like Shifty Shellshock and Nelly Furtado. \"Starry Eyed Surprise\" became a hit, and its track \"Ready Steady Go\" was used in films."
+  },
+  {
+    "id": "sasha-airdrawndagger",
+    "title": "Airdrawndagger",
+    "artist": "Sasha",
+    "releaseDate": "2002",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sasha is the alias of Alexander Coe, a Welsh DJ and producer who became one of the most famous trance and progressive house DJs of the 1990s. Airdrawndagger was his first studio album of his own music. It is slower and more atmospheric than his club sets, with deep, dreamy builds aimed at home listening."
   },
   {
     "id": "aphex-twin-drukqs",
@@ -25017,6 +25057,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Two Lone Swordsmen were a duo of Andrew Weatherall and Keith Tenniswood. Tiny Reminders, released by Warp, mixes electro, dub and techno with dark, twitchy beats and moody atmospheres. It is a cult favorite of fans of experimental British dance music."
+  },
+  {
+    "id": "dj-food-kaleidoscope",
+    "title": "Kaleidoscope",
+    "artist": "DJ Food",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "DJ Food began as a project of Coldcut, the founders of the label Ninja Tune, and later became the work of Patrick Carpenter and Kevin Foakes. Kaleidoscope mixes breakbeats, jazz, funk samples and spoken word into a colorful collage. It is a favorite of Ninja Tune fans and trip-hop collectors."
+  },
+  {
+    "id": "kid606-down-with-the-scene",
+    "title": "Down with the Scene",
+    "artist": "Kid606",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kid606 is the alias of Miguel De Pedro, an American electronic producer born in Venezuela and raised in San Diego. Down with the Scene was released by Mike Patton's label Ipecac and mixes glitchy, distorted beats with punk anger and jokes. It became a key record of noisy, rebellious laptop music."
   },
   {
     "id": "the-chemical-brothers-surrender",
@@ -25717,6 +25777,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Banco de Gaia is the project of English producer Toby Marks. Last Train to Lhasa mixes ambient dub and dance beats with Tibetan and Asian sounds, and was made partly in protest against China's rule of Tibet. Its long title track, built around train sounds, is a classic of 1990s chill-out."
+  },
+  {
+    "id": "aphex-twin-i-care-because-you-do",
+    "title": "...I Care Because You Do",
+    "artist": "Aphex Twin",
+    "releaseDate": "1995",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Aphex Twin is the alias of Richard D. James, an Irish-born electronic musician raised in Cornwall, England. ...I Care Because You Do mixes harsh, crunchy beats with eerie melodies, and some tracks date back several years. Its cover is a painted self-portrait, the first of his albums to show his grinning face."
   },
   {
     "id": "massive-attack-protection",
@@ -26659,6 +26729,16 @@ window.DJ_ALBUMS = [
     "history": "Edgar Froese was a German musician and the founder of Tangerine Dream. Aqua, his first solo album, is slow, flowing synthesizer music with water sounds. Some of it was recorded with an artificial head microphone, which creates a three-dimensional sound on headphones."
   },
   {
+    "id": "kraftwerk-ralf-und-florian",
+    "title": "Ralf und Florian",
+    "artist": "Kraftwerk",
+    "releaseDate": "1973",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kraftwerk are a German electronic band from Düsseldorf founded by Ralf Hütter and Florian Schneider. Ralf und Florian was their third album, made mostly by the two of them, and mixes gentle flute, organ and early drum machines. It points toward the fully electronic pop sound they would create on Autobahn the following year."
+  },
+  {
     "id": "tonto-s-expanding-head-band-zero-time",
     "title": "Zero Time",
     "artist": "Tonto's Expanding Head Band",
@@ -26687,6 +26767,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Bruce Haack was a Canadian electronic music pioneer who made children's records and built his own instruments. The Electric Lucifer, released by Columbia, is a psychedelic concept album about a battle between heaven and hell, with vocoder voices and homemade synthesizers. It is now seen as far ahead of its time."
+  },
+  {
+    "id": "jean-jacques-perrey-moog-indigo",
+    "title": "Moog Indigo",
+    "artist": "Jean-Jacques Perrey",
+    "releaseDate": "1970",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jean-Jacques Perrey was a French electronic music pioneer who worked with tape loops and early Moog synthesizers. Moog Indigo is a bright, playful album of synthesizer pop. It includes \"E.V.A.\", whose funky break was later sampled by hip-hop producers, and \"The Elephant Never Forgets\", used as the theme for a Mexican TV show."
   },
   {
     "id": "white-noise-an-electric-storm",
