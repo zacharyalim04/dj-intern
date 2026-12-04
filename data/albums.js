@@ -11479,6 +11479,26 @@ window.DJ_ALBUMS = [
     "history": "Peggy Gou grew up in Incheon, South Korea, studied fashion in London, and became a DJ in Berlin's club scene. She is known for upbeat house tracks with vocals in Korean and English. Her debut album, I Hear You, includes \"(It Goes Like) Nanana,\" a 1990s-inspired dance hit that became a festival anthem."
   },
   {
+    "id": "justice-hyperdrama",
+    "title": "Hyperdrama",
+    "artist": "Justice",
+    "releaseDate": "2024-04-26",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Justice are the French duo Gaspard Augé and Xavier de Rosnay, known for their glowing cross logo and distorted, rock-influenced dance music. Hyperdrama mixes disco, funk and harsh electronic sounds, with Kevin Parker of Tame Impala singing on \"Neverender\" and \"One Night/All Night.\""
+  },
+  {
+    "id": "four-tet-three",
+    "title": "Three",
+    "artist": "Four Tet",
+    "releaseDate": "2024-03-15",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Four Tet is Kieran Hebden, a London producer who started out in the post-rock band Fridge. Three is a gentle, glowing album mixing ambient, house and folk sounds with harp and guitar. He is also known for his surprise back-to-back DJ sets with Fred again.. and Skrillex."
+  },
+  {
     "id": "sofia-kourtesis-madres",
     "title": "Madres",
     "artist": "Sofia Kourtesis",
@@ -11569,6 +11589,26 @@ window.DJ_ALBUMS = [
     "history": "Beyoncé made Renaissance as a celebration of dance music and the Black and queer artists who created it. She dedicated it partly to her late Uncle Jonny, who introduced her to the music and died of AIDS-related complications. The album flows like a DJ set through house, disco and ballroom, and \"Break My Soul\" samples Robin S's 1990s club hit \"Show Me Love.\" It won the Grammy for Best Dance/Electronic Album."
   },
   {
+    "id": "odesza-the-last-goodbye",
+    "title": "The Last Goodbye",
+    "artist": "Odesza",
+    "releaseDate": "2022-07-22",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Odesza are Harrison Mills and Clayton Knight, a duo who met at college in Washington state. The Last Goodbye is emotional, cinematic electronic music about memory and family, and samples old home videos. Their live shows feature a big drumline and a light show."
+  },
+  {
+    "id": "flume-palaces",
+    "title": "Palaces",
+    "artist": "Flume",
+    "releaseDate": "2022-05-20",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Flume is Harley Streten, an Australian producer from Sydney known for warped, glitchy electronic music. Palaces was made after he moved back to Australia from Los Angeles to live closer to nature. It features Damon Albarn, Caroline Polachek and May-a."
+  },
+  {
     "id": "swedish-house-mafia-paradise-again",
     "title": "Paradise Again",
     "artist": "Swedish House Mafia",
@@ -11599,6 +11639,16 @@ window.DJ_ALBUMS = [
     "history": "During the COVID-19 lockdowns, British producer Fred Gibson, known as Fred again.., built songs from voice memos, video clips and voices of friends and strangers. Actual Life became a diary of 2020, full of emotion and longing for the dance floor. Gibson had been mentored by Brian Eno. The album started a series that made him one of the most popular live electronic acts in the world."
   },
   {
+    "id": "the-avalanches-we-will-always-love-you",
+    "title": "We Will Always Love You",
+    "artist": "The Avalanches",
+    "releaseDate": "2020-12-11",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Avalanches are an Australian group famous for building songs out of hundreds of samples. We Will Always Love You is about love, loss and communication across space, inspired by the Golden Record sent into space on the Voyager probes. Guests include Blood Orange, Leon Bridges and Jamie xx."
+  },
+  {
     "id": "dj-python-mas-amable",
     "title": "Mas Amable",
     "artist": "DJ Python",
@@ -11607,6 +11657,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "DJ Python is Brian Piñeyro, a producer from Queens, New York, of Argentinian and Ecuadorian heritage. He calls his style \"deep reggaeton,\" mixing reggaeton rhythms with dreamy ambient and house. Mas Amable, meaning \"kinder,\" is soft, hazy music for late nights."
+  },
+  {
+    "id": "madeon-good-faith",
+    "title": "Good Faith",
+    "artist": "Madeon",
+    "releaseDate": "2019-11-15",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Madeon is Hugo Leclercq, a French producer from Nantes who went viral at 16 with a mashup video. Good Faith, his second album, is joyful, gospel-inspired electronic pop that he sang himself. He also toured with Porter Robinson on their joint Shelter project."
   },
   {
     "id": "floating-points-crush",
@@ -12229,6 +12289,16 @@ window.DJ_ALBUMS = [
     "history": "SBTRKT is the London producer Aaron Jerome, who performed wearing a tribal mask to keep the focus on the music. His debut mixes UK garage, house and R&B, with vocals by Sampha on many tracks. \"Wildfire\" was later remixed by Drake."
   },
   {
+    "id": "metronomy-the-english-riviera",
+    "title": "The English Riviera",
+    "artist": "Metronomy",
+    "releaseDate": "2011-04-11",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Metronomy are a band led by Joseph Mount, who grew up in Devon, on the stretch of English coast known as the English Riviera. The album is a laid-back mix of synth-pop and indie, including \"The Look\" and \"The Bay.\" It was nominated for the Mercury Prize."
+  },
+  {
     "id": "tim-hecker-ravedeath-1972",
     "title": "Ravedeath, 1972",
     "artist": "Tim Hecker",
@@ -12369,6 +12439,16 @@ window.DJ_ALBUMS = [
     "history": "Crystal Castles were Ethan Kath and singer Alice Glass from Toronto. Their debut uses sounds from a chip from an Atari 5200 game console, creating harsh, glitchy 8-bit electronic music. Glass left in 2014, later accusing Kath of abuse, which he denied."
   },
   {
+    "id": "cut-copy-in-ghost-colours",
+    "title": "In Ghost Colours",
+    "artist": "Cut Copy",
+    "releaseDate": "2008-03-15",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Cut Copy are a band from Melbourne, Australia, led by Dan Whitford, who mix dance music with synth-pop and indie rock. In Ghost Colours, produced by Tim Goldsworthy of DFA Records, includes \"Lights and Music\" and \"Hearts on Fire.\" It reached number one in Australia."
+  },
+  {
     "id": "daft-punk-alive-2007",
     "title": "Alive 2007",
     "artist": "Daft Punk",
@@ -12417,6 +12497,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "James Murphy was a producer and DJ who co-founded DFA Records in New York and started LCD Soundsystem in his thirties. Sound of Silver mixes dance-punk with heartfelt songs about aging, friendship and grief. \"All My Friends\" builds from a repeating piano riff into one of the most emotional songs of its decade, and \"Someone Great\" mourns the death of a loved one."
+  },
+  {
+    "id": "hot-chip-the-warning",
+    "title": "The Warning",
+    "artist": "Hot Chip",
+    "releaseDate": "2006-05-22",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Hot Chip are a London band who met at school, led by Alexis Taylor and Joe Goddard. The Warning mixes quirky synth-pop with dance music and soul, including \"Over and Over,\" which became their breakthrough hit. It was nominated for the Mercury Prize."
   },
   {
     "id": "burial-burial",
@@ -12807,6 +12897,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Tom Rowlands and Ed Simons met at Manchester University and began DJing as the Dust Brothers, but changed their name after the American production team of the same name objected. Exit Planet Dust, their debut, mixes hip-hop breakbeats, acid house and rock into a style called big beat."
+  },
+  {
+    "id": "moby-everything-is-wrong",
+    "title": "Everything Is Wrong",
+    "artist": "Moby",
+    "releaseDate": "1995-03-14",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Moby is a musician from New York, a vegan and longtime animal rights activist. Everything Is Wrong mixes rave, house, punk and ambient music, including \"Feeling So Real.\" Four years later, his album Play, built on old blues and gospel samples, became a huge hit."
   },
   {
     "id": "tricky-maxinquaye",
