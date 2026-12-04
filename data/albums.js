@@ -13469,6 +13469,16 @@ window.DJ_ALBUMS = [
     "history": "Killer Mike is an American rapper from Atlanta, Georgia, and one half of the duo Run the Jewels. Michael is a personal album about his life, faith and family. It won the Grammy for Best Rap Album, and includes \"Scientists & Engineers\" with André 3000 and Future, which also won a Grammy."
   },
   {
+    "id": "drake-for-all-the-dogs",
+    "title": "For All the Dogs",
+    "artist": "Drake",
+    "releaseDate": "2023",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Drake is a Canadian rapper and singer from Toronto, one of the most streamed artists of all time. For All the Dogs is a long album with a cover drawn by his young son Adonis. It debuted at number one in America and includes \"First Person Shooter\" with J. Cole."
+  },
+  {
     "id": "metro-boomin-heroes-and-villains",
     "title": "Heroes & Villains",
     "artist": "Metro Boomin",
@@ -13727,6 +13737,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Polo G is an American rapper from Chicago known for his emotional, storytelling lyrics. Hall of Fame, his third album, debuted at number one in America. It includes \"Rapstar\", his first number-one single, which also topped the Billboard Hot 100."
+  },
+  {
+    "id": "nas-magic",
+    "title": "Magic",
+    "artist": "Nas",
+    "releaseDate": "2021",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nas is an American rapper from Queensbridge, New York. Magic is a short surprise album released on Christmas Eve 2021, produced entirely by Hit-Boy as part of their run of albums together. It includes \"Wave Gods\" with A$AP Rocky and DJ Premier."
   },
   {
     "id": "playboi-carti-whole-lotta-red",
@@ -14349,6 +14369,26 @@ window.DJ_ALBUMS = [
     "history": "Lil Baby is an American rapper from Atlanta, Georgia. Harder Than Ever, his debut studio album, made him one of the biggest new stars in rap. It includes \"Yes Indeed\" with Drake and \"Drip Too Hard\" with Gunna, and debuted at number three in America."
   },
   {
+    "id": "eminem-kamikaze",
+    "title": "Kamikaze",
+    "artist": "Eminem",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Eminem is an American rapper from Detroit. Kamikaze was released as a surprise and attacks critics and other rappers who had criticized his previous album. It includes \"Lucky You\" with Joyner Lucas and \"Venom\", made for the Marvel film of the same name, and debuted at number one."
+  },
+  {
+    "id": "lil-wayne-tha-carter-v",
+    "title": "Tha Carter V",
+    "artist": "Lil Wayne",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Lil Wayne is an American rapper from New Orleans. Tha Carter V was delayed for years by a legal fight with his label, Cash Money Records, before finally being released in 2018. It debuted at number one in America and includes \"Uproar\" and \"Don't Cry\" with XXXTentacion."
+  },
+  {
     "id": "rapsody-laila-s-wisdom",
     "title": "Laila's Wisdom",
     "artist": "Rapsody",
@@ -14727,6 +14767,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Post Malone is an American rapper and singer from Syracuse, New York, raised in Texas. Stoney, his debut album, mixes hip-hop, R&B and pop with a laid-back, melancholy mood. It includes \"White Iverson\" and \"Congratulations\" with Quavo, and stayed on the Billboard 200 for years."
+  },
+  {
+    "id": "travis-scott-birds-in-the-trap-sing-mcknight",
+    "title": "Birds in the Trap Sing McKnight",
+    "artist": "Travis Scott",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Travis Scott is an American rapper and producer from Houston, Texas. Birds in the Trap Sing McKnight, his second album, was his first number-one album in America. It includes \"Goosebumps\" with Kendrick Lamar and \"Pick Up the Phone\" with Young Thug."
   },
   {
     "id": "travis-scott-rodeo",
@@ -15459,6 +15509,16 @@ window.DJ_ALBUMS = [
     "history": "Kid Cudi is an American rapper, singer and actor from Cleveland, Ohio. Man on the Moon II is a darker sequel to his debut, with songs about depression, drugs and loneliness. It includes \"Erase Me\" with Kanye West and \"Mr. Rager\"."
   },
   {
+    "id": "drake-thank-me-later",
+    "title": "Thank Me Later",
+    "artist": "Drake",
+    "releaseDate": "2010",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Drake is a Canadian rapper and singer from Toronto who first became famous as an actor on Degrassi. Thank Me Later was his debut studio album and debuted at number one in America. It includes \"Find Your Love\" and \"Over\", and features guests like Jay-Z, Lil Wayne and Alicia Keys."
+  },
+  {
     "id": "gucci-mane-the-state-vs-radric-davis",
     "title": "The State vs. Radric Davis",
     "artist": "Gucci Mane",
@@ -15517,6 +15577,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Jay-Z is an American rapper and businessman from Brooklyn, New York. The Blueprint 3 was mostly produced by Kanye West and No I.D. and became his eleventh number-one album in America. It includes \"Empire State of Mind\" with Alicia Keys, \"Run This Town\" with Rihanna and Kanye West, and \"D.O.A. (Death of Auto-Tune)\"."
+  },
+  {
+    "id": "eminem-relapse",
+    "title": "Relapse",
+    "artist": "Eminem",
+    "releaseDate": "2009",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Eminem is an American rapper from Detroit, one of the best-selling musicians ever. Relapse was his comeback album after years of addiction and a near-fatal overdose, produced mostly by Dr. Dre. It is full of dark horror themes and strange accents, and won the Grammy for Best Rap Album."
   },
   {
     "id": "kanye-west-808s-and-heartbreak",
@@ -15717,6 +15787,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ghostface Killah is an American rapper from Staten Island, New York, and a member of the Wu-Tang Clan. Fishscale is full of vivid crime stories and soul samples, with producers including Pete Rock, J Dilla and MF Doom. It includes \"Back Like That\" with Ne-Yo and reached the top five in America."
+  },
+  {
+    "id": "jay-z-kingdom-come",
+    "title": "Kingdom Come",
+    "artist": "Jay-Z",
+    "releaseDate": "2006",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Jay-Z is an American rapper and businessman from Brooklyn, New York. Kingdom Come was his comeback album after a short retirement, during which he ran the Def Jam label. It includes \"Show Me What You Got\" and \"Lost One\", and debuted at number one in America with huge first-week sales."
+  },
+  {
+    "id": "nas-hip-hop-is-dead",
+    "title": "Hip Hop Is Dead",
+    "artist": "Nas",
+    "releaseDate": "2006",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nas is an American rapper from Queensbridge, New York. Hip Hop Is Dead was his first album on Def Jam, the label run by his former rival Jay-Z, who appears on \"Black Republican\". Its title caused debate about the state of rap music, and it debuted at number one in America."
   },
   {
     "id": "lil-wayne-tha-carter-ii",
@@ -16009,6 +16099,16 @@ window.DJ_ALBUMS = [
     "history": "Eminem is an American rapper from Detroit, one of the best-selling musicians of all time. Encore mixes serious songs about his life with silly comedy tracks. It includes \"Like Toy Soldiers\", about violent rap feuds, and \"Mockingbird\", a song for his daughter Hailie, and debuted at number one."
   },
   {
+    "id": "lil-wayne-tha-carter",
+    "title": "Tha Carter",
+    "artist": "Lil Wayne",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lil Wayne is an American rapper from New Orleans who joined Cash Money Records as a child. Tha Carter, his fourth album, was mostly produced by Mannie Fresh and showed him growing into a serious solo artist. It includes \"Go DJ\" and started his famous Carter album series."
+  },
+  {
     "id": "jay-z-the-black-album",
     "title": "The Black Album",
     "artist": "Jay-Z",
@@ -16127,6 +16227,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ludacris is an American rapper and actor from Atlanta, Georgia, known for his humor and fast rapping. Chicken-n-Beer was his third album and his first to reach number one in America. It includes \"Stand Up\", produced by Kanye West, and \"Splash Waterfalls\"."
+  },
+  {
+    "id": "t-i-trap-muzik",
+    "title": "Trap Muzik",
+    "artist": "T.I.",
+    "releaseDate": "2003",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "T.I. is an American rapper from Atlanta, Georgia. Trap Muzik, his second album, helped popularize trap music, a style of Southern rap about street life. It includes \"Rubber Band Man\" and \"24's\", and its success made him a star of the Atlanta rap scene."
   },
   {
     "id": "talib-kweli-quality",
@@ -16487,6 +16597,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Missy Elliott is an American rapper, singer and producer from Portsmouth, Virginia. Miss E... So Addictive was made with her longtime producer Timbaland and mixes hip-hop with R&B and Indian music influences. It includes \"Get Ur Freak On\" and \"One Minute Man\"."
+  },
+  {
+    "id": "jadakiss-kiss-tha-game-goodbye",
+    "title": "Kiss Tha Game Goodbye",
+    "artist": "Jadakiss",
+    "releaseDate": "2001",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jadakiss is an American rapper from Yonkers, New York, and a member of the group the LOX. Kiss Tha Game Goodbye was his debut solo album, with producers including Swizz Beatz and DJ Premier. It includes \"Knock Yourself Out\", produced by the Neptunes."
   },
   {
     "id": "outkast-stankonia",
