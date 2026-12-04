@@ -2349,6 +2349,16 @@ window.DJ_ALBUMS = [
     "history": "Aerosmith are an American rock band from Boston. Permanent Vacation was their comeback album after the band members got sober, working with outside songwriters like Desmond Child. It includes \"Dude (Looks Like a Lady)\", \"Rag Doll\" and \"Angel\"."
   },
   {
+    "id": "john-mellencamp-the-lonesome-jubilee",
+    "title": "The Lonesome Jubilee",
+    "artist": "John Mellencamp",
+    "releaseDate": "1987",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "John Mellencamp is an American rock singer and songwriter from Indiana. The Lonesome Jubilee adds fiddle, accordion and dobro to his heartland rock, giving it a rootsy, folk feel. Its songs about struggling working people include \"Paper in Fire\" and \"Cherry Bomb\"."
+  },
+  {
     "id": "bon-jovi-slippery-when-wet",
     "title": "Slippery When Wet",
     "artist": "Bon Jovi",
@@ -3109,6 +3119,16 @@ window.DJ_ALBUMS = [
     "history": "Tom Petty was an American rock singer and songwriter from Gainesville, Florida, who led the Heartbreakers. Hard Promises was delayed after Petty fought his record label over its planned higher price. It includes \"The Waiting\" and \"Insider\", a duet with Stevie Nicks."
   },
   {
+    "id": "pat-benatar-precious-time",
+    "title": "Precious Time",
+    "artist": "Pat Benatar",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Pat Benatar is an American rock singer from New York with a powerful, trained voice. Precious Time was her first album to reach number one in America. It includes \"Promises in the Dark\" and \"Fire and Ice\", which won her a Grammy Award for Best Female Rock Vocal Performance."
+  },
+  {
     "id": "talking-heads-remain-in-light",
     "title": "Remain in Light",
     "artist": "Talking Heads",
@@ -3347,6 +3367,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Van Halen were an American rock band from Pasadena, California, with guitarist Eddie Van Halen and singer David Lee Roth. Women and Children First is heavier and darker than their first two albums. It includes \"And the Cradle Will Rock...\", on which Eddie plays electric piano through a guitar amplifier."
+  },
+  {
+    "id": "the-cars-panorama",
+    "title": "Panorama",
+    "artist": "The Cars",
+    "releaseDate": "1980",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Cars were an American new wave band from Boston led by singer and songwriter Ric Ocasek. Panorama, their third album, is darker and more experimental than their first two. It includes \"Touch and Go\", with its unusual rhythm, and shows the band trying new sounds."
   },
   {
     "id": "the-clash-london-calling",
@@ -3989,6 +4019,26 @@ window.DJ_ALBUMS = [
     "history": "Cheap Trick are an American rock band from Rockford, Illinois, with singer Robin Zander and guitarist Rick Nielsen. Heaven Tonight mixes power pop with hard rock. It includes \"Surrender\", one of their best-known songs, about a teenager whose parents turn out to be wilder than he thought."
   },
   {
+    "id": "bob-seger-and-the-silver-bullet-band-stranger-in-town",
+    "title": "Stranger in Town",
+    "artist": "Bob Seger & the Silver Bullet Band",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Bob Seger is an American rock singer and songwriter from Michigan. Stranger in Town followed his breakthrough album Night Moves. It includes \"Hollywood Nights\", \"Still the Same\" and \"Old Time Rock and Roll\", which later became even more famous after a dancing scene in the film Risky Business."
+  },
+  {
+    "id": "joe-walsh-but-seriously-folks",
+    "title": "But Seriously, Folks...",
+    "artist": "Joe Walsh",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Joe Walsh is an American rock guitarist and singer who played with the James Gang and the Eagles. But Seriously, Folks... was recorded while he was a member of the Eagles. It includes \"Life's Been Good\", a funny song about the silly side of rock stardom."
+  },
+  {
     "id": "queen-news-of-the-world",
     "title": "News of the World",
     "artist": "Queen",
@@ -4227,6 +4277,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Rush were a Canadian rock band from Toronto made up of Geddy Lee, Alex Lifeson and Neil Peart. A Farewell to Kings was recorded in Wales and added synthesizers and new instruments to their progressive rock. It includes \"Closer to the Heart\" and the long space story \"Cygnus X-1\"."
+  },
+  {
+    "id": "kiss-love-gun",
+    "title": "Love Gun",
+    "artist": "Kiss",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kiss are an American hard rock band from New York City, famous for their face paint, costumes and fiery stage shows. Love Gun includes the title track and \"Christine Sixteen\". It also includes \"Shock Me\", the first song sung by lead guitarist Ace Frehley."
+  },
+  {
+    "id": "jackson-browne-running-on-empty",
+    "title": "Running on Empty",
+    "artist": "Jackson Browne",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jackson Browne is an American singer and songwriter from Los Angeles. Running on Empty is a live album about life on tour, recorded on stage, in hotel rooms and even on the tour bus. It includes the title track and \"Stay\", and it became one of his best-selling albums."
   },
   {
     "id": "eagles-hotel-california",
@@ -4609,6 +4679,16 @@ window.DJ_ALBUMS = [
     "history": "Eagles were an American rock band from Los Angeles led by Glenn Frey and Don Henley. One of These Nights mixed country rock with R&B and harder rock, and became their first number-one album in America. It includes the title song, \"Lyin' Eyes\" and \"Take It to the Limit\"."
   },
   {
+    "id": "neil-young-and-crazy-horse-zuma",
+    "title": "Zuma",
+    "artist": "Neil Young & Crazy Horse",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Neil Young is a Canadian-American singer and songwriter, and Crazy Horse is his loose, loud backing band. Zuma was their first album together after guitarist Frank Sampedro joined. It includes \"Cortez the Killer\", a long, slow guitar epic about the Spanish conquest of the Aztec empire."
+  },
+  {
     "id": "queen-sheer-heart-attack",
     "title": "Sheer Heart Attack",
     "artist": "Queen",
@@ -4757,6 +4837,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Lynyrd Skynyrd were an American Southern rock band from Jacksonville, Florida, led by singer Ronnie Van Zant. Second Helping was produced by Al Kooper and includes \"Sweet Home Alabama\", a reply to Neil Young's songs criticizing the South. It also includes \"The Ballad of Curtis Loew\"."
+  },
+  {
+    "id": "supertramp-crime-of-the-century",
+    "title": "Crime of the Century",
+    "artist": "Supertramp",
+    "releaseDate": "1974",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Supertramp were an English rock band with two songwriters, Roger Hodgson and Rick Davies. Crime of the Century was their breakthrough album, mixing progressive rock with catchy pop. It includes \"Dreamer\", \"Bloody Well Right\" and the dramatic title track."
   },
   {
     "id": "the-who-quadrophenia",
@@ -5039,6 +5129,16 @@ window.DJ_ALBUMS = [
     "history": "Bruce Springsteen is an American rock singer from New Jersey. His second album has long, jazzy, soulful songs about city life and young love, played with his E Street Band. It includes \"Rosalita (Come Out Tonight)\" and \"4th of July, Asbury Park (Sandy)\"."
   },
   {
+    "id": "steely-dan-countdown-to-ecstasy",
+    "title": "Countdown to Ecstasy",
+    "artist": "Steely Dan",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Steely Dan were an American band led by Walter Becker and Donald Fagen. Countdown to Ecstasy, their second album, was the only one recorded mostly as a working band before they turned to studio musicians. It includes \"My Old School\" and \"Show Biz Kids\"."
+  },
+  {
     "id": "lou-reed-transformer",
     "title": "Transformer",
     "artist": "Lou Reed",
@@ -5217,6 +5317,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Allman Brothers Band were an American Southern rock band from Macon, Georgia. Eat a Peach was released after guitarist Duane Allman died in a motorcycle accident, mixing studio songs with live recordings. It includes \"Melissa\", \"Blue Sky\" and the long live jam \"Mountain Jam\"."
+  },
+  {
+    "id": "steely-dan-can-t-buy-a-thrill",
+    "title": "Can't Buy a Thrill",
+    "artist": "Steely Dan",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Steely Dan were an American band built around Walter Becker and Donald Fagen, known for clever lyrics and jazz-influenced rock. Can't Buy a Thrill was their debut album. It includes \"Do It Again\", with its electric sitar solo, and \"Reelin' in the Years\", with its famous guitar solo."
+  },
+  {
+    "id": "jethro-tull-thick-as-a-brick",
+    "title": "Thick as a Brick",
+    "artist": "Jethro Tull",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jethro Tull are an English rock band led by singer and flute player Ian Anderson. Thick as a Brick is one song lasting over forty minutes, spread across both sides of the record. It was presented as a poem by a made-up schoolboy, Gerald Bostock, with a cover shaped like a local newspaper, and it reached number one in America."
+  },
+  {
+    "id": "t-rex-the-slider",
+    "title": "The Slider",
+    "artist": "T. Rex",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "T. Rex were an English glam rock band led by singer and guitarist Marc Bolan. The Slider was produced by Tony Visconti and came at the height of their fame in Britain. It includes \"Telegram Sam\" and \"Metal Guru\", both number-one hits in the United Kingdom."
   },
   {
     "id": "david-bowie-hunky-dory",
