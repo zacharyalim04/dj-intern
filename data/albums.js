@@ -53359,6 +53359,16 @@ window.DJ_ALBUMS = [
     "history": "Mastodon are an American heavy metal band from Atlanta, Georgia. The Hunter, named in memory of guitarist Brent Hinds's brother who died while hunting, has shorter, catchier songs than their earlier concept albums. It includes \"Curl of the Burl\" and \"Blasteroid\"."
   },
   {
+    "id": "nightwish-imaginaerum",
+    "title": "Imaginaerum",
+    "artist": "Nightwish",
+    "releaseDate": "2011",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nightwish are a Finnish symphonic metal band led by keyboardist Tuomas Holopainen. Imaginaerum is a concept album about an old composer remembering his life. It was made alongside a fantasy film of the same name and mixes metal with orchestral music, folk and jazz."
+  },
+  {
     "id": "ghost-opus-eponymous",
     "title": "Opus Eponymous",
     "artist": "Ghost",
@@ -53527,6 +53537,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Insomnium are a Finnish melodic death metal band from Joensuu. Across the Dark mixes heavy riffs and growled vocals with sad, beautiful melodies and keyboards. Its melancholy sound reflects the long, dark Finnish winters."
+  },
+  {
+    "id": "slayer-world-painted-blood",
+    "title": "World Painted Blood",
+    "artist": "Slayer",
+    "releaseDate": "2009",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Slayer were an American thrash metal band from Huntington Park, California, famous for fast, aggressive music. World Painted Blood was the last album with guitarist and founding member Jeff Hanneman, who died in 2013. It mixes their classic speed with darker, slower songs."
   },
   {
     "id": "amon-amarth-twilight-of-the-thunder-god",
@@ -55309,6 +55329,16 @@ window.DJ_ALBUMS = [
     "history": "Death were an American metal band from Florida led by guitarist and singer Chuck Schuldiner, a pioneer of death metal. The Sound of Perseverance, their last album, mixes technical death metal with progressive ideas. It ends with a cover of Judas Priest's \"Painkiller\"."
   },
   {
+    "id": "marilyn-manson-mechanical-animals",
+    "title": "Mechanical Animals",
+    "artist": "Marilyn Manson",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Marilyn Manson is an American rock band led by the singer of the same name. Mechanical Animals swapped the harsh industrial sound of its predecessor for glam rock inspired by David Bowie. It is a concept album about an alien rock star and debuted at number one in America."
+  },
+  {
     "id": "deftones-around-the-fur",
     "title": "Around the Fur",
     "artist": "Deftones",
@@ -56279,6 +56309,16 @@ window.DJ_ALBUMS = [
     "history": "Deicide are an American death metal band from Tampa, Florida, led by singer and bassist Glen Benton. Legion, their second album, is short, fast and complex, with intense guitar work by brothers Brian and Eric Hoffman. It is often called one of the most extreme death metal albums of its time."
   },
   {
+    "id": "w-a-s-p-the-crimson-idol",
+    "title": "The Crimson Idol",
+    "artist": "W.A.S.P.",
+    "releaseDate": "1992",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "W.A.S.P. are an American heavy metal band from Los Angeles led by singer Blackie Lawless. The Crimson Idol is a rock opera about Jonathan Steele, a young man who becomes a rock star but cannot win his parents' love. It is often called their best and most ambitious album."
+  },
+  {
     "id": "ozzy-osbourne-no-more-tears",
     "title": "No More Tears",
     "artist": "Ozzy Osbourne",
@@ -56479,6 +56519,16 @@ window.DJ_ALBUMS = [
     "history": "Hermética were an Argentine heavy metal band led by bassist and singer Ricardo Iorio. Ácido Argentino mixes thrash metal with lyrics about poverty, working people and Argentine identity, sung in Spanish. The band became one of the most influential metal groups in Latin America."
   },
   {
+    "id": "skid-row-slave-to-the-grind",
+    "title": "Slave to the Grind",
+    "artist": "Skid Row",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Skid Row are an American heavy metal band from New Jersey with singer Sebastian Bach. Slave to the Grind is heavier and angrier than their glam-influenced debut. It debuted at number one in America, a first for a heavy metal album in the new era of computer sales tracking."
+  },
+  {
     "id": "slayer-seasons-in-the-abyss",
     "title": "Seasons in the Abyss",
     "artist": "Slayer",
@@ -56667,6 +56717,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Rata Blanca are an Argentine heavy metal band from Buenos Aires led by guitarist Walter Giardino. Magos, Espadas y Rosas, with singer Adrián Barilari, was a huge success across Latin America. It includes \"Mujer Amante\" and \"La Leyenda del Hada y el Mago\", classics of Spanish-language metal."
+  },
+  {
+    "id": "alice-in-chains-facelift",
+    "title": "Facelift",
+    "artist": "Alice in Chains",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alice in Chains are an American rock band from Seattle known for dark, heavy riffs and the eerie harmonies of Layne Staley and Jerry Cantrell. Facelift, their debut album, includes \"Man in the Box\", which became a hit on MTV and helped launch the grunge era."
+  },
+  {
+    "id": "warrant-cherry-pie",
+    "title": "Cherry Pie",
+    "artist": "Warrant",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Warrant are an American glam metal band from Los Angeles led by singer Jani Lane. Cherry Pie includes its cheeky title track, with a famous music video, and the ballad \"I Saw Red\". The record label asked Lane to write the title song to make the album more commercial."
+  },
+  {
+    "id": "extreme-pornograffitti",
+    "title": "Pornograffitti",
+    "artist": "Extreme",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Extreme are an American rock band from Boston with singer Gary Cherone and guitarist Nuno Bettencourt. Pornograffitti is a funky concept album about a young man losing his innocence. It includes the acoustic ballad \"More Than Words\", which reached number one in America."
   },
   {
     "id": "godflesh-streetcleaner",
@@ -57067,6 +57147,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Manowar are an American heavy metal band from New York, famous for their very loud shows and songs about warriors and metal itself. Kings of Metal includes the title track and \"Hail and Kill\", and its proud, over-the-top style made it a favorite among their devoted fans."
+  },
+  {
+    "id": "cinderella-long-cold-winter",
+    "title": "Long Cold Winter",
+    "artist": "Cinderella",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cinderella are an American rock band from Philadelphia led by singer Tom Keifer, known for his raspy voice. Long Cold Winter moves toward blues-based hard rock. It includes the power ballad \"Don't Know What You Got (Till It's Gone)\" and \"Gypsy Road\"."
+  },
+  {
+    "id": "poison-open-up-and-say-ahh",
+    "title": "Open Up and Say... Ahh!",
+    "artist": "Poison",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Poison are an American glam metal band from Pennsylvania led by singer Bret Michaels. Open Up and Say... Ahh! includes \"Nothin' but a Good Time\" and the acoustic ballad \"Every Rose Has Its Thorn\", which reached number one in America."
   },
   {
     "id": "napalm-death-scum",
@@ -57709,6 +57809,16 @@ window.DJ_ALBUMS = [
     "history": "Scorpions are a German hard rock band from Hanover led by guitarist Rudolf Schenker and singer Klaus Meine. Love at First Sting became their biggest album in America. It includes \"Rock You Like a Hurricane\" and the ballad \"Still Loving You\"."
   },
   {
+    "id": "whitesnake-slide-it-in",
+    "title": "Slide It In",
+    "artist": "Whitesnake",
+    "releaseDate": "1984",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Whitesnake are an English hard rock band led by singer David Coverdale, formerly of Deep Purple. Slide It In mixes blues-based hard rock with heavier metal sounds. A remixed American version with guitarist John Sykes helped break the band in the United States."
+  },
+  {
     "id": "mercyful-fate-melissa",
     "title": "Melissa",
     "artist": "Mercyful Fate",
@@ -57847,6 +57957,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Def Leppard are an English rock band from Sheffield. Pyromania was produced by Robert John \"Mutt\" Lange, who gave it a huge, polished sound with layered vocals. It includes \"Photograph\" and \"Rock of Ages\" and sold millions of copies in America."
+  },
+  {
+    "id": "motley-crue-shout-at-the-devil",
+    "title": "Shout at the Devil",
+    "artist": "Mötley Crüe",
+    "releaseDate": "1983",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mötley Crüe are an American heavy metal band from Los Angeles, famous for wild behavior and glam style. Shout at the Devil, their second album, has dark, heavy riffs and dramatic imagery. It includes \"Looks That Kill\" and the title track, and it made them stars of the Los Angeles metal scene."
   },
   {
     "id": "judas-priest-screaming-for-vengeance",
@@ -57997,6 +58117,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Def Leppard are an English rock band from Sheffield. High 'n' Dry, their second album, was their first with producer Robert John \"Mutt\" Lange, who sharpened their sound. It includes \"Bringin' On the Heartbreak\", and its video became one of the first metal videos played on MTV."
+  },
+  {
+    "id": "venom-welcome-to-hell",
+    "title": "Welcome to Hell",
+    "artist": "Venom",
+    "releaseDate": "1981",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Venom are an English heavy metal band from Newcastle upon Tyne. Welcome to Hell, their debut album, has raw, fast and noisy songs with dark, satanic imagery. It had a huge influence on thrash metal and black metal bands, even though it was crudely recorded."
+  },
+  {
+    "id": "saxon-denim-and-leather",
+    "title": "Denim and Leather",
+    "artist": "Saxon",
+    "releaseDate": "1981",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Saxon are an English heavy metal band from Barnsley and leaders of the New Wave of British Heavy Metal. Denim and Leather includes \"Princess of the Night\" and \"And the Bands Played On\". Its title track is an anthem celebrating heavy metal fans."
   },
   {
     "id": "motorhead-ace-of-spades",
