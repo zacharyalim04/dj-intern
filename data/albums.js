@@ -12999,6 +12999,16 @@ window.DJ_ALBUMS = [
     "history": "k-os is a Canadian rapper, singer and producer from Toronto who criticizes the materialism of mainstream hip-hop. Joyful Rebellion mixes rap with rock, funk, reggae and acoustic guitars. It includes \"Crabbuckit\" and \"B-Boy Stance\", and won Juno Awards in Canada."
   },
   {
+    "id": "masta-killa-no-said-date",
+    "title": "No Said Date",
+    "artist": "Masta Killa",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Masta Killa is an American rapper from Brooklyn, the last member to join the Wu-Tang Clan. No Said Date was his debut solo album, released years after Wu-Tang's peak, and features most of the other members. Its calm, soulful beats and relaxed rhymes made fans call it a return to the group's classic sound."
+  },
+  {
     "id": "jay-z-the-black-album",
     "title": "The Black Album",
     "artist": "Jay-Z",
@@ -13409,6 +13419,16 @@ window.DJ_ALBUMS = [
     "history": "Project Pat is an American rapper from Memphis, the older brother of Juicy J of Three 6 Mafia, who produced much of his music. Mista Don't Play includes \"Chickenhead\" and \"Don't Save Her\". Its menacing Memphis beats and his slow, half-sung style made it a classic of Southern rap that later rappers often quote."
   },
   {
+    "id": "cormega-the-realness",
+    "title": "The Realness",
+    "artist": "Cormega",
+    "releaseDate": "2001",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cormega is an American rapper from Queensbridge, New York, who was once an early member of the Firm with Nas. The Realness was his debut album, released independently after major-label troubles had held back his career. Its gritty beats and honest, vivid rhymes made it an underground classic."
+  },
+  {
     "id": "outkast-stankonia",
     "title": "Stankonia",
     "artist": "OutKast",
@@ -13619,6 +13639,26 @@ window.DJ_ALBUMS = [
     "history": "Big Moe was an American rapper and singer from Houston, a member of DJ Screw's Screwed Up Click. City of Syrup was his debut album and mixes rapping with his smooth singing, which earned him the nickname the barre-tone. Its slow, chopped and screwed sound made it a key record of Houston rap."
   },
   {
+    "id": "capone-n-noreaga-the-reunion",
+    "title": "The Reunion",
+    "artist": "Capone-N-Noreaga",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Capone-N-Noreaga are an American hip-hop duo from Queens, New York. Their debut came out while Capone was in prison, and The Reunion was their first album together after his release. It includes \"Bang Bang\" and features guests including Mobb Deep. Its hard-edged beats and street rhymes pleased their fans."
+  },
+  {
+    "id": "wu-tang-clan-the-w",
+    "title": "The W",
+    "artist": "Wu-Tang Clan",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Wu-Tang Clan are an American hip-hop group from Staten Island, New York, led by producer RZA. The W was their third album and is shorter and darker than their earlier work, with gritty, soulful beats. It includes \"Gravel Pit\" and \"Protect Ya Neck (The Jump Off)\" and went platinum."
+  },
+  {
     "id": "dr-dre-2001",
     "title": "2001",
     "artist": "Dr. Dre",
@@ -13757,6 +13797,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Hot Boys were an American hip-hop group from New Orleans made up of Juvenile, B.G., Turk and a teenage Lil Wayne, signed to Cash Money Records. Guerrilla Warfare was produced by Mannie Fresh and includes \"I Need a Hot Girl\". It went platinum and helped make New Orleans a center of Southern rap."
+  },
+  {
+    "id": "inspectah-deck-uncontrolled-substance",
+    "title": "Uncontrolled Substance",
+    "artist": "Inspectah Deck",
+    "releaseDate": "1999",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Inspectah Deck is an American rapper from Staten Island, a member of the Wu-Tang Clan praised for his sharp, complex verses, like his famous opening on \"Triumph\". Uncontrolled Substance was his debut solo album, mostly produced by himself, after a flood destroyed many beats RZA had planned for him."
   },
   {
     "id": "outkast-aquemini",
@@ -13899,6 +13949,26 @@ window.DJ_ALBUMS = [
     "history": "Fat Pat was an American rapper from Houston and a member of DJ Screw's Screwed Up Click. He was killed in 1998, and Ghetto Dreams was released shortly after his death. It includes \"Tops Drop\", which became a Houston classic. His smooth, catchy flow is still celebrated in Houston rap today."
   },
   {
+    "id": "az-pieces-of-a-man",
+    "title": "Pieces of a Man",
+    "artist": "AZ",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "AZ is an American rapper from Brooklyn, admired for his smooth, intricate flow, who first became famous on Nas's Illmatic. Pieces of a Man was his second album and mixes polished, soulful production with his detailed rhymes about street life, money and ambition. Its title echoes a Gil Scott-Heron album."
+  },
+  {
+    "id": "cappadonna-the-pillage",
+    "title": "The Pillage",
+    "artist": "Cappadonna",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cappadonna is an American rapper from Staten Island, a close associate of the Wu-Tang Clan who appeared on many of their records. The Pillage was his debut solo album, with production from RZA, Goldie Loc, True Master and others. It reached the top ten and includes \"Slang Editorial\"."
+  },
+  {
     "id": "company-flow-funcrusher-plus",
     "title": "Funcrusher Plus",
     "artist": "Company Flow",
@@ -14037,6 +14107,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lil Keke is an American rapper from Houston, a member of DJ Screw's Screwed Up Click, famous for his freestyles on Screw tapes. Don't Mess wit Texas was his debut album and includes \"Southside\", a proud anthem about his side of Houston. His catchy, slow flow made him a local legend."
+  },
+  {
+    "id": "o-c-jewelz",
+    "title": "Jewelz",
+    "artist": "O.C.",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "O.C. is an American rapper from Brooklyn, a member of the Diggin' in the Crates crew, praised for his thoughtful, smooth lyrics. Jewelz was his second album, with production from DJ Premier, Buckwild, Lord Finesse and others. Fans see it as a strong follow-up to his classic debut, Word...Life."
+  },
+  {
+    "id": "killarmy-silent-weapons-for-quiet-wars",
+    "title": "Silent Weapons for Quiet Wars",
+    "artist": "Killarmy",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Killarmy were an American hip-hop group from Ohio and New York, closely linked to the Wu-Tang Clan. Silent Weapons for Quiet Wars was their debut album, mostly produced by 4th Disciple, with dark, cinematic beats full of military samples and lyrics about conspiracies, war and religion. It is a favorite of Wu-Tang fans."
   },
   {
     "id": "mobb-deep-hell-on-earth",
@@ -14217,6 +14307,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Geto Boys were an American hip-hop group from Houston made up of Scarface, Willie D and Bushwick Bill, signed to Rap-A-Lot Records. The Resurrection reunited the classic lineup after several years apart. Its dark, bluesy beats and serious lyrics about violence, faith and poverty made it a strong late-career album."
+  },
+  {
+    "id": "jeru-the-damaja-wrath-of-the-math",
+    "title": "Wrath of the Math",
+    "artist": "Jeru the Damaja",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jeru the Damaja is an American rapper from Brooklyn, close to Gang Starr. Wrath of the Math was his second album, produced by DJ Premier, with hard, minimal beats and sharp, preachy lyrics. Songs like \"Ya Playin' Yaself\" criticized materialism and flashy rappers at the height of the shiny-suit era."
   },
   {
     "id": "the-pharcyde-labcabincalifornia",
@@ -14767,6 +14867,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Spice 1 is an American rapper from Hayward in the San Francisco Bay Area, known for fast, violent gangsta rap. 187 He Wrote was his second album, with dark, funky beats and vivid crime stories, and became one of his best-selling records. His rapid-fire style made him a leading voice of 1990s Bay Area rap."
+  },
+  {
+    "id": "mobb-deep-juvenile-hell",
+    "title": "Juvenile Hell",
+    "artist": "Mobb Deep",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mobb Deep were an American hip-hop duo from Queensbridge, New York, made up of Prodigy and Havoc. Juvenile Hell was their debut album, recorded while they were still teenagers, and it sold poorly. Two years later they returned with The Infamous, which made them famous and became a classic of hardcore New York rap."
   },
   {
     "id": "dr-dre-the-chronic",
