@@ -23929,6 +23929,16 @@ window.DJ_ALBUMS = [
     "history": "Courtney Pine is an English saxophonist from London of Jamaican descent who helped lead a revival of British jazz in the 1980s. His debut Journey to the Urge Within became a surprise top-forty hit in the UK. It helped inspire many young Black British musicians to play jazz."
   },
   {
+    "id": "miles-davis-tutu",
+    "title": "Tutu",
+    "artist": "Miles Davis",
+    "releaseDate": "1986",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter who kept changing jazz for over forty years. Tutu, named after South African archbishop Desmond Tutu, was his first album for Warner Bros. It was mostly written and produced by bassist Marcus Miller, who played many of the instruments using synthesizers and drum machines."
+  },
+  {
     "id": "hailu-mergia-hailu-mergia-and-his-classical-instrument",
     "title": "Hailu Mergia & His Classical Instrument",
     "artist": "Hailu Mergia",
@@ -24459,6 +24469,16 @@ window.DJ_ALBUMS = [
     "history": "Weather Report were an American jazz fusion band led by Joe Zawinul and Wayne Shorter. Mysterious Traveller moved them toward funkier grooves and more composed pieces, with electric keyboards and world-music influences. It includes \"Nubian Sundance\" and \"Cucumber Slumber\"."
   },
   {
+    "id": "john-coltrane-interstellar-space",
+    "title": "Interstellar Space",
+    "artist": "John Coltrane",
+    "releaseDate": "1974",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina who explored free and spiritual jazz near the end of his life. Interstellar Space is a set of duets with drummer Rashied Ali, recorded in 1967 and released years after his death. Each track is named after a planet, like \"Mars\" and \"Jupiter\"."
+  },
+  {
     "id": "herbie-hancock-head-hunters",
     "title": "Head Hunters",
     "artist": "Herbie Hancock",
@@ -24787,6 +24807,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Herbie Hancock is an American pianist and composer from Chicago who played with Miles Davis. Mwandishi, named after the Swahili name he took, was made by his sextet, whose members all used African names. It mixes electric piano, effects and free, spacey jazz into long, flowing pieces."
+  },
+  {
+    "id": "miles-davis-a-tribute-to-jack-johnson",
+    "title": "A Tribute to Jack Johnson",
+    "artist": "Miles Davis",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter and bandleader from Illinois. A Tribute to Jack Johnson was made for a documentary about the first Black world heavyweight boxing champion. Its two long tracks are built on hard rock grooves led by guitarist John McLaughlin, making it one of his most rock-influenced records."
   },
   {
     "id": "miles-davis-bitches-brew",
@@ -25189,6 +25219,16 @@ window.DJ_ALBUMS = [
     "history": "Miles Davis was an American trumpeter who led some of the most important bands in jazz. Nefertiti was one of the last fully acoustic albums by his second great quintet. On its title track, written by Wayne Shorter, the horns repeat the melody again and again while the drums and piano improvise underneath."
   },
   {
+    "id": "thelonious-monk-underground",
+    "title": "Underground",
+    "artist": "Thelonious Monk",
+    "releaseDate": "1968",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Thelonious Monk was an American jazz pianist and composer from North Carolina, raised in New York. Underground was made with his quartet, including saxophonist Charlie Rouse. Its cover, showing Monk as a French resistance fighter with a machine gun, won a Grammy, and it includes \"Ugly Beauty\"."
+  },
+  {
     "id": "miles-davis-miles-smiles",
     "title": "Miles Smiles",
     "artist": "Miles Davis",
@@ -25419,6 +25459,16 @@ window.DJ_ALBUMS = [
     "history": "Wayne Shorter was an American saxophonist and composer from Newark, New Jersey, who played with Art Blakey, Miles Davis and Weather Report. Adam's Apple was recorded for Blue Note with Herbie Hancock and includes the first recording of \"Footprints\", which became a jazz standard."
   },
   {
+    "id": "john-coltrane-meditations",
+    "title": "Meditations",
+    "artist": "John Coltrane",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina. Meditations is a spiritual suite that builds on his album A Love Supreme but in a much freer, more intense style. It adds a second saxophonist, Pharoah Sanders, and a second drummer, Rashied Ali, to his quartet."
+  },
+  {
     "id": "herbie-hancock-maiden-voyage",
     "title": "Maiden Voyage",
     "artist": "Herbie Hancock",
@@ -25617,6 +25667,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Tony Williams was an American jazz drummer from Chicago, raised in Boston, who joined Miles Davis's band at seventeen. Life Time was his debut album as a leader for Blue Note, recorded while he was still a teenager. Its free, abstract pieces feature musicians including Sam Rivers, Herbie Hancock and Ron Carter."
+  },
+  {
+    "id": "wes-montgomery-smokin-at-the-half-note",
+    "title": "Smokin' at the Half Note",
+    "artist": "Wes Montgomery",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wes Montgomery was an American jazz guitarist from Indianapolis, famous for playing with his thumb and using octaves. Smokin' at the Half Note was recorded partly live at the Half Note club in New York with the Wynton Kelly Trio. Guitarists like Pat Metheny have called it one of the greatest jazz guitar albums."
   },
   {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
@@ -26449,6 +26509,26 @@ window.DJ_ALBUMS = [
     "history": "Thelonious Monk was an American jazz pianist and composer from North Carolina, famous for his odd, angular melodies. This album collects recordings from 1957, when John Coltrane played in his quartet and learned a great deal from him. It includes \"Ruby, My Dear\" and \"Trinkle, Tinkle\"."
   },
   {
+    "id": "john-coltrane-lush-life",
+    "title": "Lush Life",
+    "artist": "John Coltrane",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina. Lush Life collects recordings from his time with Prestige Records in the late 1950s, some of them played in a trio without piano. Its title track is a long, gentle version of Billy Strayhorn's ballad, featuring trumpeter Donald Byrd."
+  },
+  {
+    "id": "cannonball-adderley-know-what-i-mean",
+    "title": "Know What I Mean?",
+    "artist": "Cannonball Adderley",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cannonball Adderley was an American alto saxophonist from Tampa, Florida. Know What I Mean? was recorded with pianist Bill Evans and the Modern Jazz Quartet's rhythm section of Percy Heath and Connie Kay. It includes \"Waltz for Debby\", a gentle tune Evans wrote for his niece."
+  },
+  {
     "id": "miles-davis-sketches-of-spain",
     "title": "Sketches of Spain",
     "artist": "Miles Davis",
@@ -26919,6 +26999,16 @@ window.DJ_ALBUMS = [
     "history": "Horace Silver was an American jazz pianist and composer from Connecticut, a founder of hard bop. Blowin' the Blues Away features trumpeter Blue Mitchell and saxophonist Junior Cook. It includes \"Sister Sadie\" and the gentle ballad \"Peace\", and shows his gift for catchy, bluesy and gospel-flavored tunes."
   },
   {
+    "id": "jimmy-smith-the-sermon",
+    "title": "The Sermon!",
+    "artist": "Jimmy Smith",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jimmy Smith was an American jazz organist from Pennsylvania who made the Hammond B-3 organ popular in jazz. The Sermon! was recorded for Blue Note with musicians including Lee Morgan, Art Blakey and Kenny Burrell. Its title track is a long, slow blues jam that lasts about twenty minutes."
+  },
+  {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
     "title": "Moanin'",
     "artist": "Art Blakey and the Jazz Messengers",
@@ -27047,6 +27137,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Sonny Clark was an American jazz pianist from Pennsylvania, known for his bluesy, swinging hard-bop style. Sonny Clark Trio was recorded for Blue Note with bassist Paul Chambers and drummer Philly Joe Jones and is made of bebop tunes and standards. Its crisp, joyful playing makes it a classic piano-trio album."
+  },
+  {
+    "id": "miles-davis-relaxin-with-the-miles-davis-quintet",
+    "title": "Relaxin' with the Miles Davis Quintet",
+    "artist": "Miles Davis",
+    "releaseDate": "1958",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter from Illinois. Relaxin' is another of the four albums his first great quintet recorded in two sessions for Prestige Records in 1956. The relaxed, swinging performances keep some studio chatter, including Davis's raspy voice between songs, and include \"If I Were a Bell\"."
+  },
+  {
+    "id": "sonny-rollins-freedom-suite",
+    "title": "Freedom Suite",
+    "artist": "Sonny Rollins",
+    "releaseDate": "1958",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sonny Rollins is an American tenor saxophonist from New York City. Freedom Suite was recorded as a trio with bassist Oscar Pettiford and drummer Max Roach. Its long title piece was a statement about the lack of freedom for Black Americans, and was one of the first political jazz albums."
   },
   {
     "id": "the-miles-davis-quintet-round-about-midnight",
@@ -27209,6 +27319,16 @@ window.DJ_ALBUMS = [
     "history": "Miles Davis was an American trumpeter and bandleader from Illinois. Miles Ahead was his first big collaboration with arranger Gil Evans, with Davis playing flugelhorn in front of a large orchestra with French horns and tuba. Its pieces flow into each other like a suite and started their famous partnership."
   },
   {
+    "id": "miles-davis-cookin-with-the-miles-davis-quintet",
+    "title": "Cookin' with the Miles Davis Quintet",
+    "artist": "Miles Davis",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter from Illinois. Cookin' was one of four albums his first great quintet, with John Coltrane, Red Garland, Paul Chambers and Philly Joe Jones, recorded in two marathon sessions for Prestige. It opens with a gentle, muted version of \"My Funny Valentine\"."
+  },
+  {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
     "title": "Ella and Louis",
     "artist": "Ella Fitzgerald & Louis Armstrong",
@@ -27307,6 +27427,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Shelly Manne was an American jazz drummer and a leader of West Coast jazz in Los Angeles. On this album he plays songs from the Broadway musical My Fair Lady in a light, swinging trio with pianist André Previn and bassist Leroy Vinnegar. It became one of the best-selling jazz albums of its time and started a trend of jazz albums of show tunes."
+  },
+  {
+    "id": "charles-mingus-pithecanthropus-erectus",
+    "title": "Pithecanthropus Erectus",
+    "artist": "Charles Mingus",
+    "releaseDate": "1956",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Charles Mingus was an American jazz bassist and composer from Arizona, raised in Los Angeles. Pithecanthropus Erectus is named after an early human ancestor, and its long title piece tells a story about the rise and fall of humankind. It also includes \"A Foggy Day\", with sound effects imitating busy San Francisco streets."
   },
   {
     "id": "frank-sinatra-in-the-wee-small-hours",
