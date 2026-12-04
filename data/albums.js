@@ -20689,6 +20689,16 @@ window.DJ_ALBUMS = [
     "history": "Pinegrove are a band from Montclair, New Jersey, led by Evan Stephens Hall. Cardinal mixes indie rock with country twang and long, wordy lyrics about friendship and communication. The band's logo, two interlocking squares, became popular as a tattoo among fans. It became a cult favorite among young indie fans."
   },
   {
+    "id": "modern-baseball-holy-ghost",
+    "title": "Holy Ghost",
+    "artist": "Modern Baseball",
+    "releaseDate": "2016",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Modern Baseball were a band from Philadelphia. Holy Ghost is split into two halves, one written by each of the band's singers, Jake Ewald and Brendan Lukens. It deals with grief and mental health, and it was praised as their most mature work before the band went on hiatus."
+  },
+  {
     "id": "julien-baker-sprained-ankle",
     "title": "Sprained Ankle",
     "artist": "Julien Baker",
@@ -20747,6 +20757,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Unknown Mortal Orchestra is led by Ruban Nielson, a New Zealand musician living in Portland, Oregon. Multi-Love was inspired by a polyamorous relationship he had with his wife and another woman. It mixes psychedelic rock with funk, soul and disco, and its title track became a favorite."
+  },
+  {
+    "id": "wolf-alice-my-love-is-cool",
+    "title": "My Love Is Cool",
+    "artist": "Wolf Alice",
+    "releaseDate": "2015",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Wolf Alice are a London band led by Ellie Rowsell. Their debut album mixes grunge, shoegaze, folk and pop. Songs like \"Moaning Lisa Smile\" and \"Bros\" made it a hit, and it was nominated for the Mercury Prize, which the band later won with their next album."
+  },
+  {
+    "id": "turnover-peripheral-vision",
+    "title": "Peripheral Vision",
+    "artist": "Turnover",
+    "releaseDate": "2015",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Turnover are a band from Virginia Beach who began as a pop-punk band. Peripheral Vision switched to dreamy, jangly indie rock with soft vocals. Songs like \"Humming\" and \"Cutting My Fingers Off\" made it a favorite of fans of dream pop and emo."
   },
   {
     "id": "grouper-ruins",
@@ -20837,6 +20867,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ought were a band formed in Montreal during the 2012 Quebec student protests. Their debut on Constellation Records is nervy, wiry post-punk with Tim Darcy's half-spoken vocals. The title track, about choosing between types of milk, captured anxiety about everyday choices."
+  },
+  {
+    "id": "the-hotelier-home-like-noplace-is-there",
+    "title": "Home, Like Noplace Is There",
+    "artist": "The Hotelier",
+    "releaseDate": "2014",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Hotelier are a band from Worcester, Massachusetts, led by Christian Holden. Their second album deals with depression, suicide and toxic relationships. Its raw, emotional songs made it one of the defining albums of the emo revival of the 2010s."
   },
   {
     "id": "lorde-pure-heroine",
@@ -21309,6 +21349,16 @@ window.DJ_ALBUMS = [
     "history": "Local Natives are a band from Los Angeles, named after the house in Orange County where they lived and recorded. Their debut mixes indie rock with three-part harmonies and busy, tribal drumming. Songs like \"Sun Hands\" and \"Airplanes\" made it a breakthrough."
   },
   {
+    "id": "the-horrors-primary-colours",
+    "title": "Primary Colours",
+    "artist": "The Horrors",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Horrors are a London band who started as a garage-punk group with a goth look. Primary Colours, partly produced by Geoff Barrow of Portishead, mixes shoegaze, krautrock and post-punk. Its eight-minute single \"Sea Within a Sea\" amazed critics, and it was nominated for the Mercury Prize."
+  },
+  {
     "id": "vampire-weekend-vampire-weekend",
     "title": "Vampire Weekend",
     "artist": "Vampire Weekend",
@@ -21367,6 +21417,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Empire of the Sun are an Australian duo of Luke Steele and Nick Littlemore, famous for their colorful costumes and headdresses. Walking on a Dream mixes 80s synth-pop with psychedelic dance music. Its title track and \"We Are the People\" became hits around the world."
+  },
+  {
+    "id": "elbow-the-seldom-seen-kid",
+    "title": "The Seldom Seen Kid",
+    "artist": "Elbow",
+    "releaseDate": "2008",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Elbow are a band from Bury, England, led by Guy Garvey. The Seldom Seen Kid was named after their late friend Bryan Glancy. It includes \"One Day Like This\", a big, joyful song with strings and choir that became an anthem. It won the Mercury Prize."
   },
   {
     "id": "radiohead-in-rainbows",
@@ -21829,6 +21889,16 @@ window.DJ_ALBUMS = [
     "history": "Stars are a band from Montreal with two singers, Torquil Campbell and Amy Millan. Set Yourself on Fire mixes indie pop with lush strings, horns and electronic sounds. Songs like \"Your Ex-Lover Is Dead\" made it their best-known album and a favorite of the Canadian indie boom."
   },
   {
+    "id": "keane-hopes-and-fears",
+    "title": "Hopes and Fears",
+    "artist": "Keane",
+    "releaseDate": "2004",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Keane are a band from Battle, East Sussex, with no guitarist: Tim Rice-Oxley played piano. Their debut includes \"Somewhere Only We Know\" and \"Everybody's Changing\". It was the best-selling British album of 2004, and it won the Brit Award for Best Album."
+  },
+  {
     "id": "sun-kil-moon-ghosts-of-the-great-highway",
     "title": "Ghosts of the Great Highway",
     "artist": "Sun Kil Moon",
@@ -21927,6 +21997,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Explosions in the Sky are an instrumental band from Austin, Texas. This album has five long pieces that build slowly from soft, chiming guitars to huge, emotional climaxes. Their music was used in the film and TV series Friday Night Lights, which brought them a wider audience."
+  },
+  {
+    "id": "snow-patrol-final-straw",
+    "title": "Final Straw",
+    "artist": "Snow Patrol",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Snow Patrol are a band from Northern Ireland who formed in Dundee, Scotland. Final Straw, after years of struggle, was their breakthrough. It includes \"Run\", a big, emotional song that became a hit. The album sold millions, and they later had a huge hit with \"Chasing Cars\"."
   },
   {
     "id": "broken-social-scene-you-forgot-it-in-people",
@@ -22129,6 +22209,16 @@ window.DJ_ALBUMS = [
     "history": "Godspeed You! Black Emperor are a large collective from Montreal. This double album has four long pieces mixing strings, guitars and field recordings, including interviews with ordinary people. Its slow, cinematic, political music made it one of the most important post-rock albums."
   },
   {
+    "id": "doves-lost-souls",
+    "title": "Lost Souls",
+    "artist": "Doves",
+    "releaseDate": "2000",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Doves are a Manchester band formed by Jimi Goodwin and twin brothers Jez and Andy Williams, who had been dance music producers as Sub Sub. Their debut album is slow, atmospheric rock with layered guitars. It was nominated for the Mercury Prize and became a cult favorite."
+  },
+  {
     "id": "american-football-american-football",
     "title": "American Football",
     "artist": "American Football",
@@ -22177,6 +22267,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sigur Rós are a band from Iceland led by singer Jónsi, who plays guitar with a cello bow. Ágætis byrjun, meaning A Good Beginning, mixes slow, dreamy rock with strings and his falsetto voice, sometimes singing in a made-up language. It made them famous around the world."
+  },
+  {
+    "id": "travis-the-man-who",
+    "title": "The Man Who",
+    "artist": "Travis",
+    "releaseDate": "1999",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Travis are a band from Glasgow led by Fran Healy. The Man Who, produced by Nigel Godrich, is soft, melancholy guitar pop. \"Why Does It Always Rain on Me?\" became a hit after it started to rain during their Glastonbury performance. The album reached number one in the UK and paved the way for Coldplay."
   },
   {
     "id": "silver-jews-american-water",
@@ -22257,6 +22357,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Mercury Rev are a band from Buffalo, New York. They were about to break up when they recorded Deserter's Songs in the Catskill Mountains. It mixes psychedelic rock with old-fashioned orchestral sounds, saws and theremins, and members of the Band appear. Singles like \"Goddess on a Hiway\" made it a surprise success."
+  },
+  {
+    "id": "braid-frame-and-canvas",
+    "title": "Frame & Canvas",
+    "artist": "Braid",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Braid are a band from Champaign, Illinois, part of the Midwest emo scene. Frame & Canvas is full of twisting guitar lines, tricky rhythms and shouted vocals. It was produced by J. Robbins and is often named one of the most important emo albums of the 1990s."
   },
   {
     "id": "modest-mouse-the-lonesome-crowded-west",
@@ -22359,6 +22469,16 @@ window.DJ_ALBUMS = [
     "history": "The Verve were a band from Wigan, England, led by Richard Ashcroft. Urban Hymns includes \"Bitter Sweet Symphony\", built on an orchestral sample of a Rolling Stones song that led to a famous legal battle, plus \"The Drugs Don't Work\" and \"Lucky Man\". It sold millions and was one of the defining albums of Britpop."
   },
   {
+    "id": "mineral-the-power-of-failing",
+    "title": "The Power of Failing",
+    "artist": "Mineral",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mineral were a band from Austin, Texas, part of the second wave of emo. Their debut mixes soft, chiming guitars with loud, emotional outbursts and Chris Simpson's strained vocals. The band split soon after their second album, but they influenced many later emo bands."
+  },
+  {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
     "title": "If You're Feeling Sinister",
     "artist": "Belle and Sebastian",
@@ -22447,6 +22567,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "After the surprise success of \"Creep,\" Radiohead felt pressure to prove they were more than a one-hit wonder. The Bends, produced by John Leckie, is full of soaring guitars and anxious lyrics about modern life, including \"Fake Plastic Trees\" and \"High and Dry.\" Its success gave the band the freedom to experiment on OK Computer."
+  },
+  {
+    "id": "elastica-elastica",
+    "title": "Elastica",
+    "artist": "Elastica",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Elastica were a London band led by Justine Frischmann. Their debut is short, sharp punk-pop influenced by Wire and the Stranglers, so much that they faced legal action over similarities. \"Connection\" and \"Waking Up\" were hits, and it was the fastest-selling debut album in the UK at the time."
+  },
+  {
+    "id": "supergrass-i-should-coco",
+    "title": "I Should Coco",
+    "artist": "Supergrass",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Supergrass were a band from Oxford whose members were still teenagers. Their debut is full of energetic, fun Britpop songs. \"Alright\", about being young and carefree, became a big hit. The album reached number one in the UK, and Steven Spielberg reportedly wanted to make a TV show about them."
   },
   {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
@@ -22587,6 +22727,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Superchunk are a band from Chapel Hill who also founded the indie label Merge Records. Foolish was written after singer Mac McCaughan and bassist Laura Ballance broke up as a couple, and it is darker and slower than their earlier punk-pop. Songs like \"Driveway to Driveway\" make it a fan favorite."
+  },
+  {
+    "id": "manic-street-preachers-the-holy-bible",
+    "title": "The Holy Bible",
+    "artist": "Manic Street Preachers",
+    "releaseDate": "1994",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Manic Street Preachers are a band from Blackwood, Wales. The Holy Bible, written mostly by lyricist Richey Edwards, deals with anorexia, the Holocaust, serial killers and self-harm. It is angry and bleak, and Edwards disappeared in 1995. It is often named one of the greatest British albums."
   },
   {
     "id": "mazzy-star-so-tonight-that-i-might-see",
@@ -22849,6 +22999,26 @@ window.DJ_ALBUMS = [
     "history": "This Is Our Music was Galaxie 500's third and final album. It includes a cover of Yoko Ono's \"Listen, the Snow Is Falling,\" sung by bassist Naomi Yang. Dean Wareham left soon after to form Luna, while Yang and Damon Krukowski became Damon & Naomi."
   },
   {
+    "id": "the-la-s-the-la-s",
+    "title": "The La's",
+    "artist": "The La's",
+    "releaseDate": "1990",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The La's were a band from Liverpool led by Lee Mavers, a perfectionist who was famously unhappy with every recording of the band. Their only album includes \"There She Goes\", a jangly guitar pop song that became a classic. Mavers disowned the album, but it influenced Oasis and other Britpop bands."
+  },
+  {
+    "id": "happy-mondays-pills-n-thrills-and-bellyaches",
+    "title": "Pills 'n' Thrills and Bellyaches",
+    "artist": "Happy Mondays",
+    "releaseDate": "1990",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Happy Mondays were a Manchester band led by Shaun Ryder, with dancer Bez. Pills 'n' Thrills and Bellyaches, produced by Paul Oakenfold and Steve Osborne, mixes indie rock with acid house and funk. \"Step On\" and \"Kinky Afro\" made it a defining album of the Madchester scene."
+  },
+  {
     "id": "galaxie-500-on-fire",
     "title": "On Fire",
     "artist": "Galaxie 500",
@@ -22917,6 +23087,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Galaxie 500 met at Harvard University and were influenced by the Velvet Underground. Their debut album Today, produced by Kramer, is slow and dreamy, with Dean Wareham's high, fragile voice. It includes a cover of Jonathan Richman's \"Don't Let Our Youth Go to Waste.\""
+  },
+  {
+    "id": "morrissey-viva-hate",
+    "title": "Viva Hate",
+    "artist": "Morrissey",
+    "releaseDate": "1988",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Morrissey was the singer of the Smiths. He released his first solo album just months after the band split, made with producer Stephen Street and guitarist Vini Reilly. It includes \"Everyday Is Like Sunday\", about a gloomy seaside town, and \"Suedehead\". It reached number one in the UK."
   },
   {
     "id": "the-cure-kiss-me-kiss-me-kiss-me",
