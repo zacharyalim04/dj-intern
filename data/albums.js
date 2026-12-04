@@ -25419,6 +25419,16 @@ window.DJ_ALBUMS = [
     "history": "Tyshawn Sorey is an American drummer and composer from Newark, New Jersey, known for avant-garde music and later a Pulitzer Prize for composition. Mesmerism is a piano-trio album with Aaron Diehl and Matt Brewer, playing slow, patient versions of jazz standards. Critics praised it widely."
   },
   {
+    "id": "makaya-mccraven-in-these-times",
+    "title": "In These Times",
+    "artist": "Makaya McCraven",
+    "releaseDate": "2022",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Makaya McCraven is an American jazz drummer and producer based in Chicago. In These Times was made over several years, mixing live recordings with studio editing. It blends jazz, strings, harp and complex rhythms into flowing, cinematic pieces, and it was praised as one of the best jazz albums of its year."
+  },
+  {
     "id": "nala-sinephro-space-1-8",
     "title": "Space 1.8",
     "artist": "Nala Sinephro",
@@ -26409,6 +26419,16 @@ window.DJ_ALBUMS = [
     "history": "Shirley Horn was a singer and pianist from Washington, D.C., known for singing ballads extremely slowly. Here's to Life features lush string arrangements by Johnny Mandel. Its title song, about looking back on life without regret, became her signature, and the album topped the Billboard jazz chart."
   },
   {
+    "id": "bill-frisell-have-a-little-faith",
+    "title": "Have a Little Faith",
+    "artist": "Bill Frisell",
+    "releaseDate": "1992",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bill Frisell is an American jazz guitarist known for mixing jazz with country, folk and rock. Have a Little Faith is a journey through American music, with pieces by Aaron Copland, Charles Ives, Sonny Rollins, Bob Dylan and Madonna, played in his gentle, twangy style."
+  },
+  {
     "id": "sonny-sharrock-ask-the-ages",
     "title": "Ask the Ages",
     "artist": "Sonny Sharrock",
@@ -27219,6 +27239,16 @@ window.DJ_ALBUMS = [
     "history": "Herbie Hancock is an American jazz pianist from Chicago. Sextant was the last album by his Mwandishi band and his first for Columbia Records. It uses early synthesizers and electronic effects in long, spacey pieces, and includes \"Hornets\", which lasts nearly twenty minutes."
   },
   {
+    "id": "donald-byrd-black-byrd",
+    "title": "Black Byrd",
+    "artist": "Donald Byrd",
+    "releaseDate": "1973",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Donald Byrd was an American jazz trumpeter from Detroit. Black Byrd was produced by Larry Mizell and mixes jazz with funk and soul grooves. It became one of the best-selling albums in Blue Note's history, although some jazz critics disliked its pop sound, and it was later sampled by many hip-hop producers."
+  },
+  {
     "id": "mulatu-astatke-mulatu-of-ethiopia",
     "title": "Mulatu of Ethiopia",
     "artist": "Mulatu Astatke",
@@ -27999,6 +28029,16 @@ window.DJ_ALBUMS = [
     "history": "John Coltrane was an American saxophonist from North Carolina who explored free and spiritual jazz. Expression was the last album he approved before his death in July 1967. It features his late group with Alice Coltrane on piano and Rashied Ali on drums, and he also plays flute on one piece."
   },
   {
+    "id": "gary-burton-duster",
+    "title": "Duster",
+    "artist": "Gary Burton",
+    "releaseDate": "1967",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gary Burton is an American vibraphonist from Indiana known for playing with four mallets. Duster features guitarist Larry Coryell, bassist Steve Swallow and drummer Roy Haynes. Mixing jazz with rock and country influences, it is often called one of the first jazz-rock albums."
+  },
+  {
     "id": "wayne-shorter-speak-no-evil",
     "title": "Speak No Evil",
     "artist": "Wayne Shorter",
@@ -28207,6 +28247,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Max Roach was an American jazz drummer from North Carolina, raised in Brooklyn, one of the most important drummers in jazz. Drums Unlimited includes several solo drum pieces showing that drums can play melodies and tell stories. Other tracks feature trumpeter Freddie Hubbard and saxophonist James Spaulding."
+  },
+  {
+    "id": "cannonball-adderley-mercy-mercy-mercy",
+    "title": "Mercy, Mercy, Mercy!",
+    "artist": "Cannonball Adderley",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cannonball Adderley was an American alto saxophonist from Florida known for joyful, bluesy soul jazz. This album was recorded live with his quintet, though it was actually made in a studio with a small invited audience. Its title track, written by pianist Joe Zawinul, became a surprise pop hit."
   },
   {
     "id": "herbie-hancock-maiden-voyage",
@@ -28449,6 +28499,16 @@ window.DJ_ALBUMS = [
     "history": "Miles Davis was an American trumpeter from Illinois. My Funny Valentine comes from the same 1964 Philharmonic Hall concert as Four & More, but collects the slow ballads. Its long, delicate version of the title song shows the band's gentle side and Davis's tender muted trumpet."
   },
   {
+    "id": "roland-kirk-rip-rig-and-panic",
+    "title": "Rip, Rig and Panic",
+    "artist": "Roland Kirk",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Roland Kirk was an American multi-instrumentalist who could play several saxophones at once and used circular breathing. Rip, Rig and Panic features pianist Jaki Byard, bassist Richard Davis and drummer Elvin Jones. It mixes hard bop, wild sound effects and a deep love of jazz history."
+  },
+  {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
     "title": "Getz/Gilberto",
     "artist": "Stan Getz & João Gilberto",
@@ -28647,6 +28707,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Herbie Hancock is an American jazz pianist from Chicago. Inventions & Dimensions was recorded for Blue Note with bassist Paul Chambers and Latin percussionists Willie Bobo and Osvaldo \"Chihuahua\" Martinez. It was almost entirely improvised in the studio, with Latin rhythms and no written melodies."
+  },
+  {
+    "id": "john-coltrane-coltrane-s-sound",
+    "title": "Coltrane's Sound",
+    "artist": "John Coltrane",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American jazz saxophonist and one of the most influential musicians in jazz. Coltrane's Sound was recorded in 1960 for Atlantic Records, at the same sessions as My Favorite Things, but released later. It includes his moody original \"Equinox\" and the ballad \"Central Park West\"."
   },
   {
     "id": "charles-mingus-the-black-saint-and-the-sinner-lady",
@@ -29439,6 +29509,26 @@ window.DJ_ALBUMS = [
     "history": "Grant Green was an American jazz guitarist from St. Louis, Missouri. Green Street is a trio album recorded for Blue Note with bassist Ben Tucker and drummer Dave Bailey. Its simple setting shows his clean, horn-like single-note guitar lines and bluesy feel."
   },
   {
+    "id": "dave-brubeck-time-further-out",
+    "title": "Time Further Out",
+    "artist": "Dave Brubeck",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dave Brubeck was an American jazz pianist from California. Time Further Out followed his hit Time Out and again uses unusual time signatures, with each song built on a different rhythm. It includes \"Unsquare Dance\", in 7/4 time, with a famous clapping pattern and a playful ending."
+  },
+  {
+    "id": "max-roach-percussion-bitter-sweet",
+    "title": "Percussion Bitter Sweet",
+    "artist": "Max Roach",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Max Roach was an American jazz drummer and a pioneer of bebop. Percussion Bitter Sweet features Eric Dolphy, Booker Little and singer Abbey Lincoln. Like his album We Insist!, it reflects the civil rights movement and African heritage, with powerful drumming and strong melodies."
+  },
+  {
     "id": "miles-davis-sketches-of-spain",
     "title": "Sketches of Spain",
     "artist": "Miles Davis",
@@ -29747,6 +29837,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Booker Little was an American jazz trumpeter from Memphis, Tennessee, who died at just twenty-three. His self-titled album was recorded with pianists Tommy Flanagan and Wynton Kelly, bassist Scott LaFaro and drummer Roy Haynes. It shows his thoughtful, original style, which influenced later trumpeters."
+  },
+  {
+    "id": "ornette-coleman-change-of-the-century",
+    "title": "Change of the Century",
+    "artist": "Ornette Coleman",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ornette Coleman was an American saxophonist from Fort Worth, Texas, and a pioneer of free jazz. Change of the Century features his quartet with trumpeter Don Cherry, bassist Charlie Haden and drummer Billy Higgins. The band plays without set chord changes, following each other's melodies freely."
   },
   {
     "id": "the-dave-brubeck-quartet-time-out",
@@ -30149,6 +30249,16 @@ window.DJ_ALBUMS = [
     "history": "John Coltrane was an American saxophonist from North Carolina. Soultrane was recorded for Prestige with pianist Red Garland, bassist Paul Chambers and drummer Art Taylor. It shows his \"sheets of sound\" style, playing many fast notes in a row, and includes \"Russian Lullaby\" and \"I Want to Talk About You\"."
   },
   {
+    "id": "chet-baker-it-could-happen-to-you",
+    "title": "It Could Happen to You",
+    "artist": "Chet Baker",
+    "releaseDate": "1958",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Chet Baker was an American jazz trumpeter and singer from Oklahoma, famous for his cool, gentle sound. It Could Happen to You is mostly a vocal album, with Baker singing standards in his soft, airy voice. He also scat-sings some solos in place of his trumpet."
+  },
+  {
     "id": "the-miles-davis-quintet-round-about-midnight",
     "title": "'Round About Midnight",
     "artist": "The Miles Davis Quintet",
@@ -30469,6 +30579,16 @@ window.DJ_ALBUMS = [
     "history": "Billie Holiday was an American jazz singer from Philadelphia, raised in Baltimore. Lady Sings the Blues was released alongside her autobiography of the same name. It includes new versions of her famous songs \"Strange Fruit\" and \"God Bless the Child\", sung with a worn, emotional voice."
   },
   {
+    "id": "jimmy-giuffre-the-jimmy-giuffre-3",
+    "title": "The Jimmy Giuffre 3",
+    "artist": "Jimmy Giuffre",
+    "releaseDate": "1956",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jimmy Giuffre was an American clarinetist, saxophonist and composer. The Jimmy Giuffre 3 features a drummerless trio with guitarist Jim Hall, mixing jazz with folk and blues. It includes \"The Train and the River\", a gentle, rolling piece that became his best-known tune."
+  },
+  {
     "id": "frank-sinatra-in-the-wee-small-hours",
     "title": "In the Wee Small Hours",
     "artist": "Frank Sinatra",
@@ -30557,6 +30677,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Clifford Brown was an American jazz trumpeter from Delaware who co-led a famous quintet with drummer Max Roach. Study in Brown shows their tight, exciting hard bop style with saxophonist Harold Land. It includes \"Cherokee\" and \"Sandu\". Brown died in a car accident the next year, aged only twenty-five."
+  },
+  {
+    "id": "clifford-brown-clifford-brown-with-strings",
+    "title": "Clifford Brown with Strings",
+    "artist": "Clifford Brown",
+    "releaseDate": "1955",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Clifford Brown was an American jazz trumpeter from Wilmington, Delaware, who died young in a car accident in 1956. On this album he plays ballads and standards backed by a string orchestra arranged by Neal Hefti. His warm, clear tone makes it one of the most beautiful jazz ballad albums."
   },
   {
     "id": "chet-baker-chet-baker-sings",
