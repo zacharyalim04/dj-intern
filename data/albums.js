@@ -28789,6 +28789,16 @@ window.DJ_ALBUMS = [
     "history": "Django Django are a band who met at art school in Edinburgh and formed in London. Their debut mixes surf guitars, electronic beats, harmonies and psychedelic sounds. Songs like \"Default\" and \"Hail Bop\" made it a favorite, and it was nominated for the Mercury Prize."
   },
   {
+    "id": "field-music-plumb",
+    "title": "Plumb",
+    "artist": "Field Music",
+    "releaseDate": "2012",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Field Music are an English band from Sunderland, led by brothers David and Peter Brewis. Plumb is a short, tightly packed album with fifteen songs that switch quickly between ideas, mixing art rock, prog and power pop. It was nominated for the Mercury Prize and won praise for its clever, tricky arrangements."
+  },
+  {
     "id": "real-estate-days",
     "title": "Days",
     "artist": "Real Estate",
@@ -28917,6 +28927,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Vaccines are an English band from London led by singer Justin Young. Their debut is short, fast and catchy, mixing garage rock, punk and 1950s and 1960s pop. Songs like \"If You Wanna\" and \"Post Break-Up Sex\" made them one of Britain's most hyped new bands."
+  },
+  {
+    "id": "king-creosote-and-jon-hopkins-diamond-mine",
+    "title": "Diamond Mine",
+    "artist": "King Creosote & Jon Hopkins",
+    "releaseDate": "2011",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "King Creosote is the stage name of Kenny Anderson, a Scottish folk singer from Fife, and Jon Hopkins is an English electronic producer. Diamond Mine sets King Creosote's gentle songs against soft piano, ambient sounds and field recordings from a Scottish fishing village. It was nominated for the Mercury Prize."
   },
   {
     "id": "women-public-strain",
@@ -29239,6 +29259,16 @@ window.DJ_ALBUMS = [
     "history": "Manchester Orchestra are an American band from Atlanta led by singer and songwriter Andy Hull. Mean Everything to Nothing mixes indie rock with loud, emotional outbursts, and lyrics about faith, guilt and family. Songs like \"I've Got Friends\" made it their breakthrough."
   },
   {
+    "id": "we-were-promised-jetpacks-these-four-walls",
+    "title": "These Four Walls",
+    "artist": "We Were Promised Jetpacks",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "We Were Promised Jetpacks are a Scottish indie rock band from Edinburgh, known for loud, driving guitars and singer Adam Thompson's strong Scottish accent. These Four Walls was their debut album, released by Fat Cat Records, and includes \"Quiet Little Voices\", their best-known song. It made them favorites of the indie blog scene."
+  },
+  {
     "id": "vampire-weekend-vampire-weekend",
     "title": "Vampire Weekend",
     "artist": "Vampire Weekend",
@@ -29477,6 +29507,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Twilight Sad are a Scottish band from Kilsyth led by singer James Graham, who sings in his thick Scottish accent. Their debut mixes loud, noisy guitars and accordion with dark, poetic lyrics about childhood and family. It was praised as a powerful new voice in Scottish indie rock."
+  },
+  {
+    "id": "gruff-rhys-candylion",
+    "title": "Candylion",
+    "artist": "Gruff Rhys",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gruff Rhys is a Welsh singer and songwriter from Bethesda, the leader of Super Furry Animals. Candylion was his second solo album and is gentle, playful and folk-pop, with songs in English, Welsh and Spanish. It includes the fourteen-minute \"Skylon!\", a story song about stopping a hijacked plane."
   },
   {
     "id": "joanna-newsom-ys",
@@ -30109,6 +30149,16 @@ window.DJ_ALBUMS = [
     "history": "The Long Winters are an American indie rock band from Seattle led by singer and songwriter John Roderick, who had played with Harvey Danger. When I Pretend to Fall is full of catchy, witty power-pop songs with horns and strings. It includes \"Cinnamon\" and became a favorite of the Seattle indie scene."
   },
   {
+    "id": "british-sea-power-the-decline-of-british-sea-power",
+    "title": "The Decline of British Sea Power",
+    "artist": "British Sea Power",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "British Sea Power are an English rock band from Brighton, originally from Cumbria and Kendal, known for stages decorated with birds and branches. Their debut album mixes noisy post-punk with grand, romantic songs about nature, history and Britain. Critics praised its odd humor and big, soaring guitar sound."
+  },
+  {
     "id": "broken-social-scene-you-forgot-it-in-people",
     "title": "You Forgot It in People",
     "artist": "Broken Social Scene",
@@ -30449,6 +30499,16 @@ window.DJ_ALBUMS = [
     "history": "Death Cab for Cutie are an American indie rock band from Bellingham, Washington, led by singer Ben Gibbard. We Have the Facts and We're Voting Yes was their second album, with sad, careful songs about relationships and small towns. It helped build the loyal following that later made them a major-label success."
   },
   {
+    "id": "the-delgados-the-great-eastern",
+    "title": "The Great Eastern",
+    "artist": "The Delgados",
+    "releaseDate": "2000",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Delgados were a Scottish indie rock band from Glasgow who also founded the label Chemikal Underground, which signed Mogwai and Arab Strap. The Great Eastern mixes soft and noisy indie rock with lush strings and orchestral arrangements. It was nominated for the Mercury Prize and is seen as their best album."
+  },
+  {
     "id": "american-football-american-football",
     "title": "American Football",
     "artist": "American Football",
@@ -30629,6 +30689,16 @@ window.DJ_ALBUMS = [
     "history": "Arab Strap were a Scottish duo from Falkirk of Aidan Moffat and Malcolm Middleton. Philophobia, whose title means fear of love, is slow and quiet, with Moffat speaking brutally honest, funny and sad lyrics about sex, drinking and relationships over Middleton's sparse guitar."
   },
   {
+    "id": "the-beta-band-the-three-e-p-s",
+    "title": "The Three E.P.'s",
+    "artist": "The Beta Band",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Beta Band were a Scottish band formed in Edinburgh, known for mixing folk, hip-hop, dub, psychedelia and electronic sounds. The Three E.P.'s collects their first three EPs, full of loose, playful, experimental songs. Its track \"Dry the Rain\" became famous after it was used in the film High Fidelity."
+  },
+  {
     "id": "modest-mouse-the-lonesome-crowded-west",
     "title": "The Lonesome Crowded West",
     "artist": "Modest Mouse",
@@ -30787,6 +30857,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Rainer Maria were an American indie rock band from Madison, Wisconsin, named after the poet Rainer Maria Rilke. Past Worn Searching was their debut album, with bassist Caithlin De Marrais and guitarist Kyle Fischer trading emotional vocals over loud, tangled guitars. It is a favorite of fans of 1990s midwestern emo."
+  },
+  {
+    "id": "gorky-s-zygotic-mynci-barafundle",
+    "title": "Barafundle",
+    "artist": "Gorky's Zygotic Mynci",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gorky's Zygotic Mynci were a Welsh band from Carmarthen who sang in both Welsh and English. Barafundle, named after a beach in Pembrokeshire, mixes psychedelic pop, folk and medieval-sounding instruments like recorders and violin. Its gentle, odd and charming songs made it a favorite of fans of quirky British pop."
+  },
+  {
+    "id": "super-furry-animals-radiator",
+    "title": "Radiator",
+    "artist": "Super Furry Animals",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Super Furry Animals were a Welsh band from Cardiff, led by singer Gruff Rhys, who mixed Britpop, psychedelic rock and electronic sounds. Radiator was their second album, full of catchy, inventive songs with odd sounds and clever lyrics. Critics praised it as one of the best British albums of the late 1990s."
   },
   {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
@@ -31419,6 +31509,16 @@ window.DJ_ALBUMS = [
     "history": "Lungfish were an American band from Baltimore, signed to Ian MacKaye's Dischord Records. Led by singer Daniel Higgs, they played simple, repeating guitar riffs that slowly built into hypnotic grooves. Talking Songs for Walking was their first album and shows the trance-like, almost spiritual sound they became known for."
   },
   {
+    "id": "catherine-wheel-ferment",
+    "title": "Ferment",
+    "artist": "Catherine Wheel",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Catherine Wheel were an English rock band from Great Yarmouth, led by singer Rob Dickinson, a cousin of Iron Maiden's Bruce Dickinson. Ferment was their debut album and mixes shoegaze guitar layers with strong, emotional vocals. Its singles \"Black Metallic\" and \"I Want to Touch You\" found an audience in America."
+  },
+  {
     "id": "my-bloody-valentine-loveless",
     "title": "Loveless",
     "artist": "My Bloody Valentine",
@@ -31737,6 +31837,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Pastels are a band from Glasgow led by Stephen McRobbie, also known as Stephen Pastel. Their debut album mixes shambling, lo-fi guitar pop with sweet melodies and an amateur charm. The band became the center of Glasgow's indie scene and influenced bands like Belle and Sebastian."
+  },
+  {
+    "id": "the-wedding-present-george-best",
+    "title": "George Best",
+    "artist": "The Wedding Present",
+    "releaseDate": "1987",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Wedding Present are an English indie rock band from Leeds led by singer David Gedge. George Best was their debut album, named after the famous footballer, who appears on the cover. Its very fast, jangly strumming and Gedge's frank songs about breakups made it a classic of British indie music."
   },
   {
     "id": "the-smiths-the-queen-is-dead",
