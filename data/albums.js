@@ -5459,6 +5459,16 @@ window.DJ_ALBUMS = [
     "history": "Aya Nakamura is a singer born in Mali who grew up near Paris. Nakamura mixes French pop with Afrobeats and R&B, and its slang-filled lyrics became widely quoted. \"Djadja\" became a hit across Europe, and she became the most-streamed French-speaking female artist in the world."
   },
   {
+    "id": "bebe-rexha-expectations",
+    "title": "Expectations",
+    "artist": "Bebe Rexha",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Bebe Rexha is an American singer from New York with Albanian parents who first worked as a songwriter, co-writing Eminem and Rihanna's \"The Monster\". Her debut album Expectations includes \"I'm a Mess\" and \"Meant to Be\", a country-pop hit with Florida Georgia Line."
+  },
+  {
     "id": "charli-xcx-pop-2",
     "title": "Pop 2",
     "artist": "Charli XCX",
@@ -5567,6 +5577,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "IU is Lee Ji-eun, a South Korean singer, songwriter and actor. Palette was written as she turned 25 and is about growing up and knowing herself better. It includes songs with G-Dragon and Oh Hyuk, and it won major Korean music awards, including Album of the Year."
+  },
+  {
+    "id": "red-velvet-perfect-velvet",
+    "title": "Perfect Velvet",
+    "artist": "Red Velvet",
+    "releaseDate": "2017",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Red Velvet are a South Korean girl group from SM Entertainment, known for mixing bright pop with smoother R&B sounds. Perfect Velvet is their second album and focuses on the moodier side of their style. Its repackage added \"Bad Boy\", one of their biggest hits."
   },
   {
     "id": "bruno-mars-24k-magic",
@@ -5839,6 +5859,16 @@ window.DJ_ALBUMS = [
     "history": "Meghan Trainor is a singer-songwriter from Nantucket, Massachusetts. Her debut album mixes pop with doo-wop and 50s and 60s styles. Its single \"All About That Bass\", about body positivity, spent eight weeks at number one in the US, and she won the Grammy for Best New Artist."
   },
   {
+    "id": "jess-glynne-i-cry-when-i-laugh",
+    "title": "I Cry When I Laugh",
+    "artist": "Jess Glynne",
+    "releaseDate": "2015",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jess Glynne is an English singer from London who became famous singing on Clean Bandit's \"Rather Be\". Her debut album I Cry When I Laugh reached number one in the UK and includes \"Hold My Hand\" and \"Don't Be So Hard on Yourself\"."
+  },
+  {
     "id": "charli-xcx-sucker",
     "title": "Sucker",
     "artist": "Charli XCX",
@@ -6039,6 +6069,16 @@ window.DJ_ALBUMS = [
     "history": "Jessie Ware is a London singer who worked as a sports journalist before singing backup for Jack Peñate. Devotion mixes soul, R&B and electronic pop, including \"Wildest Moments\" and \"Running.\" It was nominated for the Mercury Prize and later led to her disco album What's Your Pleasure?"
   },
   {
+    "id": "rita-ora-ora",
+    "title": "Ora",
+    "artist": "Rita Ora",
+    "releaseDate": "2012",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rita Ora is a British singer born in Kosovo who grew up in London and was signed to Jay-Z's Roc Nation. Her debut Ora reached number one in the UK and includes \"R.I.P.\", \"How We Do (Party)\" and \"Hot Right Now\", all UK number ones."
+  },
+  {
     "id": "kelly-clarkson-stronger",
     "title": "Stronger",
     "artist": "Kelly Clarkson",
@@ -6129,6 +6169,16 @@ window.DJ_ALBUMS = [
     "history": "John Maus is a musician from Minnesota who studied philosophy. This album is dark, catchy synth-pop with deep, echoing vocals, inspired by 80s music and medieval church music. Songs like \"Believer\" and \"Hey Moon\" made him a cult favorite of the indie scene."
   },
   {
+    "id": "gotye-making-mirrors",
+    "title": "Making Mirrors",
+    "artist": "Gotye",
+    "releaseDate": "2011",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gotye is the stage name of Wouter De Backer, a Belgian-born Australian musician who builds songs from samples. Making Mirrors includes \"Somebody That I Used to Know\" with Kimbra, a breakup duet that became a worldwide number one and won the Grammy for Record of the Year."
+  },
+  {
     "id": "robyn-body-talk",
     "title": "Body Talk",
     "artist": "Robyn",
@@ -6207,6 +6257,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Kesha grew up in Nashville, the daughter of songwriter Pebe Sebert. Her debut, Animal, made her famous for brash, glittery party anthems, especially \"TiK ToK,\" with her name spelled with a dollar sign. Years later, she sued her producer Dr. Luke, accusing him of abuse, and her legal fight became a major story in the music industry."
+  },
+  {
+    "id": "girls-generation-oh",
+    "title": "Oh!",
+    "artist": "Girls' Generation",
+    "releaseDate": "2010",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Girls' Generation are a South Korean girl group from SM Entertainment, one of the most successful acts of K-pop's second generation. Their second album Oh! includes the cheerleader-themed title track and \"Run Devil Run\". It helped spread the Korean Wave across Asia."
   },
   {
     "id": "rihanna-rated-r",
@@ -6419,6 +6479,26 @@ window.DJ_ALBUMS = [
     "history": "Mika is a singer born in Beirut who grew up in Paris and London. His debut includes \"Grace Kelly\", a falsetto-filled hit that mocked record executives who wanted him to sound like other singers. His colourful, theatrical style was often compared to Freddie Mercury, and the album sold millions."
   },
   {
+    "id": "sara-bareilles-little-voice",
+    "title": "Little Voice",
+    "artist": "Sara Bareilles",
+    "releaseDate": "2007",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sara Bareilles is a singer-songwriter and pianist from Eureka, California. Little Voice was her major-label debut, built around piano-driven pop songs. Its single \"Love Song\", written after her label pushed her for a hit, became a huge success and earned her Grammy nominations."
+  },
+  {
+    "id": "colbie-caillat-coco",
+    "title": "Coco",
+    "artist": "Colbie Caillat",
+    "releaseDate": "2007",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Colbie Caillat is a singer-songwriter from Malibu, California, whose father helped produce Fleetwood Mac's Rumours. She became known through MySpace. Her debut Coco includes \"Bubbly\" and \"Realize\", gentle acoustic love songs that became big radio hits."
+  },
+  {
     "id": "taylor-swift-taylor-swift",
     "title": "Taylor Swift",
     "artist": "Taylor Swift",
@@ -6579,6 +6659,16 @@ window.DJ_ALBUMS = [
     "history": "KT Tunstall is a Scottish singer-songwriter. Her debut became a hit after she performed \"Black Horse and the Cherry Tree\" alone with a loop pedal on the TV show Later... with Jools Holland. \"Suddenly I See\" was used in the film The Devil Wears Prada."
   },
   {
+    "id": "scissor-sisters-scissor-sisters",
+    "title": "Scissor Sisters",
+    "artist": "Scissor Sisters",
+    "releaseDate": "2004",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Scissor Sisters are a band from New York led by Jake Shears and Ana Matronic, who mixed glam rock, disco and 1970s pop. Their debut became the best-selling album of 2004 in the UK. It includes \"Take Your Mama\" and a disco cover of Pink Floyd's \"Comfortably Numb\"."
+  },
+  {
     "id": "mandy-moore-coverage",
     "title": "Coverage",
     "artist": "Mandy Moore",
@@ -6597,6 +6687,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Hilary Duff became famous as the star of the Disney Channel series Lizzie McGuire. Metamorphosis, her first studio album, includes \"So Yesterday\" and \"Come Clean,\" which became the theme of the reality show Laguna Beach. It debuted at number one on the Billboard 200."
+  },
+  {
+    "id": "katie-melua-call-off-the-search",
+    "title": "Call Off the Search",
+    "artist": "Katie Melua",
+    "releaseDate": "2003",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Katie Melua is a singer born in Georgia who moved to Northern Ireland and then England as a child. Her debut, produced by Mike Batt, mixes pop with jazz and blues. It reached number one in the UK and includes \"The Closest Thing to Crazy\"."
   },
   {
     "id": "justin-timberlake-justified",
@@ -6759,6 +6859,16 @@ window.DJ_ALBUMS = [
     "history": "Craig David is a singer from Southampton, England, who rose through the UK garage scene. His debut includes \"Fill Me In\" and \"7 Days\", which mix R&B with the skipping rhythms of 2-step garage. It sold millions and made him one of the biggest British stars of the early 2000s."
   },
   {
+    "id": "s-club-7-7",
+    "title": "7",
+    "artist": "S Club 7",
+    "releaseDate": "2000",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "S Club 7 were a British pop group created by Simon Fuller, the manager of the Spice Girls, who starred in their own TV series. Their second album 7 includes \"Reach\" and \"Never Had a Dream Come True\", which became much-loved British pop songs of the turn of the millennium."
+  },
+  {
     "id": "christina-aguilera-christina-aguilera",
     "title": "Christina Aguilera",
     "artist": "Christina Aguilera",
@@ -6809,6 +6919,26 @@ window.DJ_ALBUMS = [
     "history": "Jennifer Lopez was already a famous actor when she released her debut album, named after the subway line she rode from the Bronx. It mixes pop, R&B and Latin music. \"If You Had My Love\" topped the US chart, and \"Waiting for Tonight\" became a dance anthem for the new millennium."
   },
   {
+    "id": "westlife-westlife",
+    "title": "Westlife",
+    "artist": "Westlife",
+    "releaseDate": "1999",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Westlife are an Irish boy band from Sligo, managed by Louis Walsh and Simon Cowell. Their debut includes \"Swear It Again\", \"Flying Without Wings\" and \"I Have a Dream\", all UK number ones. Their smooth ballads made them one of the best-selling pop acts in Britain and Ireland."
+  },
+  {
+    "id": "melanie-c-northern-star",
+    "title": "Northern Star",
+    "artist": "Melanie C",
+    "releaseDate": "1999",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Melanie C, known as Sporty Spice in the Spice Girls, is an English singer from Liverpool. Her first solo album Northern Star mixes pop with rock and electronic sounds, produced partly by William Orbit. It includes \"Never Be the Same Again\", a UK number one with Lisa Lopes of TLC."
+  },
+  {
     "id": "cher-believe",
     "title": "Believe",
     "artist": "Cher",
@@ -6827,6 +6957,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ray of Light was Madonna's first album after the birth of her daughter Lourdes, and she was studying Kabbalah, yoga and Eastern spirituality. Working with electronic producer William Orbit, she made a reflective album of trance, ambient and techno. Her voice had grown stronger after vocal training for the film Evita. It won four Grammys and is often called her best work."
+  },
+  {
+    "id": "steps-step-one",
+    "title": "Step One",
+    "artist": "Steps",
+    "releaseDate": "1998",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Steps are an English pop group of five singers produced by Pete Waterman. Step One mixes bright Europop with line-dancing on \"5,6,7,8\" and a cover of the Bee Gees' \"Tragedy\", which reached number one in the UK. Its catchy songs and dance routines made them huge in Britain."
   },
   {
     "id": "kylie-minogue-impossible-princess",
@@ -7039,6 +7179,16 @@ window.DJ_ALBUMS = [
     "history": "Mariah Carey is a singer from Long Island famous for her five-octave range and whistle notes. Music Box includes \"Dreamlover\", \"Hero\" and a cover of Badfinger's \"Without You\". It sold over 28 million copies, one of the best-selling albums ever."
   },
   {
+    "id": "take-that-everything-changes",
+    "title": "Everything Changes",
+    "artist": "Take That",
+    "releaseDate": "1993",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Take That are an English boy band from Manchester whose original lineup included Gary Barlow and Robbie Williams. Everything Changes was their second album and gave them four UK number-one singles, including \"Pray\" and \"Babe\". It made them the biggest boy band in Britain."
+  },
+  {
     "id": "annie-lennox-diva",
     "title": "Diva",
     "artist": "Annie Lennox",
@@ -7177,6 +7327,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Julee Cruise was a singer from Iowa who worked with director David Lynch and composer Angelo Badalamenti. Floating into the Night has dreamy, slow songs with her airy, soft voice. \"Falling\" became the theme music of the TV series Twin Peaks, in which she also appeared."
+  },
+  {
+    "id": "gloria-estefan-cuts-both-ways",
+    "title": "Cuts Both Ways",
+    "artist": "Gloria Estefan",
+    "releaseDate": "1989",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gloria Estefan is a Cuban-American singer from Miami who first found fame with Miami Sound Machine. Cuts Both Ways was her first album billed under her own name alone. It includes the ballad \"Don't Wanna Lose You\" and mixes English pop with Latin rhythms."
   },
   {
     "id": "roxette-look-sharp",
@@ -7327,6 +7487,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Debbie Gibson was a teenager from Long Island who wrote and co-produced her own songs. Her debut album includes \"Only in My Dreams\", \"Shake Your Love\" and \"Foolish Beat\". When \"Foolish Beat\" reached number one, she became the youngest person to write, produce and perform a US number-one single."
+  },
+  {
+    "id": "rick-astley-whenever-you-need-somebody",
+    "title": "Whenever You Need Somebody",
+    "artist": "Rick Astley",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Rick Astley is an English singer with a deep, soulful voice who was produced by the hit team Stock Aitken Waterman. His debut includes \"Never Gonna Give You Up\", a worldwide number one that decades later became the internet prank known as rickrolling, and \"Together Forever\"."
+  },
+  {
+    "id": "swing-out-sister-it-s-better-to-travel",
+    "title": "It's Better to Travel",
+    "artist": "Swing Out Sister",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Swing Out Sister are an English band from Manchester led by singer Corinne Drewery. Their debut mixes pop with jazz, soul and 1960s film music. Its single \"Breakout\" was a big hit in the UK and US, and the band became especially popular in Japan."
   },
   {
     "id": "xtc-skylarking",
@@ -7529,6 +7709,16 @@ window.DJ_ALBUMS = [
     "history": "Thompson Twins were a British band of Tom Bailey, Alannah Currie and Joe Leeway, named after the twin detectives in the Tintin comics. Into the Gap was their biggest album, with hits like \"Hold Me Now\" and \"Doctor! Doctor!\". It topped the UK chart and sold well in the US."
   },
   {
+    "id": "nik-kershaw-human-racing",
+    "title": "Human Racing",
+    "artist": "Nik Kershaw",
+    "releaseDate": "1984",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nik Kershaw is an English singer and guitarist who became a teen idol in the mid-1980s. His debut Human Racing includes \"Wouldn't It Be Good\" and \"I Won't Let the Sun Go Down on Me\", both big UK hits. He played at Live Aid in 1985 and later wrote hits for other singers."
+  },
+  {
     "id": "anri-timely",
     "title": "Timely!!",
     "artist": "Anri",
@@ -7597,6 +7787,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Virginia Astley is an English musician who recorded this album of gentle instrumental music on piano and flute, mixed with recordings of the English countryside, birdsong and church bells. It follows a single summer day. It was little known at first but later became a cult favorite of ambient fans."
+  },
+  {
+    "id": "paul-young-no-parlez",
+    "title": "No Parlez",
+    "artist": "Paul Young",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paul Young is an English singer with a soulful, husky voice. No Parlez reached number one in the UK and includes his cover of Marvin Gaye's \"Wherever I Lay My Hat (That's My Home)\" and \"Come Back and Stay\". Its slick mix of pop and soul sold millions across Europe."
+  },
+  {
+    "id": "laura-branigan-branigan-2",
+    "title": "Branigan 2",
+    "artist": "Laura Branigan",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Laura Branigan was an American singer from New York with a powerful voice, best known for \"Gloria\". Her second album Branigan 2 includes \"Solitaire\", an English version of a French hit, and the first recording of \"How Am I Supposed to Live Without You\", later a hit for Michael Bolton."
+  },
+  {
+    "id": "kajagoogoo-white-feathers",
+    "title": "White Feathers",
+    "artist": "Kajagoogoo",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kajagoogoo were an English new wave band led by singer Limahl, known for his spiky hairstyle. Their debut White Feathers includes \"Too Shy\", co-produced by Nick Rhodes of Duran Duran, which reached number one in the UK. Limahl left soon after and the band faded."
   },
   {
     "id": "michael-jackson-thriller",
