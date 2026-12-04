@@ -35609,6 +35609,16 @@ window.DJ_ALBUMS = [
     "history": "Gillian Welch and her musical partner David Rawlings play spare, old-time music with only two guitars and two voices. Time (The Revelator) was released on their own label and recorded in Nashville. Its songs mix Appalachian folk with references to Elvis Presley, the Titanic and Abraham Lincoln. \"I Dream a Highway\" stretches to almost 15 minutes."
   },
   {
+    "id": "pat-green-three-days",
+    "title": "Three Days",
+    "artist": "Pat Green",
+    "releaseDate": "2001",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pat Green is an American country singer from Texas who built a huge following at college bars and dance halls before signing with a major label. Three Days was his first major-label album and mixes Texas country with rock energy. He became a leading figure of the Red Dirt and Texas country scenes."
+  },
+  {
     "id": "emmylou-harris-red-dirt-girl",
     "title": "Red Dirt Girl",
     "artist": "Emmylou Harris",
@@ -35647,6 +35657,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Be Good Tanyas are a Canadian folk trio from Vancouver of Frazey Ford, Samantha Parton and Trish Klein. Blue Horse mixes old-time Appalachian folk, blues and bluegrass with their soft, ghostly harmonies. Its song \"The Littlest Birds\" became their best-known song."
+  },
+  {
+    "id": "slaid-cleaves-broke-down",
+    "title": "Broke Down",
+    "artist": "Slaid Cleaves",
+    "releaseDate": "2000",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Slaid Cleaves is an American singer and songwriter from Maine who moved to Austin, Texas. Broke Down is full of plain, honest story songs about working people, hard luck and small towns. It includes \"Broke Down\" and \"Breakfast in Hell\" and became his best-known album among fans of Texas songwriting."
   },
   {
     "id": "faith-hill-breathe",
@@ -36219,6 +36239,26 @@ window.DJ_ALBUMS = [
     "history": "Kathy Mattea is an American country singer from West Virginia who worked as a tour guide at the Country Music Hall of Fame before her career took off. Willow in the Wind includes \"Come from the Heart\" and \"Where've You Been\", a moving song about an elderly couple that won her a Grammy."
   },
   {
+    "id": "robert-earl-keen-west-textures",
+    "title": "West Textures",
+    "artist": "Robert Earl Keen",
+    "releaseDate": "1989",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Robert Earl Keen is an American singer and songwriter from Houston, a leading figure of Texas country. West Textures includes \"The Road Goes On Forever\", a story song about a couple on the run, and \"Sonora's Death Row\". His witty, detailed songwriting made the album a Texas classic."
+  },
+  {
+    "id": "james-mcmurtry-too-long-in-the-wasteland",
+    "title": "Too Long in the Wasteland",
+    "artist": "James McMurtry",
+    "releaseDate": "1989",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "James McMurtry is an American singer and songwriter from Texas, the son of novelist Larry McMurtry. Too Long in the Wasteland was his debut album, produced by John Mellencamp, who heard his tapes through a film project with his father. Its dark, detailed songs about small-town life won strong praise."
+  },
+  {
     "id": "k-d-lang-shadowland",
     "title": "Shadowland",
     "artist": "k.d. lang",
@@ -36367,6 +36407,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Restless Heart are an American country band from Nashville, known for smooth vocal harmonies and a soft rock influence. Wheels includes several number-one country hits, among them \"I'll Still Be Loving You\", a tender ballad that also reached the pop charts. It made them one of the top country groups of the late 1980s."
+  },
+  {
+    "id": "nanci-griffith-last-of-the-true-believers",
+    "title": "Last of the True Believers",
+    "artist": "Nanci Griffith",
+    "releaseDate": "1986",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nanci Griffith was an American singer and songwriter from Texas who called her mix of country and folk \"folkabilly\". Last of the True Believers includes \"Love at the Five and Dime\", a story song about a long marriage that later became a hit for Kathy Mattea. Its gentle, literary songs earned her a loyal following."
   },
   {
     "id": "emmylou-harris-the-ballad-of-sally-rose",
@@ -37019,6 +37069,16 @@ window.DJ_ALBUMS = [
     "history": "Kinky Friedman was an American singer, songwriter and humorist from Texas who led a band called the Texas Jewboys. Sold American mixes country music with satire about racism, sexism and Texas life. He later became a best-selling mystery novelist and ran for governor of Texas in 2006."
   },
   {
+    "id": "b-w-stevenson-my-maria",
+    "title": "My Maria",
+    "artist": "B.W. Stevenson",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "B.W. Stevenson was an American singer and songwriter from Dallas, part of the 1970s Austin music scene. My Maria includes the title song, a bright, soaring love song that became a top-ten pop hit. More than twenty years later, Brooks & Dunn took a new version of the song to number one on the country chart."
+  },
+  {
     "id": "nick-drake-pink-moon",
     "title": "Pink Moon",
     "artist": "Nick Drake",
@@ -37127,6 +37187,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Johnny Rodriguez is an American country singer from Texas, of Mexican descent, who often sang in both English and Spanish. His debut album includes \"Pass Me By (If You're Only Passing Through)\", which launched his career. He was one of the first Mexican-American stars in country music and had many hits in the 1970s."
+  },
+  {
+    "id": "michael-martin-murphey-geronimo-s-cadillac",
+    "title": "Geronimo's Cadillac",
+    "artist": "Michael Martin Murphey",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Michael Martin Murphey is an American singer and songwriter from Texas, later known for cowboy songs. Geronimo's Cadillac was his debut album, and its title song criticizes the treatment of Native Americans. It made him part of the progressive country scene in Austin, and he later had a hit with \"Wildfire\"."
   },
   {
     "id": "dolly-parton-coat-of-many-colors",
