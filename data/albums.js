@@ -20306,7 +20306,7 @@ window.DJ_ALBUMS = [
     "genre": "Electronic",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Paul Oakenfold is an English DJ who helped bring acid house to Britain after visiting Ibiza in 1987. Bunkka was his first artist album, mixing trance with rock and pop guests like Shifty Shellshock and Nelly Furtado. \"Starry Eyed Surprise\" became a hit and the album \"Ready Steady Go\" appeared in films."
+    "history": "Paul Oakenfold is an English DJ who helped bring acid house to Britain after visiting Ibiza in 1987. Bunkka was his first artist album, mixing trance with rock and pop guests like Shifty Shellshock and Nelly Furtado. \"Starry Eyed Surprise\" became a hit, and its track \"Ready Steady Go\" was used in films."
   },
   {
     "id": "aphex-twin-drukqs",
@@ -29629,6 +29629,16 @@ window.DJ_ALBUMS = [
     "history": "Pelican are an instrumental band from Chicago. This album mixes slow, heavy doom riffs with soaring, melodic guitar lines, and its songs grow gradually like post-rock. Released on Hydra Head, it helped bring post-metal to fans of indie rock."
   },
   {
+    "id": "kamelot-the-black-halo",
+    "title": "The Black Halo",
+    "artist": "Kamelot",
+    "releaseDate": "2005",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kamelot are an American symphonic power metal band from Florida, whose singer at the time was Norwegian Roy Khan. The Black Halo is a concept album based on Goethe's Faust, about a man who makes a deal with the devil. Guests include Simone Simons of Epica and Shagrath of Dimmu Borgir."
+  },
+  {
     "id": "isis-panopticon",
     "title": "Panopticon",
     "artist": "Isis",
@@ -30079,6 +30089,16 @@ window.DJ_ALBUMS = [
     "history": "Marduk are a Swedish black metal band named after a Babylonian god. Panzer Division Marduk is extremely fast and relentless, with songs about war and tanks, and a cover showing a tank. It lasts just about half an hour and is famous as one of the most aggressive black metal albums."
   },
   {
+    "id": "sonata-arctica-ecliptica",
+    "title": "Ecliptica",
+    "artist": "Sonata Arctica",
+    "releaseDate": "1999",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sonata Arctica are a Finnish power metal band from Kemi, led by singer and keyboardist Tony Kakko. Their debut Ecliptica is fast and melodic, with bright keyboards and catchy choruses. Songs like \"FullMoon\" made it a favorite of power metal fans, especially in Japan."
+  },
+  {
     "id": "korn-follow-the-leader",
     "title": "Follow the Leader",
     "artist": "Korn",
@@ -30149,6 +30169,16 @@ window.DJ_ALBUMS = [
     "history": "Rob Zombie is a musician and film director who led the band White Zombie. His first solo album mixes industrial metal with samples from horror films. Songs like \"Dragula\", named after the car in The Munsters, and \"Living Dead Girl\" made it a triple platinum hit."
   },
   {
+    "id": "rhapsody-symphony-of-enchanted-lands",
+    "title": "Symphony of Enchanted Lands",
+    "artist": "Rhapsody",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rhapsody were an Italian band from Trieste led by guitarist Luca Turilli and keyboardist Alex Staropoli. Symphony of Enchanted Lands mixes power metal with classical music, choirs and folk melodies. It tells part of an epic fantasy saga about an Emerald Sword."
+  },
+  {
     "id": "deftones-around-the-fur",
     "title": "Around the Fur",
     "artist": "Deftones",
@@ -30197,6 +30227,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Symphony X are a progressive metal band from New Jersey led by guitarist Michael Romeo, known for his fast neoclassical playing. The Divine Wings of Tragedy includes a 20-minute title track with choirs and complex arrangements. It is often named one of the best progressive power metal albums."
+  },
+  {
+    "id": "stratovarius-visions",
+    "title": "Visions",
+    "artist": "Stratovarius",
+    "releaseDate": "1997",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Stratovarius are a Finnish power metal band led then by guitarist Timo Tolkki, with singer Timo Kotipelto and keyboardist Jens Johansson. Visions is fast and melodic, with neoclassical guitar solos. Its long title track is inspired by the prophecies of Nostradamus."
   },
   {
     "id": "type-o-negative-october-rust",
@@ -30277,6 +30317,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cradle of Filth are an English band from Suffolk led by singer Dani Filth, known for his high-pitched shrieks. Dusk... and Her Embrace is gothic and theatrical, inspired by vampires, Victorian horror and the poetry of Lord Byron. It mixed black metal with keyboards and horror-film atmosphere."
+  },
+  {
+    "id": "edge-of-sanity-crimson",
+    "title": "Crimson",
+    "artist": "Edge of Sanity",
+    "releaseDate": "1996",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Edge of Sanity were a Swedish band led by Dan Swanö, who also produced many other metal bands. Crimson is a single 40-minute song telling a science fiction story about a dying world. It mixes death metal with progressive rock and features Mikael Åkerfeldt of Opeth."
+  },
+  {
+    "id": "therion-theli",
+    "title": "Theli",
+    "artist": "Therion",
+    "releaseDate": "1996",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Therion are a Swedish band led by Christofer Johnsson that started as a death metal band. Theli mixes metal with opera singers, choirs and orchestras, with lyrics about mythology and the occult. It helped create symphonic metal and was a big success in Europe."
+  },
+  {
+    "id": "moonspell-irreligious",
+    "title": "Irreligious",
+    "artist": "Moonspell",
+    "releaseDate": "1996",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Moonspell are a Portuguese gothic metal band from near Lisbon led by singer Fernando Ribeiro. Irreligious mixes heavy guitars with keyboards, dark romantic lyrics and growled and spoken vocals. Songs like \"Opium\" made it a hit in Portugal and in the European gothic metal scene."
   },
   {
     "id": "dark-tranquillity-the-gallery",
@@ -30379,6 +30449,16 @@ window.DJ_ALBUMS = [
     "history": "Meshuggah are a Swedish band known for their complex, repeating rhythms that seem to fight against the beat. Destroy Erase Improve mixes thrash and death metal with jazz-like solos by Fredrik Thordendal. Its precise, mechanical style helped inspire the djent genre."
   },
   {
+    "id": "monster-magnet-dopes-to-infinity",
+    "title": "Dopes to Infinity",
+    "artist": "Monster Magnet",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Monster Magnet are an American band from New Jersey led by Dave Wyndorf, mixing stoner rock, space rock and heavy metal. Dopes to Infinity is a big, psychedelic record inspired by comics and science fiction. Its single \"Negasonic Teenage Warhead\" gave a name to a Marvel character in the Deadpool film."
+  },
+  {
     "id": "korn-korn",
     "title": "Korn",
     "artist": "Korn",
@@ -30477,6 +30557,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Acid Bath were a band from Louisiana. Their debut mixes sludge metal with gothic rock, blues and folk. Singer Dax Riggs switched between screams and beautiful, haunting singing. Its dark lyrics and cover, a painting by serial killer John Wayne Gacy, made it a cult classic."
+  },
+  {
+    "id": "tiamat-wildhoney",
+    "title": "Wildhoney",
+    "artist": "Tiamat",
+    "releaseDate": "1994",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tiamat are a Swedish band led by Johan Edlund who started in death metal and moved to gothic and atmospheric sounds. Wildhoney is a dreamy, psychedelic album influenced by Pink Floyd, with flowing tracks and soft vocals. It is often called their masterpiece."
   },
   {
     "id": "sepultura-chaos-a-d",
@@ -30709,6 +30799,16 @@ window.DJ_ALBUMS = [
     "history": "Autopsy are a band from California formed by drummer and singer Chris Reifert, who had played on Death's first album. Mental Funeral mixes death metal with slow, sludgy doom passages. Its grimy, disgusting sound and gory themes influenced many later death metal bands."
   },
   {
+    "id": "dismember-like-an-ever-flowing-stream",
+    "title": "Like an Ever Flowing Stream",
+    "artist": "Dismember",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dismember were a Swedish death metal band from Stockholm. Their debut, recorded at Sunlight Studio, has the buzzsaw guitar tone of the Swedish death metal scene. It was famously taken to court in Britain for its gory lyrics, but the band won."
+  },
+  {
     "id": "slayer-seasons-in-the-abyss",
     "title": "Seasons in the Abyss",
     "artist": "Slayer",
@@ -30849,6 +30949,36 @@ window.DJ_ALBUMS = [
     "history": "Skid Row were a band from New Jersey led by singer Sebastian Bach. Their debut album mixes hard rock and glam metal. It includes \"18 and Life\", about a young man who accidentally shoots a child, and \"I Remember You\", a power ballad. It sold millions and was one of the last big glam metal albums."
   },
   {
+    "id": "overkill-the-years-of-decay",
+    "title": "The Years of Decay",
+    "artist": "Overkill",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Overkill are an American thrash metal band from New Jersey led by singer Bobby \"Blitz\" Ellsworth and bassist D.D. Verni. The Years of Decay mixes fast thrash with slower, doomy songs like the long \"Playing with Spiders/Skullkrusher\". It is often called their best album."
+  },
+  {
+    "id": "coroner-no-more-color",
+    "title": "No More Color",
+    "artist": "Coroner",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Coroner were a Swiss trio from Zurich whose members had worked as roadies for Celtic Frost. No More Color mixes thrash metal with technical, jazz-like guitar playing by Tommy Vetterli. Its complex, cold sound made them a key band of technical thrash."
+  },
+  {
+    "id": "pestilence-consuming-impulse",
+    "title": "Consuming Impulse",
+    "artist": "Pestilence",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pestilence were a Dutch band from Enschede led by guitarist Patrick Mameli. Consuming Impulse moved them from thrash into brutal death metal, with Martin van Drunen's harsh vocals and gory lyrics. They later mixed death metal with jazz fusion on Testimony of the Ancients and Spheres."
+  },
+  {
     "id": "bathory-blood-fire-death",
     "title": "Blood Fire Death",
     "artist": "Bathory",
@@ -30917,6 +31047,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Queensrÿche are a band from the Seattle area. Operation: Mindcrime is a concept album about a drug addict who is brainwashed by a revolutionary leader into committing political murders. Its story, sound effects and dramatic songs made it one of the most famous concept albums in metal."
+  },
+  {
+    "id": "riot-thundersteel",
+    "title": "Thundersteel",
+    "artist": "Riot",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Riot are an American heavy metal band from New York led by guitarist Mark Reale. Thundersteel, with singer Tony Moore, is fast, high-pitched power metal with dazzling guitar solos. It is often named one of the best American power metal albums, and its title track is a fan favorite."
   },
   {
     "id": "napalm-death-scum",
@@ -31089,6 +31229,16 @@ window.DJ_ALBUMS = [
     "history": "Europe are a Swedish band led by singer Joey Tempest. The title song of The Final Countdown, with its famous synthesizer fanfare, became a number one in 25 countries. It is still played at sporting events, and the album also includes \"Carrie\" and \"Rock the Night\"."
   },
   {
+    "id": "fates-warning-awaken-the-guardian",
+    "title": "Awaken the Guardian",
+    "artist": "Fates Warning",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fates Warning are an American band from Connecticut who helped create progressive metal. Awaken the Guardian, the last album with singer John Arch, mixes heavy metal with long, complex songs and fantasy lyrics. Arch's soaring voice made it a cult classic."
+  },
+  {
     "id": "celtic-frost-to-mega-therion",
     "title": "To Mega Therion",
     "artist": "Celtic Frost",
@@ -31137,6 +31287,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Destruction are a German thrash metal band from Lörrach, near the Swiss border. Infernal Overkill, their first full album, is fast, raw and aggressive, with Schmier's shrieked vocals. Along with Kreator and Sodom, they formed the big three of German thrash."
+  },
+  {
+    "id": "dokken-under-lock-and-key",
+    "title": "Under Lock and Key",
+    "artist": "Dokken",
+    "releaseDate": "1985",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dokken were an American heavy metal band from Los Angeles led by singer Don Dokken and guitarist George Lynch, famous for his flashy solos. Under Lock and Key mixes melodic hard rock with heavy riffs. It includes \"In My Dreams\" and \"It's Not Love\", and went platinum."
   },
   {
     "id": "mercyful-fate-don-t-break-the-oath",
@@ -31337,6 +31497,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Scorpions are a German band from Hanover led by singer Klaus Meine. Blackout was recorded while Meine was recovering from throat surgery that nearly ended his career. Songs like \"No One Like You\" were hits in America, and the cover, a self-portrait by the Austrian artist Gottfried Helnwein, is famous."
+  },
+  {
+    "id": "anvil-metal-on-metal",
+    "title": "Metal on Metal",
+    "artist": "Anvil",
+    "releaseDate": "1982",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Anvil are a Canadian heavy metal band from Toronto led by singer and guitarist Steve \"Lips\" Kudlow, who sometimes played guitar with a vibrator. Metal on Metal influenced bands like Metallica and Slayer. The band's long struggle for success was later told in the documentary Anvil! The Story of Anvil."
   },
   {
     "id": "ozzy-osbourne-diary-of-a-madman",
