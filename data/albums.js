@@ -42726,7 +42726,7 @@ window.DJ_ALBUMS = [
     "genre": "Country / Folk",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Alison Krauss is an American bluegrass singer and fiddler from Illinois. Forget About It is a gentle, mostly acoustic album that mixes bluegrass with pop and country. It includes covers of songs by Todd Rundgren and Dolly Parton and features musicians from her band Union Station."
+    "history": "Alison Krauss is an American bluegrass singer and fiddler from Illinois. Forget About It is a gentle, mostly acoustic album that mixes bluegrass with pop and country. It includes a cover of Todd Rundgren's \"It Wouldn't Have Made Any Difference\" and features musicians from her band Union Station."
   },
   {
     "id": "lucinda-williams-car-wheels-on-a-gravel-road",
@@ -45126,7 +45126,7 @@ window.DJ_ALBUMS = [
     "genre": "Country / Folk",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Anne Murray is a Canadian singer from Springhill, Nova Scotia, famous for her warm, low voice. Snowbird includes its title song, written by Canadian songwriter Gene MacLellan, which became a top-ten hit in America. She became the first Canadian solo woman to earn a gold record in America."
+    "history": "Anne Murray is a Canadian singer from Springhill, Nova Scotia, famous for her warm, low voice. Snowbird includes its title song, written by Canadian songwriter Gene MacLellan, which became a top-ten hit in America. The single made her the first Canadian solo woman to earn a gold record in America."
   },
   {
     "id": "nick-drake-five-leaves-left",
