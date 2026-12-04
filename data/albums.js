@@ -47439,6 +47439,16 @@ window.DJ_ALBUMS = [
     "history": "Cultura Profética are a reggae band from Puerto Rico who formed in the 1990s. La Dulzura mixes roots reggae with jazz, funk and Latin influences, and lyrics about love and society. Its warm sound made them one of the most popular reggae bands in Latin America."
   },
   {
+    "id": "shakira-sale-el-sol",
+    "title": "Sale el Sol",
+    "artist": "Shakira",
+    "releaseDate": "2010",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Shakira is a Colombian singer and songwriter from Barranquilla. Sale el Sol mixes romantic ballads, rock and dance music, sung mostly in Spanish. It includes \"Loca\" and \"Rabiosa\" and was a big success across Latin America and Europe, winning a Latin Grammy."
+  },
+  {
     "id": "ana-tijoux-1977",
     "title": "1977",
     "artist": "Ana Tijoux",
@@ -47559,6 +47569,16 @@ window.DJ_ALBUMS = [
     "history": "Daddy Yankee is a Puerto Rican rapper and singer from San Juan, often called the King of Reggaeton. El Cartel: The Big Boss followed his huge success with \"Gasolina\" and mixes reggaeton with hip-hop and pop, with guests including will.i.am and Fergie. It debuted near the top of the Billboard 200."
   },
   {
+    "id": "calle-13-residente-o-visitante",
+    "title": "Residente o Visitante",
+    "artist": "Calle 13",
+    "releaseDate": "2007",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Calle 13 are a Puerto Rican group made up of stepbrothers René Pérez (Residente) and Eduardo Cabra (Visitante). Their second album mixes reggaeton and hip-hop with Latin American folk music and political lyrics. It includes \"La Cumbia de los Aburridos\" and won a Latin Grammy for Best Urban Music Album."
+  },
+  {
     "id": "don-omar-king-of-kings",
     "title": "King of Kings",
     "artist": "Don Omar",
@@ -47587,6 +47607,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "El Cuarteto de Nos are a rock band from Montevideo, Uruguay, led by Roberto Musso, known for funny, clever and strange lyrics that are almost rapped. Raro was their breakthrough across Latin America. Songs like \"Yendo a la Casa de Damián\" and \"El Hombre Biónico\" won them many new fans."
+  },
+  {
+    "id": "mana-amar-es-combatir",
+    "title": "Amar Es Combatir",
+    "artist": "Maná",
+    "releaseDate": "2006",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Maná are a Mexican rock band from Guadalajara led by singer Fher Olvera. Amar Es Combatir mixes rock, pop and Latin rhythms with songs about love and social problems. It includes \"Labios Compartidos\" and \"Bendita Tu Luz\" with Juan Luis Guerra and topped Latin charts in America."
+  },
+  {
+    "id": "julieta-venegas-limon-y-sal",
+    "title": "Limón y Sal",
+    "artist": "Julieta Venegas",
+    "releaseDate": "2006",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Julieta Venegas is a Mexican singer and songwriter raised in Tijuana, known for playing the accordion. Limón y Sal mixes pop with Mexican and Latin influences and became one of her biggest albums. It includes the title track and \"Me Voy\", and won a Latin Grammy for Best Pop Vocal Album."
   },
   {
     "id": "wisin-and-yandel-pa-l-mundo",
@@ -47799,6 +47839,16 @@ window.DJ_ALBUMS = [
     "history": "Fito & Fitipaldis are a Spanish rock band from Bilbao, led by Fito Cabrales, formerly of Platero y Tú. Lo Más Lejos a Tu Lado mixes rock, blues and soul with heartfelt lyrics and includes \"Soldadito Marinero\", which became one of the most popular Spanish rock songs of the 2000s."
   },
   {
+    "id": "cafe-tacvba-cuatro-caminos",
+    "title": "Cuatro Caminos",
+    "artist": "Café Tacvba",
+    "releaseDate": "2003",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Café Tacvba are a Mexican band from Ciudad Satélite, near Mexico City. Cuatro Caminos, made with producers Dave Fridmann and Gustavo Santaolalla, has a louder rock sound than their earlier records, with a real drummer for the first time. It includes \"Eres\" and won a Grammy."
+  },
+  {
     "id": "juanes-un-dia-normal",
     "title": "Un Día Normal",
     "artist": "Juanes",
@@ -47907,6 +47957,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kevin Johansen is a singer-songwriter born in Alaska to an American father and Argentine mother, who grew up in San Francisco and Buenos Aires. Sur o No Sur mixes Latin American rhythms like cumbia and milonga with folk and pop, and plays with English and Spanish lyrics. It made him a star in Argentina."
+  },
+  {
+    "id": "gustavo-cerati-siempre-es-hoy",
+    "title": "Siempre Es Hoy",
+    "artist": "Gustavo Cerati",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gustavo Cerati was an Argentine singer and guitarist from Buenos Aires, famous as the leader of Soda Stereo. Siempre Es Hoy, his third solo album, mixes rock with electronic sounds and many different moods. It includes \"Artefacto\" and \"Karaoke\" and features guest musicians from Argentina and abroad."
   },
   {
     "id": "celia-cruz-la-negra-tiene-tumbao",
@@ -48047,6 +48107,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Julieta Venegas is a Mexican singer and songwriter from Tijuana known for playing the accordion in her pop and rock songs. Bueninvento was her second solo album, produced with Gustavo Santaolalla. It is darker and more experimental than her later pop hits, and fans see it as one of her most creative records."
+  },
+  {
+    "id": "juanes-fijate-bien",
+    "title": "Fíjate Bien",
+    "artist": "Juanes",
+    "releaseDate": "2000",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Juanes is a Colombian singer and guitarist from Medellín who first played in the metal band Ekhymosis. Fíjate Bien, his first solo album, mixes rock with Colombian folk rhythms. Its title song is about the danger of landmines in Colombia, and the album won three Latin Grammys."
   },
   {
     "id": "gustavo-cerati-bocanada",
@@ -48399,6 +48469,16 @@ window.DJ_ALBUMS = [
     "history": "Enrique Iglesias is a Spanish singer from Madrid, the son of Julio Iglesias, who became a Latin pop superstar in his own right. Vivir was his second album and includes \"Enamorado por Primera Vez\", one of his biggest Spanish-language hits. It sold millions of copies and set up his later English-language success."
   },
   {
+    "id": "los-fabulosos-cadillacs-fabulosos-calavera",
+    "title": "Fabulosos Calavera",
+    "artist": "Los Fabulosos Cadillacs",
+    "releaseDate": "1997",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Fabulosos Cadillacs are an Argentine band from Buenos Aires led by singer Vicentico. Fabulosos Calavera is one of their darkest and most experimental albums, mixing ska with jazz, punk, salsa and tango. It includes \"El Muerto\" and is often listed among the best Latin rock albums."
+  },
+  {
     "id": "aterciopelados-la-pipa-de-la-paz",
     "title": "La Pipa de la Paz",
     "artist": "Aterciopelados",
@@ -48609,6 +48689,26 @@ window.DJ_ALBUMS = [
     "history": "Ricky Martin is a Puerto Rican singer and actor who began his career as a teenager in the boy band Menudo. A Medio Vivir includes \"María\", a flamenco-flavored dance song that became a worldwide hit, and \"Te Extraño, Te Olvido, Te Amo\". It helped set up his later English-language breakthrough."
   },
   {
+    "id": "soda-stereo-sueno-stereo",
+    "title": "Sueño Stereo",
+    "artist": "Soda Stereo",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Soda Stereo were an Argentine rock band from Buenos Aires led by singer and guitarist Gustavo Cerati. Sueño Stereo was their last studio album, with a dreamy, experimental sound influenced by British alternative rock. It includes \"Ella Usó Mi Cabeza Como un Revólver\" and \"Zoom\"."
+  },
+  {
+    "id": "los-fabulosos-cadillacs-rey-azucar",
+    "title": "Rey Azúcar",
+    "artist": "Los Fabulosos Cadillacs",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Fabulosos Cadillacs are an Argentine band from Buenos Aires who mix ska, reggae, punk and Latin music. Rey Azúcar was recorded with producer K.C. Porter and features guests like Mick Jones of the Clash and Debbie Harry of Blondie. It includes \"Mal Bicho\", a big Latin American hit."
+  },
+  {
     "id": "selena-amor-prohibido",
     "title": "Amor Prohibido",
     "artist": "Selena",
@@ -48699,6 +48799,16 @@ window.DJ_ALBUMS = [
     "history": "Luis Miguel is a Mexican singer born in Puerto Rico, known as El Sol de México. Segundo Romance was the second of his albums of classic romantic boleros, following the huge success of Romance. It sold millions of copies, won a Grammy and helped bring the bolero back to younger listeners."
   },
   {
+    "id": "caifanes-el-nervio-del-volcan",
+    "title": "El Nervio del Volcán",
+    "artist": "Caifanes",
+    "releaseDate": "1994",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Caifanes were a Mexican rock band from Mexico City led by singer Saúl Hernández. El Nervio del Volcán, their fourth album, has a heavier, more psychedelic sound with guitarist Adrian Belew, formerly of King Crimson, producing. It includes \"Afuera\" and was their last album before breaking up."
+  },
+  {
     "id": "gloria-estefan-mi-tierra",
     "title": "Mi Tierra",
     "artist": "Gloria Estefan",
@@ -48777,6 +48887,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Marc Anthony is an American singer of Puerto Rican descent from New York, the best-selling salsa artist of all time. Otra Nota was his first salsa album, after he started out singing freestyle and dance music. It includes \"Hasta Ayer\" and made him a rising star of salsa romántica."
+  },
+  {
+    "id": "luis-miguel-aries",
+    "title": "Aries",
+    "artist": "Luis Miguel",
+    "releaseDate": "1993",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Luis Miguel is a Mexican singer born in Puerto Rico, often called El Sol de México. Aries, produced with Kiko Cibrian, is a pop and R&B album with modern dance songs and ballads. It includes \"Hasta Que Me Olvides\", written by Juan Luis Guerra, and won a Grammy for Best Latin Pop Album."
   },
   {
     "id": "mana-donde-jugaran-los-ninos",
@@ -49287,6 +49407,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Fito Páez is an Argentine singer, songwriter and pianist from Rosario who played with Charly García before going solo. Giros mixes rock, pop and tango with energetic piano and poetic lyrics. It includes \"Giros\" and \"Yo Vengo a Ofrecer Mi Corazón\", which became a classic of Argentine rock."
+  },
+  {
+    "id": "soda-stereo-nada-personal",
+    "title": "Nada Personal",
+    "artist": "Soda Stereo",
+    "releaseDate": "1985",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Soda Stereo were an Argentine rock band from Buenos Aires made up of Gustavo Cerati, Zeta Bosio and Charly Alberti. Nada Personal, their second album, has a darker, new wave sound and made them stars in Argentina. It includes \"Cuando Pase el Temblor\" and the title track."
   },
   {
     "id": "ruben-blades-y-seis-del-solar-buscando-america",
