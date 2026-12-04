@@ -13499,6 +13499,16 @@ window.DJ_ALBUMS = [
     "history": "Lee Fields began recording in the late 1960s and was nicknamed \"Little JB\" because his voice sounded like James Brown's. He spent years in obscurity before the 2000s soul revival brought him back. Faithful Man, with the Expressions, is classic deep soul about love and devotion."
   },
   {
+    "id": "emeli-sande-our-version-of-events",
+    "title": "Our Version of Events",
+    "artist": "Emeli Sandé",
+    "releaseDate": "2012",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Emeli Sandé is a Scottish singer-songwriter who studied medicine at the University of Glasgow before focusing on music. Her debut Our Version of Events was the best-selling album of 2012 in the UK. It includes \"Next to Me\" and \"Read All About It, Pt. III\", and she sang at the London Olympics."
+  },
+  {
     "id": "beyonce-4",
     "title": "4",
     "artist": "Beyoncé",
@@ -13929,6 +13939,16 @@ window.DJ_ALBUMS = [
     "history": "Amerie is an American singer born in Massachusetts to a Black father and Korean mother. Her debut All I Have was produced mostly by Rich Harrison and mixes soulful vocals with funky drum-heavy beats. It includes the hit \"Why Don't We Fall in Love\"."
   },
   {
+    "id": "ashanti-ashanti",
+    "title": "Ashanti",
+    "artist": "Ashanti",
+    "releaseDate": "2002",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ashanti is an American singer from Glen Cove, New York, who sang hooks on rap hits by Ja Rule and Fat Joe for the label Murder Inc. Her debut album set a sales record for a female debut in its first week. It includes \"Foolish\" and won the Grammy for Best Contemporary R&B Album."
+  },
+  {
     "id": "usher-8701",
     "title": "8701",
     "artist": "Usher",
@@ -14129,6 +14149,16 @@ window.DJ_ALBUMS = [
     "history": "Kelis is an American singer from Harlem known for her raspy voice and colorful hair. Her debut Kaleidoscope was produced by The Neptunes and mixes R&B with futuristic sounds. Its single \"Caught Out There\", with its screamed chorus \"I hate you so much right now\", became a hit."
   },
   {
+    "id": "sisqo-unleash-the-dragon",
+    "title": "Unleash the Dragon",
+    "artist": "Sisqó",
+    "releaseDate": "1999",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Sisqó is an American singer from Baltimore, known for his bleached hair, who was the lead singer of the group Dru Hill. His solo debut Unleash the Dragon sold millions and includes \"Thong Song\", a huge, playful hit, and \"Incomplete\", a ballad that reached number one in the US."
+  },
+  {
     "id": "lauryn-hill-the-miseducation-of-lauryn-hill",
     "title": "The Miseducation of Lauryn Hill",
     "artist": "Lauryn Hill",
@@ -14157,6 +14187,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Brandy Norwood was a teen R&B singer and star of the TV sitcom Moesha. Never Say Never includes \"The Boy Is Mine,\" a duet with Monica about two women fighting over the same man; rumors of a real rivalry between the singers helped make it one of the biggest songs of 1998 in the US."
+  },
+  {
+    "id": "tyrese-tyrese",
+    "title": "Tyrese",
+    "artist": "Tyrese",
+    "releaseDate": "1998",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tyrese Gibson is an American singer and actor from Watts, Los Angeles, who first became known singing in a Coca-Cola commercial. His debut album includes \"Sweet Lady\", a romantic ballad that became a big hit. He later starred in the Fast & Furious films."
   },
   {
     "id": "janet-jackson-the-velvet-rope",
@@ -14289,6 +14329,16 @@ window.DJ_ALBUMS = [
     "history": "R.L. Burnside was a blues singer and guitarist from the hills of north Mississippi. This album, released by Fat Possum, was recorded with the Jon Spencer Blues Explosion. Its raw, noisy, trance-like hill country blues mixed with punk energy brought him a young rock audience."
   },
   {
+    "id": "the-tony-rich-project-words",
+    "title": "Words",
+    "artist": "The Tony Rich Project",
+    "releaseDate": "1996",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tony Rich is an American singer, songwriter and producer from Detroit who first worked writing songs for other artists. Words, released under the name The Tony Rich Project, mixes soft R&B with acoustic guitars and folk. It includes \"Nobody Knows\" and won the Grammy for Best R&B Album."
+  },
+  {
     "id": "mariah-carey-daydream",
     "title": "Daydream",
     "artist": "Mariah Carey",
@@ -14317,6 +14367,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Faith Evans is a singer from Newark, New Jersey, who was married to the Notorious B.I.G. Her debut on Bad Boy Records includes \"You Used to Love Me\" and \"Soon as I Get Home\". Its mix of soul and hip-hop beats made it a platinum album, and she later won a Grammy."
+  },
+  {
+    "id": "montell-jordan-this-is-how-we-do-it",
+    "title": "This Is How We Do It",
+    "artist": "Montell Jordan",
+    "releaseDate": "1995",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Montell Jordan is an American singer from Los Angeles who signed to Def Jam Records. The title track of his debut album, built on a sample of Slick Rick's \"Children's Story\", is a party song about a Friday night in South Central LA. It spent weeks at number one in the US."
   },
   {
     "id": "mary-j-blige-my-life",
@@ -14539,6 +14599,16 @@ window.DJ_ALBUMS = [
     "history": "Natalie Cole was an American singer and the daughter of jazz legend Nat King Cole. On Unforgettable... with Love she sings songs her father made famous. The title track is a duet with her late father, created by mixing her voice with his old recording. It won the Grammy for Album of the Year."
   },
   {
+    "id": "color-me-badd-c-m-b",
+    "title": "C.M.B.",
+    "artist": "Color Me Badd",
+    "releaseDate": "1991",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Color Me Badd were an R&B vocal group from Oklahoma City known for their close harmonies. Their debut C.M.B. includes \"I Wanna Sex You Up\", first heard in the film New Jack City, and the number-one hits \"I Adore Mi Amor\" and \"All 4 Love\". It sold millions."
+  },
+  {
     "id": "bell-biv-devoe-poison",
     "title": "Poison",
     "artist": "Bell Biv DeVoe",
@@ -14617,6 +14687,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Guy were a New York group of Teddy Riley with brothers Aaron and Damion Hall. Their debut was a defining album of new jack swing, a mix of R&B singing with hip-hop beats. Songs like \"Groove Me\" and \"I Like\" were R&B hits, and Riley later produced for Michael Jackson and Bobby Brown."
+  },
+  {
+    "id": "karyn-white-karyn-white",
+    "title": "Karyn White",
+    "artist": "Karyn White",
+    "releaseDate": "1988",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Karyn White is an American singer from Los Angeles. Her debut album, produced mostly by L.A. Reid and Babyface, mixes new jack swing and ballads. It includes \"Superwoman\", about a woman tired of being taken for granted, \"The Way You Love Me\" and \"Secret Rendezvous\"."
+  },
+  {
+    "id": "al-b-sure-in-effect-mode",
+    "title": "In Effect Mode",
+    "artist": "Al B. Sure!",
+    "releaseDate": "1988",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Al B. Sure! is an American singer from New York known for his soft, high falsetto, who was discovered through a talent contest connected to Quincy Jones. His debut In Effect Mode mixes new jack swing with smooth ballads. It includes \"Nite and Day\", a number-one R&B hit."
   },
   {
     "id": "prince-sign-o-the-times",
@@ -14757,6 +14847,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Pointer Sisters are a vocal group of sisters from Oakland, California, whose father was a minister. Break Out mixes R&B with synth-pop and rock and was their biggest album. It includes \"Jump (For My Love)\", \"Automatic\" and \"I'm So Excited\", and sold millions."
+  },
+  {
+    "id": "mtume-juicy-fruit",
+    "title": "Juicy Fruit",
+    "artist": "Mtume",
+    "releaseDate": "1983",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mtume were an R&B band led by James Mtume, a jazz percussionist who had played with Miles Davis. Juicy Fruit mixes smooth, sensual vocals by Tawatha Agee with synthesizers and drum machines. Its title track was a number-one R&B hit and was later sampled in The Notorious B.I.G.'s \"Juicy\"."
+  },
+  {
+    "id": "midnight-star-no-parking-on-the-dance-floor",
+    "title": "No Parking on the Dance Floor",
+    "artist": "Midnight Star",
+    "releaseDate": "1983",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Midnight Star were a funk band formed by students at Kentucky State University. No Parking on the Dance Floor mixes funk with electro, robotic vocoder voices and synthesizers. It includes \"Freak-A-Zoid\" and the title track, and went double platinum."
   },
   {
     "id": "the-gap-band-gap-band-iv",
