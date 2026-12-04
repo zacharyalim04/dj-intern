@@ -8609,6 +8609,16 @@ window.DJ_ALBUMS = [
     "history": "Gabriella Cilmi is an Australian singer from Melbourne of Italian background, who was discovered as a teenager singing at a local festival. Lessons to Be Learned was her debut album, recorded in London, with a soulful, retro sound. Its single \"Sweet About Me\" became a big hit across Europe and Australia."
   },
   {
+    "id": "p-nk-funhouse",
+    "title": "Funhouse",
+    "artist": "P!nk",
+    "releaseDate": "2008",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "P!nk is an American singer from Pennsylvania known for her rebellious style and acrobatic live shows. Funhouse was written after her separation from motocross racer Carey Hart. It includes \"So What\", her first solo number-one hit in America, and \"Sober\"."
+  },
+  {
     "id": "onerepublic-dreaming-out-loud",
     "title": "Dreaming Out Loud",
     "artist": "OneRepublic",
@@ -8829,6 +8839,16 @@ window.DJ_ALBUMS = [
     "history": "Paolo Nutini is a Scottish singer from Paisley with an Italian family who ran a fish-and-chip shop. His debut These Streets, released when he was 19, mixes pop, folk and soul with his husky voice. It includes \"Last Request\", \"New Shoes\" and \"Jenny Don't Be Hasty\"."
   },
   {
+    "id": "gwen-stefani-the-sweet-escape",
+    "title": "The Sweet Escape",
+    "artist": "Gwen Stefani",
+    "releaseDate": "2006",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gwen Stefani is an American singer from Anaheim, California, and the lead singer of No Doubt. The Sweet Escape, her second solo album, mixes pop, dance and hip-hop. It includes \"Wind It Up\", which samples \"The Lonely Goatherd\" from The Sound of Music, and the title song with Akon."
+  },
+  {
     "id": "the-pussycat-dolls-pcd",
     "title": "PCD",
     "artist": "The Pussycat Dolls",
@@ -8957,6 +8977,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "JoJo is an American singer from Massachusetts who became famous as a child on TV talent shows. Her debut album includes \"Leave (Get Out)\", which made her, at 13, the youngest solo artist to top the Billboard Pop Songs chart. Her strong, soulful voice impressed listeners who expected a typical teen-pop singer."
+  },
+  {
+    "id": "avril-lavigne-under-my-skin",
+    "title": "Under My Skin",
+    "artist": "Avril Lavigne",
+    "releaseDate": "2004",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Avril Lavigne is a Canadian singer-songwriter from Napanee, Ontario. Under My Skin, her second album, has a darker, heavier pop-punk and rock sound than her debut. It debuted at number one in America and includes \"My Happy Ending\" and \"Nobody's Home\"."
   },
   {
     "id": "mandy-moore-coverage",
@@ -9459,6 +9489,26 @@ window.DJ_ALBUMS = [
     "history": "Mariah Carey is an American singer from New York, famous for her five-octave vocal range. Butterfly moved her toward R&B and hip-hop, with producers like Sean Combs and features from rappers. It includes \"Honey\", which debuted at number one in America, and the gentle title ballad."
   },
   {
+    "id": "celine-dion-let-s-talk-about-love",
+    "title": "Let's Talk About Love",
+    "artist": "Celine Dion",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Celine Dion is a Canadian singer from Charlemagne, Quebec, famous for her powerful voice. Let's Talk About Love is one of the best-selling albums of all time, with guests like Barbra Streisand and the Bee Gees. It includes \"My Heart Will Go On\", the love theme from the film Titanic."
+  },
+  {
+    "id": "spice-girls-spiceworld",
+    "title": "Spiceworld",
+    "artist": "Spice Girls",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Spice Girls were an English pop group made up of Mel B, Melanie C, Emma Bunton, Geri Halliwell and Victoria Beckham. Spiceworld was their second album, released alongside their film Spice World. It includes \"Spice Up Your Life\", \"Too Much\" and \"Viva Forever\", all UK number-one hits."
+  },
+  {
     "id": "spice-girls-spice",
     "title": "Spice",
     "artist": "Spice Girls",
@@ -9797,6 +9847,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pet Shop Boys are an English synth-pop duo from London, made up of Neil Tennant and Chris Lowe. Behaviour is quieter, warmer and more reflective than their earlier hits, produced with Harold Faltermeyer. It includes \"Being Boring\", a moving song about growing up and losing friends, often called their best song."
+  },
+  {
+    "id": "whitney-houston-i-m-your-baby-tonight",
+    "title": "I'm Your Baby Tonight",
+    "artist": "Whitney Houston",
+    "releaseDate": "1990",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Whitney Houston was an American singer from Newark, New Jersey, famous for her powerful voice. I'm Your Baby Tonight moved her toward R&B and new jack swing, with producers L.A. Reid and Babyface. Its title song and \"All the Man That I Need\" both reached number one in America."
   },
   {
     "id": "the-blue-nile-hats",
@@ -10579,6 +10639,16 @@ window.DJ_ALBUMS = [
     "history": "Matt Bianco were an English pop band from London, named after an imaginary spy, who mixed pop with jazz, Latin and bossa nova. Whose Side Are You On? was their debut album, with singer Mark Reilly and the Polish singer Basia. Its stylish, jazzy sound made it popular in Europe and Japan."
   },
   {
+    "id": "tina-turner-private-dancer",
+    "title": "Private Dancer",
+    "artist": "Tina Turner",
+    "releaseDate": "1984",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Tina Turner was an American singer from Tennessee who first became famous with Ike & Tina Turner. Private Dancer was her huge comeback album, selling millions of copies around the world. It includes \"What's Love Got to Do with It\", her first number-one solo hit in America, and the title song written by Mark Knopfler."
+  },
+  {
     "id": "anri-timely",
     "title": "Timely!!",
     "artist": "Anri",
@@ -11099,6 +11169,26 @@ window.DJ_ALBUMS = [
     "history": "Peter Gabriel is an English singer and songwriter who first became famous with Genesis. His third self-titled album, nicknamed Melt for its cover, is dark and experimental, and he banned cymbals from its drums. It includes \"Games Without Frontiers\" and \"Biko\", a protest song about the South African activist Steve Biko."
   },
   {
+    "id": "abba-super-trouper",
+    "title": "Super Trouper",
+    "artist": "ABBA",
+    "releaseDate": "1980",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "ABBA were a Swedish pop group from Stockholm. Super Trouper was made as two of the band's marriages were ending, and some songs reflect that sadness. It includes \"The Winner Takes It All\" and the title track, both number-one hits in the UK, as well as \"Happy New Year\"."
+  },
+  {
+    "id": "billy-joel-glass-houses",
+    "title": "Glass Houses",
+    "artist": "Billy Joel",
+    "releaseDate": "1980",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Billy Joel is an American singer, songwriter and pianist from New York, called the Piano Man. Glass Houses has a harder, guitar-driven rock sound influenced by new wave. It includes \"It's Still Rock and Roll to Me\", his first number-one hit in America, and \"You May Be Right\"."
+  },
+  {
     "id": "michael-jackson-off-the-wall",
     "title": "Off the Wall",
     "artist": "Michael Jackson",
@@ -11147,6 +11237,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Rupert Holmes is an English-born American singer, songwriter and playwright who later won Tony Awards for The Mystery of Edwin Drood. Partners in Crime includes \"Escape (The Piña Colada Song)\", a twisty story song about a couple who answer each other's personal ads, which became a number-one hit."
+  },
+  {
+    "id": "abba-voulez-vous",
+    "title": "Voulez-Vous",
+    "artist": "ABBA",
+    "releaseDate": "1979",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "ABBA were a Swedish pop group from Stockholm made up of Agnetha Fältskog, Björn Ulvaeus, Benny Andersson and Anni-Frid Lyngstad. Voulez-Vous added disco rhythms to their pop sound, partly recorded in Miami. It includes \"Does Your Mother Know\", \"Chiquitita\" and the title track, and reached number one in many countries."
   },
   {
     "id": "kate-bush-the-kick-inside",
