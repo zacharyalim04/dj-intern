@@ -10649,6 +10649,26 @@ window.DJ_ALBUMS = [
     "history": "Overmono are brothers Tom and Ed Russell from Wales, who had separate careers in techno and UK bass before teaming up. Their debut album Good Lies chops up R&B vocal samples over breakbeats, carrying forward the UK rave tradition. It received wide praise and made them festival favorites."
   },
   {
+    "id": "avalon-emerson-and-the-charm",
+    "title": "& the Charm",
+    "artist": "Avalon Emerson",
+    "releaseDate": "2023-04-28",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Avalon Emerson is a DJ and producer from Arizona who became famous in Berlin's techno scene. & the Charm was her first album and the first time she sang on her own music, mixing dreamy synth-pop with club beats. It was produced with Bullion and released on Dead Oceans."
+  },
+  {
+    "id": "yaeji-with-a-hammer",
+    "title": "With a Hammer",
+    "artist": "Yaeji",
+    "releaseDate": "2023-04-07",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Yaeji is Kathy Yaeji Lee, a Korean-American producer and DJ who grew up in New York, Atlanta and South Korea. Her debut album With a Hammer, on XL Recordings, is about learning to deal with anger. She sings and raps in English and Korean over house, trip-hop and live instruments."
+  },
+  {
     "id": "skrillex-quest-for-fire",
     "title": "Quest for Fire",
     "artist": "Skrillex",
@@ -10749,6 +10769,16 @@ window.DJ_ALBUMS = [
     "history": "Loraine James is a producer from Enfield, north London, who studied music at university. For You and I, released on Hyperdub, mixes glitchy beats, jazz and drill with themes of being a queer Black woman in London. It was praised as one of the year's most original electronic albums."
   },
   {
+    "id": "barker-utility",
+    "title": "Utility",
+    "artist": "Barker",
+    "releaseDate": "2019",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Barker is Sam Barker, a British producer based in Berlin who co-runs the label Leisure System. Utility, released on Ostgut Ton, the label of the famous Berghain club, is techno without kick drums. He wanted to make euphoric dance music without the usual pounding beat."
+  },
+  {
     "id": "alan-walker-different-world",
     "title": "Different World",
     "artist": "Alan Walker",
@@ -10757,6 +10787,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Alan Walker grew up in Bergen, Norway, with an English father, and taught himself production with YouTube tutorials. His masked, hooded look became a logo for his fans. His 2015 song \"Faded\" was a global hit, and Different World, his debut album, gathers his singles with new songs about technology and the environment."
+  },
+  {
+    "id": "ross-from-friends-family-portrait",
+    "title": "Family Portrait",
+    "artist": "Ross From Friends",
+    "releaseDate": "2018-07-27",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Ross From Friends is Felix Clary Weatherall, a London producer whose name is a joke about the TV show Friends. His father was a DJ in the 1990s rave scene. Family Portrait, released on Flying Lotus's label Brainfeeder, is warm, fuzzy house music made with tape and old samples."
   },
   {
     "id": "sophie-oil-of-every-pearl-s-un-insides",
@@ -10777,6 +10817,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jon Hopkins is an English producer who has worked with Brian Eno and Coldplay. Singularity was inspired by meditation and psychedelic experiences, and its tracks flow into one another, moving from pounding techno to calm piano. It was nominated for the Mercury Prize and a Grammy."
+  },
+  {
+    "id": "dj-koze-knock-knock",
+    "title": "Knock Knock",
+    "artist": "DJ Koze",
+    "releaseDate": "2018-05-04",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "DJ Koze is Stefan Kozalla, a German producer from Hamburg known for playful, unusual house music. Knock Knock features guests like Róisín Murphy and José González, and includes \"Pick Up,\" built around a Gladys Knight sample. It was named one of the best albums of the year by many critics."
+  },
+  {
+    "id": "rival-consoles-persona",
+    "title": "Persona",
+    "artist": "Rival Consoles",
+    "releaseDate": "2018",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Rival Consoles is Ryan Lee West, a producer from Leicester, England, who releases music on Erased Tapes. Persona is an emotional album of synths and drum machines, inspired by Ingmar Bergman's film of the same name. His music moves between ambient, techno and classical styles."
   },
   {
     "id": "odesza-a-moment-apart",
@@ -10899,6 +10959,16 @@ window.DJ_ALBUMS = [
     "history": "Marshmello is a DJ who performs wearing a white helmet shaped like a marshmallow, keeping his identity secret. Joytime, his debut, is full of bright, happy EDM. He later held a virtual concert inside the video game Fortnite in 2019, attended by millions of players at once."
   },
   {
+    "id": "huerco-s-for-those-of-you-who-have-never-and-also-those-who-have",
+    "title": "For Those of You Who Have Never (And Also Those Who Have)",
+    "artist": "Huerco S.",
+    "releaseDate": "2016",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Huerco S. is Brian Leeds, a producer from Kansas City who later moved to New York. This album is quiet, foggy ambient music made of looping, crackling sounds. It became a favorite of critics and helped start a new wave of ambient music in the 2010s."
+  },
+  {
     "id": "floating-points-elaenia",
     "title": "Elaenia",
     "artist": "Floating Points",
@@ -10969,6 +11039,16 @@ window.DJ_ALBUMS = [
     "history": "Calvin Harris is a Scottish DJ and producer who began by making music in his bedroom. Motion includes \"Summer,\" which he sang himself, and \"Blame,\" with John Newman. He was named the world's highest-paid DJ by Forbes several years in a row."
   },
   {
+    "id": "kiasmos-kiasmos",
+    "title": "Kiasmos",
+    "artist": "Kiasmos",
+    "releaseDate": "2014-10-27",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Kiasmos are Icelandic composer Ólafur Arnalds and Faroese musician Janus Rasmussen. Their debut album on Erased Tapes mixes minimal techno with piano and strings, creating calm, emotional electronic music. It became a favorite for studying and late-night listening."
+  },
+  {
     "id": "caribou-our-love",
     "title": "Our Love",
     "artist": "Caribou",
@@ -11009,6 +11089,16 @@ window.DJ_ALBUMS = [
     "history": "Porter Robinson was a teenage EDM star from North Carolina who grew tired of the genre's loud drops. Worlds is inspired by anime, video games and online friendships, with emotional melodies and vocaloid singers. It became a beloved album for fans who connected with its nostalgia for digital worlds."
   },
   {
+    "id": "objekt-flatland",
+    "title": "Flatland",
+    "artist": "Objekt",
+    "releaseDate": "2014",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Objekt is TJ Hertz, a British producer based in Berlin who worked as a software engineer before making music full-time. Flatland, his debut album on the PAN label, is precise, twisting techno and electro full of strange sounds. He is also admired as one of the most skilled DJs in club music."
+  },
+  {
     "id": "dj-rashad-double-cup",
     "title": "Double Cup",
     "artist": "DJ Rashad",
@@ -11017,6 +11107,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "DJ Rashad was a Chicago producer and a leader of footwork, a fast dance style built on rapid, stuttering beats. Double Cup, released on the British label Hyperdub, brought footwork to an international audience by mixing it with jungle and soul. He died in 2014, at 34, months after the album's release."
+  },
+  {
+    "id": "darkside-psychic",
+    "title": "Psychic",
+    "artist": "Darkside",
+    "releaseDate": "2013-10-04",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Darkside were producer Nicolas Jaar and guitarist Dave Harrington, who started playing together on Jaar's live tour. Psychic is a slow, hypnotic album mixing electronic music with bluesy guitar and psychedelic rock, including \"Paper Trails.\" They also remixed Daft Punk's Random Access Memories as Daftside."
   },
   {
     "id": "chvrches-the-bones-of-what-you-believe",
@@ -11147,6 +11247,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Grimes is Claire Boucher from Vancouver, who taught herself music production. She recorded Visions in three weeks in her Montreal apartment, blacking out the windows and barely sleeping. Its dreamy mix of pop, K-pop influences and electronic beats made her an indie star, especially with \"Oblivion.\""
+  },
+  {
+    "id": "lone-galaxy-garden",
+    "title": "Galaxy Garden",
+    "artist": "Lone",
+    "releaseDate": "2012",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lone is Matt Cutler, a producer from Nottingham, England. Galaxy Garden, released on the Belgian label R&S Records, is colorful, rave-inspired music mixing breakbeats, house and lush synths, including \"Crystal Caverns 1991.\" Critics compared its bright sound to early-1990s rave."
   },
   {
     "id": "oneohtrix-point-never-replica",
