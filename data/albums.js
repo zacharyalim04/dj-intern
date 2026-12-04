@@ -2339,6 +2339,16 @@ window.DJ_ALBUMS = [
     "history": "Stevie Ray Vaughan was an American blues guitarist from Dallas who played with great power and speed. After David Bowie heard him and hired him for Let's Dance, his band recorded Texas Flood in just a few days. It includes \"Pride and Joy\" and helped bring the blues back to the mainstream."
   },
   {
+    "id": "r-e-m-murmur",
+    "title": "Murmur",
+    "artist": "R.E.M.",
+    "releaseDate": "1983",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "R.E.M. were an American rock band from Athens, Georgia, led by singer Michael Stipe. Murmur was their debut album, with jangly guitars, mysterious, half-heard lyrics and a dreamy Southern sound. It was named album of the year by Rolling Stone and helped create college rock and American indie music."
+  },
+  {
     "id": "mission-of-burma-vs",
     "title": "Vs.",
     "artist": "Mission of Burma",
@@ -2457,6 +2467,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "XTC were an English band from Swindon, led by songwriters Andy Partridge and Colin Moulding. English Settlement was a double album in Britain, with more acoustic guitars and gentle rhythms than their earlier punchy new wave. It includes \"Senses Working Overtime\", a top-ten British hit. Soon after, Partridge stopped touring because of stage fright."
+  },
+  {
+    "id": "elvis-costello-and-the-attractions-imperial-bedroom",
+    "title": "Imperial Bedroom",
+    "artist": "Elvis Costello and the Attractions",
+    "releaseDate": "1982",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Elvis Costello is an English singer and songwriter from London, backed by the Attractions. Imperial Bedroom, produced by Geoff Emerick, who engineered many Beatles records, is lush and complex, with orchestras, piano and very wordy songs about love and betrayal. Critics hailed it as his masterpiece."
   },
   {
     "id": "journey-escape",
@@ -2789,6 +2809,26 @@ window.DJ_ALBUMS = [
     "history": "Squeeze were an English band from south London, led by songwriters Chris Difford and Glenn Tilbrook, often compared to Lennon and McCartney. Argybargy mixes catchy new wave with clever, detailed lyrics about everyday British life. It includes \"Pulling Mussels (From the Shell)\" and \"Another Nail in My Heart\"."
   },
   {
+    "id": "david-bowie-scary-monsters-and-super-creeps",
+    "title": "Scary Monsters (and Super Creeps)",
+    "artist": "David Bowie",
+    "releaseDate": "1980",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "David Bowie was an English singer and songwriter from London, famous for constantly reinventing himself. Scary Monsters mixes art rock, new wave and funk with sharp, nervous energy. It includes \"Ashes to Ashes\", which revisits his early character Major Tom, and \"Fashion\"."
+  },
+  {
+    "id": "the-clash-sandinista",
+    "title": "Sandinista!",
+    "artist": "The Clash",
+    "releaseDate": "1980",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Clash were an English punk band from London. Sandinista! is a sprawling triple album that goes far beyond punk, mixing reggae, dub, funk, gospel, jazz and early hip-hop. It was sold at a low price at the band's insistence. Its title honors the Sandinista rebels of Nicaragua."
+  },
+  {
     "id": "the-clash-london-calling",
     "title": "London Calling",
     "artist": "The Clash",
@@ -3069,6 +3109,16 @@ window.DJ_ALBUMS = [
     "history": "Blackfoot were an American Southern rock band from Jacksonville, Florida, led by singer and guitarist Rickey Medlocke, who later joined Lynyrd Skynyrd. Strikes mixes Southern rock with heavy, hard-rock riffs and includes \"Train, Train\" and \"Highway Song\". It became their most successful album."
   },
   {
+    "id": "the-cars-candy-o",
+    "title": "Candy-O",
+    "artist": "The Cars",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Cars were an American new wave band from Boston, led by singer and songwriter Ric Ocasek. Candy-O was their second album and includes \"Let's Go\", a catchy hit. Its cover was painted by Alberto Vargas, famous for his pin-up art, and the album went to number three in America."
+  },
+  {
     "id": "cheap-trick-cheap-trick-at-budokan",
     "title": "Cheap Trick at Budokan",
     "artist": "Cheap Trick",
@@ -3317,6 +3367,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Penetration were an English punk band from County Durham, led by singer Pauline Murray, one of the strongest female voices of early punk. Moving Targets was their debut album and mixes punk energy with more complex, melodic songs. It includes a cover of Patti Smith's \"Free Money\"."
+  },
+  {
+    "id": "the-clash-give-em-enough-rope",
+    "title": "Give 'Em Enough Rope",
+    "artist": "The Clash",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Clash were an English punk band from London led by Joe Strummer and Mick Jones. Give 'Em Enough Rope was their second album, produced by Sandy Pearlman, known for his work with Blue Öyster Cult, to make them sound bigger for America. It includes \"Tommy Gun\" and \"Safe European Home\"."
+  },
+  {
+    "id": "talking-heads-more-songs-about-buildings-and-food",
+    "title": "More Songs About Buildings and Food",
+    "artist": "Talking Heads",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Talking Heads were an American new wave band from New York, led by singer David Byrne. More Songs About Buildings and Food was their first album produced by Brian Eno and adds more funk and rhythm to their nervous, quirky sound. It includes their cover of Al Green's \"Take Me to the River\", their first hit."
   },
   {
     "id": "queen-news-of-the-world",
@@ -3707,6 +3777,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Eddie and the Hot Rods were an English rock band from Southend-on-Sea in Essex, part of the pub rock scene that led into punk. Teenage Depression was their debut album, full of fast, energetic rock songs and covers. They are best remembered for the later single \"Do Anything You Wanna Do\", a British hit."
+  },
+  {
+    "id": "led-zeppelin-presence",
+    "title": "Presence",
+    "artist": "Led Zeppelin",
+    "releaseDate": "1976",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Led Zeppelin were an English rock band from London and among the best-selling bands of all time. Presence was recorded quickly in Munich while singer Robert Plant was recovering from a car accident. It is a raw, guitar-heavy album, opening with the ten-minute \"Achilles Last Stand\"."
   },
   {
     "id": "patti-smith-horses",
@@ -5119,6 +5199,16 @@ window.DJ_ALBUMS = [
     "history": "Fleetwood Mac began as an English blues band led by guitarist Peter Green, long before their later pop fame. Then Play On moved beyond straight blues into moody, experimental rock, with Danny Kirwan joining on guitar. The American edition includes \"Oh Well\", a hit with a famous riff, and it was Green's last studio album with the band."
   },
   {
+    "id": "the-kinks-arthur-or-the-decline-and-fall-of-the-british-empire",
+    "title": "Arthur (Or the Decline and Fall of the British Empire)",
+    "artist": "The Kinks",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Kinks were an English rock band from London, led by songwriter Ray Davies, known for witty songs about English life. Arthur was written as the music for a planned TV play about a working-class family. It includes \"Victoria\" and \"Shangri-La\" and is seen as one of their finest albums."
+  },
+  {
     "id": "the-rolling-stones-beggars-banquet",
     "title": "Beggars Banquet",
     "artist": "The Rolling Stones",
@@ -5619,6 +5709,26 @@ window.DJ_ALBUMS = [
     "history": "Traffic were an English rock band formed by Steve Winwood after he left the Spencer Davis Group, with Dave Mason, Jim Capaldi and Chris Wood. Mr. Fantasy was their debut album, written partly at a cottage in the countryside, and mixes psychedelic pop, folk, jazz and soul. Its title song became one of their classics."
   },
   {
+    "id": "the-who-the-who-sell-out",
+    "title": "The Who Sell Out",
+    "artist": "The Who",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Who are an English rock band from London, led by songwriter Pete Townshend. The Who Sell Out is designed like a broadcast from a pirate radio station, with fake adverts and jingles between songs. It includes \"I Can See for Miles\", one of their heaviest and most powerful singles."
+  },
+  {
+    "id": "the-doors-strange-days",
+    "title": "Strange Days",
+    "artist": "The Doors",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Doors were an American rock band from Los Angeles, led by the poetic, rebellious singer Jim Morrison. Strange Days was their second album, released the same year as their debut, and has dark, eerie songs like \"People Are Strange\", \"Love Me Two Times\" and the long, haunting \"When the Music's Over\"."
+  },
+  {
     "id": "the-beatles-revolver",
     "title": "Revolver",
     "artist": "The Beatles",
@@ -5717,6 +5827,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "John Mayall was an English blues musician who led the Bluesbreakers, a training ground for many great British guitarists. This album, known as the Beano album because Eric Clapton reads a comic on the cover, captures Clapton's thick, loud guitar tone. It deeply influenced British blues rock and later hard rock."
+  },
+  {
+    "id": "the-rolling-stones-aftermath",
+    "title": "Aftermath",
+    "artist": "The Rolling Stones",
+    "releaseDate": "1966",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "The Rolling Stones are an English rock band from London, one of the most famous bands in history. Aftermath was their first album made up entirely of songs written by Mick Jagger and Keith Richards. Brian Jones added unusual instruments like sitar, marimba and dulcimer, on songs like \"Paint It Black\" and \"Under My Thumb\"."
   },
   {
     "id": "the-beatles-rubber-soul",
