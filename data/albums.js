@@ -17326,7 +17326,7 @@ window.DJ_ALBUMS = [
     "genre": "R&B / Soul",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Ray Parker Jr. is an American guitarist, singer and producer from Detroit who played on records by Stevie Wonder and Barry White before leading his own band Raydio. A Woman Needs Love has smooth, catchy soul and pop songs. Its title track was a big hit, and he later wrote and sang the theme for Ghostbusters."
+    "history": "Ray Parker Jr. is an American guitarist, singer and producer from Detroit who played guitar for Stevie Wonder and other stars before leading his own band Raydio. A Woman Needs Love has smooth, catchy soul and pop songs. Its title track was a big hit, and he later wrote and sang the theme for Ghostbusters."
   },
   {
     "id": "the-isley-brothers-the-isley-brothers-go-all-the-way",
@@ -17586,7 +17586,7 @@ window.DJ_ALBUMS = [
     "genre": "R&B / Soul",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Slave were an American funk band from Dayton, Ohio, the same city as the Ohio Players, Zapp and Lakeside. Their debut album includes \"Slide\", a heavy, horn-filled funk jam that became a big R&B hit. The band was led by teenage bassist Steve Washington, and their thick bass grooves inspired later funk and hip-hop."
+    "history": "Slave were an American funk band from Dayton, Ohio, the same city as the Ohio Players, Zapp and Lakeside. Their debut album includes \"Slide\", a heavy, horn-filled funk jam that became a big R&B hit. The band was founded by Steve Washington, and its thick bass grooves inspired later funk and hip-hop."
   },
   {
     "id": "stevie-wonder-songs-in-the-key-of-life",
