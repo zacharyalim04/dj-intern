@@ -709,6 +709,16 @@ window.DJ_ALBUMS = [
     "history": "Red Hot Chili Peppers are an American rock band from Los Angeles. Stadium Arcadium is a double album produced by Rick Rubin, full of John Frusciante's guitar playing. It includes \"Dani California\" and \"Snow (Hey Oh)\", debuted at number one and won the Grammy for Best Rock Album."
   },
   {
+    "id": "tom-petty-highway-companion",
+    "title": "Highway Companion",
+    "artist": "Tom Petty",
+    "releaseDate": "2006",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tom Petty was an American rock singer and songwriter from Gainesville, Florida, best known with his band the Heartbreakers. Highway Companion, his third solo album, was co-produced by Jeff Lynne. Its relaxed songs about travel, aging and time passing include \"Saving Grace\"."
+  },
+  {
     "id": "panic-at-the-disco-a-fever-you-can-t-sweat-out",
     "title": "A Fever You Can't Sweat Out",
     "artist": "Panic! at the Disco",
@@ -1809,6 +1819,16 @@ window.DJ_ALBUMS = [
     "history": "U2 are an Irish rock band from Dublin. Zooropa was recorded quickly during a break in their Zoo TV tour and mixes rock with electronic and dance sounds. It includes \"Numb\", sung by the Edge, \"Stay (Faraway, So Close!)\" and \"The Wanderer\" with Johnny Cash, and won a Grammy."
   },
   {
+    "id": "sting-ten-summoner-s-tales",
+    "title": "Ten Summoner's Tales",
+    "artist": "Sting",
+    "releaseDate": "1993",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Sting is an English singer and songwriter, formerly the bassist and singer of the Police. Ten Summoner's Tales has warm, jazzy pop-rock songs, its title a pun on his real name, Sumner. It includes \"Fields of Gold\" and \"If I Ever Lose My Faith in You\"."
+  },
+  {
     "id": "stone-temple-pilots-core",
     "title": "Core",
     "artist": "Stone Temple Pilots",
@@ -1917,6 +1937,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Bruce Springsteen is an American rock singer and songwriter from New Jersey. Human Touch was released on the same day as Lucky Town and was made with session musicians instead of the E Street Band. It reached number two in America, and its title song is about finding love and comfort in hard times."
+  },
+  {
+    "id": "peter-gabriel-us",
+    "title": "Us",
+    "artist": "Peter Gabriel",
+    "releaseDate": "1992",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Peter Gabriel is an English singer and songwriter, formerly of Genesis. Us was written after his divorce and deals with relationships and therapy. It includes \"Digging in the Dirt\" and \"Steam\", both with inventive music videos, and mixes rock with music from around the world."
   },
   {
     "id": "u2-achtung-baby",
@@ -2249,6 +2279,16 @@ window.DJ_ALBUMS = [
     "history": "Fishbone are a band from Los Angeles who mix punk, ska, funk, metal and soul. Truth and Soul includes a cover of Curtis Mayfield's \"Freddie's Dead\" and songs about racism and poverty. Their wild live shows influenced bands like No Doubt and the Red Hot Chili Peppers."
   },
   {
+    "id": "joan-jett-and-the-blackhearts-up-your-alley",
+    "title": "Up Your Alley",
+    "artist": "Joan Jett & the Blackhearts",
+    "releaseDate": "1988",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Joan Jett is an American rock singer and guitarist, formerly of the Runaways. Up Your Alley includes \"I Hate Myself for Loving You\", a tough rock song that became one of her biggest hits. It also includes a cover of the Stooges' \"I Wanna Be Your Dog\"."
+  },
+  {
     "id": "dinosaur-jr-you-re-living-all-over-me",
     "title": "You're Living All Over Me",
     "artist": "Dinosaur Jr.",
@@ -2359,6 +2399,16 @@ window.DJ_ALBUMS = [
     "history": "John Mellencamp is an American rock singer and songwriter from Indiana. The Lonesome Jubilee adds fiddle, accordion and dobro to his heartland rock, giving it a rootsy, folk feel. Its songs about struggling working people include \"Paper in Fire\" and \"Cherry Bomb\"."
   },
   {
+    "id": "bryan-adams-into-the-fire",
+    "title": "Into the Fire",
+    "artist": "Bryan Adams",
+    "releaseDate": "1987",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bryan Adams is a Canadian rock singer and songwriter from Ontario. Into the Fire followed his huge album Reckless and has more serious lyrics about war, history and social problems. It includes \"Heat of the Night\" and \"Hearts on Fire\"."
+  },
+  {
     "id": "bon-jovi-slippery-when-wet",
     "title": "Slippery When Wet",
     "artist": "Bon Jovi",
@@ -2387,6 +2437,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Van Halen were an American rock band from Pasadena, California. 5150 was their first album with singer Sammy Hagar, who replaced David Lee Roth. It added more keyboards and became their first number-one album in America, with songs like \"Why Can't This Be Love\" and \"Dreams\"."
+  },
+  {
+    "id": "genesis-invisible-touch",
+    "title": "Invisible Touch",
+    "artist": "Genesis",
+    "releaseDate": "1986",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Genesis are an English rock band who started as a progressive rock group and became a huge pop act with Phil Collins as singer. Invisible Touch was their biggest-selling album. Its title track reached number one in America, and it also includes \"Land of Confusion\" and \"Throwing It All Away\"."
+  },
+  {
+    "id": "steve-winwood-back-in-the-high-life",
+    "title": "Back in the High Life",
+    "artist": "Steve Winwood",
+    "releaseDate": "1986",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Steve Winwood is an English singer and multi-instrumentalist who played with the Spencer Davis Group, Traffic and Blind Faith. Back in the High Life was his comeback album. It includes \"Higher Love\", with backing vocals by Chaka Khan, which reached number one in America and won the Grammy Award for Record of the Year."
   },
   {
     "id": "the-jesus-and-mary-chain-psychocandy",
@@ -2529,6 +2599,16 @@ window.DJ_ALBUMS = [
     "history": "Tom Petty was an American rock singer from Gainesville, Florida. Southern Accents started as a concept album about the American South. During its stressful recording Petty broke his hand punching a wall. It includes \"Don't Come Around Here No More\", co-written with Dave Stewart of Eurythmics."
   },
   {
+    "id": "robert-palmer-riptide",
+    "title": "Riptide",
+    "artist": "Robert Palmer",
+    "releaseDate": "1985",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Robert Palmer was an English singer known for his smooth voice and sharp suits. Riptide includes \"Addicted to Love\", which reached number one in America and is famous for its music video with a band of identical, expressionless models. It also includes \"I Didn't Mean to Turn You On\"."
+  },
+  {
     "id": "the-replacements-let-it-be",
     "title": "Let It Be",
     "artist": "The Replacements",
@@ -2639,6 +2719,26 @@ window.DJ_ALBUMS = [
     "history": "U2 are an Irish rock band from Dublin. The Unforgettable Fire was their first album produced by Brian Eno and Daniel Lanois, giving it a more atmospheric, experimental sound. It includes \"Pride (In the Name of Love)\", a tribute to Martin Luther King Jr., and \"Bad\"."
   },
   {
+    "id": "the-pretenders-learning-to-crawl",
+    "title": "Learning to Crawl",
+    "artist": "The Pretenders",
+    "releaseDate": "1984",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Pretenders are an English-American rock band led by singer Chrissie Hynde. Learning to Crawl was made after two band members died within a year. It includes \"Back on the Chain Gang\", written in memory of guitarist James Honeyman-Scott, \"Middle of the Road\" and \"2000 Miles\"."
+  },
+  {
+    "id": "don-henley-building-the-perfect-beast",
+    "title": "Building the Perfect Beast",
+    "artist": "Don Henley",
+    "releaseDate": "1984",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Don Henley is an American singer and drummer from Texas and a founder of the Eagles. Building the Perfect Beast, his second solo album, includes \"The Boys of Summer\", a moody, nostalgic song about lost youth that became one of the defining songs of the 1980s."
+  },
+  {
     "id": "the-police-synchronicity",
     "title": "Synchronicity",
     "artist": "The Police",
@@ -2747,6 +2847,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Talking Heads were an American rock band from New York City led by David Byrne. Speaking in Tongues mixes art rock with funk and dance rhythms. It includes \"Burning Down the House\", their only top-ten hit in America, and \"This Must Be the Place (Naive Melody)\"."
+  },
+  {
+    "id": "night-ranger-midnight-madness",
+    "title": "Midnight Madness",
+    "artist": "Night Ranger",
+    "releaseDate": "1983",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Night Ranger are an American rock band from San Francisco with two lead guitarists. Midnight Madness includes \"Sister Christian\", a power ballad written by drummer Kelly Keagy about his younger sister growing up, which became their biggest hit."
   },
   {
     "id": "mission-of-burma-vs",
@@ -2897,6 +3007,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Led Zeppelin were an English rock band from London. Coda was released after drummer John Bonham's death and the band's breakup, collecting unreleased songs from across their career. It includes \"Bonzo's Montreux\", a drum solo by Bonham, and \"Wearing and Tearing\"."
+  },
+  {
+    "id": "golden-earring-cut",
+    "title": "Cut",
+    "artist": "Golden Earring",
+    "releaseDate": "1982",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Golden Earring were a Dutch rock band from The Hague with a career lasting more than fifty years. Cut includes \"Twilight Zone\", a spy-themed rock song with a dramatic music video that became their biggest hit in America since \"Radar Love\"."
   },
   {
     "id": "journey-escape",
@@ -4297,6 +4417,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Jackson Browne is an American singer and songwriter from Los Angeles. Running on Empty is a live album about life on tour, recorded on stage, in hotel rooms and even on the tour bus. It includes the title track and \"Stay\", and it became one of his best-selling albums."
+  },
+  {
+    "id": "eric-clapton-slowhand",
+    "title": "Slowhand",
+    "artist": "Eric Clapton",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Eric Clapton is an English guitarist and singer, nicknamed \"Slowhand\", who played with the Yardbirds, Cream and Derek and the Dominos. Slowhand has relaxed, laid-back rock and blues. It includes the love ballad \"Wonderful Tonight\" and \"Lay Down Sally\"."
   },
   {
     "id": "eagles-hotel-california",
@@ -5937,6 +6067,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Kinks were an English rock band from London led by Ray Davies. This concept album pokes fun at the music business, including managers, publishers and unions. It includes \"Lola\", a hit about a romantic encounter in a London club, and \"Apeman\"."
+  },
+  {
+    "id": "three-dog-night-naturally",
+    "title": "Naturally",
+    "artist": "Three Dog Night",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Three Dog Night were an American rock band from Los Angeles with three lead singers. Naturally includes \"Joy to the World\", written by Hoyt Axton and famous for its opening line about a bullfrog named Jeremiah, which was the best-selling single of 1971 in America."
   },
   {
     "id": "the-rolling-stones-let-it-bleed",
