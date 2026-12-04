@@ -33256,7 +33256,7 @@ window.DJ_ALBUMS = [
     "genre": "Electronic",
     "popularity": "rising",
     "addedOn": "2026-12-04",
-    "history": "Afrojack is a Dutch DJ and producer from Spijkenisse known for loud, bouncy electro house. Forget the World, his debut album, includes guests such as Wrabel, Snoop Dogg and Sting. It mixes festival dance music with pop songs."
+    "history": "Afrojack is a Dutch DJ and producer from Spijkenisse known for loud, bouncy electro house. Forget the World, his debut album, includes \"Ten Feet Tall\" with singer Wrabel. It mixes festival dance music with pop songs."
   },
   {
     "id": "gesaffelstein-aleph",
