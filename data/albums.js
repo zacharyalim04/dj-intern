@@ -21359,6 +21359,16 @@ window.DJ_ALBUMS = [
     "history": "Men I Trust are a band from Quebec City, with singer Emmanuelle Proulx. Oncle Jazz is a long album of dreamy, soft indie pop with funky bass and gentle guitars. Songs like \"Show Me How\" and \"Tailwhip\" built a big following online, though the band released it independently."
   },
   {
+    "id": "the-japanese-house-good-at-falling",
+    "title": "Good at Falling",
+    "artist": "The Japanese House",
+    "releaseDate": "2019",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Japanese House is Amber Bain, an English musician signed to the Dirty Hit label with the 1975. Her debut album mixes dreamy indie pop with layered, processed vocals. It is about a breakup with her girlfriend, and its soft, honest songs made her a favorite of young fans."
+  },
+  {
     "id": "hippo-campus-bambi",
     "title": "Bambi",
     "artist": "Hippo Campus",
@@ -21559,6 +21569,16 @@ window.DJ_ALBUMS = [
     "history": "Sidney Gish is a singer-songwriter from New Jersey who recorded this album in her college dorm room. It is clever, quirky indie pop with looped guitars and witty, wordy lyrics. Songs like \"Sin Triangle\" made her a cult favorite online, though she never signed to a label."
   },
   {
+    "id": "peach-pit-being-so-normal",
+    "title": "Being So Normal",
+    "artist": "Peach Pit",
+    "releaseDate": "2017",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Peach Pit are a band from Vancouver who call their style \"chewed bubblegum pop\". Their debut is jangly, laid-back indie rock with funny and sad lyrics about friends and growing up. Songs like \"Alright\" and \"Peach Pit\" made them popular online."
+  },
+  {
     "id": "bon-iver-22-a-million",
     "title": "22, A Million",
     "artist": "Bon Iver",
@@ -21637,6 +21657,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Modern Baseball were a band from Philadelphia. Holy Ghost is split into two halves, one written by each of the band's singers, Jake Ewald and Brendan Lukens. It deals with grief and mental health, and it was praised as their most mature work before the band went on hiatus."
+  },
+  {
+    "id": "whitney-light-upon-the-lake",
+    "title": "Light Upon the Lake",
+    "artist": "Whitney",
+    "releaseDate": "2016",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Whitney are a band from Chicago formed by Julien Ehrlich and Max Kakacek, who had played in Smith Westerns. Their debut is warm, gentle indie rock with Ehrlich's falsetto, trumpet and soft guitars. Songs like \"No Woman\" and \"Golden Days\" made it widely praised."
   },
   {
     "id": "julien-baker-sprained-ankle",
@@ -22299,6 +22329,16 @@ window.DJ_ALBUMS = [
     "history": "The Horrors are a London band who started as a garage-punk group with a goth look. Primary Colours, partly produced by Geoff Barrow of Portishead, mixes shoegaze, krautrock and post-punk. Its eight-minute single \"Sea Within a Sea\" amazed critics, and it was nominated for the Mercury Prize."
   },
   {
+    "id": "bat-for-lashes-two-suns",
+    "title": "Two Suns",
+    "artist": "Bat for Lashes",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bat for Lashes is Natasha Khan, an English singer of Pakistani heritage. Two Suns is a dreamy, mystical album about a blonde alter ego named Pearl. It includes \"Daniel\" and a duet with Scott Walker, and it was nominated for the Mercury Prize."
+  },
+  {
     "id": "vampire-weekend-vampire-weekend",
     "title": "Vampire Weekend",
     "artist": "Vampire Weekend",
@@ -22577,6 +22617,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Midlake are a band from Denton, Texas, who met as jazz students. The Trials of Van Occupanther is a soft-rock album inspired by 70s bands like Fleetwood Mac and America, with lyrics about life in an imaginary 19th-century village. \"Roscoe\" became their best-known song."
+  },
+  {
+    "id": "regina-spektor-begin-to-hope",
+    "title": "Begin to Hope",
+    "artist": "Regina Spektor",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Regina Spektor is a singer and pianist born in Moscow who grew up in the Bronx. Begin to Hope, her major-label album, mixes quirky piano pop with folk and classical touches. \"Fidelity\" and \"Samson\" became popular, and her playful vocal style made her an indie star."
   },
   {
     "id": "wolf-parade-apologies-to-the-queen-mary",
@@ -22949,6 +22999,16 @@ window.DJ_ALBUMS = [
     "history": "Snow Patrol are a band from Northern Ireland who formed in Dundee, Scotland. Final Straw, after years of struggle, was their breakthrough. It includes \"Run\", a big, emotional song that became a hit. The album sold millions, and they later had a huge hit with \"Chasing Cars\"."
   },
   {
+    "id": "the-shins-chutes-too-narrow",
+    "title": "Chutes Too Narrow",
+    "artist": "The Shins",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Shins are a band from Albuquerque, New Mexico, led by James Mercer. Their second album is short and catchy, with jangly guitars and clever, wordy lyrics. Songs like \"So Says I\" and \"Saint Simon\" made it a favorite of indie fans after the film Garden State made them famous."
+  },
+  {
     "id": "broken-social-scene-you-forgot-it-in-people",
     "title": "You Forgot It in People",
     "artist": "Broken Social Scene",
@@ -22997,6 +23057,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Libertines were a London band led by Pete Doherty and Carl Barât. Their debut, produced by Mick Jones of the Clash, is ragged, energetic punk-rock about London life and their friendship. Doherty's drug problems and chaotic behavior made them tabloid stars, and the album inspired many British bands."
+  },
+  {
+    "id": "bright-eyes-lifted-or-the-story-is-in-the-soil-keep-your-ear-to-the-ground",
+    "title": "Lifted or The Story Is in the Soil, Keep Your Ear to the Ground",
+    "artist": "Bright Eyes",
+    "releaseDate": "2002",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bright Eyes is the band of Conor Oberst from Omaha, Nebraska. Lifted is a long, ambitious album with folk, country and orchestral arrangements and Oberst's trembling, emotional voice. Songs like \"Lover I Don't Have to Love\" made him a leading voice of 2000s indie."
+  },
+  {
+    "id": "spoon-kill-the-moonlight",
+    "title": "Kill the Moonlight",
+    "artist": "Spoon",
+    "releaseDate": "2002",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Spoon are a band from Austin, Texas, led by Britt Daniel. Kill the Moonlight is minimal and rhythmic, with piano, handclaps and lots of space between the instruments. Songs like \"The Way We Get By\" made it their breakthrough, and critics praised its sharp, spare style."
   },
   {
     "id": "the-microphones-the-glow-pt-2",
@@ -23479,6 +23559,16 @@ window.DJ_ALBUMS = [
     "history": "Tortoise are a Chicago band who mix rock instruments with jazz, dub, electronic music and minimalism. Their second album opens with \"Djed\", a 20-minute piece that keeps shifting through different sections. It helped define post-rock, a style that uses rock instruments without traditional songs."
   },
   {
+    "id": "the-olivia-tremor-control-dusk-at-cubist-castle",
+    "title": "Dusk at Cubist Castle",
+    "artist": "The Olivia Tremor Control",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Olivia Tremor Control were a band from Athens, Georgia, and part of the Elephant 6 collective with Neutral Milk Hotel. Their debut is a long, sprawling psychedelic pop album inspired by the Beatles and the Beach Boys, mixing catchy songs with strange sound collages."
+  },
+  {
     "id": "pulp-different-class",
     "title": "Different Class",
     "artist": "Pulp",
@@ -23527,6 +23617,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Supergrass were a band from Oxford whose members were still teenagers. Their debut is full of energetic, fun Britpop songs. \"Alright\", about being young and carefree, became a big hit. The album reached number one in the UK, and Steven Spielberg reportedly wanted to make a TV show about them."
+  },
+  {
+    "id": "the-apples-in-stereo-fun-trick-noisemaker",
+    "title": "Fun Trick Noisemaker",
+    "artist": "The Apples in Stereo",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Apples in Stereo are a band from Denver led by Robert Schneider, a founder of the Elephant 6 collective. Their debut is bright, fuzzy, 60s-inspired pop with Beatles and Beach Boys influences, recorded on analog tape. Its cheerful, homemade sound made it a favorite of indie pop fans."
   },
   {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
