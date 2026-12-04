@@ -44009,6 +44009,16 @@ window.DJ_ALBUMS = [
     "history": "Marty Stuart is an American country singer and guitarist from Mississippi who played with Johnny Cash as a young man. Way Out West, made with his band the Fabulous Superlatives and produced by Mike Campbell of Tom Petty's Heartbreakers, is inspired by the deserts of California and mixes country with surf guitar and psychedelic moods."
   },
   {
+    "id": "turnpike-troubadours-a-long-way-from-your-heart",
+    "title": "A Long Way from Your Heart",
+    "artist": "Turnpike Troubadours",
+    "releaseDate": "2017",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Turnpike Troubadours are an American country band from Oklahoma who mix Red Dirt country with rock and fiddle. A Long Way from Your Heart has detailed story songs about ordinary people. It includes \"The Housefire\" and brings back characters from earlier songs."
+  },
+  {
     "id": "kane-brown-kane-brown",
     "title": "Kane Brown",
     "artist": "Kane Brown",
@@ -44479,6 +44489,46 @@ window.DJ_ALBUMS = [
     "history": "Mumford & Sons are an English folk-rock band from London, known for banjo, acoustic guitar and big, stomping choruses. Babel was one of the fastest-selling albums of 2012 in America and won the Grammy Award for Album of the Year. It includes \"I Will Wait\"."
   },
   {
+    "id": "punch-brothers-who-s-feeling-young-now",
+    "title": "Who's Feeling Young Now?",
+    "artist": "Punch Brothers",
+    "releaseDate": "2012",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Punch Brothers are an American string band led by mandolin player Chris Thile, mixing bluegrass instruments with rock, classical and pop ideas. Who's Feeling Young Now? includes the catchy \"This Girl\" and a bluegrass version of Radiohead's \"Kid A\"."
+  },
+  {
+    "id": "american-aquarium-burn-flicker-die",
+    "title": "Burn.Flicker.Die.",
+    "artist": "American Aquarium",
+    "releaseDate": "2012",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "American Aquarium are an American alt-country band from Raleigh, North Carolina, led by BJ Barham. Burn.Flicker.Die. was produced by Jason Isbell and written when the band thought it might be their last album. Its honest songs about life on the road and hard living revived their career."
+  },
+  {
+    "id": "trampled-by-turtles-stars-and-satellites",
+    "title": "Stars and Satellites",
+    "artist": "Trampled by Turtles",
+    "releaseDate": "2012",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Trampled by Turtles are an American string band from Duluth, Minnesota, known for very fast bluegrass played with punk energy. Stars and Satellites is slower and more reflective than their earlier albums. It includes \"Alone\" and reached the top forty in America."
+  },
+  {
+    "id": "glen-hansard-rhythm-and-repose",
+    "title": "Rhythm and Repose",
+    "artist": "Glen Hansard",
+    "releaseDate": "2012",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Glen Hansard is an Irish singer and songwriter from Dublin, leader of the Frames and star of the film Once, whose song \"Falling Slowly\" won an Academy Award. Rhythm and Repose was his first solo album, with gentle, soulful songs about love and loss."
+  },
+  {
     "id": "eric-church-chief",
     "title": "Chief",
     "artist": "Eric Church",
@@ -44537,6 +44587,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "The Head and the Heart are a band from Seattle who met at an open mic. Their debut, first self-released, mixes folk, pop and Americana with piano, violin and group harmonies. Songs like \"Lost in My Mind\" and \"Rivers and Roads\" made them popular, and Sub Pop reissued it."
+  },
+  {
+    "id": "pistol-annies-hell-on-heels",
+    "title": "Hell on Heels",
+    "artist": "Pistol Annies",
+    "releaseDate": "2011",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pistol Annies are an American country trio: Miranda Lambert, Ashley Monroe and Angaleena Presley. Hell on Heels, their debut album, has witty, sharp songs about hard times, bad men and small-town life. It debuted at number one on the American country chart."
+  },
+  {
+    "id": "the-civil-wars-barton-hollow",
+    "title": "Barton Hollow",
+    "artist": "The Civil Wars",
+    "releaseDate": "2011",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Civil Wars were an American folk duo, Joy Williams and John Paul White. Barton Hollow, their debut album, has close, haunting harmonies with simple acoustic backing. It won two Grammy Awards, including Best Folk Album, and its songs were heard in many television shows."
   },
   {
     "id": "jason-aldean-my-kinda-party",
@@ -44627,6 +44697,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Mountain Man are an American folk trio of women singers who met at Bennington College in Vermont. Made the Harbor was their debut album and is built mostly on their bare, close three-part harmonies, with little or no instruments. Its simple, old-time sound won praise from critics and folk fans."
+  },
+  {
+    "id": "laura-marling-i-speak-because-i-can",
+    "title": "I Speak Because I Can",
+    "artist": "Laura Marling",
+    "releaseDate": "2010",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Laura Marling is an English folk singer and songwriter from Hampshire. I Speak Because I Can, her second album, has darker and more mature songs about womanhood and responsibility. It includes \"Devil's Spoke\" and \"Rambling Man\" and was nominated for the Mercury Prize."
   },
   {
     "id": "mumford-and-sons-sigh-no-more",
@@ -45339,6 +45419,16 @@ window.DJ_ALBUMS = [
     "history": "Rodney Crowell is an American singer-songwriter from Houston, Texas. The Houston Kid is a personal album about growing up poor in Houston, with songs about his parents, violence and his brother. It includes \"I Walk the Line (Revisited)\" with Johnny Cash and \"Wandering Boy\"."
   },
   {
+    "id": "ryan-adams-gold",
+    "title": "Gold",
+    "artist": "Ryan Adams",
+    "releaseDate": "2001",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ryan Adams is an American singer and songwriter from North Carolina, formerly of the band Whiskeytown. Gold mixes country, rock and soul with a classic 1970s feel. It includes \"New York, New York\", whose music video was filmed shortly before the September 11 attacks."
+  },
+  {
     "id": "emmylou-harris-red-dirt-girl",
     "title": "Red Dirt Girl",
     "artist": "Emmylou Harris",
@@ -45489,6 +45579,16 @@ window.DJ_ALBUMS = [
     "history": "Gary Allan is an American country singer from California, known for his rough, emotional voice. Smoke Rings in the Dark has a moody, traditional sound influenced by Bakersfield country. Its title track and \"Lovin' You Against My Will\" are among his best-known early songs."
   },
   {
+    "id": "kelly-willis-what-i-deserve",
+    "title": "What I Deserve",
+    "artist": "Kelly Willis",
+    "releaseDate": "1999",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kelly Willis is an American country singer based in Austin, Texas. After being dropped by a major label, she made What I Deserve on her own terms, mixing country, folk and rock. Its honest, heartfelt songs made it the most praised album of her career."
+  },
+  {
     "id": "lucinda-williams-car-wheels-on-a-gravel-road",
     "title": "Car Wheels on a Gravel Road",
     "artist": "Lucinda Williams",
@@ -45537,6 +45637,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Jo Dee Messina is an American country singer from Massachusetts. I'm Alright, produced by Byron Gallimore and Tim McGraw, was her breakthrough album. It includes \"Bye Bye\", \"I'm Alright\" and \"Stand Beside Me\", all number-one country hits."
+  },
+  {
+    "id": "calexico-the-black-light",
+    "title": "The Black Light",
+    "artist": "Calexico",
+    "releaseDate": "1998",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Calexico are an American band from Tucson, Arizona, led by Joey Burns and John Convertino. The Black Light is a loose concept album set in the desert of the American Southwest. It mixes country, mariachi trumpets, surf guitar and jazz into a moody, cinematic sound."
   },
   {
     "id": "shania-twain-come-on-over",
@@ -45877,6 +45987,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Clay Walker is an American country singer from Beaumont, Texas. His debut album has traditional, Texas-style country with fiddles and steel guitar. It includes \"What's It to You\" and \"Live Until I Die\", both number-one country hits."
+  },
+  {
+    "id": "uncle-tupelo-anodyne",
+    "title": "Anodyne",
+    "artist": "Uncle Tupelo",
+    "releaseDate": "1993",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Uncle Tupelo were an American band from Belleville, Illinois, led by Jay Farrar and Jeff Tweedy, and pioneers of alt-country. Anodyne, their last album, was recorded live in the studio in Texas, with guest Doug Sahm. After it, Farrar formed Son Volt and Tweedy formed Wilco."
   },
   {
     "id": "george-strait-pure-country",
@@ -47197,6 +47317,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Asleep at the Wheel are an American western swing band led by Ray Benson, based in Austin, Texas. Texas Gold helped bring back the swinging country dance music of Bob Wills. It includes \"The Letter That Johnny Walker Read\", their biggest hit."
+  },
+  {
+    "id": "michael-martin-murphey-blue-sky-night-thunder",
+    "title": "Blue Sky – Night Thunder",
+    "artist": "Michael Martin Murphey",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Michael Martin Murphey is an American singer and songwriter from Texas known for cowboy and Western songs. Blue Sky – Night Thunder includes \"Wildfire\", a haunting song about a ghostly pony and a girl lost in a blizzard, which became a top-five hit in America."
   },
   {
     "id": "dolly-parton-jolene",
