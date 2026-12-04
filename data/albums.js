@@ -18039,6 +18039,26 @@ window.DJ_ALBUMS = [
     "history": "Residente is René Pérez Joglar, the rapper of Calle 13. For his first solo album, he took a DNA test and traveled to the places where his ancestors came from, including Siberia, Ghana and Armenia, recording with local musicians. The album, accompanied by a documentary, explores identity and shared humanity."
   },
   {
+    "id": "chicano-batman-freedom-is-free",
+    "title": "Freedom Is Free",
+    "artist": "Chicano Batman",
+    "releaseDate": "2017-03-03",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Chicano Batman are a Los Angeles band known for wearing matching ruffled tuxedos on stage. Freedom Is Free mixes 1970s soul, psychedelic rock and Latin music, including \"Friendship (Is a Small Boat in a Storm).\" They sing in both English and Spanish."
+  },
+  {
+    "id": "rosalia-los-angeles",
+    "title": "Los Ángeles",
+    "artist": "Rosalía",
+    "releaseDate": "2017-02-10",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Before becoming a global star, Rosalía made Los Ángeles, a stark flamenco album recorded with guitarist Raül Refree. The songs, mostly old flamenco standards, deal with death. It was nominated for a Latin Grammy for Best New Artist and set up her breakthrough, El Mal Querer."
+  },
+  {
     "id": "nicky-jam-fenix",
     "title": "Fénix",
     "artist": "Nicky Jam",
@@ -18097,6 +18117,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Nicola Cruz is a producer from Ecuador who blends slow electronic beats with Andean flutes, percussion and chants. His style was called \"Andes step.\" Prender el Alma, meaning \"to light up the soul,\" his debut album, became a key record of a new wave of electronic music inspired by South American folk traditions."
+  },
+  {
+    "id": "ana-tijoux-vengo",
+    "title": "Vengo",
+    "artist": "Ana Tijoux",
+    "releaseDate": "2014-03-18",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Ana Tijoux is a Chilean rapper born in Lille, France, to parents exiled during Pinochet's dictatorship. Vengo mixes hip-hop with Andean instruments and sings about colonialism, feminism and resistance, including \"Somos Sur\" with Palestinian rapper Shadia Mansour. It was nominated for a Grammy."
   },
   {
     "id": "romeo-santos-formula-vol-2",
@@ -18247,6 +18277,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ana Tijoux was born in France in 1977 to Chilean parents exiled during Augusto Pinochet's dictatorship, and moved to Chile as a teenager. Her album 1977 tells her own story, and its title track became famous after it was used in the TV series Breaking Bad. She became one of Latin America's most respected rappers."
+  },
+  {
+    "id": "mercedes-sosa-cantora-1",
+    "title": "Cantora 1",
+    "artist": "Mercedes Sosa",
+    "releaseDate": "2009",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mercedes Sosa was an Argentine folk singer known as \"La Negra\" and \"the voice of Latin America.\" Cantora is a two-part duets album, and the first volume features artists including Shakira, Joan Manuel Serrat and Caetano Veloso. It was her last album; she died in October 2009."
   },
   {
     "id": "vicente-fernandez-para-siempre",
