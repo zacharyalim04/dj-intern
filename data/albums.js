@@ -61276,7 +61276,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Juan Luis Guerra is a singer and songwriter from the Dominican Republic famous for merengue and bachata. Para Ti is a Christian album that mixes his faith with merengue, bachata and pop. It won two Grammy Awards and was a big success on both Latin and gospel charts."
+    "history": "Juan Luis Guerra is a singer and songwriter from the Dominican Republic famous for merengue and bachata. Para Ti is a Christian album that mixes his faith with merengue, bachata and pop. It won Latin Grammy Awards and was a big success on both Latin and gospel charts."
   },
   {
     "id": "julieta-venegas-si",
