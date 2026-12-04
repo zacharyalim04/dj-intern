@@ -28569,6 +28569,16 @@ window.DJ_ALBUMS = [
     "history": "Freddie Hubbard was an American jazz trumpeter from Indianapolis. Straight Life was recorded for Creed Taylor's CTI label with Joe Henderson, Herbie Hancock, George Benson and Ron Carter. Its long, funky title track mixes hard bop with jazz-rock grooves."
   },
   {
+    "id": "miles-davis-jack-johnson",
+    "title": "Jack Johnson",
+    "artist": "Miles Davis",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American jazz trumpeter who kept changing jazz throughout his career. Jack Johnson, also called A Tribute to Jack Johnson, was made as music for a documentary about the boxer. It has two long jams with hard rock guitar from John McLaughlin, and it is one of his most rock-influenced albums."
+  },
+  {
     "id": "miles-davis-bitches-brew",
     "title": "Bitches Brew",
     "artist": "Miles Davis",
@@ -28989,6 +28999,16 @@ window.DJ_ALBUMS = [
     "history": "Miles Davis was an American trumpeter and bandleader from Illinois. Miles in the Sky was the first album where his quintet used electric instruments, with Herbie Hancock on electric piano. Guitarist George Benson plays on one track, and the album points toward the electric jazz fusion Davis soon created."
   },
   {
+    "id": "bill-evans-alone",
+    "title": "Alone",
+    "artist": "Bill Evans",
+    "releaseDate": "1968",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bill Evans was an American jazz pianist from New Jersey. Alone was his first album of solo piano, with no other musicians. It includes a long, beautiful version of \"Never Let Me Go\" and won a Grammy Award for its gentle, careful playing."
+  },
+  {
     "id": "miles-davis-miles-smiles",
     "title": "Miles Smiles",
     "artist": "Miles Davis",
@@ -29329,6 +29349,16 @@ window.DJ_ALBUMS = [
     "history": "Cannonball Adderley was an American alto saxophonist from Florida known for joyful, bluesy soul jazz. This album was recorded live with his quintet, though it was actually made in a studio with a small invited audience. Its title track, written by pianist Joe Zawinul, became a surprise pop hit."
   },
   {
+    "id": "joe-henderson-mode-for-joe",
+    "title": "Mode for Joe",
+    "artist": "Joe Henderson",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joe Henderson was an American tenor saxophonist from Ohio. Mode for Joe features a big group with Lee Morgan, Curtis Fuller, Bobby Hutcherson and Cedar Walton. Its rich, modern sound makes it one of the last great hard bop albums on Blue Note."
+  },
+  {
     "id": "herbie-hancock-maiden-voyage",
     "title": "Maiden Voyage",
     "artist": "Herbie Hancock",
@@ -29577,6 +29607,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Roland Kirk was an American multi-instrumentalist who could play several saxophones at once and used circular breathing. Rip, Rig and Panic features pianist Jaki Byard, bassist Richard Davis and drummer Elvin Jones. It mixes hard bop, wild sound effects and a deep love of jazz history."
+  },
+  {
+    "id": "lee-morgan-cornbread",
+    "title": "Cornbread",
+    "artist": "Lee Morgan",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lee Morgan was an American jazz trumpeter from Philadelphia. Cornbread features Hank Mobley, Jackie McLean and Herbie Hancock. It includes the funky title track and \"Ceora\", a gentle bossa nova that became one of his most loved compositions."
+  },
+  {
+    "id": "kenny-burrell-guitar-forms",
+    "title": "Guitar Forms",
+    "artist": "Kenny Burrell",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kenny Burrell is an American jazz guitarist from Detroit known for his bluesy style. Guitar Forms features arrangements by Gil Evans and moves through blues, classical, Latin and jazz styles. It shows his range on both electric and acoustic guitar."
+  },
+  {
+    "id": "wes-montgomery-bumpin",
+    "title": "Bumpin'",
+    "artist": "Wes Montgomery",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wes Montgomery was an American jazz guitarist from Indianapolis who played with his thumb. On Bumpin' his guitar is backed by strings arranged by Don Sebesky. Its smooth, lush sound pointed toward the popular jazz-pop albums he made later."
   },
   {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
@@ -30049,6 +30109,26 @@ window.DJ_ALBUMS = [
     "history": "John Coltrane was an American saxophonist from North Carolina. Dakar was recorded in 1957 for Prestige with two baritone saxophonists, Pepper Adams and Cecil Payne, giving it a deep, heavy sound. It was released years later, after Coltrane had become famous."
   },
   {
+    "id": "bill-evans-conversations-with-myself",
+    "title": "Conversations with Myself",
+    "artist": "Bill Evans",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bill Evans was an American jazz pianist known for his delicate, thoughtful style. On Conversations with Myself he recorded three piano parts, one on top of another, using overdubbing, so he could play with himself. The album won a Grammy Award."
+  },
+  {
+    "id": "jackie-mclean-one-step-beyond",
+    "title": "One Step Beyond",
+    "artist": "Jackie McLean",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jackie McLean was an American alto saxophonist from New York. One Step Beyond features trombonist Grachan Moncur III, vibraphonist Bobby Hutcherson and teenage drummer Tony Williams. It moves past hard bop into freer, more modern sounds."
+  },
+  {
     "id": "bill-evans-trio-waltz-for-debby",
     "title": "Waltz for Debby",
     "artist": "Bill Evans Trio",
@@ -30287,6 +30367,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Nancy Wilson was an American singer from Ohio who moved easily between jazz, pop and R&B. This album pairs her with the band of alto saxophonist Cannonball Adderley. It includes \"Save Your Love for Me\" and mixes vocal songs with instrumental tracks."
+  },
+  {
+    "id": "charles-mingus-tijuana-moods",
+    "title": "Tijuana Moods",
+    "artist": "Charles Mingus",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Charles Mingus was an American jazz bassist and composer known for fiery, passionate music. Tijuana Moods was recorded in 1957 but released five years later. Inspired by a trip to Tijuana, Mexico, it mixes jazz with Latin rhythms, castanets and Spanish-style melodies."
   },
   {
     "id": "miles-davis-someday-my-prince-will-come",
@@ -30609,6 +30699,16 @@ window.DJ_ALBUMS = [
     "history": "Max Roach was an American jazz drummer and a pioneer of bebop. Percussion Bitter Sweet features Eric Dolphy, Booker Little and singer Abbey Lincoln. Like his album We Insist!, it reflects the civil rights movement and African heritage, with powerful drumming and strong melodies."
   },
   {
+    "id": "art-blakey-and-the-jazz-messengers-buhaina-s-delight",
+    "title": "Buhaina's Delight",
+    "artist": "Art Blakey and the Jazz Messengers",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Art Blakey was an American jazz drummer and bandleader whose Muslim name was Abdullah Ibn Buhaina. Buhaina's Delight features a sextet with Freddie Hubbard, Curtis Fuller, Wayne Shorter and Cedar Walton. The three horns give it a fuller, richer sound."
+  },
+  {
     "id": "miles-davis-sketches-of-spain",
     "title": "Sketches of Spain",
     "artist": "Miles Davis",
@@ -30929,6 +31029,16 @@ window.DJ_ALBUMS = [
     "history": "Ornette Coleman was an American saxophonist from Fort Worth, Texas, and a pioneer of free jazz. Change of the Century features his quartet with trumpeter Don Cherry, bassist Charlie Haden and drummer Billy Higgins. The band plays without set chord changes, following each other's melodies freely."
   },
   {
+    "id": "art-blakey-and-the-jazz-messengers-the-big-beat",
+    "title": "The Big Beat",
+    "artist": "Art Blakey and the Jazz Messengers",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Art Blakey was an American jazz drummer whose band the Jazz Messengers trained many young stars. The Big Beat features Lee Morgan, Wayne Shorter and Bobby Timmons. It includes \"Dat Dere\" by Timmons and early pieces by Shorter, who had just joined the band."
+  },
+  {
     "id": "the-dave-brubeck-quartet-time-out",
     "title": "Time Out",
     "artist": "The Dave Brubeck Quartet",
@@ -31167,6 +31277,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cannonball Adderley was an American alto saxophonist from Tampa, Florida. Cannonball Takes Charge is a quartet album recorded for Riverside with pianist Wynton Kelly and bassist Paul Chambers. It shows his warm, bluesy tone on standards like \"If This Isn't Love\" and \"I've Told Ev'ry Little Star\"."
+  },
+  {
+    "id": "cannonball-adderley-the-cannonball-adderley-quintet-in-san-francisco",
+    "title": "The Cannonball Adderley Quintet in San Francisco",
+    "artist": "Cannonball Adderley",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cannonball Adderley was an American alto saxophonist from Florida. This live album was recorded at the Jazz Workshop club in San Francisco with his brother Nat on cornet. It includes \"This Here\" by pianist Bobby Timmons, and its success helped start the soul jazz movement."
   },
   {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
@@ -31579,6 +31699,16 @@ window.DJ_ALBUMS = [
     "history": "Anita O'Day was an American jazz singer from Chicago known for her playful phrasing and rhythmic scat singing. On Anita Sings the Most she is backed by pianist Oscar Peterson and his group. Her fast, inventive versions of standards show why she was one of the great jazz singers."
   },
   {
+    "id": "sonny-rollins-a-night-at-the-village-vanguard",
+    "title": "A Night at the Village Vanguard",
+    "artist": "Sonny Rollins",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sonny Rollins is an American jazz saxophonist from New York. This live album was recorded at the Village Vanguard club with only bass and drums, with no piano, giving him lots of room to improvise. Drummer Elvin Jones plays on several tracks."
+  },
+  {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
     "title": "Ella and Louis",
     "artist": "Ella Fitzgerald & Louis Armstrong",
@@ -31727,6 +31857,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Mel Tormé was an American jazz singer from Chicago, nicknamed \"The Velvet Fog\" for his smooth voice. On this album he sings standards with a ten-piece band arranged by Marty Paich in the cool West Coast style. It includes \"Lulu's Back in Town\"."
+  },
+  {
+    "id": "sonny-rollins-tenor-madness",
+    "title": "Tenor Madness",
+    "artist": "Sonny Rollins",
+    "releaseDate": "1956",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sonny Rollins is an American tenor saxophonist from New York, one of the great improvisers in jazz. Tenor Madness is famous for its title track, the only recorded meeting between Rollins and John Coltrane, who trade solos over a blues. The rest of the album features Rollins with Miles Davis's rhythm section."
   },
   {
     "id": "frank-sinatra-in-the-wee-small-hours",
