@@ -4789,6 +4789,26 @@ window.DJ_ALBUMS = [
     "history": "Taylor Swift's family moved from Pennsylvania to Hendersonville, Tennessee, when she was 14 so she could pursue music. She was the first artist signed to Big Machine Records, and she wrote her debut album's songs while in high school. \"Tim McGraw\" and \"Teardrops on My Guitar\" made her a teen country star."
   },
   {
+    "id": "jojo-the-high-road",
+    "title": "The High Road",
+    "artist": "JoJo",
+    "releaseDate": "2006-10-17",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "JoJo is a singer from Massachusetts who became the youngest solo artist to top a Billboard pop chart at 13 with \"Leave (Get Out).\" The High Road includes \"Too Little Too Late,\" which jumped dramatically up the Billboard Hot 100. She later fought a long legal battle with her label."
+  },
+  {
+    "id": "fergie-the-dutchess",
+    "title": "The Dutchess",
+    "artist": "Fergie",
+    "releaseDate": "2006-09-19",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fergie is a singer from California who was a child actor before joining the Black Eyed Peas. The Dutchess, her solo debut, includes \"London Bridge,\" \"Glamorous\" and \"Big Girls Don't Cry,\" which all went to number one. Its title plays on her nickname."
+  },
+  {
     "id": "justin-timberlake-futuresex-lovesounds",
     "title": "FutureSex/LoveSounds",
     "artist": "Justin Timberlake",
@@ -4797,6 +4817,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "For FutureSex/LoveSounds, Justin Timberlake worked mainly with Timbaland to create a futuristic mix of pop, funk and electronic music inspired by Prince and David Bowie. \"SexyBack,\" \"My Love\" and \"What Goes Around... Comes Around\" all became number one hits."
+  },
+  {
+    "id": "nelly-furtado-loose",
+    "title": "Loose",
+    "artist": "Nelly Furtado",
+    "releaseDate": "2006-06-06",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nelly Furtado is a Canadian singer of Portuguese descent who first became known for \"I'm Like a Bird.\" Loose, produced mostly by Timbaland, switched to a sexy dance-pop sound with \"Promiscuous,\" \"Maneater\" and \"Say It Right.\" It sold over ten million copies."
   },
   {
     "id": "kelly-clarkson-breakaway",
@@ -4819,6 +4849,36 @@ window.DJ_ALBUMS = [
     "history": "Gwen Stefani was the singer of the ska-punk band No Doubt before making her first solo album, a tribute to 1980s pop and dance music. \"Hollaback Girl,\" produced by the Neptunes, became the first song to sell a million digital downloads in the US. Her use of four Japanese dancers called the Harajuku Girls drew criticism."
   },
   {
+    "id": "jesse-mccartney-beautiful-soul",
+    "title": "Beautiful Soul",
+    "artist": "Jesse McCartney",
+    "releaseDate": "2004-09-28",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jesse McCartney is a singer and actor from New York who was in the boy band Dream Street and acted on the soap opera All My Children. Beautiful Soul, his debut solo album, includes the title track, which became a teen pop hit. He also voiced Theodore in the Alvin and the Chipmunks films."
+  },
+  {
+    "id": "natasha-bedingfield-unwritten",
+    "title": "Unwritten",
+    "artist": "Natasha Bedingfield",
+    "releaseDate": "2004-09-06",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Natasha Bedingfield is an English singer-songwriter and the sister of singer Daniel Bedingfield. Unwritten includes \"These Words\" and the title track, which became an inspirational anthem and the theme of the reality show The Hills."
+  },
+  {
+    "id": "ashlee-simpson-autobiography",
+    "title": "Autobiography",
+    "artist": "Ashlee Simpson",
+    "releaseDate": "2004-07-20",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ashlee Simpson is a singer from Texas and the younger sister of Jessica Simpson. Autobiography, her debut album, includes \"Pieces of Me\" and debuted at number one. Her career was shaken by a famous lip-syncing mistake on Saturday Night Live."
+  },
+  {
     "id": "annie-anniemal",
     "title": "Anniemal",
     "artist": "Annie",
@@ -4827,6 +4887,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Annie is Anne Lilia Berge Strand from Bergen, Norway. Her debut album Anniemal, made with producers Richard X and Röyksopp, includes \"Heartbeat\" and \"Chewing Gum.\" It became a favorite of music critics and helped inspire a wave of smart, independent dance-pop in the 2000s."
+  },
+  {
+    "id": "mandy-moore-coverage",
+    "title": "Coverage",
+    "artist": "Mandy Moore",
+    "releaseDate": "2003-10-21",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mandy Moore is a singer and actress from Florida who became a teen pop star with \"Candy.\" Coverage is an album of covers of 1970s and 1980s songs by artists like Joni Mitchell, Elton John and Carole King. She later starred in the TV series This Is Us."
+  },
+  {
+    "id": "hilary-duff-metamorphosis",
+    "title": "Metamorphosis",
+    "artist": "Hilary Duff",
+    "releaseDate": "2003-08-26",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hilary Duff became famous as the star of the Disney Channel series Lizzie McGuire. Metamorphosis, her first studio album, includes \"So Yesterday\" and \"Come Clean,\" which became the theme of the reality show Laguna Beach. It debuted at number one on the Billboard 200."
   },
   {
     "id": "justin-timberlake-justified",
@@ -5069,6 +5149,16 @@ window.DJ_ALBUMS = [
     "history": "After a decade with Eurythmics, Annie Lennox made her first solo album, Diva, after the stillbirth of her first child. It includes \"Why,\" a delicate ballad about miscommunication, and \"Walking on Broken Glass.\" The cover shows her in elaborate costume and makeup."
   },
   {
+    "id": "ace-of-base-happy-nation",
+    "title": "Happy Nation",
+    "artist": "Ace of Base",
+    "releaseDate": "1992",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ace of Base are a group from Gothenburg, Sweden, formed by siblings and a friend. Happy Nation, released in America as The Sign, mixes pop with reggae rhythms. It includes \"All That She Wants\" and \"The Sign,\" and became one of the best-selling debut albums ever."
+  },
+  {
     "id": "michael-jackson-dangerous",
     "title": "Dangerous",
     "artist": "Michael Jackson",
@@ -5159,6 +5249,26 @@ window.DJ_ALBUMS = [
     "history": "The Go-Betweens were formed in Brisbane, Australia, by songwriters Robert Forster and Grant McLennan. 16 Lovers Lane is their most melodic album, with gentle love songs like \"Streets of Your Town.\" Despite critical acclaim, it did not sell well and the band split soon after. A bridge in Brisbane was later named after them."
   },
   {
+    "id": "paula-abdul-forever-your-girl",
+    "title": "Forever Your Girl",
+    "artist": "Paula Abdul",
+    "releaseDate": "1988-06-13",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paula Abdul was a cheerleader for the Los Angeles Lakers and a choreographer for Janet Jackson before becoming a singer. Forever Your Girl produced four number one hits, including \"Straight Up\" and \"Cold Hearted.\" She later became a judge on American Idol."
+  },
+  {
+    "id": "erasure-the-innocents",
+    "title": "The Innocents",
+    "artist": "Erasure",
+    "releaseDate": "1988-04-11",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Erasure are the duo of Vince Clarke, who also co-founded Depeche Mode and Yazoo, and singer Andy Bell. The Innocents includes \"A Little Respect\" and \"Chains of Love,\" and reached number one in the UK. Andy Bell was one of the first openly gay pop stars of the era."
+  },
+  {
     "id": "george-michael-faith",
     "title": "Faith",
     "artist": "George Michael",
@@ -5197,6 +5307,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Tango in the Night began as a Lindsey Buckingham solo project before becoming a Fleetwood Mac album, recorded largely in his home studio. Christine McVie's \"Everywhere\" and \"Little Lies\" became hits. The band was in turmoil, and Buckingham quit shortly before the tour."
+  },
+  {
+    "id": "tiffany-tiffany",
+    "title": "Tiffany",
+    "artist": "Tiffany",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tiffany Darwish is a singer from California who became famous as a teenager by performing in shopping malls across America. Her debut album includes her cover of Tommy James's \"I Think We're Alone Now\" and \"Could've Been,\" both number one hits."
+  },
+  {
+    "id": "belinda-carlisle-heaven-on-earth",
+    "title": "Heaven on Earth",
+    "artist": "Belinda Carlisle",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Belinda Carlisle was the singer of the Go-Go's, the first all-female band who wrote and played their own songs to top the Billboard album chart. Heaven on Earth, her second solo album, includes \"Heaven Is a Place on Earth,\" a worldwide number one."
+  },
+  {
+    "id": "bananarama-wow",
+    "title": "Wow!",
+    "artist": "Bananarama",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Bananarama are a London group formed by Sara Dallin, Keren Woodward and Siobhan Fahey. Wow!, produced by the hit-making team Stock Aitken Waterman, includes \"I Heard a Rumour\" and \"Love in the First Degree.\" They became one of the most successful girl groups ever."
   },
   {
     "id": "xtc-skylarking",
@@ -5399,6 +5539,16 @@ window.DJ_ALBUMS = [
     "history": "Cyndi Lauper grew up in Queens, New York, and was known for her colorful thrift-store style and unusual voice. \"Girls Just Want to Have Fun\" was originally written by Robert Hazard from a man's point of view; Lauper rewrote it as a feminist anthem about women's freedom. She became the first woman to have four top-five hits from a debut album."
   },
   {
+    "id": "culture-club-colour-by-numbers",
+    "title": "Colour by Numbers",
+    "artist": "Culture Club",
+    "releaseDate": "1983-10-10",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Culture Club are a London band led by Boy George, famous for his androgynous style and soulful voice. Colour by Numbers includes \"Karma Chameleon,\" a number one in the UK and US, and \"Church of the Poison Mind.\" It sold millions worldwide."
+  },
+  {
     "id": "lewis-l-amour",
     "title": "L'Amour",
     "artist": "Lewis",
@@ -5477,6 +5627,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Japan were a British band led by David Sylvian, known for elegant, androgynous style. Tin Drum, influenced by Chinese music and culture, uses unusual rhythms and fretless bass by Mick Karn. \"Ghosts,\" a sparse, haunting song, became their biggest hit. The band broke up soon after."
+  },
+  {
+    "id": "kim-wilde-kim-wilde",
+    "title": "Kim Wilde",
+    "artist": "Kim Wilde",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Kim Wilde is an English singer, the daughter of 1950s rock and roll singer Marty Wilde. Her debut album includes \"Kids in America,\" written by her father and brother Ricki. The song became a new wave classic covered by many bands."
   },
   {
     "id": "miki-matsubara-pocket-park",
