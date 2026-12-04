@@ -11339,6 +11339,16 @@ window.DJ_ALBUMS = [
     "history": "Azealia Banks is a rapper from Harlem, New York, who became famous with her 2011 single \"212\". Her debut album was delayed for years by label problems and finally released by surprise. It mixes rap with house, electronic dance music, garage and Latin sounds, and was praised by critics."
   },
   {
+    "id": "lecrae-anomaly",
+    "title": "Anomaly",
+    "artist": "Lecrae",
+    "releaseDate": "2014",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lecrae is an American Christian rapper from Houston who co-founded the label Reach Records. Anomaly mixes faith with songs about race, temptation and everyday struggles, aimed at listeners both inside and outside the church. It debuted at number one on the Billboard 200, a first for a Christian hip-hop album."
+  },
+  {
     "id": "drake-nothing-was-the-same",
     "title": "Nothing Was the Same",
     "artist": "Drake",
@@ -11989,6 +11999,26 @@ window.DJ_ALBUMS = [
     "history": "Mike Jones is a rapper from Houston, Texas, famous for repeating his own name and giving out his real phone number in his songs. Who Is Mike Jones? includes \"Still Tippin'\" with Slim Thug and Paul Wall and \"Back Then\". It went platinum during the Houston rap boom."
   },
   {
+    "id": "bun-b-trill",
+    "title": "Trill",
+    "artist": "Bun B",
+    "releaseDate": "2005",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bun B is an American rapper from Port Arthur, Texas, one half of the influential Southern duo UGK with Pimp C. He recorded Trill, his first solo album, while Pimp C was in prison. It features many big Southern and East Coast rappers and became a top-ten album, showing how much respect Bun B had earned."
+  },
+  {
+    "id": "sean-price-monkey-barz",
+    "title": "Monkey Barz",
+    "artist": "Sean Price",
+    "releaseDate": "2005",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sean Price was an American rapper from Brownsville, Brooklyn, who first became known as Ruck in the duo Heltah Skeltah and the Boot Camp Clik. Monkey Barz was his first solo album, released on Duck Down. It is known for its gritty boom-bap beats and his funny, brutal, self-mocking rhymes."
+  },
+  {
     "id": "mf-doom-mm-food",
     "title": "MM..Food",
     "artist": "MF DOOM",
@@ -12429,6 +12459,36 @@ window.DJ_ALBUMS = [
     "history": "Masta Ace is a rapper from Brooklyn who was a member of the Juice Crew and rapped on \"The Symphony\". Disposable Arts is a concept album about a man released from prison who enrolls in an arts school. Its story, skits and clever lyrics made it one of the most loved underground rap albums."
   },
   {
+    "id": "kardinal-offishall-quest-for-fire-firestarter-vol-1",
+    "title": "Quest for Fire: Firestarter, Vol. 1",
+    "artist": "Kardinal Offishall",
+    "releaseDate": "2001",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kardinal Offishall is a Canadian rapper and producer from Toronto, the son of Jamaican parents, who mixes hip-hop with dancehall and reggae. Quest for Fire was his first major-label album and includes \"BaKardi Slang\", which taught listeners Toronto slang and helped put the city's hip-hop scene on the map."
+  },
+  {
+    "id": "j-live-the-best-part",
+    "title": "The Best Part",
+    "artist": "J-Live",
+    "releaseDate": "2001",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "J-Live is an American rapper and DJ from New York who worked as a schoolteacher while building his music career. The Best Part was recorded in the late 1990s, with producers including DJ Premier and Pete Rock, but label problems delayed it for years. It became an underground classic of thoughtful, jazzy hip-hop."
+  },
+  {
+    "id": "saul-williams-amethyst-rock-star",
+    "title": "Amethyst Rock Star",
+    "artist": "Saul Williams",
+    "releaseDate": "2001",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Saul Williams is an American poet, rapper and actor from New York who starred in the 1998 film Slam. Amethyst Rock Star was his debut album, produced by Rick Rubin. It mixes slam poetry, hip-hop, rock guitars and strings, with fierce, fast spoken words about race, spirit and society."
+  },
+  {
     "id": "outkast-stankonia",
     "title": "Stankonia",
     "artist": "OutKast",
@@ -12607,6 +12667,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ja Rule is a rapper from Queens, New York, known for his gravelly voice and his mix of hard rap with pop and R&B hooks. Rule 3:36 reached number one in the US and includes \"Between Me and You\" with Christina Milian and \"Put It on Me\". It sold millions."
+  },
+  {
+    "id": "black-rob-life-story",
+    "title": "Life Story",
+    "artist": "Black Rob",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Black Rob was an American rapper from Harlem, New York, who signed to Sean Combs's label Bad Boy Records. Life Story was his debut album and includes \"Whoa!\", a hit single built around his excited catchphrase, which became one of the label's best-known songs of the time. The album went platinum."
   },
   {
     "id": "dr-dre-2001",
@@ -12949,6 +13019,16 @@ window.DJ_ALBUMS = [
     "history": "IAM are a hip-hop group from Marseille, France, led by rappers Akhenaton and Shurik'n, who use imagery from ancient Egypt and Asian films. L'École du micro d'argent sold over a million copies and is often called the greatest French rap album. It includes \"Petit frère\" and \"Demain, c'est loin\"."
   },
   {
+    "id": "rakim-the-18th-letter",
+    "title": "The 18th Letter",
+    "artist": "Rakim",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rakim is an American rapper from Long Island, New York, half of the legendary duo Eric B. & Rakim, and often named one of the greatest rappers ever. The 18th Letter was his first solo album, released years after the duo split. Its title refers to R, the 18th letter of the alphabet and the first letter of his name."
+  },
+  {
     "id": "mobb-deep-hell-on-earth",
     "title": "Hell on Earth",
     "artist": "Mobb Deep",
@@ -13107,6 +13187,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Sadat X is a rapper from New Rochelle, New York, and a member of Brand Nubian, known for his nasal, playful voice and witty rhymes. His solo debut Wild Cowboys features beats from top New York producers like Pete Rock and Diamond D. It is a favorite of fans of 1990s East Coast rap."
+  },
+  {
+    "id": "ras-kass-soul-on-ice",
+    "title": "Soul on Ice",
+    "artist": "Ras Kass",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ras Kass is an American rapper from Carson, California, admired for dense, complicated lyrics full of history and politics. Soul on Ice was his debut album and borrows its title from Eldridge Cleaver's 1968 book. Its long song \"Nature of the Threat\" retells world history from his own angle and became famous among lyric fans."
   },
   {
     "id": "the-pharcyde-labcabincalifornia",
