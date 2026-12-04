@@ -9429,6 +9429,16 @@ window.DJ_ALBUMS = [
     "history": "Sinéad O'Connor was an Irish singer known for her shaved head and outspoken views. Her second album includes her version of Prince's \"Nothing Compares 2 U\", with a famous video of her face in close-up as she cries. It topped charts worldwide, and she later became famous for protesting against abuse in the Catholic Church."
   },
   {
+    "id": "pet-shop-boys-behaviour",
+    "title": "Behaviour",
+    "artist": "Pet Shop Boys",
+    "releaseDate": "1990",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pet Shop Boys are an English synth-pop duo from London, made up of Neil Tennant and Chris Lowe. Behaviour is quieter, warmer and more reflective than their earlier hits, produced with Harold Faltermeyer. It includes \"Being Boring\", a moving song about growing up and losing friends, often called their best song."
+  },
+  {
     "id": "the-blue-nile-hats",
     "title": "Hats",
     "artist": "The Blue Nile",
@@ -9657,6 +9667,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Brother Beyond were an English pop band from London. Get Even includes \"The Harder I Try\", produced by Stock Aitken Waterman after the band won an auction for their services, which became a big hit in Britain. Their polished dance-pop made them teen favorites in the late 1980s."
+  },
+  {
+    "id": "prefab-sprout-from-langley-park-to-memphis",
+    "title": "From Langley Park to Memphis",
+    "artist": "Prefab Sprout",
+    "releaseDate": "1988",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Prefab Sprout are an English pop band from County Durham, led by songwriter Paddy McAloon. From Langley Park to Memphis is a polished, ambitious pop album with guests including Stevie Wonder and Pete Townshend. It includes \"The King of Rock 'n' Roll\", their biggest British hit."
   },
   {
     "id": "george-michael-faith",
@@ -10319,6 +10339,26 @@ window.DJ_ALBUMS = [
     "history": "Nena were a German band led by singer Gabriele Kerner, known as Nena. Their debut includes \"99 Luftballons\", about balloons that are mistaken for an enemy attack and start a war. It became a worldwide hit during the Cold War, and an English version, \"99 Red Balloons\", reached number one in the UK."
   },
   {
+    "id": "tears-for-fears-the-hurting",
+    "title": "The Hurting",
+    "artist": "Tears for Fears",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tears for Fears are an English pop duo from Bath, made up of Roland Orzabal and Curt Smith. The Hurting was their debut album, inspired by primal therapy and dealing with childhood pain. It includes \"Mad World\", \"Pale Shelter\" and \"Change\" and reached number one in Britain."
+  },
+  {
+    "id": "duran-duran-seven-and-the-ragged-tiger",
+    "title": "Seven and the Ragged Tiger",
+    "artist": "Duran Duran",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Duran Duran are an English pop band from Birmingham, famous for their stylish music videos and the New Romantic look. Seven and the Ragged Tiger was their third album and includes \"The Reflex\", which reached number one in both Britain and America, and \"Union of the Snake\"."
+  },
+  {
     "id": "michael-jackson-thriller",
     "title": "Thriller",
     "artist": "Michael Jackson",
@@ -10447,6 +10487,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Michael McDonald is an American singer and keyboardist from St. Louis, known for his soulful voice, who sang with the Doobie Brothers. If That's What It Takes, his first solo album, includes \"I Keep Forgettin' (Every Time You're Near)\", which was later sampled in Warren G and Nate Dogg's \"Regulate\"."
+  },
+  {
+    "id": "billy-joel-the-nylon-curtain",
+    "title": "The Nylon Curtain",
+    "artist": "Billy Joel",
+    "releaseDate": "1982",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Billy Joel is an American singer and songwriter from New York. The Nylon Curtain is his most ambitious and Beatles-influenced album, with songs about the struggles of working-class America. It includes \"Allentown\", about a declining steel town, and \"Goodnight Saigon\", about the Vietnam War."
+  },
+  {
+    "id": "fleetwood-mac-mirage",
+    "title": "Mirage",
+    "artist": "Fleetwood Mac",
+    "releaseDate": "1982",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fleetwood Mac are a British-American rock band who became one of the biggest pop acts of the 1970s. Mirage followed the experimental Tusk with a smoother, more radio-friendly sound. It includes Stevie Nicks's \"Gypsy\" and Christine McVie's \"Hold Me\", and reached number one in America."
   },
   {
     "id": "japan-tin-drum",
@@ -10629,6 +10689,16 @@ window.DJ_ALBUMS = [
     "history": "Sheena Easton is a Scottish singer from Bellshill who became famous after a BBC documentary followed her attempt to break into the music business. Take My Time, her debut album, includes \"Modern Girl\" and \"Morning Train (Nine to Five)\", which became a number-one hit in America. She later sang the James Bond theme \"For Your Eyes Only\"."
   },
   {
+    "id": "abba-the-visitors",
+    "title": "The Visitors",
+    "artist": "ABBA",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "ABBA were a Swedish pop group from Stockholm, one of the best-selling acts in history. The Visitors was their last album before their long break, made as both couples in the band had divorced. It is darker and more serious than their earlier hits, with songs like \"One of Us\" and \"When All Is Said and Done\"."
+  },
+  {
     "id": "miki-matsubara-pocket-park",
     "title": "Pocket Park",
     "artist": "Miki Matsubara",
@@ -10657,6 +10727,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Air Supply are a soft rock duo formed in Melbourne, Australia, by singer Russell Hitchcock and songwriter Graham Russell. Lost in Love includes its title track, \"All Out of Love\" and \"Every Woman in the World\", all big hits in the US. Their romantic ballads made them stars of soft rock."
+  },
+  {
+    "id": "peter-gabriel-peter-gabriel-melt",
+    "title": "Peter Gabriel (Melt)",
+    "artist": "Peter Gabriel",
+    "releaseDate": "1980",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Peter Gabriel is an English singer and songwriter who first became famous with Genesis. His third self-titled album, nicknamed Melt for its cover, is dark and experimental, and he banned cymbals from its drums. It includes \"Games Without Frontiers\" and \"Biko\", a protest song about the South African activist Steve Biko."
   },
   {
     "id": "michael-jackson-off-the-wall",
@@ -10757,6 +10837,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Exile are an American band from Kentucky who started as a rock and pop group and later became a country act. Mixed Emotions includes \"Kiss You All Over\", a steamy soft-rock song written by Mike Chapman and Nicky Chinn, which became a number-one hit in America. In the 1980s they had many country hits."
+  },
+  {
+    "id": "billy-joel-52nd-street",
+    "title": "52nd Street",
+    "artist": "Billy Joel",
+    "releaseDate": "1978",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Billy Joel is an American singer, pianist and songwriter from Long Island, New York, known as the Piano Man. 52nd Street, named after a street famous for its jazz clubs, mixes pop with jazzy touches and includes \"My Life\", \"Big Shot\" and \"Honesty\". It won the Grammy for Album of the Year."
   },
   {
     "id": "billy-joel-the-stranger",
@@ -10889,6 +10979,26 @@ window.DJ_ALBUMS = [
     "history": "Captain & Tennille were an American married duo of keyboardist Daryl Dragon, who always wore a captain's hat, and singer Toni Tennille. The title track of their debut, written by Neil Sedaka, was the best-selling US single of 1975 and won the Grammy for Record of the Year."
   },
   {
+    "id": "bee-gees-main-course",
+    "title": "Main Course",
+    "artist": "Bee Gees",
+    "releaseDate": "1975",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Bee Gees were a pop group of brothers Barry, Robin and Maurice Gibb, born on the Isle of Man and raised partly in Australia. Main Course marked their move to R&B and disco, with Barry's famous falsetto appearing for the first time. It includes \"Jive Talkin'\" and \"Nights on Broadway\" and relaunched their career."
+  },
+  {
+    "id": "elton-john-captain-fantastic-and-the-brown-dirt-cowboy",
+    "title": "Captain Fantastic and the Brown Dirt Cowboy",
+    "artist": "Elton John",
+    "releaseDate": "1975",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Elton John is an English singer and pianist. Captain Fantastic and the Brown Dirt Cowboy is an autobiographical album about the early years of his partnership with lyricist Bernie Taupin. It includes \"Someone Saved My Life Tonight\" and was the first album ever to debut at number one on the Billboard 200."
+  },
+  {
     "id": "sparks-kimono-my-house",
     "title": "Kimono My House",
     "artist": "Sparks",
@@ -10957,6 +11067,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Yumi Arai, later known as Yumi Matsutoya or Yuming, is a Japanese singer-songwriter who began writing songs as a teenager. Her debut Hikōki-gumo was backed by the band Tin Pan Alley with Haruomi Hosono. Its title song, about a friend who died young, was later used in Studio Ghibli's film The Wind Rises."
+  },
+  {
+    "id": "daryl-hall-and-john-oates-abandoned-luncheonette",
+    "title": "Abandoned Luncheonette",
+    "artist": "Daryl Hall & John Oates",
+    "releaseDate": "1973",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Daryl Hall and John Oates are an American pop and soul duo from Philadelphia, the best-selling duo in music history. Abandoned Luncheonette was their second album and mixes folk, soul and pop. It includes \"She's Gone\", a slow, heartbroken ballad that later became a hit and one of their most loved songs."
   },
   {
     "id": "carpenters-a-song-for-you",
@@ -11127,6 +11247,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Michel Polnareff is a French singer, pianist and composer, trained in classical music, famous for his white glasses. Polnareff's mixes French pop with orchestral arrangements, rock and classical piano. He was one of the most inventive French pop stars of the late 1960s and 1970s."
+  },
+  {
+    "id": "elton-john-madman-across-the-water",
+    "title": "Madman Across the Water",
+    "artist": "Elton John",
+    "releaseDate": "1971",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Elton John is an English singer, pianist and composer who wrote his songs with lyricist Bernie Taupin. Madman Across the Water has rich orchestral arrangements by Paul Buckmaster and includes \"Tiny Dancer\" and \"Levon\". It sold modestly at first but is now seen as one of his finest albums."
   },
   {
     "id": "emitt-rhodes-emitt-rhodes",
