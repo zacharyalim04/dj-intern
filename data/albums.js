@@ -53016,7 +53016,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Ricky Martin is a Puerto Rican singer and actor, formerly a member of the boy band Menudo. Sound Loaded was his second English-language album after the huge success of \"Livin' la Vida Loca\". It includes \"She Bangs\" and \"Nobody Wants to Be Lonely\", a duet with Christina Aguilera."
+    "history": "Ricky Martin is a Puerto Rican singer and actor, formerly a member of the boy band Menudo. Sound Loaded was his second English-language album after the huge success of \"Livin' la Vida Loca\". It includes \"She Bangs\", whose energetic video was nominated for awards, and \"Loaded\"."
   },
   {
     "id": "gustavo-cerati-bocanada",
@@ -53146,7 +53146,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "mega",
     "addedOn": "2026-12-04",
-    "history": "Santana is a band led by Mexican-American guitarist Carlos Santana. Supernatural was a huge comeback album with guest singers like Rob Thomas, Lauryn Hill and Eric Clapton. It includes \"Smooth\" and \"Maria Maria\" and won nine Grammy Awards, including Album of the Year."
+    "history": "Santana is a band led by Mexican-American guitarist Carlos Santana. Supernatural was a huge comeback album with guest singers like Rob Thomas, Lauryn Hill and Eric Clapton. It includes \"Smooth\" and \"Maria Maria\" and won eight Grammy Awards in one night, including Album of the Year."
   },
   {
     "id": "marc-anthony-marc-anthony",
