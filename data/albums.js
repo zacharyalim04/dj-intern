@@ -9379,6 +9379,16 @@ window.DJ_ALBUMS = [
     "history": "Keyboardist DOMi Louna grew up in France and studied at Berklee, and drummer JD Beck grew up in Dallas; they met at a music trade show as teenagers. Their debut, NOT TiGHT, was released on Anderson .Paak's label and features guests like Herbie Hancock and Thundercat. Their technical, playful style earned Grammy nominations, including Best New Artist."
   },
   {
+    "id": "cecile-mclorin-salvant-ghost-song",
+    "title": "Ghost Song",
+    "artist": "Cécile McLorin Salvant",
+    "releaseDate": "2022-03-04",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cécile McLorin Salvant is a jazz singer from Miami, of Haitian and French heritage, who has won several Grammys. Ghost Song mixes jazz standards with folk songs and a cover of Kate Bush's \"Wuthering Heights.\" It is about longing and loss."
+  },
+  {
     "id": "mary-halvorson-amaryllis",
     "title": "Amaryllis",
     "artist": "Mary Halvorson",
@@ -9499,6 +9509,26 @@ window.DJ_ALBUMS = [
     "history": "Joel Ross is a vibraphone player from Chicago, who grew up playing in church. KingMaker, his debut album on Blue Note, features his band Good Vibes, with saxophonist Immanuel Wilkins. Critics praised him as one of the most exciting young jazz musicians."
   },
   {
+    "id": "christian-scott-atunde-adjuah-ancestral-recall",
+    "title": "Ancestral Recall",
+    "artist": "Christian Scott aTunde Adjuah",
+    "releaseDate": "2019-03-22",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Christian Scott aTunde Adjuah is a trumpeter from New Orleans whose family includes Mardi Gras Indian chiefs. Ancestral Recall mixes jazz with West African and Caribbean rhythms and hip-hop. He calls his music \"stretch music\" because it stretches jazz into other styles."
+  },
+  {
+    "id": "theon-cross-fyah",
+    "title": "Fyah",
+    "artist": "Theon Cross",
+    "releaseDate": "2019",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Theon Cross is a tuba player from London who played in Sons of Kemet. Fyah, his debut album, uses the tuba as the bass line for a mix of jazz, grime, dub and Caribbean music. Nubya Garcia plays saxophone on it."
+  },
+  {
     "id": "makaya-mccraven-universal-beings",
     "title": "Universal Beings",
     "artist": "Makaya McCraven",
@@ -9507,6 +9537,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Drummer Makaya McCraven is known as a \"beat scientist.\" He records long live improvisations, then edits and loops them like a hip-hop producer. Universal Beings captures sessions in Chicago, New York, London and Los Angeles with musicians including harpist Brandee Younger and saxophonist Nubya Garcia, mapping the new jazz scenes of those cities."
+  },
+  {
+    "id": "ambrose-akinmusire-origami-harvest",
+    "title": "Origami Harvest",
+    "artist": "Ambrose Akinmusire",
+    "releaseDate": "2018-10-12",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Origami Harvest is trumpeter Ambrose Akinmusire's ambitious album mixing jazz with a classical string quartet, the Mivos Quartet, and rapper Kool A.D. of Das Racist. It deals with race, violence and contrasts in American life."
   },
   {
     "id": "sons-of-kemet-your-queen-is-a-reptile",
@@ -9569,6 +9609,16 @@ window.DJ_ALBUMS = [
     "history": "Jacob Collier grew up in London, where his mother was a violinist and teacher. He became famous for YouTube videos where he sang and played every part himself in split-screen. In My Room was recorded entirely in his bedroom, and his complex vocal harmonies won him two Grammys for arrangements on the album."
   },
   {
+    "id": "esperanza-spalding-emily-s-d-evolution",
+    "title": "Emily's D+Evolution",
+    "artist": "Esperanza Spalding",
+    "releaseDate": "2016-03-04",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Esperanza Spalding is a bassist and singer from Portland, Oregon, who won the Grammy for Best New Artist in 2011, beating Justin Bieber. Emily's D+Evolution, named after her middle name, mixes jazz with prog rock and funk. She performed it as a theatrical show."
+  },
+  {
     "id": "kamasi-washington-the-epic",
     "title": "The Epic",
     "artist": "Kamasi Washington",
@@ -9597,6 +9647,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Makaya McCraven is a drummer and producer born in Paris and raised in Massachusetts. In the Moment was made by recording dozens of improvised live shows in Chicago and editing them into tracks like a hip-hop producer. He calls himself a \"beat scientist.\""
+  },
+  {
+    "id": "tigran-hamasyan-mockroot",
+    "title": "Mockroot",
+    "artist": "Tigran Hamasyan",
+    "releaseDate": "2015",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tigran Hamasyan is a jazz pianist from Gyumri, Armenia, who won the Thelonious Monk Piano Competition in 2006. Mockroot mixes Armenian folk songs with jazz, electronic sounds and complex rhythms inspired by metal bands like Meshuggah. It was released on Nonesuch."
   },
   {
     "id": "tony-bennett-and-lady-gaga-cheek-to-cheek",
@@ -9667,6 +9727,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Tigran Hamasyan is an Armenian pianist who won the Thelonious Monk International Jazz Piano Competition in 2006. Shadow Theater combines jazz with Armenian folk melodies, electronic textures and progressive metal influences. His mixture of genres has won fans beyond jazz."
+  },
+  {
+    "id": "vijay-iyer-accelerando",
+    "title": "Accelerando",
+    "artist": "Vijay Iyer",
+    "releaseDate": "2012-03-13",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Vijay Iyer is a pianist from New York, born to Indian immigrant parents, who also has a PhD in music and physics. Accelerando, with his trio, includes covers of Michael Jackson and Heatwave alongside his own songs. It was named jazz album of the year by several magazines."
   },
   {
     "id": "robert-glasper-experiment-black-radio",
