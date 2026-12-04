@@ -11349,6 +11349,16 @@ window.DJ_ALBUMS = [
     "history": "Jordan Rakei is a singer and producer born in New Zealand who grew up in Australia and moved to London. Origin, released on Ninja Tune, mixes soul with jazz and electronic beats. Its songs explore technology and the future, inspired partly by the TV series Black Mirror."
   },
   {
+    "id": "sir-chasing-summer",
+    "title": "Chasing Summer",
+    "artist": "SiR",
+    "releaseDate": "2019",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "SiR is a singer from Inglewood, California, signed to Top Dawg Entertainment, the label of Kendrick Lamar. Chasing Summer is laid-back, jazzy R&B about love and growing up. It features Kendrick Lamar, Jill Scott and Lil Wayne, and it was nominated for a Grammy."
+  },
+  {
     "id": "georgia-anne-muldrow-overload",
     "title": "Overload",
     "artist": "Georgia Anne Muldrow",
@@ -11669,6 +11679,26 @@ window.DJ_ALBUMS = [
     "history": "Brandon Paak Anderson grew up in Oxnard, California, with a Korean mother and an African American father who went to prison when he was a child. Before fame, he was homeless for a time with his wife and son. On Malibu, he sings and drums over soul, funk and hip-hop. The album made him a star and earned a Grammy nomination for Best Urban Contemporary Album."
   },
   {
+    "id": "dvsn-sept-5th",
+    "title": "Sept. 5th",
+    "artist": "dvsn",
+    "releaseDate": "2016",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "dvsn are a Toronto duo of singer Daniel Daley and producer Nineteen85, signed to OVO Sound. Their debut, named after its release date, is slow, sensual R&B influenced by gospel and 90s slow jams. Songs like \"Hallucinations\" made them popular with R&B fans."
+  },
+  {
+    "id": "6lack-free-6lack",
+    "title": "Free 6lack",
+    "artist": "6lack",
+    "releaseDate": "2016",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "6lack is Ricardo Valdez Valentine, a singer and rapper from Atlanta. His debut album, written after a difficult time in a bad record deal and a relationship, mixes R&B with dark, minimal trap beats. \"Prblms\" became a hit, and the album was nominated for a Grammy."
+  },
+  {
     "id": "bryson-tiller-t-r-a-p-s-o-u-l",
     "title": "T R A P S O U L",
     "artist": "Bryson Tiller",
@@ -11737,6 +11767,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Tinashe was a child actor and member of the girl group the Stunners before releasing mixtapes she recorded in her bedroom. Aquarius, her major-label debut, includes \"2 On,\" with ScHoolboy Q, which became a hit. Her atmospheric, dancer's R&B earned her a devoted following."
+  },
+  {
+    "id": "partynextdoor-partynextdoor-two",
+    "title": "PartyNextDoor Two",
+    "artist": "PartyNextDoor",
+    "releaseDate": "2014",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "PartyNextDoor is Jahron Brathwaite, a singer and producer from Mississauga, Canada, signed to Drake's OVO Sound label. His second album is moody, late-night R&B with dark, minimal beats. Songs like \"Recognize\", with Drake, made him a leading voice of Toronto R&B."
   },
   {
     "id": "beyonce-beyonce",
@@ -11917,6 +11957,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ledisi is a singer from New Orleans who grew up in Oakland. Lost & Found was her first album for Verve after years of independent releases. Its mix of soul, jazz and gospel earned her Grammy nominations, including Best New Artist, and her powerful voice made her a favorite of soul fans."
+  },
+  {
+    "id": "the-dream-love-hate",
+    "title": "Love Hate",
+    "artist": "The-Dream",
+    "releaseDate": "2007",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The-Dream is Terius Nash, a songwriter from Atlanta who co-wrote Rihanna's \"Umbrella\" and Beyoncé's \"Single Ladies\". His solo debut, made with producer Tricky Stewart, includes \"Shawty Is a 10\" and \"Falsetto\". Critics praised its sleek, synth-heavy R&B and catchy hooks."
   },
   {
     "id": "amy-winehouse-back-to-black",
@@ -12289,6 +12339,16 @@ window.DJ_ALBUMS = [
     "history": "Joe Thomas is a singer and songwriter from Georgia who began singing in his father's church. My Name Is Joe was his biggest album, selling millions. It includes \"I Wanna Know\", which became one of the longest-charting songs on the Billboard Hot 100, and \"Stutter\", a number one with rapper Mystikal."
   },
   {
+    "id": "carl-thomas-emotional",
+    "title": "Emotional",
+    "artist": "Carl Thomas",
+    "releaseDate": "2000",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Carl Thomas is a singer from Aurora, Illinois, signed to Bad Boy Records. His debut includes \"I Wish\", about an unfaithful lover, which topped the R&B chart, and the title track. His soulful voice made it a platinum album and a neo-soul favorite."
+  },
+  {
     "id": "meshell-ndegeocello-bitter",
     "title": "Bitter",
     "artist": "Meshell Ndegeocello",
@@ -12389,6 +12449,16 @@ window.DJ_ALBUMS = [
     "history": "Brian McKnight is a singer and multi-instrumentalist from Buffalo, New York. Anytime is full of smooth, romantic ballads, with his falsetto and piano. Its title track became a hit, and the album went platinum. He became one of the leading R&B balladeers of the 1990s."
   },
   {
+    "id": "next-rated-next",
+    "title": "Rated Next",
+    "artist": "Next",
+    "releaseDate": "1997",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Next were a vocal group from Minneapolis. Their debut album includes \"Too Close\", a sensual song that topped the US chart and was the biggest hit of 1998 in America. It was co-produced by KayGee of Naughty by Nature."
+  },
+  {
     "id": "ginuwine-ginuwine-the-bachelor",
     "title": "Ginuwine...the Bachelor",
     "artist": "Ginuwine",
@@ -12449,6 +12519,16 @@ window.DJ_ALBUMS = [
     "history": "Dru Hill were a vocal group from Baltimore whose lead singer, Sisqó, later had a solo hit with \"Thong Song\". Their debut includes \"Tell Me\" and \"In My Bed\", both number-one R&B hits. Their smooth harmonies and choreography made them one of the leading R&B groups of the late 90s."
   },
   {
+    "id": "112-112",
+    "title": "112",
+    "artist": "112",
+    "releaseDate": "1996",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "112 are a vocal group from Atlanta signed to Bad Boy Records. Their debut includes \"Only You\", with the Notorious B.I.G. and Mase, and \"Cupid\", a soft ballad. Their smooth harmonies and hip-hop beats made it a double-platinum hit."
+  },
+  {
     "id": "mariah-carey-daydream",
     "title": "Daydream",
     "artist": "Mariah Carey",
@@ -12467,6 +12547,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "D'Angelo grew up in Richmond, Virginia, the son of a Pentecostal minister, and won the amateur night at the Apollo Theater three times. Brown Sugar, which he wrote and produced largely himself, blends classic soul with hip-hop rhythms. It helped launch the neo-soul movement of the late 1990s."
+  },
+  {
+    "id": "faith-evans-faith",
+    "title": "Faith",
+    "artist": "Faith Evans",
+    "releaseDate": "1995",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Faith Evans is a singer from Newark, New Jersey, who was married to the Notorious B.I.G. Her debut on Bad Boy Records includes \"You Used to Love Me\" and \"Soon as I Get Home\". Its mix of soul and hip-hop beats made it a platinum album, and she later won a Grammy."
   },
   {
     "id": "mary-j-blige-my-life",
@@ -12639,6 +12729,16 @@ window.DJ_ALBUMS = [
     "history": "En Vogue were a vocal group from Oakland of Terry Ellis, Dawn Robinson, Cindy Herron and Maxine Jones. Funky Divas mixed tight harmonies with hip-hop and rock. \"My Lovin' (You're Never Gonna Get It)\" and \"Free Your Mind\", a song against racism, made it a multi-platinum hit."
   },
   {
+    "id": "silk-lose-control",
+    "title": "Lose Control",
+    "artist": "Silk",
+    "releaseDate": "1992",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Silk were a vocal group from Atlanta discovered by Keith Sweat. Their debut includes \"Freak Me\", a slow, sensual song that topped the US chart, and \"Happy Days\". It went double platinum and made them one of the leading R&B groups of the early 90s."
+  },
+  {
     "id": "bell-biv-devoe-poison",
     "title": "Poison",
     "artist": "Bell Biv DeVoe",
@@ -12677,6 +12777,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Soul II Soul are a London collective led by Jazzie B, who started as a sound system playing parties. Club Classics Vol. One, with singer Caron Wheeler, includes \"Back to Life\" and \"Keep On Movin'.\" Its laid-back beat influenced R&B and dance music worldwide."
+  },
+  {
+    "id": "babyface-tender-lover",
+    "title": "Tender Lover",
+    "artist": "Babyface",
+    "releaseDate": "1989",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Babyface is Kenneth Edmonds, a singer and producer from Indianapolis who wrote hits for many artists. Tender Lover, his second solo album, was produced with L.A. Reid. Songs like \"It's No Crime\" and \"Whip Appeal\" made it a double-platinum success."
   },
   {
     "id": "new-edition-heart-break",
@@ -12809,6 +12919,16 @@ window.DJ_ALBUMS = [
     "history": "Lionel Richie had been the singer of the Commodores before going solo. Can't Slow Down includes \"All Night Long (All Night),\" which he performed at the closing ceremony of the 1984 Los Angeles Olympics, and \"Hello,\" with its famous video of a blind sculptor. It won the Grammy for Album of the Year."
   },
   {
+    "id": "debarge-in-a-special-way",
+    "title": "In a Special Way",
+    "artist": "DeBarge",
+    "releaseDate": "1983",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "DeBarge were a family group of brothers and sisters from Grand Rapids, Michigan, signed to Motown. In a Special Way includes \"Time Will Reveal\" and \"Love Me in a Special Way\". El DeBarge's high, sweet voice made the group popular, and their songs have been sampled many times."
+  },
+  {
     "id": "the-gap-band-gap-band-iv",
     "title": "Gap Band IV",
     "artist": "The Gap Band",
@@ -12899,6 +13019,26 @@ window.DJ_ALBUMS = [
     "history": "Zapp are a funk band from Dayton, Ohio, led by Roger Troutman, famous for singing through a talk box, a device that makes voices sound robotic. Their debut album, co-produced by Bootsy Collins, includes \"More Bounce to the Ounce,\" later sampled by many West Coast rappers."
   },
   {
+    "id": "maze-featuring-frankie-beverly-joy-and-pain",
+    "title": "Joy and Pain",
+    "artist": "Maze featuring Frankie Beverly",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Maze were a band from Philadelphia who moved to San Francisco, led by singer Frankie Beverly. Joy and Pain is smooth, warm soul and funk. Its title song and \"Southern Girl\" became classics, especially at Black family reunions and cookouts, where Maze's music is still a favorite."
+  },
+  {
+    "id": "sister-sledge-we-are-family",
+    "title": "We Are Family",
+    "artist": "Sister Sledge",
+    "releaseDate": "1979",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sister Sledge were four sisters from Philadelphia. We Are Family was written and produced by Nile Rodgers and Bernard Edwards of Chic. The title song became an anthem of unity, and \"He's the Greatest Dancer\" and \"Lost in Music\" became disco classics."
+  },
+  {
     "id": "marvin-gaye-here-my-dear",
     "title": "Here, My Dear",
     "artist": "Marvin Gaye",
@@ -12959,6 +13099,26 @@ window.DJ_ALBUMS = [
     "history": "Teddy Pendergrass was the lead singer of Harold Melvin & the Blue Notes before going solo. His self-titled debut on Philadelphia International shows off his powerful baritone. Songs like \"I Don't Love You Anymore\" made him a sex symbol, and his concerts for women only became famous."
   },
   {
+    "id": "the-emotions-rejoice",
+    "title": "Rejoice",
+    "artist": "The Emotions",
+    "releaseDate": "1977",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Emotions were a sister group from Chicago who started as a gospel act. Rejoice was produced by Maurice White of Earth, Wind & Fire. It includes \"Best of My Love\", a joyful disco-soul song that topped the US chart for five weeks and won a Grammy."
+  },
+  {
+    "id": "rose-royce-in-full-bloom",
+    "title": "In Full Bloom",
+    "artist": "Rose Royce",
+    "releaseDate": "1977",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rose Royce were a Los Angeles soul band produced by Norman Whitfield. Their second album, led by singer Gwen Dickey, includes \"Wishing on a Star\" and \"Ooh Boy\". \"Wishing on a Star\" was later covered by many artists and is now seen as a soul classic."
+  },
+  {
     "id": "stevie-wonder-songs-in-the-key-of-life",
     "title": "Songs in the Key of Life",
     "artist": "Stevie Wonder",
@@ -12987,6 +13147,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Leon Ware was a songwriter and producer from Detroit who wrote many of the songs on Marvin Gaye's I Want You, which were first meant for this album. Musical Massage, released by Motown, is a smooth, sensual soul album that flopped but later became a cult favorite."
+  },
+  {
+    "id": "heatwave-too-hot-to-handle",
+    "title": "Too Hot to Handle",
+    "artist": "Heatwave",
+    "releaseDate": "1976",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Heatwave were an international funk band formed in Germany and based in Britain, with songwriter Rod Temperton, who later wrote \"Thriller\" for Michael Jackson. Their debut includes \"Boogie Nights\" and \"Always and Forever\", a slow ballad that became a wedding favorite."
   },
   {
     "id": "parliament-mothership-connection",
@@ -13147,6 +13317,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Meters were a New Orleans band of Art Neville, Leo Nocentelli, George Porter Jr. and Zigaboo Modeliste. They backed many artists and helped invent funk with their loose, syncopated grooves. Rejuvenation includes \"Hey Pocky A-Way\" and \"Just Kissed My Baby\", and its drum breaks have been sampled widely."
+  },
+  {
+    "id": "barry-white-can-t-get-enough",
+    "title": "Can't Get Enough",
+    "artist": "Barry White",
+    "releaseDate": "1974",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Barry White was a singer, songwriter and producer from Los Angeles, famous for his deep, rumbling bass voice. Can't Get Enough, with lush orchestral arrangements by the Love Unlimited Orchestra, includes \"Can't Get Enough of Your Love, Babe\" and \"You're the First, the Last, My Everything\"."
   },
   {
     "id": "marvin-gaye-let-s-get-it-on",
@@ -13349,6 +13529,16 @@ window.DJ_ALBUMS = [
     "history": "The Staple Singers were a family gospel group led by guitarist Roebuck \"Pops\" Staples, with his daughter Mavis singing lead. Recorded for Stax with the Muscle Shoals rhythm section, this album includes \"Respect Yourself\" and \"I'll Take You There\", which reached number one. Its message songs mixed soul with gospel."
   },
   {
+    "id": "billy-paul-360-degrees-of-billy-paul",
+    "title": "360 Degrees of Billy Paul",
+    "artist": "Billy Paul",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Billy Paul was a jazz and soul singer from Philadelphia. 360 Degrees, produced by Gamble and Huff, includes \"Me and Mrs. Jones\", a song about an affair with a married woman, which topped the US chart and won a Grammy. His jazzy, expressive voice set him apart from other Philly soul singers."
+  },
+  {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
     "title": "There's a Riot Goin' On",
     "artist": "Sly and the Family Stone",
@@ -13417,6 +13607,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Stylistics were a Philadelphia group with Russell Thompkins Jr.'s high falsetto. Their debut, produced by Thom Bell with lyricist Linda Creed, includes \"You Are Everything,\" \"Betcha by Golly, Wow\" and \"Stop, Look, Listen (To Your Heart).\" Its lush orchestration became a model for 1970s soul ballads."
+  },
+  {
+    "id": "the-dramatics-whatcha-see-is-whatcha-get",
+    "title": "Whatcha See Is Whatcha Get",
+    "artist": "The Dramatics",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Dramatics were a vocal group from Detroit who signed to Stax Records. Their debut was produced by Tony Hester and includes the title song and \"In the Rain\", a moody ballad with rain sound effects. Its harmonies and orchestral arrangements made it a classic of 70s soul."
   },
   {
     "id": "minnie-riperton-come-to-my-garden",
@@ -13609,6 +13809,16 @@ window.DJ_ALBUMS = [
     "history": "The Four Tops were a Detroit vocal group led by Levi Stubbs, whose passionate, pleading voice made them stars. Reach Out includes \"Reach Out I'll Be There\", written by Holland–Dozier–Holland, which topped charts in the US and UK. It also includes \"Standing in the Shadows of Love\" and \"Bernadette\"."
   },
   {
+    "id": "marvin-gaye-and-tammi-terrell-united",
+    "title": "United",
+    "artist": "Marvin Gaye & Tammi Terrell",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Marvin Gaye and Tammi Terrell were Motown's most famous duet partners. United, their first album together, includes \"Ain't No Mountain High Enough\" and \"Your Precious Love\", written by Ashford & Simpson. Their warm chemistry made them beloved, but Terrell collapsed on stage in 1967 and died of a brain tumor in 1970."
+  },
+  {
     "id": "sam-and-dave-hold-on-i-m-comin",
     "title": "Hold On, I'm Comin'",
     "artist": "Sam & Dave",
@@ -13677,6 +13887,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Impressions were a Chicago vocal group led by Curtis Mayfield, who wrote and produced their songs. The title song of this album uses the image of a train to heaven to speak about hope and the civil rights movement. Martin Luther King Jr. called it an unofficial anthem of the movement, and it has been covered by many artists."
+  },
+  {
+    "id": "martha-and-the-vandellas-dance-party",
+    "title": "Dance Party",
+    "artist": "Martha and the Vandellas",
+    "releaseDate": "1965",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Martha and the Vandellas were a Motown girl group led by Martha Reeves, who had worked as a secretary at the label. Dance Party includes \"Dancing in the Street\", written by Marvin Gaye, Mickey Stevenson and Ivy Jo Hunter. The song became an anthem, linked by many to the civil rights movement."
+  },
+  {
+    "id": "jr-walker-and-the-all-stars-shotgun",
+    "title": "Shotgun",
+    "artist": "Jr. Walker & the All Stars",
+    "releaseDate": "1965",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jr. Walker was a saxophonist and singer whose band played rough, honking R&B for Motown's Soul label. The title song of Shotgun, with its gunshot sound effect and Walker's shouting, reached number one on the R&B chart. It was very different from Motown's usual polished sound."
   },
   {
     "id": "sam-cooke-ain-t-that-good-news",
