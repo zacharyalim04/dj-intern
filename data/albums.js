@@ -40729,6 +40729,16 @@ window.DJ_ALBUMS = [
     "history": "Zach Top is a singer from Sunnyside, Washington, who grew up playing bluegrass with his family. His debut album brings back the sound of 90s country, with fiddles, steel guitar and honky-tonk rhythms. Songs like \"Sounds Like the Radio\" made him one of the most talked-about new country singers."
   },
   {
+    "id": "kacey-musgraves-deeper-well",
+    "title": "Deeper Well",
+    "artist": "Kacey Musgraves",
+    "releaseDate": "2024",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kacey Musgraves is an American country singer-songwriter from Golden, Texas. Deeper Well is a quiet, folky album about personal growth, letting go and finding peace, made after her Star-Crossed era. It includes the title song and \"Too Good to Be True\"."
+  },
+  {
     "id": "cody-johnson-leather",
     "title": "Leather",
     "artist": "Cody Johnson",
@@ -40807,6 +40817,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lankum are a folk band from Dublin who play traditional Irish songs in a dark, droning style with uilleann pipes, concertinas and harmonium. False Lankum is heavy and haunting, almost like doom metal at times. It was shortlisted for the Mercury Prize."
+  },
+  {
+    "id": "tyler-childers-rustin-in-the-rain",
+    "title": "Rustin' in the Rain",
+    "artist": "Tyler Childers",
+    "releaseDate": "2023",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tyler Childers is an American country singer and songwriter from Lawrence County, Kentucky. Rustin' in the Rain is a short, warm album influenced by Elvis Presley's 1970s style. It includes \"In Your Love\", whose video about a gay love story between two coal miners won praise."
   },
   {
     "id": "lainey-wilson-bell-bottom-country",
@@ -40947,6 +40967,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kacey Musgraves is an American country singer-songwriter from Golden, Texas. Star-Crossed, made after her divorce, is structured like a Greek tragedy in three acts. It mixes country, pop and disco sounds with sad, honest lyrics, and was released with a short film on Paramount+."
+  },
+  {
+    "id": "billy-strings-renewal",
+    "title": "Renewal",
+    "artist": "Billy Strings",
+    "releaseDate": "2021",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Billy Strings is an American bluegrass guitarist and singer from Michigan, famous for his fast flatpicking and long live jams. Renewal mixes traditional bluegrass with psychedelic and rock influences. It won the Grammy for Best Bluegrass Album and includes \"Love and Regret\"."
   },
   {
     "id": "chris-stapleton-starting-over",
@@ -41579,6 +41609,16 @@ window.DJ_ALBUMS = [
     "history": "Shakey Graves is Alejandro Rose-Garcia, a singer and guitarist from Austin, Texas, who started as a one-man band playing a suitcase kick drum. And the War Came mixes folk, blues and rock, and includes \"Dearly Departed\", a duet with Esmé Patterson that became his best-known song."
   },
   {
+    "id": "rosanne-cash-the-river-and-the-thread",
+    "title": "The River & the Thread",
+    "artist": "Rosanne Cash",
+    "releaseDate": "2014",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rosanne Cash is an American singer-songwriter from Memphis and the daughter of Johnny Cash. The River & the Thread was inspired by trips through the American South, where she was born. Co-written with her husband John Leventhal, it won three Grammys and includes \"A Feather's Not a Bird\"."
+  },
+  {
     "id": "luke-bryan-crash-my-party",
     "title": "Crash My Party",
     "artist": "Luke Bryan",
@@ -42059,6 +42099,16 @@ window.DJ_ALBUMS = [
     "history": "Iron & Wine is the stage name of American singer-songwriter Sam Beam from South Carolina. The Shepherd's Dog moved away from his quiet, whispery early recordings toward a fuller sound with world-music rhythms and studio effects. It includes \"Boy with a Coin\" and \"Flightless Bird, American Mouth\"."
   },
   {
+    "id": "patty-griffin-children-running-through",
+    "title": "Children Running Through",
+    "artist": "Patty Griffin",
+    "releaseDate": "2007",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Patty Griffin is an American singer-songwriter from Old Town, Maine, whose songs have been recorded by many other artists. Children Running Through mixes folk, rock and soul with her powerful voice. It includes \"Heavenly Day\" and \"Up to the Mountain (MLK Song)\", and features Emmylou Harris."
+  },
+  {
     "id": "dixie-chicks-taking-the-long-way",
     "title": "Taking the Long Way",
     "artist": "Dixie Chicks",
@@ -42337,6 +42387,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sufjan Stevens is an American singer and songwriter from Detroit, known for gentle, orchestral folk with banjo, horns and choirs. Michigan, also called Greetings from Michigan, the Great Lake State, is about his home state, with songs about Detroit, Flint and its small towns. It was the first part of his famous plan to make an album for every state."
+  },
+  {
+    "id": "lucinda-williams-world-without-tears",
+    "title": "World Without Tears",
+    "artist": "Lucinda Williams",
+    "releaseDate": "2003",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lucinda Williams is an American singer-songwriter from Lake Charles, Louisiana. World Without Tears is a raw, emotional album recorded mostly live in the studio, with songs about love, addiction and pain. It includes \"Righteously\" and \"Those Three Days\"."
+  },
+  {
+    "id": "gillian-welch-soul-journey",
+    "title": "Soul Journey",
+    "artist": "Gillian Welch",
+    "releaseDate": "2003",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gillian Welch is an American folk and bluegrass singer-songwriter who performs with her partner David Rawlings. Soul Journey adds electric guitar, bass and drums to their usual two-person sound. It includes \"Look at Miss Ohio\", one of her best-known songs."
   },
   {
     "id": "johnny-cash-american-iv-the-man-comes-around",
@@ -42647,6 +42717,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Dolly Parton is an American country singer and songwriter from Tennessee, one of the most famous figures in country music. The Grass Is Blue was her first full bluegrass album, a return to the mountain music of her childhood, with top bluegrass players. It won the Grammy Award for Best Bluegrass Album."
+  },
+  {
+    "id": "alison-krauss-forget-about-it",
+    "title": "Forget About It",
+    "artist": "Alison Krauss",
+    "releaseDate": "1999",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alison Krauss is an American bluegrass singer and fiddler from Illinois. Forget About It is a gentle, mostly acoustic album that mixes bluegrass with pop and country. It includes covers of songs by Todd Rundgren and Dolly Parton and features musicians from her band Union Station."
   },
   {
     "id": "lucinda-williams-car-wheels-on-a-gravel-road",
@@ -43669,6 +43749,16 @@ window.DJ_ALBUMS = [
     "history": "Willie Nelson is an American country singer and songwriter from Abbott, Texas. Always on My Mind is an album of cover songs, produced by Chips Moman. Its title song, first recorded by others including Elvis Presley, became one of his biggest hits and won Grammys, including Song of the Year for its writers."
   },
   {
+    "id": "ricky-skaggs-highways-and-heartaches",
+    "title": "Highways & Heartaches",
+    "artist": "Ricky Skaggs",
+    "releaseDate": "1982",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ricky Skaggs is an American country and bluegrass singer and mandolin player from Kentucky. Highways & Heartaches brought traditional bluegrass and country sounds back to the country charts. It includes \"Crying My Heart Out Over You\" and \"Heartbroke\", both number-one country hits."
+  },
+  {
     "id": "ricky-skaggs-waitin-for-the-sun-to-shine",
     "title": "Waitin' for the Sun to Shine",
     "artist": "Ricky Skaggs",
@@ -43887,6 +43977,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Neil Young is a Canadian singer-songwriter known for both gentle folk songs and loud rock. Comes a Time is one of his softest, most country-influenced albums, with singer Nicolette Larson on harmony vocals. It includes \"Four Strong Winds\", a cover of a song by Canadian folk duo Ian & Sylvia."
+  },
+  {
+    "id": "emmylou-harris-quarter-moon-in-a-ten-cent-town",
+    "title": "Quarter Moon in a Ten Cent Town",
+    "artist": "Emmylou Harris",
+    "releaseDate": "1978",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Emmylou Harris is an American country and folk singer from Alabama. Quarter Moon in a Ten Cent Town was produced by Brian Ahern and has a polished country-rock sound. It includes \"Two More Bottles of Wine\", a number-one country hit, and \"Easy from Now On\"."
   },
   {
     "id": "townes-van-zandt-live-at-the-old-quarter-houston-texas",
@@ -45019,6 +45119,16 @@ window.DJ_ALBUMS = [
     "history": "Cat Stevens is an English singer-songwriter from London, now known as Yusuf Islam. Mona Bone Jakon was his comeback album after a serious illness, with a simple, acoustic sound. It includes \"Lady D'Arbanville\", about his girlfriend Patti D'Arbanville, and \"Trouble\"."
   },
   {
+    "id": "anne-murray-snowbird",
+    "title": "Snowbird",
+    "artist": "Anne Murray",
+    "releaseDate": "1970",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Anne Murray is a Canadian singer from Springhill, Nova Scotia, famous for her warm, low voice. Snowbird includes its title song, written by Canadian songwriter Gene MacLellan, which became a top-ten hit in America. She became the first Canadian solo woman to earn a gold record in America."
+  },
+  {
     "id": "nick-drake-five-leaves-left",
     "title": "Five Leaves Left",
     "artist": "Nick Drake",
@@ -45669,6 +45779,16 @@ window.DJ_ALBUMS = [
     "history": "Bob Dylan is an American singer-songwriter from Minnesota. Another Side of Bob Dylan was recorded in a single night and moves away from protest songs toward more personal and playful lyrics. It includes \"My Back Pages\" and \"It Ain't Me Babe\", later covered by many artists."
   },
   {
+    "id": "tom-paxton-ramblin-boy",
+    "title": "Ramblin' Boy",
+    "artist": "Tom Paxton",
+    "releaseDate": "1964",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tom Paxton is an American folk singer and songwriter from Chicago, raised in Oklahoma, who was part of the Greenwich Village folk scene. Ramblin' Boy was his first album for Elektra Records. It includes \"The Last Thing on My Mind\", which has been recorded by many artists, and the title song."
+  },
+  {
     "id": "bob-dylan-the-freewheelin-bob-dylan",
     "title": "The Freewheelin' Bob Dylan",
     "artist": "Bob Dylan",
@@ -45927,6 +46047,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "The Anthology of American Folk Music was put together by Harry Smith, an eccentric artist and collector, from 78 rpm records made between 1927 and 1932. Released by Folkways, its ballads, blues, gospel and dance tunes introduced forgotten musicians to a new generation. It inspired the 1960s folk revival and Bob Dylan."
+  },
+  {
+    "id": "hank-williams-moanin-the-blues",
+    "title": "Moanin' the Blues",
+    "artist": "Hank Williams",
+    "releaseDate": "1952",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hank Williams was an American country singer and songwriter from Alabama, one of the most important figures in country music. Moanin' the Blues collects some of his bluesy, heartbroken songs. It includes \"Lovesick Blues\", his breakthrough hit, and \"I'm So Lonesome I Could Cry\"."
   },
   {
     "id": "woody-guthrie-dust-bowl-ballads",
