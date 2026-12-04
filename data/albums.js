@@ -23809,6 +23809,16 @@ window.DJ_ALBUMS = [
     "history": "Brownstone were an American R&B girl group from Los Angeles, signed to Michael Jackson's MJJ Music label. From the Bottom Up, their debut album, mixes smooth harmonies with hip-hop soul. It includes \"If You Love Me\", which was nominated for a Grammy, and \"Grapevyne\"."
   },
   {
+    "id": "keb-mo-keb-mo",
+    "title": "Keb' Mo'",
+    "artist": "Keb' Mo'",
+    "releaseDate": "1994",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Keb' Mo' is an American blues singer and guitarist from Los Angeles. His debut album mixes acoustic Delta blues with modern songwriting, including two songs by Robert Johnson. Its warm, gentle style helped bring acoustic blues to a new audience in the 1990s."
+  },
+  {
     "id": "jodeci-diary-of-a-mad-band",
     "title": "Diary of a Mad Band",
     "artist": "Jodeci",
@@ -24039,6 +24049,16 @@ window.DJ_ALBUMS = [
     "history": "Angélique Kidjo is a singer from Benin in West Africa, known for her powerful voice and joyful mix of styles. Logozo, her first international album, mixes African rhythms with funk, jazz and pop. It features jazz musicians such as Branford Marsalis and made her known worldwide."
   },
   {
+    "id": "aaron-neville-warm-your-heart",
+    "title": "Warm Your Heart",
+    "artist": "Aaron Neville",
+    "releaseDate": "1991",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Aaron Neville is an American singer from New Orleans with a famous high, trembling voice, a member of the Neville Brothers. Warm Your Heart was produced by Linda Ronstadt. It includes his version of \"Everybody Plays the Fool\", which became a big hit."
+  },
+  {
     "id": "bell-biv-devoe-poison",
     "title": "Poison",
     "artist": "Bell Biv DeVoe",
@@ -24117,6 +24137,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Regina Belle is an American R&B singer from New Jersey with a powerful, jazz-influenced voice. Stay with Me, her second album, includes \"Baby Come to Me\" and \"Make It Like It Was\", both number-one R&B hits, and it made her one of the leading soul singers of her time."
+  },
+  {
+    "id": "the-neville-brothers-yellow-moon",
+    "title": "Yellow Moon",
+    "artist": "The Neville Brothers",
+    "releaseDate": "1989",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Neville Brothers were a family band from New Orleans: Art, Charles, Aaron and Cyril Neville. Yellow Moon, produced by Daniel Lanois, has moody, atmospheric songs mixing New Orleans funk with soul and social themes. It includes \"Sister Rosa\", about Rosa Parks."
   },
   {
     "id": "new-edition-heart-break",
@@ -24417,6 +24447,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cherrelle is an American R&B singer from Los Angeles. High Priority was produced by Jimmy Jam and Terry Lewis, known for their work with Janet Jackson. It includes \"Saturday Love\", a duet with Alexander O'Neal that became one of her best-known songs."
+  },
+  {
+    "id": "sam-cooke-live-at-the-harlem-square-club-1963",
+    "title": "Live at the Harlem Square Club, 1963",
+    "artist": "Sam Cooke",
+    "releaseDate": "1985",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sam Cooke was an American singer from Chicago, one of the creators of soul music. This live album was recorded at a club in Miami in 1963 but not released until 1985. It shows a rough, sweaty, gospel-powered side of Cooke very different from his smooth studio records."
   },
   {
     "id": "chaka-khan-i-feel-for-you",
@@ -25047,6 +25087,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Teddy Pendergrass was an American soul singer from Philadelphia who first sang lead with Harold Melvin & the Blue Notes. Life Is a Song Worth Singing has smooth, romantic Philadelphia soul. It includes \"Close the Door\", one of his best-known love songs."
+  },
+  {
+    "id": "koko-taylor-earthshaker",
+    "title": "Earthshaker",
+    "artist": "Koko Taylor",
+    "releaseDate": "1978",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Koko Taylor was an American blues singer from Tennessee, based in Chicago, known as the Queen of the Blues for her huge, growling voice. Earthshaker was recorded for Alligator Records and includes \"I'm a Woman\", her proud answer to Muddy Waters's \"Mannish Boy\"."
   },
   {
     "id": "ann-sexton-the-beginning",
@@ -26699,6 +26749,26 @@ window.DJ_ALBUMS = [
     "history": "Etta James was an American blues and soul singer from Los Angeles with a powerful, gritty voice. Tell Mama was recorded at FAME Studios in Muscle Shoals, Alabama, giving her a tougher Southern soul sound. It includes the title track and \"I'd Rather Go Blind\", one of her most famous ballads."
   },
   {
+    "id": "taj-mahal-the-natch-l-blues",
+    "title": "The Natch'l Blues",
+    "artist": "Taj Mahal",
+    "releaseDate": "1968",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Taj Mahal is an American blues musician from New York who studied the roots of African American music. The Natch'l Blues, his second album, mixes country blues with soul and R&B. His deep knowledge of old styles made him a key figure in keeping traditional blues alive."
+  },
+  {
+    "id": "johnnie-taylor-who-s-making-love",
+    "title": "Who's Making Love",
+    "artist": "Johnnie Taylor",
+    "releaseDate": "1968",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Johnnie Taylor was an American soul singer from Arkansas who recorded for Stax Records in Memphis. Who's Making Love includes its title song, a funky warning to cheating husbands that became Stax's biggest hit up to that time. He later had the disco hit \"Disco Lady\"."
+  },
+  {
     "id": "aretha-franklin-i-never-loved-a-man-the-way-i-love-you",
     "title": "I Never Loved a Man the Way I Love You",
     "artist": "Aretha Franklin",
@@ -27109,6 +27179,16 @@ window.DJ_ALBUMS = [
     "history": "Otis Redding was an American soul singer from Macon, Georgia, who recorded for Stax and Volt Records in Memphis. Pain in My Heart was his debut album. It includes \"These Arms of Mine\", the slow, pleading ballad that first made him known."
   },
   {
+    "id": "muddy-waters-folk-singer",
+    "title": "Folk Singer",
+    "artist": "Muddy Waters",
+    "releaseDate": "1964",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Muddy Waters was an American blues singer and guitarist from Mississippi who helped create Chicago electric blues. On Folk Singer he returns to acoustic guitar, with Buddy Guy on second guitar and Willie Dixon on bass. Its quiet, intimate sound is very different from his loud electric records."
+  },
+  {
     "id": "sam-cooke-night-beat",
     "title": "Night Beat",
     "artist": "Sam Cooke",
@@ -27219,6 +27299,36 @@ window.DJ_ALBUMS = [
     "history": "Carla Thomas is an American soul singer from Memphis, the daughter of singer Rufus Thomas, known as the Queen of Memphis Soul. Her debut album includes \"Gee Whiz (Look at His Eyes)\", which she wrote as a teenager and which became one of the first national hits for the label that became Stax."
   },
   {
+    "id": "ben-e-king-spanish-harlem",
+    "title": "Spanish Harlem",
+    "artist": "Ben E. King",
+    "releaseDate": "1961",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ben E. King was an American soul singer from North Carolina who first sang lead with the Drifters. Spanish Harlem, his first solo album, has Latin-flavored songs with strings. Its title song was written by Jerry Leiber and Phil Spector and became one of his biggest hits."
+  },
+  {
+    "id": "dinah-washington-unforgettable",
+    "title": "Unforgettable",
+    "artist": "Dinah Washington",
+    "releaseDate": "1961",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dinah Washington was an American singer from Alabama, known as the Queen of the Blues, who could sing blues, jazz, R&B and pop. Unforgettable has lush ballads with strings. Its title song, first made famous by Nat King Cole, became one of her best-known recordings."
+  },
+  {
+    "id": "freddie-king-let-s-hide-away-and-dance-away",
+    "title": "Let's Hide Away and Dance Away",
+    "artist": "Freddie King",
+    "releaseDate": "1961",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Freddie King was an American blues guitarist from Texas, one of the three \"Kings\" of blues guitar. This album collects instrumental pieces, including \"Hide Away\", which became a blues standard later played by Eric Clapton and many other rock guitarists."
+  },
+  {
     "id": "etta-james-at-last",
     "title": "At Last!",
     "artist": "Etta James",
@@ -27259,6 +27369,16 @@ window.DJ_ALBUMS = [
     "history": "Ray Charles was an American singer and pianist from Georgia who helped create soul music. The Genius of Ray Charles has one side with a swinging big band and one side of ballads with strings. It includes \"Let the Good Times Roll\" and showed he could sing any style."
   },
   {
+    "id": "jackie-wilson-lonely-teardrops",
+    "title": "Lonely Teardrops",
+    "artist": "Jackie Wilson",
+    "releaseDate": "1959",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jackie Wilson was an American singer from Detroit nicknamed \"Mr. Excitement\" for his acrobatic stage shows. Lonely Teardrops includes its title song, co-written by Berry Gordy before he founded Motown. Wilson's operatic voice and energy influenced Michael Jackson and many others."
+  },
+  {
     "id": "ray-charles-ray-charles",
     "title": "Ray Charles",
     "artist": "Ray Charles",
@@ -27287,6 +27407,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Little Willie John was an American R&B singer from Arkansas, raised in Detroit, admired by James Brown and many soul singers. His debut album includes his original version of \"Fever\", later made famous by Peggy Lee. He died in prison in 1968, and he was later inducted into the Rock and Roll Hall of Fame."
+  },
+  {
+    "id": "the-platters-the-platters",
+    "title": "The Platters",
+    "artist": "The Platters",
+    "releaseDate": "1956",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Platters were an American vocal group from Los Angeles led by singer Tony Williams. Their debut album includes \"Only You (And You Alone)\" and \"The Great Pretender\", smooth doo-wop ballads that became huge hits. They were one of the most successful vocal groups of the 1950s."
   },
   {
     "id": "laufey-a-matter-of-time",
