@@ -26179,6 +26179,16 @@ window.DJ_ALBUMS = [
     "history": "Leyla McCalla is a cellist and singer from New York of Haitian heritage who played in the Carolina Chocolate Drops. Vari-Colored Songs sets poems by Langston Hughes to music and includes Haitian folk songs in Creole. Its gentle, thoughtful style made it a favorite of folk fans."
   },
   {
+    "id": "shakey-graves-and-the-war-came",
+    "title": "And the War Came",
+    "artist": "Shakey Graves",
+    "releaseDate": "2014",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Shakey Graves is Alejandro Rose-Garcia, a singer and guitarist from Austin, Texas, who started as a one-man band playing a suitcase kick drum. And the War Came mixes folk, blues and rock, and includes \"Dearly Departed\", a duet with Esmé Patterson that became his best-known song."
+  },
+  {
     "id": "luke-bryan-crash-my-party",
     "title": "Crash My Party",
     "artist": "Luke Bryan",
@@ -26659,6 +26669,16 @@ window.DJ_ALBUMS = [
     "history": "Sugarland are a duo from Atlanta of Jennifer Nettles and Kristian Bush. Their debut, then as a trio, mixes country with pop and rock. \"Baby Girl\", about a young woman writing letters home asking for money, became a big hit, and the album went triple platinum."
   },
   {
+    "id": "big-and-rich-horse-of-a-different-color",
+    "title": "Horse of a Different Color",
+    "artist": "Big & Rich",
+    "releaseDate": "2004",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Big & Rich are an American country duo of Big Kenny and John Rich from Nashville. Their debut mixes country with rock, rap and big party energy, and they called their style music without prejudice. It includes \"Save a Horse (Ride a Cowboy)\" and sold millions."
+  },
+  {
     "id": "brad-paisley-mud-on-the-tires",
     "title": "Mud on the Tires",
     "artist": "Brad Paisley",
@@ -26779,6 +26799,16 @@ window.DJ_ALBUMS = [
     "history": "Patty Griffin is a singer-songwriter from Maine whose songs have been covered by the Dixie Chicks and Emmylou Harris. 1000 Kisses was recorded quickly and simply with her band. It includes original songs about relationships and a version of \"Mil Besos\". Her powerful, emotional voice made it a fan favorite."
   },
   {
+    "id": "kathleen-edwards-failer",
+    "title": "Failer",
+    "artist": "Kathleen Edwards",
+    "releaseDate": "2002",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kathleen Edwards is a Canadian singer-songwriter from Ottawa who mixes country, folk and rock. Her debut Failer is full of honest, gritty songs about small-town life and failed relationships. Songs like \"Six O'Clock News\" earned her comparisons to Lucinda Williams."
+  },
+  {
     "id": "drive-by-truckers-southern-rock-opera",
     "title": "Southern Rock Opera",
     "artist": "Drive-By Truckers",
@@ -26817,6 +26847,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Lee Ann Womack is a singer from Jacksonville, Texas. The title song of this album, sung with the band Sons of the Desert, is an inspirational ballad about taking chances in life. It was a crossover hit, became a popular graduation song and won the Country Music Association award for Song of the Year."
+  },
+  {
+    "id": "sara-evans-born-to-fly",
+    "title": "Born to Fly",
+    "artist": "Sara Evans",
+    "releaseDate": "2000",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sara Evans is an American country singer from Missouri who grew up singing with her family band. Born to Fly was her most successful album and went double platinum. Its title track, about a farm girl dreaming of leaving home, became a number-one country hit."
   },
   {
     "id": "faith-hill-breathe",
@@ -26907,6 +26947,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Old 97's are a band from Dallas led by Rhett Miller. Too Far to Care mixes country with punk energy and catchy rock choruses. Songs like \"Timebomb\" and \"Barrier Reef\" made it one of the defining albums of the alt-country movement."
+  },
+  {
+    "id": "alison-krauss-and-union-station-so-long-so-wrong",
+    "title": "So Long So Wrong",
+    "artist": "Alison Krauss & Union Station",
+    "releaseDate": "1997",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Alison Krauss is an American bluegrass singer and fiddler from Illinois, backed by her band Union Station with dobro player Jerry Douglas. So Long So Wrong mixes traditional bluegrass with gentle, modern songs and her pure, light voice. It won the Grammy for Best Bluegrass Album."
   },
   {
     "id": "leann-rimes-blue",
@@ -27009,6 +27059,16 @@ window.DJ_ALBUMS = [
     "history": "Jimmie Dale Gilmore is a singer from Lubbock, Texas, with a high, wavering voice. He was a member of the Flatlanders with Joe Ely and Butch Hancock. Spinning Around the Sun, his major-label album, mixes country with folk and rock, and includes a duet with Lucinda Williams."
   },
   {
+    "id": "martina-mcbride-the-way-that-i-am",
+    "title": "The Way That I Am",
+    "artist": "Martina McBride",
+    "releaseDate": "1993",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Martina McBride is an American country singer from Kansas known for her powerful voice. The Way That I Am was her breakthrough album. It includes \"Independence Day\", a dramatic song about a woman who escapes domestic abuse, which won the Country Music Association award for Song of the Year."
+  },
+  {
     "id": "george-strait-pure-country",
     "title": "Pure Country",
     "artist": "George Strait",
@@ -27107,6 +27167,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Trisha Yearwood is a singer from Georgia. Her debut album includes \"She's in Love with the Boy\", which made her the first woman in country music history to have a debut single reach number one. The album sold millions, and she later married Garth Brooks."
+  },
+  {
+    "id": "travis-tritt-it-s-all-about-to-change",
+    "title": "It's All About to Change",
+    "artist": "Travis Tritt",
+    "releaseDate": "1991",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Travis Tritt is an American country singer from Georgia who mixed country with Southern rock and blues. It's All About to Change was his most successful album and sold millions. It includes \"Here's a Quarter (Call Someone Who Cares)\" and \"Anymore\", one of his best-loved ballads."
   },
   {
     "id": "garth-brooks-no-fences",
@@ -27349,6 +27419,16 @@ window.DJ_ALBUMS = [
     "history": "Dick Gaughan is a Scottish folk singer and guitarist from Leith, known for his political songs and powerful voice. Handful of Earth mixes traditional Scottish songs with modern protest songs. It was named Folk Album of the Decade by the music paper Melody Maker."
   },
   {
+    "id": "juice-newton-juice",
+    "title": "Juice",
+    "artist": "Juice Newton",
+    "releaseDate": "1981",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Juice Newton is an American singer from New Jersey who mixed country and pop. Juice was her breakthrough album and went platinum. It includes her versions of \"Angel of the Morning\" and \"Queen of Hearts\", and \"The Sweetest Thing (I've Ever Known)\", which became a number-one country hit."
+  },
+  {
     "id": "george-jones-i-am-what-i-am",
     "title": "I Am What I Am",
     "artist": "George Jones",
@@ -27477,6 +27557,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Don Williams was a singer from Texas known as the Gentle Giant for his calm, deep voice and relaxed style. Harmony includes \"Till the Rivers All Run Dry\" and \"Say It Again\". His soft, simple songs made him very popular in the UK and Africa as well as the United States."
+  },
+  {
+    "id": "kate-and-anna-mcgarrigle-kate-and-anna-mcgarrigle",
+    "title": "Kate & Anna McGarrigle",
+    "artist": "Kate & Anna McGarrigle",
+    "releaseDate": "1976",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kate and Anna McGarrigle were sisters from Quebec, Canada, who sang folk songs in English and French with close harmonies. Their debut includes \"Heart Like a Wheel\", which Linda Ronstadt had already made famous, and \"Talk to Me of Mendocino\". Kate was the mother of Rufus and Martha Wainwright."
   },
   {
     "id": "bob-dylan-blood-on-the-tracks",
@@ -27669,6 +27759,16 @@ window.DJ_ALBUMS = [
     "history": "Planxty were an Irish band of Christy Moore, Dónal Lunny, Andy Irvine and Liam O'Flynn. Their debut mixes Irish traditional music with bouzouki and uilleann pipes in a fresh, energetic way. It changed Irish folk music, and it is often called one of the most important Irish albums."
   },
   {
+    "id": "charlie-rich-behind-closed-doors",
+    "title": "Behind Closed Doors",
+    "artist": "Charlie Rich",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Charlie Rich was an American singer and pianist from Arkansas, nicknamed the Silver Fox, who recorded for Sun Records in the 1950s. Behind Closed Doors, produced by Billy Sherrill, is smooth countrypolitan music. It includes the title track and \"The Most Beautiful Girl\", and won many awards."
+  },
+  {
     "id": "nick-drake-pink-moon",
     "title": "Pink Moon",
     "artist": "Nick Drake",
@@ -27717,6 +27817,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Steeleye Span are an English band who played traditional folk songs with electric instruments, led by singer Maddy Prior. Below the Salt includes \"Gaudete\", a Latin Christmas song sung without instruments, which became a surprise UK hit. It helped bring old English folk songs to a rock audience."
+  },
+  {
+    "id": "christy-moore-prosperous",
+    "title": "Prosperous",
+    "artist": "Christy Moore",
+    "releaseDate": "1972",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Christy Moore is an Irish folk singer from County Kildare. Prosperous was recorded in a country house in the village of Prosperous with musicians who soon formed the band Planxty. It mixes Irish traditional songs with folk ballads, and Moore became one of Ireland's most loved singers."
   },
   {
     "id": "dolly-parton-coat-of-many-colors",
@@ -28049,6 +28159,16 @@ window.DJ_ALBUMS = [
     "history": "Unhalfbricking was Fairport Convention's second album with singer Sandy Denny, who pushed them toward English folk. It includes Denny's \"Who Knows Where the Time Goes?\" and the long traditional song \"A Sailor's Life.\" Weeks before its release, the band's van crashed, killing drummer Martin Lamble."
   },
   {
+    "id": "ralph-mctell-spiral-staircase",
+    "title": "Spiral Staircase",
+    "artist": "Ralph McTell",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ralph McTell is an English folk singer and guitarist from Croydon, known for his fingerpicking blues guitar. Spiral Staircase includes the first version of \"Streets of London\", a gentle song about homeless and lonely people. He re-recorded it in 1974 and it became a huge UK hit."
+  },
+  {
     "id": "glen-campbell-wichita-lineman",
     "title": "Wichita Lineman",
     "artist": "Glen Campbell",
@@ -28179,6 +28299,16 @@ window.DJ_ALBUMS = [
     "history": "Mississippi John Hurt was a blues guitarist and singer who made a few recordings in 1928 and then returned to farming. Folk fans found him again in 1963, and he became a star of the folk revival. Today!, made for Vanguard, shows his gentle voice and delicate, finger-picked guitar."
   },
   {
+    "id": "donovan-sunshine-superman",
+    "title": "Sunshine Superman",
+    "artist": "Donovan",
+    "releaseDate": "1966",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Donovan is a Scottish singer-songwriter who started as a folk singer often compared to Bob Dylan. Sunshine Superman, produced by Mickie Most, mixes folk with psychedelic pop, jazz and Indian instruments like the sitar. Its title track became a US number one."
+  },
+  {
     "id": "bert-jansch-bert-jansch",
     "title": "Bert Jansch",
     "artist": "Bert Jansch",
@@ -28299,6 +28429,16 @@ window.DJ_ALBUMS = [
     "history": "Ian & Sylvia were the Canadian folk duo of Ian Tyson and Sylvia Fricker. Northern Journey includes \"Four Strong Winds\", written by Ian, which became a Canadian classic, and \"You Were on My Mind\", written by Sylvia. Their close harmonies were part of the 60s folk revival."
   },
   {
+    "id": "dave-van-ronk-inside-dave-van-ronk",
+    "title": "Inside Dave Van Ronk",
+    "artist": "Dave Van Ronk",
+    "releaseDate": "1964",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dave Van Ronk was an American folk and blues singer known as the Mayor of MacDougal Street in New York's Greenwich Village. He mentored young singers like Bob Dylan. Inside Dave Van Ronk mixes traditional folk songs and blues with his gruff voice, and inspired the film Inside Llewyn Davis."
+  },
+  {
     "id": "bob-dylan-the-freewheelin-bob-dylan",
     "title": "The Freewheelin' Bob Dylan",
     "artist": "Bob Dylan",
@@ -28327,6 +28467,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bobby Bare is a country singer from Ohio. The title song of this album, about a man who moved north to work in a car factory and misses his home in the South, became a hit and won a Grammy. Bare later championed young songwriters like Shel Silverstein and Kris Kristofferson."
+  },
+  {
+    "id": "ray-price-night-life",
+    "title": "Night Life",
+    "artist": "Ray Price",
+    "releaseDate": "1963",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ray Price was an American country singer from Texas who created the shuffle rhythm heard in many honky-tonk songs, sometimes called the Ray Price beat. Night Life is a concept album about lonely nights in bars, built around the title song written by a young Willie Nelson, who played in Price's band."
   },
   {
     "id": "peter-paul-and-mary-peter-paul-and-mary",
@@ -30456,7 +30606,7 @@ window.DJ_ALBUMS = [
     "genre": "Metal",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Monster Magnet are an American band from New Jersey led by Dave Wyndorf, mixing stoner rock, space rock and heavy metal. Dopes to Infinity is a big, psychedelic record inspired by comics and science fiction. Its single \"Negasonic Teenage Warhead\" gave a name to a Marvel character in the Deadpool film."
+    "history": "Monster Magnet are an American band from New Jersey led by Dave Wyndorf, mixing stoner rock, space rock and heavy metal. Dopes to Infinity is a big, psychedelic record inspired by comics and science fiction. Its single \"Negasonic Teenage Warhead\" gave its name to a Marvel comics character who later appeared in the film Deadpool."
   },
   {
     "id": "korn-korn",
