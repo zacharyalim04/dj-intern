@@ -23009,6 +23009,16 @@ window.DJ_ALBUMS = [
     "history": "Steve Coleman is an American alto saxophonist from Chicago who led the M-Base movement in Brooklyn in the 1980s. Motherland Pulse was his debut album, recorded for the German label JMT, with Geri Allen on piano. Its twisting rhythms and odd meters influenced many younger jazz musicians."
   },
   {
+    "id": "pat-metheny-group-offramp",
+    "title": "Offramp",
+    "artist": "Pat Metheny Group",
+    "releaseDate": "1982",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pat Metheny is an American jazz guitarist from Missouri who leads the Pat Metheny Group with keyboardist Lyle Mays. Offramp mixes jazz, Brazilian music and atmospheric textures, with Metheny playing a guitar synthesizer. It includes \"Are You Going with Me?\" and won a Grammy."
+  },
+  {
     "id": "al-jarreau-breakin-away",
     "title": "Breakin' Away",
     "artist": "Al Jarreau",
@@ -23017,6 +23027,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Al Jarreau was a singer from Milwaukee known for his acrobatic voice, which could imitate instruments. Breakin' Away, produced by Jay Graydon, mixes jazz with pop and R&B. It includes \"We're in This Love Together\" and a vocal version of Dave Brubeck's \"Blue Rondo à la Turk\", and it won two Grammys."
+  },
+  {
+    "id": "jaco-pastorius-word-of-mouth",
+    "title": "Word of Mouth",
+    "artist": "Jaco Pastorius",
+    "releaseDate": "1981",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jaco Pastorius was an American bassist from Pennsylvania, raised in Florida, who revolutionized the electric bass with Weather Report. Word of Mouth is a big-band album with guests including Herbie Hancock, Wayne Shorter and Toots Thielemans. It includes a version of the Beatles' \"Blackbird\"."
   },
   {
     "id": "grover-washington-jr-winelight",
@@ -23429,6 +23449,26 @@ window.DJ_ALBUMS = [
     "history": "Toshiko Akiyoshi is a Japanese jazz pianist and composer who moved to the United States in the 1950s and studied at Berklee. She led a big band in Los Angeles with her husband, saxophonist Lew Tabackin. Kogun was its first album, and its title piece mixes big-band jazz with traditional Japanese sounds."
   },
   {
+    "id": "keith-jarrett-belonging",
+    "title": "Belonging",
+    "artist": "Keith Jarrett",
+    "releaseDate": "1974",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Keith Jarrett is an American pianist from Pennsylvania. Belonging was recorded with his European quartet, featuring Norwegian saxophonist Jan Garbarek, for the German label ECM. Its lyrical, folk-like melodies and warm interplay make it one of his most loved band recordings."
+  },
+  {
+    "id": "weather-report-mysterious-traveller",
+    "title": "Mysterious Traveller",
+    "artist": "Weather Report",
+    "releaseDate": "1974",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Weather Report were an American jazz fusion band led by Joe Zawinul and Wayne Shorter. Mysterious Traveller moved them toward funkier grooves and more composed pieces, with electric keyboards and world-music influences. It includes \"Nubian Sundance\" and \"Cucumber Slumber\"."
+  },
+  {
     "id": "herbie-hancock-head-hunters",
     "title": "Head Hunters",
     "artist": "Herbie Hancock",
@@ -23529,6 +23569,16 @@ window.DJ_ALBUMS = [
     "history": "Kenny Barron is an American jazz pianist from Philadelphia who played with Dizzy Gillespie as a young man and later became one of the most respected pianists in jazz. Sunset to Dawn was his first album as a leader, recorded for the Muse label, and mixes modal jazz with touches of soul and electric keyboard."
   },
   {
+    "id": "mahavishnu-orchestra-birds-of-fire",
+    "title": "Birds of Fire",
+    "artist": "Mahavishnu Orchestra",
+    "releaseDate": "1973",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Mahavishnu Orchestra was a jazz fusion band led by English guitarist John McLaughlin. Birds of Fire mixes jazz, rock and Indian music with very fast, complex playing on guitar, violin and drums. It reached the American top twenty, a rare success for instrumental fusion."
+  },
+  {
     "id": "mulatu-astatke-mulatu-of-ethiopia",
     "title": "Mulatu of Ethiopia",
     "artist": "Mulatu Astatke",
@@ -23607,6 +23657,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "McCoy Tyner was an American jazz pianist from Philadelphia who played in John Coltrane's classic quartet. Sahara was recorded for Milestone and mixes modal jazz with African influences, with Tyner also playing koto, flute and percussion. It was a big success and was nominated for Grammy awards."
+  },
+  {
+    "id": "miles-davis-on-the-corner",
+    "title": "On the Corner",
+    "artist": "Miles Davis",
+    "releaseDate": "1972",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter famous for constantly changing his sound. On the Corner mixes jazz with funk, rock, Indian music and ideas from the composer Karlheinz Stockhausen, built on dense, repeating grooves. Critics disliked it at the time, but it later influenced hip-hop, electronic and dance music."
   },
   {
     "id": "alice-coltrane-journey-in-satchidananda",
@@ -23707,6 +23767,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Gary Bartz is an American alto saxophonist from Baltimore who played with Miles Davis's electric band. His group NTU Troop mixed jazz, soul and African influences with political lyrics about Black life and freedom. Harlem Bush Music – Uhuru became a favorite of spiritual jazz fans and hip-hop samplers."
+  },
+  {
+    "id": "miles-davis-live-evil",
+    "title": "Live-Evil",
+    "artist": "Miles Davis",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter who led jazz into electric fusion. Live-Evil mixes live recordings from a Washington, D.C., club, featuring guitarist John McLaughlin and keyboardist Keith Jarrett, with quiet studio pieces written by Hermeto Pascoal. Its dense, funky jams are some of his wildest."
+  },
+  {
+    "id": "herbie-hancock-mwandishi",
+    "title": "Mwandishi",
+    "artist": "Herbie Hancock",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Herbie Hancock is an American pianist and composer from Chicago who played with Miles Davis. Mwandishi, named after the Swahili name he took, was made by his sextet, whose members all used African names. It mixes electric piano, effects and free, spacey jazz into long, flowing pieces."
   },
   {
     "id": "miles-davis-bitches-brew",
@@ -24319,6 +24399,16 @@ window.DJ_ALBUMS = [
     "history": "Nina Simone was an American singer, pianist and civil rights activist from North Carolina who trained as a classical pianist. Wild Is the Wind gathers songs from her Philips years, including the title song, \"Lilac Wine\" and \"Four Women\", a powerful song about four Black women's lives. It shows her deep, dramatic voice."
   },
   {
+    "id": "wayne-shorter-adam-s-apple",
+    "title": "Adam's Apple",
+    "artist": "Wayne Shorter",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Wayne Shorter was an American saxophonist and composer from Newark, New Jersey, who played with Art Blakey, Miles Davis and Weather Report. Adam's Apple was recorded for Blue Note with Herbie Hancock and includes the first recording of \"Footprints\", which became a jazz standard."
+  },
+  {
     "id": "herbie-hancock-maiden-voyage",
     "title": "Maiden Voyage",
     "artist": "Herbie Hancock",
@@ -24839,6 +24929,26 @@ window.DJ_ALBUMS = [
     "history": "Paul Bley was a Canadian jazz pianist from Montreal who played with Ornette Coleman and Charles Mingus. Footloose!, a trio album with bassist Steve Swallow and drummer Pete LaRoca, features several tunes by Carla Bley. Its open, floating style influenced Keith Jarrett and other pianists."
   },
   {
+    "id": "miles-davis-seven-steps-to-heaven",
+    "title": "Seven Steps to Heaven",
+    "artist": "Miles Davis",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter who led many great bands. Seven Steps to Heaven introduced the young rhythm section of Herbie Hancock, Ron Carter and Tony Williams, who would form the core of his second great quintet. Its fast, exciting title track shows their new energy."
+  },
+  {
+    "id": "dexter-gordon-our-man-in-paris",
+    "title": "Our Man in Paris",
+    "artist": "Dexter Gordon",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dexter Gordon was an American tenor saxophonist from Los Angeles who moved to Europe in the 1960s. Our Man in Paris was recorded in Paris for Blue Note with pianist Bud Powell and plays bebop standards like \"A Night in Tunisia\" and \"Scrapple from the Apple\". It shows his big, warm and witty playing."
+  },
+  {
     "id": "bill-evans-trio-waltz-for-debby",
     "title": "Waltz for Debby",
     "artist": "Bill Evans Trio",
@@ -25027,6 +25137,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Freddie Hubbard was an American jazz trumpeter from Indianapolis, known for his bright, powerful sound. Hub-Tones was recorded for Blue Note with saxophonist and flutist James Spaulding and pianist Herbie Hancock. It includes \"You're My Everything\" and his own fast, exciting hard-bop tunes."
+  },
+  {
+    "id": "john-coltrane-coltrane",
+    "title": "Coltrane",
+    "artist": "John Coltrane",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina. Coltrane was the first studio album by his classic quartet with McCoy Tyner, Jimmy Garrison and Elvin Jones. It includes a long, hypnotic version of \"Out of This World\" and the gentle ballad \"Soul Eyes\" by Mal Waldron."
   },
   {
     "id": "miles-davis-someday-my-prince-will-come",
@@ -26007,6 +26127,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sonny Rollins is an American tenor saxophonist from New York, one of the greatest improvisers in jazz. Way Out West was recorded in Los Angeles for Contemporary Records with bassist Ray Brown and drummer Shelly Manne, with no piano. It includes cowboy songs like \"I'm an Old Cowhand\", and its cover shows Rollins in a cowboy hat."
+  },
+  {
+    "id": "miles-davis-miles-ahead",
+    "title": "Miles Ahead",
+    "artist": "Miles Davis",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter and bandleader from Illinois. Miles Ahead was his first big collaboration with arranger Gil Evans, with Davis playing flugelhorn in front of a large orchestra with French horns and tuba. Its pieces flow into each other like a suite and started their famous partnership."
   },
   {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
