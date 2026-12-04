@@ -14216,7 +14216,7 @@ window.DJ_ALBUMS = [
     "genre": "Hip-Hop",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Pete Rock is an American hip-hop producer and DJ from Mount Vernon, New York, famous for his jazzy, horn-filled beats and his work with CL Smooth. Soul Survivor was his first solo album, with guests including Ghostface Killah, Raekwon, Black Thought and Kurupt. It shows off his warm, soulful production style."
+    "history": "Pete Rock is an American hip-hop producer and DJ from Mount Vernon, New York, famous for his jazzy, horn-filled beats and his work with CL Smooth. Soul Survivor was his first solo album, with guests including Ghostface Killah, Raekwon and Black Thought. It shows off his warm, soulful production style."
   },
   {
     "id": "company-flow-funcrusher-plus",
@@ -14586,7 +14586,7 @@ window.DJ_ALBUMS = [
     "genre": "Hip-Hop",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "Lord Finesse is an American rapper and producer from the Bronx, a founding member of the Diggin' in the Crates crew, famous as a battle rapper and a mentor to Big L. The Awakening mixes his punchline-filled rhymes with jazzy, soulful beats and guests like KRS-One and O.C. It is admired by underground fans."
+    "history": "Lord Finesse is an American rapper and producer from the Bronx, a founding member of the Diggin' in the Crates crew, famous as a battle rapper and a mentor to Big L. The Awakening mixes his punchline-filled rhymes with jazzy, soulful beats, much of which he produced himself. It is admired by underground fans."
   },
   {
     "id": "the-pharcyde-labcabincalifornia",
