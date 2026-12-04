@@ -10249,6 +10249,16 @@ window.DJ_ALBUMS = [
     "history": "Mariah the Scientist is Mariah Buckles, a singer from Atlanta who studied biology in college before leaving to pursue music. To Be Eaten Alive is moody, dreamy R&B about intense relationships, including \"From a Woman\" and \"Spread Thin.\""
   },
   {
+    "id": "olivia-dean-messy",
+    "title": "Messy",
+    "artist": "Olivia Dean",
+    "releaseDate": "2023",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Olivia Dean is a singer from London who studied at the BRIT School. Her debut mixes soul, pop and jazz with warm, honest songs about love and growing up. Songs like \"Dive\" made it popular, and it was nominated for the Mercury Prize."
+  },
+  {
     "id": "sza-sos",
     "title": "SOS",
     "artist": "SZA",
@@ -10349,6 +10359,16 @@ window.DJ_ALBUMS = [
     "history": "Charles Stepney was a Chicago arranger and producer who shaped the lush sound of Minnie Riperton, Rotary Connection and Earth, Wind & Fire. He died suddenly in 1976. Decades later, his daughters released Step on Step, a collection of home demos he recorded on drum machines and keyboards, revealing his private experiments."
   },
   {
+    "id": "thee-sacred-souls-thee-sacred-souls",
+    "title": "Thee Sacred Souls",
+    "artist": "Thee Sacred Souls",
+    "releaseDate": "2022",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Thee Sacred Souls are a trio from San Diego with singer Josh Lane. Their debut on Daptone Records is sweet, old-fashioned soul in the style of 60s and 70s ballads, especially the Chicano soul scene of California. Songs like \"Can I Call You Rose?\" made them popular with fans of vintage soul."
+  },
+  {
     "id": "silk-sonic-an-evening-with-silk-sonic",
     "title": "An Evening with Silk Sonic",
     "artist": "Silk Sonic",
@@ -10417,6 +10437,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Rochelle Jordan is a singer born in London who grew up in Toronto. Play with the Changes mixes R&B with house, garage and electronic dance music, produced largely with KLSH. Songs like \"Already\" and \"Love You Good\" made it one of the most praised R&B albums of its year."
+  },
+  {
+    "id": "celeste-not-your-muse",
+    "title": "Not Your Muse",
+    "artist": "Celeste",
+    "releaseDate": "2021",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Celeste is a singer born in Los Angeles who grew up in Brighton, England. Her debut album mixes soul with jazz and orchestral arrangements. Her deep, smoky voice was compared to Billie Holiday. It reached number one in the UK, and she won the BBC Sound of 2020 poll."
   },
   {
     "id": "amaarae-the-angel-you-don-t-know",
@@ -10747,6 +10777,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Rhye is the project of Canadian singer Mike Milosh, whose soft, androgynous voice is often mistaken for a woman's. Blood is a gentle, sensual album of quiet soul with strings and soft grooves. His earlier album Woman made the project famous."
+  },
+  {
+    "id": "ella-mai-ella-mai",
+    "title": "Ella Mai",
+    "artist": "Ella Mai",
+    "releaseDate": "2018",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ella Mai is a singer from London who moved to the US and signed with producer Mustard's label. Her debut includes \"Boo'd Up\", a sweet love song that became a big hit and won a Grammy. Its smooth, 90s-inspired R&B made her one of the leading R&B singers of the late 2010s."
   },
   {
     "id": "h-e-r-h-e-r",
@@ -11169,6 +11209,16 @@ window.DJ_ALBUMS = [
     "history": "Charles Bradley spent years homeless and working odd jobs, and performed as a James Brown impersonator called Black Velvet. His brother was murdered, a loss he sang about. Daptone Records discovered him, and he released his debut album at 62. No Time for Dreaming is raw, emotional soul, and Bradley became known as \"the Screaming Eagle of Soul.\""
   },
   {
+    "id": "janelle-monae-the-archandroid",
+    "title": "The ArchAndroid",
+    "artist": "Janelle Monáe",
+    "releaseDate": "2010",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Janelle Monáe is a singer from Kansas City, Kansas. The ArchAndroid is a concept album about Cindi Mayweather, an android who falls in love with a human. It mixes funk, soul, rock, hip-hop and classical music. Songs like \"Tightrope\", with Big Boi, made it widely praised."
+  },
+  {
     "id": "raphael-saadiq-the-way-i-see-it",
     "title": "The Way I See It",
     "artist": "Raphael Saadiq",
@@ -11209,6 +11259,16 @@ window.DJ_ALBUMS = [
     "history": "Sharon Jones worked as a corrections officer at New York's Rikers Island and as an armored car guard while trying to make it as a singer, after being told she was too short, too Black, too fat and too old. With the Dap-Kings, Daptone Records' house band, she made old-school soul that sounded like the 1960s. Their band also backed Amy Winehouse on Back to Black."
   },
   {
+    "id": "ledisi-lost-and-found",
+    "title": "Lost & Found",
+    "artist": "Ledisi",
+    "releaseDate": "2007",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ledisi is a singer from New Orleans who grew up in Oakland. Lost & Found was her first album for Verve after years of independent releases. Its mix of soul, jazz and gospel earned her Grammy nominations, including Best New Artist, and her powerful voice made her a favorite of soul fans."
+  },
+  {
     "id": "amy-winehouse-back-to-black",
     "title": "Back to Black",
     "artist": "Amy Winehouse",
@@ -11247,6 +11307,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Darondo was a soul singer from the San Francisco Bay Area who released a few singles in the early 1970s and became a local legend for his flashy style. He left music and later worked as a physical therapist. In 2006, Ubiquity Records released this collection of his recordings, and his song \"Didn't I\" was later featured in Breaking Bad."
+  },
+  {
+    "id": "corinne-bailey-rae-corinne-bailey-rae",
+    "title": "Corinne Bailey Rae",
+    "artist": "Corinne Bailey Rae",
+    "releaseDate": "2006",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Corinne Bailey Rae is a singer and guitarist from Leeds. Her debut mixes soul, jazz and folk with her soft, warm voice. \"Put Your Records On\" and \"Like a Star\" became hits, and the album reached number one in the UK and sold millions around the world."
   },
   {
     "id": "chris-brown-chris-brown",
@@ -11367,6 +11437,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Dwele is a singer, trumpeter and producer from Detroit who first got attention by singing on records by Slum Village. His debut album is warm neo-soul with jazzy chords, horns and laid-back beats. The single \"Find a Way\" made him a favourite with neo-soul fans, and he later sang on Kanye West's \"Flashing Lights\"."
+  },
+  {
+    "id": "kem-kemistry",
+    "title": "Kemistry",
+    "artist": "Kem",
+    "releaseDate": "2003",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kem is a singer from Detroit who had once been homeless before he turned his life around. He released Kemistry independently before Motown signed him and reissued it. Its smooth, jazzy adult R&B, with songs like \"Love Calls\", built a large following through word of mouth."
+  },
+  {
+    "id": "anthony-hamilton-comin-from-where-i-m-from",
+    "title": "Comin' from Where I'm From",
+    "artist": "Anthony Hamilton",
+    "releaseDate": "2003",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Anthony Hamilton is a singer from Charlotte, North Carolina, with a raw, gospel-influenced voice. After years of struggles, his debut on Arista was a success. Its title track and \"Charlene\" made it a platinum album, and his down-to-earth Southern soul style was praised."
   },
   {
     "id": "brandy-full-moon",
@@ -11637,6 +11727,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "K-Ci and JoJo Hailey are brothers from North Carolina who were members of the group Jodeci. Their first duo album includes \"All My Life\", a heartfelt ballad that topped the US chart and became a wedding favorite. It went double platinum."
+  },
+  {
+    "id": "brian-mcknight-anytime",
+    "title": "Anytime",
+    "artist": "Brian McKnight",
+    "releaseDate": "1997",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Brian McKnight is a singer and multi-instrumentalist from Buffalo, New York. Anytime is full of smooth, romantic ballads, with his falsetto and piano. Its title track became a hit, and the album went platinum. He became one of the leading R&B balladeers of the 1990s."
   },
   {
     "id": "ginuwine-ginuwine-the-bachelor",
@@ -11949,6 +12049,16 @@ window.DJ_ALBUMS = [
     "history": "Bobby Brown left New Edition for a solo career and became one of the biggest stars of the late 80s. Don't Be Cruel was produced partly by Teddy Riley and L.A. Reid with Babyface. With hits like \"My Prerogative\" and \"Every Little Step\", it was the best-selling album of 1989 in the United States."
   },
   {
+    "id": "guy-guy",
+    "title": "Guy",
+    "artist": "Guy",
+    "releaseDate": "1988",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Guy were a New York group of Teddy Riley with brothers Aaron and Damion Hall. Their debut was a defining album of new jack swing, a mix of R&B singing with hip-hop beats. Songs like \"Groove Me\" and \"I Like\" were R&B hits, and Riley later produced for Michael Jackson and Bobby Brown."
+  },
+  {
     "id": "prince-sign-o-the-times",
     "title": "Sign o' the Times",
     "artist": "Prince",
@@ -12029,6 +12139,16 @@ window.DJ_ALBUMS = [
     "history": "Helen Folasade Adu was born in Nigeria and raised in Essex, England, and studied fashion design before singing with a band. Her group, named Sade after her, made a smooth, jazzy debut that stood out in the synth-heavy 1980s. \"Smooth Operator\" and \"Your Love Is King\" became hits, and Diamond Life won the BRIT Award for Best British Album."
   },
   {
+    "id": "sheila-e-the-glamorous-life",
+    "title": "The Glamorous Life",
+    "artist": "Sheila E.",
+    "releaseDate": "1984",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sheila E. is a percussionist and singer from Oakland, the daughter of drummer Pete Escovedo. Her debut album was produced with Prince. Its title track, about a woman who wants money and fame, became a hit, and her skills on timbales and drums made her a star."
+  },
+  {
     "id": "lionel-richie-can-t-slow-down",
     "title": "Can't Slow Down",
     "artist": "Lionel Richie",
@@ -12057,6 +12177,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Shalamar were a group of Howard Hewett, Jody Watley and Jeffrey Daniel, who was famous for his dancing. Friends was their biggest album in the UK. Songs like \"A Night to Remember\", whose video showed Daniel's robot dancing, and \"There It Is\" became classics of post-disco soul."
+  },
+  {
+    "id": "patrice-rushen-straight-from-the-heart",
+    "title": "Straight from the Heart",
+    "artist": "Patrice Rushen",
+    "releaseDate": "1982",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Patrice Rushen is a jazz pianist, singer and composer from Los Angeles. Straight from the Heart includes \"Forget Me Nots\", a funky dance hit with a slap bass line that was later sampled for Will Smith's \"Men in Black\". She later became a successful music director and educator."
+  },
+  {
+    "id": "the-time-what-time-is-it",
+    "title": "What Time Is It?",
+    "artist": "The Time",
+    "releaseDate": "1982",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Time were a Minneapolis funk band formed by Prince, led by singer Morris Day. Their second album includes \"777-9311\" and \"The Walk\". Their members included Jimmy Jam and Terry Lewis, who went on to become famous producers. Day's comedy and style made the band famous in the film Purple Rain."
   },
   {
     "id": "luther-vandross-never-too-much",
@@ -12269,6 +12409,16 @@ window.DJ_ALBUMS = [
     "history": "Harold Melvin & the Blue Notes were a Philadelphia vocal group with Teddy Pendergrass on lead vocals. Wake Up Everybody, produced by Gamble and Huff, includes the title track, a call for people to improve the world, and \"Bad Luck\". It was Pendergrass's last album with the group before his solo career."
   },
   {
+    "id": "allen-toussaint-southern-nights",
+    "title": "Southern Nights",
+    "artist": "Allen Toussaint",
+    "releaseDate": "1975",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Allen Toussaint was a New Orleans producer, pianist and songwriter who wrote hits for many artists. Southern Nights is one of his own albums, with dreamy, psychedelic soul arrangements. Its title song, about childhood nights in Louisiana, was later a number-one hit for Glen Campbell."
+  },
+  {
     "id": "labelle-nightbirds",
     "title": "Nightbirds",
     "artist": "Labelle",
@@ -12337,6 +12487,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ohio Players were a funk band from Dayton, Ohio, famous for their racy album covers. The title song of Fire, with its siren sound effect and heavy groove, topped the US pop and R&B charts. The album also went to number one, and the band became one of the most popular funk acts of the 1970s."
+  },
+  {
+    "id": "the-meters-rejuvenation",
+    "title": "Rejuvenation",
+    "artist": "The Meters",
+    "releaseDate": "1974",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Meters were a New Orleans band of Art Neville, Leo Nocentelli, George Porter Jr. and Zigaboo Modeliste. They backed many artists and helped invent funk with their loose, syncopated grooves. Rejuvenation includes \"Hey Pocky A-Way\" and \"Just Kissed My Baby\", and its drum breaks have been sampled widely."
   },
   {
     "id": "marvin-gaye-let-s-get-it-on",
@@ -12527,6 +12687,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Chi-Lites were a vocal group from Chicago led by Eugene Record, who wrote and produced most of their songs. A Lonely Man includes \"Oh Girl\", a sad ballad with harmonica that topped the US charts, and \"Have You Seen Her\". Their soft, sweet harmonies have been sampled by many hip-hop artists."
+  },
+  {
+    "id": "the-staple-singers-be-altitude-respect-yourself",
+    "title": "Be Altitude: Respect Yourself",
+    "artist": "The Staple Singers",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Staple Singers were a family gospel group led by guitarist Roebuck \"Pops\" Staples, with his daughter Mavis singing lead. Recorded for Stax with the Muscle Shoals rhythm section, this album includes \"Respect Yourself\" and \"I'll Take You There\", which reached number one. Its message songs mixed soul with gospel."
   },
   {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
@@ -12739,6 +12909,16 @@ window.DJ_ALBUMS = [
     "history": "The Delfonics were from Philadelphia and helped create the lush \"Philly soul\" sound with producer Thom Bell. Their debut's title track, with William Hart's falsetto, became a hit. Decades later, Quentin Tarantino featured their music in the film Jackie Brown."
   },
   {
+    "id": "dr-john-gris-gris",
+    "title": "Gris-Gris",
+    "artist": "Dr. John",
+    "releaseDate": "1968",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dr. John was the stage name of Mac Rebennack, a New Orleans session musician. Gris-Gris, recorded in Los Angeles, mixes New Orleans R&B with voodoo imagery, chanting and swampy psychedelic sounds. Songs like \"I Walk on Guilded Splinters\" made it a cult classic, and he became a legend of New Orleans music."
+  },
+  {
     "id": "aretha-franklin-i-never-loved-a-man-the-way-i-love-you",
     "title": "I Never Loved a Man the Way I Love You",
     "artist": "Aretha Franklin",
@@ -12837,6 +13017,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Smokey Robinson was Motown's leading songwriter as well as the lead singer of the Miracles. Going to a Go-Go includes \"The Tracks of My Tears\", \"Ooo Baby Baby\" and \"My Girl Has Gone\". It was the first album credited to Smokey Robinson & the Miracles, and Bob Dylan reportedly called Robinson America's greatest living poet."
+  },
+  {
+    "id": "the-impressions-people-get-ready",
+    "title": "People Get Ready",
+    "artist": "The Impressions",
+    "releaseDate": "1965",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Impressions were a Chicago vocal group led by Curtis Mayfield, who wrote and produced their songs. The title song of this album uses the image of a train to heaven to speak about hope and the civil rights movement. Martin Luther King Jr. called it an unofficial anthem of the movement, and it has been covered by many artists."
   },
   {
     "id": "sam-cooke-ain-t-that-good-news",
