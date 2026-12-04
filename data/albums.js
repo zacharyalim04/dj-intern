@@ -9259,6 +9259,16 @@ window.DJ_ALBUMS = [
     "history": "Haircut One Hundred were an English band from Beckenham led by singer Nick Heyward. Pelican West mixes pop with funk, Latin percussion and jangly guitars, and their preppy style made them teen idols. It includes \"Love Plus One\" and \"Favourite Shirts (Boy Meets Girl)\"."
   },
   {
+    "id": "michael-mcdonald-if-that-s-what-it-takes",
+    "title": "If That's What It Takes",
+    "artist": "Michael McDonald",
+    "releaseDate": "1982",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Michael McDonald is an American singer and keyboardist from St. Louis, known for his soulful voice, who sang with the Doobie Brothers. If That's What It Takes, his first solo album, includes \"I Keep Forgettin' (Every Time You're Near)\", which was later sampled in Warren G and Nate Dogg's \"Regulate\"."
+  },
+  {
     "id": "japan-tin-drum",
     "title": "Tin Drum",
     "artist": "Japan",
@@ -9399,6 +9409,26 @@ window.DJ_ALBUMS = [
     "history": "Tom Tom Club were a side project of Tina Weymouth and Chris Frantz, the bassist and drummer of Talking Heads. Their debut, recorded in the Bahamas, mixes funk, rap and pop. It includes \"Genius of Love\", which was sampled by many hip-hop artists and in Mariah Carey's \"Fantasy\", and \"Wordy Rappinghood\"."
   },
   {
+    "id": "stevie-nicks-bella-donna",
+    "title": "Bella Donna",
+    "artist": "Stevie Nicks",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Stevie Nicks is an American singer-songwriter and a member of Fleetwood Mac, known for her mystical style. Bella Donna, her first solo album, reached number one in the US. It includes \"Stop Draggin' My Heart Around\" with Tom Petty, \"Leather and Lace\" with Don Henley and \"Edge of Seventeen\"."
+  },
+  {
+    "id": "kim-carnes-mistaken-identity",
+    "title": "Mistaken Identity",
+    "artist": "Kim Carnes",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kim Carnes is an American singer-songwriter from Los Angeles known for her husky voice. Mistaken Identity includes her synth-driven version of \"Bette Davis Eyes\", written by Jackie DeShannon and Donna Weiss, which spent nine weeks at number one in the US and won the Grammy for Record of the Year."
+  },
+  {
     "id": "miki-matsubara-pocket-park",
     "title": "Pocket Park",
     "artist": "Miki Matsubara",
@@ -9417,6 +9447,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Diana Ross had led the Supremes before going solo. For Diana she worked with Nile Rodgers and Bernard Edwards of Chic, whose funky disco grooves gave her a fresh sound. \"Upside Down\" went to number one in the US, and \"I'm Coming Out\" became a gay pride anthem. Ross remixed the album herself, which annoyed Chic."
+  },
+  {
+    "id": "air-supply-lost-in-love",
+    "title": "Lost in Love",
+    "artist": "Air Supply",
+    "releaseDate": "1980",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Air Supply are a soft rock duo formed in Melbourne, Australia, by singer Russell Hitchcock and songwriter Graham Russell. Lost in Love includes its title track, \"All Out of Love\" and \"Every Woman in the World\", all big hits in the US. Their romantic ballads made them stars of soft rock."
   },
   {
     "id": "michael-jackson-off-the-wall",
@@ -9447,6 +9487,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Christopher Cross is a singer from San Antonio, Texas, with a soft, high voice. His debut album includes \"Sailing\" and \"Ride Like the Wind\", with Michael McDonald. It won five Grammys, including Album of the Year and Best New Artist, and became a classic of soft rock."
+  },
+  {
+    "id": "rickie-lee-jones-rickie-lee-jones",
+    "title": "Rickie Lee Jones",
+    "artist": "Rickie Lee Jones",
+    "releaseDate": "1979",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rickie Lee Jones is an American singer-songwriter from Chicago known for her jazzy, bohemian style and her red beret. Her debut includes \"Chuck E.'s in Love\", about her friend Chuck E. Weiss, which became a big hit. She won the Grammy for Best New Artist."
   },
   {
     "id": "kate-bush-the-kick-inside",
@@ -9517,6 +9567,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "10cc were an English band from Stockport, near Manchester, who built their own studio, Strawberry Studios. The Original Soundtrack includes \"I'm Not in Love\", famous for its dreamy background of dozens of layered voices on tape loops, and \"Life Is a Minestrone\". It was a big hit in Britain and the US."
+  },
+  {
+    "id": "captain-and-tennille-love-will-keep-us-together",
+    "title": "Love Will Keep Us Together",
+    "artist": "Captain & Tennille",
+    "releaseDate": "1975",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Captain & Tennille were an American married duo of keyboardist Daryl Dragon, who always wore a captain's hat, and singer Toni Tennille. The title track of their debut, written by Neil Sedaka, was the best-selling US single of 1975 and won the Grammy for Record of the Year."
   },
   {
     "id": "sparks-kimono-my-house",
@@ -9647,6 +9707,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Neil Diamond is an American singer-songwriter from Brooklyn who wrote hits for the Monkees before becoming a star himself. Hot August Night is a live double album recorded at the Greek Theatre in Los Angeles. It includes \"Sweet Caroline\" and \"Cracklin' Rosie\", and became one of his best-selling records."
+  },
+  {
+    "id": "bread-baby-i-m-a-want-you",
+    "title": "Baby I'm-a Want You",
+    "artist": "Bread",
+    "releaseDate": "1972",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bread were an American soft rock band from Los Angeles led by singer and songwriter David Gates. Baby I'm-a Want You includes its title track and \"Everything I Own\", a gentle ballad Gates wrote about his late father, which many later artists covered. Their soft sound defined early 1970s radio."
+  },
+  {
+    "id": "seals-and-crofts-summer-breeze",
+    "title": "Summer Breeze",
+    "artist": "Seals and Crofts",
+    "releaseDate": "1972",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Seals and Crofts were an American soft rock duo from Texas, Jim Seals and Dash Crofts, who were followers of the Bahá'í faith. Summer Breeze mixes folk, pop and soft rock with gentle harmonies and mandolin. Its title track, a warm song about home and family, became their signature hit."
   },
   {
     "id": "serge-gainsbourg-histoire-de-melody-nelson",
