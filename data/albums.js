@@ -12019,6 +12019,16 @@ window.DJ_ALBUMS = [
     "history": "Rhian Teasdale and Hester Chambers met at college on the Isle of Wight, and formed Wet Leg after a ride on a Ferris wheel. Their debut single \"Chaise Longue,\" full of deadpan humor and innuendo, went viral. Their self-titled album topped the UK charts and won two Grammys."
   },
   {
+    "id": "big-thief-dragon-new-warm-mountain-i-believe-in-you",
+    "title": "Dragon New Warm Mountain I Believe in You",
+    "artist": "Big Thief",
+    "releaseDate": "2022-02-11",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Big Thief recorded Dragon New Warm Mountain I Believe in You in four very different places, including upstate New York, the Rocky Mountains, Arizona and California. The 20-song double album ranges from folk to country to noisy rock. \"Simulation Swarm\" and \"Change\" became fan favorites."
+  },
+  {
     "id": "black-country-new-road-ants-from-up-there",
     "title": "Ants from Up There",
     "artist": "Black Country, New Road",
@@ -12097,6 +12107,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Fiona Apple recorded Fetch the Bolt Cutters at her home in Venice Beach over several years, using the house itself as an instrument, banging on walls and furniture and including her dogs barking. The title comes from the TV show The Fall. It won two Grammys and received a perfect score from Pitchfork."
+  },
+  {
+    "id": "waxahatchee-saint-cloud",
+    "title": "Saint Cloud",
+    "artist": "Waxahatchee",
+    "releaseDate": "2020-03-27",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Waxahatchee is Katie Crutchfield from Birmingham, Alabama, named after a creek near her home. She made Saint Cloud after getting sober, and it moved from her earlier punk sound to warm Americana. \"Fire\" and \"Lilacs\" became favorites, and many critics named it among the best albums of 2020."
   },
   {
     "id": "tame-impala-the-slow-rush",
@@ -12209,6 +12229,16 @@ window.DJ_ALBUMS = [
     "history": "Soccer Mommy is Sophie Allison, a Nashville songwriter who began by posting songs on Bandcamp while studying at NYU. Clean, her first studio album, is about insecurity, jealousy and relationships. \"Your Dog\" became a fan favorite and an anthem about refusing to be controlled."
   },
   {
+    "id": "lucy-dacus-historian",
+    "title": "Historian",
+    "artist": "Lucy Dacus",
+    "releaseDate": "2018-03-02",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lucy Dacus is a singer-songwriter from Richmond, Virginia, who was adopted as an infant. Historian is about loss, faith and growing up, ending with the long, building \"Historians.\" She later formed boygenius with Julien Baker and Phoebe Bridgers."
+  },
+  {
     "id": "car-seat-headrest-twin-fantasy",
     "title": "Twin Fantasy",
     "artist": "Car Seat Headrest",
@@ -12269,6 +12299,16 @@ window.DJ_ALBUMS = [
     "history": "Mount Eerie is the later project of Phil Elverum. In 2016, his wife, the artist Geneviève Castrée, died of pancreatic cancer, leaving him with their young daughter. A Crow Looked at Me was recorded in the room where she died, using her instruments. Its songs are plain, unflinching descriptions of grief, and many listeners found it hard but important to hear."
   },
   {
+    "id": "angel-olsen-my-woman",
+    "title": "My Woman",
+    "artist": "Angel Olsen",
+    "releaseDate": "2016-09-02",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Angel Olsen is a singer-songwriter who grew up in St. Louis, adopted as a young child. My Woman is split into two halves: punchy rock songs like \"Shut Up Kiss Me\" and longer, slow-burning ones like \"Sister.\" Her powerful voice and changing styles made her one of indie's most acclaimed artists."
+  },
+  {
     "id": "mitski-puberty-2",
     "title": "Puberty 2",
     "artist": "Mitski",
@@ -12279,6 +12319,16 @@ window.DJ_ALBUMS = [
     "history": "Mitski Miyawaki was born in Japan and moved often as a child because of her father's work, living in many countries. She studied composition at SUNY Purchase. Puberty 2 is about the impossibility of lasting happiness, and \"Your Best American Girl\" became an anthem about feeling like an outsider in an interracial relationship."
   },
   {
+    "id": "frankie-cosmos-next-thing",
+    "title": "Next Thing",
+    "artist": "Frankie Cosmos",
+    "releaseDate": "2016-04-01",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Frankie Cosmos is Greta Kline, the daughter of actors Kevin Kline and Phoebe Cates. She recorded dozens of short songs at home before forming a band. Next Thing is full of tiny, sweet indie pop songs about growing up and relationships, most under two minutes."
+  },
+  {
     "id": "pinegrove-cardinal",
     "title": "Cardinal",
     "artist": "Pinegrove",
@@ -12287,6 +12337,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Pinegrove are a band from Montclair, New Jersey, led by Evan Stephens Hall. Cardinal mixes indie rock with country twang and long, wordy lyrics about friendship and communication. The band's logo, two interlocking squares, became popular as a tattoo among fans. It became a cult favorite among young indie fans."
+  },
+  {
+    "id": "julien-baker-sprained-ankle",
+    "title": "Sprained Ankle",
+    "artist": "Julien Baker",
+    "releaseDate": "2015-10-23",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Julien Baker is from Memphis and played in a punk band as a teenager. Sprained Ankle was recorded in a few days while she was a college student, mostly with just her voice and guitar. Its songs about addiction, faith and depression became an indie sensation."
   },
   {
     "id": "beach-house-depression-cherry",
@@ -12309,6 +12369,26 @@ window.DJ_ALBUMS = [
     "history": "Tame Impala is the project of Kevin Parker from Perth, Australia, who writes, plays and produces nearly everything himself. On Currents he moved away from psychedelic guitars toward synths and disco grooves, and the songs describe someone changing into a new person after a breakup. \"The Less I Know the Better\" became a huge hit, and Rihanna covered \"New Person, Same Old Mistakes\" as \"Same Ol' Mistakes.\""
   },
   {
+    "id": "hop-along-painted-shut",
+    "title": "Painted Shut",
+    "artist": "Hop Along",
+    "releaseDate": "2015-05-01",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Hop Along are a Philadelphia band led by Frances Quinlan, known for her raspy, explosive voice. Painted Shut includes \"Buddy in the Parade,\" about the forgotten New Orleans jazz pioneer Buddy Bolden. It was released on Saddle Creek and widely praised."
+  },
+  {
+    "id": "courtney-barnett-sometimes-i-sit-and-think-and-sometimes-i-just-sit",
+    "title": "Sometimes I Sit and Think, and Sometimes I Just Sit",
+    "artist": "Courtney Barnett",
+    "releaseDate": "2015-03-20",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Courtney Barnett is from Melbourne and known for her deadpan, conversational lyrics. Her debut album turns everyday life into witty stories, like \"Avant Gardener,\" about having an allergic reaction while gardening, and \"Depreston,\" about house-hunting in the suburbs. She was nominated for the Grammy for Best New Artist."
+  },
+  {
     "id": "hozier-hozier",
     "title": "Hozier",
     "artist": "Hozier",
@@ -12317,6 +12397,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Andrew Hozier-Byrne grew up in Bray, Ireland, in a family that loved blues, and dropped out of Trinity College Dublin to pursue music. His debut includes \"Take Me to Church,\" a soulful song that criticizes the Catholic Church's treatment of gay people. Its video, showing a gay couple attacked, went viral and turned the song into a worldwide hit."
+  },
+  {
+    "id": "alvvays-alvvays",
+    "title": "Alvvays",
+    "artist": "Alvvays",
+    "releaseDate": "2014-07-22",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Alvvays are a Toronto band led by Molly Rankin, from Cape Breton Island, Nova Scotia, whose family were well-known Celtic musicians. Their debut includes \"Archie, Marry Me,\" a jangly song about skipping a traditional wedding. Its sunny, nostalgic indie pop made them favorites."
   },
   {
     "id": "lana-del-rey-ultraviolence",
@@ -12329,6 +12419,16 @@ window.DJ_ALBUMS = [
     "history": "For Ultraviolence, Lana Del Rey worked with Dan Auerbach of the Black Keys, who recorded the band playing live. The album is darker and more guitar-driven than Born to Die, with songs about toxic love and fame. Its title track's references to violence in relationships sparked controversy."
   },
   {
+    "id": "sharon-van-etten-are-we-there",
+    "title": "Are We There",
+    "artist": "Sharon Van Etten",
+    "releaseDate": "2014-05-27",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Sharon Van Etten grew up in New Jersey and moved to Brooklyn after leaving an abusive relationship. Are We There, which she produced herself, is about love and its difficulties. \"Every Time the Sun Comes Up\" is a wry, funny closer. She later studied psychology and acted in the TV series The OA."
+  },
+  {
     "id": "mac-demarco-salad-days",
     "title": "Salad Days",
     "artist": "Mac DeMarco",
@@ -12337,6 +12437,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Mac DeMarco is a Canadian songwriter known for his goofy, laid-back persona and gap-toothed grin. He recorded Salad Days alone in his Brooklyn apartment, using warbly, slightly out-of-tune guitars. Beneath the relaxed sound, the songs are about feeling worn out at 23. \"Chamber of Reflection\" borrows from a 1970s Japanese synth track by Shigeo Sekito."
+  },
+  {
+    "id": "the-war-on-drugs-lost-in-the-dream",
+    "title": "Lost in the Dream",
+    "artist": "The War on Drugs",
+    "releaseDate": "2014-03-18",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The War on Drugs are a Philadelphia band led by Adam Granduciel. He made Lost in the Dream while struggling with depression and anxiety after a breakup, spending months perfecting its sound. Its long, driving songs recall Bruce Springsteen and Dire Straits, and \"Red Eyes\" became a hit."
   },
   {
     "id": "lorde-pure-heroine",
@@ -12389,6 +12499,16 @@ window.DJ_ALBUMS = [
     "history": "The Neighbourhood formed in Newbury Park, California, led by singer Jesse Rutherford, and they presented everything in black and white, from photos to videos. Their debut includes \"Sweater Weather,\" a moody love song that was a modest radio hit at first. Years later, it exploded again on TikTok and became one of the most-streamed rock songs ever."
   },
   {
+    "id": "kurt-vile-wakin-on-a-pretty-daze",
+    "title": "Wakin on a Pretty Daze",
+    "artist": "Kurt Vile",
+    "releaseDate": "2013-04-09",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kurt Vile is a Philadelphia guitarist who worked as a forklift driver while making his first records, and he was a founding member of the War on Drugs. Wakin on a Pretty Daze is relaxed and sprawling, with long, hazy songs like the nine-minute opener \"Wakin on a Pretty Day.\" The cover is a mural painted in Philadelphia."
+  },
+  {
     "id": "mutual-benefit-love-s-crushing-diamond",
     "title": "Love's Crushing Diamond",
     "artist": "Mutual Benefit",
@@ -12397,6 +12517,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Mutual Benefit is the project of Jordan Lee, who recorded Love's Crushing Diamond in several cities while moving around the country, with friends adding violin, banjo and voices. The album is gentle, orchestral folk about hope and kindness in hard times. It spread through blogs and word of mouth and became a small indie success."
+  },
+  {
+    "id": "mac-demarco-2",
+    "title": "2",
+    "artist": "Mac DeMarco",
+    "releaseDate": "2012-10-16",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mac DeMarco is a Canadian musician who moved to Montreal and recorded his music at home. 2 introduced his slacker style, with slightly wobbly guitars and goofy humor. \"Ode to Viceroy,\" about his favorite cheap cigarettes, and \"Freaking Out the Neighborhood\" became indie favorites."
   },
   {
     "id": "tame-impala-lonerism",
@@ -12409,6 +12539,16 @@ window.DJ_ALBUMS = [
     "history": "Kevin Parker made Lonerism partly in Perth and partly while living in Paris, and the album is about feeling cut off from other people. The cover photo shows a crowd in Paris's Luxembourg Gardens seen through an iron fence, as if the listener is shut outside. Songs like \"Feels Like We Only Go Backwards\" and \"Elephant\" made Tame Impala festival favorites."
   },
   {
+    "id": "beach-house-bloom",
+    "title": "Bloom",
+    "artist": "Beach House",
+    "releaseDate": "2012-05-15",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Beach House are Victoria Legrand and Alex Scally from Baltimore. Bloom continued their dreamy, hazy sound, with \"Myth\" and \"Lazuli.\" Legrand's deep, dramatic voice and Scally's shimmering guitar made them one of the leading dream pop bands."
+  },
+  {
     "id": "lana-del-rey-born-to-die",
     "title": "Born to Die",
     "artist": "Lana Del Rey",
@@ -12417,6 +12557,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Lizzy Grant had released music with little success before reinventing herself as Lana Del Rey, a glamorous, melancholy singer obsessed with old Hollywood and Americana. \"Video Games,\" with a homemade video built from old film clips, went viral online. After a widely criticized appearance on Saturday Night Live, debates about her authenticity raged, but Born to Die became one of the most successful debuts of the decade."
+  },
+  {
+    "id": "real-estate-days",
+    "title": "Days",
+    "artist": "Real Estate",
+    "releaseDate": "2011-10-18",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Real Estate are from Ridgewood, New Jersey, and their gentle, chiming guitar music evokes suburban afternoons. Days, their second album, includes \"It's Real\" and \"Green Aisles.\" Guitarist Matt Mondanile left the band in 2017."
   },
   {
     "id": "bon-iver-bon-iver-bon-iver",
@@ -12439,6 +12589,16 @@ window.DJ_ALBUMS = [
     "history": "Mark Foster moved to Los Angeles from Ohio and worked writing jingles for commercials before forming Foster the People. \"Pumped Up Kicks\" sounds like a sunny pop song, but its lyrics are told from the point of view of a troubled teenager planning violence, meant to draw attention to youth isolation and gun violence. It became a massive hit, and Torches was nominated for a Grammy."
   },
   {
+    "id": "deerhunter-halcyon-digest",
+    "title": "Halcyon Digest",
+    "artist": "Deerhunter",
+    "releaseDate": "2010-09-27",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Deerhunter are an Atlanta band led by Bradford Cox, who has Marfan syndrome and wrote openly about his life. Halcyon Digest is about memory and nostalgia, with \"Helicopter\" and \"Desire Lines.\" \"He Would Have Laughed\" is a tribute to garage rocker Jay Reatard, who died in 2010."
+  },
+  {
     "id": "arcade-fire-the-suburbs",
     "title": "The Suburbs",
     "artist": "Arcade Fire",
@@ -12447,6 +12607,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Brothers Win and Will Butler grew up in the suburbs of Houston, and The Suburbs is about growing up in sprawling neighborhoods, nostalgia and losing innocence. It won the Grammy for Album of the Year, a surprise that led many viewers to search online for who the band was. \"Sprawl II (Mountains Beyond Mountains)\" became a highlight."
+  },
+  {
+    "id": "the-national-high-violet",
+    "title": "High Violet",
+    "artist": "The National",
+    "releaseDate": "2010-05-11",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The National are from Cincinnati and moved to Brooklyn. High Violet is about anxiety, parenthood and adult responsibility, sung in Matt Berninger's deep baritone. \"Bloodbuzz Ohio\" and \"England\" became favorites, and the band once played \"Sorrow\" for six hours straight at an art installation in New York."
+  },
+  {
+    "id": "foals-total-life-forever",
+    "title": "Total Life Forever",
+    "artist": "Foals",
+    "releaseDate": "2010-05-10",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Foals formed in Oxford and were known for their mathematical, angular guitar lines. Total Life Forever is more atmospheric than their debut, with \"Spanish Sahara,\" a slow-building song about loss. It was nominated for the Mercury Prize."
+  },
+  {
+    "id": "two-door-cinema-club-tourist-history",
+    "title": "Tourist History",
+    "artist": "Two Door Cinema Club",
+    "releaseDate": "2010-02-26",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Two Door Cinema Club are from Bangor and Donaghadee in Northern Ireland, and their name came from a mispronunciation of a local cinema, the Tudor Cinema. Tourist History is full of fast, bright guitar pop like \"What You Know\" and \"Something Good Can Work.\""
   },
   {
     "id": "beach-house-teen-dream",
@@ -12477,6 +12667,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Florence Welch grew up in south London and was discovered when she followed a music manager into a nightclub bathroom and sang to her. Lungs is full of dramatic, gothic love songs with harps and pounding drums. \"Dog Days Are Over\" and her cover of Candi Staton's \"You've Got the Love\" became hits, and the album spent weeks at number one in the UK."
+  },
+  {
+    "id": "grizzly-bear-veckatimest",
+    "title": "Veckatimest",
+    "artist": "Grizzly Bear",
+    "releaseDate": "2009-05-26",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grizzly Bear are a Brooklyn band known for rich vocal harmonies and intricate arrangements. Veckatimest is named after an island in Massachusetts, and features the Brooklyn Youth Chorus. \"Two Weeks\" became their best-known song, and Jay-Z and Beyoncé were seen at one of their concerts."
+  },
+  {
+    "id": "phoenix-wolfgang-amadeus-phoenix",
+    "title": "Wolfgang Amadeus Phoenix",
+    "artist": "Phoenix",
+    "releaseDate": "2009-05-25",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Phoenix are a French band from Versailles who grew up together and sing in English. Wolfgang Amadeus Phoenix, named partly after Mozart, includes \"1901\" and \"Lisztomania.\" It won the Grammy for Best Alternative Music Album and made them stars in America."
+  },
+  {
+    "id": "yeah-yeah-yeahs-it-s-blitz",
+    "title": "It's Blitz!",
+    "artist": "Yeah Yeah Yeahs",
+    "releaseDate": "2009-03-31",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "On It's Blitz!, Yeah Yeah Yeahs traded much of their guitar noise for synthesizers and dance beats. Karen O's \"Zero\" and \"Heads Will Roll\" became club hits, and a remix of \"Heads Will Roll\" by A-Trak became even bigger. The album also includes the tender ballad \"Hysteric.\""
   },
   {
     "id": "animal-collective-merriweather-post-pavilion",
@@ -12539,6 +12759,16 @@ window.DJ_ALBUMS = [
     "history": "Andrew VanWyngarden and Ben Goldwasser met as students at Wesleyan University in Connecticut and began making music as a joke. Their debut, produced by Dave Fridmann, includes \"Time to Pretend,\" a sarcastic fantasy about rock-star excess, plus \"Kids\" and \"Electric Feel.\" The songs became huge, and MGMT spent years trying to escape the hits with stranger music."
   },
   {
+    "id": "spoon-ga-ga-ga-ga-ga",
+    "title": "Ga Ga Ga Ga Ga",
+    "artist": "Spoon",
+    "releaseDate": "2007-07-10",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Spoon are an Austin, Texas, band led by Britt Daniel, known for lean, rhythmic rock. Ga Ga Ga Ga Ga includes \"The Underdog,\" with a horn section, and \"You Got Yr. Cherry Bomb.\" It became their highest-charting album at the time."
+  },
+  {
     "id": "the-national-boxer",
     "title": "Boxer",
     "artist": "The National",
@@ -12557,6 +12787,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Arctic Monkeys made Favourite Worst Nightmare just a year after their record-breaking debut. It is faster and heavier, with Alex Turner's witty lyrics about nightlife and relationships. \"Fluorescent Adolescent\" and \"505,\" a slow-building love song, became fan favorites, and \"505\" later went viral on TikTok."
+  },
+  {
+    "id": "arcade-fire-neon-bible",
+    "title": "Neon Bible",
+    "artist": "Arcade Fire",
+    "releaseDate": "2007-03-05",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Arcade Fire recorded much of Neon Bible in a former church they bought in Farnham, Quebec, using its pipe organ. The album is darker than Funeral, about fear, religion and the media in post-9/11 America. \"No Cars Go\" and \"Intervention\" are among its best-known songs."
   },
   {
     "id": "joanna-newsom-ys",
@@ -12589,6 +12829,16 @@ window.DJ_ALBUMS = [
     "history": "Arctic Monkeys gave away demos at their early gigs, and fans shared them online, building a huge following before the band had a record deal. Their debut, sharp and funny songs about nights out in Sheffield, became the fastest-selling debut album in UK history. The title comes from a line in the 1960 film Saturday Night and Sunday Morning. It won the Mercury Prize."
   },
   {
+    "id": "death-cab-for-cutie-plans",
+    "title": "Plans",
+    "artist": "Death Cab for Cutie",
+    "releaseDate": "2005-08-30",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Plans was Death Cab for Cutie's first album on a major label, Atlantic. It includes \"I Will Follow You into the Dark,\" a simple acoustic song about love and death, and \"Soul Meets Body.\" It was nominated for a Grammy. The band had become well known after being mentioned on the TV show The O.C."
+  },
+  {
     "id": "sufjan-stevens-illinois",
     "title": "Illinois",
     "artist": "Sufjan Stevens",
@@ -12619,6 +12869,16 @@ window.DJ_ALBUMS = [
     "history": "Bloc Party were a London band led by Kele Okereke, the son of Nigerian immigrants. Their debut Silent Alarm combines jittery post-punk guitars with lyrics about politics, war and youth. \"Banquet\" and \"Helicopter\" became hits. It was nominated for the Mercury Prize."
   },
   {
+    "id": "interpol-antics",
+    "title": "Antics",
+    "artist": "Interpol",
+    "releaseDate": "2004-09-27",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Interpol formed in New York and were known for their sharp suits and dark, Joy Division-influenced post-punk. Antics, their second album, is more melodic than their debut, with \"Evil,\" \"Slow Hands\" and \"C'mere.\" It became their most commercially successful early record."
+  },
+  {
     "id": "arcade-fire-funeral",
     "title": "Funeral",
     "artist": "Arcade Fire",
@@ -12647,6 +12907,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Modest Mouse came from Issaquah, Washington, and spent years as an indie band with a devoted following. Good News for People Who Love Bad News includes \"Float On,\" an upbeat song about staying positive, written after a difficult period for singer Isaac Brock. It became their biggest hit."
+  },
+  {
+    "id": "sufjan-stevens-seven-swans",
+    "title": "Seven Swans",
+    "artist": "Sufjan Stevens",
+    "releaseDate": "2004-03-16",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Seven Swans is a quiet album of banjo-led songs about faith, many retelling Bible stories, including \"Abraham.\" Sufjan Stevens recorded it with Danielson Famile members. \"The Dress Looks Nice on You\" and \"To Be Alone with You\" became fan favorites."
   },
   {
     "id": "franz-ferdinand-franz-ferdinand",
@@ -12707,6 +12977,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Interpol formed in New York, and their sharp suits and gloomy sound drew comparisons to Joy Division. Turn On the Bright Lights is about life in the city, love and loneliness, and was released a year after the September 11 attacks. Paul Banks's cryptic lyrics and the band's tight guitars made it a defining album of the New York rock revival."
+  },
+  {
+    "id": "the-flaming-lips-yoshimi-battles-the-pink-robots",
+    "title": "Yoshimi Battles the Pink Robots",
+    "artist": "The Flaming Lips",
+    "releaseDate": "2002-07-16",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Flaming Lips formed in Oklahoma City in 1983 and were known for wild live shows with confetti, puppets and giant balloons. Yoshimi Battles the Pink Robots is a gentle, electronic-influenced album, partly inspired by Japanese musician Yoshimi P-We. \"Do You Realize??\" became Oklahoma's official state rock song."
   },
   {
     "id": "wilco-yankee-hotel-foxtrot",
@@ -12787,6 +13067,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "After touring OK Computer, Thom Yorke suffered from depression and writer's block and grew tired of rock music. Inspired by electronic artists like Aphex Twin, Radiohead made Kid A with synthesizers, drum machines and jazz brass, and Yorke cut up his lyrics and pulled lines out of a hat. They released no singles and few interviews, and leaked streams online helped build excitement. It debuted at number one in the US."
+  },
+  {
+    "id": "grandaddy-the-sophtware-slump",
+    "title": "The Sophtware Slump",
+    "artist": "Grandaddy",
+    "releaseDate": "2000-05-30",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grandaddy are from Modesto, California, led by Jason Lytle, a former skateboarder. The Sophtware Slump is about the effects of technology on people and nature, with songs about lonely robots and broken machines. \"He's Simple, He's Dumb, He's the Pilot\" opens it."
   },
   {
     "id": "broadcast-the-noise-made-by-people",
@@ -12899,6 +13189,16 @@ window.DJ_ALBUMS = [
     "history": "Radiohead recorded much of OK Computer in St Catherine's Court, a 16th-century mansion near Bath owned by actress Jane Seymour. Thom Yorke wrote about the alienation of modern life: technology, travel, consumerism and politics. \"Paranoid Android,\" a multi-part song inspired by the Beatles' \"Happiness Is a Warm Gun,\" takes its name from the depressed robot in The Hitchhiker's Guide to the Galaxy. \"Fitter Happier\" is read by a computer voice. It is often called one of the greatest albums of the 1990s."
   },
   {
+    "id": "yo-la-tengo-i-can-hear-the-heart-beating-as-one",
+    "title": "I Can Hear the Heart Beating as One",
+    "artist": "Yo La Tengo",
+    "releaseDate": "1997-04-22",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Yo La Tengo are a trio from Hoboken, New Jersey, led by married couple Ira Kaplan and Georgia Hubley, with James McNew. I Can Hear the Heart Beating as One ranges from gentle pop to noisy guitar jams and bossa nova. It includes \"Autumn Sweater\" and a cover of the Beach Boys' \"Little Honda.\""
+  },
+  {
     "id": "elliott-smith-either-or",
     "title": "Either/Or",
     "artist": "Elliott Smith",
@@ -12907,6 +13207,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Elliott Smith grew up in Texas and Portland, Oregon, and played in the punk band Heatmiser before turning to quiet, whispered songs. Either/Or, named after a book by philosopher Søren Kierkegaard, is full of intricate guitar and melancholy lyrics about addiction and loneliness. Director Gus Van Sant used several songs in Good Will Hunting, and Smith performed at the Oscars in a white suit."
+  },
+  {
+    "id": "blur-blur",
+    "title": "Blur",
+    "artist": "Blur",
+    "releaseDate": "1997-02-10",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "After the Britpop success of Parklife, Blur turned away from it on their self-titled album, influenced by American indie rock like Pavement. \"Song 2,\" a two-minute song with its \"woo-hoo\" chorus, was meant as a parody of grunge but became their biggest hit in America and a sports anthem."
   },
   {
     "id": "built-to-spill-perfect-from-now-on",
@@ -12937,6 +13247,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "After their huge debut, Rivers Cuomo had painful leg surgery and enrolled at Harvard, where he felt isolated. Pinkerton is a raw, noisy record about loneliness and awkward desire, loosely based on Puccini's opera Madame Butterfly. Critics and fans hated it at first, and Cuomo felt humiliated. Over the next decade it was reappraised as a classic of emo."
+  },
+  {
+    "id": "fiona-apple-tidal",
+    "title": "Tidal",
+    "artist": "Fiona Apple",
+    "releaseDate": "1996-07-23",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fiona Apple recorded Tidal when she was 18. \"Criminal\" became a hit with a controversial video. At the 1997 MTV Video Music Awards, she accepted her award with a famous speech declaring \"This world is bullshit.\" Her songs about trauma, desire and anger made her a star."
   },
   {
     "id": "neutral-milk-hotel-on-avery-island",
@@ -13029,6 +13349,16 @@ window.DJ_ALBUMS = [
     "history": "Blur were from Colchester and London, and Parklife is a colorful portrait of British life, from greyhound racing to the suburbs. The title track features actor Phil Daniels speaking the verses. It made Blur leaders of Britpop and sparked a famous chart rivalry with Oasis."
   },
   {
+    "id": "pulp-his-n-hers",
+    "title": "His 'n' Hers",
+    "artist": "Pulp",
+    "releaseDate": "1994-04-18",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pulp had been struggling for over a decade, led by Jarvis Cocker of Sheffield, before His 'n' Hers brought them success. Its songs, like \"Babies\" and \"Do You Remember the First Time?,\" are witty and observant stories about sex and suburban life. It was nominated for the Mercury Prize."
+  },
+  {
     "id": "pavement-crooked-rain-crooked-rain",
     "title": "Crooked Rain, Crooked Rain",
     "artist": "Pavement",
@@ -13037,6 +13367,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pavement formed in Stockton, California, led by Stephen Malkmus. Crooked Rain, Crooked Rain is their most accessible album, with \"Cut Your Hair,\" a song mocking rock star image, becoming an MTV hit. \"Range Life\" famously poked fun at the Smashing Pumpkins and Stone Temple Pilots."
+  },
+  {
+    "id": "bark-psychosis-hex",
+    "title": "Hex",
+    "artist": "Bark Psychosis",
+    "releaseDate": "1994-02-14",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bark Psychosis were from east London. Hex is quiet and atmospheric, mixing rock instruments with jazz and ambient sounds, and critic Simon Reynolds coined the term \"post-rock\" while reviewing it. The band split shortly after its release."
   },
   {
     "id": "jawbreaker-24-hour-revenge-therapy",
@@ -13097,6 +13437,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Slowdive were from Reading, England, and part of the shoegaze scene. Souvlaki, featuring contributions from Brian Eno, was mocked by the British press when it came out, as Britpop was rising. The band was dropped soon after. Decades later, the album found a huge new audience online, and they reunited in 2014."
+  },
+  {
+    "id": "suede-suede",
+    "title": "Suede",
+    "artist": "Suede",
+    "releaseDate": "1993-03-29",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Suede were a London band led by singer Brett Anderson and guitarist Bernard Butler. Their debut album, with its glamorous, androgynous style influenced by David Bowie and the Smiths, became the fastest-selling debut in UK history at the time. It won the Mercury Prize and helped start Britpop."
   },
   {
     "id": "radiohead-pablo-honey",
@@ -13199,6 +13549,16 @@ window.DJ_ALBUMS = [
     "history": "Cocteau Twins were a Scottish trio famous for Elizabeth Fraser's voice, which often sang invented words. Heaven or Las Vegas was their brightest, most accessible album, inspired partly by the birth of her daughter with guitarist Robin Guthrie. Behind the scenes, Guthrie was struggling with addiction. The album became their best-known work and a key dream pop record."
   },
   {
+    "id": "sonic-youth-goo",
+    "title": "Goo",
+    "artist": "Sonic Youth",
+    "releaseDate": "1990-06-26",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Goo was Sonic Youth's first album on a major label, Geffen, after years in the New York underground. It includes \"Kool Thing,\" featuring Chuck D of Public Enemy, and \"Tunic (Song for Karen),\" about Karen Carpenter. The cover, by artist Raymond Pettibon, became iconic."
+  },
+  {
     "id": "the-sundays-reading-writing-and-arithmetic",
     "title": "Reading, Writing and Arithmetic",
     "artist": "The Sundays",
@@ -13289,6 +13649,26 @@ window.DJ_ALBUMS = [
     "history": "Pixies recorded their debut album with engineer Steve Albini, who captured their raw sound in a few weeks. It includes \"Where Is My Mind?,\" later made famous by the closing scene of the film Fight Club, and \"Gigantic,\" sung by Kim Deal. Kurt Cobain said that when writing \"Smells Like Teen Spirit,\" he was basically trying to rip off the Pixies."
   },
   {
+    "id": "galaxie-500-today",
+    "title": "Today",
+    "artist": "Galaxie 500",
+    "releaseDate": "1988",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Galaxie 500 met at Harvard University and were influenced by the Velvet Underground. Their debut album Today, produced by Kramer, is slow and dreamy, with Dean Wareham's high, fragile voice. It includes a cover of Jonathan Richman's \"Don't Let Our Youth Go to Waste.\""
+  },
+  {
+    "id": "the-cure-kiss-me-kiss-me-kiss-me",
+    "title": "Kiss Me, Kiss Me, Kiss Me",
+    "artist": "The Cure",
+    "releaseDate": "1987-05-25",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kiss Me, Kiss Me, Kiss Me is a double album recorded in the south of France, mixing dark songs with bright pop like \"Just Like Heaven\" and \"Why Can't I Be You?\" It became the Cure's breakthrough in America. Robert Smith wrote \"Just Like Heaven\" about a trip to the seaside with his girlfriend, Mary, whom he later married."
+  },
+  {
     "id": "the-smiths-the-queen-is-dead",
     "title": "The Queen Is Dead",
     "artist": "The Smiths",
@@ -13317,6 +13697,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Felt were led by a singer known only as Lawrence, who planned to release ten albums and ten singles in ten years and then quit, which he did. Forever Breathes the Lonely Word is driven by Martin Duffy's organ and Lawrence's literary lyrics. Felt never had a hit but influenced many indie bands."
+  },
+  {
+    "id": "cocteau-twins-treasure",
+    "title": "Treasure",
+    "artist": "Cocteau Twins",
+    "releaseDate": "1984-11-01",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cocteau Twins were from Grangemouth, Scotland. Elizabeth Fraser sang in a dreamy, invented language that often had no clear words. Treasure, with track titles named after mythological and historical figures, became a cornerstone of dream pop."
+  },
+  {
+    "id": "the-smiths-the-smiths",
+    "title": "The Smiths",
+    "artist": "The Smiths",
+    "releaseDate": "1984-02-20",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Smiths formed in Manchester around Morrissey and guitarist Johnny Marr. Their debut includes \"Still Ill\" and \"Suffer Little Children,\" a song about the Moors murders that caused controversy. Marr's jangly guitar and Morrissey's witty, melancholy lyrics made them heroes of British indie."
   },
   {
     "id": "young-marble-giants-colossal-youth",
@@ -13387,6 +13787,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Sierra Ferrell grew up in West Virginia and spent years traveling, hopping freight trains and busking in New Orleans before settling in Nashville. Her music blends old-time country, folk, gypsy jazz and bluegrass. Trail of Flowers won the Grammy for Best Americana Album, along with several other Grammys for her songs."
+  },
+  {
+    "id": "cody-johnson-leather",
+    "title": "Leather",
+    "artist": "Cody Johnson",
+    "releaseDate": "2023-11-03",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cody Johnson is a Texas singer and former rodeo bull rider who worked as a prison guard while building his music career. Leather, a traditional-sounding country album, includes \"The Painter\" and \"Dirt Cheap.\" His fan base grew independently in Texas dance halls before his success in Nashville."
   },
   {
     "id": "zach-bryan-zach-bryan",
@@ -13489,6 +13899,16 @@ window.DJ_ALBUMS = [
     "history": "Morgan Wallen grew up in Sneedville, Tennessee, and first gained attention on the TV show The Voice. Dangerous, a 30-song double album, mixes heartbreak, small-town life and drinking songs with hip-hop and rock touches. Weeks after its release, a video of him using a racial slur led radio stations to drop him and his label to suspend him. Sales of the album rose anyway, and it spent ten weeks at number one."
   },
   {
+    "id": "sarah-jarosz-world-on-the-ground",
+    "title": "World on the Ground",
+    "artist": "Sarah Jarosz",
+    "releaseDate": "2020-06-12",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Sarah Jarosz grew up in Wimberley, Texas, and was a mandolin prodigy who signed a record deal in high school. World on the Ground, produced by John Leventhal, tells stories of people from a small town like hers. It won the Grammy for Best Americana Album."
+  },
+  {
     "id": "luke-combs-what-you-see-is-what-you-get",
     "title": "What You See Is What You Get",
     "artist": "Luke Combs",
@@ -13517,6 +13937,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ian Noe grew up in Beattyville, Kentucky, in the heart of Appalachia. His debut album, produced by Dave Cobb, tells stories of people in his region struggling with poverty, drugs and hard luck, in the tradition of John Prine. Critics praised his vivid songwriting, though he remains little known outside Americana circles."
+  },
+  {
+    "id": "orville-peck-pony",
+    "title": "Pony",
+    "artist": "Orville Peck",
+    "releaseDate": "2019-03-22",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Orville Peck is a masked country singer who never shows his full face, wearing fringed leather masks. Pony, released on the indie label Sub Pop, has a lonesome, reverb-drenched sound recalling Roy Orbison. As an openly gay cowboy, he brought new perspectives to country music."
+  },
+  {
+    "id": "mandolin-orange-tides-of-a-teardrop",
+    "title": "Tides of a Teardrop",
+    "artist": "Mandolin Orange",
+    "releaseDate": "2019-02-01",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mandolin Orange were Andrew Marlin and Emily Frantz from North Carolina, a couple whose quiet harmonies recalled old-time duets. Tides of a Teardrop is a gentle album about grief and family. The band later changed its name to Watchhouse."
   },
   {
     "id": "gregory-alan-isakov-evening-machines",
@@ -13559,6 +13999,16 @@ window.DJ_ALBUMS = [
     "history": "Brandi Carlile grew up poor in rural Washington State and came out as gay as a teenager. By the Way, I Forgive You, produced by Dave Cobb and Shooter Jennings, is about forgiveness and family. \"The Joke\" is a powerful ballad for people who feel like outsiders. The album won three Grammys."
   },
   {
+    "id": "thomas-rhett-life-changes",
+    "title": "Life Changes",
+    "artist": "Thomas Rhett",
+    "releaseDate": "2017-09-08",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Thomas Rhett is the son of country singer Rhett Akins. Life Changes, about his marriage and becoming a father, includes \"Unforgettable,\" about meeting his wife, Lauren, and \"Marry Me.\" It debuted at number one on the Billboard 200."
+  },
+  {
     "id": "tyler-childers-purgatory",
     "title": "Purgatory",
     "artist": "Tyler Childers",
@@ -13567,6 +14017,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Tyler Childers grew up in eastern Kentucky, and his songs are full of Appalachian life, from moonshine to hard times. Purgatory was produced by Sturgill Simpson and David Ferguson. \"Feathered Indians\" and \"Lady May\" became fan favorites. Its honest, old-fashioned sound made Childers one of the most respected voices in modern country."
+  },
+  {
+    "id": "jason-isbell-and-the-400-unit-the-nashville-sound",
+    "title": "The Nashville Sound",
+    "artist": "Jason Isbell and the 400 Unit",
+    "releaseDate": "2017-06-16",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jason Isbell played in the Drive-By Truckers before going solo and getting sober. The Nashville Sound includes \"If We Were Vampires,\" a love song about how death gives life meaning, and \"White Man's World,\" about privilege. It won two Grammys."
   },
   {
     "id": "luke-combs-this-one-s-for-you",
@@ -13609,6 +14069,26 @@ window.DJ_ALBUMS = [
     "history": "Hurray for the Riff Raff is led by Alynda Segarra, who grew up in the Bronx with Puerto Rican roots and left home as a teenager, hopping freight trains and busking in New Orleans. The Navigator is a concept album about a girl named Navita who time-travels to discover her identity, mixing folk with Puerto Rican music."
   },
   {
+    "id": "rhiannon-giddens-freedom-highway",
+    "title": "Freedom Highway",
+    "artist": "Rhiannon Giddens",
+    "releaseDate": "2017-02-24",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Rhiannon Giddens is a North Carolina singer and banjo player who co-founded the Carolina Chocolate Drops, a string band reviving Black string band traditions. Freedom Highway tells stories of slavery and civil rights. She received a MacArthur \"genius\" grant in 2017."
+  },
+  {
+    "id": "kane-brown-kane-brown",
+    "title": "Kane Brown",
+    "artist": "Kane Brown",
+    "releaseDate": "2016-12-02",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kane Brown grew up in Georgia and Tennessee, sometimes homeless, and became known through cover videos on social media. His debut album includes \"Heaven\" and \"What Ifs.\" He became one of the first artists to top all five of Billboard's main country charts at once."
+  },
+  {
     "id": "maren-morris-hero",
     "title": "Hero",
     "artist": "Maren Morris",
@@ -13617,6 +14097,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Maren Morris grew up in Arlington, Texas, and played at her parents' hair salon and at local bars as a child. Hero, her major-label debut, mixes country with pop and R&B, and \"My Church,\" about finding faith through music in her car, won a Grammy. She later became an outspoken critic of racism and sexism in country music."
+  },
+  {
+    "id": "sturgill-simpson-a-sailor-s-guide-to-earth",
+    "title": "A Sailor's Guide to Earth",
+    "artist": "Sturgill Simpson",
+    "releaseDate": "2016-04-15",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sturgill Simpson grew up in Kentucky and served in the Navy before his music career. A Sailor's Guide to Earth is a letter to his young son, with horns from the Dap-Kings and a cover of Nirvana's \"In Bloom.\" It was nominated for the Grammy for Album of the Year and won Best Country Album."
   },
   {
     "id": "margo-price-midwest-farmer-s-daughter",
@@ -13659,6 +14149,26 @@ window.DJ_ALBUMS = [
     "history": "Sam Hunt grew up in Cedartown, Georgia, and was a college quarterback who tried out for the Kansas City Chiefs before turning to songwriting. Montevallo is named after the Alabama town where he met his future wife. It blends country with R&B and spoken-word verses inspired by hip-hop, and \"Take Your Time\" became a crossover hit that divided traditional fans."
   },
   {
+    "id": "little-big-town-pain-killer",
+    "title": "Pain Killer",
+    "artist": "Little Big Town",
+    "releaseDate": "2014-10-21",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Little Big Town are a four-person country group, two men and two women, known for their harmonies. Pain Killer includes \"Girl Crush,\" a song about jealousy that some radio stations refused to play because they misunderstood it as a same-sex love song. It won two Grammys."
+  },
+  {
+    "id": "miranda-lambert-platinum",
+    "title": "Platinum",
+    "artist": "Miranda Lambert",
+    "releaseDate": "2014-06-03",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miranda Lambert grew up in Texas, where her parents were private investigators. Platinum, a playful album about fame and aging, includes \"Automatic,\" a nostalgic song about simpler times, and \"Somethin' Bad,\" with Carrie Underwood. It won the Grammy for Best Country Album."
+  },
+  {
     "id": "sturgill-simpson-metamodern-sounds-in-country-music",
     "title": "Metamodern Sounds in Country Music",
     "artist": "Sturgill Simpson",
@@ -13687,6 +14197,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Jason Isbell played in the Drive-By Truckers before his drinking got him fired. Encouraged by fiddler and singer Amanda Shires, he went to rehab, and they married. Southeastern is the first album he made sober, full of honest songs about recovery and love. \"Cover Me Up\" is about his relationship with Shires, and \"Elephant\" is about a friend dying of cancer."
+  },
+  {
+    "id": "the-milk-carton-kids-the-ash-and-clay",
+    "title": "The Ash & Clay",
+    "artist": "The Milk Carton Kids",
+    "releaseDate": "2013-03-26",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Milk Carton Kids are Kenneth Pattengale and Joey Ryan, whose close harmonies and acoustic guitars recall Simon & Garfunkel. They gave away their first albums for free online. The Ash & Clay was nominated for a Grammy, and their dry wit between songs became part of their concerts."
   },
   {
     "id": "kacey-musgraves-same-trailer-different-park",
@@ -13819,6 +14339,16 @@ window.DJ_ALBUMS = [
     "history": "Fleet Foxes came from Seattle, led by singer and songwriter Robin Pecknold, and became known for their rich, choir-like harmonies inspired by 1960s folk rock and church music. Their debut album's cover is Pieter Bruegel the Elder's 1559 painting Netherlandish Proverbs. It became one of the most acclaimed indie folk records of the 2000s."
   },
   {
+    "id": "carrie-underwood-carnival-ride",
+    "title": "Carnival Ride",
+    "artist": "Carrie Underwood",
+    "releaseDate": "2007-10-23",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Carrie Underwood won the fourth season of American Idol in 2005. Carnival Ride, her second album, includes \"Last Name\" and \"All-American Girl.\" It sold over 500,000 copies in its first week, and she won Grammys for Best Female Country Vocal Performance in consecutive years."
+  },
+  {
     "id": "bon-iver-for-emma",
     "title": "For Emma, Forever Ago",
     "artist": "Bon Iver",
@@ -13869,6 +14399,16 @@ window.DJ_ALBUMS = [
     "history": "Old Crow Medicine Show began as buskers in North Carolina and New York and were discovered by Doc Watson. O.C.M.S. includes \"Wagon Wheel,\" built on an unfinished Bob Dylan sketch. Darius Rucker's 2013 cover made it a country hit, and it became one of the most played bar songs in America."
   },
   {
+    "id": "brad-paisley-mud-on-the-tires",
+    "title": "Mud on the Tires",
+    "artist": "Brad Paisley",
+    "releaseDate": "2003-07-15",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Brad Paisley grew up in West Virginia and got his first guitar from his grandfather at age eight. Mud on the Tires includes \"Whiskey Lullaby,\" a tragic duet with Alison Krauss about two lovers who drink themselves to death. Paisley is known for his virtuosic guitar playing and humor."
+  },
+  {
     "id": "johnny-cash-american-iv-the-man-comes-around",
     "title": "American IV: The Man Comes Around",
     "artist": "Johnny Cash",
@@ -13879,6 +14419,16 @@ window.DJ_ALBUMS = [
     "history": "In the 1990s, producer Rick Rubin revived Johnny Cash's career with stripped-down albums. The fourth, made when Cash was in poor health, includes his cover of Nine Inch Nails' \"Hurt.\" Its video, filmed at his closed-down museum, shows an aging Cash looking back on his life alongside his wife June Carter. June died months later, and Cash died soon after in 2003."
   },
   {
+    "id": "keith-urban-golden-road",
+    "title": "Golden Road",
+    "artist": "Keith Urban",
+    "releaseDate": "2002-10-08",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Keith Urban was born in New Zealand, grew up in Australia and moved to Nashville in the 1990s. Golden Road includes \"Somebody Like You,\" which became one of the most successful country songs of the decade. His rock-influenced guitar playing made him stand out."
+  },
+  {
     "id": "iron-and-wine-the-creek-drank-the-cradle",
     "title": "The Creek Drank the Cradle",
     "artist": "Iron & Wine",
@@ -13887,6 +14437,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sam Beam was a film professor in Miami who recorded quiet, whispered folk songs at home on a four-track recorder. He sent demos to Sub Pop, which released them almost untouched as his debut. The intimate sound, built on banjo and layered vocals, made Iron & Wine a key part of the 2000s indie folk revival."
+  },
+  {
+    "id": "toby-keith-unleashed",
+    "title": "Unleashed",
+    "artist": "Toby Keith",
+    "releaseDate": "2002-07-23",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Toby Keith worked in Oklahoma's oil fields and played semi-pro football before his music career. Unleashed includes \"Courtesy of the Red, White and Blue (The Angry American),\" written after the September 11 attacks and his father's death. The song made him a patriotic figure and a controversial one."
+  },
+  {
+    "id": "kenny-chesney-no-shoes-no-shirt-no-problems",
+    "title": "No Shoes, No Shirt, No Problems",
+    "artist": "Kenny Chesney",
+    "releaseDate": "2002-04-23",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kenny Chesney grew up in East Tennessee and built a beach-loving, laid-back image. No Shoes, No Shirt, No Problems includes \"The Good Stuff,\" a song about what matters in life, which became one of the biggest country hits of 2002. His summer stadium tours became huge events."
+  },
+  {
+    "id": "alan-jackson-drive",
+    "title": "Drive",
+    "artist": "Alan Jackson",
+    "releaseDate": "2002-01-15",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alan Jackson grew up in Newnan, Georgia. Drive includes \"Where Were You (When the World Stopped Turning),\" written after the September 11 attacks, which he first performed at the Country Music Association Awards. The title song is a tribute to his father, who taught him to drive."
   },
   {
     "id": "drive-by-truckers-southern-rock-opera",
@@ -13917,6 +14497,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Emmylou Harris began her career singing with Gram Parsons, and after his death she carried on his vision of country rock. For decades she mostly sang other people's songs, but Red Dirt Girl was her first album of mostly original songs since The Ballad of Sally Rose in 1985. The title song tells the story of a girl from a poor Alabama town whose life goes wrong. It won a Grammy."
+  },
+  {
+    "id": "faith-hill-breathe",
+    "title": "Breathe",
+    "artist": "Faith Hill",
+    "releaseDate": "1999-11-09",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Faith Hill grew up in Mississippi and moved to Nashville to pursue music, working at a music publisher. Breathe, with its pop-influenced sound, made her a crossover star. Its title song became the most-played song on US radio in 2000, and the album won the Grammy for Best Country Album."
   },
   {
     "id": "bonnie-prince-billy-i-see-a-darkness",
@@ -13999,6 +14589,36 @@ window.DJ_ALBUMS = [
     "history": "Shania Twain grew up poor in Timmins, Ontario, and after her parents died in a car crash, she supported her younger siblings by singing at a resort. The Woman in Me was made with her then-husband, rock producer Robert \"Mutt\" Lange. Its pop-rock sound and confident attitude made her a superstar and paved the way for Come On Over."
   },
   {
+    "id": "nanci-griffith-other-voices-other-rooms",
+    "title": "Other Voices, Other Rooms",
+    "artist": "Nanci Griffith",
+    "releaseDate": "1993",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Nanci Griffith was a Texas singer-songwriter who called her style \"folkabilly.\" Other Voices, Other Rooms is an album of songs by her favorite folk songwriters, featuring guests including Bob Dylan, Emmylou Harris and Arlo Guthrie. It won the Grammy for Best Contemporary Folk Album."
+  },
+  {
+    "id": "george-strait-pure-country",
+    "title": "Pure Country",
+    "artist": "George Strait",
+    "releaseDate": "1992-09-15",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pure Country is the soundtrack to a film in which George Strait starred as a country star tired of flashy arena shows. It includes \"I Cross My Heart,\" which became one of the most popular wedding songs in country music. It became Strait's best-selling album, and he went on to set records for number one hits."
+  },
+  {
+    "id": "reba-mcentire-for-my-broken-heart",
+    "title": "For My Broken Heart",
+    "artist": "Reba McEntire",
+    "releaseDate": "1991-10-01",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "In March 1991, a plane carrying seven members of Reba McEntire's band and her tour manager crashed near San Diego, killing everyone on board. For My Broken Heart was made in the months after, and its songs about loss and grief helped her and her fans cope. It became one of her best-selling albums."
+  },
+  {
     "id": "garth-brooks-ropin-the-wind",
     "title": "Ropin' the Wind",
     "artist": "Garth Brooks",
@@ -14007,6 +14627,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Garth Brooks grew up in Oklahoma, the son of a former singer, and studied advertising in college on a track scholarship. He brought rock-concert energy to country music, flying over crowds on wires. Ropin' the Wind became the first country album to debut at number one on the Billboard 200, and Brooks became one of the best-selling artists in US history."
+  },
+  {
+    "id": "brooks-and-dunn-brand-new-man",
+    "title": "Brand New Man",
+    "artist": "Brooks & Dunn",
+    "releaseDate": "1991-08-13",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Brooks & Dunn were Kix Brooks and Ronnie Dunn, two solo artists paired by a record executive. Their debut includes \"Boot Scootin' Boogie,\" which helped fuel the line-dancing craze of the 1990s. They became the best-selling duo in country music history."
   },
   {
     "id": "alan-jackson-don-t-rock-the-jukebox",
@@ -14089,6 +14719,16 @@ window.DJ_ALBUMS = [
     "history": "The Ballad of Sally Rose is a concept album about a singer who falls in love with an older musician who dies, loosely based on Emmylou Harris's own relationship with Gram Parsons. It was the first album she wrote herself, co-writing songs with her husband Paul Kennerley. It sold poorly but is admired as a personal, ambitious work."
   },
   {
+    "id": "george-jones-i-am-what-i-am",
+    "title": "I Am What I Am",
+    "artist": "George Jones",
+    "releaseDate": "1980",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "George Jones was considered by many the greatest country singer, but he struggled with alcohol, and his habit of missing concerts gave him the nickname \"No Show Jones.\" I Am What I Am includes \"He Stopped Loving Her Today,\" about a man whose love ends only when he dies, often named the greatest country song ever."
+  },
+  {
     "id": "kenny-rogers-the-gambler",
     "title": "The Gambler",
     "artist": "Kenny Rogers",
@@ -14159,6 +14799,16 @@ window.DJ_ALBUMS = [
     "history": "Guy Clark was a Texas songwriter and close friend of Townes Van Zandt, who also built guitars by hand. His debut, Old No. 1, features friends like Emmylou Harris and Rodney Crowell on backing vocals. Songs like \"Desperados Waiting for a Train\" and \"L.A. Freeway\" made him a hero of the outlaw and Americana movements."
   },
   {
+    "id": "emmylou-harris-pieces-of-the-sky",
+    "title": "Pieces of the Sky",
+    "artist": "Emmylou Harris",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Emmylou Harris was a folk singer in Washington, D.C., when Gram Parsons invited her to sing with him. After Parsons died in 1973, she continued their mission of blending country and rock. Pieces of the Sky, her major-label debut, includes \"Boulder to Birmingham,\" her tribute to Parsons."
+  },
+  {
     "id": "dolly-parton-jolene",
     "title": "Jolene",
     "artist": "Dolly Parton",
@@ -14207,6 +14857,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Waylon Jennings had been Buddy Holly's bassist and gave up his seat on the plane that crashed and killed Holly in 1959. Fighting Nashville's controlling producers, he won the right to record with his own band. Honky Tonk Heroes, almost entirely written by songwriter Billy Joe Shaver, became a landmark of outlaw country."
+  },
+  {
+    "id": "jerry-jeff-walker-viva-terlingua",
+    "title": "¡Viva Terlingua!",
+    "artist": "Jerry Jeff Walker",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Jerry Jeff Walker was a New York-born singer who wrote \"Mr. Bojangles\" and settled in Texas. ¡Viva Terlingua! was recorded live in a dance hall in the tiny town of Luckenbach, Texas. It includes \"London Homesick Blues\" and became a landmark of the Austin outlaw country scene."
+  },
+  {
+    "id": "billy-joe-shaver-old-five-and-dimers-like-me",
+    "title": "Old Five and Dimers Like Me",
+    "artist": "Billy Joe Shaver",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Billy Joe Shaver grew up poor in Texas and lost parts of two fingers in a sawmill accident. His songs were the basis of Waylon Jennings's album Honky Tonk Heroes. Old Five and Dimers Like Me, produced by Kris Kristofferson, was his own debut, full of plainspoken songs about hard lives."
+  },
+  {
+    "id": "john-martyn-solid-air",
+    "title": "Solid Air",
+    "artist": "John Martyn",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Martyn was a Scottish guitarist who blended folk with jazz and used echo effects on his acoustic guitar. Solid Air's title track was written for his friend Nick Drake, who was struggling with depression. \"May You Never\" was later covered by Eric Clapton."
   },
   {
     "id": "nick-drake-pink-moon",
@@ -14339,6 +15019,16 @@ window.DJ_ALBUMS = [
     "history": "Michael Hurley is a folk singer and cartoonist from Pennsylvania whose quirky drawings of wolves and other characters appear on his album covers. Armchair Boogie, his second album, is a relaxed collection of homespun folk songs with dry humor. He became a cult hero to younger musicians like Cat Power and Kurt Vile."
   },
   {
+    "id": "anne-briggs-the-time-has-come",
+    "title": "The Time Has Come",
+    "artist": "Anne Briggs",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Anne Briggs was an English folk singer who influenced Bert Jansch, Richard Thompson and Sandy Denny. The Time Has Come is her only album of mostly self-written songs. She disliked recording and hearing her own voice, and she retired from music in the early 1970s."
+  },
+  {
     "id": "cat-stevens-tea-for-the-tillerman",
     "title": "Tea for the Tillerman",
     "artist": "Cat Stevens",
@@ -14397,6 +15087,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Linda Perhacs was a dental hygienist in Los Angeles when one of her patients, the film composer Leonard Rosenman, heard her songs and offered to produce an album. Parallelograms blends folk with dreamy, experimental vocal layers. It flopped, and she went back to dentistry. Decades later it was reissued, and she released a second album in 2014."
+  },
+  {
+    "id": "kris-kristofferson-kristofferson",
+    "title": "Kristofferson",
+    "artist": "Kris Kristofferson",
+    "releaseDate": "1970",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kris Kristofferson was a Rhodes Scholar and Army helicopter pilot who quit to become a songwriter in Nashville, where he worked as a janitor at a recording studio. His debut album includes \"Sunday Mornin' Comin' Down\" and \"Me and Bobby McGee,\" which became a hit for Janis Joplin."
+  },
+  {
+    "id": "joni-mitchell-ladies-of-the-canyon",
+    "title": "Ladies of the Canyon",
+    "artist": "Joni Mitchell",
+    "releaseDate": "1970",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ladies of the Canyon is named after Laurel Canyon in Los Angeles, where Joni Mitchell lived among musicians. It includes \"Big Yellow Taxi,\" written after seeing a parking lot in Hawaii, and \"Woodstock,\" about the festival she missed. Crosby, Stills, Nash & Young had a hit with their version of \"Woodstock.\""
   },
   {
     "id": "nick-drake-five-leaves-left",
@@ -14459,6 +15169,46 @@ window.DJ_ALBUMS = [
     "history": "Townes Van Zandt was a Texas songwriter from a wealthy family who chose a life of wandering, poverty and heavy drinking. His self-titled third album includes \"Lungs\" and new versions of earlier songs he felt had been overproduced. His songs were later made famous by Willie Nelson, Emmylou Harris and others."
   },
   {
+    "id": "tammy-wynette-stand-by-your-man",
+    "title": "Stand by Your Man",
+    "artist": "Tammy Wynette",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tammy Wynette grew up in Mississippi and worked as a hairdresser before her music career. The title song of Stand by Your Man, which she wrote with producer Billy Sherrill in about 15 minutes, became one of the best-selling country singles by a woman. Its message was criticized by feminists."
+  },
+  {
+    "id": "the-flying-burrito-brothers-the-gilded-palace-of-sin",
+    "title": "The Gilded Palace of Sin",
+    "artist": "The Flying Burrito Brothers",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Flying Burrito Brothers were formed by Gram Parsons and Chris Hillman after they left the Byrds. On the cover, the band wear custom suits by tailor Nudie Cohn, decorated with marijuana leaves and pills. The album blends country with soul and rock, and helped invent country rock."
+  },
+  {
+    "id": "shirley-collins-and-dolly-collins-anthems-in-eden",
+    "title": "Anthems in Eden",
+    "artist": "Shirley Collins and Dolly Collins",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Shirley Collins was an English folk singer who collected songs in the American South with Alan Lomax. Anthems in Eden, made with her sister Dolly, who played a portative organ, includes a long suite of English songs about life before and after World War I. Shirley stopped singing for decades before returning in 2016."
+  },
+  {
+    "id": "fairport-convention-unhalfbricking",
+    "title": "Unhalfbricking",
+    "artist": "Fairport Convention",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Unhalfbricking was Fairport Convention's second album with singer Sandy Denny, who pushed them toward English folk. It includes Denny's \"Who Knows Where the Time Goes?\" and the long traditional song \"A Sailor's Life.\" Weeks before its release, the band's van crashed, killing drummer Martin Lamble."
+  },
+  {
     "id": "glen-campbell-wichita-lineman",
     "title": "Wichita Lineman",
     "artist": "Glen Campbell",
@@ -14519,6 +15269,16 @@ window.DJ_ALBUMS = [
     "history": "The Incredible String Band were a Scottish duo, Robin Williamson and Mike Heron, who played a mix of folk, Indian, Middle Eastern and psychedelic music on instruments like the sitar and gimbri. The 5000 Spirits was admired by Paul McCartney and Robert Plant, and its colorful cover became a symbol of the psychedelic era."
   },
   {
+    "id": "judy-collins-wildflowers",
+    "title": "Wildflowers",
+    "artist": "Judy Collins",
+    "releaseDate": "1967",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Judy Collins was a classically trained pianist from Denver who became a leading folk singer. Wildflowers features orchestral arrangements by Joshua Rifkin and includes her version of Joni Mitchell's \"Both Sides, Now,\" which became a hit and won a Grammy before Mitchell had released her own."
+  },
+  {
     "id": "bert-jansch-bert-jansch",
     "title": "Bert Jansch",
     "artist": "Bert Jansch",
@@ -14559,6 +15319,26 @@ window.DJ_ALBUMS = [
     "history": "John Fahey was a guitarist from Maryland who mixed old country blues with classical music and dissonance, creating a style called American Primitive guitar. He invented a fictional bluesman, Blind Joe Death, and released his own records on his label, Takoma. He also helped rediscover blues legends like Skip James."
   },
   {
+    "id": "buck-owens-i-ve-got-a-tiger-by-the-tail",
+    "title": "I've Got a Tiger by the Tail",
+    "artist": "Buck Owens",
+    "releaseDate": "1965",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Buck Owens was a leader of the Bakersfield sound, a raw, twangy alternative to the polished music coming out of Nashville. I've Got a Tiger by the Tail features his band, the Buckaroos, with guitarist Don Rich. Owens later co-hosted the TV show Hee Haw."
+  },
+  {
+    "id": "phil-ochs-i-ain-t-marching-anymore",
+    "title": "I Ain't Marching Anymore",
+    "artist": "Phil Ochs",
+    "releaseDate": "1965",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Phil Ochs was a folk singer who called himself a \"singing journalist,\" writing songs about the news. I Ain't Marching Anymore became an anthem of the anti-Vietnam War movement. Ochs struggled with depression and bipolar disorder and died in 1976."
+  },
+  {
     "id": "shirley-collins-and-davy-graham-folk-roots-new-routes",
     "title": "Folk Roots, New Routes",
     "artist": "Shirley Collins & Davy Graham",
@@ -14589,6 +15369,16 @@ window.DJ_ALBUMS = [
     "history": "Bob Dylan was 21 and playing in Greenwich Village folk clubs when he recorded his second album, mostly his own songs. \"Blowin' in the Wind\" became an anthem of the civil rights movement, and \"A Hard Rain's a-Gonna Fall\" captured fears of nuclear war. The cover photo shows Dylan walking down a snowy New York street with his girlfriend Suze Rotolo, who encouraged his interest in politics."
   },
   {
+    "id": "peter-paul-and-mary-peter-paul-and-mary",
+    "title": "Peter, Paul and Mary",
+    "artist": "Peter, Paul and Mary",
+    "releaseDate": "1962",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Peter, Paul and Mary were a New York folk trio. Their debut album includes \"Lemon Tree\" and \"If I Had a Hammer,\" which became a civil rights anthem, and it spent weeks at number one. They sang at the 1963 March on Washington, where Martin Luther King Jr. gave his \"I Have a Dream\" speech."
+  },
+  {
     "id": "patsy-cline-showcase",
     "title": "Showcase",
     "artist": "Patsy Cline",
@@ -14617,6 +15407,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Elizabeth Cotten was left-handed and taught herself guitar as a child, playing it upside down. She wrote \"Freight Train\" at around age 12. She stopped playing for decades and worked as a housekeeper for the Seeger family, who discovered her talent. She recorded this album in her sixties, and it influenced the folk revival."
+  },
+  {
+    "id": "johnny-cash-johnny-cash-with-his-hot-and-blue-guitar",
+    "title": "Johnny Cash with His Hot and Blue Guitar!",
+    "artist": "Johnny Cash",
+    "releaseDate": "1957-10-11",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Cash's first album was also the first full album released by Sun Records in Memphis. It includes \"Folsom Prison Blues\" and \"I Walk the Line.\" Cash had served in the Air Force in Germany, where he wrote \"Folsom Prison Blues\" after watching a film about the prison."
+  },
+  {
+    "id": "odetta-odetta-sings-ballads-and-blues",
+    "title": "Odetta Sings Ballads and Blues",
+    "artist": "Odetta",
+    "releaseDate": "1956",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Odetta Holmes grew up in Los Angeles and trained as a classical singer before turning to folk. Odetta Sings Ballads and Blues influenced Bob Dylan, who said it was the record that made him trade his electric guitar for an acoustic one. Martin Luther King Jr. called her the queen of American folk music."
   },
   {
     "id": "woody-guthrie-dust-bowl-ballads",
