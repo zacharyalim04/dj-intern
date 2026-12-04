@@ -18939,6 +18939,16 @@ window.DJ_ALBUMS = [
     "history": "Bennie Maupin is an American saxophonist and bass clarinetist from Detroit who played on Miles Davis's Bitches Brew and Herbie Hancock's Headhunters. The Jewel in the Lotus, released by ECM, is quiet and meditative, with bells, flutes and soft percussion. Herbie Hancock plays piano on it."
   },
   {
+    "id": "azar-lawrence-bridge-into-the-new-age",
+    "title": "Bridge into the New Age",
+    "artist": "Azar Lawrence",
+    "releaseDate": "1974",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Azar Lawrence is an American saxophonist from Los Angeles who played in McCoy Tyner's band. Bridge into the New Age, released by Prestige, is spiritual jazz with powerful saxophone, voices and cosmic themes, influenced by John Coltrane. It became a favorite of collectors and DJs."
+  },
+  {
     "id": "herbie-hancock-head-hunters",
     "title": "Head Hunters",
     "artist": "Herbie Hancock",
@@ -19129,6 +19139,16 @@ window.DJ_ALBUMS = [
     "history": "Mahavishnu Orchestra was led by English guitarist John McLaughlin, who had played on Miles Davis's Bitches Brew. The band combined jazz improvisation with rock volume and Indian-influenced rhythms in complex time signatures. Drummer Billy Cobham and violinist Jerry Goodman matched McLaughlin's speed and intensity."
   },
   {
+    "id": "chris-mcgregor-s-brotherhood-of-breath-brotherhood-of-breath",
+    "title": "Brotherhood of Breath",
+    "artist": "Chris McGregor's Brotherhood of Breath",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Chris McGregor was a South African pianist who left his country with his mixed-race band the Blue Notes to escape apartheid and settled in London. Brotherhood of Breath, his big band, mixed South African kwela and township music with free jazz. Its debut album is joyful, loud and wild."
+  },
+  {
     "id": "miles-davis-bitches-brew",
     "title": "Bitches Brew",
     "artist": "Miles Davis",
@@ -19307,6 +19327,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Horace Tapscott was an American pianist and composer from Los Angeles who founded the Pan Afrikan Peoples Arkestra to keep music alive in his community. The Giant Is Awakened, his debut, is heavy, spiritual jazz with two basses. It was the first recording of saxophonist Arthur Blythe."
+  },
+  {
+    "id": "leon-thomas-spirits-known-and-unknown",
+    "title": "Spirits Known and Unknown",
+    "artist": "Leon Thomas",
+    "releaseDate": "1969",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Leon Thomas was an American jazz singer from Illinois famous for a yodeling style inspired by African Pygmy music. After singing on Pharoah Sanders's \"The Creator Has a Master Plan\", he recorded this debut for Flying Dutchman. It mixes spiritual jazz with blues and includes his own version of that song."
   },
   {
     "id": "louis-armstrong-what-a-wonderful-world",
@@ -20089,6 +20119,16 @@ window.DJ_ALBUMS = [
     "history": "Singer Nancy Wilson came from Ohio and was encouraged by alto saxophonist Cannonball Adderley to move to New York. This album mixes vocal songs by Wilson with instrumentals by Adderley's band. Her version of \"Save Your Love for Me\" became a hit, and the album made her a star."
   },
   {
+    "id": "joe-harriott-quintet-abstract",
+    "title": "Abstract",
+    "artist": "Joe Harriott Quintet",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Joe Harriott was a Jamaican alto saxophonist who moved to London. He developed his own form of free jazz, which he called free form, at about the same time as Ornette Coleman in the US. Abstract shows his quintet moving freely between structured themes and open improvisation."
+  },
+  {
     "id": "miles-davis-someday-my-prince-will-come",
     "title": "Someday My Prince Will Come",
     "artist": "Miles Davis",
@@ -20197,6 +20237,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ike Quebec was an American tenor saxophonist who also worked as a talent scout for Blue Note Records, bringing in Thelonious Monk and Bud Powell. Blue & Sentimental is a warm, romantic record of ballads and blues, with guitarist Grant Green. Quebec died just two years later."
+  },
+  {
+    "id": "george-russell-sextet-ezz-thetics",
+    "title": "Ezz-thetics",
+    "artist": "George Russell Sextet",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "George Russell was an American composer and pianist who wrote the Lydian Chromatic Concept, a music theory that influenced modal jazz and Miles Davis. Ezz-thetics, recorded for Riverside, features Eric Dolphy and includes a famous, adventurous version of Thelonious Monk's \"'Round Midnight\"."
   },
   {
     "id": "miles-davis-sketches-of-spain",
@@ -20809,6 +20859,26 @@ window.DJ_ALBUMS = [
     "history": "Herbie Nichols was an American jazz pianist and composer from New York who wrote the music for \"Lady Sings the Blues\", made famous by Billie Holiday. He spent most of his life playing Dixieland gigs and was barely recognized. This Blue Note trio record with Art Blakey shows off his quirky, original tunes. He died in 1963."
   },
   {
+    "id": "lester-young-and-teddy-wilson-pres-and-teddy",
+    "title": "Pres and Teddy",
+    "artist": "Lester Young & Teddy Wilson",
+    "releaseDate": "1956",
+    "genre": "Jazz",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Lester Young, known as Pres, was an American tenor saxophonist with a light, floating tone, and Teddy Wilson was an elegant swing pianist. In the 1930s they played together on Billie Holiday's records. Pres and Teddy, produced by Norman Granz, reunited them with bassist Gene Ramey and drummer Jo Jones."
+  },
+  {
+    "id": "art-tatum-and-ben-webster-the-art-tatum-ben-webster-quartet",
+    "title": "The Art Tatum–Ben Webster Quartet",
+    "artist": "Art Tatum & Ben Webster",
+    "releaseDate": "1956",
+    "genre": "Jazz",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Art Tatum was an American pianist, nearly blind, famous for his astonishing speed and harmony; Ben Webster was a tenor saxophonist with a warm, breathy sound who played with Duke Ellington. On this album, produced by Norman Granz, they play slow, beautiful ballads. Tatum died a few months later."
+  },
+  {
     "id": "frank-sinatra-in-the-wee-small-hours",
     "title": "In the Wee Small Hours",
     "artist": "Frank Sinatra",
@@ -20867,6 +20937,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Helen Merrill is an American jazz singer from New York with a soft, smoky voice. Her debut album was arranged by a young Quincy Jones and features the trumpeter Clifford Brown. Its versions of \"Don't Explain\" and \"You'd Be So Nice to Come Home To\" made it a classic of vocal jazz."
+  },
+  {
+    "id": "lennie-tristano-lennie-tristano",
+    "title": "Lennie Tristano",
+    "artist": "Lennie Tristano",
+    "releaseDate": "1955",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lennie Tristano was a blind American pianist from Chicago and an influential teacher whose students included Lee Konitz and Warne Marsh. On this album for Atlantic he used overdubbing and changed the tape speed on some tracks, which was controversial in jazz at the time. It is now seen as ahead of its time."
   },
   {
     "id": "chet-baker-chet-baker-sings",
