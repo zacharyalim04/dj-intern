@@ -20009,6 +20009,16 @@ window.DJ_ALBUMS = [
     "history": "Shirley Horn was a singer and pianist from Washington, D.C., known for singing ballads extremely slowly. Here's to Life features lush string arrangements by Johnny Mandel. Its title song, about looking back on life without regret, became her signature, and the album topped the Billboard jazz chart."
   },
   {
+    "id": "sonny-sharrock-ask-the-ages",
+    "title": "Ask the Ages",
+    "artist": "Sonny Sharrock",
+    "releaseDate": "1991",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sonny Sharrock was an American guitarist from New York who played with Pharoah Sanders and Herbie Mann and was one of the first free-jazz guitarists. Ask the Ages brings back Pharoah Sanders, with drummer Elvin Jones and bassist Charnett Moffett. Its fierce, spiritual playing made it a late classic, released a few years before his death."
+  },
+  {
     "id": "john-zorn-naked-city",
     "title": "Naked City",
     "artist": "John Zorn",
@@ -20167,6 +20177,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Naná Vasconcelos was a Brazilian percussionist from Recife famous for playing the berimbau, a one-string bow instrument. Saudades, released by ECM, mixes his percussion and voice with the strings of a German radio orchestra, arranged by Egberto Gismonti. It is a beautiful, unusual mix of Brazilian music and classical sounds."
+  },
+  {
+    "id": "james-blood-ulmer-are-you-glad-to-be-in-america",
+    "title": "Are You Glad to Be in America?",
+    "artist": "James Blood Ulmer",
+    "releaseDate": "1980",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "James Blood Ulmer is an American guitarist from South Carolina who studied the harmolodic ideas of Ornette Coleman and played in his band. Are You Glad to Be in America? mixes free jazz, funk, blues and punk energy, with jagged guitar and raw vocals. It became a favorite of the New York downtown scene."
   },
   {
     "id": "spyro-gyra-morning-dance",
@@ -20749,6 +20769,16 @@ window.DJ_ALBUMS = [
     "history": "Carla Bley was an American composer and pianist. Escalator over the Hill is a triple-album jazz opera with lyrics by poet Paul Haines, mixing jazz, rock, Indian music and theater. It took years to record, with guests including Jack Bruce, Linda Ronstadt, John McLaughlin and Don Cherry."
   },
   {
+    "id": "joe-zawinul-zawinul",
+    "title": "Zawinul",
+    "artist": "Joe Zawinul",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Joe Zawinul was an Austrian keyboardist from Vienna who played with Cannonball Adderley and wrote \"Mercy, Mercy, Mercy\". He also played on Miles Davis's In a Silent Way. Zawinul, recorded just before he co-founded Weather Report, has soft, misty electric pieces and his own version of \"In a Silent Way\"."
+  },
+  {
     "id": "miles-davis-bitches-brew",
     "title": "Bitches Brew",
     "artist": "Miles Davis",
@@ -21027,6 +21057,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Muhal Richard Abrams was an American pianist and composer from Chicago who co-founded the AACM in 1965, a collective that changed experimental jazz. His debut, released by Delmark, mixes free jazz, poetry and wordless vocals, with Anthony Braxton and violinist Leroy Jenkins."
+  },
+  {
+    "id": "eddie-gale-ghetto-music",
+    "title": "Ghetto Music",
+    "artist": "Eddie Gale",
+    "releaseDate": "1968",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Eddie Gale was an American trumpeter from Brooklyn who played with Cecil Taylor and Sun Ra. Ghetto Music, released by Blue Note, mixes free jazz with gospel choirs, folk singing and spiritual chants, with lyrics about Black life and hope. It was rare in its time and later became a favorite of crate diggers and samplers."
   },
   {
     "id": "miles-davis-miles-smiles",
@@ -21347,6 +21387,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Stan Tracey was an English pianist who was the house pianist at Ronnie Scott's club in London. Under Milk Wood is a suite inspired by Dylan Thomas's radio play about a Welsh village. Its track \"Starless and Bible Black\", with saxophonist Bobby Wellins, is often called one of the most beautiful British jazz recordings."
+  },
+  {
+    "id": "richard-groove-holmes-soul-message",
+    "title": "Soul Message",
+    "artist": "Richard \"Groove\" Holmes",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Richard \"Groove\" Holmes was an American jazz organist from New Jersey, known for his huge, walking bass lines played on the Hammond organ's foot pedals. Soul Message is a soulful, bluesy album with guitar and drums, and its version of \"Misty\" became a surprise hit on jazz and pop radio."
   },
   {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
@@ -21759,6 +21809,16 @@ window.DJ_ALBUMS = [
     "history": "Benny Carter was an American alto saxophonist, trumpeter and arranger whose career lasted more than seventy years. Further Definitions, recorded for Impulse!, is an octet of saxophones and rhythm with Coleman Hawkins, Phil Woods and Charlie Rouse. It updates a famous session Carter and Hawkins made in Paris in 1937."
   },
   {
+    "id": "roy-haynes-out-of-the-afternoon",
+    "title": "Out of the Afternoon",
+    "artist": "Roy Haynes",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Roy Haynes was an American jazz drummer from Boston who played with Charlie Parker, Sarah Vaughan, John Coltrane and many others over a career of more than seventy years. Out of the Afternoon was released by Impulse! and features the multi-instrumentalist Roland Kirk, whose wild, colorful playing matches Haynes's crisp, lively drumming."
+  },
+  {
     "id": "miles-davis-someday-my-prince-will-come",
     "title": "Someday My Prince Will Come",
     "artist": "Miles Davis",
@@ -22097,6 +22157,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bobby Timmons was an American jazz pianist from Philadelphia who played with Art Blakey's Jazz Messengers and wrote the soul-jazz classic \"Moanin'\". This Here Is Bobby Timmons, a trio album for Riverside, includes his own versions of \"Moanin'\", \"This Here\" and \"Dat Dere\", full of gospel and blues feeling."
+  },
+  {
+    "id": "nat-adderley-work-song",
+    "title": "Work Song",
+    "artist": "Nat Adderley",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nat Adderley was an American cornet player from Florida, the younger brother of saxophonist Cannonball Adderley. Work Song features guitarist Wes Montgomery and pianist Bobby Timmons. Its title track, an earthy, bluesy tune inspired by prison chain-gang songs, became a jazz standard and was later sung by Oscar Brown Jr. and Nina Simone."
   },
   {
     "id": "the-dave-brubeck-quartet-time-out",
@@ -22577,6 +22647,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Art Tatum was an American pianist, nearly blind, famous for his astonishing speed and harmony; Ben Webster was a tenor saxophonist with a warm, breathy sound who played with Duke Ellington. On this album, produced by Norman Granz, they play slow, beautiful ballads. Tatum died a few months later."
+  },
+  {
+    "id": "shelly-manne-and-his-friends-my-fair-lady",
+    "title": "My Fair Lady",
+    "artist": "Shelly Manne & His Friends",
+    "releaseDate": "1956",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Shelly Manne was an American jazz drummer and a leader of West Coast jazz in Los Angeles. On this album he plays songs from the Broadway musical My Fair Lady in a light, swinging trio with pianist André Previn and bassist Leroy Vinnegar. It became one of the best-selling jazz albums of its time and started a trend of jazz albums of show tunes."
   },
   {
     "id": "frank-sinatra-in-the-wee-small-hours",
