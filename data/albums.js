@@ -27149,6 +27149,16 @@ window.DJ_ALBUMS = [
     "history": "Arch Enemy are a Swedish melodic death metal band led by guitarist Michael Amott. Wages of Sin was their first album with singer Angela Gossow, whose powerful growls surprised many listeners. Songs like \"Ravenous\" made it a breakthrough, and it inspired many women to take up extreme metal singing."
   },
   {
+    "id": "p-o-d-satellite",
+    "title": "Satellite",
+    "artist": "P.O.D.",
+    "releaseDate": "2001",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "P.O.D. are a Christian nu metal band from San Diego. Satellite mixes metal with rap, reggae and hip-hop. Songs like \"Alive\" and \"Youth of the Nation\", about a school shooting, became big hits on rock radio and MTV, and the album sold millions."
+  },
+  {
     "id": "linkin-park-hybrid-theory",
     "title": "Hybrid Theory",
     "artist": "Linkin Park",
@@ -27247,6 +27257,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Immolation are a death metal band from New York. Close to a World Below is famous for its twisting, dissonant guitar riffs and unusual drumming. Its dark sound and complex songwriting made it one of the most respected death metal albums of its time."
+  },
+  {
+    "id": "him-razorblade-romance",
+    "title": "Razorblade Romance",
+    "artist": "HIM",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "HIM are a Finnish band led by Ville Valo, who called their style \"love metal\". Razorblade Romance mixes gothic rock and metal with pop melodies and romantic lyrics. \"Join Me in Death\" was a hit across Europe, and the band's heartagram symbol became famous."
   },
   {
     "id": "korn-issues",
@@ -27377,6 +27397,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Godsmack are a band from Boston named after an Alice in Chains song. Their self-titled debut includes \"Whatever\" and \"Voodoo\", and its heavy grooves and Sully Erna's rough vocals made it a hit on rock radio. It sold millions, and the band became one of the biggest metal acts of the 2000s."
+  },
+  {
+    "id": "anathema-alternative-4",
+    "title": "Alternative 4",
+    "artist": "Anathema",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Anathema are a band from Liverpool who began as a doom metal group and moved toward atmospheric rock. Alternative 4 mixes heavy guitars with piano and strings, and Vincent Cavanagh's sad, clean singing. Songs like \"Fragile Dreams\" made it a fan favorite, influencing many atmospheric metal bands."
+  },
+  {
+    "id": "rob-zombie-hellbilly-deluxe",
+    "title": "Hellbilly Deluxe",
+    "artist": "Rob Zombie",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rob Zombie is a musician and film director who led the band White Zombie. His first solo album mixes industrial metal with samples from horror films. Songs like \"Dragula\", named after the car in The Munsters, and \"Living Dead Girl\" made it a triple platinum hit."
   },
   {
     "id": "deftones-around-the-fur",
@@ -27869,6 +27909,16 @@ window.DJ_ALBUMS = [
     "history": "Helmet are a New York band led by Page Hamilton, a jazz-trained guitarist. Meantime is known for its tight, stop-start riffs and precise, mechanical drumming. Songs like \"Unsung\" made it a big influence on nu metal and alternative metal. The band were famous for looking ordinary, with short hair and no stage show."
   },
   {
+    "id": "bolt-thrower-the-ivth-crusade",
+    "title": "The IVth Crusade",
+    "artist": "Bolt Thrower",
+    "releaseDate": "1992",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bolt Thrower were a death metal band from Coventry, England, named after a Warhammer war machine. The IVth Crusade is slow and heavy, with songs about war and battles. Its cover uses a painting of the 1204 sack of Constantinople by Eugène Delacroix, and the band were known for their loyalty to fans."
+  },
+  {
     "id": "ozzy-osbourne-no-more-tears",
     "title": "No More Tears",
     "artist": "Ozzy Osbourne",
@@ -28059,6 +28109,16 @@ window.DJ_ALBUMS = [
     "history": "Faith No More are a San Francisco band. The Real Thing was their first album with singer Mike Patton, then 21. It mixes metal, funk, rap and progressive rock, with keyboards. \"Epic\", with its rap verses and piano outro, became a hit, and its video of a dying fish caused controversy."
   },
   {
+    "id": "skid-row-skid-row",
+    "title": "Skid Row",
+    "artist": "Skid Row",
+    "releaseDate": "1989",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Skid Row were a band from New Jersey led by singer Sebastian Bach. Their debut album mixes hard rock and glam metal. It includes \"18 and Life\", about a young man who accidentally shoots a child, and \"I Remember You\", a power ballad. It sold millions and was one of the last big glam metal albums."
+  },
+  {
     "id": "bathory-blood-fire-death",
     "title": "Blood Fire Death",
     "artist": "Bathory",
@@ -28189,6 +28249,26 @@ window.DJ_ALBUMS = [
     "history": "Savatage were a Florida band led by brothers Jon and Criss Oliva. This album was their first with producer Paul O'Neill, with whom they later formed the Trans-Siberian Orchestra. Its title track borrows from Edvard Grieg's famous piece, and the album mixes heavy riffs with classical drama."
   },
   {
+    "id": "whitesnake-whitesnake",
+    "title": "Whitesnake",
+    "artist": "Whitesnake",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Whitesnake were a band led by David Coverdale, the former singer of Deep Purple. This album, with guitarist John Sykes, has a polished, heavy sound made for American radio. \"Here I Go Again\" topped the US chart, and its video, with Tawny Kitaen dancing on car bonnets, became an MTV classic."
+  },
+  {
+    "id": "death-angel-the-ultra-violence",
+    "title": "The Ultra-Violence",
+    "artist": "Death Angel",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Death Angel are a thrash metal band from the San Francisco Bay Area made up of Filipino-American cousins. They recorded The Ultra-Violence when drummer Andy Galeon was just 14. Its fast, complex riffs made it a key record of the Bay Area thrash scene."
+  },
+  {
     "id": "slayer-reign-in-blood",
     "title": "Reign in Blood",
     "artist": "Slayer",
@@ -28257,6 +28337,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Dark Angel were a thrash band from Los Angeles. Darkness Descends was their first album with drummer Gene Hoglan, who was only 18 and played at incredible speed. Its fast, violent riffs made it one of the most extreme thrash albums of the 80s, and it influenced death metal."
+  },
+  {
+    "id": "poison-look-what-the-cat-dragged-in",
+    "title": "Look What the Cat Dragged In",
+    "artist": "Poison",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Poison were a glam metal band from Pennsylvania who moved to Los Angeles, famous for their makeup and big hair. Their debut includes \"Talk Dirty to Me\" and \"Look What the Cat Dragged In\". Its party anthems made it a multi-platinum hit."
+  },
+  {
+    "id": "europe-the-final-countdown",
+    "title": "The Final Countdown",
+    "artist": "Europe",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Europe are a Swedish band led by singer Joey Tempest. The title song of The Final Countdown, with its famous synthesizer fanfare, became a number one in 25 countries. It is still played at sporting events, and the album also includes \"Carrie\" and \"Rock the Night\"."
   },
   {
     "id": "celtic-frost-to-mega-therion",
@@ -28349,6 +28449,46 @@ window.DJ_ALBUMS = [
     "history": "Trouble are a band from Chicago who played slow, heavy metal with Christian lyrics, which was unusual in metal at the time. Psalm 9, their debut on Metal Blade, is seen as a founding album of doom metal, alongside Saint Vitus and Candlemass."
   },
   {
+    "id": "ratt-out-of-the-cellar",
+    "title": "Out of the Cellar",
+    "artist": "Ratt",
+    "releaseDate": "1984",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ratt were a band from Los Angeles, part of the Sunset Strip glam metal scene. Their debut album includes \"Round and Round\", with Warren DeMartini's sharp guitar riff and a video featuring comedian Milton Berle. It went triple platinum and helped launch the glam metal boom."
+  },
+  {
+    "id": "twisted-sister-stay-hungry",
+    "title": "Stay Hungry",
+    "artist": "Twisted Sister",
+    "releaseDate": "1984",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Twisted Sister were a band from Long Island led by Dee Snider, famous for their heavy makeup and wild costumes. Stay Hungry includes \"We're Not Gonna Take It\" and \"I Wanna Rock\", whose funny videos made them MTV stars. Snider later testified before the US Senate against music censorship."
+  },
+  {
+    "id": "w-a-s-p-w-a-s-p",
+    "title": "W.A.S.P.",
+    "artist": "W.A.S.P.",
+    "releaseDate": "1984",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "W.A.S.P. are a Los Angeles band led by Blackie Lawless, known for their shocking stage shows with fake blood and raw meat. Their debut album includes \"I Wanna Be Somebody\". Their outrageous image made them targets of the Parents Music Resource Center, which campaigned against explicit lyrics."
+  },
+  {
+    "id": "metal-church-metal-church",
+    "title": "Metal Church",
+    "artist": "Metal Church",
+    "releaseDate": "1984",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Metal Church are a band from Washington state named after a house where they rehearsed. Their debut, first released on their own label, mixes heavy metal with fast thrash riffs and David Wayne's high, piercing vocals. It is considered a cult classic of American metal."
+  },
+  {
     "id": "mercyful-fate-melissa",
     "title": "Melissa",
     "artist": "Mercyful Fate",
@@ -28407,6 +28547,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Manilla Road were a band from Wichita, Kansas, led by Mark Shelton. Crystal Logic is epic heavy metal with songs about fantasy, magic and ancient history. The band never became famous, but this album became a cult classic and influenced many later epic and doom metal bands."
+  },
+  {
+    "id": "quiet-riot-metal-health",
+    "title": "Metal Health",
+    "artist": "Quiet Riot",
+    "releaseDate": "1983",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Quiet Riot were a Los Angeles band whose original guitarist was Randy Rhoads, who left to join Ozzy Osbourne. Metal Health includes \"Cum On Feel the Noize\", a cover of a Slade song, and the title track \"Bang Your Head\". It was the first heavy metal album to reach number one on the US chart."
   },
   {
     "id": "judas-priest-screaming-for-vengeance",
