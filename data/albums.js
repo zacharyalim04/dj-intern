@@ -13646,7 +13646,7 @@ window.DJ_ALBUMS = [
     "genre": "Hip-Hop",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Capone-N-Noreaga are an American hip-hop duo from Queens, New York. Their debut came out while Capone was in prison, and The Reunion was their first album together after his release. It includes \"Bang Bang\" and features guests including Mobb Deep. Its hard-edged beats and street rhymes pleased their fans."
+    "history": "Capone-N-Noreaga are an American hip-hop duo from Queens, New York. Their debut came out while Capone was in prison, and The Reunion was their first album together after his release. It includes \"Bang Bang\". Its hard-edged beats and street rhymes pleased their fans."
   },
   {
     "id": "wu-tang-clan-the-w",
@@ -13966,7 +13966,7 @@ window.DJ_ALBUMS = [
     "genre": "Hip-Hop",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Cappadonna is an American rapper from Staten Island, a close associate of the Wu-Tang Clan who appeared on many of their records. The Pillage was his debut solo album, with production from RZA, Goldie Loc, True Master and others. It reached the top ten and includes \"Slang Editorial\"."
+    "history": "Cappadonna is an American rapper from Staten Island, a close associate of the Wu-Tang Clan who appeared on many of their records. The Pillage was his debut solo album, with production from RZA and other Wu-Tang producers. It reached the top ten and includes \"Slang Editorial\"."
   },
   {
     "id": "company-flow-funcrusher-plus",
