@@ -40599,6 +40599,16 @@ window.DJ_ALBUMS = [
     "history": "Bathory was a Swedish metal project led by Quorthon, who helped create black metal in the 1980s. Hammerheart left raw black metal behind for slow, epic songs about Norse myth and Viking history, with choirs, sound effects and huge, marching riffs. It is often credited with creating Viking metal."
   },
   {
+    "id": "kreator-coma-of-souls",
+    "title": "Coma of Souls",
+    "artist": "Kreator",
+    "releaseDate": "1990",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kreator are a German thrash metal band from Essen, led by singer and guitarist Mille Petrozza. Coma of Souls mixes speed and aggression with stronger melodies and cleaner production than their early records. Songs like \"People of the Lie\" and \"When the Sun Burns Red\" made it a fan favorite."
+  },
+  {
     "id": "godflesh-streetcleaner",
     "title": "Streetcleaner",
     "artist": "Godflesh",
@@ -40879,6 +40889,26 @@ window.DJ_ALBUMS = [
     "history": "Sanctuary were an American heavy metal band from Seattle, featuring singer Warrel Dane, who later founded Nevermore. Refuge Denied was their debut album and was produced by Dave Mustaine of Megadeth. It mixes power metal, thrash and Dane's soaring high vocals, and includes a cover of Jefferson Airplane's \"White Rabbit\"."
   },
   {
+    "id": "destruction-release-from-agony",
+    "title": "Release from Agony",
+    "artist": "Destruction",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Destruction are a German thrash metal band from Lörrach, near the borders of Switzerland and France, led by bassist and singer Schmier. Release from Agony was recorded with a second guitarist and is their most technical album of the 1980s. Its twisting, complex riffs pushed thrash toward a more progressive style."
+  },
+  {
+    "id": "mekong-delta-the-music-of-erich-zann",
+    "title": "The Music of Erich Zann",
+    "artist": "Mekong Delta",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mekong Delta are a German progressive thrash metal band led by bassist Ralf Hubert, who kept the members' identities secret at first. The Music of Erich Zann, named after a story by H.P. Lovecraft, mixes complex thrash with classical influences and odd time signatures. It became a cult favorite of technical metal fans."
+  },
+  {
     "id": "napalm-death-scum",
     "title": "Scum",
     "artist": "Napalm Death",
@@ -40977,6 +41007,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Heathen are an American thrash metal band from the San Francisco Bay Area, the home of Metallica, Exodus and Testament. Breaking the Silence was their debut album, with fast riffs, melodic guitar solos and high vocals that also look back to classic British metal. It includes a cover of Sweet's \"Set Me Free\"."
+  },
+  {
+    "id": "celtic-frost-into-the-pandemonium",
+    "title": "Into the Pandemonium",
+    "artist": "Celtic Frost",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Celtic Frost were a Swiss extreme metal band from Zurich led by Tom G. Warrior. Into the Pandemonium was a bold, experimental album that mixed heavy metal with orchestral strings, female vocals, industrial sounds and even a cover of Wall of Voodoo's \"Mexican Radio\". Its cover uses a painting by Hieronymus Bosch."
+  },
+  {
+    "id": "bathory-under-the-sign-of-the-black-mark",
+    "title": "Under the Sign of the Black Mark",
+    "artist": "Bathory",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bathory was a Swedish metal project led by the mysterious Quorthon. Under the Sign of the Black Mark has fast, raw, evil-sounding songs with shrieked vocals and a cold, murky production. It is seen as one of the key albums in the creation of black metal and hugely influenced the later Norwegian scene."
+  },
+  {
+    "id": "kreator-terrible-certainty",
+    "title": "Terrible Certainty",
+    "artist": "Kreator",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kreator are a German thrash metal band from Essen and one of the big names of Teutonic thrash alongside Sodom and Destruction. Terrible Certainty was their third album and is tighter and more technical than their earlier records, while keeping their fast, ferocious sound. It includes \"Toxic Trace\" and \"Behind the Mirror\"."
   },
   {
     "id": "slayer-reign-in-blood",
@@ -41097,6 +41157,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Flotsam and Jetsam are a thrash metal band from Phoenix, Arizona. Their debut Doomsday for the Deceiver is fast, melodic speed metal with high vocals. Bassist Jason Newsted wrote much of it, and soon after he left to join Metallica after the death of Cliff Burton."
+  },
+  {
+    "id": "tankard-zombie-attack",
+    "title": "Zombie Attack",
+    "artist": "Tankard",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tankard are a German thrash metal band from Frankfurt, famous for their songs about beer and their humorous attitude. Zombie Attack was their debut album and is full of fast, punky thrash with jokey lyrics. They became one of the long-lasting names of German thrash and are known as the kings of beer metal."
+  },
+  {
+    "id": "onslaught-the-force",
+    "title": "The Force",
+    "artist": "Onslaught",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Onslaught are an English thrash metal band from Bristol who began as a hardcore punk band. The Force was their second album, with faster, more metallic songs, longer arrangements and dark, occult lyrics. It is often named one of the best British thrash albums of the 1980s."
+  },
+  {
+    "id": "exumer-possessed-by-fire",
+    "title": "Possessed by Fire",
+    "artist": "Exumer",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Exumer are a German thrash metal band from Wiesbaden. Possessed by Fire was their debut album, full of fast, aggressive thrash influenced by Slayer and early German bands. It became a cult classic of Teutonic thrash, and the band later reunited to play it for new generations of fans."
   },
   {
     "id": "celtic-frost-to-mega-therion",
@@ -41267,6 +41357,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Cirith Ungol were an American heavy metal band from Ventura, California, named after a pass in J.R.R. Tolkien's Mordor. King of the Dead is slow, strange epic metal with Tim Baker's shrieking voice, and its cover uses Michael Whelan's painting of Elric. It is a cult favorite of underground metal fans."
+  },
+  {
+    "id": "hellhammer-apocalyptic-raids",
+    "title": "Apocalyptic Raids",
+    "artist": "Hellhammer",
+    "releaseDate": "1984",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hellhammer were a Swiss metal band from near Zurich, led by Tom G. Warrior before he formed Celtic Frost. Apocalyptic Raids was their only official release, a short record of crude, heavy and dark songs. It was mocked at the time but later inspired many black metal, death metal and doom bands."
   },
   {
     "id": "mercyful-fate-melissa",
