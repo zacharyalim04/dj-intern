@@ -1199,6 +1199,16 @@ window.DJ_ALBUMS = [
     "history": "Dead Moon were Fred and Toody Cole, a married couple from Portland, Oregon, with drummer Andrew Loomis. They ran everything themselves, recording on old equipment and cutting their own records on a lathe that had once been used to master the Kingsmen's \"Louie Louie.\" Their raw garage punk and fierce independence made them heroes of the underground."
   },
   {
+    "id": "the-church-starfish",
+    "title": "Starfish",
+    "artist": "The Church",
+    "releaseDate": "1988",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Church are a band from Sydney, Australia, known for jangly, psychedelic guitar rock. Starfish, recorded in Los Angeles, includes \"Under the Milky Way,\" which became their biggest hit and a classic of the 1980s. Singer Steve Kilbey wrote most of the songs."
+  },
+  {
     "id": "dinosaur-jr-you-re-living-all-over-me",
     "title": "You're Living All Over Me",
     "artist": "Dinosaur Jr.",
@@ -1349,6 +1359,16 @@ window.DJ_ALBUMS = [
     "history": "Born in the U.S.A. turned Bruce Springsteen into a superstar. Its title track is a bitter song about a Vietnam veteran coming home to no work and no help, but its booming chorus was often mistaken for patriotic flag-waving, including by Ronald Reagan, who praised Springsteen during his 1984 campaign. The album produced seven Top 10 singles, including \"Dancing in the Dark.\" The cover, photographed by Annie Leibovitz, shows Springsteen from behind in front of an American flag."
   },
   {
+    "id": "echo-and-the-bunnymen-ocean-rain",
+    "title": "Ocean Rain",
+    "artist": "Echo & the Bunnymen",
+    "releaseDate": "1984-05-04",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Echo & the Bunnymen are a band from Liverpool led by singer Ian McCulloch. Ocean Rain, recorded partly with a 35-piece orchestra in Paris, includes \"The Killing Moon,\" which later appeared in the film Donnie Darko. The band called it \"the greatest album ever made.\""
+  },
+  {
     "id": "van-halen-1984",
     "title": "1984",
     "artist": "Van Halen",
@@ -1387,6 +1407,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Meat Puppets were brothers Curt and Cris Kirkwood from Phoenix, who started as a hardcore punk band. Meat Puppets II surprised fans with country, psychedelia and desert imagery. Kurt Cobain loved it, and Nirvana invited the Kirkwood brothers to play three of its songs on MTV Unplugged in New York."
+  },
+  {
+    "id": "hoodoo-gurus-stoneage-romeos",
+    "title": "Stoneage Romeos",
+    "artist": "Hoodoo Gurus",
+    "releaseDate": "1984",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hoodoo Gurus are a band from Sydney, Australia, who mix garage rock, power pop and 1960s surf music with funny lyrics about pop culture. Stoneage Romeos, their debut album, includes \"I Want You Back\" and \"Leilani.\" It is dedicated to TV characters."
   },
   {
     "id": "the-police-synchronicity",
@@ -1469,6 +1499,16 @@ window.DJ_ALBUMS = [
     "history": "Bad Brains started as a jazz fusion band in Washington, D.C., before discovering punk and becoming one of the fastest bands in the world. They also played reggae, inspired by their Rastafarian faith. After being banned from many D.C. clubs, they wrote \"Banned in D.C.\" Their debut album was first released only on cassette and became a hardcore landmark."
   },
   {
+    "id": "simple-minds-new-gold-dream-81-82-83-84",
+    "title": "New Gold Dream (81–82–83–84)",
+    "artist": "Simple Minds",
+    "releaseDate": "1982",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Simple Minds are a band from Glasgow, Scotland, led by Jim Kerr. New Gold Dream is a dreamy, atmospheric album of synths and shimmering guitars, including \"Promised You a Miracle\" and \"Glittering Prize.\" They later had a huge hit with \"Don't You (Forget About Me).\""
+  },
+  {
     "id": "journey-escape",
     "title": "Escape",
     "artist": "Journey",
@@ -1529,6 +1569,16 @@ window.DJ_ALBUMS = [
     "history": "Television Personalities were a London band led by Dan Treacy, who made fragile, homemade-sounding pop songs inspired by 1960s mod culture. Their debut album includes \"I Know Where Syd Barrett Lives,\" a song about the reclusive former Pink Floyd singer. They influenced indie pop bands for decades, though Treacy struggled with mental illness and homelessness."
   },
   {
+    "id": "the-psychedelic-furs-talk-talk-talk",
+    "title": "Talk Talk Talk",
+    "artist": "The Psychedelic Furs",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Psychedelic Furs are a London band led by Richard Butler, known for his raspy voice. Talk Talk Talk includes \"Pretty in Pink,\" which inspired the 1986 John Hughes film of the same name. Their sound mixes post-punk with dark, catchy pop."
+  },
+  {
     "id": "talking-heads-remain-in-light",
     "title": "Remain in Light",
     "artist": "Talking Heads",
@@ -1547,6 +1597,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Dead Kennedys were a San Francisco punk band led by Jello Biafra, who ran for mayor of San Francisco in 1979 and finished fourth. Fresh Fruit for Rotting Vegetables is full of sharp political satire, including \"California Über Alles,\" which mocks Governor Jerry Brown, and \"Holiday in Cambodia,\" about privileged Westerners."
+  },
+  {
+    "id": "pat-benatar-crimes-of-passion",
+    "title": "Crimes of Passion",
+    "artist": "Pat Benatar",
+    "releaseDate": "1980-08-05",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pat Benatar is a rock singer from Brooklyn who trained in opera before turning to rock. Crimes of Passion includes \"Hit Me with Your Best Shot\" and \"Treat Me Right,\" and won the Grammy for Best Female Rock Vocal Performance. Her music videos were early favorites on MTV."
   },
   {
     "id": "ac-dc-back-in-black",
@@ -1989,6 +2049,16 @@ window.DJ_ALBUMS = [
     "history": "The Dead Boys formed in Cleveland from the remains of Rocket from the Tombs, then moved to New York to play at CBGB. Singer Stiv Bators was known for wild, dangerous stage antics. Their debut includes \"Sonic Reducer,\" a punk anthem later covered by Pearl Jam and Guns N' Roses."
   },
   {
+    "id": "styx-the-grand-illusion",
+    "title": "The Grand Illusion",
+    "artist": "Styx",
+    "releaseDate": "1977-07-07",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Styx are a rock band from Chicago known for dramatic, theatrical songs. The Grand Illusion, about the difference between fame's image and reality, includes \"Come Sail Away\" and \"Fooling Yourself.\" It sold millions of copies and made them arena stars."
+  },
+  {
     "id": "the-clash-the-clash",
     "title": "The Clash",
     "artist": "The Clash",
@@ -2059,6 +2129,16 @@ window.DJ_ALBUMS = [
     "history": "Wire were art school students in London who joined the punk scene but stripped it down even further. Pink Flag has 21 songs in about 35 minutes, some lasting less than a minute and ending abruptly. Its minimal, clever approach influenced hardcore punk and indie rock, with bands like Minor Threat and R.E.M. covering their songs."
   },
   {
+    "id": "cheap-trick-in-color",
+    "title": "In Color",
+    "artist": "Cheap Trick",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Cheap Trick are a band from Rockford, Illinois, mixing Beatles-style pop melodies with hard rock. In Color includes the studio version of \"I Want You to Want Me,\" which became a hit when they released a live version recorded in Tokyo on At Budokan. Guitarist Rick Nielsen is known for his many-necked guitars."
+  },
+  {
     "id": "eagles-hotel-california",
     "title": "Hotel California",
     "artist": "Eagles",
@@ -2067,6 +2147,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Hotel California captures the Eagles at the height of their fame and at the edge of burnout in 1970s Los Angeles. The title song grew from a demo by guitarist Don Felder, and Don Henley and Glenn Frey turned it into a dark allegory about the excess and emptiness of the California dream and the music business. Joe Walsh had just joined, bringing a harder rock edge, and his twin-guitar duel with Felder closes the title track. The cover photo shows the Beverly Hills Hotel at sunset, and the album became one of the best-selling of all time."
+  },
+  {
+    "id": "kansas-leftoverture",
+    "title": "Leftoverture",
+    "artist": "Kansas",
+    "releaseDate": "1976-10-21",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kansas are a progressive rock band from Topeka, Kansas, known for using violin alongside guitars. Leftoverture includes \"Carry On Wayward Son,\" which became one of the most-played songs on classic rock radio. It was their breakthrough album."
   },
   {
     "id": "boston-boston",
@@ -2159,6 +2249,16 @@ window.DJ_ALBUMS = [
     "history": "The Flamin' Groovies came from San Francisco but loved British Invasion bands and 1950s rock and roll rather than psychedelia. Recorded in Wales with producer Dave Edmunds, Shake Some Action is full of jangly guitars and Beatles-style harmonies. The title track became a power pop classic. The band never had a hit, but they are now seen as a missing link between 1960s pop and 1970s punk."
   },
   {
+    "id": "blue-oyster-cult-agents-of-fortune",
+    "title": "Agents of Fortune",
+    "artist": "Blue Öyster Cult",
+    "releaseDate": "1976",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Blue Öyster Cult are a hard rock band from Long Island, New York, known for mysterious, sci-fi and occult lyrics. Agents of Fortune includes \"(Don't Fear) The Reaper,\" which became their biggest hit and later inspired Saturday Night Live's famous \"more cowbell\" sketch."
+  },
+  {
     "id": "patti-smith-horses",
     "title": "Horses",
     "artist": "Patti Smith",
@@ -2217,6 +2317,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Physical Graffiti is a double album combining new songs recorded at Headley Grange, an old house in England, with leftover tracks from earlier sessions. It includes \"Kashmir,\" which Robert Plant wrote while driving through the Moroccan desert. The cover shows a New York apartment building with cut-out windows that reveal different pictures."
+  },
+  {
+    "id": "heart-dreamboat-annie",
+    "title": "Dreamboat Annie",
+    "artist": "Heart",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Heart are a band led by sisters Ann and Nancy Wilson from Seattle, one of the first hard rock bands fronted by women. Dreamboat Annie, recorded in Vancouver, includes \"Crazy on You\" and \"Magic Man.\" Nancy's acoustic guitar playing and Ann's powerful voice became their trademark."
   },
   {
     "id": "queen-sheer-heart-attack",
@@ -2369,6 +2479,16 @@ window.DJ_ALBUMS = [
     "history": "Yes were a British progressive rock band known for long, complex songs. The title track of Close to the Edge lasts nearly 19 minutes and was inspired by Hermann Hesse's novel Siddhartha. Drummer Bill Bruford left the band right after recording it. The album's artwork was designed by Roger Dean."
   },
   {
+    "id": "mott-the-hoople-all-the-young-dudes",
+    "title": "All the Young Dudes",
+    "artist": "Mott the Hoople",
+    "releaseDate": "1972-09-08",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mott the Hoople were an English rock band who were about to break up when David Bowie offered them his song \"All the Young Dudes.\" Bowie also produced this album, and the song became a glam rock anthem. Singer Ian Hunter later had a solo career."
+  },
+  {
     "id": "david-bowie-the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars",
     "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
     "artist": "David Bowie",
@@ -2447,6 +2567,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Hunky Dory was written mostly on piano while Bowie was becoming a father. \"Kooks\" is addressed to his newborn son, and \"Changes\" is about restlessly reinventing yourself. \"Life on Mars?\" was written after Bowie's own lyrics for a French song were rejected and the song was turned into Frank Sinatra's \"My Way.\" He also paid tribute to his heroes Andy Warhol, Bob Dylan and the Velvet Underground."
+  },
+  {
+    "id": "badfinger-straight-up",
+    "title": "Straight Up",
+    "artist": "Badfinger",
+    "releaseDate": "1971-12-13",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Badfinger were a Welsh band signed to The Beatles' Apple Records. Straight Up, produced by George Harrison and Todd Rundgren, includes \"Day After Day\" and \"Baby Blue,\" which reached a new audience when it closed the final episode of Breaking Bad. The band's story later turned tragic."
+  },
+  {
+    "id": "faces-a-nod-is-as-good-as-a-wink-to-a-blind-horse",
+    "title": "A Nod Is as Good as a Wink... to a Blind Horse",
+    "artist": "Faces",
+    "releaseDate": "1971-11-17",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Faces were a London band featuring singer Rod Stewart and guitarist Ronnie Wood, who later joined the Rolling Stones. A Nod Is as Good as a Wink is loose, rowdy rock and roll, including \"Stay with Me.\" Their boozy, fun live shows were legendary."
   },
   {
     "id": "yes-fragile",
@@ -2867,6 +3007,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Velvet Underground recorded White Light/White Heat in about two days, playing at extreme volume. It ends with \"Sister Ray,\" a 17-minute song recorded in one take, during which the engineer reportedly walked out. It sold poorly, but its noise and feedback influenced punk and noise rock."
+  },
+  {
+    "id": "the-byrds-the-notorious-byrd-brothers",
+    "title": "The Notorious Byrd Brothers",
+    "artist": "The Byrds",
+    "releaseDate": "1968-01-15",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Byrds were a Los Angeles band famous for electric versions of Bob Dylan songs like \"Mr. Tambourine Man.\" The Notorious Byrd Brothers mixes folk rock, country and psychedelia with early synthesizer sounds. David Crosby was fired from the band during its recording."
   },
   {
     "id": "the-united-states-of-america-the-united-states-of-america",
