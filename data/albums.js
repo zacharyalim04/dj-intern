@@ -47069,6 +47069,16 @@ window.DJ_ALBUMS = [
     "history": "Kelsea Ballerini is an American country-pop singer from Knoxville, Tennessee. The First Time was her debut album. It includes \"Love Me Like You Mean It\", \"Dibs\" and \"Peter Pan\", making her one of the few women to have several number-one country hits from a debut."
   },
   {
+    "id": "eric-church-mr-misunderstood",
+    "title": "Mr. Misunderstood",
+    "artist": "Eric Church",
+    "releaseDate": "2015",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Eric Church is an American country singer from North Carolina known for mixing country with rock. Mr. Misunderstood was a surprise release, first sent on vinyl to members of his fan club. Its title track and \"Record Year\" are about music, heartbreak and being an outsider."
+  },
+  {
     "id": "sam-hunt-montevallo",
     "title": "Montevallo",
     "artist": "Sam Hunt",
@@ -47439,6 +47449,16 @@ window.DJ_ALBUMS = [
     "history": "The Civil Wars were an American folk duo, Joy Williams and John Paul White. Barton Hollow, their debut album, has close, haunting harmonies with simple acoustic backing. It won two Grammy Awards, including Best Folk Album, and its songs were heard in many television shows."
   },
   {
+    "id": "lady-antebellum-own-the-night",
+    "title": "Own the Night",
+    "artist": "Lady Antebellum",
+    "releaseDate": "2011",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lady Antebellum, later called Lady A, are an American country trio from Nashville with singers Hillary Scott and Charles Kelley. Own the Night debuted at number one in America. It includes \"Just a Kiss\" and won the Grammy Award for Best Country Album."
+  },
+  {
     "id": "jason-aldean-my-kinda-party",
     "title": "My Kinda Party",
     "artist": "Jason Aldean",
@@ -47749,6 +47769,16 @@ window.DJ_ALBUMS = [
     "history": "Tinariwen are a group of Tuareg musicians from the Sahara region of northern Mali. Their style, sometimes called desert blues, uses electric guitars with hypnotic rhythms and call-and-response singing. Aman Iman sings of exile, the desert and the struggles of the Tuareg people."
   },
   {
+    "id": "miranda-lambert-crazy-ex-girlfriend",
+    "title": "Crazy Ex-Girlfriend",
+    "artist": "Miranda Lambert",
+    "releaseDate": "2007",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Miranda Lambert is an American country singer from Texas known for fiery, honest songs. Crazy Ex-Girlfriend includes \"Gunpowder & Lead\", a tough song about a woman standing up to an abusive partner, and \"Famous in a Small Town\". It debuted at number one on the country chart."
+  },
+  {
     "id": "dixie-chicks-taking-the-long-way",
     "title": "Taking the Long Way",
     "artist": "Dixie Chicks",
@@ -47817,6 +47847,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Seth Lakeman is an English folk singer and fiddler from Dartmoor in Devon. Freedom Fields has energetic songs based on stories and legends from the West Country of England. It reached the British top forty and helped bring English folk music to a wider audience."
+  },
+  {
+    "id": "alan-jackson-like-red-on-a-rose",
+    "title": "Like Red on a Rose",
+    "artist": "Alan Jackson",
+    "releaseDate": "2006",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Alan Jackson is an American country singer from Newnan, Georgia. Like Red on a Rose was produced by bluegrass star Alison Krauss and is quieter and more mature than his earlier albums. Its gentle ballads about love and aging surprised fans used to his honky-tonk hits."
   },
   {
     "id": "carrie-underwood-some-hearts",
@@ -48029,6 +48069,26 @@ window.DJ_ALBUMS = [
     "history": "Amadou & Mariam are a married couple from Mali, both blind, who met at a school for the blind in Bamako. Dimanche à Bamako was produced by Manu Chao and mixes Malian blues with reggae and pop. Its joyful songs became a big hit in France and around the world."
   },
   {
+    "id": "kenny-chesney-when-the-sun-goes-down",
+    "title": "When the Sun Goes Down",
+    "artist": "Kenny Chesney",
+    "releaseDate": "2004",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Kenny Chesney is an American country singer from Tennessee known for beach-themed songs. When the Sun Goes Down debuted at number one in America. Its title track is a relaxed duet with Uncle Kracker, and the album has a laid-back island feel."
+  },
+  {
+    "id": "keith-urban-be-here",
+    "title": "Be Here",
+    "artist": "Keith Urban",
+    "releaseDate": "2004",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Keith Urban is an Australian-American country singer and guitarist raised in Queensland. Be Here mixes country with pop-rock and his skilled guitar playing. It includes \"Days Go By\", \"You're My Better Half\" and \"Making Memories of Us\", all number-one country hits."
+  },
+  {
     "id": "brad-paisley-mud-on-the-tires",
     "title": "Mud on the Tires",
     "artist": "Brad Paisley",
@@ -48087,6 +48147,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Gillian Welch is an American folk and bluegrass singer-songwriter who performs with her partner David Rawlings. Soul Journey adds electric guitar, bass and drums to their usual two-person sound. It includes \"Look at Miss Ohio\", one of her best-known songs."
+  },
+  {
+    "id": "toby-keith-shock-n-y-all",
+    "title": "Shock'n Y'all",
+    "artist": "Toby Keith",
+    "releaseDate": "2003",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Toby Keith was an American country singer from Oklahoma known for patriotic anthems and humorous songs. Shock'n Y'all debuted at number one in America. It includes \"I Love This Bar\", a fun song about a favorite hangout, and \"American Soldier\"."
   },
   {
     "id": "johnny-cash-american-iv-the-man-comes-around",
@@ -48297,6 +48367,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ryan Adams is an American singer and songwriter from North Carolina, formerly of the band Whiskeytown. Gold mixes country, rock and soul with a classic 1970s feel. It includes \"New York, New York\", whose music video was filmed shortly before the September 11 attacks."
+  },
+  {
+    "id": "tim-mcgraw-set-this-circus-down",
+    "title": "Set This Circus Down",
+    "artist": "Tim McGraw",
+    "releaseDate": "2001",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tim McGraw is an American country singer from Louisiana. Set This Circus Down includes \"Grown Men Don't Cry\", \"Angry All the Time\" and \"The Cowboy in Me\", all number-one country hits, and the album reached number one on the American album chart."
   },
   {
     "id": "emmylou-harris-red-dirt-girl",
@@ -48519,6 +48599,16 @@ window.DJ_ALBUMS = [
     "history": "Calexico are an American band from Tucson, Arizona, led by Joey Burns and John Convertino. The Black Light is a loose concept album set in the desert of the American Southwest. It mixes country, mariachi trumpets, surf guitar and jazz into a moody, cinematic sound."
   },
   {
+    "id": "faith-hill-faith",
+    "title": "Faith",
+    "artist": "Faith Hill",
+    "releaseDate": "1998",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Faith Hill is an American country singer from Mississippi. Faith mixes country with pop and helped her become a crossover star. It includes \"This Kiss\", a bright, catchy love song that became a big hit on both country and pop radio."
+  },
+  {
     "id": "shania-twain-come-on-over",
     "title": "Come On Over",
     "artist": "Shania Twain",
@@ -48607,6 +48697,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ricky Skaggs is an American singer and mandolin player from Kentucky who was a country star in the 1980s. Bluegrass Rules! marked his return to bluegrass music with his band Kentucky Thunder. It has classic bluegrass songs played with great speed and skill, and it brought many country fans to bluegrass."
+  },
+  {
+    "id": "garth-brooks-sevens",
+    "title": "Sevens",
+    "artist": "Garth Brooks",
+    "releaseDate": "1997",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Garth Brooks is an American country singer from Oklahoma and one of the best-selling solo artists in American history. Sevens debuted at number one in America. It includes \"Longneck Bottle\" and \"Two Piña Coladas\", and \"In Another's Eyes\", a duet with Trisha Yearwood."
   },
   {
     "id": "leann-rimes-blue",
@@ -48829,6 +48929,16 @@ window.DJ_ALBUMS = [
     "history": "Loreena McKennitt is a Canadian singer, harpist and composer known for mixing Celtic music with Middle Eastern and Spanish sounds. The Mask and Mirror was inspired by her travels in Spain and Morocco. It includes \"The Mystic's Dream\" and \"The Bonny Swans\"."
   },
   {
+    "id": "mary-chapin-carpenter-stones-in-the-road",
+    "title": "Stones in the Road",
+    "artist": "Mary Chapin Carpenter",
+    "releaseDate": "1994",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mary Chapin Carpenter is an American country and folk singer from New Jersey. Stones in the Road mixes thoughtful folk songs with upbeat country. It includes \"Shut Up and Kiss Me\", a number-one country hit, and won the Grammy Award for Best Country Album."
+  },
+  {
     "id": "nanci-griffith-other-voices-other-rooms",
     "title": "Other Voices, Other Rooms",
     "artist": "Nanci Griffith",
@@ -48917,6 +49027,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Uncle Tupelo were an American band from Belleville, Illinois, led by Jay Farrar and Jeff Tweedy, and pioneers of alt-country. Anodyne, their last album, was recorded live in the studio in Texas, with guest Doug Sahm. After it, Farrar formed Son Volt and Tweedy formed Wilco."
+  },
+  {
+    "id": "brooks-and-dunn-hard-workin-man",
+    "title": "Hard Workin' Man",
+    "artist": "Brooks & Dunn",
+    "releaseDate": "1993",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Brooks & Dunn are an American country duo, Kix Brooks and Ronnie Dunn. Hard Workin' Man, their second album, includes its title track, a proud song about working-class life that won a Grammy Award. It also includes \"She Used to Be Mine\"."
   },
   {
     "id": "george-strait-pure-country",
@@ -49047,6 +49167,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pam Tillis is an American country singer from Florida and the daughter of country star Mel Tillis. Homeward Looking Angel includes \"Shake the Sugar Tree\", \"Let That Pony Run\" and the playful \"Cleopatra, Queen of Denial\". It made her one of the leading women in 1990s country."
+  },
+  {
+    "id": "vince-gill-i-still-believe-in-you",
+    "title": "I Still Believe in You",
+    "artist": "Vince Gill",
+    "releaseDate": "1992",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Vince Gill is an American country singer and guitarist from Oklahoma, famous for his clear tenor voice. I Still Believe in You includes its title track, a number-one country hit that won a Grammy Award. It also includes \"Don't Let Our Love Start Slippin' Away\"."
   },
   {
     "id": "reba-mcentire-for-my-broken-heart",
@@ -49537,6 +49667,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Runrig were a Scottish rock band from the Isle of Skye who sang in both English and Scottish Gaelic. The Cutter and the Clan mixes Celtic folk with big, anthemic rock. Its songs about Scottish history, land and identity made them one of the best-loved bands in Scotland."
+  },
+  {
+    "id": "george-strait-ocean-front-property",
+    "title": "Ocean Front Property",
+    "artist": "George Strait",
+    "releaseDate": "1987",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "George Strait is an American country singer from Texas known as the King of Country. Ocean Front Property was one of the first albums to debut at number one on the American country chart. Its title track jokes that if you believe he is over his ex, he has ocean front property in Arizona to sell you."
   },
   {
     "id": "randy-travis-storms-of-life",
