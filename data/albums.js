@@ -25819,6 +25819,26 @@ window.DJ_ALBUMS = [
     "history": "Sasha is the alias of Alexander Coe, a Welsh DJ and producer who became one of the most famous trance and progressive house DJs of the 1990s. Airdrawndagger was his first studio album of his own music. It is slower and more atmospheric than his club sets, with deep, dreamy builds aimed at home listening."
   },
   {
+    "id": "akufen-my-way",
+    "title": "My Way",
+    "artist": "Akufen",
+    "releaseDate": "2002",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Akufen is the alias of Marc Leclair, a Canadian producer from Montreal. My Way builds house tracks from thousands of tiny snippets of sound recorded from radio broadcasts, cut up and placed on a bouncy beat. This cut-up style, sometimes called microhouse, made the album very influential in 2000s minimal techno."
+  },
+  {
+    "id": "michael-mayer-immer",
+    "title": "Immer",
+    "artist": "Michael Mayer",
+    "releaseDate": "2002",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Michael Mayer is a German DJ and producer from Cologne, a co-founder of the label Kompakt. Immer is a DJ mix album that blends minimal techno, house and pop-influenced tracks into one smooth, emotional journey. It became one of the most praised mix CDs of the 2000s and helped define the Kompakt sound."
+  },
+  {
     "id": "aphex-twin-drukqs",
     "title": "Drukqs",
     "artist": "Aphex Twin",
@@ -25907,6 +25927,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Télépopmusik were a French electronic trio from Paris. Genetic World mixes downtempo trip-hop, hip-hop and soft vocals. Its track \"Breathe\", sung by Angela McCluskey, became famous worldwide after it was used in a Mitsubishi car commercial and was nominated for a Grammy."
+  },
+  {
+    "id": "jan-jelinek-loop-finding-jazz-records",
+    "title": "Loop-Finding-Jazz-Records",
+    "artist": "Jan Jelinek",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jan Jelinek is a German electronic producer based in Berlin. Loop-Finding-Jazz-Records was made from tiny loops cut from old jazz records, so small that the original music can hardly be recognized. The result is warm, crackling and hypnotic, and it became a classic of glitch and minimal electronic music."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -26077,6 +26107,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Kid606 is the alias of Miguel De Pedro, an American electronic producer born in Venezuela and raised in San Diego. Down with the Scene was released by Mike Patton's label Ipecac and mixes glitchy, distorted beats with punk anger and jokes. It became a key record of noisy, rebellious laptop music."
+  },
+  {
+    "id": "luomo-vocalcity",
+    "title": "Vocalcity",
+    "artist": "Luomo",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Luomo is an alias of Sasu Ripatti, a Finnish producer also known as Vladislav Delay. Vocalcity mixes deep, dubby house music with soft, chopped-up vocals into long, slowly shifting tracks. It is often named one of the best house albums of its time and a key record of the microhouse sound."
   },
   {
     "id": "the-chemical-brothers-surrender",
@@ -26539,6 +26579,16 @@ window.DJ_ALBUMS = [
     "history": "Bentley Rhythm Ace were an English big beat duo from Birmingham, made up of Richard March, formerly of the band Pop Will Eat Itself, and Michael Stokes. Their debut album was built from cheap thrift-store records, silly samples and big breakbeats. Its single \"Bentley's Gonna Sort You Out!\" became a hit."
   },
   {
+    "id": "junkie-xl-saturday-teenage-kick",
+    "title": "Saturday Teenage Kick",
+    "artist": "Junkie XL",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Junkie XL is the alias of Tom Holkenborg, a Dutch producer who later became a major film composer, scoring movies like Mad Max: Fury Road. Saturday Teenage Kick was his debut album, mixing big beat, techno and rock guitars into loud, energetic tracks. He later had a worldwide hit with a remix of Elvis Presley."
+  },
+  {
     "id": "aphex-twin-richard-d-james-album",
     "title": "Richard D. James Album",
     "artist": "Aphex Twin",
@@ -26907,6 +26957,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Sabres of Paradise were an English group led by DJ and producer Andrew Weatherall, who had produced Primal Scream's Screamadelica. Haunted Dancehall, released on Warp, mixes dub, breakbeats and dark atmospheres like the soundtrack to an imaginary film about London at night."
+  },
+  {
+    "id": "pete-namlook-and-klaus-schulze-the-dark-side-of-the-moog",
+    "title": "The Dark Side of the Moog",
+    "artist": "Pete Namlook & Klaus Schulze",
+    "releaseDate": "1994",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pete Namlook was a German ambient producer who ran the label FAX, and Klaus Schulze was a German synthesizer pioneer and early member of Tangerine Dream. The Dark Side of the Moog was the first in a long series of collaborations, with titles that play on Pink Floyd album names, made of long, spacey synthesizer improvisations."
   },
   {
     "id": "orbital-orbital-2",
