@@ -45569,6 +45569,16 @@ window.DJ_ALBUMS = [
     "history": "Iron Maiden are an English heavy metal band from London. The Book of Souls is their first double studio album, inspired partly by the ancient Maya civilization. It ends with \"Empire of the Clouds\", an eighteen-minute song about an airship disaster written by singer Bruce Dickinson on piano."
   },
   {
+    "id": "slayer-repentless",
+    "title": "Repentless",
+    "artist": "Slayer",
+    "releaseDate": "2015",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Slayer were an American thrash metal band from California. Repentless was their final studio album and their first after guitarist Jeff Hanneman's death in 2013. Gary Holt of Exodus took over guitar, and drummer Paul Bostaph returned. Its title track is a tribute to Hanneman."
+  },
+  {
     "id": "yob-clearing-the-path-to-ascend",
     "title": "Clearing the Path to Ascend",
     "artist": "Yob",
@@ -46149,6 +46159,16 @@ window.DJ_ALBUMS = [
     "history": "Meshuggah are a Swedish metal band from Umeå, famous for complex, rhythmic riffs played on low-tuned guitars that helped create the djent style. ObZen includes \"Bleed\", a song built on a relentless, extremely difficult drum and guitar pattern. It is often named one of their best and most accessible albums."
   },
   {
+    "id": "judas-priest-nostradamus",
+    "title": "Nostradamus",
+    "artist": "Judas Priest",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Judas Priest are an English heavy metal band from Birmingham led by singer Rob Halford. Nostradamus is a double concept album about the life of the French prophet Nostradamus. It uses keyboards and orchestral sounds and has a theatrical, operatic style unlike their usual records."
+  },
+  {
     "id": "wolves-in-the-throne-room-two-hunters",
     "title": "Two Hunters",
     "artist": "Wolves in the Throne Room",
@@ -46509,6 +46529,16 @@ window.DJ_ALBUMS = [
     "history": "Swallow the Sun are a Finnish melodic doom metal band from Jyväskylä. Ghosts of Loss was their second album, mixing slow, sorrowful doom with death metal growls, soft clean singing and beautiful, mournful melodies. Its sad, wintry atmosphere made it one of the most praised doom albums of the 2000s."
   },
   {
+    "id": "judas-priest-angel-of-retribution",
+    "title": "Angel of Retribution",
+    "artist": "Judas Priest",
+    "releaseDate": "2005",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Judas Priest are an English heavy metal band from Birmingham. Angel of Retribution was their first album after singer Rob Halford returned to the band. It has a classic heavy metal sound and includes \"Judas Rising\" and \"Lochness\", a long song about the Loch Ness monster."
+  },
+  {
     "id": "isis-panopticon",
     "title": "Panopticon",
     "artist": "Isis",
@@ -46657,6 +46687,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Finntroll are a Finnish folk metal band from Helsinki who sing in Swedish and mix black metal with humppa, a fast Finnish polka-like dance music. Nattfödd includes \"Trollhammaren\", a catchy, bouncy song that became their most famous track. Their fun, trollish image made them popular across Europe."
+  },
+  {
+    "id": "megadeth-the-system-has-failed",
+    "title": "The System Has Failed",
+    "artist": "Megadeth",
+    "releaseDate": "2004",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Megadeth are an American thrash metal band from Los Angeles. The System Has Failed was planned as a Dave Mustaine solo album after a nerve injury in his arm forced him to relearn the guitar. It returned to a heavier sound and includes \"Die Dead Enough\" and \"Kick the Chair\"."
   },
   {
     "id": "linkin-park-meteora",
@@ -46979,6 +47019,16 @@ window.DJ_ALBUMS = [
     "history": "Ensiferum are a Finnish folk metal band from Helsinki whose name is Latin for sword-bearing. Their debut album mixes melodic death metal and power metal with Finnish folk melodies, choirs and heroic, Viking-themed lyrics. Its fast, catchy songs helped start the folk metal boom of the 2000s."
   },
   {
+    "id": "dimmu-borgir-puritanical-euphoric-misanthropia",
+    "title": "Puritanical Euphoric Misanthropia",
+    "artist": "Dimmu Borgir",
+    "releaseDate": "2001",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dimmu Borgir are a Norwegian symphonic black metal band from Oslo. Puritanical Euphoric Misanthropia was recorded with a full orchestra, the Gothenburg Symphony, giving it a huge, dramatic sound. It was the first album with drummer Nicholas Barker and bassist ICS Vortex."
+  },
+  {
     "id": "linkin-park-hybrid-theory",
     "title": "Hybrid Theory",
     "artist": "Linkin Park",
@@ -47289,6 +47339,26 @@ window.DJ_ALBUMS = [
     "history": "Testament are an American thrash metal band from the San Francisco Bay Area with singer Chuck Billy and guitarist Eric Peterson. The Gathering mixes thrash with death metal and features drummer Dave Lombardo of Slayer and bassist Steve DiGiorgio. It is often called one of their heaviest albums."
   },
   {
+    "id": "metallica-s-and-m",
+    "title": "S&M",
+    "artist": "Metallica",
+    "releaseDate": "1999",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Metallica are an American heavy metal band from Los Angeles. S&M is a live album recorded in Berkeley, California, with the San Francisco Symphony conducted by Michael Kamen. It mixes their heavy songs with orchestral arrangements and includes two new songs, \"No Leaf Clover\" and \"- Human\"."
+  },
+  {
+    "id": "megadeth-risk",
+    "title": "Risk",
+    "artist": "Megadeth",
+    "releaseDate": "1999",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Megadeth are an American thrash metal band from Los Angeles led by Dave Mustaine. Risk moved away from heavy metal toward hard rock and pop, with electronic touches. Many fans disliked it at the time, but it includes \"Crush 'Em\" and \"Breadline\"."
+  },
+  {
     "id": "korn-follow-the-leader",
     "title": "Follow the Leader",
     "artist": "Korn",
@@ -47417,6 +47487,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Metallica are an American heavy metal band from Los Angeles. Garage Inc. is a double album of cover songs, with one disc of new recordings and one collecting older covers they had released on EPs and B-sides. It includes their versions of \"Turn the Page\" by Bob Seger and \"Whiskey in the Jar\", which won a Grammy."
+  },
+  {
+    "id": "iron-maiden-virtual-xi",
+    "title": "Virtual XI",
+    "artist": "Iron Maiden",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Iron Maiden are an English heavy metal band from London. Virtual XI was the second and last album with singer Blaze Bayley, released alongside a video game featuring the band. It includes \"Futureal\" and \"The Clansman\", a long song inspired by the film Braveheart."
+  },
+  {
+    "id": "slayer-diabolus-in-musica",
+    "title": "Diabolus in Musica",
+    "artist": "Slayer",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Slayer were an American thrash metal band from Huntington Park, California. Diabolus in Musica, Latin for \"the devil in music\", uses detuned guitars and slower, groovier rhythms influenced by nu metal. It includes \"Stain of Mind\" and was one of their more divisive albums."
+  },
+  {
+    "id": "sepultura-against",
+    "title": "Against",
+    "artist": "Sepultura",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sepultura are a Brazilian metal band from Belo Horizonte. Against was their first album with American singer Derrick Green, who replaced Max Cavalera. It mixes metal with hardcore punk and world music, and features guests including Japanese drum group Kodo."
   },
   {
     "id": "deftones-around-the-fur",
@@ -48157,6 +48257,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Necrophobic are a Swedish metal band from Stockholm who mix death metal with black metal and melodic guitar harmonies. The Nocturnal Silence was their debut album, with fast, dark and atmospheric songs about Satan and death. It is admired as a key record of the blackened death metal style."
+  },
+  {
+    "id": "anthrax-sound-of-white-noise",
+    "title": "Sound of White Noise",
+    "artist": "Anthrax",
+    "releaseDate": "1993",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Anthrax are an American thrash metal band from New York City. Sound of White Noise was their first album with singer John Bush, formerly of Armored Saint, and has a darker, more alternative sound. It includes \"Only\", which James Hetfield of Metallica reportedly called a perfect song."
   },
   {
     "id": "rage-against-the-machine-rage-against-the-machine",
@@ -48919,6 +49029,16 @@ window.DJ_ALBUMS = [
     "history": "Mekong Delta are a German progressive thrash metal band led by bassist Ralf Hubert, who kept the members' identities secret at first. The Music of Erich Zann, named after a story by H.P. Lovecraft, mixes complex thrash with classical influences and odd time signatures. It became a cult favorite of technical metal fans."
   },
   {
+    "id": "pantera-power-metal",
+    "title": "Power Metal",
+    "artist": "Pantera",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pantera were an American heavy metal band from Arlington, Texas. Power Metal was their first album with singer Phil Anselmo and the last of their early glam metal albums before they changed their style. It shows them moving toward the heavier, harder sound of their later classics."
+  },
+  {
     "id": "napalm-death-scum",
     "title": "Scum",
     "artist": "Napalm Death",
@@ -49247,6 +49367,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ozzy Osbourne was an English singer from Birmingham, famous as the voice of Black Sabbath. The Ultimate Sin, his fourth solo album, has a polished, glossy 1980s metal sound with guitarist Jake E. Lee. It includes \"Shot in the Dark\", one of his biggest hits in America."
+  },
+  {
+    "id": "black-sabbath-seventh-star",
+    "title": "Seventh Star",
+    "artist": "Black Sabbath",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Black Sabbath were an English heavy metal band from Birmingham. Seventh Star was planned as a solo album by guitarist Tony Iommi, but the record label released it under the Black Sabbath name. It features singer Glenn Hughes, formerly of Deep Purple, and includes \"No Stranger to Love\"."
   },
   {
     "id": "celtic-frost-to-mega-therion",
