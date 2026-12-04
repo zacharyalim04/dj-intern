@@ -9719,6 +9719,36 @@ window.DJ_ALBUMS = [
     "history": "H.E.R. is Gabriella Wilson, a singer and guitarist from Vallejo, California, who released her first music anonymously. Back of My Mind, her debut studio album, features Chris Brown, Ty Dolla $ign and Lil Baby. She has won multiple Grammys and an Oscar for \"Fight for You.\""
   },
   {
+    "id": "jazmine-sullivan-heaux-tales",
+    "title": "Heaux Tales",
+    "artist": "Jazmine Sullivan",
+    "releaseDate": "2021",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jazmine Sullivan is a singer from Philadelphia known for her powerful voice. Heaux Tales is a short concept album where songs alternate with spoken stories from women about sex, love and money. Songs like \"Pick Up Your Feelings\" were praised, and it won a Grammy."
+  },
+  {
+    "id": "dawn-richard-second-line",
+    "title": "Second Line",
+    "artist": "Dawn Richard",
+    "releaseDate": "2021",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dawn Richard was a member of the groups Danity Kane and Diddy – Dirty Money before going solo. Second Line is an electronic concept album about her home city of New Orleans, mixing R&B with house, techno and the city's music. It was released on Merge Records, and her mother, a dancer, appears on it."
+  },
+  {
+    "id": "rochelle-jordan-play-with-the-changes",
+    "title": "Play with the Changes",
+    "artist": "Rochelle Jordan",
+    "releaseDate": "2021",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Rochelle Jordan is a singer born in London who grew up in Toronto. Play with the Changes mixes R&B with house, garage and electronic dance music, produced largely with KLSH. Songs like \"Already\" and \"Love You Good\" made it one of the most praised R&B albums of its year."
+  },
+  {
     "id": "amaarae-the-angel-you-don-t-know",
     "title": "The Angel You Don't Know",
     "artist": "Amaarae",
@@ -9959,6 +9989,16 @@ window.DJ_ALBUMS = [
     "history": "Emily King is a New York singer-songwriter, the daughter of jazz singers. Scenery is a warm, intimate album about relationships, the passage of time and her move to the countryside. It was praised for its live-band warmth and her rich, flexible voice."
   },
   {
+    "id": "jordan-rakei-origin",
+    "title": "Origin",
+    "artist": "Jordan Rakei",
+    "releaseDate": "2019",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jordan Rakei is a singer and producer born in New Zealand who grew up in Australia and moved to London. Origin, released on Ninja Tune, mixes soul with jazz and electronic beats. Its songs explore technology and the future, inspired partly by the TV series Black Mirror."
+  },
+  {
     "id": "georgia-anne-muldrow-overload",
     "title": "Overload",
     "artist": "Georgia Anne Muldrow",
@@ -10137,6 +10177,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kehlani grew up in Oakland, raised by her aunt after her father died and her mother was imprisoned. She competed on America's Got Talent as a teenager with the group Poplyfe. SweetSexySavage, her debut album, mixes 1990s R&B with pop, and it was nominated for a Grammy."
+  },
+  {
+    "id": "nick-hakim-green-twins",
+    "title": "Green Twins",
+    "artist": "Nick Hakim",
+    "releaseDate": "2017",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Nick Hakim is a singer from Washington, D.C., with Peruvian and Chilean roots. His debut album on ATO Records is hazy, lo-fi soul with fuzzy guitars, warm organ and his soft, cracking voice. Songs like \"Bet She Looks Like You\" made it a favorite with fans of psychedelic soul."
   },
   {
     "id": "childish-gambino-awaken-my-love",
@@ -10559,6 +10609,16 @@ window.DJ_ALBUMS = [
     "history": "Nicole Willis is an American singer from Brooklyn who moved to Finland, where she teamed up with the Soul Investigators, a Helsinki band that recreated 1960s soul. Keep Reachin' Up, with \"If This Ain't Love,\" sounds like a lost Northern soul record. It became a favorite of DJs in Europe and the US."
   },
   {
+    "id": "keyshia-cole-the-way-it-is",
+    "title": "The Way It Is",
+    "artist": "Keyshia Cole",
+    "releaseDate": "2005",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Keyshia Cole is a singer from Oakland who grew up in hard circumstances. Her debut includes \"Love\", a dramatic ballad, and \"I Should Have Cheated\". Her raw, emotional voice and stories of heartbreak made her a star, and the album went platinum. Her life was later shown in the reality series Keyshia Cole: The Way It Is."
+  },
+  {
     "id": "john-legend-get-lifted",
     "title": "Get Lifted",
     "artist": "John Legend",
@@ -10587,6 +10647,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Teedra Moses is a singer-songwriter from New Orleans who wrote for other artists before releasing her own album. Complex Simplicity mixes soul, hip-hop and 70s-style R&B, with honest songs about relationships. It sold poorly, but singles like \"Be Your Lady\" made it a cult classic, and she later worked with Raphael Saadiq and Rick Ross."
+  },
+  {
+    "id": "ciara-goodies",
+    "title": "Goodies",
+    "artist": "Ciara",
+    "releaseDate": "2004",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ciara is a singer and dancer from Atlanta. Her debut album was produced with Jazze Pha and Lil Jon, mixing R&B with crunk beats in a style she called crunk&B. Its title track, \"1, 2 Step\" with Missy Elliott and \"Oh\" with Ludacris were all big hits."
   },
   {
     "id": "alicia-keys-the-diary-of-alicia-keys",
@@ -10889,6 +10959,16 @@ window.DJ_ALBUMS = [
     "history": "Erykah Badu grew up in Dallas and studied theater before making Baduizm, a debut that blended soul, jazz and hip-hop. Her voice reminded many listeners of Billie Holiday, and her headwraps and spiritual lyrics set her apart. \"On & On\" became a hit, and the album helped launch the neo-soul movement. It won the Grammy for Best R&B Album."
   },
   {
+    "id": "k-ci-and-jojo-love-always",
+    "title": "Love Always",
+    "artist": "K-Ci & JoJo",
+    "releaseDate": "1997",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "K-Ci and JoJo Hailey are brothers from North Carolina who were members of the group Jodeci. Their first duo album includes \"All My Life\", a heartfelt ballad that topped the US chart and became a wedding favorite. It went double platinum."
+  },
+  {
     "id": "ginuwine-ginuwine-the-bachelor",
     "title": "Ginuwine...the Bachelor",
     "artist": "Ginuwine",
@@ -10937,6 +11017,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Maxwell grew up in Brooklyn with Puerto Rican and Haitian roots. His debut, Maxwell's Urban Hang Suite, is a concept album following a romance from meeting to commitment, with live musicians and smooth grooves inspired by Marvin Gaye. Columbia held it back for a year, but it became a slow-burning success and a key album of neo-soul."
+  },
+  {
+    "id": "dru-hill-dru-hill",
+    "title": "Dru Hill",
+    "artist": "Dru Hill",
+    "releaseDate": "1996",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dru Hill were a vocal group from Baltimore whose lead singer, Sisqó, later had a solo hit with \"Thong Song\". Their debut includes \"Tell Me\" and \"In My Bed\", both number-one R&B hits. Their smooth harmonies and choreography made them one of the leading R&B groups of the late 90s."
   },
   {
     "id": "mariah-carey-daydream",
@@ -11119,6 +11209,36 @@ window.DJ_ALBUMS = [
     "history": "Mary J. Blige grew up in the Schlobohm Houses in Yonkers, New York. A recording she made of Anita Baker's \"Caught Up in the Rapture\" at a mall karaoke booth reached Uptown Records. Her debut, produced by Sean \"Puffy\" Combs, mixed soulful singing with hip-hop beats, and she became known as the Queen of Hip-Hop Soul."
   },
   {
+    "id": "en-vogue-funky-divas",
+    "title": "Funky Divas",
+    "artist": "En Vogue",
+    "releaseDate": "1992",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "En Vogue were a vocal group from Oakland of Terry Ellis, Dawn Robinson, Cindy Herron and Maxine Jones. Funky Divas mixed tight harmonies with hip-hop and rock. \"My Lovin' (You're Never Gonna Get It)\" and \"Free Your Mind\", a song against racism, made it a multi-platinum hit."
+  },
+  {
+    "id": "bell-biv-devoe-poison",
+    "title": "Poison",
+    "artist": "Bell Biv DeVoe",
+    "releaseDate": "1990",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bell Biv DeVoe were three members of New Edition: Ricky Bell, Michael Bivins and Ronnie DeVoe. Poison mixed new jack swing with hip-hop beats and attitude. Its title track, with the warning \"Never trust a big butt and a smile\", became a huge hit and is still played at parties."
+  },
+  {
+    "id": "johnny-gill-johnny-gill",
+    "title": "Johnny Gill",
+    "artist": "Johnny Gill",
+    "releaseDate": "1990",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Gill was a singer from Washington, D.C., with a powerful, gospel-trained voice. He had just joined New Edition when he released this solo album, produced by Jimmy Jam and Terry Lewis and by L.A. Reid and Babyface. \"Rub You the Right Way\" and \"My, My, My\" made it a success."
+  },
+  {
     "id": "janet-jackson-rhythm-nation-1814",
     "title": "Rhythm Nation 1814",
     "artist": "Janet Jackson",
@@ -11177,6 +11297,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Keith Sweat was a former Wall Street worker from Harlem. His debut album was co-produced with Teddy Riley and helped invent the new jack swing sound, a mix of R&B and hip-hop beats. The pleading ballad \"I Want Her\" was a big hit, and its romantic, whiny vocal style became his trademark."
+  },
+  {
+    "id": "alexander-o-neal-hearsay",
+    "title": "Hearsay",
+    "artist": "Alexander O'Neal",
+    "releaseDate": "1987",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Alexander O'Neal was a singer from Minneapolis who had briefly sung with Prince's associates. Hearsay was produced by Jimmy Jam and Terry Lewis and is a concept album about a house party. Songs like \"Criticize\" and \"Fake\" were hits, and he was especially popular in the UK."
   },
   {
     "id": "anita-baker-rapture",
@@ -11247,6 +11377,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Gap Band were brothers Charlie, Ronnie and Robert Wilson from Tulsa, Oklahoma, named after three streets in Tulsa's Greenwood district. Gap Band IV includes \"Outstanding,\" one of the most sampled songs ever, \"Early in the Morning\" and \"You Dropped a Bomb on Me.\""
+  },
+  {
+    "id": "shalamar-friends",
+    "title": "Friends",
+    "artist": "Shalamar",
+    "releaseDate": "1982",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Shalamar were a group of Howard Hewett, Jody Watley and Jeffrey Daniel, who was famous for his dancing. Friends was their biggest album in the UK. Songs like \"A Night to Remember\", whose video showed Daniel's robot dancing, and \"There It Is\" became classics of post-disco soul."
   },
   {
     "id": "luther-vandross-never-too-much",
@@ -11449,6 +11589,16 @@ window.DJ_ALBUMS = [
     "history": "Gwen McCrae was a Florida soul singer on the TK Records label in Miami. Her 1975 hit \"Rockin' Chair\" reached number one on the R&B chart. Her raw, gospel-trained voice and Miami funk grooves were later widely sampled by hip-hop producers."
   },
   {
+    "id": "harold-melvin-and-the-blue-notes-wake-up-everybody",
+    "title": "Wake Up Everybody",
+    "artist": "Harold Melvin & the Blue Notes",
+    "releaseDate": "1975",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Harold Melvin & the Blue Notes were a Philadelphia vocal group with Teddy Pendergrass on lead vocals. Wake Up Everybody, produced by Gamble and Huff, includes the title track, a call for people to improve the world, and \"Bad Luck\". It was Pendergrass's last album with the group before his solo career."
+  },
+  {
     "id": "labelle-nightbirds",
     "title": "Nightbirds",
     "artist": "Labelle",
@@ -11507,6 +11657,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Minnie Riperton was a singer with a five-octave range who sang in the psychedelic soul group Rotary Connection. Perfect Angel was co-produced by Stevie Wonder. \"Lovin' You,\" written for her daughter Maya Rudolph, the future comedian, features her whistle register and birdsong. She died of breast cancer in 1979."
+  },
+  {
+    "id": "ohio-players-fire",
+    "title": "Fire",
+    "artist": "Ohio Players",
+    "releaseDate": "1974",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ohio Players were a funk band from Dayton, Ohio, famous for their racy album covers. The title song of Fire, with its siren sound effect and heavy groove, topped the US pop and R&B charts. The album also went to number one, and the band became one of the most popular funk acts of the 1970s."
   },
   {
     "id": "marvin-gaye-let-s-get-it-on",
@@ -11577,6 +11737,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Gladys Knight & the Pips left Motown, feeling neglected, and signed with Buddah Records. Imagination includes \"Midnight Train to Georgia,\" originally written as \"Midnight Plane to Houston,\" which became a number one hit and won a Grammy. Gladys sang lead, while the Pips provided the famous backing vocals."
+  },
+  {
+    "id": "the-spinners-spinners",
+    "title": "Spinners",
+    "artist": "The Spinners",
+    "releaseDate": "1973",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Spinners were a Detroit group who had little success at Motown before moving to Atlantic Records. Their first Atlantic album was produced by Thom Bell, with lush Philly soul arrangements. It includes \"I'll Be Around\", \"Could It Be I'm Falling in Love\" and \"One of a Kind (Love Affair)\", all big hits."
+  },
+  {
+    "id": "kool-and-the-gang-wild-and-peaceful",
+    "title": "Wild and Peaceful",
+    "artist": "Kool & the Gang",
+    "releaseDate": "1973",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kool & the Gang are a band from Jersey City, New Jersey, led by bassist Robert \"Kool\" Bell. Wild and Peaceful includes \"Jungle Boogie\" and \"Hollywood Swinging\", two raw, horn-heavy funk hits. Before their later disco pop hits, this was their hard funk peak, and it was sampled by many hip-hop artists."
   },
   {
     "id": "stevie-wonder-talking-book",
@@ -11667,6 +11847,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Esther Phillips had a hit when she was just 14, but she struggled with heroin addiction for years. This album for Kudu shows her raw, nasal voice in front of a jazz-funk band. It includes Gil Scott-Heron's \"Home Is Where the Hatred Is\", about addiction, and was nominated for a Grammy."
+  },
+  {
+    "id": "the-chi-lites-a-lonely-man",
+    "title": "A Lonely Man",
+    "artist": "The Chi-Lites",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Chi-Lites were a vocal group from Chicago led by Eugene Record, who wrote and produced most of their songs. A Lonely Man includes \"Oh Girl\", a sad ballad with harmonica that topped the US charts, and \"Have You Seen Her\". Their soft, sweet harmonies have been sampled by many hip-hop artists."
   },
   {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
@@ -11849,6 +12039,16 @@ window.DJ_ALBUMS = [
     "history": "Doris Duke was a Georgia singer who sang backup for other artists before making I'm a Loser with producer Swamp Dogg. It is a stark album about infidelity, told from the perspective of a woman having an affair. Despite praise from critics, it was not a commercial success."
   },
   {
+    "id": "the-temptations-cloud-nine",
+    "title": "Cloud Nine",
+    "artist": "The Temptations",
+    "releaseDate": "1969",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Temptations were Motown's top male vocal group. Producer Norman Whitfield pushed them toward psychedelic soul, with fuzz guitars, wah-wah effects and lyrics about drugs and social problems. The title track, about escaping poverty, won Motown's first Grammy, and it began the group's psychedelic era."
+  },
+  {
     "id": "aretha-franklin-lady-soul",
     "title": "Lady Soul",
     "artist": "Aretha Franklin",
@@ -11899,6 +12099,46 @@ window.DJ_ALBUMS = [
     "history": "Linda Jones was a New Jersey soul singer known for her extraordinarily intense, melismatic voice. Her song \"Hypnotized\" became a hit in 1967. She suffered from diabetes and died in 1972 at 27, shortly after a run of shows at the Apollo Theater."
   },
   {
+    "id": "four-tops-reach-out",
+    "title": "Reach Out",
+    "artist": "Four Tops",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Four Tops were a Detroit vocal group led by Levi Stubbs, whose passionate, pleading voice made them stars. Reach Out includes \"Reach Out I'll Be There\", written by Holland–Dozier–Holland, which topped charts in the US and UK. It also includes \"Standing in the Shadows of Love\" and \"Bernadette\"."
+  },
+  {
+    "id": "sam-and-dave-hold-on-i-m-comin",
+    "title": "Hold On, I'm Comin'",
+    "artist": "Sam & Dave",
+    "releaseDate": "1966",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sam Moore and Dave Prater were a duo whose call-and-response singing made them one of the greatest acts on Stax Records. Their debut album was written and produced largely by Isaac Hayes and David Porter. The title track became a hit, and their sweaty, gospel-style energy earned them the nickname Double Dynamite."
+  },
+  {
+    "id": "wilson-pickett-the-exciting-wilson-pickett",
+    "title": "The Exciting Wilson Pickett",
+    "artist": "Wilson Pickett",
+    "releaseDate": "1966",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wilson Pickett was a singer from Alabama known for his rough, screaming voice. This album, recorded partly in Memphis and Muscle Shoals, includes \"In the Midnight Hour\", \"Land of 1000 Dances\" and \"634-5789\". Its tough sound helped define 60s Southern soul."
+  },
+  {
+    "id": "percy-sledge-when-a-man-loves-a-woman",
+    "title": "When a Man Loves a Woman",
+    "artist": "Percy Sledge",
+    "releaseDate": "1966",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Percy Sledge was a hospital worker from Alabama when he recorded his first single. \"When a Man Loves a Woman\", a slow, emotional ballad with an organ and horns, went to number one on both the pop and R&B charts. It was the first number-one hit recorded in Muscle Shoals, Alabama."
+  },
+  {
     "id": "otis-redding-otis-blue-otis-redding-sings-soul",
     "title": "Otis Blue: Otis Redding Sings Soul",
     "artist": "Otis Redding",
@@ -11917,6 +12157,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Otis Redding was a soul singer from Macon, Georgia, signed to Stax Records in Memphis. Otis Blue includes his original version of \"Respect,\" later made famous by Aretha Franklin, plus covers of the Rolling Stones' \"Satisfaction\" and Sam Cooke's \"A Change Is Gonna Come.\" He died in a plane crash in 1967 at 26."
+  },
+  {
+    "id": "smokey-robinson-and-the-miracles-going-to-a-go-go",
+    "title": "Going to a Go-Go",
+    "artist": "Smokey Robinson & the Miracles",
+    "releaseDate": "1965",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Smokey Robinson was Motown's leading songwriter as well as the lead singer of the Miracles. Going to a Go-Go includes \"The Tracks of My Tears\", \"Ooo Baby Baby\" and \"My Girl Has Gone\". It was the first album credited to Smokey Robinson & the Miracles, and Bob Dylan reportedly called Robinson America's greatest living poet."
   },
   {
     "id": "sam-cooke-ain-t-that-good-news",
@@ -11939,6 +12189,16 @@ window.DJ_ALBUMS = [
     "history": "Sam Cooke was a gospel singer from Chicago who became one of the first great soul stars. Night Beat is a quiet, late-night blues album recorded over a few nights with a small band, including \"Lost and Lookin'\" and \"Little Red Rooster.\" Many fans consider it his finest album."
   },
   {
+    "id": "james-brown-live-at-the-apollo",
+    "title": "Live at the Apollo",
+    "artist": "James Brown",
+    "releaseDate": "1963",
+    "genre": "R&B / Soul",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "James Brown paid for this recording at Harlem's Apollo Theater himself after his label, King Records, refused, believing nobody wanted a live album. Captured in October 1962, it shows Brown and the Famous Flames in a nonstop, screaming, emotional show. It became a huge hit and is often named one of the greatest live albums ever made."
+  },
+  {
     "id": "ray-charles-modern-sounds-in-country-and-western-music",
     "title": "Modern Sounds in Country and Western Music",
     "artist": "Ray Charles",
@@ -11947,6 +12207,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ray Charles, a Black blind musician from Georgia, surprised his label by recording an album of country songs, a genre associated with white audiences. He added lush strings and choirs. \"I Can't Stop Loving You\" became a number one hit, and the album helped break down racial barriers in American music."
+  },
+  {
+    "id": "booker-t-and-the-m-g-s-green-onions",
+    "title": "Green Onions",
+    "artist": "Booker T. & the M.G.'s",
+    "releaseDate": "1962",
+    "genre": "R&B / Soul",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Booker T. & the M.G.'s were the house band of Stax Records in Memphis, with Booker T. Jones on organ, Steve Cropper on guitar, Lewie Steinberg on bass and Al Jackson Jr. on drums. Its title track, a cool, simple organ groove, was recorded almost by accident and became a classic. As a mixed-race band in the segregated South, they were a symbol of unity."
   },
   {
     "id": "etta-james-at-last",
