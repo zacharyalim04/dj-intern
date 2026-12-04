@@ -989,6 +989,16 @@ window.DJ_ALBUMS = [
     "history": "Placebo are a London band led by Brian Molko, known for his androgynous look and nasal voice. Their second album mixes glam rock with dark, sexual lyrics. \"Pure Morning\" and \"Every You Every Me\" were hits, and the title track was re-recorded with David Bowie."
   },
   {
+    "id": "semisonic-feeling-strangely-fine",
+    "title": "Feeling Strangely Fine",
+    "artist": "Semisonic",
+    "releaseDate": "1998",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Semisonic were a rock band from Minneapolis led by singer and guitarist Dan Wilson, who later co-wrote hits for Adele and other stars. Feeling Strangely Fine includes \"Closing Time\", which sounds like a song about the end of a night at a bar but was also written about the birth of Wilson's daughter."
+  },
+  {
     "id": "spiritualized-ladies-and-gentlemen-we-are-floating-in-space",
     "title": "Ladies and Gentlemen We Are Floating in Space",
     "artist": "Spiritualized",
@@ -1099,6 +1109,16 @@ window.DJ_ALBUMS = [
     "history": "Cake are a band from Sacramento, California, known for their deadpan vocals, trumpet and funky bass. Fashion Nugget includes \"The Distance\", a hit about a lonely racer, and a cover of Gloria Gaynor's \"I Will Survive\". It went platinum."
   },
   {
+    "id": "the-wallflowers-bringing-down-the-horse",
+    "title": "Bringing Down the Horse",
+    "artist": "The Wallflowers",
+    "releaseDate": "1996",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Wallflowers are an American rock band led by Jakob Dylan, the son of Bob Dylan. Bringing Down the Horse was produced by T Bone Burnett and sold millions. It includes \"One Headlight\", which won two Grammys, and \"6th Avenue Heartache\"."
+  },
+  {
     "id": "oasis-what-s-the-story-morning-glory",
     "title": "(What's the Story) Morning Glory?",
     "artist": "Oasis",
@@ -1197,6 +1217,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Silverchair were a band from Newcastle, Australia, whose members were just 15 when they recorded their debut. Frogstomp is heavy grunge-influenced rock with songs like \"Tomorrow\", which became a hit in the US. It sold millions, and singer Daniel Johns later led the band in more experimental directions."
+  },
+  {
+    "id": "collective-soul-collective-soul",
+    "title": "Collective Soul",
+    "artist": "Collective Soul",
+    "releaseDate": "1995",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Collective Soul are an American rock band from Stockholm, Georgia, led by singer and songwriter Ed Roland. Their self-titled second album sold millions and was full of catchy post-grunge songs. It includes \"December\", \"The World I Know\" and \"Where the River Flows\"."
   },
   {
     "id": "nirvana-mtv-unplugged-in-new-york",
@@ -1357,6 +1387,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Nine Inch Nails is the project of Trent Reznor from Ohio. The Downward Spiral is a concept album about a man's collapse into depression and self-destruction, mixing industrial noise, metal and quiet piano. It includes \"Closer\" and \"Hurt\", which Johnny Cash later covered. It sold millions."
+  },
+  {
+    "id": "toadies-rubberneck",
+    "title": "Rubberneck",
+    "artist": "Toadies",
+    "releaseDate": "1994",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Toadies are a rock band from Fort Worth, Texas, led by Vaden Todd Lewis. Rubberneck is dark and twitchy, with lyrics about murder, madness and Southern gothic themes. Its single \"Possum Kingdom\", about a sinister invitation by a lake, became a hit on rock radio."
   },
   {
     "id": "pearl-jam-vs",
@@ -1637,6 +1677,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Primus are a band from the San Francisco Bay Area led by bassist and singer Les Claypool, famous for his slapping, funky bass playing. Sailing the Seas of Cheese mixes funk, metal and progressive rock with odd, funny lyrics. \"Jerry Was a Race Car Driver\" became a hit."
+  },
+  {
+    "id": "spin-doctors-pocket-full-of-kryptonite",
+    "title": "Pocket Full of Kryptonite",
+    "artist": "Spin Doctors",
+    "releaseDate": "1991",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Spin Doctors are an American band from New York who came out of the jam band scene of the city's bars. Pocket Full of Kryptonite sold millions after a slow start. It includes \"Two Princes\" and \"Little Miss Can't Be Wrong\", two catchy, funky hits of the early 1990s."
   },
   {
     "id": "fugazi-repeater",
@@ -2189,6 +2239,16 @@ window.DJ_ALBUMS = [
     "history": "Descendents are a band from Manhattan Beach, California. Their debut album is fast, catchy punk about girls, food and being a nerd. It was named after singer Milo Aukerman leaving to study biology. Its cartoon cover of Milo became famous, and it influenced pop-punk bands like Green Day."
   },
   {
+    "id": "survivor-eye-of-the-tiger",
+    "title": "Eye of the Tiger",
+    "artist": "Survivor",
+    "releaseDate": "1982",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Survivor are an American rock band from Chicago. Sylvester Stallone asked them to write a song for the film Rocky III, and \"Eye of the Tiger\", with its punchy guitar riff, spent weeks at number one and won a Grammy. It became one of the most famous workout and sports songs ever."
+  },
+  {
     "id": "journey-escape",
     "title": "Escape",
     "artist": "Journey",
@@ -2287,6 +2347,46 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Go-Go's were a band from the Los Angeles punk scene. Beauty and the Beat, with hits like \"We Got the Beat\" and \"Our Lips Are Sealed\", made them the first all-female band who wrote their own songs and played their own instruments to have a number-one album in the US."
+  },
+  {
+    "id": "loverboy-get-lucky",
+    "title": "Get Lucky",
+    "artist": "Loverboy",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Loverboy are a Canadian rock band from Calgary, known for singer Mike Reno's headband and their slick, keyboard-heavy arena rock. Get Lucky sold millions and includes \"Working for the Weekend\", which became a classic party anthem, and \"When It's Over\"."
+  },
+  {
+    "id": "rick-springfield-working-class-dog",
+    "title": "Working Class Dog",
+    "artist": "Rick Springfield",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rick Springfield is an Australian singer and guitarist who was also an actor on the soap opera General Hospital. Working Class Dog includes \"Jessie's Girl\", about wanting his friend's girlfriend, which became a US number one and won a Grammy. The album sold millions."
+  },
+  {
+    "id": "the-j-geils-band-freeze-frame",
+    "title": "Freeze-Frame",
+    "artist": "The J. Geils Band",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The J. Geils Band were an American band from Boston who started as a hard-driving blues and R&B band and later added new wave sounds. Freeze-Frame reached number one in the US. It includes \"Centerfold\", about a man who sees his old high-school crush in a magazine, which spent six weeks at number one."
+  },
+  {
+    "id": "billy-squier-don-t-say-no",
+    "title": "Don't Say No",
+    "artist": "Billy Squier",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Billy Squier is an American rock singer and guitarist from Massachusetts. Don't Say No mixes hard rock riffs with catchy pop hooks and sold millions. Its songs \"The Stroke\" and \"Lonely Is the Night\" became radio favorites, and its drums on \"The Big Beat\" were sampled by many rap producers."
   },
   {
     "id": "talking-heads-remain-in-light",
@@ -2417,6 +2517,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Bobb Trimble was a teenager from Massachusetts who self-released his dreamy psychedelic pop albums. Iron Curtain Innocence was recorded with local musicians and pressed in small numbers. It went almost unheard at the time, but collectors rediscovered it decades later and it was reissued."
+  },
+  {
+    "id": "reo-speedwagon-hi-infidelity",
+    "title": "Hi Infidelity",
+    "artist": "REO Speedwagon",
+    "releaseDate": "1980",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "REO Speedwagon are an American rock band from Champaign, Illinois, led by singer Kevin Cronin. Hi Infidelity spent weeks at number one in the US and sold millions. It includes the power ballad \"Keep On Loving You\", a number-one hit, and \"Take It on the Run\"."
   },
   {
     "id": "the-clash-london-calling",
@@ -3159,6 +3269,16 @@ window.DJ_ALBUMS = [
     "history": "Camel were an English progressive rock band led by guitarist Andrew Latimer. The Snow Goose is an instrumental album inspired by Paul Gallico's novella about a hunchbacked painter and a girl who nurse a wounded goose. Its gentle, melodic music made it their most successful album."
   },
   {
+    "id": "nazareth-hair-of-the-dog",
+    "title": "Hair of the Dog",
+    "artist": "Nazareth",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nazareth are a Scottish hard rock band from Dunfermline led by singer Dan McCafferty, known for his raspy voice. Hair of the Dog includes the heavy title track and the US release added their cover of the ballad \"Love Hurts\", which became a big hit in the US."
+  },
+  {
     "id": "queen-sheer-heart-attack",
     "title": "Sheer Heart Attack",
     "artist": "Queen",
@@ -3319,6 +3439,26 @@ window.DJ_ALBUMS = [
     "history": "The Doobie Brothers are a band from San Jose, California. The Captain and Me includes \"Long Train Runnin'\" and \"China Grove\", both with Tom Johnston's chunky guitar riffs. It became their most successful album of the early 70s and is a classic of American rock."
   },
   {
+    "id": "grand-funk-railroad-we-re-an-american-band",
+    "title": "We're an American Band",
+    "artist": "Grand Funk Railroad",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Grand Funk Railroad are an American hard rock band from Flint, Michigan, famous for loud, sold-out concerts. We're an American Band was produced by Todd Rundgren and pressed on gold-colored vinyl. Its title track, sung by drummer Don Brewer, about life on tour, became a US number one."
+  },
+  {
+    "id": "golden-earring-moontan",
+    "title": "Moontan",
+    "artist": "Golden Earring",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Golden Earring are a rock band from The Hague in the Netherlands that formed in 1961. Moontan includes \"Radar Love\", a driving song about a man racing through the night to his lover. It became a worldwide hit and one of the most famous rock songs from the Netherlands."
+  },
+  {
     "id": "lou-reed-transformer",
     "title": "Transformer",
     "artist": "Lou Reed",
@@ -3437,6 +3577,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Gentle Giant were an English progressive rock band, formed by the Shulman brothers. Octopus mixes rock with medieval music, classical and jazz, with complex vocal harmonies and many instruments. Songs like \"Knots\" use counterpoint singing, and the band are admired for their complexity."
+  },
+  {
+    "id": "uriah-heep-demons-and-wizards",
+    "title": "Demons and Wizards",
+    "artist": "Uriah Heep",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Uriah Heep are an English hard rock band named after a character in Charles Dickens's David Copperfield. Demons and Wizards mixes heavy guitars and Hammond organ with high vocal harmonies and fantasy lyrics, with cover art by Roger Dean. It includes \"Easy Livin'\", their biggest hit."
+  },
+  {
+    "id": "wishbone-ash-argus",
+    "title": "Argus",
+    "artist": "Wishbone Ash",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wishbone Ash are an English rock band famous for their twin lead guitars, played by Andy Powell and Ted Turner. Argus mixes hard rock with folk and medieval themes about warriors and kings. Its harmonized guitar parts influenced bands like Iron Maiden and Thin Lizzy."
   },
   {
     "id": "david-bowie-hunky-dory",
@@ -3627,6 +3787,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Caravan were an English band from Canterbury, part of the Canterbury scene with Soft Machine. In the Land of Grey and Pink mixes rock, jazz and whimsical English humor. Its second side is a 22-minute suite, \"Nine Feet Underground\", and it is their best-known album."
+  },
+  {
+    "id": "focus-moving-waves",
+    "title": "Moving Waves",
+    "artist": "Focus",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Focus are a Dutch progressive rock band led by organist and flautist Thijs van Leer and guitarist Jan Akkerman. Moving Waves includes \"Hocus Pocus\", a wild instrumental with yodeling, whistling and heavy guitar riffs, which became a hit in Britain and the US."
   },
   {
     "id": "led-zeppelin-led-zeppelin-iii",
@@ -3939,6 +4109,16 @@ window.DJ_ALBUMS = [
     "history": "After John Cale left the Velvet Underground, Lou Reed led the band in a quieter, more intimate direction. Their third album was recorded in Los Angeles and is full of gentle songs about faith, love and loneliness, like \"Pale Blue Eyes\" and \"Candy Says,\" written about Warhol actress Candy Darling. Drummer Moe Tucker sings the closing \"After Hours.\""
   },
   {
+    "id": "chicago-chicago-transit-authority",
+    "title": "Chicago Transit Authority",
+    "artist": "Chicago",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chicago are an American band from Chicago that mixes rock with a horn section of trumpet, trombone and saxophone. Their debut double album includes \"Does Anybody Really Know What Time It Is?\" and \"Beginnings\", plus Terry Kath's wild guitar playing. It stayed on the charts for years."
+  },
+  {
     "id": "the-rolling-stones-beggars-banquet",
     "title": "Beggars Banquet",
     "artist": "The Rolling Stones",
@@ -4107,6 +4287,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Big Brother & the Holding Company were a San Francisco band whose singer was Janis Joplin. Cheap Thrills includes \"Piece of My Heart\" and \"Summertime\", and its cover was drawn by the underground cartoonist Robert Crumb. It topped the US chart for eight weeks, and Joplin left the band soon after."
+  },
+  {
+    "id": "blood-sweat-and-tears-blood-sweat-and-tears",
+    "title": "Blood, Sweat & Tears",
+    "artist": "Blood, Sweat & Tears",
+    "releaseDate": "1968",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Blood, Sweat & Tears are an American band from New York that mixes rock with jazz horns. Their second album, with new singer David Clayton-Thomas, reached number one and won the Grammy for Album of the Year. It includes \"Spinning Wheel\", \"You've Made Me So Very Happy\" and \"And When I Die\"."
   },
   {
     "id": "the-jimi-hendrix-experience-axis-bold-as-love",
