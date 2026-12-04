@@ -14276,7 +14276,7 @@ window.DJ_ALBUMS = [
     "genre": "Hip-Hop",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Mac Miller was an American rapper from Pittsburgh. GO:OD AM was his first album for a major label, Warner Bros., and was made after he got sober. Its title refers to waking up early and starting fresh, and it includes \"Weekend\" with Miguel and \"100 Grandkids\"."
+    "history": "Mac Miller was an American rapper from Pittsburgh. GO:OD AM was his first album for a major label, Warner Bros., and has a clearer, more focused sound. Its title refers to waking up early and starting fresh, and it includes \"Weekend\" with Miguel and \"100 Grandkids\"."
   },
   {
     "id": "j-cole-2014-forest-hills-drive",
