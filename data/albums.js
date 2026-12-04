@@ -15636,7 +15636,7 @@ window.DJ_ALBUMS = [
     "genre": "Hip-Hop",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Quavo is an American rapper from Georgia and a member of the trio Migos. Quavo Huncho was his debut solo album, released at the same time as solo albums from the other members of Migos. It reached the top five in America and features many guest artists."
+    "history": "Quavo is an American rapper from Georgia and a member of the trio Migos. Quavo Huncho was his debut solo album, and his bandmates Takeoff and Offset also released solo albums around the same period. It reached the top five in America and features many guest artists."
   },
   {
     "id": "rapsody-laila-s-wisdom",
@@ -19666,7 +19666,7 @@ window.DJ_ALBUMS = [
     "genre": "Hip-Hop",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "Fugees were an American hip-hop group from New Jersey with Lauryn Hill, Wyclef Jean and Pras. Blunted on Reality, their debut album, was not a big success, and their record label had pushed them toward a harder sound. Two years later their album The Score made them stars."
+    "history": "Fugees were an American hip-hop group from New Jersey with Lauryn Hill, Wyclef Jean and Pras. Blunted on Reality, their debut album, was not a big success at the time. Two years later their album The Score made them stars."
   },
   {
     "id": "snoop-doggy-dogg-doggystyle",
