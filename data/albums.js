@@ -37619,6 +37619,16 @@ window.DJ_ALBUMS = [
     "history": "Wilco are an American rock band from Chicago led by Jeff Tweedy. Cruel Country is a long double album that returns to their country roots, recorded mostly live in their studio. Its songs think about America, love and Tweedy's mixed feelings about his country."
   },
   {
+    "id": "alex-g-god-save-the-animals",
+    "title": "God Save the Animals",
+    "artist": "Alex G",
+    "releaseDate": "2022",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Alex G is an American singer and songwriter from Philadelphia who started by recording songs alone at home. God Save the Animals was recorded in several studios but keeps his homemade charm. Many of its songs think about faith, kindness and redemption, mixing indie rock, folk and odd vocal effects."
+  },
+  {
     "id": "indigo-de-souza-any-shape-you-take",
     "title": "Any Shape You Take",
     "artist": "Indigo De Souza",
@@ -37737,6 +37747,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Wolf Alice are an English rock band from London with singer Ellie Rowsell. Blue Weekend, their third album, moves between quiet folk, dreamy pop and loud punk. It includes \"The Last Man on Earth\" and \"How Can I Make It OK?\", and it reached number one in the United Kingdom."
+  },
+  {
+    "id": "lucy-dacus-home-video",
+    "title": "Home Video",
+    "artist": "Lucy Dacus",
+    "releaseDate": "2021",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Lucy Dacus is an American singer and songwriter from Richmond, Virginia, and a member of boygenius. Home Video looks back on her childhood and teenage years, including church camp and first loves. It includes \"Hot & Heavy\" and \"VBS\", and was praised for its vivid, honest storytelling."
   },
   {
     "id": "taylor-swift-evermore",
@@ -37887,6 +37907,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Soccer Mommy is the stage name of American singer-songwriter Sophie Allison from Nashville, Tennessee. Color Theory is divided into three color-themed parts about depression, illness and darkness, inspired partly by her mother's sickness. Its lo-fi 1990s-style sound includes \"Circle the Drain\"."
+  },
+  {
+    "id": "the-1975-notes-on-a-conditional-form",
+    "title": "Notes on a Conditional Form",
+    "artist": "The 1975",
+    "releaseDate": "2020",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The 1975 are an English band from Manchester led by singer Matty Healy. Notes on a Conditional Form is a long album with twenty-two songs moving between punk, garage, folk, ambient and pop. It opens with a speech by climate activist Greta Thunberg and reached number one in the United Kingdom."
   },
   {
     "id": "alex-g-house-of-sugar",
@@ -38197,6 +38227,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Courtney Barnett is an Australian singer and guitarist from Melbourne known for her witty, talky lyrics. Tell Me How You Really Feel is a louder, more emotional album about anxiety, self-doubt and anger. It includes \"Need a Little Time\" and \"Nameless, Faceless\", which quotes Margaret Atwood."
+  },
+  {
+    "id": "shame-songs-of-praise",
+    "title": "Songs of Praise",
+    "artist": "Shame",
+    "releaseDate": "2018",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Shame are an English post-punk band from south London. Songs of Praise, their debut album, has loud, angry guitars and sarcastic lyrics about British life and politics. It helped start a new wave of British post-punk bands in the late 2010s."
   },
   {
     "id": "phoebe-bridgers-stranger-in-the-alps",
@@ -38867,6 +38907,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "My Bloody Valentine are an Irish-English band led by Kevin Shields, pioneers of the shoegaze style. m b v was released suddenly on their website twenty-two years after their classic Loveless. Its layered, warped guitar sounds continue Loveless's style, and its last songs move toward drum and bass rhythms."
+  },
+  {
+    "id": "foals-holy-fire",
+    "title": "Holy Fire",
+    "artist": "Foals",
+    "releaseDate": "2013",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Foals are an English rock band from Oxford led by singer Yannis Philippakis. Holy Fire mixes math-rock guitars with big, danceable rock. It includes \"Inhaler\" and \"My Number\", reached the British top five, and was nominated for the Mercury Prize."
   },
   {
     "id": "mac-demarco-2",
@@ -39567,6 +39617,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Flaming Lips are an American psychedelic rock band from Oklahoma City led by Wayne Coyne. Embryonic is a long, noisy double album made from loose jam sessions, darker than their earlier pop records. It features guests including Karen O of the Yeah Yeah Yeahs and the band MGMT."
+  },
+  {
+    "id": "kasabian-west-ryder-pauper-lunatic-asylum",
+    "title": "West Ryder Pauper Lunatic Asylum",
+    "artist": "Kasabian",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kasabian are an English rock band from Leicester. West Ryder Pauper Lunatic Asylum, named after an old asylum, has psychedelic, cinematic songs mixing rock with electronic sounds. It includes \"Fire\" and \"Underdog\", and it reached number one in the United Kingdom."
   },
   {
     "id": "vampire-weekend-vampire-weekend",
@@ -40339,6 +40399,16 @@ window.DJ_ALBUMS = [
     "history": "Broadcast were an English band from Birmingham with singer Trish Keenan and bassist James Cargill. Tender Buttons, named after a book by Gertrude Stein, was recorded as a duo with simple drum machines and fuzzy synthesizers. Its strange, dreamy songs have a homemade, retro-futuristic feel."
   },
   {
+    "id": "babyshambles-down-in-albion",
+    "title": "Down in Albion",
+    "artist": "Babyshambles",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Babyshambles were an English rock band led by Pete Doherty, formerly of the Libertines. Down in Albion, their debut album, was produced by Mick Jones of the Clash. Its loose, ragged songs mix punk, reggae and folk, and it includes \"Albion\", a song about England."
+  },
+  {
     "id": "interpol-antics",
     "title": "Antics",
     "artist": "Interpol",
@@ -40689,6 +40759,16 @@ window.DJ_ALBUMS = [
     "history": "Radiohead are an English rock band from Oxfordshire, famous for always changing their sound. Hail to the Thief mixes the guitars of their earlier records with the electronics of Kid A, with anxious songs reflecting politics and war in the early 2000s. It includes \"There There\" and \"2 + 2 = 5\"."
   },
   {
+    "id": "cat-power-you-are-free",
+    "title": "You Are Free",
+    "artist": "Cat Power",
+    "releaseDate": "2003",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cat Power is the stage name of Chan Marshall, an American singer and songwriter from Georgia. You Are Free has spare, haunting songs built on piano and guitar, with guests including Eddie Vedder and Dave Grohl. It includes \"He War\" and \"Good Woman\"."
+  },
+  {
     "id": "broken-social-scene-you-forgot-it-in-people",
     "title": "You Forgot It in People",
     "artist": "Broken Social Scene",
@@ -41007,6 +41087,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Radiohead are an English rock band from Abingdon, Oxfordshire, led by singer Thom Yorke. Amnesiac was recorded in the same sessions as Kid A and continues its experimental, electronic and jazzy direction. It includes \"Pyramid Song\", with its strange, floating rhythm, and \"Knives Out\", and reached number one in Britain."
+  },
+  {
+    "id": "starsailor-love-is-here",
+    "title": "Love Is Here",
+    "artist": "Starsailor",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Starsailor are an English rock band from Wigan led by singer James Walsh, named after an album by Tim Buckley. Love Is Here, their debut album, has emotional songs led by piano and acoustic guitar. It includes \"Alcoholic\" and \"Good Souls\" and reached the British top five."
   },
   {
     "id": "radiohead-kid-a",
@@ -41419,6 +41509,16 @@ window.DJ_ALBUMS = [
     "history": "Garbage are a rock band formed in Madison, Wisconsin, with Scottish singer Shirley Manson and producer Butch Vig. Version 2.0 mixes rock guitars with electronic beats and samples. It includes \"Push\" and \"Special\" and was nominated for a Grammy for Album of the Year."
   },
   {
+    "id": "manic-street-preachers-this-is-my-truth-tell-me-yours",
+    "title": "This Is My Truth Tell Me Yours",
+    "artist": "Manic Street Preachers",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Manic Street Preachers are a Welsh rock band from Blackwood. This Is My Truth Tell Me Yours reached number one in the United Kingdom. It includes \"If You Tolerate This Your Children Will Be Next\", inspired by Welsh volunteers who fought in the Spanish Civil War, which also reached number one."
+  },
+  {
     "id": "modest-mouse-the-lonesome-crowded-west",
     "title": "The Lonesome Crowded West",
     "artist": "Modest Mouse",
@@ -41657,6 +41757,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Charlatans are an English rock band from the West Midlands led by singer Tim Burgess. Tellin' Stories was made around the time keyboardist Rob Collins died in a car accident. It reached number one in the UK and includes \"North Country Boy\" and \"One to Another\"."
+  },
+  {
+    "id": "supergrass-in-it-for-the-money",
+    "title": "In It for the Money",
+    "artist": "Supergrass",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Supergrass were an English rock band from Oxford led by singer Gaz Coombes. In It for the Money, their second album, is more varied and ambitious than their cheerful debut. It includes \"Richard III\", \"Going Out\" and \"Late in the Day\"."
   },
   {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
@@ -42639,6 +42749,16 @@ window.DJ_ALBUMS = [
     "history": "Sonic Youth were an American rock band from New York City. Dirty was produced by Butch Vig, who had just produced Nirvana's Nevermind, and has a tighter, punchier sound. It includes \"100%\", about the murder of their friend Joe Cole, and \"Sugar Kane\", and its cover art is by artist Mike Kelley."
   },
   {
+    "id": "red-house-painters-down-colorful-hill",
+    "title": "Down Colorful Hill",
+    "artist": "Red House Painters",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Red House Painters were an American band from San Francisco led by singer and songwriter Mark Kozelek. Down Colorful Hill, their debut on 4AD Records, has very slow, sad songs with long, quiet guitar passages. It became a key album of the slowcore style."
+  },
+  {
     "id": "my-bloody-valentine-loveless",
     "title": "Loveless",
     "artist": "My Bloody Valentine",
@@ -42867,6 +42987,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pixies were an American alternative rock band from Boston led by Black Francis, with Kim Deal on bass. Bossanova mixes their loud-quiet sound with surf guitar and songs about outer space and aliens. It includes \"Velouria\" and \"Dig for Fire\" and was a top-three album in Britain."
+  },
+  {
+    "id": "inspiral-carpets-life",
+    "title": "Life",
+    "artist": "Inspiral Carpets",
+    "releaseDate": "1990",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Inspiral Carpets were an English rock band from the Manchester area, famous for their swirling Farfisa organ. Life, their debut album, was part of the Madchester scene with the Stone Roses and Happy Mondays. Noel Gallagher, later of Oasis, worked as a roadie for the band."
   },
   {
     "id": "galaxie-500-on-fire",
