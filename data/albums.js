@@ -45249,6 +45249,16 @@ window.DJ_ALBUMS = [
     "history": "Marina Lima is a Brazilian singer and songwriter from Rio de Janeiro, who spent part of her childhood in the United States. Fullgás mixes rock, pop and new wave with sensual, confident songs, many written with her brother, the poet Antonio Cicero. Its title song became a big hit and a classic of 1980s Brazilian pop."
   },
   {
+    "id": "miguel-bose-bandido",
+    "title": "Bandido",
+    "artist": "Miguel Bosé",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Miguel Bosé is a Spanish singer and actor born in Panama, the son of a famous bullfighter and an Italian actress. Bandido marked a change from his teen-idol image to a bolder, new wave sound and includes \"Amante Bandido\", which became one of his signature songs. It was a big success in Spain and Latin America."
+  },
+  {
     "id": "charly-garcia-clics-modernos",
     "title": "Clics Modernos",
     "artist": "Charly García",
@@ -45349,6 +45359,16 @@ window.DJ_ALBUMS = [
     "history": "Toninho Horta is a Brazilian guitarist and composer from Belo Horizonte and a member of the Clube da Esquina group. Terra dos Pássaros, his first solo album, mixes jazz harmonies with Brazilian songs and soft vocals. His unique chords have influenced guitarists like Pat Metheny."
   },
   {
+    "id": "emmanuel-intimamente",
+    "title": "Íntimamente",
+    "artist": "Emmanuel",
+    "releaseDate": "1980",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Emmanuel is a Mexican singer from Mexico City, the son of a famous Spanish bullfighter, known for romantic ballads and lively pop. Íntimamente includes \"Quiero Dormir Cansado\", a heartbroken ballad that became one of his biggest hits across Latin America. It made him one of the leading Latin pop stars of the 1980s."
+  },
+  {
     "id": "camaron-de-la-isla-la-leyenda-del-tiempo",
     "title": "La leyenda del tiempo",
     "artist": "Camarón de la Isla",
@@ -45427,6 +45447,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Veneno was a trio of Kiko Veneno and the brothers Raimundo and Rafael Amador from Seville. Their only album mixes flamenco with rock, blues and surreal, playful lyrics. It sold little at the time but became a cult classic and a foundation of the new flamenco movement."
+  },
+  {
+    "id": "rocio-durcal-canta-a-juan-gabriel",
+    "title": "Canta a Juan Gabriel",
+    "artist": "Rocío Dúrcal",
+    "releaseDate": "1977",
+    "genre": "Latin",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Rocío Dúrcal was a Spanish singer and actress from Madrid who became beloved in Mexico for singing ranchera music. Canta a Juan Gabriel was the first of her albums of songs written by Juan Gabriel and backed by mariachi. Its success made their partnership one of the most famous in Latin music."
   },
   {
     "id": "tom-ze-estudando-o-samba",
@@ -46049,6 +46079,16 @@ window.DJ_ALBUMS = [
     "history": "Jorge Ben is a Brazilian singer, songwriter and guitarist from Rio de Janeiro, famous for mixing samba, soul, funk and rock. Força Bruta was recorded with the Trio Mocotó and has a soft, swinging, hypnotic groove led by his acoustic guitar. Fans see it as one of the most relaxed and beautiful albums of his career."
   },
   {
+    "id": "los-angeles-negros-y-volvere",
+    "title": "Y Volveré",
+    "artist": "Los Ángeles Negros",
+    "releaseDate": "1970",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Ángeles Negros were a Chilean band from San Carlos who mixed romantic ballads with organ, rock guitar and soul. The title song, a Spanish version of a French song by Alain Barrière, became a huge hit across Latin America. Their moody sound was later sampled by hip-hop producers and influenced many Latin bands."
+  },
+  {
     "id": "mercedes-sosa-mujeres-argentinas",
     "title": "Mujeres Argentinas",
     "artist": "Mercedes Sosa",
@@ -46257,6 +46297,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Joe Cuba Sextet was a band from Spanish Harlem in New York led by conga player Joe Cuba, known for its vibraphone sound. This album includes \"Bang! Bang!\", a party song with shouted chants that became a hit and helped launch boogaloo, a mix of Latin music with R&B and soul."
+  },
+  {
+    "id": "los-bravos-black-is-black",
+    "title": "Black Is Black",
+    "artist": "Los Bravos",
+    "releaseDate": "1966",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Bravos were a Spanish rock band from Madrid, fronted by German-born singer Mike Kennedy. The title song of Black Is Black, sung in English, became an international hit, reaching the top ten in Britain and America. They were one of the first Spanish rock bands to find success outside Spain."
   },
   {
     "id": "astrud-gilberto-the-astrud-gilberto-album",
