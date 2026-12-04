@@ -13859,6 +13859,16 @@ window.DJ_ALBUMS = [
     "history": "Clipse are brothers Pusha T and Malice from Virginia, who made coke-rap classics in the 2000s before splitting as Malice turned to faith. Let God Sort Em Out was their first album in 16 years, produced by their longtime collaborator Pharrell Williams. It came after both of their parents had died and after a fight with their label over its release, and it features a guest verse from Kendrick Lamar."
   },
   {
+    "id": "central-cee-can-t-rush-greatness",
+    "title": "Can't Rush Greatness",
+    "artist": "Central Cee",
+    "releaseDate": "2025",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Central Cee is a British rapper from Shepherd's Bush in west London who became one of the most-streamed UK rappers worldwide. Can't Rush Greatness was his debut album, following several popular mixtapes. It reached number one in the United Kingdom and includes guests from both sides of the Atlantic."
+  },
+  {
     "id": "kendrick-lamar-gnx",
     "title": "GNX",
     "artist": "Kendrick Lamar",
@@ -14139,6 +14149,16 @@ window.DJ_ALBUMS = [
     "history": "Pusha T is an American rapper from Virginia, first known as half of the duo Clipse. It's Almost Dry was produced by Pharrell Williams and Kanye West, with each producing about half of the songs. Its sharp, detailed rhymes made it his first album to reach number one in America."
   },
   {
+    "id": "loyle-carner-hugo",
+    "title": "Hugo",
+    "artist": "Loyle Carner",
+    "releaseDate": "2022",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Loyle Carner is a British rapper from south London known for gentle, honest lyrics over jazzy beats. Hugo, named after a car his father drove, deals with his mixed-race identity, his relationship with his biological father and becoming a father himself. It was nominated for the Mercury Prize."
+  },
+  {
     "id": "boldy-james-and-the-alchemist-bo-jackson",
     "title": "Bo Jackson",
     "artist": "Boldy James & The Alchemist",
@@ -14307,6 +14327,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Isaiah Rashad is an American rapper from Chattanooga, Tennessee, signed to Top Dawg Entertainment. The House Is Burning came after a long break in which he struggled with addiction. Its laid-back beats, influenced by Southern rap, and honest lyrics were praised as a strong comeback."
+  },
+  {
+    "id": "slowthai-tyron",
+    "title": "Tyron",
+    "artist": "Slowthai",
+    "releaseDate": "2021",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Slowthai is a British rapper from Northampton. Tyron, his second album, is split into two halves, one loud and aggressive and one quieter and more reflective. It shows two sides of his personality and reached number one in the United Kingdom."
+  },
+  {
+    "id": "orelsan-civilisation",
+    "title": "Civilisation",
+    "artist": "Orelsan",
+    "releaseDate": "2021",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Orelsan is a French rapper from Caen in Normandy, known for humor and sharp observations of everyday life. Civilisation looks at modern France, politics and growing older. It was a huge success in France and includes \"L'odeur de l'essence\", a long song about anger in French society."
   },
   {
     "id": "playboi-carti-whole-lotta-red",
@@ -14767,6 +14807,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Juice WRLD was an American rapper and singer from Chicago who mixed rap with emo and rock. Death Race for Love, his second album, debuted at number one in America. It includes \"Robbery\" and \"Hear Me Calling\", and it was the last album released in his lifetime."
+  },
+  {
+    "id": "stormzy-heavy-is-the-head",
+    "title": "Heavy Is the Head",
+    "artist": "Stormzy",
+    "releaseDate": "2019",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Stormzy is a British rapper from Croydon in south London. Heavy Is the Head, his second album, deals with the pressure of fame and being a role model. It includes \"Vossi Bop\" and \"Own It\" with Ed Sheeran and Burna Boy, both number-one hits in the United Kingdom."
+  },
+  {
+    "id": "pnl-deux-freres",
+    "title": "Deux frères",
+    "artist": "PNL",
+    "releaseDate": "2019",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "PNL are a French rap duo of two brothers, Ademo and N.O.S., from Corbeil-Essonnes near Paris. They are famous for avoiding interviews and releasing music on their own. Deux frères, about their bond as brothers, broke streaming records in France. It includes \"Au DD\", whose video was filmed on the Eiffel Tower."
   },
   {
     "id": "21-savage-i-am-i-was",
@@ -15389,6 +15449,26 @@ window.DJ_ALBUMS = [
     "history": "Mick Jenkins is an American rapper from Chicago known for deep, thoughtful lyrics. The Healing Component, his debut album, is built around the theme of love, which he describes as a healing force. It mixes jazz, soul and hip-hop beats with his deep, slow voice."
   },
   {
+    "id": "kano-made-in-the-manor",
+    "title": "Made in the Manor",
+    "artist": "Kano",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kano is a British rapper and actor from East Ham in east London and a pioneer of grime. Made in the Manor looks back on his childhood, family and neighborhood. Its thoughtful, personal songs were praised as his best work, and it was nominated for the Mercury Prize."
+  },
+  {
+    "id": "giggs-landlord",
+    "title": "Landlord",
+    "artist": "Giggs",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Giggs is a British rapper from Peckham in south London, known for his deep, slow voice and a style that helped shape UK road rap. Landlord was released on his own label and reached number two in the United Kingdom. Its title refers to his independence in the music business."
+  },
+  {
     "id": "travis-scott-rodeo",
     "title": "Rodeo",
     "artist": "Travis Scott",
@@ -15557,6 +15637,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Logic is an American rapper from Gaithersburg, Maryland. The Incredible True Story is a science-fiction concept album about two space travelers searching for a new home for humanity, with spoken scenes between the songs. Its fast rhymes and polished beats reached the top three in America."
+  },
+  {
+    "id": "nekfeu-feu",
+    "title": "Feu",
+    "artist": "Nekfeu",
+    "releaseDate": "2015",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nekfeu is a French rapper from Paris and a member of the groups 1995 and S-Crew. Feu, his debut solo album, has clever, wordy rhymes about youth, love and ambition. It was a big success in France and made him one of the leading French rappers of his generation."
   },
   {
     "id": "j-cole-2014-forest-hills-drive",
@@ -16009,6 +16099,16 @@ window.DJ_ALBUMS = [
     "history": "Wale is an American rapper from Washington, D.C., of Nigerian heritage. Ambition was his first album with Rick Ross's label Maybach Music Group. It includes \"Lotus Flower Bomb\" with Miguel, which was nominated for a Grammy, and \"Bad Girls Club\"."
   },
   {
+    "id": "wretch-32-black-and-white",
+    "title": "Black and White",
+    "artist": "Wretch 32",
+    "releaseDate": "2011",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wretch 32 is a British rapper from Tottenham in north London. Black and White, his debut album on a major label, mixes grime and hip-hop with pop hooks. It includes \"Traktor\" and \"Don't Go\", which reached number one in the United Kingdom."
+  },
+  {
     "id": "kanye-west-my-beautiful-dark-twisted-fantasy",
     "title": "My Beautiful Dark Twisted Fantasy",
     "artist": "Kanye West",
@@ -16139,6 +16239,16 @@ window.DJ_ALBUMS = [
     "history": "Drake is a Canadian rapper and singer from Toronto who first became famous as an actor on Degrassi. Thank Me Later was his debut studio album and debuted at number one in America. It includes \"Find Your Love\" and \"Over\", and features guests like Jay-Z, Lil Wayne and Alicia Keys."
   },
   {
+    "id": "professor-green-alive-till-i-m-dead",
+    "title": "Alive Till I'm Dead",
+    "artist": "Professor Green",
+    "releaseDate": "2010",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Professor Green is a British rapper from Hackney in east London. Alive Till I'm Dead, his debut album, mixes rap with pop and rock. It includes \"I Need You Tonight\", built on a sample of the INXS song \"Need You Tonight\", and \"Just Be Good to Green\" with Lily Allen."
+  },
+  {
     "id": "gucci-mane-the-state-vs-radric-davis",
     "title": "The State vs. Radric Davis",
     "artist": "Gucci Mane",
@@ -16207,6 +16317,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Eminem is an American rapper from Detroit, one of the best-selling musicians ever. Relapse was his comeback album after years of addiction and a near-fatal overdose, produced mostly by Dr. Dre. It is full of dark horror themes and strange accents, and won the Grammy for Best Rap Album."
+  },
+  {
+    "id": "dizzee-rascal-tongue-n-cheek",
+    "title": "Tongue n' Cheek",
+    "artist": "Dizzee Rascal",
+    "releaseDate": "2009",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dizzee Rascal is a British rapper from Bow in east London who helped create grime. Tongue n' Cheek moved toward bright electronic dance music. It includes \"Bonkers\", \"Holiday\" and \"Dance wiv Me\" with Calvin Harris, all number-one hits in the United Kingdom."
   },
   {
     "id": "kanye-west-808s-and-heartbreak",
@@ -16737,6 +16857,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Lil Wayne is an American rapper from New Orleans who joined Cash Money Records as a child. Tha Carter, his fourth album, was mostly produced by Mannie Fresh and showed him growing into a serious solo artist. It includes \"Go DJ\" and started his famous Carter album series."
+  },
+  {
+    "id": "the-streets-a-grand-don-t-come-for-free",
+    "title": "A Grand Don't Come for Free",
+    "artist": "The Streets",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Streets is the project of Mike Skinner, a British rapper and producer from Birmingham. A Grand Don't Come for Free is a concept album telling the story of a young man who loses a thousand pounds. It includes \"Dry Your Eyes\", a heartbreaking breakup song that reached number one in the United Kingdom."
   },
   {
     "id": "jay-z-the-black-album",
