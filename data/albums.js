@@ -43239,6 +43239,16 @@ window.DJ_ALBUMS = [
     "history": "Marco Antonio Solís is a Mexican singer and songwriter from Michoacán who first found fame as the leader of Los Bukis. On his solo album Trozos de Mi Alma he sings romantic ballads he wrote himself. It became one of his biggest successes and made him a star across Latin America."
   },
   {
+    "id": "o-rappa-lado-b-lado-a",
+    "title": "Lado B Lado A",
+    "artist": "O Rappa",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "O Rappa are a Brazilian band from Rio de Janeiro who mix rock, reggae, dub, hip-hop and samba with lyrics about poverty and social injustice. Lado B Lado A includes \"Minha Alma (A Paz Que Eu Não Quero)\", whose powerful video about violence in Rio's favelas won wide acclaim. It became one of their biggest albums."
+  },
+  {
     "id": "shakira-donde-estan-los-ladrones",
     "title": "Dónde Están los Ladrones?",
     "artist": "Shakira",
@@ -44179,6 +44189,16 @@ window.DJ_ALBUMS = [
     "history": "RPM were a Brazilian rock band from São Paulo, led by singer and bassist Paulo Ricardo, who mixed rock with synthesizers and new wave. Rádio Pirata ao Vivo was a live album recorded during their huge tour and became one of the best-selling albums in Brazilian history. Its success made them the biggest band in Brazil."
   },
   {
+    "id": "ira-vivendo-e-nao-aprendendo",
+    "title": "Vivendo e Não Aprendendo",
+    "artist": "Ira!",
+    "releaseDate": "1986",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ira! are a Brazilian rock band from São Paulo, influenced by the Who, the Jam and the mod movement. Vivendo e Não Aprendendo was their second album and their most successful, with catchy, energetic songs like \"Envelheço na Cidade\" and \"Flores em Você\". It is a classic of 1980s Brazilian rock."
+  },
+  {
     "id": "hombres-g-hombres-g",
     "title": "Hombres G",
     "artist": "Hombres G",
@@ -44237,6 +44257,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Isabel Pantoja is a Spanish singer from Seville, famous for copla and romantic ballads. Marinero de Luces was her first album after the death of her husband, the bullfighter Paquirri, and its songs, written by José Luis Perales, are full of grief and love. It became one of the best-selling albums ever released in Spain."
+  },
+  {
+    "id": "plebe-rude-o-concreto-ja-rachou",
+    "title": "O Concreto Já Rachou",
+    "artist": "Plebe Rude",
+    "releaseDate": "1985",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Plebe Rude are a Brazilian punk and post-punk band from Brasília, part of the same scene as Legião Urbana and Capital Inicial. O Concreto Já Rachou was their debut, a short record with angry, sharp songs about politics and society, including \"Até Quando Esperar\". It is one of the key records of Brazilian rock."
   },
   {
     "id": "ruben-blades-y-seis-del-solar-buscando-america",
@@ -44299,6 +44329,16 @@ window.DJ_ALBUMS = [
     "history": "Barão Vermelho are a Brazilian rock band from Rio de Janeiro, formed by singer Cazuza and guitarist Roberto Frejat. Maior Abandonado was the last album before Cazuza left for a solo career, and its title song became a big hit. It is one of the classic records of the Brazilian rock boom of the 1980s."
   },
   {
+    "id": "marina-lima-fullgas",
+    "title": "Fullgás",
+    "artist": "Marina Lima",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Marina Lima is a Brazilian singer and songwriter from Rio de Janeiro, who spent part of her childhood in the United States. Fullgás mixes rock, pop and new wave with sensual, confident songs, many written with her brother, the poet Antonio Cicero. Its title song became a big hit and a classic of 1980s Brazilian pop."
+  },
+  {
     "id": "charly-garcia-clics-modernos",
     "title": "Clics Modernos",
     "artist": "Charly García",
@@ -44327,6 +44367,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Djavan is a singer and guitarist from Maceió, in northeastern Brazil, famous for his smooth, jazzy style. Luz was recorded in Los Angeles with producer Ronnie Foster, and Stevie Wonder plays harmonica on one track. It includes \"Samurai\" and \"Sina\", two of his most famous songs."
+  },
+  {
+    "id": "blitz-as-aventuras-da-blitz",
+    "title": "As Aventuras da Blitz",
+    "artist": "Blitz",
+    "releaseDate": "1982",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Blitz were a Brazilian rock band from Rio de Janeiro, led by singer Evandro Mesquita, known for theatrical, humorous songs. Their debut album includes \"Você Não Soube Me Amar\", a playful song with spoken dialogue between a couple, which became a huge hit. Blitz helped start the Brazilian rock boom of the 1980s."
   },
   {
     "id": "los-jaivas-alturas-de-machu-picchu",
@@ -44529,6 +44579,16 @@ window.DJ_ALBUMS = [
     "history": "Elis Regina was a Brazilian singer from Porto Alegre, often called the greatest singer in Brazilian history. Falso Brilhante came from a hit stage show and includes \"Como Nossos Pais\" and \"Velha Roupa Colorida\", both written by Belchior. Her passionate, precise singing made it one of the classics of Brazilian music."
   },
   {
+    "id": "taiguara-imyra-tayra-ipy",
+    "title": "Imyra, Tayra, Ipy",
+    "artist": "Taiguara",
+    "releaseDate": "1976",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Taiguara was a Brazilian singer and songwriter born in Uruguay, whose songs were among the most censored during Brazil's military dictatorship. Imyra, Tayra, Ipy is an ambitious, orchestral album with Hermeto Pascoal among the musicians. It was pulled from stores shortly after its release and later became a cult classic."
+  },
+  {
     "id": "hector-lavoe-la-voz",
     "title": "La Voz",
     "artist": "Héctor Lavoe",
@@ -44627,6 +44687,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ney Matogrosso is a Brazilian singer from Mato Grosso do Sul, known for his high, unusual voice and bold, flamboyant stage costumes. He first became famous as the singer of Secos & Molhados. Água do Céu-Pássaro was his first solo album and mixes rock, folk and Brazilian sounds with nature imagery."
+  },
+  {
+    "id": "gilberto-gil-refazenda",
+    "title": "Refazenda",
+    "artist": "Gilberto Gil",
+    "releaseDate": "1975",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gilberto Gil is a Brazilian singer, songwriter and guitarist from Bahia, a founder of the Tropicália movement who later served as Brazil's culture minister. Refazenda was the first of a trilogy of albums and mixes the music of Brazil's northeast, including baião and forró, with folk, pop and gentle grooves."
+  },
+  {
+    "id": "milton-nascimento-minas",
+    "title": "Minas",
+    "artist": "Milton Nascimento",
+    "releaseDate": "1975",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Milton Nascimento is a Brazilian singer and songwriter from Minas Gerais, famous for his soaring voice and the Clube da Esquina movement. Minas, named after his home state, mixes folk, jazz, rock and choral music into rich, emotional songs. It includes \"Fé Cega, Faca Amolada\" and is one of his most loved albums."
   },
   {
     "id": "celia-cruz-and-johnny-pacheco-celia-and-johnny",
@@ -44787,6 +44867,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Larry Harlow is an American pianist and bandleader from Brooklyn known as El Judío Maravilloso, a star of the Fania Records salsa scene. Hommy is a salsa version of The Who's rock opera Tommy, with Cheo Feliciano as Hommy and Celia Cruz as Gracia Divina. It helped make Celia Cruz a star of salsa."
+  },
+  {
+    "id": "joao-donato-quem-e-quem",
+    "title": "Quem É Quem",
+    "artist": "João Donato",
+    "releaseDate": "1973",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "João Donato was a Brazilian pianist and composer from Acre who helped create bossa nova and later played Latin jazz in the United States. Quem É Quem was the first album on which he sang, with a gentle, casual voice over light, jazzy arrangements. It is now admired as a hidden gem of 1970s Brazilian music."
   },
   {
     "id": "milton-nascimento-and-lo-borges-clube-da-esquina",
@@ -45037,6 +45127,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Paulinho da Viola is a Brazilian samba singer, songwriter and cavaquinho player from Rio de Janeiro, connected to the Portela samba school. This album's title song, a love song to Portela, became one of the most famous sambas ever. He is admired for his elegant, gentle style."
+  },
+  {
+    "id": "jorge-ben-forca-bruta",
+    "title": "Força Bruta",
+    "artist": "Jorge Ben",
+    "releaseDate": "1970",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jorge Ben is a Brazilian singer, songwriter and guitarist from Rio de Janeiro, famous for mixing samba, soul, funk and rock. Força Bruta was recorded with the Trio Mocotó and has a soft, swinging, hypnotic groove led by his acoustic guitar. Fans see it as one of the most relaxed and beautiful albums of his career."
   },
   {
     "id": "mercedes-sosa-mujeres-argentinas",
