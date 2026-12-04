@@ -6969,6 +6969,16 @@ window.DJ_ALBUMS = [
     "history": "Cleo Sol is a London singer and a member of SAULT. Mother is a gentle, warm soul album about becoming a mother and the love she wants to pass on to her child. Produced by Inflo, it was released quietly and found an audience through word of mouth."
   },
   {
+    "id": "bryson-tiller-anniversary",
+    "title": "Anniversary",
+    "artist": "Bryson Tiller",
+    "releaseDate": "2020-10-02",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Anniversary was released five years after Bryson Tiller's debut Trapsoul and returned to its moody blend of R&B and trap. The Louisville singer had worked at Papa John's while making music. \"Inhale\" and \"Always Forever\" became fan favorites."
+  },
+  {
     "id": "liv-e-couldn-t-wait-to-tell-you",
     "title": "Couldn't Wait to Tell You...",
     "artist": "Liv.e",
@@ -7129,6 +7139,26 @@ window.DJ_ALBUMS = [
     "history": "Georgia Anne Muldrow is a Los Angeles singer, rapper and producer whose parents were jazz musicians. Overload, released on Brainfeeder, mixes soul, funk and hip-hop beats. She is known for her prolific output and Afrocentric spirituality."
   },
   {
+    "id": "noname-room-25",
+    "title": "Room 25",
+    "artist": "Noname",
+    "releaseDate": "2018-09-14",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Noname is a Chicago poet and rapper whose soft, conversational flow sits between hip-hop and neo-soul. Room 25, made with producer Phoelix, has live jazz and soul arrangements and witty lyrics about her new life in Los Angeles. Critics named it among the year's best."
+  },
+  {
+    "id": "the-internet-hive-mind",
+    "title": "Hive Mind",
+    "artist": "The Internet",
+    "releaseDate": "2018-07-20",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Hive Mind was the Internet's fourth album, made after members released solo projects, including Steve Lacy's and Syd's. Its live-band grooves and funk basslines highlight the group as a band. \"Come Over\" and \"Roll (Burbank Funk)\" are fan favorites."
+  },
+  {
     "id": "jorja-smith-lost-and-found",
     "title": "Lost & Found",
     "artist": "Jorja Smith",
@@ -7147,6 +7177,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kali Uchis was born in Virginia and spent part of her childhood in Pereira, Colombia. Isolation mixes R&B, funk, bossa nova and reggaeton, with collaborators including Damon Albarn, Tyler, the Creator and Bootsy Collins. \"After the Storm\" and \"Dead to Me\" made her a star."
+  },
+  {
+    "id": "rhye-blood",
+    "title": "Blood",
+    "artist": "Rhye",
+    "releaseDate": "2018-02-02",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Rhye is the project of Canadian singer Mike Milosh, whose soft, androgynous voice is often mistaken for a woman's. Blood is a gentle, sensual album of quiet soul with strings and soft grooves. His earlier album Woman made the project famous."
+  },
+  {
+    "id": "durand-jones-and-the-indications-sun-goes-down",
+    "title": "Sun Goes Down",
+    "artist": "Durand Jones & the Indications",
+    "releaseDate": "2018",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Durand Jones & the Indications formed at Indiana University, where Jones was studying saxophone. Their sweet, retro soul recalls 1960s Chicago groups like the Impressions, with drummer Aaron Frazer's falsetto. They became leaders of the modern soul revival."
   },
   {
     "id": "h-e-r-h-e-r",
@@ -7227,6 +7277,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sampha Sisay grew up in south London, the youngest of five brothers, and worked with Drake, Solange and Kanye West. His father died when he was a child, and his mother died of cancer in 2015. Process is about grief and anxiety, and its song \"(No One Knows Me) Like the Piano\" is about the piano in his family home. It won the Mercury Prize."
+  },
+  {
+    "id": "syd-fin",
+    "title": "Fin",
+    "artist": "Syd",
+    "releaseDate": "2017-02-03",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Syd is a Los Angeles singer and producer who started as Odd Future's engineer and DJ. Fin, her first solo album, is a sleek, minimal R&B record. Songs like \"All About Me\" and \"Body\" showed her as one of R&B's few openly queer women leads."
   },
   {
     "id": "kehlani-sweetsexysavage",
@@ -7379,6 +7439,16 @@ window.DJ_ALBUMS = [
     "history": "Abel Tesfaye began as an anonymous Toronto singer posting moody songs online. On Beauty Behind the Madness, he crossed into mainstream pop, working with Swedish hitmaker Max Martin on \"Can't Feel My Face,\" a love song that is really about drugs. \"Earned It\" came from the film Fifty Shades of Grey, and \"The Hills\" kept his dark edge. It was his first number one album."
   },
   {
+    "id": "the-internet-ego-death",
+    "title": "Ego Death",
+    "artist": "The Internet",
+    "releaseDate": "2015-06-26",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Internet are a Los Angeles band that grew out of the Odd Future collective, led by singer Syd and producer Matt Martians. Ego Death is a smooth, jazzy neo-soul album, and \"Girl\" features Kaytranada. It was nominated for a Grammy."
+  },
+  {
     "id": "leon-bridges-coming-home",
     "title": "Coming Home",
     "artist": "Leon Bridges",
@@ -7429,6 +7499,26 @@ window.DJ_ALBUMS = [
     "history": "Beyoncé released her fifth album at midnight with no announcement or promotion, a surprise that broke iTunes sales records and changed how stars release music. It was a visual album, with a music video for every song. The album explores marriage, motherhood, sexuality and feminism, sampling a speech by Nigerian writer Chimamanda Ngozi Adichie on \"***Flawless.\""
   },
   {
+    "id": "robert-glasper-experiment-black-radio-2",
+    "title": "Black Radio 2",
+    "artist": "Robert Glasper Experiment",
+    "releaseDate": "2013-10-28",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Black Radio 2 continued pianist Robert Glasper's blend of jazz, R&B and hip-hop. It features singers and rappers including Jill Scott, Common, Brandy and Norah Jones. Like the first Black Radio, it was meant to sound like a dream radio station."
+  },
+  {
+    "id": "rhye-woman",
+    "title": "Woman",
+    "artist": "Rhye",
+    "releaseDate": "2013-03-04",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rhye began anonymously, releasing songs without photos, and many listeners assumed singer Mike Milosh was a woman. Woman, made with Danish producer Robin Hannibal, includes \"Open\" and \"The Fall.\" Its hushed, elegant soul made it a sleeper hit."
+  },
+  {
     "id": "miguel-kaleidoscope-dream",
     "title": "Kaleidoscope Dream",
     "artist": "Miguel",
@@ -7477,6 +7567,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Beyoncé made 4 after taking a break from music, and after firing her father, Mathew Knowles, as her manager. The album blends R&B with 1970s soul, Afrobeat and 1990s influences, including \"Love On Top\" and \"Run the World (Girls).\" It was less commercial than her earlier work, but critics praised its range."
+  },
+  {
+    "id": "jill-scott-the-light-of-the-sun",
+    "title": "The Light of the Sun",
+    "artist": "Jill Scott",
+    "releaseDate": "2011-06-21",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Jill Scott is a Philadelphia poet and singer who became a leader of neo-soul. The Light of the Sun was her first album after leaving Hidden Beach Records, and it debuted at number one on the Billboard 200. It mixes spoken word, soul and jazz."
   },
   {
     "id": "the-weeknd-house-of-balloons",
@@ -7769,6 +7869,16 @@ window.DJ_ALBUMS = [
     "history": "D'Angelo recorded Voodoo over several years in long jam sessions at Electric Lady Studios in New York, the studio built by Jimi Hendrix, with drummer Questlove and others. Inspired by J Dilla, the grooves feel loose and slightly behind the beat. The video for \"Untitled (How Does It Feel)\" showed him shirtless, and the attention to his body made him so uncomfortable that he largely disappeared from music for 14 years."
   },
   {
+    "id": "meshell-ndegeocello-bitter",
+    "title": "Bitter",
+    "artist": "Meshell Ndegeocello",
+    "releaseDate": "1999-09-14",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Meshell Ndegeocello is a bassist and singer who helped shape neo-soul. Bitter is a quiet, mostly acoustic album about the end of a relationship, recorded with producer Craig Street. It surprised fans expecting funk, but became one of her most admired works."
+  },
+  {
     "id": "destiny-s-child-the-writing-s-on-the-wall",
     "title": "The Writing's on the Wall",
     "artist": "Destiny's Child",
@@ -8039,6 +8149,16 @@ window.DJ_ALBUMS = [
     "history": "Teena Marie was a white singer from Los Angeles signed to Motown by Rick James, who became her mentor. Her first album was released without her photo, and many listeners assumed she was Black. It Must Be Magic includes \"Square Biz,\" one of the first hits to feature a female singer rapping."
   },
   {
+    "id": "the-isley-brothers-the-isley-brothers-go-all-the-way",
+    "title": "The Isley Brothers Go All the Way",
+    "artist": "The Isley Brothers",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Go All the Way includes \"Don't Say Goodnight (It's Time for Love),\" a slow jam that topped the R&B chart. By 1980 the Isley Brothers had moved from funk-rock to smooth, romantic soul, led by Ronald Isley's silky falsetto."
+  },
+  {
     "id": "marvin-gaye-here-my-dear",
     "title": "Here, My Dear",
     "artist": "Marvin Gaye",
@@ -8147,6 +8267,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Marlena Shaw was a jazz singer from New Rochelle, New York, who sang with Count Basie's orchestra. Who Is This Bitch, Anyway?, released on Blue Note, opens with a spoken skit in a bar and mixes jazz, soul and funk. Songs like \"Street Walking Woman\" have been sampled widely by hip-hop producers."
+  },
+  {
+    "id": "gwen-mccrae-pieces-of-the-sun",
+    "title": "Pieces of the Sun",
+    "artist": "Gwen McCrae",
+    "releaseDate": "1975",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gwen McCrae was a Florida soul singer on the TK Records label in Miami. Her 1975 hit \"Rockin' Chair\" reached number one on the R&B chart. Her raw, gospel-trained voice and Miami funk grooves were later widely sampled by hip-hop producers."
   },
   {
     "id": "labelle-nightbirds",
@@ -8477,6 +8607,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Candi Staton grew up in Alabama and began singing gospel as a child. I'm Just a Prisoner, recorded at FAME Studios in Muscle Shoals with producer Rick Hall, is deep Southern soul. She later had disco hits with \"Young Hearts Run Free\" and returned to gospel."
+  },
+  {
+    "id": "funkadelic-free-your-mind-and-your-ass-will-follow",
+    "title": "Free Your Mind... and Your Ass Will Follow",
+    "artist": "Funkadelic",
+    "releaseDate": "1970",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Funkadelic were George Clinton's rock-leaning funk band from Detroit. Their second album was famously recorded in a single day, reportedly under the influence of LSD. Its title track is a ten-minute psychedelic jam full of distorted guitar and echo."
   },
   {
     "id": "roberta-flack-first-take",
