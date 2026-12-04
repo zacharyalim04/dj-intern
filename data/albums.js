@@ -29779,6 +29779,16 @@ window.DJ_ALBUMS = [
     "history": "Fred again.. is the alias of Fred Gibson, an English producer from London who worked with Ed Sheeran and Brian Eno before going solo. Actual Life 3 builds dance tracks from voice memos, clips of friends and samples found online. It includes \"Delilah (Pull Me Out of This)\" and topped the British chart."
   },
   {
+    "id": "kavinsky-reborn",
+    "title": "Reborn",
+    "artist": "Kavinsky",
+    "releaseDate": "2022",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Kavinsky is the stage name of French electronic producer Vincent Belorgey, famous for \"Nightcall\" from the film Drive. Reborn was his second album, released ten years after his debut OutRun. It continues his retro 1980s synthwave sound and includes \"Renegade\" with Cautious Clay."
+  },
+  {
     "id": "porter-robinson-nurture",
     "title": "Nurture",
     "artist": "Porter Robinson",
@@ -30007,6 +30017,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Nils Frahm is a German composer and pianist known for mixing piano with synthesizers. All Melody was recorded in the Funkhaus, a former East German radio building in Berlin, where he built his own studio. It mixes piano, organ, choir and electronic rhythms, and it led to a long world tour."
+  },
+  {
+    "id": "olafur-arnalds-re-member",
+    "title": "re:member",
+    "artist": "Ólafur Arnalds",
+    "releaseDate": "2018",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ólafur Arnalds is an Icelandic composer and musician known for mixing classical music with electronic sounds. re:member was made using Stratus, a piano system he developed that plays extra notes automatically in response to his playing. Its title track mixes piano, strings and electronic beats."
   },
   {
     "id": "odesza-a-moment-apart",
@@ -30239,6 +30259,26 @@ window.DJ_ALBUMS = [
     "history": "Underworld are an English electronic group made up of Karl Hyde and Rick Smith. Barbara Barbara, We Face a Shining Future was their first studio album in six years, its title taken from words Rick Smith's father said to his wife. It includes \"I Exhale\" and \"If Rah\", with Karl Hyde's spoken, poetic lyrics."
   },
   {
+    "id": "justice-woman",
+    "title": "Woman",
+    "artist": "Justice",
+    "releaseDate": "2016",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Justice are a French electronic duo from Paris made up of Gaspard Augé and Xavier de Rosnay. Woman mixes disco, funk and electronic music with live strings and choirs. It includes \"Safe and Sound\" and its live version won a Grammy for Best Dance/Electronic Album."
+  },
+  {
+    "id": "rufus-du-sol-bloom",
+    "title": "Bloom",
+    "artist": "Rüfüs Du Sol",
+    "releaseDate": "2016",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rüfüs Du Sol are an Australian electronic band from Sydney. Bloom, their second album, mixes dance music with emotional songwriting and moody vocals. It reached number one in Australia and includes \"Innerbloom\", a long, slowly building song that became one of their most famous."
+  },
+  {
     "id": "oneohtrix-point-never-garden-of-delete",
     "title": "Garden of Delete",
     "artist": "Oneohtrix Point Never",
@@ -30327,6 +30367,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Leftfield are an English electronic act led by Neil Barnes, known for their influential 1990s albums Leftism and Rhythm and Stealth. Alternative Light Source was their first album in sixteen years, made without original partner Paul Daley. It features guest singers including Jason Williamson of Sleaford Mods."
+  },
+  {
+    "id": "max-richter-sleep",
+    "title": "Sleep",
+    "artist": "Max Richter",
+    "releaseDate": "2015",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Max Richter is a German-born British composer known for mixing classical music with electronic sounds. Sleep is an eight-hour piece meant to be listened to while sleeping, made with advice from a neuroscientist. It has been performed at overnight concerts where the audience sleeps in beds."
   },
   {
     "id": "calvin-harris-motion",
@@ -30437,6 +30487,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Vessel is the alias of Sebastian Gainsborough, an English producer from Bristol. Punish, Honey was released by the label Tri Angle and uses homemade instruments and scrap metal recordings alongside harsh techno rhythms. The result is grimy, industrial and strange, and critics praised its bold sound."
+  },
+  {
+    "id": "flight-facilities-down-to-earth",
+    "title": "Down to Earth",
+    "artist": "Flight Facilities",
+    "releaseDate": "2014",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Flight Facilities are an Australian electronic duo from Sydney made up of Hugo Gruzman and James Lyell. Down to Earth, their debut album, mixes disco, house and pop with guest singers. It includes \"Crave You\" with Giselle and \"Clair de Lune\" with Christine Hoberg."
   },
   {
     "id": "gesaffelstein-aleph",
@@ -30579,6 +30639,16 @@ window.DJ_ALBUMS = [
     "history": "Pet Shop Boys are an English synth-pop duo from London. Electric was produced by Stuart Price and is a high-energy dance album, released on their own label. It includes \"Vocal\" and a cover of Bruce Springsteen's \"The Last to Die\"."
   },
   {
+    "id": "nils-frahm-spaces",
+    "title": "Spaces",
+    "artist": "Nils Frahm",
+    "releaseDate": "2013",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nils Frahm is a German composer and pianist from Hamburg, based in Berlin, who mixes piano with electronic sounds. Spaces was put together from live concert recordings made over two years. It includes \"Says\", a slowly building piece with synthesizers, and \"Hammers\"."
+  },
+  {
     "id": "flume-flume",
     "title": "Flume",
     "artist": "Flume",
@@ -30717,6 +30787,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Hot Chip are an English electronic band from London known for mixing dance music with heartfelt pop songs. In Our Heads is warm, joyful and full of grooves inspired by disco, R&B and house music. It includes \"Night and Day\" and \"Flutes\", and critics praised it as one of their best albums."
+  },
+  {
+    "id": "breakbot-by-your-side",
+    "title": "By Your Side",
+    "artist": "Breakbot",
+    "releaseDate": "2012",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Breakbot is the stage name of French producer Thibaut Berland, signed to the Ed Banger label. By Your Side mixes French house with 1970s and 1980s funk and disco. It includes \"Baby I'm Yours\" with singer Irfane, whose hand-drawn animated video became popular online."
   },
   {
     "id": "oneohtrix-point-never-replica",
@@ -30877,6 +30957,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Justice are a French electronic duo from Paris made up of Gaspard Augé and Xavier de Rosnay, signed to Ed Banger Records. Audio, Video, Disco was their second album and moved from harsh, distorted electro toward 1970s progressive rock, with big riffs, organs and vocals. It divided fans but showed their ambition."
+  },
+  {
+    "id": "cut-copy-zonoscope",
+    "title": "Zonoscope",
+    "artist": "Cut Copy",
+    "releaseDate": "2011",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cut Copy are an Australian electronic band from Melbourne led by Dan Whitford. Zonoscope mixes synth-pop, dance music and psychedelic rock. Its cover is a collage by Japanese artist Tsunehisa Kimura, and it includes \"Need You Now\" and \"Take Me Over\"."
   },
   {
     "id": "deadmau5-4x4-12",
@@ -31059,6 +31149,16 @@ window.DJ_ALBUMS = [
     "history": "Hot Chip are an English electronic band from London led by Alexis Taylor and Joe Goddard. One Life Stand is a warm, romantic album about long-term love and commitment. It includes the title song and \"I Feel Better\", whose odd video features a boy band attacked by a floating head."
   },
   {
+    "id": "daft-punk-tron-legacy",
+    "title": "Tron: Legacy",
+    "artist": "Daft Punk",
+    "releaseDate": "2010",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Daft Punk were a French electronic duo from Paris made up of Thomas Bangalter and Guy-Manuel de Homem-Christo. Tron: Legacy is their soundtrack for the Disney science-fiction film, mixing synthesizers with a large orchestra. The duo also appear briefly in the film as DJs, and it includes \"Derezzed\"."
+  },
+  {
     "id": "deadmau5-for-lack-of-a-better-name",
     "title": "For Lack of a Better Name",
     "artist": "deadmau5",
@@ -31177,6 +31277,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Röyksopp are a Norwegian electronic duo from Tromsø made up of Svein Berge and Torbjørn Brundtland. Junior is a bright, poppy album with female guest singers including Robyn, Karin Dreijer of the Knife and Lykke Li. It includes \"The Girl and the Robot\" with Robyn."
+  },
+  {
+    "id": "moby-wait-for-me",
+    "title": "Wait for Me",
+    "artist": "Moby",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Moby is an American electronic musician from New York, famous for his album Play. Wait for Me is a quiet, sad album that he recorded mostly in his bedroom studio, inspired by a talk given by film director David Lynch. Lynch also directed the video for its song \"Shot in the Back of the Head\"."
   },
   {
     "id": "deadmau5-random-album-title",
@@ -31307,6 +31417,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Goldfrapp are an English electronic duo made up of singer Alison Goldfrapp and composer Will Gregory. Seventh Tree was a big change from their glam dance-pop, with soft acoustic guitars and dreamy, pastoral sounds. It includes \"A&E\" and \"Happiness\" and reached number two in the UK."
+  },
+  {
+    "id": "m83-saturdays-youth",
+    "title": "Saturdays = Youth",
+    "artist": "M83",
+    "releaseDate": "2008",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "M83 is a French electronic band led by Anthony Gonzalez from Antibes. Saturdays = Youth is a dreamy album inspired by 1980s teen movies and shoegaze music, with singer Morgan Kibby. It includes \"Kim & Jessie\" and \"Graveyard Girl\"."
   },
   {
     "id": "daft-punk-alive-2007",
@@ -33027,6 +33147,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Future Sound of London are an English electronic duo made up of Garry Cobain and Brian Dougans. Dead Cities is a dark, cinematic album about broken-down cities and technology. It includes \"We Have Explosive\", which samples many sounds, and was released with a book of artwork."
+  },
+  {
+    "id": "etienne-de-crecy-super-discount",
+    "title": "Super Discount",
+    "artist": "Etienne de Crécy",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Etienne de Crécy is a French electronic producer from Lyon, one of the leaders of the French touch house scene. Super Discount was a project album featuring tracks by him and friends such as Alex Gopher and Air. Its filtered, funky house sound helped make French dance music popular worldwide."
   },
   {
     "id": "autechre-tri-repetae",
