@@ -59179,6 +59179,16 @@ window.DJ_ALBUMS = [
     "history": "Jesse & Joy are a Mexican pop duo from Mexico City made up of brother and sister Jesse and Joy Huerta. Un Besito Más is a romantic pop album that won a Grammy for Best Latin Pop Album. It includes the title song with Juan Luis Guerra."
   },
   {
+    "id": "carla-morrison-amor-supremo",
+    "title": "Amor Supremo",
+    "artist": "Carla Morrison",
+    "releaseDate": "2015",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Carla Morrison is a Mexican singer and songwriter from Tecate, Baja California. Amor Supremo has dreamy, emotional pop songs about love and heartbreak, with lush, cinematic production. It won a Latin Grammy Award and made her one of the leading voices of Mexican indie pop."
+  },
+  {
     "id": "ana-tijoux-vengo",
     "title": "Vengo",
     "artist": "Ana Tijoux",
@@ -59207,6 +59217,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Chancha Vía Circuito is Pedro Canale, a producer from the suburbs of Buenos Aires. He became a leader of the digital cumbia movement, mixing slow cumbia rhythms with Andean folk music and atmospheric electronic sounds. Amansara, meaning \"to tame,\" is a calm, mystical album inspired by nature and the Andes."
+  },
+  {
+    "id": "enrique-iglesias-sex-and-love",
+    "title": "Sex and Love",
+    "artist": "Enrique Iglesias",
+    "releaseDate": "2014",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Enrique Iglesias is a Spanish singer and songwriter, the son of Julio Iglesias. Sex and Love mixes English and Spanish songs. It includes \"Bailando\" with Descemer Bueno and Gente de Zona, a Cuban-flavored hit that topped Latin charts for many weeks and became one of his biggest songs."
+  },
+  {
+    "id": "ximena-sarinana-no-todo-lo-puedes-dar",
+    "title": "No Todo lo Puedes Dar",
+    "artist": "Ximena Sariñana",
+    "releaseDate": "2014",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ximena Sariñana is a Mexican singer, songwriter and actor from Guadalajara. No Todo lo Puedes Dar mixes pop with electronic sounds and personal lyrics. It shows her moving toward bright, modern pop after her earlier jazz-influenced albums."
   },
   {
     "id": "marc-anthony-3-0",
@@ -59297,6 +59327,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Gepe is the Chilean singer Daniel Riveros, who blends indie pop with Andean folk rhythms and traditional instruments. GP is a bright, colorful album with \"Por la Ventana\" and \"Fruta y Té.\" He became one of the most popular artists of Chile's 2010s pop scene."
+  },
+  {
+    "id": "alejandro-sanz-la-musica-no-se-toca",
+    "title": "La Música No Se Toca",
+    "artist": "Alejandro Sanz",
+    "releaseDate": "2012",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alejandro Sanz is a Spanish singer and songwriter from Madrid. La Música No Se Toca, whose title means Music Is Not to Be Touched, has elegant pop ballads with orchestral arrangements. It reached number one in Spain and includes \"No Me Compares\"."
+  },
+  {
+    "id": "natalia-lafourcade-mujer-divina",
+    "title": "Mujer Divina",
+    "artist": "Natalia Lafourcade",
+    "releaseDate": "2012",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Natalia Lafourcade is a Mexican singer and songwriter from Mexico City. Mujer Divina is a tribute to Agustín Lara, the great Mexican composer of romantic boleros. She sings his songs with guest singers including Gilberto Gil and Vicente García, and it won a Latin Grammy Award."
   },
   {
     "id": "jesse-and-joy-con-quien-se-queda-el-perro",
@@ -59669,6 +59719,16 @@ window.DJ_ALBUMS = [
     "history": "Wisin & Yandel are a Puerto Rican reggaeton duo, one of the most successful in the genre's history. Los Extraterrestres has a futuristic theme and mixes reggaeton with electronic sounds. It includes \"Sexy Movimiento\" and \"Ahora Es\", and won a Grammy for Best Latin Urban Album."
   },
   {
+    "id": "cafe-tacvba-sino",
+    "title": "Sino",
+    "artist": "Café Tacvba",
+    "releaseDate": "2007",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Café Tacvba are a Mexican band from Ciudad Satélite known for mixing rock with Mexican folk, punk and electronic music. Sino is a more guitar-driven rock album than their earlier work. It was praised as a strong return and won a Latin Grammy Award."
+  },
+  {
     "id": "don-omar-king-of-kings",
     "title": "King of Kings",
     "artist": "Don Omar",
@@ -59767,6 +59827,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Lila Downs is a Mexican-American singer from Oaxaca with a powerful, flexible voice. La Cantina is a tribute to classic Mexican ranchera songs, the music played in bars and cantinas. She mixes traditional mariachi sounds with modern touches, cumbia and jazz."
+  },
+  {
+    "id": "jesse-and-joy-esta-es-mi-vida",
+    "title": "Esta Es Mi Vida",
+    "artist": "Jesse & Joy",
+    "releaseDate": "2006",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jesse & Joy are a Mexican pop duo, the siblings Jesse and Joy Huerta from Mexico City. Esta Es Mi Vida was their debut album. It includes \"Espacio Sideral\", one of their first hits, and won them a Latin Grammy Award for Best New Artist."
   },
   {
     "id": "wisin-and-yandel-pa-l-mundo",
@@ -60047,6 +60117,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ibrahim Ferrer was a Cuban singer from Santiago de Cuba who became famous late in life with the Buena Vista Social Club. Buenos Hermanos, produced by Ry Cooder, mixes Cuban son and bolero with gospel and blues. It won a Grammy for Best Traditional Tropical Latin Album."
+  },
+  {
+    "id": "kinky-atlas",
+    "title": "Atlas",
+    "artist": "Kinky",
+    "releaseDate": "2003",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kinky are a Mexican electronic rock band from Monterrey. Atlas, their second album, mixes rock, electronic beats, cumbia and norteño accordion. Their energetic live shows and danceable fusion helped make Monterrey known for creative alternative music."
   },
   {
     "id": "juanes-un-dia-normal",
@@ -60527,6 +60607,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Panteón Rococó are a Mexican ska band from Mexico City known for energetic horns and political lyrics. A la Izquierda de la Tierra, their debut album, mixes ska with punk, reggae and Latin rhythms. It includes \"La Dosis Perfecta\", one of their best-known songs."
+  },
+  {
+    "id": "jaguares-bajo-el-azul-de-tu-misterio",
+    "title": "Bajo el Azul de Tu Misterio",
+    "artist": "Jaguares",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jaguares were a Mexican rock band led by Saúl Hernández, formerly the singer of Caifanes. Bajo el Azul de Tu Misterio mixes rock with dark, poetic lyrics and Mexican influences. It helped keep Hernández one of the leading voices of Mexican rock."
   },
   {
     "id": "shakira-donde-estan-los-ladrones",
@@ -61449,6 +61539,16 @@ window.DJ_ALBUMS = [
     "history": "Soda Stereo were an Argentine rock band from Buenos Aires. Dynamo was strongly influenced by British shoegaze and has noisy, layered guitars and electronic sounds. It was not a big seller at first but is now considered one of their most daring albums, and includes \"Primavera 0\"."
   },
   {
+    "id": "chayanne-provocame",
+    "title": "Provócame",
+    "artist": "Chayanne",
+    "releaseDate": "1992",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chayanne is a Puerto Rican singer, dancer and actor who started as a child in the boy band Los Chicos. Provócame mixes Latin pop with energetic dance songs and romantic ballads. Its title track became one of his signature hits, famous for his dancing."
+  },
+  {
     "id": "luis-miguel-romance",
     "title": "Romance",
     "artist": "Luis Miguel",
@@ -61517,6 +61617,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Divididos are an Argentine rock band formed by Ricardo Mollo and Diego Arnedo, former members of Sumo. Acariciando lo Áspero mixes hard rock, funk and Argentine folk. It includes their version of \"El Arriero\" by folk singer Atahualpa Yupanqui."
+  },
+  {
+    "id": "alejandro-sanz-viviendo-deprisa",
+    "title": "Viviendo Deprisa",
+    "artist": "Alejandro Sanz",
+    "releaseDate": "1991",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alejandro Sanz is a Spanish singer and songwriter from Madrid. Viviendo Deprisa was his first major album, and it became a huge success in Spain. Its romantic pop ballads, written by Sanz himself, launched a career that made him one of the most important Latin artists of his generation."
   },
   {
     "id": "juan-luis-guerra-y-440-bachata-rosa",
@@ -62239,6 +62349,16 @@ window.DJ_ALBUMS = [
     "history": "Los Jaivas were a Chilean band who mixed rock with Andean folk instruments. After the 1973 coup in Chile, they went into exile in Argentina and then France. Alturas de Machu Picchu sets poet Pablo Neruda's famous poem to music, and they filmed a concert among the ruins of Machu Picchu. It became one of the most important Latin American rock albums."
   },
   {
+    "id": "los-kjarkas-canto-a-la-mujer-de-mi-pueblo",
+    "title": "Canto a la Mujer de Mi Pueblo",
+    "artist": "Los Kjarkas",
+    "releaseDate": "1981",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Kjarkas are a Bolivian folk band known for Andean music with panpipes, charango and quena flutes. Canto a la Mujer de Mi Pueblo includes \"Llorando Se Fue\", whose melody was later used without permission for the worldwide hit \"Lambada\", leading to a successful lawsuit."
+  },
+  {
     "id": "joyce-feminina",
     "title": "Feminina",
     "artist": "Joyce",
@@ -62357,6 +62477,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Serú Girán were an Argentine rock band with Charly García, David Lebón, Pedro Aznar and Oscar Moro, sometimes called the Argentine Beatles. La Grasa de las Capitales mixes rock, jazz and pop. Its title track criticizes shallow city culture and television, written during the military dictatorship."
+  },
+  {
+    "id": "rocio-jurado-senora",
+    "title": "Señora",
+    "artist": "Rocío Jurado",
+    "releaseDate": "1979",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rocío Jurado was a Spanish singer from Chipiona in Andalusia, famous for her powerful voice in flamenco and copla. Señora includes its title song, a dramatic ballad that became one of her signature songs. She was one of the most popular singers in Spain."
   },
   {
     "id": "willie-colon-and-ruben-blades-siembra",
