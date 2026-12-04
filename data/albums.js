@@ -51459,6 +51459,16 @@ window.DJ_ALBUMS = [
     "history": "Paysage d'Hiver is the solo project of Tobias Möckl, known as Wintherr, a Swiss musician who for years only released his music on demo tapes. Im Wald, which means in the forest, was his first proper full-length album. It is about two hours long, with buzzing, cold black metal and long, ambient winter soundscapes."
   },
   {
+    "id": "ozzy-osbourne-ordinary-man",
+    "title": "Ordinary Man",
+    "artist": "Ozzy Osbourne",
+    "releaseDate": "2020",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ozzy Osbourne was an English singer from Birmingham, the original voice of Black Sabbath and the Prince of Darkness of heavy metal. Ordinary Man, produced by Andrew Watt, was made during health struggles late in his life. Its title song is a reflective duet with Elton John."
+  },
+  {
     "id": "blood-incantation-hidden-history-of-the-human-race",
     "title": "Hidden History of the Human Race",
     "artist": "Blood Incantation",
@@ -52147,6 +52157,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Testament are an American thrash metal band from the San Francisco Bay Area with singer Chuck Billy. Dark Roots of Earth features drummer Gene Hoglan and reached the top twenty in America, their highest chart position. It includes \"Native Blood\", about Billy's Native American heritage."
+  },
+  {
+    "id": "gojira-l-enfant-sauvage",
+    "title": "L'Enfant Sauvage",
+    "artist": "Gojira",
+    "releaseDate": "2012",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gojira are a French metal band from Bayonne led by brothers Joe and Mario Duplantier. L'Enfant Sauvage, named after a famous story of a wild child found in the woods, has crushing, groove-heavy riffs and precise drumming. It was their first album for Roadrunner Records."
+  },
+  {
+    "id": "sabaton-carolus-rex",
+    "title": "Carolus Rex",
+    "artist": "Sabaton",
+    "releaseDate": "2012",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sabaton are a Swedish heavy metal band from Falun known for songs about wars and military history. Carolus Rex is a concept album about the rise and fall of the Swedish Empire, including King Charles XII. It was released in both English and Swedish versions."
   },
   {
     "id": "trivium-in-waves",
@@ -52869,6 +52899,26 @@ window.DJ_ALBUMS = [
     "history": "Korpiklaani are a Finnish folk metal band from Lahti whose music uses accordion and violin. Tales Along This Road has fast, cheerful songs inspired by Finnish folk music, many about drinking and nature. It includes \"Happy Little Boozer\"."
   },
   {
+    "id": "amon-amarth-with-oden-on-our-side",
+    "title": "With Oden on Our Side",
+    "artist": "Amon Amarth",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Amon Amarth are a Swedish melodic death metal band from Tumba known for songs about Vikings and Norse mythology. With Oden on Our Side has powerful riffs and battle-themed lyrics. It includes \"Cry of the Black Birds\" and helped grow their worldwide fan base."
+  },
+  {
+    "id": "deftones-saturday-night-wrist",
+    "title": "Saturday Night Wrist",
+    "artist": "Deftones",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Deftones are an American alternative metal band from Sacramento, California, led by singer Chino Moreno. Saturday Night Wrist was made during a difficult time for the band. It mixes heavy riffs with dreamy, shoegaze-like sounds and includes \"Hole in the Earth\"."
+  },
+  {
     "id": "bullet-for-my-valentine-the-poison",
     "title": "The Poison",
     "artist": "Bullet for My Valentine",
@@ -53037,6 +53087,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Riverside are a Polish progressive rock and metal band from Warsaw led by singer and bassist Mariusz Duda. Second Life Syndrome is the second part of their Reality Dream trilogy. It mixes heavy riffs with dreamy, atmospheric passages and long, emotional songs."
+  },
+  {
+    "id": "arch-enemy-doomsday-machine",
+    "title": "Doomsday Machine",
+    "artist": "Arch Enemy",
+    "releaseDate": "2005",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Arch Enemy are a Swedish melodic death metal band led by guitarist Michael Amott. Doomsday Machine, with singer Angela Gossow, has powerful growled vocals and melodic guitar solos. It includes \"Nemesis\", one of their most famous songs."
+  },
+  {
+    "id": "system-of-a-down-hypnotize",
+    "title": "Hypnotize",
+    "artist": "System of a Down",
+    "releaseDate": "2005",
+    "genre": "Metal",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "System of a Down are an American metal band from Los Angeles of Armenian heritage, led by singer Serj Tankian. Hypnotize was the second half of a double album released months after Mezmerize. It debuted at number one in America and includes \"Lonely Day\" and the title track."
   },
   {
     "id": "isis-panopticon",
@@ -53327,6 +53397,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Opeth are a Swedish progressive metal band from Stockholm led by Mikael Åkerfeldt. Damnation is a completely soft album, with no growls or heavy guitars, inspired by 1970s progressive rock, with Mellotron and gentle, sad melodies. It was recorded alongside the heavy album Deliverance and produced with Steven Wilson."
+  },
+  {
+    "id": "iron-maiden-dance-of-death",
+    "title": "Dance of Death",
+    "artist": "Iron Maiden",
+    "releaseDate": "2003",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Iron Maiden are an English heavy metal band from London. Dance of Death was their second album after singer Bruce Dickinson and guitarist Adrian Smith returned. It includes \"Rainmaker\" and \"Paschendale\", a long, dramatic song about a terrible battle of World War I."
   },
   {
     "id": "agalloch-the-mantle",
@@ -53789,6 +53869,36 @@ window.DJ_ALBUMS = [
     "history": "Apocalyptica are a Finnish band from Helsinki who play metal on cellos. They became famous for covering Metallica songs on four cellos. Cult was mostly made of their own compositions and includes \"Path\", showing that cellos could create heavy, dramatic metal music."
   },
   {
+    "id": "children-of-bodom-follow-the-reaper",
+    "title": "Follow the Reaper",
+    "artist": "Children of Bodom",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Children of Bodom were a Finnish metal band from Espoo led by guitarist and singer Alexi Laiho. Follow the Reaper mixes melodic death metal with fast guitar and keyboard solos inspired by classical music. It includes \"Everytime I Die\" and \"Hate Me!\"."
+  },
+  {
+    "id": "nightwish-wishmaster",
+    "title": "Wishmaster",
+    "artist": "Nightwish",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nightwish are a Finnish symphonic metal band from Kitee founded by keyboardist Tuomas Holopainen. Wishmaster features the operatic voice of singer Tarja Turunen and fantasy-themed lyrics. It reached number one in Finland and helped make them famous across Europe."
+  },
+  {
+    "id": "within-temptation-mother-earth",
+    "title": "Mother Earth",
+    "artist": "Within Temptation",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Within Temptation are a Dutch symphonic metal band led by singer Sharon den Adel. Mother Earth mixes heavy guitars with Celtic and folk melodies and nature-themed lyrics. It includes \"Ice Queen\", which became a hit in the Netherlands and Belgium."
+  },
+  {
     "id": "korn-issues",
     "title": "Issues",
     "artist": "Korn",
@@ -54119,6 +54229,16 @@ window.DJ_ALBUMS = [
     "history": "Sepultura are a Brazilian metal band from Belo Horizonte. Against was their first album with American singer Derrick Green, who replaced Max Cavalera. It mixes metal with hardcore punk and world music, and features guests including Japanese drum group Kodo."
   },
   {
+    "id": "death-the-sound-of-perseverance",
+    "title": "The Sound of Perseverance",
+    "artist": "Death",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Death were an American metal band from Florida led by guitarist and singer Chuck Schuldiner, a pioneer of death metal. The Sound of Perseverance, their last album, mixes technical death metal with progressive ideas. It ends with a cover of Judas Priest's \"Painkiller\"."
+  },
+  {
     "id": "deftones-around-the-fur",
     "title": "Around the Fur",
     "artist": "Deftones",
@@ -54257,6 +54377,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Megadeth are an American thrash metal band from Los Angeles led by Dave Mustaine. Cryptic Writings, recorded partly in Nashville, mixes fast thrash songs with catchier, more radio-friendly hard rock. It includes \"Trust\", which was nominated for a Grammy, and \"Almost Honest\"."
+  },
+  {
+    "id": "in-flames-whoracle",
+    "title": "Whoracle",
+    "artist": "In Flames",
+    "releaseDate": "1997",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "In Flames are a Swedish metal band from Gothenburg who helped create melodic death metal. Whoracle is a concept album about the decay of the modern world. Its twin guitar harmonies and catchy melodies helped spread the Gothenburg sound to metal fans around the world."
   },
   {
     "id": "type-o-negative-october-rust",
@@ -54637,6 +54767,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Almafuerte were an Argentine heavy metal band formed by Ricardo Iorio after Hermética split up. Mundo Guanaco, their debut album, mixes heavy metal with Argentine folk influences. Its lyrics about the countryside, national pride and ordinary people gave the band a devoted following."
+  },
+  {
+    "id": "blind-guardian-imaginations-from-the-other-side",
+    "title": "Imaginations from the Other Side",
+    "artist": "Blind Guardian",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Blind Guardian are a German power metal band from Krefeld led by singer Hansi Kürsch. Imaginations from the Other Side is about fantasy worlds and stories, including Arthurian legend and The Wizard of Oz. Its layered choirs and complex songs made it a power metal classic."
   },
   {
     "id": "korn-korn",
