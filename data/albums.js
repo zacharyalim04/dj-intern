@@ -18439,6 +18439,16 @@ window.DJ_ALBUMS = [
     "history": "Peaches & Herb were an American R&B duo led by Herb Fame with a changing lineup of singers as Peaches. 2 Hot!, produced by Freddie Perren, includes \"Shake Your Groove Thing\" and \"Reunited\", a love ballad that spent weeks at number one in the US."
   },
   {
+    "id": "a-taste-of-honey-a-taste-of-honey",
+    "title": "A Taste of Honey",
+    "artist": "A Taste of Honey",
+    "releaseDate": "1978",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "A Taste of Honey were an American disco and R&B band from Los Angeles, led by guitarist Janice-Marie Johnson and bassist Hazel Payne, both of whom sang. Their debut album includes \"Boogie Oogie Oogie\", a number-one hit that won them the Grammy Award for Best New Artist."
+  },
+  {
     "id": "ann-sexton-the-beginning",
     "title": "The Beginning",
     "artist": "Ann Sexton",
@@ -18507,6 +18517,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Slave were an American funk band from Dayton, Ohio, the same city as the Ohio Players, Zapp and Lakeside. Their debut album includes \"Slide\", a heavy, horn-filled funk jam that became a big R&B hit. The band was founded by Steve Washington, and its thick bass grooves inspired later funk and hip-hop."
+  },
+  {
+    "id": "the-floaters-floaters",
+    "title": "Floaters",
+    "artist": "The Floaters",
+    "releaseDate": "1977",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Floaters were an American soul vocal group from Detroit. Their debut album includes \"Float On\", an eleven-minute ballad in which each singer introduces himself with his star sign and describes the woman he wants. A shorter version became a number-one R&B hit and a hit in Britain."
   },
   {
     "id": "stevie-wonder-songs-in-the-key-of-life",
@@ -18859,6 +18879,16 @@ window.DJ_ALBUMS = [
     "history": "George McCrae was an American soul singer from Florida. The title track of Rock Your Baby was written by Harry Wayne Casey and Richard Finch, who soon formed KC and the Sunshine Band, and used an early drum machine. It reached number one in the US and UK and is often called one of the first disco hits."
   },
   {
+    "id": "blue-magic-blue-magic",
+    "title": "Blue Magic",
+    "artist": "Blue Magic",
+    "releaseDate": "1974",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Blue Magic were an American soul vocal group from Philadelphia, known for soft, silky harmonies and the high falsetto of lead singer Ted Mills. Their debut album includes \"Sideshow\", a dreamy ballad comparing a broken heart to a carnival show, which became a big hit. It is a classic of sweet Philadelphia soul."
+  },
+  {
     "id": "marvin-gaye-let-s-get-it-on",
     "title": "Let's Get It On",
     "artist": "Marvin Gaye",
@@ -18997,6 +19027,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Willie Hutch was an American singer, songwriter and producer for Motown who co-wrote the Jackson 5's \"I'll Be There\". The Mack is his soundtrack to a blaxploitation film about a pimp in Oakland. Its funky songs, like \"Brother's Gonna Work It Out\", were later sampled by many hip-hop producers."
+  },
+  {
+    "id": "bloodstone-natural-high",
+    "title": "Natural High",
+    "artist": "Bloodstone",
+    "releaseDate": "1973",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bloodstone were an American soul and funk band from Kansas City, Missouri, who first started as a doo-wop group. Natural High was recorded in England with producer Mike Vernon, and its title song, a slow, sweet falsetto ballad, became their biggest hit. The song was later sampled by many hip-hop artists."
   },
   {
     "id": "stevie-wonder-talking-book",
@@ -19309,6 +19349,26 @@ window.DJ_ALBUMS = [
     "history": "Jean Knight is an American singer from New Orleans. She recorded \"Mr. Big Stuff\" at Malaco Studios in Jackson, Mississippi, and the song was released by Stax. Its sassy lyrics, telling off a show-off man, and its funky, strutting beat made it a huge hit. The album of the same name followed in 1971."
   },
   {
+    "id": "the-persuaders-thin-line-between-love-and-hate",
+    "title": "Thin Line Between Love & Hate",
+    "artist": "The Persuaders",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Persuaders were an American soul vocal group from New York. Their debut album includes the title song, a dramatic warning about mistreating a loyal partner, which became a big hit on the R&B and pop charts. The song was later covered by the Pretenders and inspired the title of a 1996 film."
+  },
+  {
+    "id": "the-undisputed-truth-the-undisputed-truth",
+    "title": "The Undisputed Truth",
+    "artist": "The Undisputed Truth",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Undisputed Truth were an American soul group from Detroit, created by Motown producer Norman Whitfield as a vehicle for his psychedelic soul ideas. Their debut album includes \"Smiling Faces Sometimes\", a tense, eerie warning about false friends, which became a top-ten pop hit."
+  },
+  {
     "id": "minnie-riperton-come-to-my-garden",
     "title": "Come to My Garden",
     "artist": "Minnie Riperton",
@@ -19417,6 +19477,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Brook Benton was an American singer from South Carolina with a deep, smooth baritone, who had many hits in the late 1950s and early 1960s. Brook Benton Today was a comeback album and includes \"Rainy Night in Georgia\", a slow, moody song written by Tony Joe White, which became one of his biggest and most loved hits."
+  },
+  {
+    "id": "freda-payne-band-of-gold",
+    "title": "Band of Gold",
+    "artist": "Freda Payne",
+    "releaseDate": "1970",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Freda Payne is an American singer from Detroit who first worked as a jazz vocalist. Band of Gold was released by Invictus, the label of the former Motown songwriters Holland-Dozier-Holland. Its title song, about a marriage that was never fulfilled, became an international hit and reached number one in Britain."
   },
   {
     "id": "roberta-flack-first-take",
@@ -19537,6 +19607,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Clarence Carter is an American soul singer and guitarist from Alabama who has been blind since birth. This Is Clarence Carter was recorded at FAME Studios in Muscle Shoals with its famous session musicians. It includes \"Slip Away\", a slow, sad song about a secret love that became a big hit."
+  },
+  {
+    "id": "the-dells-there-is",
+    "title": "There Is",
+    "artist": "The Dells",
+    "releaseDate": "1968",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Dells were an American soul vocal group from Harvey, Illinois, near Chicago, who stayed together for more than five decades. There Is has rich, dramatic arrangements by Charles Stepney and the powerful lead vocals of Marvin Junior. Its title track and \"Stay in My Corner\" made it their breakthrough album."
+  },
+  {
+    "id": "the-intruders-cowboys-to-girls",
+    "title": "Cowboys to Girls",
+    "artist": "The Intruders",
+    "releaseDate": "1968",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Intruders were an American soul vocal group from Philadelphia, among the first acts produced by Kenny Gamble and Leon Huff. Cowboys to Girls includes the title song, a sweet, nostalgic song about growing up from playing cowboys to dating girls, which became a big hit and helped launch the Philadelphia soul sound."
   },
   {
     "id": "aretha-franklin-i-never-loved-a-man-the-way-i-love-you",
@@ -19687,6 +19777,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "William Bell is an American soul singer and songwriter from Memphis who was one of the first male singers signed to Stax Records. The Soul of a Bell was his debut album and includes \"Everybody Loves a Winner\", a slow, sad song about being left alone in hard times. He later co-wrote \"Born Under a Bad Sign\" for Albert King."
+  },
+  {
+    "id": "the-chambers-brothers-the-time-has-come",
+    "title": "The Time Has Come",
+    "artist": "The Chambers Brothers",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Chambers Brothers were an American band of brothers from Mississippi who began as a gospel group and moved into soul and psychedelic rock. The Time Has Come includes \"Time Has Come Today\", an eleven-minute psychedelic soul jam with ticking cowbell, echo effects and wild guitar, which became a hit in a shorter version."
   },
   {
     "id": "sam-and-dave-hold-on-i-m-comin",
