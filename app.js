@@ -10,7 +10,9 @@
     history: "djintern.history",   // [ { albumId, at, genre, popularity } ]
     extra:   "djintern.extra",     // albums found through web search: { id: album }
     filters: "djintern.filters",   // { genre, popularity }
-    covers:  "djintern.covers"     // { albumId: url | "" }
+    covers:  "djintern.covers",    // { albumId: url | "" }
+    taste:   "djintern.taste",     // Spotify Wrapped / export data: { artists, genres, songs, known, minutes, sources }
+    tasteOn: "djintern.tasteOn"    // use the taste profile on the dashboard
   };
 
   const load = (k, fallback) => {
@@ -24,7 +26,9 @@
     history: load(KEYS.history, []),
     extra: load(KEYS.extra, {}),
     filters: load(KEYS.filters, { genre: ANY, popularity: ANY }),
-    covers: load(KEYS.covers, {})
+    covers: load(KEYS.covers, {}),
+    taste: load(KEYS.taste, null),
+    tasteOn: load(KEYS.tasteOn, true)
   };
 
   const catalog = window.DJ_ALBUMS || [];
@@ -63,6 +67,7 @@
     document.querySelectorAll(".panel").forEach((p) => p.classList.toggle("active", p.id === name));
     if (name === "diary") renderDiary();
     if (name === "history") renderHistory();
+    if (name === "wrapped") renderWrapped();
   }
 
   // ---------- Cover art (iTunes Search, cached) ----------
@@ -116,6 +121,8 @@
             saveReview(album, review);
             drawStars();
             if (review.rating) stars.children[review.rating - 1].classList.add("pop");
+            if (review.rating >= 4) dogSay(pick(["noted. more like this coming up 📝", "ooh a " + review.rating + " ⭐ — learning that"]));
+            else if (review.rating && review.rating <= 2) dogSay("got it, less of that 🙅");
           }
         }, "★"));
       }
@@ -132,7 +139,7 @@
       review.liked = likeBox.checked;
       review.likedAt = review.liked ? new Date().toISOString() : null;
       saveReview(album, review);
-      if (review.liked) burst(likeLabel);
+      if (review.liked) { burst(likeLabel); dogSay(pick(["ok this one slaps 🐾", "saving that to the diary 📓", "great taste honestly", "told u 😌"])); }
     });
     const likeLabel = el("label", { class: "like" }, likeBox, el("span", { class: "heart", "aria-hidden": "true" }, "♥"), "Like");
 
@@ -161,7 +168,7 @@
   function burst(anchor) {
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const r = anchor.getBoundingClientRect();
-    const bits = ["♥", "♪", "♫", "★", "♥", "♬"];
+    const bits = ["♥", "●", "♪", "●", "♫", "♥"]; // hearts, notes and Dalmatian spots
     for (let i = 0; i < 14; i++) {
       const b = el("span", { class: "burst" }, bits[i % bits.length]);
       const angle = (Math.PI * 2 * i) / 14 + Math.random() * 0.4;
@@ -179,6 +186,7 @@
     review.updatedAt = new Date().toISOString();
     state.reviews[album.id] = review;
     save(KEYS.reviews, state.reviews);
+    syncToggle(); // likes and stars count as taste too
     // Albums found on the web aren't in the catalog: keep a copy so the diary can show them.
     if (!catalog.some((a) => a.id === album.id)) {
       state.extra[album.id] = album;
@@ -217,6 +225,10 @@
     let choices = pool.filter((a) => !shown.has(a.id) && a.id !== currentId); // never shown before
     if (!choices.length) choices = pool.filter((a) => a.id !== currentId);    // anything but the current one
     if (!choices.length) return currentId ? null : pool[0];                   // nothing else to offer
+    if (tasteActive()) {
+      const picked = Taste.pickWeighted(Taste.rank(choices, profile(), tasteCtx()));
+      if (picked) return picked.album;
+    }
     return choices[Math.floor(Math.random() * choices.length)];
   }
 
@@ -252,6 +264,7 @@
     }
 
     renderWeekly();
+    showWhy(album);
     const target = $("#rec-card");
     if (!album) {
       target.innerHTML = "";
@@ -267,6 +280,9 @@
     const btn = e.currentTarget;
     btn.classList.remove("spinning"); void btn.offsetWidth; btn.classList.add("spinning");
     showRecommendation(true);
+    dogFlip();
+    const title = $("#rec-card h3")?.textContent;
+    if (title) dogSay(pick([`now spinning: ${title} 💿`, `trust me on ${title}`, `ok put this on: ${title}`, `${title}. u can thank me later`]));
   });
 
   // ---------- Search ----------
@@ -486,6 +502,234 @@
     renderAlbumCard(album, $("#search-card"));
   }
 
+  // ---------- Pepper, the DJ Dalmatian ----------
+  function pick(list) { return list[Math.floor(Math.random() * list.length)]; }
+  function dogSay(text) {
+    const b = $("#dog-says");
+    b.textContent = text;
+    b.classList.remove("pop-in"); void b.offsetWidth; b.classList.add("pop-in");
+  }
+  function dogFlip() {
+    const dog = $("#dog");
+    dog.classList.remove("flip"); void dog.getBoundingClientRect(); dog.classList.add("flip");
+  }
+  $("#dog").addEventListener("animationend", (e) => { if (e.animationName === "backflip") $("#dog").classList.remove("flip"); });
+  $("#dog").addEventListener("click", () => {
+    dogFlip();
+    dogSay(pick(["backflip off the decks 🐾", "hey we're outside can u let us in", "u should upload ur Wrapped 👀", "no requests. ok fine one request", "this mix is for the girlies 💕", "spots: 47. bangers: infinite"]));
+  });
+
+  // ---------- Taste: Spotify Wrapped ----------
+  const Taste = window.DJTaste;
+  const tasteCtx = () => ({
+    catalog, bins, reviews: state.reviews, findAlbum,
+    shown: new Set(state.history.map((h) => h.albumId)),
+    rated: new Set(Object.entries(state.reviews).filter(([, r]) => r.rating || r.liked).map(([id]) => id))
+  });
+  const hasTaste = () => !!(state.taste && (state.taste.artists.length || state.taste.genres.length));
+  const hasSignal = () => hasTaste() || Object.values(state.reviews).some((r) => r.liked || r.rating);
+  const tasteActive = () => hasSignal() && state.tasteOn;
+  const profile = () => Taste.buildProfile(state.taste, tasteCtx());
+
+  const toggle = $("#taste-toggle");
+  function syncToggle() {
+    $("#taste-toggle-wrap").hidden = !hasSignal();
+    toggle.checked = !!state.tasteOn;
+  }
+  toggle.addEventListener("change", () => {
+    state.tasteOn = toggle.checked;
+    save(KEYS.tasteOn, state.tasteOn);
+    showWhy(findAlbum(state.current[filterKey()]));
+    dogSay(state.tasteOn ? "tuned to ur taste 🎛️" : "ok, going rogue. pure random 🎲");
+  });
+  function showWhy(album) {
+    const why = $("#rec-why");
+    if (!album || !tasteActive() || !catalog.includes(album)) { why.hidden = true; return; }
+    const r = Taste.score(album, profile(), { ...tasteCtx(), shown: new Set(), rated: new Set() });
+    why.hidden = !r.why.length;
+    why.textContent = "Picked for you: " + r.why.join(" · ");
+  }
+
+  function saveTaste(add, source) {
+    state.taste = Taste.mergeRaw(state.taste, add, source);
+    save(KEYS.taste, state.taste);
+    if (!load(KEYS.tasteOn, null)) { state.tasteOn = true; save(KEYS.tasteOn, true); }
+    syncToggle();
+    renderWrapped();
+  }
+  function setStatus(text) {
+    const s = $("#wrapped-status");
+    s.hidden = !text;
+    s.textContent = text || "";
+  }
+
+  // Screenshots: read the text on the phone with Tesseract (loaded only when needed).
+  let tesseractLoading = null;
+  function loadTesseract() {
+    if (window.Tesseract) return Promise.resolve(window.Tesseract);
+    tesseractLoading ||= new Promise((resolve, reject) => {
+      const s = document.createElement("script");
+      s.src = "https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js";
+      s.onload = () => resolve(window.Tesseract);
+      s.onerror = () => { tesseractLoading = null; reject(new Error("Couldn't load the text reader. Check your connection and try again.")); };
+      document.head.append(s);
+    });
+    return tesseractLoading;
+  }
+  // Wrapped cards are bold colors with light or dark text. Make them black-on-white and bigger so OCR reads them well.
+  function prepareImage(file) {
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      img.onload = () => {
+        const scale = Math.min(2.5, Math.max(1, 1400 / img.width));
+        const c = document.createElement("canvas");
+        c.width = Math.round(img.width * scale); c.height = Math.round(img.height * scale);
+        const g = c.getContext("2d");
+        g.drawImage(img, 0, 0, c.width, c.height);
+        const d = g.getImageData(0, 0, c.width, c.height), px = d.data;
+        let sum = 0;
+        for (let i = 0; i < px.length; i += 4) sum += 0.299 * px[i] + 0.587 * px[i + 1] + 0.114 * px[i + 2];
+        const invert = sum / (px.length / 4) < 128;
+        for (let i = 0; i < px.length; i += 4) {
+          let y = 0.299 * px[i] + 0.587 * px[i + 1] + 0.114 * px[i + 2];
+          if (invert) y = 255 - y;
+          y = Math.max(0, Math.min(255, (y - 128) * 1.6 + 128));
+          px[i] = px[i + 1] = px[i + 2] = y;
+        }
+        g.putImageData(d, 0, 0);
+        URL.revokeObjectURL(img.src);
+        resolve(c);
+      };
+      img.onerror = () => reject(new Error("That file isn't an image I can open."));
+      img.src = URL.createObjectURL(file);
+    });
+  }
+  let lastOcrText = "";
+  $("#wrapped-images").addEventListener("change", async (e) => {
+    const files = [...e.target.files];
+    e.target.value = "";
+    if (!files.length) return;
+    try {
+      setStatus("Loading the text reader…");
+      const T = await loadTesseract();
+      const worker = await T.createWorker("eng");
+      const texts = [];
+      for (let i = 0; i < files.length; i++) {
+        setStatus(`Reading screenshot ${i + 1} of ${files.length}…`);
+        const canvas = await prepareImage(files[i]);
+        const { data } = await worker.recognize(canvas);
+        texts.push(Taste.columnize(data.words) || data.text);
+      }
+      await worker.terminate();
+      lastOcrText = texts.join("\n\n");
+      const found = Taste.parseWrappedText(lastOcrText, catalog);
+      saveTaste(found, "Wrapped screenshots");
+      const bits = [];
+      if (found.artists.length) bits.push(`${found.artists.length} artist${found.artists.length > 1 ? "s" : ""}`);
+      if (found.genres.length) bits.push(`${found.genres.length} genre${found.genres.length > 1 ? "s" : ""}`);
+      if (found.minutes) bits.push(`${found.minutes.toLocaleString()} minutes`);
+      setStatus(bits.length ? `Found ${bits.join(", ")}. Check the list below and fix anything I misread.` : "I couldn't find artists or genres in that one. Try the Top Artists or summary card, or add them by hand below.");
+      dogSay(bits.length ? "ooh ok i see u 👀 picks are ready" : "hmm that screenshot was tricky 🤔");
+    } catch (err) {
+      setStatus(err.message || "Something went wrong reading that screenshot.");
+    }
+  });
+
+  // Data export: StreamingHistory*.json or Streaming_History_Audio_*.json from Spotify.
+  $("#wrapped-json").addEventListener("change", async (e) => {
+    const files = [...e.target.files];
+    e.target.value = "";
+    if (!files.length) return;
+    try {
+      setStatus("Reading your listening history…");
+      const parsed = [];
+      for (const f of files) {
+        try { parsed.push(JSON.parse(await f.text())); } catch { /* skip files that aren't JSON */ }
+      }
+      const found = Taste.parseSpotifyJson(parsed);
+      if (!found.plays) {
+        setStatus("Those files don't look like Spotify streaming history. Look for StreamingHistory_music or Streaming_History_Audio files in your Spotify download.");
+        return;
+      }
+      saveTaste(found, "Spotify data export");
+      setStatus(`Read ${found.plays.toLocaleString()} plays (${found.minutes.toLocaleString()} minutes) across ${found.artists.length} top artists.`);
+      dogSay("ok wow u really listen to music huh 🎧");
+    } catch (err) {
+      setStatus(err.message || "Something went wrong reading those files.");
+    }
+  });
+
+  function renderWrapped() {
+    const box = $("#wrapped-profile"), picksBox = $("#wrapped-picks");
+    box.innerHTML = ""; picksBox.innerHTML = "";
+    const raw = state.taste || Taste.emptyRaw();
+    const p = profile();
+
+    const artistTags = el("div", { class: "tag-list" });
+    raw.artists.forEach((a) => artistTags.append(el("span", { class: "tag" + (catalog.some((al) => Taste.splitArtists(al.artist).some((n) => Taste.norm(n) === Taste.norm(a.name))) ? "" : " missing"), title: "" },
+      a.name, el("button", { type: "button", "aria-label": `Remove ${a.name}`, onclick: () => { raw.artists = raw.artists.filter((x) => x !== a); state.taste = raw; save(KEYS.taste, raw); syncToggle(); renderWrapped(); } }, "×"))));
+    const genreTags = el("div", { class: "tag-list" });
+    raw.genres.forEach((g) => genreTags.append(el("span", { class: "tag genre" }, g + (Taste.mapGenre(g) ? ` → ${Taste.mapGenre(g)}` : ""),
+      el("button", { type: "button", "aria-label": `Remove ${g}`, onclick: () => { raw.genres = raw.genres.filter((x) => x !== g); state.taste = raw; save(KEYS.taste, raw); syncToggle(); renderWrapped(); } }, "×"))));
+
+    const addInput = (placeholder, onAdd) => {
+      const input = el("input", { type: "text", placeholder });
+      const add = () => { const v = input.value.trim(); if (v) { onAdd(v); input.value = ""; } };
+      input.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); add(); } });
+      return el("div", { class: "add-row" }, input, el("button", { type: "button", class: "btn-ghost", onclick: add }, "Add"));
+    };
+
+    const genreBars = el("div", { class: "bar-list" });
+    Object.entries(p.genreW).filter(([, w]) => w > 0).sort((a, b) => b[1] - a[1]).slice(0, 6).forEach(([g, w]) =>
+      genreBars.append(el("div", { class: "bar" }, el("span", {}, g), el("i", { style: `width:${Math.round(w * 100)}%` }), el("span", {}, `${Math.round(w * 100)}%`))));
+
+    const popLabel = p.popTarget == null ? "—" : bins[Math.round(p.popTarget)]?.label || "—";
+    const era = p.yearTarget == null ? "—" : `${Math.floor(p.yearTarget / 10) * 10}s`;
+    const liked = Object.values(state.reviews).filter((r) => r.liked || r.rating).length;
+
+    box.append(el("div", { class: "profile" },
+      el("h3", {}, hasTaste() ? "Your taste, decoded" : "No Wrapped yet"),
+      el("p", { class: "hint" }, hasTaste()
+        ? `From ${raw.sources.join(" + ")}${liked ? ` and ${liked} album${liked > 1 ? "s" : ""} you've rated or liked here` : ""}. Every like and star keeps teaching it.`
+        : "Upload a screenshot or your data export above, or just type in your top artists and genres."),
+      el("div", { class: "stat-row" },
+        el("div", { class: "stat" }, el("b", {}, raw.minutes ? raw.minutes.toLocaleString() : "—"), el("span", {}, "minutes listened")),
+        el("div", { class: "stat" }, el("b", {}, popLabel), el("span", {}, "popularity sweet spot")),
+        el("div", { class: "stat" }, el("b", {}, era), el("span", {}, "your era"))
+      ),
+      el("p", { class: "sub-label" }, "Top artists"), artistTags,
+      addInput("Add an artist", (v) => saveTaste({ artists: [{ name: v, rank: raw.artists.length + 1 }] }, "added by hand")),
+      el("p", { class: "sub-label" }, "Top genres"), genreTags,
+      addInput("Add a genre, e.g. bedroom pop", (v) => saveTaste({ genres: [v] }, "added by hand")),
+      genreBars.children.length ? el("p", { class: "sub-label" }, "Taste map") : null,
+      genreBars.children.length ? genreBars : null,
+      lastOcrText ? el("details", {}, el("summary", { class: "sub-label" }, "What I read from your screenshots"), el("div", { class: "ocr-text" }, lastOcrText)) : null,
+      hasTaste() ? el("button", { type: "button", class: "btn-ghost", onclick: () => {
+        if (!confirm("Clear your Wrapped data from this device?")) return;
+        state.taste = null; localStorage.removeItem(KEYS.taste); lastOcrText = ""; syncToggle(); setStatus(""); renderWrapped();
+      } }, "Clear Wrapped data") : null
+    ));
+
+    if (!hasSignal()) return;
+    // Top picks: best-scoring albums, at most two per artist so it stays varied.
+    const ranked = Taste.rank(catalog, p, tasteCtx());
+    const perArtist = {}, picks = [];
+    for (const r of ranked) {
+      const k = Taste.norm(r.album.artist);
+      if ((perArtist[k] = (perArtist[k] || 0) + 1) > 2) continue;
+      picks.push(r);
+      if (picks.length === 10) break;
+    }
+    const list = el("div", { class: "list" });
+    picks.forEach((r) => list.append(el("div", { class: "row", onclick: () => openInSearch(r.album) },
+      el("div", { class: "row-title" }, `${r.album.title} — ${r.album.artist}`),
+      el("div", { class: "row-sub" }, `${r.album.genre} · ${binFor(r.album.popularity)?.label || ""} · ${year(r.album)}`),
+      r.why.length ? el("span", { class: "pick-why" }, "↳ " + r.why.join(" · ")) : null
+    )));
+    picksBox.append(el("div", { class: "picks" }, el("h3", {}, "Your top 10 picks"), list));
+  }
+
   // ---------- Start ----------
+  syncToggle();
   showRecommendation(false);
 })();
