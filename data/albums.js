@@ -16249,6 +16249,16 @@ window.DJ_ALBUMS = [
     "history": "The Bad Plus were a piano trio from Minnesota who mixed jazz with rock energy. These Are the Vistas, their major-label debut, includes covers of Nirvana's \"Smells Like Teen Spirit\" and Aphex Twin's \"Flim\". Its loud, playful style made it popular with listeners outside jazz."
   },
   {
+    "id": "the-rh-factor-hard-groove",
+    "title": "Hard Groove",
+    "artist": "The RH Factor",
+    "releaseDate": "2003",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The RH Factor was a project led by trumpeter Roy Hargrove that mixed jazz with hip-hop, funk and neo-soul. Hard Groove features guest singers including Erykah Badu, D'Angelo and Common. It brought jazz playing into the world of the Soulquarians and modern R&B."
+  },
+  {
     "id": "norah-jones-come-away-with-me",
     "title": "Come Away with Me",
     "artist": "Norah Jones",
@@ -16369,6 +16379,16 @@ window.DJ_ALBUMS = [
     "history": "Cassandra Wilson is a singer from Jackson, Mississippi, known for her deep, smoky contralto. Her first album for Blue Note, produced by Craig Street, mixes jazz with blues, folk and rock covers, including songs by Robert Johnson, Joni Mitchell and Van Morrison. It set a new, earthy direction for jazz singing."
   },
   {
+    "id": "joshua-redman-wish",
+    "title": "Wish",
+    "artist": "Joshua Redman",
+    "releaseDate": "1993",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joshua Redman is an American tenor saxophonist and son of jazz saxophonist Dewey Redman, who chose music over law school at Yale. Wish was recorded with guitarist Pat Metheny, bassist Charlie Haden and drummer Billy Higgins. It mixes jazz standards with covers of Eric Clapton and Stevie Wonder songs."
+  },
+  {
     "id": "kenny-g-breathless",
     "title": "Breathless",
     "artist": "Kenny G",
@@ -16417,6 +16437,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Bobby McFerrin is a singer from New York known for using only his voice, layering sounds of instruments and percussion. Simple Pleasures includes \"Don't Worry, Be Happy\", which became the first a cappella song to top the US chart and won Grammys for Song and Record of the Year."
+  },
+  {
+    "id": "michael-brecker-michael-brecker",
+    "title": "Michael Brecker",
+    "artist": "Michael Brecker",
+    "releaseDate": "1987",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Michael Brecker was an American tenor saxophonist who played on hundreds of pop and rock records and with his brother Randy in the Brecker Brothers. This was his first album under his own name, made at age 38 with guitarist Pat Metheny, bassist Charlie Haden and drummer Jack DeJohnette."
   },
   {
     "id": "hailu-mergia-hailu-mergia-and-his-classical-instrument",
@@ -16479,6 +16509,16 @@ window.DJ_ALBUMS = [
     "history": "Betty Carter was a singer known for her daring improvisation and for discovering young musicians. This live double album, recorded in San Francisco, shows her stretching and reshaping songs with her trio. Her version of \"Sounds (Movin' On)\" lasts over 25 minutes, and many critics call it her best record."
   },
   {
+    "id": "jack-dejohnette-special-edition",
+    "title": "Special Edition",
+    "artist": "Jack DeJohnette",
+    "releaseDate": "1980",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jack DeJohnette is an American drummer who played with Miles Davis and Keith Jarrett. Special Edition was the debut of his band with saxophonists David Murray and Arthur Blythe. It mixes free jazz energy with tributes to John Coltrane and Eric Dolphy, and was released on ECM."
+  },
+  {
     "id": "spyro-gyra-morning-dance",
     "title": "Morning Dance",
     "artist": "Spyro Gyra",
@@ -16499,6 +16539,16 @@ window.DJ_ALBUMS = [
     "history": "Azymuth are a Brazilian trio of keyboardist José Roberto Bertrami, bassist Alex Malheiros and drummer Ivan Conti. Light as a Feather mixes samba with jazz-funk and spacey synths. Its track \"Jazz Carnival\" became a hit in British clubs, and they remain favorites of DJs."
   },
   {
+    "id": "the-crusaders-street-life",
+    "title": "Street Life",
+    "artist": "The Crusaders",
+    "releaseDate": "1979",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Crusaders were a band from Houston, Texas, led by keyboardist Joe Sample and saxophonist Wilton Felder, who mixed jazz, funk and soul. The title track of Street Life, sung by Randy Crawford, became a worldwide hit and was later used in the film Jackie Brown."
+  },
+  {
     "id": "sun-ra-lanquidity",
     "title": "Lanquidity",
     "artist": "Sun Ra",
@@ -16517,6 +16567,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "My Song was recorded by Keith Jarrett's European quartet with Norwegian saxophonist Jan Garbarek. Released on ECM, the German label known for its clean, spacious sound, it features gentle, folk-like melodies. Its warm title track is one of Jarrett's most-loved recordings."
+  },
+  {
+    "id": "woody-shaw-rosewood",
+    "title": "Rosewood",
+    "artist": "Woody Shaw",
+    "releaseDate": "1978",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Woody Shaw was an American trumpeter known for his advanced harmonies and powerful playing, who worked with Horace Silver and Art Blakey. Rosewood, his first album for Columbia Records, is a big, ambitious post-bop record. It earned him Grammy nominations and was named album of the year by DownBeat readers."
   },
   {
     "id": "weather-report-heavy-weather",
@@ -16619,6 +16679,16 @@ window.DJ_ALBUMS = [
     "history": "Ryo Fukui was a jazz pianist from Hokkaido, Japan, who taught himself to play in his twenties. His debut, Scenery, is a trio album of standards played with lyrical, flowing piano. It was little known outside Japan for decades, but online sharing made it a cult favorite with young listeners."
   },
   {
+    "id": "gato-barbieri-caliente",
+    "title": "Caliente!",
+    "artist": "Gato Barbieri",
+    "releaseDate": "1976",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gato Barbieri was an Argentine tenor saxophonist known for his fiery, screaming tone and his black fedora. Caliente!, produced by Herb Alpert, mixes jazz with Latin rhythms and smooth pop. It includes his famous version of Carlos Santana's \"Europa\"."
+  },
+  {
     "id": "keith-jarrett-the-koln-concert",
     "title": "The Köln Concert",
     "artist": "Keith Jarrett",
@@ -16657,6 +16727,26 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Donald Byrd was a jazz trumpeter from Detroit who played hard bop with Art Blakey and others. Places and Spaces, produced by the Mizell Brothers, mixes jazz with funk and soul, including \"(Fallin' Like) Dominoes.\" Its songs were later widely sampled in hip-hop."
+  },
+  {
+    "id": "john-abercrombie-timeless",
+    "title": "Timeless",
+    "artist": "John Abercrombie",
+    "releaseDate": "1975",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "John Abercrombie was an American jazz guitarist known for his flowing, atmospheric playing. Timeless, his first album as a leader on ECM Records, is a trio with keyboardist Jan Hammer and drummer Jack DeJohnette. It mixes jazz-rock energy with calm, spacious pieces."
+  },
+  {
+    "id": "ralph-towner-solstice",
+    "title": "Solstice",
+    "artist": "Ralph Towner",
+    "releaseDate": "1975",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ralph Towner is an American guitarist and pianist, a member of the band Oregon, known for playing jazz on 12-string and classical guitars. Solstice, recorded for ECM with saxophonist Jan Garbarek, bassist Eberhard Weber and drummer Jon Christensen, is a calm, wintry album."
   },
   {
     "id": "idris-muhammad-promise-of-the-sun",
@@ -16757,6 +16847,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Eumir Deodato is a Brazilian pianist and arranger. Prelude, released on CTI, includes a jazz-funk version of Richard Strauss's \"Also sprach Zarathustra\", famous from the film 2001: A Space Odyssey. It became a surprise top 10 hit in the US and won a Grammy."
+  },
+  {
+    "id": "gary-burton-and-chick-corea-crystal-silence",
+    "title": "Crystal Silence",
+    "artist": "Gary Burton & Chick Corea",
+    "releaseDate": "1973",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Crystal Silence is a duo album by vibraphonist Gary Burton and pianist Chick Corea, recorded for ECM in Oslo. With no bass or drums, the two instruments ring and float together in quiet, delicate pieces. The duo played together for decades afterwards and won several Grammys."
   },
   {
     "id": "mulatu-astatke-mulatu-of-ethiopia",
@@ -17007,6 +17107,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "John McLaughlin is an English guitarist who soon joined Miles Davis and later led the Mahavishnu Orchestra. Extrapolation, his debut, recorded in London with saxophonist John Surman, mixes fast, complex guitar lines with jazz in unusual time signatures. It showed his remarkable speed and inventive style."
+  },
+  {
+    "id": "charles-earland-black-talk",
+    "title": "Black Talk!",
+    "artist": "Charles Earland",
+    "releaseDate": "1969",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Charles Earland was an American organist from Philadelphia, nicknamed The Mighty Burner, who played funky soul-jazz on the Hammond B-3. Black Talk!, released by Prestige, includes long, groovy versions of pop songs like \"Aquarius\" and \"More Today Than Yesterday\". It was a big seller."
   },
   {
     "id": "louis-armstrong-what-a-wonderful-world",
@@ -17619,6 +17729,16 @@ window.DJ_ALBUMS = [
     "history": "Johnny Hartman was a baritone singer famous for his album with John Coltrane. On this record for Impulse!, he sings ballads and standards with musicians such as guitarist Kenny Burrell and pianist Hank Jones. His smooth, deep voice made him a favorite of jazz ballad fans."
   },
   {
+    "id": "booker-ervin-the-freedom-book",
+    "title": "The Freedom Book",
+    "artist": "Booker Ervin",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Booker Ervin was an American tenor saxophonist from Texas who played with Charles Mingus, known for his big, searing tone. The Freedom Book, with pianist Jaki Byard, bassist Richard Davis and drummer Alan Dawson, is a bold album of hard bop that pushes toward freer playing."
+  },
+  {
     "id": "bill-evans-trio-waltz-for-debby",
     "title": "Waltz for Debby",
     "artist": "Bill Evans Trio",
@@ -17809,6 +17929,16 @@ window.DJ_ALBUMS = [
     "history": "Jack McDuff was an organist from Illinois who led groups that included young guitarists like George Benson. The Honeydripper, with saxophonist Jimmy Forrest and guitarist Grant Green, is relaxed, bluesy soul jazz. Its title track and swinging grooves made it a favorite of organ jazz fans."
   },
   {
+    "id": "ike-quebec-blue-and-sentimental",
+    "title": "Blue & Sentimental",
+    "artist": "Ike Quebec",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ike Quebec was an American tenor saxophonist who also worked as a talent scout for Blue Note Records, bringing in Thelonious Monk and Bud Powell. Blue & Sentimental is a warm, romantic record of ballads and blues, with guitarist Grant Green. Quebec died just two years later."
+  },
+  {
     "id": "miles-davis-sketches-of-spain",
     "title": "Sketches of Spain",
     "artist": "Miles Davis",
@@ -17919,6 +18049,16 @@ window.DJ_ALBUMS = [
     "history": "Tina Brooks was a tenor saxophonist from North Carolina whose warm, sad tone made him a favorite among musicians. True Blue, with Freddie Hubbard, was the only album of his released during his lifetime, as Blue Note shelved his other sessions. He died of drug-related illness at 42, and the album later gained a cult following."
   },
   {
+    "id": "gene-ammons-boss-tenor",
+    "title": "Boss Tenor",
+    "artist": "Gene Ammons",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gene Ammons was an American tenor saxophonist from Chicago known as Jug, famous for his big, warm sound. Boss Tenor is a relaxed soul-jazz record with conga player Ray Barretto, mixing blues, ballads and Latin rhythms. It is one of his best-loved albums on Prestige."
+  },
+  {
     "id": "the-dave-brubeck-quartet-time-out",
     "title": "Time Out",
     "artist": "The Dave Brubeck Quartet",
@@ -18027,6 +18167,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Dinah Washington was a singer from Alabama who could sing jazz, blues, gospel and pop. The title track of this album, a Mexican song with English lyrics, was a big crossover hit and won a Grammy. It is one of her best-selling albums."
+  },
+  {
+    "id": "curtis-fuller-blues-ette",
+    "title": "Blues-ette",
+    "artist": "Curtis Fuller",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Curtis Fuller was an American trombonist from Detroit who grew up in an orphanage and later played with John Coltrane on Blue Train. Blues-ette, with saxophonist Benny Golson and pianist Tommy Flanagan, is a relaxed hard bop album. Its title track became a jazz standard."
   },
   {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
@@ -18197,6 +18347,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ben Webster was a tenor saxophonist famous for his breathy, warm tone on ballads. He played with Duke Ellington's orchestra in the early 1940s. Soulville, with pianist Oscar Peterson, is mostly slow blues and ballads, and it shows his tender, whispering sound."
+  },
+  {
+    "id": "red-garland-groovy",
+    "title": "Groovy",
+    "artist": "Red Garland",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Red Garland was an American pianist from Dallas, best known as the pianist in Miles Davis's first great quintet with John Coltrane. Groovy is a trio album with bassist Paul Chambers and drummer Art Taylor, full of relaxed, bluesy swing and his famous block-chord style. \"C-Jam Blues\" opens it."
+  },
+  {
+    "id": "paul-chambers-bass-on-top",
+    "title": "Bass on Top",
+    "artist": "Paul Chambers",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Paul Chambers was an American bassist from Pittsburgh who played on many classic records, including Miles Davis's Kind of Blue. On Bass on Top, released by Blue Note, the bass leads the melodies instead of staying in the background. Guitarist Kenny Burrell and pianist Hank Jones play with him."
+  },
+  {
+    "id": "tommy-flanagan-overseas",
+    "title": "Overseas",
+    "artist": "Tommy Flanagan",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tommy Flanagan was an American pianist from Detroit known for his elegant, tasteful playing, who later accompanied Ella Fitzgerald for years. Overseas was recorded in Stockholm with bassist Wilbur Little and drummer Elvin Jones while on tour with J.J. Johnson. It is a classic piano trio record."
   },
   {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
