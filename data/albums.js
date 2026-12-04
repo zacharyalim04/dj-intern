@@ -269,6 +269,16 @@ window.DJ_ALBUMS = [
     "history": "Drug Church are a band from Albany, New York, led by Patrick Kindlon, known for sarcastic, funny lyrics about everyday life. Hygiene mixes hardcore punk with catchy 1990s alternative rock. It includes \"Million Miles of Fun\" and \"Detective Lieutenant.\""
   },
   {
+    "id": "the-linda-lindas-growing-up",
+    "title": "Growing Up",
+    "artist": "The Linda Lindas",
+    "releaseDate": "2022",
+    "genre": "Rock",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Linda Lindas are a punk band from Los Angeles of teenage girls and their friends. They became famous when their song \"Racist, Sexist Boy\", performed at a library, went viral. Their debut on Epitaph is catchy, energetic punk-pop about growing up and friendship."
+  },
+  {
     "id": "amyl-and-the-sniffers-comfort-to-me",
     "title": "Comfort to Me",
     "artist": "Amyl and the Sniffers",
@@ -317,6 +327,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Fiddlehead are a band from Boston led by Pat Flynn, formerly the singer of hardcore band Have Heart, who is also a history teacher. Between the Richness is emotional post-hardcore about grief after his father's death. Critics called it one of the best rock albums of the year."
+  },
+  {
+    "id": "maneskin-teatro-d-ira-vol-i",
+    "title": "Teatro d'ira: Vol. I",
+    "artist": "Måneskin",
+    "releaseDate": "2021",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Måneskin are a band from Rome who became famous on the Italian X Factor. Teatro d'ira includes \"Zitti e buoni\", which won the Sanremo Music Festival and the 2021 Eurovision Song Contest. Their glam rock style made them internationally famous."
   },
   {
     "id": "the-strokes-the-new-abnormal",
@@ -499,6 +519,26 @@ window.DJ_ALBUMS = [
     "history": "Parquet Courts were Texans living in Brooklyn who played fast, wordy punk rock. Light Up Gold was first released on their own small label and spread through word of mouth, then reissued more widely. \"Stoned and Starving\" became a favorite."
   },
   {
+    "id": "gary-clark-jr-blak-and-blu",
+    "title": "Blak and Blu",
+    "artist": "Gary Clark Jr.",
+    "releaseDate": "2012",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gary Clark Jr. is a guitarist and singer from Austin, Texas. His major-label debut mixes blues with rock, soul, hip-hop and R&B. Songs like \"Bright Lights\" showed his powerful guitar playing, and he became one of the leading young blues guitarists."
+  },
+  {
+    "id": "alabama-shakes-boys-and-girls",
+    "title": "Boys & Girls",
+    "artist": "Alabama Shakes",
+    "releaseDate": "2012",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alabama Shakes were a band from Athens, Alabama, led by singer and guitarist Brittany Howard. Their debut is raw, soulful rock and roll. \"Hold On\" became a hit, and Howard's powerful voice was praised widely. It was nominated for three Grammys."
+  },
+  {
     "id": "the-black-keys-el-camino",
     "title": "El Camino",
     "artist": "The Black Keys",
@@ -649,6 +689,16 @@ window.DJ_ALBUMS = [
     "history": "Fall Out Boy formed in the Chicago suburbs from the hardcore punk scene. Bassist Pete Wentz wrote most of the lyrics, with long, witty song titles, while Patrick Stump wrote the melodies. From Under the Cork Tree, named after a line in the children's book The Story of Ferdinand, includes \"Sugar, We're Goin Down\" and made them stars."
   },
   {
+    "id": "wolfmother-wolfmother",
+    "title": "Wolfmother",
+    "artist": "Wolfmother",
+    "releaseDate": "2005",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wolfmother are a band from Sydney, Australia, led by Andrew Stockdale. Their debut brings back the heavy, riff-based rock of Led Zeppelin and Black Sabbath. \"Woman\" won a Grammy, and \"Joker & the Thief\" became a popular sports and film song."
+  },
+  {
     "id": "green-day-american-idiot",
     "title": "American Idiot",
     "artist": "Green Day",
@@ -697,6 +747,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Mars Volta were formed by Cedric Bixler-Zavala and Omar Rodríguez-López after At the Drive-In split. Their debut, produced by Rick Rubin, is a concept album about a man who falls into a coma after an overdose. Inspired by their late friend Julio Venegas, it mixes progressive rock, salsa and punk."
+  },
+  {
+    "id": "jet-get-born",
+    "title": "Get Born",
+    "artist": "Jet",
+    "releaseDate": "2003",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jet were a band from Melbourne, Australia, inspired by 60s and 70s rock. Their debut includes \"Are You Gonna Be My Girl\", with a riff often compared to Iggy Pop's \"Lust for Life\". It was used in an iPod advert and became a worldwide hit."
   },
   {
     "id": "queens-of-the-stone-age-songs-for-the-deaf",
@@ -769,6 +829,16 @@ window.DJ_ALBUMS = [
     "history": "Taking Back Sunday are a band from Long Island. Their debut album mixes emo and pop-punk with dramatic dual vocals and bitter lyrics about friendship and betrayal, including a famous feud with the band Brand New. Songs like \"Cute Without the 'E' (Cut from the Team)\" became emo classics."
   },
   {
+    "id": "audioslave-audioslave",
+    "title": "Audioslave",
+    "artist": "Audioslave",
+    "releaseDate": "2002",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Audioslave were a supergroup of Soundgarden singer Chris Cornell with guitarist Tom Morello, bassist Tim Commerford and drummer Brad Wilk of Rage Against the Machine. Their debut includes \"Like a Stone\" and \"Cochise\". It went triple platinum."
+  },
+  {
     "id": "the-white-stripes-white-blood-cells",
     "title": "White Blood Cells",
     "artist": "The White Stripes",
@@ -799,6 +869,16 @@ window.DJ_ALBUMS = [
     "history": "Jimmy Eat World are a band from Mesa, Arizona. Bleed American was briefly retitled after the September 11 attacks. It includes \"The Middle\", an encouraging song about not fitting in, which became a big hit. It helped bring emo music into the mainstream."
   },
   {
+    "id": "nickelback-silver-side-up",
+    "title": "Silver Side Up",
+    "artist": "Nickelback",
+    "releaseDate": "2001",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Nickelback are a band from Hanna, Alberta, Canada, led by Chad Kroeger. Silver Side Up includes \"How You Remind Me\", which was the most played song on US radio in 2002. The album sold millions, and the band became one of the most successful, and most mocked, rock bands of the 2000s."
+  },
+  {
     "id": "coldplay-parachutes",
     "title": "Parachutes",
     "artist": "Coldplay",
@@ -817,6 +897,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "At the Drive-In were a band from El Paso, Texas, famous for their wild, energetic live shows and Cedric Bixler-Zavala's Afro. Relationship of Command, produced by Ross Robinson, includes \"One Armed Scissor\". The band split shortly after it came out, and members formed the Mars Volta and Sparta."
+  },
+  {
+    "id": "3-doors-down-the-better-life",
+    "title": "The Better Life",
+    "artist": "3 Doors Down",
+    "releaseDate": "2000",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "3 Doors Down are a band from Escatawpa, Mississippi. Their debut includes \"Kryptonite\", written by singer Brad Arnold when he was 15, which became a big hit. It also includes \"Loser\" and \"Be Like That\", and the album sold millions."
   },
   {
     "id": "red-hot-chili-peppers-californication",
@@ -847,6 +937,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Incubus are a band from Calabasas, California, led by Brandon Boyd. Make Yourself moved away from their funk-metal roots to a more melodic sound. Songs like \"Drive\", an acoustic ballad about fear, and \"Pardon Me\" made it their breakthrough, and the album went double platinum."
+  },
+  {
+    "id": "creed-human-clay",
+    "title": "Human Clay",
+    "artist": "Creed",
+    "releaseDate": "1999",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Creed were a band from Tallahassee, Florida, led by Scott Stapp, known for his deep, dramatic voice. Human Clay includes \"Higher\" and \"With Arms Wide Open\", about becoming a father, which topped the US chart and won a Grammy. It sold over 11 million copies in the US."
   },
   {
     "id": "refused-the-shape-of-punk-to-come",
@@ -929,6 +1029,16 @@ window.DJ_ALBUMS = [
     "history": "Third Eye Blind are a band from San Francisco led by Stephan Jenkins. Their debut includes \"Semi-Charmed Life\", a catchy song whose bright sound hides lyrics about crystal meth. It also includes \"Jumper\" and \"How's It Going to Be\", and it sold millions."
   },
   {
+    "id": "everclear-so-much-for-the-afterglow",
+    "title": "So Much for the Afterglow",
+    "artist": "Everclear",
+    "releaseDate": "1997",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Everclear are a band from Portland, Oregon, led by Art Alexakis. So Much for the Afterglow mixes catchy rock with dark lyrics about broken families. \"Father of Mine\", about Alexakis's absent father, and \"I Will Buy You a New Life\" became hits."
+  },
+  {
     "id": "failure-fantastic-planet",
     "title": "Fantastic Planet",
     "artist": "Failure",
@@ -957,6 +1067,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Sublime were a band from Long Beach, California, mixing punk, reggae, ska and hip-hop. Singer Bradley Nowell died of a heroin overdose two months before this album came out. Songs like \"What I Got\", \"Santeria\" and \"Wrong Way\" made it a huge posthumous success."
+  },
+  {
+    "id": "dave-matthews-band-crash",
+    "title": "Crash",
+    "artist": "Dave Matthews Band",
+    "releaseDate": "1996",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Dave Matthews Band are a band from Charlottesville, Virginia, with violin and saxophone alongside guitars. Crash includes \"Crash into Me\" and \"Too Much\". It sold millions, and the band became famous for their long, jam-filled live shows and huge touring audiences."
   },
   {
     "id": "oasis-what-s-the-story-morning-glory",
@@ -1179,6 +1299,16 @@ window.DJ_ALBUMS = [
     "history": "NOFX are a punk band from Los Angeles led by Fat Mike, who also runs the label Fat Wreck Chords. Punk in Drublic is fast, funny skate punk with lyrics about politics, drugs and life. It sold over a million copies without major-label support."
   },
   {
+    "id": "hootie-and-the-blowfish-cracked-rear-view",
+    "title": "Cracked Rear View",
+    "artist": "Hootie & the Blowfish",
+    "releaseDate": "1994",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Hootie & the Blowfish are a band from South Carolina led by Darius Rucker, who later became a country star. Their debut includes \"Hold My Hand\", \"Let Her Cry\" and \"Only Wanna Be with You\". It sold over 20 million copies in the US, one of the best-selling debut albums ever."
+  },
+  {
     "id": "pearl-jam-vs",
     "title": "Vs.",
     "artist": "Pearl Jam",
@@ -1229,6 +1359,46 @@ window.DJ_ALBUMS = [
     "history": "Counting Crows are a band from Berkeley, California, led by singer Adam Duritz. Their debut, produced by T Bone Burnett, mixes rock with folk and soul influences. \"Mr. Jones\" became a hit, about wanting to be famous, and the album sold millions."
   },
   {
+    "id": "lenny-kravitz-are-you-gonna-go-my-way",
+    "title": "Are You Gonna Go My Way",
+    "artist": "Lenny Kravitz",
+    "releaseDate": "1993",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lenny Kravitz is a musician from New York who plays most of the instruments on his records himself. Are You Gonna Go My Way mixes 60s and 70s rock, soul and funk. Its title track, with its famous guitar riff, became a worldwide hit, and its video won an MTV award."
+  },
+  {
+    "id": "melissa-etheridge-yes-i-am",
+    "title": "Yes I Am",
+    "artist": "Melissa Etheridge",
+    "releaseDate": "1993",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Melissa Etheridge is a rock singer from Leavenworth, Kansas, known for her raspy voice. Yes I Am came out shortly after she publicly came out as gay. It includes \"I'm the Only One\" and \"Come to My Window\", which won a Grammy. The album sold millions."
+  },
+  {
+    "id": "sheryl-crow-tuesday-night-music-club",
+    "title": "Tuesday Night Music Club",
+    "artist": "Sheryl Crow",
+    "releaseDate": "1993",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Sheryl Crow is a singer from Missouri who sang backup for Michael Jackson. Her debut album came from casual jam sessions with a group of musicians in Los Angeles. It includes \"All I Wanna Do\" and \"Leaving Las Vegas\", and it won three Grammys."
+  },
+  {
+    "id": "the-cranberries-everybody-else-is-doing-it-so-why-can-t-we",
+    "title": "Everybody Else Is Doing It, So Why Can't We?",
+    "artist": "The Cranberries",
+    "releaseDate": "1993",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Cranberries were a band from Limerick, Ireland, led by Dolores O'Riordan, known for her yodeling, Irish-accented voice. Their debut includes \"Linger\" and \"Dreams\", dreamy guitar pop songs that became worldwide hits. It sold millions."
+  },
+  {
     "id": "stone-temple-pilots-core",
     "title": "Core",
     "artist": "Stone Temple Pilots",
@@ -1267,6 +1437,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "L7 were an all-female band from Los Angeles who played heavy, punk-influenced grunge. Bricks Are Heavy, produced by Butch Vig just after Nirvana's Nevermind, includes \"Pretend We're Dead\", their biggest hit. The band were also known for founding Rock for Choice, which raised money for abortion rights."
+  },
+  {
+    "id": "gin-blossoms-new-miserable-experience",
+    "title": "New Miserable Experience",
+    "artist": "Gin Blossoms",
+    "releaseDate": "1992",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gin Blossoms were a band from Tempe, Arizona, known for jangly, catchy guitar pop. New Miserable Experience includes \"Hey Jealousy\" and \"Found Out About You\", both written by guitarist Doug Hopkins, who was fired from the band and died by suicide in 1993 as the songs were becoming hits."
   },
   {
     "id": "u2-achtung-baby",
@@ -1407,6 +1587,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Simply Saucer came from Hamilton, Ontario, and in the mid-1970s played a mix of space rock and proto-punk, influenced by the Velvet Underground and the Stooges. They could barely find gigs and never released an album while active. In 1989, a small label released their old studio and live recordings as Cyborgs Revisited, and the band was rediscovered as Canadian punk pioneers."
+  },
+  {
+    "id": "bonnie-raitt-nick-of-time",
+    "title": "Nick of Time",
+    "artist": "Bonnie Raitt",
+    "releaseDate": "1989",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bonnie Raitt is a singer and slide guitarist from California who had played blues for years without much commercial success. Nick of Time, produced by Don Was, was recorded after she got sober. It reached number one in the US and won Album of the Year at the Grammys."
   },
   {
     "id": "mudhoney-superfuzz-bigmuff",
@@ -3067,6 +3257,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ege Bamyasi, named after a can of Turkish okra, is Can's most accessible album. Its tight, funky grooves were partly shaped by drummer Jaki Liebezeit's precise rhythms. \"Spoon\" was used as the theme for a German TV thriller and became a hit in Germany, bringing the band unexpected money. Kanye West later sampled \"Sing Swan Song.\""
+  },
+  {
+    "id": "alice-cooper-school-s-out",
+    "title": "School's Out",
+    "artist": "Alice Cooper",
+    "releaseDate": "1972",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alice Cooper began as a band from Phoenix, named after its singer Vincent Furnier's stage persona, famous for horror-themed shows with snakes and guillotines. School's Out came in a sleeve shaped like a school desk, with the record wrapped in paper panties. Its title song became an end-of-school anthem."
   },
   {
     "id": "david-bowie-hunky-dory",
