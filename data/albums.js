@@ -12749,6 +12749,16 @@ window.DJ_ALBUMS = [
     "history": "Donnie Johnson is a singer from Atlanta whose debut album is passionate neo-soul about Black American history, identity and faith. Songs like \"Cloud 9\" and \"Big Black Buck\" address racism directly. The album received little promotion, but it has a devoted following and is often listed among the most overlooked neo-soul records."
   },
   {
+    "id": "solomon-burke-don-t-give-up-on-me",
+    "title": "Don't Give Up on Me",
+    "artist": "Solomon Burke",
+    "releaseDate": "2002",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Solomon Burke was a soul singer from Philadelphia, known as the King of Rock and Soul. In his 60s, he made this comeback album produced by Joe Henry, with songs written for him by Bob Dylan, Van Morrison, Tom Waits and Elvis Costello. It won a Grammy."
+  },
+  {
     "id": "usher-8701",
     "title": "8701",
     "artist": "Usher",
@@ -13079,6 +13089,16 @@ window.DJ_ALBUMS = [
     "history": "112 are a vocal group from Atlanta signed to Bad Boy Records. Their debut includes \"Only You\", with the Notorious B.I.G. and Mase, and \"Cupid\", a soft ballad. Their smooth harmonies and hip-hop beats made it a double-platinum hit."
   },
   {
+    "id": "r-l-burnside-a-ass-pocket-of-whiskey",
+    "title": "A Ass Pocket of Whiskey",
+    "artist": "R.L. Burnside",
+    "releaseDate": "1996",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "R.L. Burnside was a blues singer and guitarist from the hills of north Mississippi. This album, released by Fat Possum, was recorded with the Jon Spencer Blues Explosion. Its raw, noisy, trance-like hill country blues mixed with punk energy brought him a young rock audience."
+  },
+  {
     "id": "mariah-carey-daydream",
     "title": "Daydream",
     "artist": "Mariah Carey",
@@ -13289,6 +13309,16 @@ window.DJ_ALBUMS = [
     "history": "Silk were a vocal group from Atlanta discovered by Keith Sweat. Their debut includes \"Freak Me\", a slow, sensual song that topped the US chart, and \"Happy Days\". It went double platinum and made them one of the leading R&B groups of the early 90s."
   },
   {
+    "id": "junior-kimbrough-all-night-long",
+    "title": "All Night Long",
+    "artist": "Junior Kimbrough",
+    "releaseDate": "1992",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Junior Kimbrough was a blues singer and guitarist from north Mississippi who ran a juke joint where locals danced all night. All Night Long, his first album on Fat Possum, has long, hypnotic songs built on repeating guitar riffs. It was praised by rock musicians and influenced the Black Keys."
+  },
+  {
     "id": "bell-biv-devoe-poison",
     "title": "Poison",
     "artist": "Bell Biv DeVoe",
@@ -13427,6 +13457,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cameo are a funk band from New York led by Larry Blackmon, famous for his high-top fade haircut and red codpiece. Word Up!, with its title track's strange, robotic funk sound, became their biggest hit and was later covered by Korn and Little Mix."
+  },
+  {
+    "id": "robert-cray-strong-persuader",
+    "title": "Strong Persuader",
+    "artist": "Robert Cray",
+    "releaseDate": "1986",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Robert Cray is a blues guitarist and singer from Georgia. Strong Persuader mixes blues with soul and R&B, and his clean guitar tone and smooth voice gave the blues a modern sound. \"Smoking Gun\" became a hit, and the album won a Grammy and went platinum."
   },
   {
     "id": "chaka-khan-i-feel-for-you",
@@ -13709,6 +13749,16 @@ window.DJ_ALBUMS = [
     "history": "Heatwave were an international funk band formed in Germany and based in Britain, with songwriter Rod Temperton, who later wrote \"Thriller\" for Michael Jackson. Their debut includes \"Boogie Nights\" and \"Always and Forever\", a slow ballad that became a wedding favorite."
   },
   {
+    "id": "bootsy-s-rubber-band-stretchin-out-in-bootsy-s-rubber-band",
+    "title": "Stretchin' Out in Bootsy's Rubber Band",
+    "artist": "Bootsy's Rubber Band",
+    "releaseDate": "1976",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bootsy Collins is a bassist from Cincinnati who played with James Brown and Parliament-Funkadelic. His first album with his Rubber Band is full of space-age funk, with his star-shaped bass and cartoonish humor. Songs like \"I'd Rather Be with You\" have been sampled many times."
+  },
+  {
     "id": "parliament-mothership-connection",
     "title": "Mothership Connection",
     "artist": "Parliament",
@@ -13969,6 +14019,16 @@ window.DJ_ALBUMS = [
     "history": "Kool & the Gang are a band from Jersey City, New Jersey, led by bassist Robert \"Kool\" Bell. Wild and Peaceful includes \"Jungle Boogie\" and \"Hollywood Swinging\", two raw, horn-heavy funk hits. Before their later disco pop hits, this was their hard funk peak, and it was sampled by many hip-hop artists."
   },
   {
+    "id": "tower-of-power-tower-of-power",
+    "title": "Tower of Power",
+    "artist": "Tower of Power",
+    "releaseDate": "1973",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tower of Power are a funk band from Oakland, California, famous for their powerful horn section. Their third album was their first with singer Lenny Williams. It includes \"So Very Hard to Go\" and \"What Is Hip?\", and their horn players have played on many other artists' records."
+  },
+  {
     "id": "stevie-wonder-talking-book",
     "title": "Talking Book",
     "artist": "Stevie Wonder",
@@ -14089,6 +14149,26 @@ window.DJ_ALBUMS = [
     "history": "Billy Paul was a jazz and soul singer from Philadelphia. 360 Degrees, produced by Gamble and Huff, includes \"Me and Mrs. Jones\", a song about an affair with a married woman, which topped the US chart and won a Grammy. His jazzy, expressive voice set him apart from other Philly soul singers."
   },
   {
+    "id": "the-j-b-s-food-for-thought",
+    "title": "Food for Thought",
+    "artist": "The J.B.'s",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The J.B.'s were James Brown's backing band, led by trombonist Fred Wesley. Food for Thought is tight, horn-heavy funk. Its track \"Pass the Peas\" and other grooves became favorites of funk fans and hip-hop producers, and the band's members helped shape funk music."
+  },
+  {
+    "id": "war-the-world-is-a-ghetto",
+    "title": "The World Is a Ghetto",
+    "artist": "War",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "War were a band from Long Beach, California, that mixed funk, soul, rock, Latin and jazz, with members from different backgrounds. The World Is a Ghetto includes the title song and \"The Cisco Kid\". It was the best-selling album of 1973 in the US, according to Billboard."
+  },
+  {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
     "title": "There's a Riot Goin' On",
     "artist": "Sly and the Family Stone",
@@ -14167,6 +14247,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Dramatics were a vocal group from Detroit who signed to Stax Records. Their debut was produced by Tony Hester and includes the title song and \"In the Rain\", a moody ballad with rain sound effects. Its harmonies and orchestral arrangements made it a classic of 70s soul."
+  },
+  {
+    "id": "eugene-mcdaniels-headless-heroes-of-the-apocalypse",
+    "title": "Headless Heroes of the Apocalypse",
+    "artist": "Eugene McDaniels",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Eugene McDaniels was a singer and songwriter who wrote \"Compared to What\" for Les McCann. Headless Heroes is a dark, political album of jazz-funk and soul with lyrics about war and racism. It was reportedly criticized by the US government and sank, but it became a cult favorite of hip-hop producers."
   },
   {
     "id": "minnie-riperton-come-to-my-garden",
@@ -14369,6 +14459,16 @@ window.DJ_ALBUMS = [
     "history": "Marvin Gaye and Tammi Terrell were Motown's most famous duet partners. United, their first album together, includes \"Ain't No Mountain High Enough\" and \"Your Precious Love\", written by Ashford & Simpson. Their warm chemistry made them beloved, but Terrell collapsed on stage in 1967 and died of a brain tumor in 1970."
   },
   {
+    "id": "albert-king-born-under-a-bad-sign",
+    "title": "Born Under a Bad Sign",
+    "artist": "Albert King",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Albert King was a blues guitarist from Mississippi who played a Flying V guitar upside down, as he was left-handed. Born Under a Bad Sign was recorded for Stax with Booker T. & the M.G.'s. Its title song and \"Crosscut Saw\" influenced Eric Clapton and Stevie Ray Vaughan."
+  },
+  {
     "id": "sam-and-dave-hold-on-i-m-comin",
     "title": "Hold On, I'm Comin'",
     "artist": "Sam & Dave",
@@ -14459,6 +14559,26 @@ window.DJ_ALBUMS = [
     "history": "Jr. Walker was a saxophonist and singer whose band played rough, honking R&B for Motown's Soul label. The title song of Shotgun, with its gunshot sound effect and Walker's shouting, reached number one on the R&B chart. It was very different from Motown's usual polished sound."
   },
   {
+    "id": "b-b-king-live-at-the-regal",
+    "title": "Live at the Regal",
+    "artist": "B.B. King",
+    "releaseDate": "1965",
+    "genre": "R&B / Soul",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "B.B. King was a blues guitarist and singer from Mississippi who called his guitar Lucille. Live at the Regal was recorded at the Regal Theater in Chicago in front of an excited Black audience. His expressive guitar playing and banter with the crowd make it one of the greatest live blues albums."
+  },
+  {
+    "id": "junior-wells-hoodoo-man-blues",
+    "title": "Hoodoo Man Blues",
+    "artist": "Junior Wells",
+    "releaseDate": "1965",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Junior Wells was a harmonica player and singer from Memphis who played in Chicago's blues clubs. Hoodoo Man Blues, recorded with guitarist Buddy Guy, was one of the first albums to capture the raw sound of a Chicago club band rather than polished singles. It is a classic of modern blues."
+  },
+  {
     "id": "sam-cooke-ain-t-that-good-news",
     "title": "Ain't That Good News",
     "artist": "Sam Cooke",
@@ -14509,6 +14629,26 @@ window.DJ_ALBUMS = [
     "history": "Booker T. & the M.G.'s were the house band of Stax Records in Memphis, with Booker T. Jones on organ, Steve Cropper on guitar, Lewie Steinberg on bass and Al Jackson Jr. on drums. Its title track, a cool, simple organ groove, was recorded almost by accident and became a classic. As a mixed-race band in the segregated South, they were a symbol of unity."
   },
   {
+    "id": "ben-e-king-don-t-play-that-song",
+    "title": "Don't Play That Song!",
+    "artist": "Ben E. King",
+    "releaseDate": "1962",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ben E. King was the lead singer of the Drifters before going solo. Don't Play That Song! includes \"Stand by Me\", which he co-wrote with Jerry Leiber and Mike Stoller, with its famous bass line, and \"Spanish Harlem\". \"Stand by Me\" became one of the most covered and loved songs of all time."
+  },
+  {
+    "id": "bobby-blue-bland-two-steps-from-the-blues",
+    "title": "Two Steps from the Blues",
+    "artist": "Bobby \"Blue\" Bland",
+    "releaseDate": "1961",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bobby \"Blue\" Bland was a singer from Tennessee who mixed blues with gospel and soul. Two Steps from the Blues collects singles recorded for Duke Records with big band arrangements. Songs like \"I Pity the Fool\" and \"Cry Cry Cry\" made it a classic, and many call it the greatest blues album."
+  },
+  {
     "id": "etta-james-at-last",
     "title": "At Last!",
     "artist": "Etta James",
@@ -14517,6 +14657,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Etta James grew up in Los Angeles and San Francisco, singing in church as a child. Her debut album on Chess Records includes \"At Last,\" a song from the 1940s that she turned into a lush ballad with strings. It became one of the most famous wedding songs ever, and Beyoncé later sang it at Barack Obama's inaugural ball."
+  },
+  {
+    "id": "muddy-waters-at-newport-1960",
+    "title": "At Newport 1960",
+    "artist": "Muddy Waters",
+    "releaseDate": "1960",
+    "genre": "R&B / Soul",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Muddy Waters was a blues singer and guitarist from Mississippi who moved to Chicago and electrified the blues. This live album was recorded at the Newport Jazz Festival. His performance of \"Got My Mojo Working\" excited the crowd, and the album brought Chicago blues to a new, mostly white audience."
+  },
+  {
+    "id": "howlin-wolf-moanin-in-the-moonlight",
+    "title": "Moanin' in the Moonlight",
+    "artist": "Howlin' Wolf",
+    "releaseDate": "1959",
+    "genre": "R&B / Soul",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Howlin' Wolf was a blues singer from Mississippi famous for his huge size and powerful, growling voice. Moanin' in the Moonlight collects singles from Chess Records, including \"Smokestack Lightnin'\" and \"Evil\". His raw sound influenced the Rolling Stones, Led Zeppelin and many others."
   },
   {
     "id": "laufey-a-matter-of-time",
