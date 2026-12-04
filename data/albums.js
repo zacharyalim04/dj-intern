@@ -28186,7 +28186,7 @@ window.DJ_ALBUMS = [
     "genre": "Electronic",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "LCD Soundsystem are an American band from Brooklyn led by James Murphy. American Dream was their first album after they reunited, following their farewell concert at Madison Square Garden in 2011. It reached number one in America and won a Grammy for Best Dance/Electronic Album with \"Tonite\"."
+    "history": "LCD Soundsystem are an American band from Brooklyn led by James Murphy. American Dream was their first album after they reunited, following their farewell concert at Madison Square Garden in 2011. It reached number one in America, and its song \"Tonite\" won a Grammy for Best Dance Recording."
   },
   {
     "id": "flume-skin",
@@ -28286,7 +28286,7 @@ window.DJ_ALBUMS = [
     "genre": "Electronic",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Underworld are an English electronic group made up of Karl Hyde and Rick Smith. Barbara Barbara, We Face a Shining Future was their first studio album in six years, its title taken from words Rick Smith's father said to his wife. It includes \"I Exhale\" and was nominated for a Grammy."
+    "history": "Underworld are an English electronic group made up of Karl Hyde and Rick Smith. Barbara Barbara, We Face a Shining Future was their first studio album in six years, its title taken from words Rick Smith's father said to his wife. It includes \"I Exhale\" and \"If Rah\", with Karl Hyde's spoken, poetic lyrics."
   },
   {
     "id": "oneohtrix-point-never-garden-of-delete",
@@ -29066,7 +29066,7 @@ window.DJ_ALBUMS = [
     "genre": "Electronic",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "The Chemical Brothers are an English electronic duo from Manchester. Further was made without guest vocalists, unlike most of their albums, and was released with a set of films for every track. Its long, flowing songs include \"Swoon\" and \"Escape Velocity\"."
+    "history": "The Chemical Brothers are an English electronic duo from Manchester. Further was made without big-name guest singers, unlike most of their albums, and was released with a set of films for every track. Its long, flowing songs include \"Swoon\" and \"Escape Velocity\"."
   },
   {
     "id": "groove-armada-black-light",
@@ -30636,7 +30636,7 @@ window.DJ_ALBUMS = [
     "genre": "Electronic",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Faithless are an English electronic band from London made up of Maxi Jazz, Sister Bliss and Rollo. Sunday 8PM, their second album, was planned as a gentle record for the end of the weekend. It includes the house anthem \"God Is a DJ\" and the calm \"Bring My Family Back\"."
+    "history": "Faithless are an English electronic band from London made up of Maxi Jazz, Sister Bliss and Rollo. Sunday 8PM, their second album, is named after the quiet end of the weekend. It includes the house anthem \"God Is a DJ\" and the calm \"Bring My Family Back\"."
   },
   {
     "id": "the-prodigy-the-fat-of-the-land",
@@ -30946,7 +30946,7 @@ window.DJ_ALBUMS = [
     "genre": "Electronic",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Orbital are an English electronic duo made up of brothers Phil and Paul Hartnoll. Middle of Nowhere is a bright, colorful album with horns, vocal samples and catchy melodies. It includes \"The Box\", released with a stop-motion style video starring actress Tilda Swinton, and \"Style\"."
+    "history": "Orbital are an English electronic duo made up of brothers Phil and Paul Hartnoll. Middle of Nowhere is a bright, colorful album with horns, vocal samples and catchy melodies. It includes \"The Box\", released with a time-lapse video starring actress Tilda Swinton, and \"Style\"."
   },
   {
     "id": "fatboy-slim-better-living-through-chemistry",
