@@ -3049,6 +3049,26 @@ window.DJ_ALBUMS = [
     "history": "Ariana Grande named Eternal Sunshine after the film Eternal Sunshine of the Spotless Mind, in which a couple erases their memories of each other. She made it after her divorce, and the songs look at the end of a marriage and the public scrutiny of a new relationship. \"Yes, And?\" answers critics of her personal life, and \"We Can't Be Friends\" became a hit."
   },
   {
+    "id": "bleachers-bleachers",
+    "title": "Bleachers",
+    "artist": "Bleachers",
+    "releaseDate": "2024-03-08",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Bleachers is the band of Jack Antonoff, the producer famous for his work with Taylor Swift, Lorde and Lana Del Rey. This self-titled album is inspired by New Jersey, Bruce Springsteen and 1980s pop, with saxophones and big choruses, including \"Modern Girl.\""
+  },
+  {
+    "id": "zara-larsson-venus",
+    "title": "Venus",
+    "artist": "Zara Larsson",
+    "releaseDate": "2024-02-09",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Zara Larsson is a singer from Stockholm, Sweden, who won the TV talent show Talang at just ten years old. Venus, the first album on her own label, is about love and heartbreak, with dance-pop songs like \"Can't Tame Her.\" She is known for hits like \"Lush Life.\""
+  },
+  {
     "id": "tate-mcrae-think-later",
     "title": "Think Later",
     "artist": "Tate McRae",
@@ -3117,6 +3137,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Slayyyter is Catherine Slater from St. Louis, who built a following online by releasing songs on SoundCloud and Twitter. Starfucker is a concept album about fame and old Hollywood glamour, mixing electroclash and pop. It was her first album after signing to Columbia Records."
+  },
+  {
+    "id": "madison-beer-silence-between-songs",
+    "title": "Silence Between Songs",
+    "artist": "Madison Beer",
+    "releaseDate": "2023-09-15",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Madison Beer is a singer from New York who was discovered as a teenager when Justin Bieber shared her YouTube cover. Silence Between Songs is a dreamy pop album inspired by Lana Del Rey and 1960s psychedelic pop. Its song \"Make You Mine\" later went viral."
   },
   {
     "id": "olivia-rodrigo-guts",
@@ -3319,6 +3349,16 @@ window.DJ_ALBUMS = [
     "history": "Harry's House took its title from Hosono House, a 1973 album by Japanese musician Haruomi Hosono. Harry Styles wrote it mostly during the COVID-19 pandemic, and it is about the comforts and loneliness of home. \"As It Was,\" a bittersweet song about change, spent 15 weeks at number one in the US. The album won the Grammy for Album of the Year in 2023."
   },
   {
+    "id": "aurora-the-gods-we-can-touch",
+    "title": "The Gods We Can Touch",
+    "artist": "Aurora",
+    "releaseDate": "2022-01-21",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Aurora is Aurora Aksnes, a singer from Norway known for her ethereal voice and fairy-tale style. The Gods We Can Touch is inspired by Greek mythology and explores shame, desire and being human. Her song \"Runaway,\" released years earlier, later became a viral hit."
+  },
+  {
     "id": "adele-30",
     "title": "30",
     "artist": "Adele",
@@ -3367,6 +3407,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Magdalena Bay are Mica Tenenbaum and Matthew Lewin, who met as teenagers playing in a prog-rock band in Miami before moving to Los Angeles. Their debut album Mercurial World mixes glossy synth-pop with internet-age weirdness, including \"Secrets (Your Fire)\" and \"Chaeri.\""
+  },
+  {
+    "id": "halsey-if-i-can-t-have-love-i-want-power",
+    "title": "If I Can't Have Love, I Want Power",
+    "artist": "Halsey",
+    "releaseDate": "2021-08-27",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Halsey is a singer from New Jersey known for hits like \"Without Me.\" If I Can't Have Love, I Want Power was produced by Trent Reznor and Atticus Ross of Nine Inch Nails and mixes pop with industrial rock and grunge. It is about pregnancy, motherhood and power, and was nominated for a Grammy."
   },
   {
     "id": "billie-eilish-happier-than-ever",
@@ -3669,6 +3719,16 @@ window.DJ_ALBUMS = [
     "history": "Billie Eilish made her debut album with her brother Finneas in his small bedroom at their parents' house in Los Angeles. Many songs draw on her night terrors and sleep paralysis, and her whispered vocals and dark, playful beats sounded unlike anything else in pop. \"Bad Guy\" became a number one hit. At 18, she won all four major Grammy awards, the youngest person and first woman to do so."
   },
   {
+    "id": "sigrid-sucker-punch",
+    "title": "Sucker Punch",
+    "artist": "Sigrid",
+    "releaseDate": "2019-03-08",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sigrid is a singer from Ålesund, Norway, who became famous with \"Don't Kill My Vibe,\" a song about being talked down to by older songwriters. Sucker Punch, her debut album, is energetic, upbeat pop, including \"Strangers.\" She is known for performing in jeans and t-shirts."
+  },
+  {
     "id": "ariana-grande-thank-u-next",
     "title": "Thank U, Next",
     "artist": "Ariana Grande",
@@ -3947,6 +4007,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Halsey is Ashley Frangipane from New Jersey, whose stage name is an anagram of Ashley and a reference to Halsey Street in Brooklyn. She has spoken openly about having bipolar disorder. Badlands is a concept album set in a dystopian wasteland, and its moody pop made her a star."
+  },
+  {
+    "id": "years-and-years-communion",
+    "title": "Communion",
+    "artist": "Years & Years",
+    "releaseDate": "2015-07-10",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Years & Years began as a London trio led by singer and actor Olly Alexander, who later starred in the TV series It's a Sin. Communion is synth-pop and house about love and longing, including \"King,\" a UK number one. The album also reached number one in the UK."
   },
   {
     "id": "carly-rae-jepsen-emotion",
