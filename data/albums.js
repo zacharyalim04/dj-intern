@@ -19529,6 +19529,16 @@ window.DJ_ALBUMS = [
     "history": "Chris McGregor was a South African pianist who left his country with his mixed-race band the Blue Notes to escape apartheid and settled in London. Brotherhood of Breath, his big band, mixed South African kwela and township music with free jazz. Its debut album is joyful, loud and wild."
   },
   {
+    "id": "charles-tolliver-music-inc",
+    "title": "Music Inc",
+    "artist": "Charles Tolliver",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Charles Tolliver is an American trumpeter from Florida who played with Jackie McLean and Max Roach. With pianist Stanley Cowell he founded Strata-East, a record label run by musicians. Music Inc, one of its first releases, mixes his fiery quartet with a big band playing his own powerful compositions."
+  },
+  {
     "id": "miles-davis-bitches-brew",
     "title": "Bitches Brew",
     "artist": "Miles Davis",
@@ -20509,6 +20519,16 @@ window.DJ_ALBUMS = [
     "history": "Joe Harriott was a Jamaican alto saxophonist who moved to London. He developed his own form of free jazz, which he called free form, at about the same time as Ornette Coleman in the US. Abstract shows his quintet moving freely between structured themes and open improvisation."
   },
   {
+    "id": "phineas-newborn-jr-a-world-of-piano",
+    "title": "A World of Piano!",
+    "artist": "Phineas Newborn Jr.",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Phineas Newborn Jr. was an American pianist from Memphis whose dazzling technique impressed other pianists. A World of Piano!, with Paul Chambers and Philly Joe Jones on some tracks, shows off his speed and elegance. Mental illness interrupted his career, and he never became as famous as he deserved."
+  },
+  {
     "id": "miles-davis-someday-my-prince-will-come",
     "title": "Someday My Prince Will Come",
     "artist": "Miles Davis",
@@ -20627,6 +20647,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "George Russell was an American composer and pianist who wrote the Lydian Chromatic Concept, a music theory that influenced modal jazz and Miles Davis. Ezz-thetics, recorded for Riverside, features Eric Dolphy and includes a famous, adventurous version of Thelonious Monk's \"'Round Midnight\"."
+  },
+  {
+    "id": "walter-bishop-jr-speak-low",
+    "title": "Speak Low",
+    "artist": "Walter Bishop Jr.",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Walter Bishop Jr. was an American jazz pianist from New York who played with Charlie Parker and Miles Davis. Speak Low is a trio album with bassist Jimmy Garrison, who soon joined John Coltrane's quartet. Released on a small label, it became a sought-after record among collectors."
+  },
+  {
+    "id": "jaki-byard-here-s-jaki",
+    "title": "Here's Jaki",
+    "artist": "Jaki Byard",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jaki Byard was an American pianist and multi-instrumentalist from Massachusetts who played in Charles Mingus's band. Here's Jaki, a trio with Ron Carter and Roy Haynes, shows his ability to jump between styles, from old-time stride piano to modern free jazz. He was also an influential teacher."
+  },
+  {
+    "id": "mal-waldron-the-quest",
+    "title": "The Quest",
+    "artist": "Mal Waldron",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mal Waldron was an American jazz pianist from New York who was Billie Holiday's last accompanist. The Quest features saxophonists Eric Dolphy and Booker Ervin and Ron Carter on cello. Waldron's brooding, repeating piano patterns give the album a dark, hypnotic mood."
   },
   {
     "id": "miles-davis-sketches-of-spain",
@@ -20789,6 +20839,26 @@ window.DJ_ALBUMS = [
     "history": "Duke Jordan was an American pianist from New York who played in Charlie Parker's quintet in the 1940s. Flight to Jordan, recorded for Blue Note with trumpeter Dizzy Reece and saxophonist Stanley Turrentine, is full of his own elegant tunes. He later lived and recorded in Copenhagen."
   },
   {
+    "id": "freddie-redd-the-music-from-the-connection",
+    "title": "The Music from \"The Connection\"",
+    "artist": "Freddie Redd",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Freddie Redd was an American jazz pianist from New York. He wrote the music for The Connection, a play by Jack Gelber about heroin addicts waiting for their dealer, and played it on stage with saxophonist Jackie McLean. This Blue Note album records the music, which also appeared in a film of the play."
+  },
+  {
+    "id": "eric-dolphy-out-there",
+    "title": "Out There",
+    "artist": "Eric Dolphy",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Eric Dolphy was an American saxophonist, flautist and bass clarinetist from Los Angeles known for his wide, leaping lines. Out There, recorded for Prestige's New Jazz label, uses Ron Carter on cello instead of piano, creating a dark, unusual sound. It shows him moving toward the avant-garde."
+  },
+  {
     "id": "the-dave-brubeck-quartet-time-out",
     "title": "Time Out",
     "artist": "The Dave Brubeck Quartet",
@@ -20927,6 +20997,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jacques Loussier was a French pianist who studied classical music in Paris. With his trio of bass and drums, he played the music of Johann Sebastian Bach as swinging jazz. Play Bach was a big success in Europe and led to a long series of albums that sold millions."
+  },
+  {
+    "id": "chet-baker-chet",
+    "title": "Chet",
+    "artist": "Chet Baker",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Chet Baker was an American trumpeter and singer famous for his soft tone and good looks, a star of West Coast cool jazz. Chet is an album of slow, gentle ballads with pianist Bill Evans, baritone saxophonist Pepper Adams and flautist Herbie Mann. It is one of his most beautiful recordings."
   },
   {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
@@ -21327,6 +21407,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lennie Tristano was a blind American pianist from Chicago and an influential teacher whose students included Lee Konitz and Warne Marsh. On this album for Atlantic he used overdubbing and changed the tape speed on some tracks, which was controversial in jazz at the time. It is now seen as ahead of its time."
+  },
+  {
+    "id": "hampton-hawes-the-trio-vol-1",
+    "title": "The Trio, Vol. 1",
+    "artist": "Hampton Hawes",
+    "releaseDate": "1955",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hampton Hawes was an American jazz pianist from Los Angeles known for his bluesy, swinging style. The Trio, Vol. 1, recorded for Contemporary Records with bassist Red Mitchell, made him a star of West Coast jazz. He was later imprisoned for heroin use and was pardoned by President John F. Kennedy."
   },
   {
     "id": "chet-baker-chet-baker-sings",
