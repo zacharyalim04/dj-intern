@@ -50646,7 +50646,7 @@ window.DJ_ALBUMS = [
     "genre": "Metal",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Lordi are a Finnish hard rock band famous for wearing monster costumes and masks. The Arockalypse includes \"Hard Rock Hallelujah\", which won the Eurovision Song Contest in 2006, the first win for Finland. It also features guest appearances from rock musicians."
+    "history": "Lordi are a Finnish hard rock band famous for wearing monster costumes and masks. The Arockalypse includes \"Hard Rock Hallelujah\", which won the Eurovision Song Contest in 2006, the first win for Finland, with a record-breaking score at the time."
   },
   {
     "id": "satyricon-now-diabolical",
