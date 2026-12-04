@@ -20829,6 +20829,16 @@ window.DJ_ALBUMS = [
     "history": "Jim Hall was an American jazz guitarist known for his soft, thoughtful style. Concierto, produced by Creed Taylor for CTI Records, features Chet Baker, Paul Desmond, Ron Carter and Steve Gadd. Its centerpiece is a long jazz version of Joaquín Rodrigo's Concierto de Aranjuez, arranged by Don Sebesky."
   },
   {
+    "id": "steve-kuhn-trance",
+    "title": "Trance",
+    "artist": "Steve Kuhn",
+    "releaseDate": "1975",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Steve Kuhn is an American jazz pianist from Brooklyn who briefly played in John Coltrane's quartet before McCoy Tyner joined. Trance was recorded for the German label ECM, with electric bassist Steve Swallow and drummer Jack DeJohnette. It mixes soft, dreamy piano and keyboards with quiet, floating moods."
+  },
+  {
     "id": "idris-muhammad-promise-of-the-sun",
     "title": "Promise of the Sun",
     "artist": "Idris Muhammad",
@@ -21147,6 +21157,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Joe Zawinul was an Austrian keyboardist from Vienna who played with Cannonball Adderley and wrote \"Mercy, Mercy, Mercy\". He also played on Miles Davis's In a Silent Way. Zawinul, recorded just before he co-founded Weather Report, has soft, misty electric pieces and his own version of \"In a Silent Way\"."
+  },
+  {
+    "id": "gary-bartz-ntu-troop-harlem-bush-music-uhuru",
+    "title": "Harlem Bush Music – Uhuru",
+    "artist": "Gary Bartz NTU Troop",
+    "releaseDate": "1971",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gary Bartz is an American alto saxophonist from Baltimore who played with Miles Davis's electric band. His group NTU Troop mixed jazz, soul and African influences with political lyrics about Black life and freedom. Harlem Bush Music – Uhuru became a favorite of spiritual jazz fans and hip-hop samplers."
   },
   {
     "id": "miles-davis-bitches-brew",
@@ -21869,6 +21889,16 @@ window.DJ_ALBUMS = [
     "history": "Jan Johansson was a Swedish jazz pianist who played with Stan Getz. Jazz på svenska, meaning Jazz in Swedish, is a duo album with bassist Georg Riedel of simple, beautiful versions of Swedish folk songs. It became one of the best-selling jazz albums in Sweden. Johansson died in a car crash in 1968."
   },
   {
+    "id": "charles-mcpherson-bebop-revisited",
+    "title": "Bebop Revisited!",
+    "artist": "Charles McPherson",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Charles McPherson is an American alto saxophonist, raised in Detroit, who played for many years with Charles Mingus. Bebop Revisited! was his debut album as a leader, recorded for Prestige, with trumpeter Carmell Jones. As the title says, it brings back the sound of 1940s bebop, inspired by Charlie Parker."
+  },
+  {
     "id": "charles-mingus-the-black-saint-and-the-sinner-lady",
     "title": "The Black Saint and the Sinner Lady",
     "artist": "Charles Mingus",
@@ -22059,6 +22089,16 @@ window.DJ_ALBUMS = [
     "history": "Paul Bley was a Canadian jazz pianist from Montreal who played with Ornette Coleman and Charles Mingus. Footloose!, a trio album with bassist Steve Swallow and drummer Pete LaRoca, features several tunes by Carla Bley. Its open, floating style influenced Keith Jarrett and other pianists."
   },
   {
+    "id": "chico-hamilton-man-from-two-worlds",
+    "title": "Man from Two Worlds",
+    "artist": "Chico Hamilton",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Chico Hamilton was an American jazz drummer from Los Angeles, a leader of West Coast jazz who discovered many young talents. Man from Two Worlds was recorded for Impulse! and features saxophonist Charles Lloyd, who also wrote much of the music. It mixes hard bop with Latin and modal ideas."
+  },
+  {
     "id": "bill-evans-trio-waltz-for-debby",
     "title": "Waltz for Debby",
     "artist": "Bill Evans Trio",
@@ -22187,6 +22227,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Roy Haynes was an American jazz drummer from Boston who played with Charlie Parker, Sarah Vaughan, John Coltrane and many others over a career of more than seventy years. Out of the Afternoon was released by Impulse! and features the multi-instrumentalist Roland Kirk, whose wild, colorful playing matches Haynes's crisp, lively drumming."
+  },
+  {
+    "id": "jimmy-mcgriff-i-ve-got-a-woman",
+    "title": "I've Got a Woman",
+    "artist": "Jimmy McGriff",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jimmy McGriff was an American jazz organist from Philadelphia, known for bluesy, gospel-flavored playing on the Hammond organ. I've Got a Woman includes his instrumental version of Ray Charles's song, which became a surprise hit on both R&B and pop charts. It made him one of the most popular soul-jazz organists."
   },
   {
     "id": "miles-davis-someday-my-prince-will-come",
@@ -22337,6 +22387,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Mal Waldron was an American jazz pianist from New York who was Billie Holiday's last accompanist. The Quest features saxophonists Eric Dolphy and Booker Ervin and Ron Carter on cello. Waldron's brooding, repeating piano patterns give the album a dark, hypnotic mood."
+  },
+  {
+    "id": "ray-bryant-con-alma",
+    "title": "Con Alma",
+    "artist": "Ray Bryant",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ray Bryant was an American jazz pianist from Philadelphia, known for his strong blues and gospel feeling. Con Alma is a piano-trio album recorded for Columbia, named after a tune by Dizzy Gillespie. It mixes standards and soulful originals, and shows his rich, rolling, two-handed style at its best."
   },
   {
     "id": "miles-davis-sketches-of-spain",
@@ -22689,6 +22749,36 @@ window.DJ_ALBUMS = [
     "history": "Chet Baker was an American trumpeter and singer famous for his soft tone and good looks, a star of West Coast cool jazz. Chet is an album of slow, gentle ballads with pianist Bill Evans, baritone saxophonist Pepper Adams and flautist Herbie Mann. It is one of his most beautiful recordings."
   },
   {
+    "id": "junior-mance-junior",
+    "title": "Junior",
+    "artist": "Junior Mance",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Junior Mance was an American jazz pianist from Chicago who played with Dizzy Gillespie and Cannonball Adderley. Junior was his first album as a leader, recorded for Verve with bassist Ray Brown and drummer Lex Humphries. It is a warm, bluesy piano-trio album full of swing and gospel feeling."
+  },
+  {
+    "id": "benny-golson-groovin-with-golson",
+    "title": "Groovin' with Golson",
+    "artist": "Benny Golson",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Benny Golson was an American tenor saxophonist and composer from Philadelphia, who wrote jazz standards like \"Killer Joe\", \"Whisper Not\" and \"I Remember Clifford\". Groovin' with Golson features trombonist Curtis Fuller, pianist Ray Bryant, bassist Paul Chambers and drummer Art Blakey, playing relaxed, bluesy hard bop."
+  },
+  {
+    "id": "jimmy-heath-the-thumper",
+    "title": "The Thumper",
+    "artist": "Jimmy Heath",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Jimmy Heath was an American saxophonist, composer and arranger from Philadelphia, the middle brother of bassist Percy Heath and drummer Albert Heath. The Thumper was his first album as a leader, recorded for Riverside with Nat Adderley and Curtis Fuller. It shows off his skill as an arranger for small groups."
+  },
+  {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
     "title": "Moanin'",
     "artist": "Art Blakey and the Jazz Messengers",
@@ -22787,6 +22877,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Steve Lacy was an American jazz musician who brought the soprano saxophone back into modern jazz. Reflections is an album made up entirely of tunes by Thelonious Monk, which few musicians played at the time. Pianist Mal Waldron and drummer Elvin Jones play with him."
+  },
+  {
+    "id": "pepper-adams-10-to-4-at-the-5-spot",
+    "title": "10 to 4 at the 5-Spot",
+    "artist": "Pepper Adams",
+    "releaseDate": "1958",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pepper Adams was an American baritone saxophonist, raised partly in Detroit, known for his fast, biting sound on a large, heavy instrument. 10 to 4 at the 5-Spot was recorded live at the Five Spot Café in New York with trumpeter Donald Byrd. It captures hard bop played with energy in front of a real club audience."
   },
   {
     "id": "the-miles-davis-quintet-round-about-midnight",
