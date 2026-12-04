@@ -27689,6 +27689,16 @@ window.DJ_ALBUMS = [
     "history": "Four Tet is Kieran Hebden, a London producer who started out in the post-rock band Fridge. Three is a gentle, glowing album mixing ambient, house and folk sounds with harp and guitar. He is also known for his surprise back-to-back DJ sets with Fred again.. and Skrillex."
   },
   {
+    "id": "jamie-xx-in-waves",
+    "title": "In Waves",
+    "artist": "Jamie xx",
+    "releaseDate": "2024",
+    "genre": "Electronic",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Jamie xx is an English producer from London and a member of the band the xx. In Waves, his second solo album, is a joyful dance record about the return of nightlife after the pandemic. It features guests including Robyn, Kelsey Lu, the xx and Honey Dijon, and includes \"Life\" with Robyn."
+  },
+  {
     "id": "sofia-kourtesis-madres",
     "title": "Madres",
     "artist": "Sofia Kourtesis",
@@ -28169,6 +28179,16 @@ window.DJ_ALBUMS = [
     "history": "Kaitlyn Aurelia Smith is a composer from Orcas Island, Washington, who uses the Buchla modular synthesizer. The Kid follows a human life from birth to death in four parts. Its bright, bubbling synth patterns and her processed vocals made it one of the most praised electronic albums of 2017."
   },
   {
+    "id": "lcd-soundsystem-american-dream",
+    "title": "American Dream",
+    "artist": "LCD Soundsystem",
+    "releaseDate": "2017",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "LCD Soundsystem are an American band from Brooklyn led by James Murphy. American Dream was their first album after they reunited, following their farewell concert at Madison Square Garden in 2011. It reached number one in America and won a Grammy for Best Dance/Electronic Album with \"Tonite\"."
+  },
+  {
     "id": "flume-skin",
     "title": "Skin",
     "artist": "Flume",
@@ -28259,6 +28279,16 @@ window.DJ_ALBUMS = [
     "history": "The Avalanches are an Australian electronic group from Melbourne who build songs out of hundreds of samples from old records. Wildflower was their second album, released sixteen years after their classic debut. It features guests including Danny Brown, MF Doom and Father John Misty, and sounds like a sunny road trip."
   },
   {
+    "id": "underworld-barbara-barbara-we-face-a-shining-future",
+    "title": "Barbara Barbara, We Face a Shining Future",
+    "artist": "Underworld",
+    "releaseDate": "2016",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Underworld are an English electronic group made up of Karl Hyde and Rick Smith. Barbara Barbara, We Face a Shining Future was their first studio album in six years, its title taken from words Rick Smith's father said to his wife. It includes \"I Exhale\" and was nominated for a Grammy."
+  },
+  {
     "id": "oneohtrix-point-never-garden-of-delete",
     "title": "Garden of Delete",
     "artist": "Oneohtrix Point Never",
@@ -28327,6 +28357,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Hugo Leclercq, known as Madeon, was a teenager from Nantes, France, when his live mashup video of 39 songs went viral on YouTube. His debut album Adventure turned his love of video games and French house into bright, melodic electronic pop, with guests like Passion Pit's Michael Angelakos."
+  },
+  {
+    "id": "the-prodigy-the-day-is-my-enemy",
+    "title": "The Day Is My Enemy",
+    "artist": "The Prodigy",
+    "releaseDate": "2015",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Prodigy are an English electronic band from Braintree, Essex. The Day Is My Enemy, their sixth album, is loud, angry and violent, inspired by a fear of the dark and the night. It was their last album with singer Keith Flint before his death in 2019, and it reached number one in the UK."
   },
   {
     "id": "calvin-harris-motion",
@@ -29019,6 +29059,36 @@ window.DJ_ALBUMS = [
     "history": "Massive Attack are an English trip-hop group from Bristol led by Robert Del Naja and Grant Marshall. Heligoland was their first studio album in seven years and features guest singers including Martina Topley-Bird, Damon Albarn and Hope Sandoval. It includes \"Paradise Circus\" and \"Splitting the Atom\"."
   },
   {
+    "id": "the-chemical-brothers-further",
+    "title": "Further",
+    "artist": "The Chemical Brothers",
+    "releaseDate": "2010",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Chemical Brothers are an English electronic duo from Manchester. Further was made without guest vocalists, unlike most of their albums, and was released with a set of films for every track. Its long, flowing songs include \"Swoon\" and \"Escape Velocity\"."
+  },
+  {
+    "id": "groove-armada-black-light",
+    "title": "Black Light",
+    "artist": "Groove Armada",
+    "releaseDate": "2010",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Groove Armada are an English electronic duo made up of Tom Findlay and Andy Cato. Black Light moved their sound toward 1980s-style electro-pop and synth rock, with singer Saint Saviour on many songs. It includes \"Paper Romance\" and \"I Won't Kneel\" and was nominated for a Grammy."
+  },
+  {
+    "id": "hot-chip-one-life-stand",
+    "title": "One Life Stand",
+    "artist": "Hot Chip",
+    "releaseDate": "2010",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hot Chip are an English electronic band from London led by Alexis Taylor and Joe Goddard. One Life Stand is a warm, romantic album about long-term love and commitment. It includes the title song and \"I Feel Better\", whose odd video features a boy band attacked by a floating head."
+  },
+  {
     "id": "deadmau5-for-lack-of-a-better-name",
     "title": "For Lack of a Better Name",
     "artist": "deadmau5",
@@ -29429,6 +29499,16 @@ window.DJ_ALBUMS = [
     "history": "Caribou is the main alias of Dan Snaith, a Canadian musician who earlier recorded as Manitoba. Andorra mixes 1960s psychedelic pop and sunshine harmonies with layered electronic production and busy drums. It won Canada's Polaris Music Prize and showed his growing skill as a pop songwriter."
   },
   {
+    "id": "air-pocket-symphony",
+    "title": "Pocket Symphony",
+    "artist": "Air",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Air are a French electronic duo from Versailles made up of Nicolas Godin and Jean-Benoît Dunckel. Pocket Symphony is a quiet, gentle album influenced by Japanese instruments, which Godin learned to play. It features guest vocals from Jarvis Cocker of Pulp and Neil Hannon of the Divine Comedy."
+  },
+  {
     "id": "hot-chip-the-warning",
     "title": "The Warning",
     "artist": "Hot Chip",
@@ -29617,6 +29697,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Chemical Brothers are an English electronic duo from Manchester made up of Tom Rowlands and Ed Simons. Push the Button includes \"Galvanize\" with rapper Q-Tip, which won a Grammy for Best Dance Recording, and \"Believe\" with Kele Okereke of Bloc Party. It reached number one in the UK."
+  },
+  {
+    "id": "boards-of-canada-the-campfire-headphase",
+    "title": "The Campfire Headphase",
+    "artist": "Boards of Canada",
+    "releaseDate": "2005",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Boards of Canada are a Scottish electronic duo made up of brothers Michael Sandison and Marcus Eoin. The Campfire Headphase adds more acoustic guitar to their dreamy, nostalgic electronic sound. Its warm, faded textures sound like old films and memories, and it includes \"Dayvan Cowboy\"."
   },
   {
     "id": "air-talkie-walkie",
@@ -29897,6 +29987,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "DJ Shadow is the alias of Josh Davis, an American producer from Davis, California, who built his music entirely from old vinyl samples. The Private Press, named after self-released records he loved to collect, mixes dark, cinematic beats, funk and pop. It includes \"Six Days\" and \"You Can't Go Home Again\"."
+  },
+  {
+    "id": "the-chemical-brothers-come-with-us",
+    "title": "Come with Us",
+    "artist": "The Chemical Brothers",
+    "releaseDate": "2002",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Chemical Brothers are an English electronic duo from Manchester made up of Tom Rowlands and Ed Simons. Come with Us, their fourth album, reached number one in the UK. It includes \"Star Guitar\", famous for its Michel Gondry video synced to scenery passing a train window, and \"The Test\" with Richard Ashcroft."
   },
   {
     "id": "aphex-twin-drukqs",
@@ -30529,6 +30629,16 @@ window.DJ_ALBUMS = [
     "history": "Lo Fidelity Allstars were an English big beat band from Leeds, signed to Skint Records, the home of Fatboy Slim. How to Operate with a Blown Mind mixes breakbeats, funk, punk attitude and the mumbled vocals of a singer called the Wrekked Train. Its singles were popular in British clubs at the peak of big beat."
   },
   {
+    "id": "faithless-sunday-8pm",
+    "title": "Sunday 8PM",
+    "artist": "Faithless",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Faithless are an English electronic band from London made up of Maxi Jazz, Sister Bliss and Rollo. Sunday 8PM, their second album, was planned as a gentle record for the end of the weekend. It includes the house anthem \"God Is a DJ\" and the calm \"Bring My Family Back\"."
+  },
+  {
     "id": "the-prodigy-the-fat-of-the-land",
     "title": "The Fat of the Land",
     "artist": "The Prodigy",
@@ -30827,6 +30937,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Orbital are an English electronic duo of brothers Phil and Paul Hartnoll. In Sides is made of long, carefully built tracks that move slowly between moods, from bright and joyful to dark and tense. It includes \"The Box\" and \"The Girl with the Sun in Her Head\" and is often named their best album."
+  },
+  {
+    "id": "orbital-middle-of-nowhere",
+    "title": "Middle of Nowhere",
+    "artist": "Orbital",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Orbital are an English electronic duo made up of brothers Phil and Paul Hartnoll. Middle of Nowhere is a bright, colorful album with horns, vocal samples and catchy melodies. It includes \"The Box\", released with a stop-motion style video starring actress Tilda Swinton, and \"Style\"."
+  },
+  {
+    "id": "fatboy-slim-better-living-through-chemistry",
+    "title": "Better Living Through Chemistry",
+    "artist": "Fatboy Slim",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fatboy Slim is the stage name of English DJ Norman Cook, who was formerly in the Housemartins. Better Living Through Chemistry, his debut album, mixes big beat with hip-hop breaks, rock samples and funny vocal clips. It includes \"Everybody Needs a 303\" and \"Going Out of My Head\"."
   },
   {
     "id": "autechre-tri-repetae",
