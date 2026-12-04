@@ -31189,6 +31189,16 @@ window.DJ_ALBUMS = [
     "history": "Rhiannon Giddens is a North Carolina singer and banjo player who co-founded the Carolina Chocolate Drops, a string band reviving Black string band traditions. Freedom Highway tells stories of slavery and civil rights. She received a MacArthur \"genius\" grant in 2017."
   },
   {
+    "id": "marty-stuart-way-out-west",
+    "title": "Way Out West",
+    "artist": "Marty Stuart",
+    "releaseDate": "2017",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Marty Stuart is an American country singer and guitarist from Mississippi who played with Johnny Cash as a young man. Way Out West, made with his band the Fabulous Superlatives and produced by Mike Campbell of Tom Petty's Heartbreakers, is inspired by the deserts of California and mixes country with surf guitar and psychedelic moods."
+  },
+  {
     "id": "kane-brown-kane-brown",
     "title": "Kane Brown",
     "artist": "Kane Brown",
@@ -31509,6 +31519,16 @@ window.DJ_ALBUMS = [
     "history": "Molly Drake was an English poet and songwriter and the mother of the singer Nick Drake. She recorded these quiet, wistful songs at her piano at home in the 1950s, never meaning to release them. They were finally released in 2013, and listeners heard where her son's gentle, melancholy style came from."
   },
   {
+    "id": "valerie-june-pushin-against-a-stone",
+    "title": "Pushin' Against a Stone",
+    "artist": "Valerie June",
+    "releaseDate": "2013",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Valerie June is an American singer and songwriter from Tennessee who mixes folk, blues, country, gospel and soul. Pushin' Against a Stone was co-produced by Dan Auerbach of the Black Keys and features her distinctive high, quivering voice and banjo. Critics praised it as a fresh take on old roots music."
+  },
+  {
     "id": "florida-georgia-line-here-s-to-the-good-times",
     "title": "Here's to the Good Times",
     "artist": "Florida Georgia Line",
@@ -31677,6 +31697,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Carolina Chocolate Drops were a string band from North Carolina led by Rhiannon Giddens, who played the fiddle and banjo music of Black Southern musicians. Genuine Negro Jig, produced by Joe Henry, mixes old songs with a cover of Blu Cantrell's R&B hit \"Hit 'Em Up Style\". It won a Grammy."
+  },
+  {
+    "id": "dierks-bentley-up-on-the-ridge",
+    "title": "Up on the Ridge",
+    "artist": "Dierks Bentley",
+    "releaseDate": "2010",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dierks Bentley is an American country singer from Arizona who became a mainstream star in the 2000s. Up on the Ridge was a turn away from radio country toward bluegrass, with guests including Del McCoury, the Punch Brothers, Alison Krauss and Kris Kristofferson. Critics praised his bold change of direction."
   },
   {
     "id": "mumford-and-sons-sigh-no-more",
@@ -31887,6 +31917,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Jack Rose was an American guitarist from Virginia who lived in the Kensington neighborhood of Philadelphia. Kensington Blues is an album of instrumental acoustic guitar and slide guitar inspired by John Fahey, country blues and Indian ragas. It made him a leader of a new generation of American Primitive guitarists. He died in 2009."
+  },
+  {
+    "id": "mary-gauthier-mercy-now",
+    "title": "Mercy Now",
+    "artist": "Mary Gauthier",
+    "releaseDate": "2005",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mary Gauthier is an American singer and songwriter from Louisiana who began writing songs in her mid-thirties after a hard early life. Mercy Now is quiet and serious, with songs about family, faith and forgiveness sung in her low, plain voice. Its title track has been praised by many songwriters and critics."
   },
   {
     "id": "old-crow-medicine-show-o-c-m-s",
@@ -32959,6 +32999,16 @@ window.DJ_ALBUMS = [
     "history": "Butch Hancock is a songwriter from Lubbock, Texas, and a member of the Flatlanders. His debut album, released on his own label, is just his voice, guitar and harmonica. His witty, poetic songs about the plains of West Texas were later covered by Emmylou Harris and others."
   },
   {
+    "id": "hank-williams-40-greatest-hits",
+    "title": "40 Greatest Hits",
+    "artist": "Hank Williams",
+    "releaseDate": "1978",
+    "genre": "Country / Folk",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Hank Williams was an American country singer and songwriter from Alabama who died in 1953 at just 29 years old. 40 Greatest Hits gathers his classic songs, including \"Your Cheatin' Heart\", \"Hey, Good Lookin'\", \"I'm So Lonesome I Could Cry\" and \"Jambalaya\". These plain, honest songs shaped almost all the country music that came after him."
+  },
+  {
     "id": "townes-van-zandt-live-at-the-old-quarter-houston-texas",
     "title": "Live at the Old Quarter, Houston, Texas",
     "artist": "Townes Van Zandt",
@@ -32987,6 +33037,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "David Grisman is an American mandolin player from New Jersey who played bluegrass with Jerry Garcia. The David Grisman Quintet, with guitarist Tony Rice and violinist Darol Anger, mixes bluegrass with jazz, swing and Latin music in an instrumental style he called dawg music."
+  },
+  {
+    "id": "johnny-paycheck-take-this-job-and-shove-it",
+    "title": "Take This Job and Shove It",
+    "artist": "Johnny Paycheck",
+    "releaseDate": "1977",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Paycheck was an American country singer from Ohio who played with George Jones and became an outlaw country figure. The title song of Take This Job and Shove It was written by David Allan Coe and became a number-one country hit and an anthem for fed-up workers. It later inspired a 1981 movie of the same name."
   },
   {
     "id": "ola-belle-reed-my-epitaph",
@@ -34049,6 +34109,16 @@ window.DJ_ALBUMS = [
     "history": "Arlo Guthrie is an American folk singer and the son of Woody Guthrie. The title track of his debut is an 18-minute talking blues about being arrested for littering on Thanksgiving and how that record affected his draft for the Vietnam War. Many US radio stations play it every Thanksgiving."
   },
   {
+    "id": "porter-wagoner-the-cold-hard-facts-of-life",
+    "title": "The Cold Hard Facts of Life",
+    "artist": "Porter Wagoner",
+    "releaseDate": "1967",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Porter Wagoner was an American country singer from Missouri, famous for his flashy rhinestone suits and his long-running TV show, which introduced Dolly Parton. The Cold Hard Facts of Life is a dark album of cheating, murder and heartbreak. Its title song, written by Bill Anderson, was a top-five country hit."
+  },
+  {
     "id": "fred-neil-fred-neil",
     "title": "Fred Neil",
     "artist": "Fred Neil",
@@ -34177,6 +34247,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Roscoe Holcomb was an American singer and banjo player from eastern Kentucky who worked as a coal miner and laborer. The High Lonesome Sound, recorded by John Cohen for Folkways, captures his piercing, intense voice. The phrase \"high lonesome\" was used to describe his singing and later became a name for bluegrass singing."
+  },
+  {
+    "id": "roger-miller-the-return-of-roger-miller",
+    "title": "The Return of Roger Miller",
+    "artist": "Roger Miller",
+    "releaseDate": "1965",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Roger Miller was an American country singer and songwriter from Texas, raised in Oklahoma, known for funny, clever wordplay. The Return of Roger Miller includes \"King of the Road\", his cool, finger-snapping song about a happy hobo, which became a huge crossover hit. He later wrote the songs for the Broadway musical Big River."
   },
   {
     "id": "shirley-collins-and-davy-graham-folk-roots-new-routes",
