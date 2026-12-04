@@ -46609,6 +46609,16 @@ window.DJ_ALBUMS = [
     "history": "Laura Marling is an English folk singer and songwriter from Hampshire. I Speak Because I Can, her second album, has darker and more mature songs about womanhood and responsibility. It includes \"Devil's Spoke\" and \"Rambling Man\" and was nominated for the Mercury Prize."
   },
   {
+    "id": "bellowhead-hedonism",
+    "title": "Hedonism",
+    "artist": "Bellowhead",
+    "releaseDate": "2010",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bellowhead were an English folk big band of eleven musicians, led by singer Jon Boden, with horns, strings and percussion. Hedonism mixes traditional English folk songs with brass band, jazz and rock energy. It was one of the best-selling independent folk albums in British history."
+  },
+  {
     "id": "mumford-and-sons-sigh-no-more",
     "title": "Sigh No More",
     "artist": "Mumford & Sons",
@@ -46799,6 +46809,16 @@ window.DJ_ALBUMS = [
     "history": "Patty Griffin is an American singer-songwriter from Old Town, Maine, whose songs have been recorded by many other artists. Children Running Through mixes folk, rock and soul with her powerful voice. It includes \"Heavenly Day\" and \"Up to the Mountain (MLK Song)\", and features Emmylou Harris."
   },
   {
+    "id": "tinariwen-aman-iman-water-is-life",
+    "title": "Aman Iman: Water Is Life",
+    "artist": "Tinariwen",
+    "releaseDate": "2007",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tinariwen are a group of Tuareg musicians from the Sahara region of northern Mali. Their style, sometimes called desert blues, uses electric guitars with hypnotic rhythms and call-and-response singing. Aman Iman sings of exile, the desert and the struggles of the Tuareg people."
+  },
+  {
     "id": "dixie-chicks-taking-the-long-way",
     "title": "Taking the Long Way",
     "artist": "Dixie Chicks",
@@ -46857,6 +46877,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Rascal Flatts are an American country band with singer Gary LeVox. Me and My Gang debuted at number one on the main American album chart. It includes \"What Hurts the Most\", a heartbreaking ballad that became one of their biggest hits, and \"My Wish\"."
+  },
+  {
+    "id": "seth-lakeman-freedom-fields",
+    "title": "Freedom Fields",
+    "artist": "Seth Lakeman",
+    "releaseDate": "2006",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Seth Lakeman is an English folk singer and fiddler from Dartmoor in Devon. Freedom Fields has energetic songs based on stories and legends from the West Country of England. It reached the British top forty and helped bring English folk music to a wider audience."
   },
   {
     "id": "carrie-underwood-some-hearts",
@@ -47057,6 +47087,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Loretta Lynn was an American country singer from Kentucky, the coal miner's daughter who became a legend. Van Lear Rose was produced by Jack White of the White Stripes, who also plays guitar on it, and mixes her classic country storytelling with raw garage-rock energy. It won two Grammy Awards."
+  },
+  {
+    "id": "amadou-and-mariam-dimanche-a-bamako",
+    "title": "Dimanche à Bamako",
+    "artist": "Amadou & Mariam",
+    "releaseDate": "2004",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Amadou & Mariam are a married couple from Mali, both blind, who met at a school for the blind in Bamako. Dimanche à Bamako was produced by Manu Chao and mixes Malian blues with reggae and pop. Its joyful songs became a big hit in France and around the world."
   },
   {
     "id": "brad-paisley-mud-on-the-tires",
@@ -47839,6 +47879,26 @@ window.DJ_ALBUMS = [
     "history": "Ali Farka Touré was a guitarist and singer from Mali whose music showed the links between West African music and American blues. Talking Timbuktu was recorded with American guitarist Ry Cooder in Los Angeles. Its gentle, hypnotic songs won a Grammy Award and introduced many listeners to Malian music."
   },
   {
+    "id": "youssou-n-dour-the-guide-wommat",
+    "title": "The Guide (Wommat)",
+    "artist": "Youssou N'Dour",
+    "releaseDate": "1994",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Youssou N'Dour is a singer from Dakar, Senegal, famous for mbalax, a style mixing Senegalese drumming with pop. The Guide (Wommat) mixes African music with pop and rock. It includes \"7 Seconds\", a duet with Neneh Cherry sung in several languages, which became a big hit in Europe."
+  },
+  {
+    "id": "loreena-mckennitt-the-mask-and-mirror",
+    "title": "The Mask and Mirror",
+    "artist": "Loreena McKennitt",
+    "releaseDate": "1994",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Loreena McKennitt is a Canadian singer, harpist and composer known for mixing Celtic music with Middle Eastern and Spanish sounds. The Mask and Mirror was inspired by her travels in Spain and Morocco. It includes \"The Mystic's Dream\" and \"The Bonny Swans\"."
+  },
+  {
     "id": "nanci-griffith-other-voices-other-rooms",
     "title": "Other Voices, Other Rooms",
     "artist": "Nanci Griffith",
@@ -48529,6 +48589,26 @@ window.DJ_ALBUMS = [
     "history": "Nanci Griffith was an American folk and country singer-songwriter from Texas. Lone Star State of Mind was her first major-label album and had a more polished country sound. It includes her version of Julie Gold's \"From a Distance\", later a huge hit for Bette Midler, and the title song."
   },
   {
+    "id": "salif-keita-soro",
+    "title": "Soro",
+    "artist": "Salif Keita",
+    "releaseDate": "1987",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Salif Keita is a singer from Mali known as the Golden Voice of Africa. Born with albinism into a noble family, he faced prejudice when he chose to become a musician. Soro, recorded in Paris, mixes Malian music with synthesizers and horns, and it made him an international star."
+  },
+  {
+    "id": "runrig-the-cutter-and-the-clan",
+    "title": "The Cutter and the Clan",
+    "artist": "Runrig",
+    "releaseDate": "1987",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Runrig were a Scottish rock band from the Isle of Skye who sang in both English and Scottish Gaelic. The Cutter and the Clan mixes Celtic folk with big, anthemic rock. Its songs about Scottish history, land and identity made them one of the best-loved bands in Scotland."
+  },
+  {
     "id": "randy-travis-storms-of-life",
     "title": "Storms of Life",
     "artist": "Randy Travis",
@@ -48647,6 +48727,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Judds were the mother-and-daughter duo of Naomi and Wynonna Judd from Kentucky. Their first full album mixes country with folk and acoustic sounds, with Wynonna's powerful voice and Naomi's harmonies. Its title track and \"Mama He's Crazy\" were number-one hits, and they became one of the biggest acts of the 80s."
+  },
+  {
+    "id": "christy-moore-ride-on",
+    "title": "Ride On",
+    "artist": "Christy Moore",
+    "releaseDate": "1984",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Christy Moore is an Irish folk singer from County Kildare, a founder of the bands Planxty and Moving Hearts. Ride On, one of his most popular solo albums, includes songs about Irish life, politics and history. He became one of the most loved singers in Ireland."
+  },
+  {
+    "id": "clannad-magical-ring",
+    "title": "Magical Ring",
+    "artist": "Clannad",
+    "releaseDate": "1983",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Clannad are an Irish folk band from Gweedore in County Donegal, made up largely of members of one family. Magical Ring includes \"Theme from Harry's Game\", a haunting song in Irish Gaelic written for a television drama, which became a hit and influenced later Celtic music."
   },
   {
     "id": "alabama-mountain-music",
@@ -49109,6 +49209,16 @@ window.DJ_ALBUMS = [
     "history": "Norman Blake is an American guitarist and singer from Georgia who played with Johnny Cash, Bob Dylan and John Hartford. Whiskey Before Breakfast has old-time fiddle tunes and folk songs played on acoustic guitar. Its clean, flowing style made it a favorite of acoustic guitar players."
   },
   {
+    "id": "the-bothy-band-old-hag-you-have-killed-me",
+    "title": "Old Hag You Have Killed Me",
+    "artist": "The Bothy Band",
+    "releaseDate": "1976",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Bothy Band were an Irish traditional band known for fast, exciting playing of jigs and reels. Old Hag You Have Killed Me features fiddle, flute, uilleann pipes and the singing of Tríona Ní Dhomhnaill. Their energy influenced many later Irish and Celtic bands."
+  },
+  {
     "id": "bob-dylan-blood-on-the-tracks",
     "title": "Blood on the Tracks",
     "artist": "Bob Dylan",
@@ -49537,6 +49647,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Dolly Parton is an American singer, songwriter and actor from the Smoky Mountains of Tennessee. My Tennessee Mountain Home is a concept album about her childhood in a large, poor family in the mountains. It opens with a letter she wrote home after moving to Nashville."
+  },
+  {
+    "id": "the-chieftains-the-chieftains-4",
+    "title": "The Chieftains 4",
+    "artist": "The Chieftains",
+    "releaseDate": "1973",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Chieftains are an Irish traditional band from Dublin led by piper Paddy Moloney. The Chieftains 4 has lively and gentle Irish tunes played on pipes, fiddle, flute, harp and bodhrán. Their albums helped bring traditional Irish music to audiences around the world."
   },
   {
     "id": "nick-drake-pink-moon",
@@ -50569,6 +50689,16 @@ window.DJ_ALBUMS = [
     "history": "Loretta Lynn was an American country singer from Butcher Hollow, Kentucky, a coal miner's daughter. This album's title song is a bold warning to a husband who comes home drunk. It became her first number-one country hit, and the album was a big success for a woman in country music."
   },
   {
+    "id": "the-dubliners-a-drop-of-the-hard-stuff",
+    "title": "A Drop of the Hard Stuff",
+    "artist": "The Dubliners",
+    "releaseDate": "1967",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Dubliners were an Irish folk band from Dublin known for their rough voices and lively pub songs. A Drop of the Hard Stuff was their breakthrough album. It includes \"Seven Drunken Nights\", a humorous song that became a top-ten hit in the United Kingdom despite being banned in Ireland."
+  },
+  {
     "id": "fred-neil-fred-neil",
     "title": "Fred Neil",
     "artist": "Fred Neil",
@@ -50757,6 +50887,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bill Monroe was an American mandolin player and singer from Kentucky, known as the Father of Bluegrass. His band the Blue Grass Boys gave the style its name. Bluegrass Instrumentals collects fast, exciting tunes without vocals, showing off mandolin, fiddle and banjo."
+  },
+  {
+    "id": "the-watersons-frost-and-fire",
+    "title": "Frost and Fire",
+    "artist": "The Watersons",
+    "releaseDate": "1965",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Watersons were an English folk group from Hull, a family of siblings who sang traditional songs in close, unaccompanied harmony. Frost and Fire collects old ritual and seasonal songs from the English calendar. It had a huge influence on the English folk revival."
   },
   {
     "id": "shirley-collins-and-davy-graham-folk-roots-new-routes",
