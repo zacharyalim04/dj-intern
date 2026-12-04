@@ -26749,6 +26749,16 @@ window.DJ_ALBUMS = [
     "history": "Duki is an Argentine rapper who became famous through freestyle battles in Buenos Aires. Desde el fin del mundo, whose title refers to Argentina being at the end of the world, mixes trap with rock and drill. It was one of the biggest albums of the Argentine trap scene."
   },
   {
+    "id": "jhay-cortez-timelezz",
+    "title": "Timelezz",
+    "artist": "Jhay Cortez",
+    "releaseDate": "2021",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jhay Cortez, also known as Jhayco, is a singer and songwriter from Puerto Rico who wrote hits for other artists before becoming a star. He became famous worldwide for \"Dákiti\" with Bad Bunny. Timelezz, his second album, mixes reggaeton, trap and pop, with guests like Myke Towers and Bad Bunny."
+  },
+  {
     "id": "bad-bunny-el-ultimo-tour-del-mundo",
     "title": "El Último Tour del Mundo",
     "artist": "Bad Bunny",
@@ -26827,6 +26837,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Myke Towers grew up in Río Piedras, Puerto Rico, and started writing raps as a teenager. He built his following with mixtapes on SoundCloud and YouTube. Easy Money Baby, his debut studio album, mixes Latin trap and reggaeton, with his fast, smooth flow, and \"La Playa\" became a summer hit."
+  },
+  {
+    "id": "pabllo-vittar-111",
+    "title": "111",
+    "artist": "Pabllo Vittar",
+    "releaseDate": "2020",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Pabllo Vittar is a Brazilian drag queen and singer, the most-followed drag performer in the world on social media. 111 mixes pop with Brazilian forró, brega and funk, with lyrics in Portuguese, Spanish and English. It features Charli XCX and Thalía, and it is a bold, colorful celebration of queer culture."
   },
   {
     "id": "becky-g-mala-santa",
@@ -26979,6 +26999,16 @@ window.DJ_ALBUMS = [
     "history": "Nicki Nicole is a singer and rapper from Rosario, Argentina, who became famous as a teenager with \"Wapo traketero\". Her debut album mixes trap, R&B and pop, and her collaboration with Bizarrap made her one of the leading women in Latin urban music."
   },
   {
+    "id": "emicida-amarelo",
+    "title": "AmarElo",
+    "artist": "Emicida",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Emicida is a rapper from São Paulo. AmarElo mixes hip-hop with samba and MPB, and its title plays on the words for yellow and love. It has guests like Pabllo Vittar, Majur and Zeca Pagodinho, and its themes of Black Brazilian history and hope were later explored in a Netflix documentary."
+  },
+  {
     "id": "bad-bunny-x-100pre",
     "title": "X 100PRE",
     "artist": "Bad Bunny",
@@ -27127,6 +27157,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Nicky Jam was a reggaeton star in the early 2000s but fell into drug addiction and moved to Colombia to start over. He made a huge comeback with \"El Perdón\" with Enrique Iglesias. Fénix, named after the phoenix that rises from its ashes, includes \"Hasta el Amanecer\" and reflects his rebirth."
+  },
+  {
+    "id": "christian-nodal-me-deje-llevar",
+    "title": "Me dejé llevar",
+    "artist": "Christian Nodal",
+    "releaseDate": "2017",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Christian Nodal is a singer from Caborca, Sonora, Mexico. His debut album mixes mariachi trumpets and violins with the accordion and bass of norteño music, a blend he called mariacheño. Its single \"Adiós amor\" became a huge hit when he was just 18 and made him one of the youngest stars of regional Mexican music."
   },
   {
     "id": "j-balvin-energia",
@@ -27309,6 +27349,16 @@ window.DJ_ALBUMS = [
     "history": "Romeo Santos, from the Bronx, was the lead singer of the bachata group Aventura. His first solo album keeps the guitar-led Dominican bachata sound and adds big guests such as Usher, Lil Wayne and Mario Domm. \"Promise\" and \"You\" were huge hits, and in 2014 he played two sold-out shows at Yankee Stadium."
   },
   {
+    "id": "criolo-no-na-orelha",
+    "title": "Nó na orelha",
+    "artist": "Criolo",
+    "releaseDate": "2011",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Criolo is a rapper from São Paulo who had spent years in the city's underground hip-hop scene. Nó na orelha mixes rap with samba, Afrobeat and reggae, and its lyrics deal with poverty and inequality. It was praised as one of the best Brazilian albums of the 2010s and brought him a large audience."
+  },
+  {
     "id": "calle-13-entren-los-que-quieran",
     "title": "Entren Los Que Quieran",
     "artist": "Calle 13",
@@ -27399,6 +27449,16 @@ window.DJ_ALBUMS = [
     "history": "Quantic is Will Holland, an English producer and multi-instrumentalist who moved to Cali, Colombia. With his Combo Bárbaro he recorded with local musicians, mixing salsa, cumbia, Cuban descarga and Afro-Colombian music with soul and funk. The album was released on the British label Tru Thoughts."
   },
   {
+    "id": "jenni-rivera-la-gran-senora",
+    "title": "La gran señora",
+    "artist": "Jenni Rivera",
+    "releaseDate": "2009",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jenni Rivera was a singer from Long Beach, California, known as La Diva de la Banda. La gran señora mixes banda and mariachi with emotional songs about love and strength. Its title track was a big hit. Her honesty about her difficult life made her beloved, and she died in a plane crash in 2012."
+  },
+  {
     "id": "ximena-sarinana-mediocre",
     "title": "Mediocre",
     "artist": "Ximena Sariñana",
@@ -27479,6 +27539,16 @@ window.DJ_ALBUMS = [
     "history": "Fijación Oral, Vol. 1 was Shakira's Spanish-language half of a two-album project, with the English Oral Fixation, Vol. 2 following months later. It includes \"La Tortura,\" with Alejandro Sanz, which became a huge hit. It won the Grammy for Best Latin Rock/Alternative Album."
   },
   {
+    "id": "ceu-ceu",
+    "title": "CéU",
+    "artist": "Céu",
+    "releaseDate": "2005",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Céu is a singer-songwriter from São Paulo. Her debut album mixes Brazilian samba and MPB with reggae, dub, jazz and electronic beats. Its warm, laid-back sound made it popular outside Brazil, and it was nominated for a Grammy in the US. It was released internationally by Starbucks' Hear Music label."
+  },
+  {
     "id": "rbd-rebelde",
     "title": "Rebelde",
     "artist": "RBD",
@@ -27527,6 +27597,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jorge Drexler is a Uruguayan singer-songwriter who trained as a doctor before moving to Madrid. Eco mixes folk guitar and gentle electronic textures with thoughtful lyrics. It includes \"Al otro lado del río\", written for The Motorcycle Diaries, which won the Academy Award for Best Original Song, the first Spanish-language song to win."
+  },
+  {
+    "id": "zion-and-lennox-motivando-a-la-yal",
+    "title": "Motivando a la Yal",
+    "artist": "Zion & Lennox",
+    "releaseDate": "2004",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Zion & Lennox are a reggaeton duo from Carolina, Puerto Rico. Their debut album came out during reggaeton's first big boom in the mid-2000s. Their smooth, melodic style, with Zion singing and Lennox rapping, made it popular, and \"yal\" is Puerto Rican slang for a girl."
   },
   {
     "id": "julieta-venegas-si",
@@ -27599,6 +27679,16 @@ window.DJ_ALBUMS = [
     "history": "Kinky are a band from Monterrey, Mexico, who mix rock and electronic dance music with Mexican cumbia and norteño accordion. Their debut album includes \"Más\", which was used in films and TV. Their energetic live shows made them popular in the United States as well as Mexico."
   },
   {
+    "id": "amaral-estrella-de-mar",
+    "title": "Estrella de mar",
+    "artist": "Amaral",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Amaral are the duo of singer Eva Amaral and guitarist Juan Aguirre from Zaragoza, Spain. Estrella de mar was their breakthrough, with folk-influenced pop-rock and Amaral's strong voice. \"Sin ti no soy nada\" became one of the most famous Spanish pop songs of the 2000s, and the album sold over a million copies."
+  },
+  {
     "id": "celia-cruz-la-negra-tiene-tumbao",
     "title": "La Negra Tiene Tumbao",
     "artist": "Celia Cruz",
@@ -27617,6 +27707,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Babasónicos are a band from Buenos Aires, led by Adrián Dárgelos, known for stylish, ironic rock. Jessico includes \"El Loco\" and \"Los Calientes,\" and it made them one of Argentina's most popular bands of the 2000s."
+  },
+  {
+    "id": "celso-pina-barrio-bravo",
+    "title": "Barrio Bravo",
+    "artist": "Celso Piña",
+    "releaseDate": "2001",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Celso Piña was an accordion player from Monterrey, Mexico, known as the Rebel of the Accordion. He played Colombian cumbia in his own style. Barrio Bravo mixes cumbia with hip-hop, ska and electronic music. Its song \"Cumbia sobre el río\" became a hit."
   },
   {
     "id": "la-oreja-de-van-gogh-el-viaje-de-copperpot",
@@ -27719,6 +27819,16 @@ window.DJ_ALBUMS = [
     "history": "Ibrahim Ferrer was a Cuban singer who had retired and was shining shoes when he was asked to join the Buena Vista Social Club project. At 72, he recorded this solo album of boleros and son with Ry Cooder and producer Nick Gold. It made him a late-life international star and won a Latin Grammy."
   },
   {
+    "id": "estopa-estopa",
+    "title": "Estopa",
+    "artist": "Estopa",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Estopa are the brothers José and David Muñoz from Cornellà, near Barcelona, who worked in a car factory before becoming famous. Their debut mixes rumba with rock and pop, with humorous lyrics about everyday life. \"La raja de tu falda\" became a huge hit, and the album sold over a million copies in Spain."
+  },
+  {
     "id": "shakira-donde-estan-los-ladrones",
     "title": "Dónde Están los Ladrones?",
     "artist": "Shakira",
@@ -27767,6 +27877,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ozomatli are a Los Angeles band whose members come from Mexican, African-American, Japanese and other backgrounds. Their debut mixes salsa, cumbia, hip-hop, funk and rock, with lyrics in Spanish and English. Their energetic shows and activism made them a symbol of multicultural Los Angeles."
+  },
+  {
+    "id": "los-planetas-una-semana-en-el-motor-de-un-autobus",
+    "title": "Una semana en el motor de un autobús",
+    "artist": "Los Planetas",
+    "releaseDate": "1998",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Planetas are a band from Granada, Spain, led by J, the singer Juan Ramón Rodríguez. Their third album mixes noisy, dreamy guitars with lyrics about drugs, depression and failed love. It is often named as the best Spanish indie rock album of the 1990s."
+  },
+  {
+    "id": "vico-c-aquel-que-habia-muerto",
+    "title": "Aquel que había muerto",
+    "artist": "Vico C",
+    "releaseDate": "1998",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Vico C is a rapper from Puerto Rico who was one of the pioneers of Spanish-language rap in the late 80s. After a car crash and struggles with addiction, he made a comeback with this album, whose title means \"He who had died\". It includes songs about his religious conversion, and it was a big success."
   },
   {
     "id": "marc-anthony-contra-la-corriente",
@@ -27847,6 +27977,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Alejandro Fernández is a Mexican singer and the son of ranchera legend Vicente Fernández. Me Estoy Enamorando, produced by Emilio Estefan, was his first pop album after years of singing mariachi music. Its success made him a pan-Latin pop star."
+  },
+  {
+    "id": "racionais-mc-s-sobrevivendo-no-inferno",
+    "title": "Sobrevivendo no Inferno",
+    "artist": "Racionais MC's",
+    "releaseDate": "1997",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Racionais MC's are a hip-hop group from the outskirts of São Paulo led by Mano Brown. Sobrevivendo no Inferno, which means Surviving in Hell, has raw songs about poverty, police violence and racism. \"Diário de um detento\", written from the diary of a prisoner, became a classic. It sold over a million copies independently."
   },
   {
     "id": "aterciopelados-la-pipa-de-la-paz",
@@ -27959,6 +28099,16 @@ window.DJ_ALBUMS = [
     "history": "Marisa Monte is a Brazilian singer from Rio de Janeiro trained in opera. Verde, Anil, Amarelo, Cor-de-Rosa e Carvão, produced with Arto Lindsay, includes collaborations with Velha Guarda da Portela, a group of veteran samba musicians. She later formed the trio Tribalistas."
   },
   {
+    "id": "chico-science-and-nacao-zumbi-da-lama-ao-caos",
+    "title": "Da lama ao caos",
+    "artist": "Chico Science & Nação Zumbi",
+    "releaseDate": "1994",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Chico Science & Nação Zumbi were a band from Recife, Brazil, who created manguebeat, a mix of maracatu drums, rock, funk and hip-hop. Their debut is a manifesto of that movement, with lyrics about poverty and the city's mangrove swamps. Chico Science died in a car crash in 1997."
+  },
+  {
     "id": "gloria-estefan-mi-tierra",
     "title": "Mi Tierra",
     "artist": "Gloria Estefan",
@@ -28069,6 +28219,16 @@ window.DJ_ALBUMS = [
     "history": "Marisa Monte is a Brazilian singer from Rio de Janeiro who trained in opera before turning to popular music. Her second album was produced by Arto Lindsay, with Ryuichi Sakamoto and John Zorn among the guests. It mixes samba and MPB with soft pop and experimental touches, and it made her one of Brazil's most respected singers."
   },
   {
+    "id": "gloria-trevi-tu-angel-de-la-guarda",
+    "title": "Tu ángel de la guarda",
+    "artist": "Gloria Trevi",
+    "releaseDate": "1991",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gloria Trevi is a singer from Monterrey, Mexico, famous in the early 90s for her wild hair, torn clothes and rebellious lyrics. Her second album includes \"Pelo suelto\", a song about freedom that became an anthem for young women. Her provocative image made her one of the most talked-about stars in Mexico."
+  },
+  {
     "id": "juan-luis-guerra-y-440-bachata-rosa",
     "title": "Bachata Rosa",
     "artist": "Juan Luis Guerra y 440",
@@ -28129,6 +28289,16 @@ window.DJ_ALBUMS = [
     "history": "Gipsy Kings are a group of Romani musicians from the south of France, mostly from two families, the Reyes and the Baliardos. Their self-titled album mixes flamenco guitar with pop and rumba rhythms. Songs like \"Bamboléo\" and \"Djobi Djoba\" became worldwide hits, and the album sold millions."
   },
   {
+    "id": "radio-futura-la-cancion-de-juan-perro",
+    "title": "La canción de Juan Perro",
+    "artist": "Radio Futura",
+    "releaseDate": "1987",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Radio Futura were a band from Madrid led by Santiago Auserón. La canción de Juan Perro mixes rock with Latin, African and Caribbean rhythms, and Auserón's lyrics are poetic and literary. It is often named among the most important Spanish rock albums, and Auserón later used Juan Perro as his solo name."
+  },
+  {
     "id": "soda-stereo-signos",
     "title": "Signos",
     "artist": "Soda Stereo",
@@ -28167,6 +28337,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Los Prisioneros were a trio from San Miguel, a working-class district of Santiago, Chile. Their second album uses simple synth-pop and new-wave sounds, but its lyrics attacked inequality and the Pinochet dictatorship. \"El baile de los que sobran\" became an anthem for young Chileans with no future, and the song is still sung at protests."
+  },
+  {
+    "id": "legiao-urbana-dois",
+    "title": "Dois",
+    "artist": "Legião Urbana",
+    "releaseDate": "1986",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Legião Urbana were a band from Brasília led by Renato Russo, a poet and singer. Their second album includes \"Eduardo e Mônica\", a story song about an unlikely couple, and \"Tempo perdido\". It sold over a million copies, and Russo's thoughtful lyrics made the band one of the most loved in Brazil."
+  },
+  {
+    "id": "titas-cabeca-dinossauro",
+    "title": "Cabeça Dinossauro",
+    "artist": "Titãs",
+    "releaseDate": "1986",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Titãs are a rock band from São Paulo with several singers. Cabeça Dinossauro, influenced by punk and new wave, attacked the police, the church and the state, as Brazil came out of military rule. Songs like \"Polícia\" made it controversial, and it is often called one of the best Brazilian rock albums."
+  },
+  {
+    "id": "os-paralamas-do-sucesso-selvagem",
+    "title": "Selvagem?",
+    "artist": "Os Paralamas do Sucesso",
+    "releaseDate": "1986",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Os Paralamas do Sucesso are a rock band from Rio de Janeiro led by Herbert Vianna. Selvagem? mixes rock with reggae, ska and Afro-Brazilian rhythms, and its lyrics focus on poverty and violence. Songs like \"Alagados\" made it a big success in Brazil and Argentina."
   },
   {
     "id": "hombres-g-hombres-g",
@@ -28217,6 +28417,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Los Prisioneros were a band from San Miguel, Santiago, Chile, led by Jorge González. Their debut album mixed new wave and punk with sharp lyrics about class and politics, released during Pinochet's dictatorship. They became one of the most important bands in Chilean history."
+  },
+  {
+    "id": "alaska-y-dinarama-deseo-carnal",
+    "title": "Deseo carnal",
+    "artist": "Alaska y Dinarama",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Alaska y Dinarama were a band from Madrid led by Mexican-born singer Alaska, a key figure of La Movida Madrileña, the explosion of art and music after the end of Franco's dictatorship. Deseo carnal mixes synth-pop with punk attitude, and \"Cómo pudiste hacerme esto a mí\" became an anthem."
   },
   {
     "id": "charly-garcia-clics-modernos",
@@ -28587,6 +28797,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Pianist Eddie Palmieri was one of the boldest bandleaders in New York salsa. Harlem River Drive was a side project that mixed Latin rhythms with funk, soul and jazz, and the lyrics spoke about poverty and racism in the city. It sold poorly at first, but it later became a sought-after record for crate diggers and DJs."
+  },
+  {
+    "id": "quilapayun-cantata-santa-maria-de-iquique",
+    "title": "Cantata Santa María de Iquique",
+    "artist": "Quilapayún",
+    "releaseDate": "1970",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Quilapayún are a Chilean folk group from the Nueva Canción movement. This cantata, composed by Luis Advis, tells the story of the 1907 massacre of striking nitrate miners and their families in the city of Iquique. After the 1973 coup, the group went into exile in France, and the work became a symbol of resistance."
   },
   {
     "id": "mercedes-sosa-mujeres-argentinas",
