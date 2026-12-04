@@ -7519,6 +7519,16 @@ window.DJ_ALBUMS = [
     "history": "Fujii Kaze is a Japanese singer-songwriter and pianist from Okayama who became known for piano covers on YouTube. His debut mixes J-pop with R&B, soul and jazz, sung in his local dialect. Its song \"Shinunoga E-Wa\" later went viral worldwide on TikTok."
   },
   {
+    "id": "selena-gomez-rare",
+    "title": "Rare",
+    "artist": "Selena Gomez",
+    "releaseDate": "2020",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Selena Gomez is an American singer and actress from Grand Prairie, Texas. Rare is a personal album about self-love and healing after a difficult relationship. It includes \"Lose You to Love Me\", her first number-one hit in America, and debuted at number one on the Billboard 200."
+  },
+  {
     "id": "harry-styles-fine-line",
     "title": "Fine Line",
     "artist": "Harry Styles",
@@ -7827,6 +7837,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Troye Sivan is an Australian singer, songwriter and actor born in South Africa and raised in Perth, who first became famous on YouTube. Bloom mixes glossy synth-pop with open, honest songs about young gay love and growing up. It includes \"My My My!\" and the title track, and critics praised it widely."
+  },
+  {
+    "id": "mariah-carey-caution",
+    "title": "Caution",
+    "artist": "Mariah Carey",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mariah Carey is an American singer from New York famous for her five-octave vocal range. Caution is a short, modern R&B album with producers including Timbaland and Skrillex. Critics praised it as one of her best later albums, and it includes \"With You\" and \"GTFO\"."
+  },
+  {
+    "id": "shawn-mendes-shawn-mendes",
+    "title": "Shawn Mendes",
+    "artist": "Shawn Mendes",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Shawn Mendes is a Canadian singer-songwriter from Pickering, Ontario. His self-titled third album has a more grown-up sound mixing pop, soul and rock. It includes \"In My Blood\" and \"If I Can't Have You\", and debuted at number one in America."
   },
   {
     "id": "charli-xcx-pop-2",
@@ -8469,6 +8499,16 @@ window.DJ_ALBUMS = [
     "history": "Miley Cyrus is an American singer and actress from Tennessee who became famous on the TV show Hannah Montana. Bangerz was her first album after leaving that image behind, mixing pop with hip-hop production by Mike Will Made It. It includes \"Wrecking Ball\", her first number-one hit in America, and \"We Can't Stop\"."
   },
   {
+    "id": "justin-timberlake-the-20-20-experience",
+    "title": "The 20/20 Experience",
+    "artist": "Justin Timberlake",
+    "releaseDate": "2013",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Justin Timberlake is an American singer and actor from Tennessee, formerly of NSYNC. The 20/20 Experience was his first album in seven years, with long, soulful songs produced by Timbaland. It includes \"Suit & Tie\" with Jay-Z and \"Mirrors\", and was the best-selling album of 2013 in America."
+  },
+  {
     "id": "ellie-goulding-halcyon",
     "title": "Halcyon",
     "artist": "Ellie Goulding",
@@ -8537,6 +8577,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Marina Diamandis is a Welsh singer and songwriter of Greek heritage. Electra Heart, her second album, is a concept record built around a fictional character who parodies American pop-culture ideas about women. It includes \"Primadonna\" and became her first number-one album in the UK."
+  },
+  {
+    "id": "rihanna-unapologetic",
+    "title": "Unapologetic",
+    "artist": "Rihanna",
+    "releaseDate": "2012",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Rihanna is a singer from Barbados and one of the best-selling artists of all time. Unapologetic, her seventh album, mixes pop, R&B, dubstep and dancehall. It includes \"Diamonds\", written with Sia, and \"Stay\" with Mikky Ekko, and was her first number-one album in America."
   },
   {
     "id": "kelly-clarkson-stronger",
@@ -8799,6 +8849,16 @@ window.DJ_ALBUMS = [
     "history": "Lily Allen is an English singer-songwriter from London. It's Not Me, It's You, her second album, moved from ska and reggae toward electro-pop, made with producer Greg Kurstin. It includes \"The Fear\", a UK number-one hit about fame and money, and \"Not Fair\"."
   },
   {
+    "id": "whitney-houston-i-look-to-you",
+    "title": "I Look to You",
+    "artist": "Whitney Houston",
+    "releaseDate": "2009",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Whitney Houston was an American singer from Newark, New Jersey, famous for her powerful voice. I Look to You was her comeback album after years of personal struggles, and it debuted at number one in America. It includes the title song, written by R. Kelly, and \"Million Dollar Bill\", written by Alicia Keys."
+  },
+  {
     "id": "beyonce-i-am-sasha-fierce",
     "title": "I Am... Sasha Fierce",
     "artist": "Beyoncé",
@@ -8917,6 +8977,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "P!nk is an American singer from Pennsylvania known for her rebellious style and acrobatic live shows. Funhouse was written after her separation from motocross racer Carey Hart. It includes \"So What\", her first solo number-one hit in America, and \"Sober\"."
+  },
+  {
+    "id": "janet-jackson-discipline",
+    "title": "Discipline",
+    "artist": "Janet Jackson",
+    "releaseDate": "2008",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Janet Jackson is an American singer and dancer from Gary, Indiana. Discipline was her first album for Island Records and has an electronic, club-focused sound with producers including Rodney Jerkins and Jermaine Dupri. It debuted at number one in America and includes \"Feedback\"."
+  },
+  {
+    "id": "britney-spears-circus",
+    "title": "Circus",
+    "artist": "Britney Spears",
+    "releaseDate": "2008",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Britney Spears is an American pop singer from Mississippi. Circus was her comeback album after a difficult period in her personal life. It includes \"Womanizer\", her first number-one hit in America in nearly ten years, and the title song, and debuted at number one."
   },
   {
     "id": "onerepublic-dreaming-out-loud",
@@ -9149,6 +9229,16 @@ window.DJ_ALBUMS = [
     "history": "Gwen Stefani is an American singer from Anaheim, California, and the lead singer of No Doubt. The Sweet Escape, her second solo album, mixes pop, dance and hip-hop. It includes \"Wind It Up\", which samples \"The Lonely Goatherd\" from The Sound of Music, and the title song with Akon."
   },
   {
+    "id": "christina-aguilera-back-to-basics",
+    "title": "Back to Basics",
+    "artist": "Christina Aguilera",
+    "releaseDate": "2006",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Christina Aguilera is an American singer from Staten Island, New York, famous for her powerful voice. Back to Basics is a double album inspired by jazz, soul and blues music of the 1920s to 1940s. It includes \"Ain't No Other Man\", which won a Grammy, and \"Hurt\"."
+  },
+  {
     "id": "the-pussycat-dolls-pcd",
     "title": "PCD",
     "artist": "The Pussycat Dolls",
@@ -9339,6 +9429,16 @@ window.DJ_ALBUMS = [
     "history": "Amy Winehouse was an English singer and songwriter from London, famous for her powerful, jazzy voice. Frank, her debut album, mixes jazz, soul and hip-hop with frank, witty lyrics about relationships. It includes \"Stronger Than Me\", which won an Ivor Novello Award, and \"In My Bed\"."
   },
   {
+    "id": "madonna-american-life",
+    "title": "American Life",
+    "artist": "Madonna",
+    "releaseDate": "2003",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Madonna is an American pop singer from Michigan. American Life, made with French producer Mirwais, mixes acoustic guitars and electronic beats with lyrics criticizing fame and the American dream. It includes \"Die Another Day\", the theme for the James Bond film, and \"Hollywood\"."
+  },
+  {
     "id": "justin-timberlake-justified",
     "title": "Justified",
     "artist": "Justin Timberlake",
@@ -9467,6 +9567,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "P!nk is Alecia Moore, a singer from Doylestown, Pennsylvania, who first had R&B hits. For her second album she worked with Linda Perry of 4 Non Blondes and took a rockier, more personal direction. Songs like \"Get the Party Started\", \"Don't Let Me Get Me\" and \"Just Like a Pill\" made it a worldwide hit that sold millions."
+  },
+  {
+    "id": "michael-jackson-invincible",
+    "title": "Invincible",
+    "artist": "Michael Jackson",
+    "releaseDate": "2001",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Michael Jackson was an American singer from Gary, Indiana, called the King of Pop. Invincible was his last studio album released in his lifetime, made mostly with producer Rodney Jerkins. It debuted at number one in America and includes \"You Rock My World\" and \"Butterflies\"."
+  },
+  {
+    "id": "britney-spears-britney",
+    "title": "Britney",
+    "artist": "Britney Spears",
+    "releaseDate": "2001",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Britney Spears is an American pop singer from Mississippi, raised in Louisiana. Britney, her third album, has a more grown-up sound with producers like the Neptunes. It includes \"I'm a Slave 4 U\", famous for her performance with a snake at the MTV Video Music Awards, and \"Overprotected\"."
   },
   {
     "id": "robbie-williams-sing-when-you-re-winning",
@@ -9957,6 +10077,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Seal is a singer from London of Nigerian and Brazilian heritage. His second album, also called Seal, was produced by Trevor Horn. It includes \"Kiss from a Rose\", which became a huge hit after it was used in the film Batman Forever and won three Grammys, including Record of the Year."
+  },
+  {
+    "id": "madonna-bedtime-stories",
+    "title": "Bedtime Stories",
+    "artist": "Madonna",
+    "releaseDate": "1994",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Madonna is an American pop singer from Michigan, called the Queen of Pop. Bedtime Stories has a softer R&B sound, made with producers including Babyface and Dallas Austin, after the controversy around her Erotica era. It includes \"Take a Bow\", which spent seven weeks at number one in America, and \"Human Nature\"."
   },
   {
     "id": "bjork-debut",
