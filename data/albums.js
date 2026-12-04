@@ -18069,6 +18069,16 @@ window.DJ_ALBUMS = [
     "history": "Estelle is an English singer and rapper from London. Shine was released on John Legend's label and mixes R&B, hip-hop, reggae and soul. It includes \"American Boy\", a duet with Kanye West, which reached number one in the UK and won a Grammy."
   },
   {
+    "id": "ne-yo-year-of-the-gentleman",
+    "title": "Year of the Gentleman",
+    "artist": "Ne-Yo",
+    "releaseDate": "2008",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ne-Yo is an American singer and songwriter from Arkansas, raised in Las Vegas, who wrote hits for Rihanna and Beyoncé. Year of the Gentleman is a stylish R&B and pop album inspired by classic crooners. It includes \"Closer\" and \"Miss Independent\", which won a Grammy."
+  },
+  {
     "id": "sharon-jones-and-the-dap-kings-100-days-100-nights",
     "title": "100 Days, 100 Nights",
     "artist": "Sharon Jones & The Dap-Kings",
@@ -18197,6 +18207,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Keyshia Cole is a singer from Oakland who grew up in hard circumstances. Her debut includes \"Love\", a dramatic ballad, and \"I Should Have Cheated\". Her raw, emotional voice and stories of heartbreak made her a star, and the album went platinum. Her life was later shown in the reality series Keyshia Cole: The Way It Is."
+  },
+  {
+    "id": "mary-j-blige-the-breakthrough",
+    "title": "The Breakthrough",
+    "artist": "Mary J. Blige",
+    "releaseDate": "2005",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mary J. Blige is an American singer from the Bronx, known as the Queen of Hip-Hop Soul. The Breakthrough is more joyful and confident than her earlier, painful records. It includes \"Be Without You\", which spent a record number of weeks at number one on the R&B chart, and a version of U2's \"One\" with Bono."
+  },
+  {
+    "id": "amerie-touch",
+    "title": "Touch",
+    "artist": "Amerie",
+    "releaseDate": "2005",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Amerie is an American R&B singer born in New Jersey to a military family and partly raised in Korea and Germany. Touch includes \"1 Thing\", produced by Rich Harrison, built on a pounding, go-go-style drum break. The song became a big hit and is often named one of the best R&B songs of the 2000s."
   },
   {
     "id": "john-legend-get-lifted",
@@ -18489,6 +18519,26 @@ window.DJ_ALBUMS = [
     "history": "Res is a singer from Philadelphia whose debut album was written and produced largely with Santi White, later known as Santigold. It mixes R&B with rock guitars and pop hooks in a way that was unusual at the time. It flopped commercially, but its single \"Golden Boys\" and its genre-blending style later earned it cult status."
   },
   {
+    "id": "destiny-s-child-survivor",
+    "title": "Survivor",
+    "artist": "Destiny's Child",
+    "releaseDate": "2001",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Destiny's Child were an American R&B group from Houston led by Beyoncé. Survivor was their first album as a trio and includes \"Survivor\", a defiant anthem about lineup changes, \"Bootylicious\" and \"Independent Women Part I\". It debuted at number one and sold millions worldwide."
+  },
+  {
+    "id": "jill-scott-experience-jill-scott-826",
+    "title": "Experience: Jill Scott 826+",
+    "artist": "Jill Scott",
+    "releaseDate": "2001",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jill Scott is an American singer and poet from Philadelphia, a key figure in neo-soul. Experience: Jill Scott 826+ is mostly a live album, recorded in Washington, D.C., on August 26, along with some new studio songs. It shows off her warm voice, humor and spoken-word poetry with a full live band."
+  },
+  {
     "id": "erykah-badu-mama-s-gun",
     "title": "Mama's Gun",
     "artist": "Erykah Badu",
@@ -18659,6 +18709,16 @@ window.DJ_ALBUMS = [
     "history": "Donell Jones is an American R&B singer and producer from Chicago. Where I Wanna Be includes \"U Know What's Up\", with Lisa \"Left Eye\" Lopes of TLC, which became a big hit, and the title track about a man torn between his girlfriend and freedom. It went platinum."
   },
   {
+    "id": "tlc-fanmail",
+    "title": "FanMail",
+    "artist": "TLC",
+    "releaseDate": "1999",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "TLC were an American R&B and pop group from Atlanta, made up of T-Boz, Left Eye and Chilli. FanMail has a futuristic, digital theme and includes \"No Scrubs\", a sharp song rejecting men with no money or ambition, and \"Unpretty\", about self-esteem. Both reached number one, and the album won Grammys."
+  },
+  {
     "id": "lauryn-hill-the-miseducation-of-lauryn-hill",
     "title": "The Miseducation of Lauryn Hill",
     "artist": "Lauryn Hill",
@@ -18697,6 +18757,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Tyrese Gibson is an American singer and actor from Watts, Los Angeles, who first became known singing in a Coca-Cola commercial. His debut album includes \"Sweet Lady\", a romantic ballad that became a big hit. He later starred in the Fast & Furious films."
+  },
+  {
+    "id": "maxwell-embrya",
+    "title": "Embrya",
+    "artist": "Maxwell",
+    "releaseDate": "1998",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Maxwell is an American R&B singer from Brooklyn known for his smooth falsetto. Embrya is a dreamy, abstract and spiritual album with long, mysterious songs and unusual titles. It divided critics at first but includes \"Matrimony: Maybe You\" and \"Luxury: Cococure\", and has grown in reputation."
+  },
+  {
+    "id": "whitney-houston-my-love-is-your-love",
+    "title": "My Love Is Your Love",
+    "artist": "Whitney Houston",
+    "releaseDate": "1998",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Whitney Houston was an American singer from New Jersey, one of the best-selling and most admired vocalists ever. My Love Is Your Love mixes R&B, hip-hop and reggae with producers like Wyclef Jean and Missy Elliott. It includes \"It's Not Right but It's Okay\" and the title song, and won her a Grammy."
   },
   {
     "id": "janet-jackson-the-velvet-rope",
@@ -18747,6 +18827,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Next were a vocal group from Minneapolis. Their debut album includes \"Too Close\", a sensual song that topped the US chart and was the biggest hit of 1998 in America. It was co-produced by KayGee of Naughty by Nature."
+  },
+  {
+    "id": "joe-all-that-i-am",
+    "title": "All That I Am",
+    "artist": "Joe",
+    "releaseDate": "1997",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joe Thomas is an American R&B singer and producer from Georgia, raised in Alabama, known for smooth love songs. All That I Am was his second album and includes \"Don't Wanna Be a Player\" and \"All the Things (Your Man Won't Do)\", both hits. It established him as one of the top R&B balladeers of the late 1990s."
   },
   {
     "id": "ginuwine-ginuwine-the-bachelor",
@@ -18847,6 +18937,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kenny Lattimore is an American R&B singer from Washington, D.C., known for his smooth, warm voice and romantic songs. His debut album includes \"For You\", a tender wedding ballad that became one of the most popular R&B love songs of the 1990s. He later recorded duet albums with his then-wife, Chanté Moore."
+  },
+  {
+    "id": "toni-braxton-secrets",
+    "title": "Secrets",
+    "artist": "Toni Braxton",
+    "releaseDate": "1996",
+    "genre": "R&B / Soul",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Toni Braxton is an American singer from Maryland with a deep, smoky voice. Secrets includes \"Un-Break My Heart\", a dramatic ballad written by Diane Warren that became a worldwide number-one hit, and \"You're Makin' Me High\". It sold millions and won her Grammy Awards."
+  },
+  {
+    "id": "babyface-the-day",
+    "title": "The Day",
+    "artist": "Babyface",
+    "releaseDate": "1996",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Babyface is an American singer, songwriter and producer from Indianapolis who wrote and produced hits for Whitney Houston, Boyz II Men and Toni Braxton. The Day is a warm, gentle album with guests including Stevie Wonder, Eric Clapton and Mariah Carey. It includes \"Every Time I Close My Eyes\"."
   },
   {
     "id": "mariah-carey-daydream",
