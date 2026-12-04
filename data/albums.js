@@ -14379,6 +14379,16 @@ window.DJ_ALBUMS = [
     "history": "Ashanti is an American singer from Glen Cove, New York, who sang hooks on rap hits by Ja Rule and Fat Joe for the label Murder Inc. Her debut album set a sales record for a female debut in its first week. It includes \"Foolish\" and won the Grammy for Best Contemporary R&B Album."
   },
   {
+    "id": "goapele-even-closer",
+    "title": "Even Closer",
+    "artist": "Goapele",
+    "releaseDate": "2002",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Goapele is an American singer from Oakland, California, whose father was a South African exile. Even Closer was first released on her family's independent label before a major label picked it up. Its song \"Closer\", a dreamy song about hope, became a big R&B hit."
+  },
+  {
     "id": "usher-8701",
     "title": "8701",
     "artist": "Usher",
@@ -14537,6 +14547,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Mýa is an American singer and dancer from Washington, D.C., who trained in tap dance as a child. Fear of Flying, her second album, includes \"Case of the Ex\", about a jealous girlfriend, which became her biggest solo hit. She also sang on the hit cover of \"Lady Marmalade\" with Christina Aguilera, Lil' Kim and P!nk."
+  },
+  {
+    "id": "lucy-pearl-lucy-pearl",
+    "title": "Lucy Pearl",
+    "artist": "Lucy Pearl",
+    "releaseDate": "2000",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lucy Pearl was a supergroup of Raphael Saadiq of Tony! Toni! Toné!, Dawn Robinson of En Vogue and Ali Shaheed Muhammad of A Tribe Called Quest. Their only album mixes R&B, funk and hip-hop. It includes \"Dance Tonight\", which became a hit."
   },
   {
     "id": "meshell-ndegeocello-bitter",
@@ -14809,6 +14829,26 @@ window.DJ_ALBUMS = [
     "history": "Montell Jordan is an American singer from Los Angeles who signed to Def Jam Records. The title track of his debut album, built on a sample of Slick Rick's \"Children's Story\", is a party song about a Friday night in South Central LA. It spent weeks at number one in the US."
   },
   {
+    "id": "groove-theory-groove-theory",
+    "title": "Groove Theory",
+    "artist": "Groove Theory",
+    "releaseDate": "1995",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Groove Theory were an American duo of singer Amel Larrieux and producer Bryce Wilson. Their only album mixes hip-hop beats with smooth, jazzy R&B and Larrieux's light, flexible voice. Its single \"Tell Me\" became a hit and the album is a favorite of 1990s neo-soul fans."
+  },
+  {
+    "id": "adina-howard-do-you-wanna-ride",
+    "title": "Do You Wanna Ride?",
+    "artist": "Adina Howard",
+    "releaseDate": "1995",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Adina Howard is an American singer from Grand Rapids, Michigan, known for her bold, openly sexual image. Her debut includes \"Freak Like Me\", a hit about a woman proud of her desires, which was later covered by the Sugababes. It made her an icon of sexual freedom in 1990s R&B."
+  },
+  {
     "id": "mary-j-blige-my-life",
     "title": "My Life",
     "artist": "Mary J. Blige",
@@ -14867,6 +14907,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Changing Faces were the duo of Charisse Rose and Cassandra Lucas from Brooklyn. Their debut was overseen by R. Kelly, who wrote and produced their breakout hit \"Stroke You Up\". The single \"Foolin' Around\" also did well. Their sweet harmonies placed them among the many female R&B groups of the mid-90s."
+  },
+  {
+    "id": "des-ree-i-ain-t-movin",
+    "title": "I Ain't Movin'",
+    "artist": "Des'ree",
+    "releaseDate": "1994",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Des'ree is an English singer-songwriter from London of Caribbean descent. I Ain't Movin' mixes soul and pop with positive, uplifting lyrics. It includes \"You Gotta Be\", a song about strength and confidence that became a worldwide hit."
   },
   {
     "id": "jodeci-diary-of-a-mad-band",
@@ -15039,6 +15089,16 @@ window.DJ_ALBUMS = [
     "history": "Color Me Badd were an R&B vocal group from Oklahoma City known for their close harmonies. Their debut C.M.B. includes \"I Wanna Sex You Up\", first heard in the film New Jack City, and the number-one hits \"I Adore Mi Amor\" and \"All 4 Love\". It sold millions."
   },
   {
+    "id": "vanessa-williams-the-comfort-zone",
+    "title": "The Comfort Zone",
+    "artist": "Vanessa Williams",
+    "releaseDate": "1991",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Vanessa Williams is an American singer and actress who was the first Black woman crowned Miss America. The Comfort Zone mixes R&B, pop and new jack swing. It includes \"Save the Best for Last\", a ballad that spent five weeks at number one in the US."
+  },
+  {
     "id": "bell-biv-devoe-poison",
     "title": "Poison",
     "artist": "Bell Biv DeVoe",
@@ -15169,6 +15229,16 @@ window.DJ_ALBUMS = [
     "history": "Alexander O'Neal was a singer from Minneapolis who had briefly sung with Prince's associates. Hearsay was produced by Jimmy Jam and Terry Lewis and is a concept album about a house party. Songs like \"Criticize\" and \"Fake\" were hits, and he was especially popular in the UK."
   },
   {
+    "id": "jody-watley-jody-watley",
+    "title": "Jody Watley",
+    "artist": "Jody Watley",
+    "releaseDate": "1987",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jody Watley is an American singer from Chicago who was a dancer on Soul Train and a singer in the group Shalamar. Her solo debut mixes R&B, dance-pop and fashion-forward style. It includes \"Looking for a New Love\" and won her the Grammy for Best New Artist."
+  },
+  {
     "id": "anita-baker-rapture",
     "title": "Rapture",
     "artist": "Anita Baker",
@@ -15209,6 +15279,16 @@ window.DJ_ALBUMS = [
     "history": "Robert Cray is a blues guitarist and singer from Georgia. Strong Persuader mixes blues with soul and R&B, and his clean guitar tone and smooth voice gave the blues a modern sound. \"Smoking Gun\" became a hit, and the album won a Grammy and went platinum."
   },
   {
+    "id": "patti-labelle-winner-in-you",
+    "title": "Winner in You",
+    "artist": "Patti LaBelle",
+    "releaseDate": "1986",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Patti LaBelle is an American singer from Philadelphia famous for her huge, soaring voice, who led the group Labelle in the 1970s. Winner in You reached number one in the US. It includes \"On My Own\", a duet with Michael McDonald about a couple splitting up, which also reached number one."
+  },
+  {
     "id": "freddie-jackson-rock-me-tonight",
     "title": "Rock Me Tonight",
     "artist": "Freddie Jackson",
@@ -15247,6 +15327,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sheila E. is a percussionist and singer from Oakland, the daughter of drummer Pete Escovedo. Her debut album was produced with Prince. Its title track, about a woman who wants money and fame, became a hit, and her skills on timbales and drums made her a star."
+  },
+  {
+    "id": "billy-ocean-suddenly",
+    "title": "Suddenly",
+    "artist": "Billy Ocean",
+    "releaseDate": "1984",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Billy Ocean is a singer born in Trinidad who grew up in London. Suddenly was his breakthrough in the US and sold millions. It includes \"Caribbean Queen (No More Love on the Run)\", which won a Grammy, and the ballad \"Suddenly\"."
   },
   {
     "id": "lionel-richie-can-t-slow-down",
@@ -15479,6 +15569,16 @@ window.DJ_ALBUMS = [
     "history": "Gloria Gaynor is an American disco singer from Newark, New Jersey. Love Tracks includes \"I Will Survive\", which was first released as a B-side before DJs made it a hit. The song became a worldwide number one and an anthem of strength for women and the gay community."
   },
   {
+    "id": "cheryl-lynn-cheryl-lynn",
+    "title": "Cheryl Lynn",
+    "artist": "Cheryl Lynn",
+    "releaseDate": "1978",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cheryl Lynn is an American singer from Los Angeles who was discovered after a performance on the TV talent show The Gong Show. Her debut includes \"Got to Be Real\", co-written with David Foster and David Paich of Toto, which became a classic of disco and funk."
+  },
+  {
     "id": "ann-sexton-the-beginning",
     "title": "The Beginning",
     "artist": "Ann Sexton",
@@ -15597,6 +15697,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Johnnie Taylor was an American soul singer from Arkansas who recorded for Stax Records before moving to Columbia. Eargasm includes \"Disco Lady\", which spent weeks at number one and became the first single ever certified platinum. Taylor was known as the Philosopher of Soul."
+  },
+  {
+    "id": "the-trammps-disco-inferno",
+    "title": "Disco Inferno",
+    "artist": "The Trammps",
+    "releaseDate": "1976",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Trammps were a disco and soul group from Philadelphia known for the deep bass voice of Earl Young, who was also a famous session drummer. The title track of Disco Inferno, a long party anthem about a club on fire, became a big hit after it was included in the soundtrack of Saturday Night Fever."
   },
   {
     "id": "parliament-mothership-connection",
@@ -15877,6 +15987,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Tower of Power are a funk band from Oakland, California, famous for their powerful horn section. Their third album was their first with singer Lenny Williams. It includes \"So Very Hard to Go\" and \"What Is Hip?\", and their horn players have played on many other artists' records."
+  },
+  {
+    "id": "mfsb-love-is-the-message",
+    "title": "Love Is the Message",
+    "artist": "MFSB",
+    "releaseDate": "1973",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "MFSB were the house band of Philadelphia International Records, the label of producers Kenny Gamble and Leon Huff. They played on hits by the O'Jays and Harold Melvin & the Blue Notes. Love Is the Message includes \"TSOP (The Sound of Philadelphia)\", the theme of the TV show Soul Train and a US number one."
   },
   {
     "id": "stevie-wonder-talking-book",
