@@ -14429,6 +14429,16 @@ window.DJ_ALBUMS = [
     "history": "Loyle Carner is a British rapper from south London known for gentle, honest lyrics over jazzy beats. Hugo, named after a car his father drove, deals with his mixed-race identity, his relationship with his biological father and becoming a father himself. It was nominated for the Mercury Prize."
   },
   {
+    "id": "aitch-close-to-home",
+    "title": "Close to Home",
+    "artist": "Aitch",
+    "releaseDate": "2022",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Aitch is a British rapper from Manchester known for his quick flow and humor. Close to Home, his debut album, includes songs about his family, including his younger sister who has Down syndrome. It reached number two in the United Kingdom and includes \"Baby\" with Ashanti."
+  },
+  {
     "id": "boldy-james-and-the-alchemist-bo-jackson",
     "title": "Bo Jackson",
     "artist": "Boldy James & The Alchemist",
@@ -14879,6 +14889,16 @@ window.DJ_ALBUMS = [
     "history": "21 Savage is a rapper from Atlanta, and Metro Boomin is a producer from St. Louis. Savage Mode II, the sequel to their 2016 project, is narrated by actor Morgan Freeman and has dark, cinematic beats. It includes \"Runnin\" and \"Mr. Right Now\" with Drake."
   },
   {
+    "id": "nasty-c-zulu-man-with-some-power",
+    "title": "Zulu Man with Some Power",
+    "artist": "Nasty C",
+    "releaseDate": "2020",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Nasty C is a South African rapper and producer from Durban. Zulu Man with Some Power, his first album for Def Jam, mixes trap with personal songs about his Zulu heritage, his late mother and fame. It helped make him one of Africa's best-known rappers."
+  },
+  {
     "id": "roddy-ricch-please-excuse-me-for-being-antisocial",
     "title": "Please Excuse Me for Being Antisocial",
     "artist": "Roddy Ricch",
@@ -15319,6 +15339,16 @@ window.DJ_ALBUMS = [
     "history": "Lil Wayne is an American rapper from New Orleans. Tha Carter V was delayed for years by a legal fight with his label, Cash Money Records, before finally being released in 2018. It debuted at number one in America and includes \"Uproar\" and \"Don't Cry\" with XXXTentacion."
   },
   {
+    "id": "sfera-ebbasta-rockstar",
+    "title": "Rockstar",
+    "artist": "Sfera Ebbasta",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sfera Ebbasta is an Italian rapper from Cinisello Balsamo near Milan and a leading figure in Italian trap. Rockstar broke streaming records in Italy when it came out. Its dark, melodic trap songs made him one of the most popular Italian artists of his generation."
+  },
+  {
     "id": "rapsody-laila-s-wisdom",
     "title": "Laila's Wisdom",
     "artist": "Rapsody",
@@ -15737,6 +15767,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Giggs is a British rapper from Peckham in south London, known for his deep, slow voice and a style that helped shape UK road rap. Landlord was released on his own label and reached number two in the United Kingdom. Its title refers to his independence in the music business."
+  },
+  {
+    "id": "cassper-nyovest-refiloe",
+    "title": "Refiloe",
+    "artist": "Cassper Nyovest",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Cassper Nyovest is a South African rapper from Mahikeng. Refiloe, named after his late sister, mixes hip-hop with South African house and kwaito sounds. He became famous for his Fill Up concerts, which filled large stadiums in South Africa."
   },
   {
     "id": "travis-scott-rodeo",
@@ -16269,6 +16309,16 @@ window.DJ_ALBUMS = [
     "history": "Rick Ross is an American rapper from Miami, Florida, and the founder of Maybach Music Group. God Forgives, I Don't is a grand, luxurious album with guests like Jay-Z, Dr. Dre, Andre 3000 and Usher. It debuted at number one in America and includes \"Hold Me Back\"."
   },
   {
+    "id": "cro-raop",
+    "title": "Raop",
+    "artist": "Cro",
+    "releaseDate": "2012",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cro is a German rapper and singer from Stuttgart who performs wearing a panda mask. Raop, his debut album, mixes rap and pop, which is where its name comes from. It includes \"Easy\" and reached number one in Germany, making him one of the biggest German music stars of his time."
+  },
+  {
     "id": "drake-take-care",
     "title": "Take Care",
     "artist": "Drake",
@@ -16729,6 +16779,16 @@ window.DJ_ALBUMS = [
     "history": "Lupe Fiasco is an American rapper from Chicago known for thoughtful, clever lyrics. The Cool is a loose concept album built around characters such as the Cool, the Streets and the Game. It includes \"Superstar\" with Matthew Santos and earned several Grammy nominations."
   },
   {
+    "id": "dj-khaled-we-the-best",
+    "title": "We the Best",
+    "artist": "DJ Khaled",
+    "releaseDate": "2007",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "DJ Khaled is an American DJ and producer from New Orleans raised in Miami, known for albums packed with famous guest rappers. We the Best includes \"We Takin' Over\" with Akon, T.I., Rick Ross, Fat Joe, Birdman and Lil Wayne. Its loud, anthem-style songs became his trademark."
+  },
+  {
     "id": "clipse-hell-hath-no-fury",
     "title": "Hell Hath No Fury",
     "artist": "Clipse",
@@ -16827,6 +16887,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Nas is an American rapper from Queensbridge, New York. Hip Hop Is Dead was his first album on Def Jam, the label run by his former rival Jay-Z, who appears on \"Black Republican\". Its title caused debate about the state of rap music, and it debuted at number one in America."
+  },
+  {
+    "id": "booba-ouest-side",
+    "title": "Ouest Side",
+    "artist": "Booba",
+    "releaseDate": "2006",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Booba is a French rapper from Boulogne-Billancourt near Paris, formerly a member of the duo Lunatic. Ouest Side, named after his hometown area west of Paris, has hard-hitting beats and sharp, confident lyrics. It was a big success and helped make him one of the most influential French rappers."
+  },
+  {
+    "id": "rick-ross-port-of-miami",
+    "title": "Port of Miami",
+    "artist": "Rick Ross",
+    "releaseDate": "2006",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rick Ross is an American rapper from Miami known for his deep voice and luxurious lyrics. Port of Miami, his debut album, debuted at number one in America. It includes \"Hustlin'\", whose simple, booming beat made it one of the biggest rap songs of its year."
   },
   {
     "id": "lil-wayne-tha-carter-ii",
@@ -17137,6 +17217,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "The Streets is the project of Mike Skinner, a British rapper and producer from Birmingham. A Grand Don't Come for Free is a concept album telling the story of a young man who loses a thousand pounds. It includes \"Dry Your Eyes\", a heartbreaking breakup song that reached number one in the United Kingdom."
+  },
+  {
+    "id": "sido-maske",
+    "title": "Maske",
+    "artist": "Sido",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sido is a German rapper from Berlin who first became famous wearing a silver skull mask. Maske, his debut album on the label Aggro Berlin, has tough, provocative songs about life in the Märkisches Viertel housing estate. It helped make Berlin street rap hugely popular in Germany."
+  },
+  {
+    "id": "pitbull-m-i-a-m-i",
+    "title": "M.I.A.M.I.",
+    "artist": "Pitbull",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pitbull is an American rapper of Cuban heritage from Miami. M.I.A.M.I., his debut album, mixes crunk beats, many of them from Lil Jon, with Latin rhythms and Spanish phrases. It made him a star of Miami hip-hop before he moved toward worldwide pop hits."
   },
   {
     "id": "jay-z-the-black-album",
@@ -17469,6 +17569,16 @@ window.DJ_ALBUMS = [
     "history": "The Roots are an American hip-hop band from Philadelphia led by Black Thought and Questlove. Phrenology mixes hip-hop with rock, punk, soul and electronic music. It includes \"The Seed (2.0)\" with Cody ChesnuTT and the long, intense \"Water\"."
   },
   {
+    "id": "kool-savas-der-beste-tag-meines-lebens",
+    "title": "Der beste Tag meines Lebens",
+    "artist": "Kool Savas",
+    "releaseDate": "2002",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kool Savas is a German rapper from Berlin known for his technical skill and fast, complex rhymes. Der beste Tag meines Lebens, his debut album, helped bring battle rap to a wider German audience. He became known as one of the most skilled rappers in Germany."
+  },
+  {
     "id": "nas-stillmatic",
     "title": "Stillmatic",
     "artist": "Nas",
@@ -17637,6 +17747,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Jadakiss is an American rapper from Yonkers, New York, and a member of the group the LOX. Kiss Tha Game Goodbye was his debut solo album, with producers including Swizz Beatz and DJ Premier. It includes \"Knock Yourself Out\", produced by the Neptunes."
+  },
+  {
+    "id": "dungeon-family-even-in-darkness",
+    "title": "Even in Darkness",
+    "artist": "Dungeon Family",
+    "releaseDate": "2001",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dungeon Family were an Atlanta hip-hop collective including OutKast, Goodie Mob and the production team Organized Noize. Even in Darkness was their only group album. It mixes funk, soul and rock with Southern rap and includes \"Trans DF Express\"."
+  },
+  {
+    "id": "trick-daddy-thugs-are-us",
+    "title": "Thugs Are Us",
+    "artist": "Trick Daddy",
+    "releaseDate": "2001",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Trick Daddy is an American rapper from Miami's Liberty City neighborhood. Thugs Are Us has energetic Southern rap with pride in his city. It includes \"I'm a Thug\", a playful, bouncy hit that became one of his best-known songs."
   },
   {
     "id": "outkast-stankonia",
