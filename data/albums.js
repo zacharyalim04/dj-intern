@@ -12609,6 +12609,26 @@ window.DJ_ALBUMS = [
     "history": "Elton John is an English singer, pianist and composer who wrote his songs with lyricist Bernie Taupin. Madman Across the Water has rich orchestral arrangements by Paul Buckmaster and includes \"Tiny Dancer\" and \"Levon\". It sold modestly at first but is now seen as one of his finest albums."
   },
   {
+    "id": "the-beach-boys-surf-s-up",
+    "title": "Surf's Up",
+    "artist": "The Beach Boys",
+    "releaseDate": "1971",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Beach Boys are an American rock band from Hawthorne, California. Surf's Up has songs about the environment and social problems. Its title track was first written with Van Dyke Parks for the unfinished Smile album, and the album also includes Carl Wilson's \"Long Promised Road\" and Brian Wilson's \"'Til I Die\"."
+  },
+  {
+    "id": "paul-mccartney-ram",
+    "title": "Ram",
+    "artist": "Paul McCartney",
+    "releaseDate": "1971",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paul McCartney is an English singer and songwriter from Liverpool, formerly of the Beatles. Ram, credited to Paul and Linda McCartney, was recorded mostly in New York. Critics disliked it at first, but it later became a favorite, and it includes \"Uncle Albert/Admiral Halsey\", a number-one hit in America."
+  },
+  {
     "id": "emitt-rhodes-emitt-rhodes",
     "title": "Emitt Rhodes",
     "artist": "Emitt Rhodes",
@@ -12659,6 +12679,16 @@ window.DJ_ALBUMS = [
     "history": "Carpenters were an American brother-and-sister duo from Connecticut, raised in California, made up of Karen and Richard Carpenter. Close to You was their breakthrough album, with Karen's warm, low voice and Richard's lush arrangements. It includes \"(They Long to Be) Close to You\" and \"We've Only Just Begun\"."
   },
   {
+    "id": "the-beach-boys-sunflower",
+    "title": "Sunflower",
+    "artist": "The Beach Boys",
+    "releaseDate": "1970",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Beach Boys are an American rock band from Hawthorne, California. Sunflower was their first album for Reprise Records and has songs by all members of the band. It sold poorly at first, but songs like Dennis Wilson's \"Forever\" and \"This Whole World\" made it a critics' favorite."
+  },
+  {
     "id": "scott-walker-scott-4",
     "title": "Scott 4",
     "artist": "Scott Walker",
@@ -12697,6 +12727,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The 5th Dimension were an American vocal group from Los Angeles who mixed pop, soul and Broadway sounds. The Age of Aquarius includes \"Aquarius/Let the Sunshine In\", a medley from the hippie musical Hair that spent weeks at number one and won a Grammy, and \"Wedding Bell Blues\", another number-one hit."
+  },
+  {
+    "id": "elvis-presley-from-elvis-in-memphis",
+    "title": "From Elvis in Memphis",
+    "artist": "Elvis Presley",
+    "releaseDate": "1969",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Elvis Presley was an American singer from Tupelo, Mississippi, called the King of Rock and Roll. From Elvis in Memphis was recorded at American Sound Studio in his hometown of Memphis after his famous 1968 comeback TV special. It mixes soul, country and gospel, and includes \"In the Ghetto\"."
   },
   {
     "id": "simon-and-garfunkel-bookends",
@@ -12827,6 +12867,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Harpers Bizarre were an American sunshine-pop group from Santa Cruz, California, known for soft vocal harmonies and lush arrangements. Feelin' Groovy was their debut album, with arrangements by Leon Russell and Van Dyke Parks. It includes their hit version of Paul Simon's \"The 59th Street Bridge Song (Feelin' Groovy)\"."
+  },
+  {
+    "id": "the-monkees-headquarters",
+    "title": "Headquarters",
+    "artist": "The Monkees",
+    "releaseDate": "1967",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Monkees were an American pop band formed for a TV show about a band. Headquarters was the first album where the members played most of the instruments themselves. It reached number one in America and includes \"Randy Scouse Git\" and \"Shades of Gray\"."
   },
   {
     "id": "the-beach-boys-pet-sounds",
@@ -12969,6 +13019,16 @@ window.DJ_ALBUMS = [
     "history": "Sandie Shaw is an English singer from Dagenham, famous for performing barefoot. Sandie was her debut album, released after her hits with Burt Bacharach and Hal David's \"(There's) Always Something There to Remind Me\". In 1967 she became the first British act to win the Eurovision Song Contest, with \"Puppet on a String\"."
   },
   {
+    "id": "dionne-warwick-here-i-am",
+    "title": "Here I Am",
+    "artist": "Dionne Warwick",
+    "releaseDate": "1965",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dionne Warwick is an American singer from East Orange, New Jersey. Here I Am was produced by Burt Bacharach and Hal David, who wrote most of her hits. It includes \"Are You There (With Another Girl)\" and the title song, which was written for the film What's New Pussycat?."
+  },
+  {
     "id": "the-supremes-where-did-our-love-go",
     "title": "Where Did Our Love Go",
     "artist": "The Supremes",
@@ -13017,6 +13077,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Dixie Cups were an American girl group from New Orleans, made up of sisters Barbara and Rosa Hawkins and their cousin Joan Johnson. Their debut album includes \"Chapel of Love\", a sweet wedding song that knocked the Beatles from number one, and \"Iko Iko\", based on a New Orleans Mardi Gras chant."
+  },
+  {
+    "id": "dean-martin-dream-with-dean",
+    "title": "Dream with Dean",
+    "artist": "Dean Martin",
+    "releaseDate": "1964",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dean Martin was an American singer, actor and comedian from Steubenville, Ohio. Dream with Dean is a quiet, intimate album recorded late at night with a small jazz group, including guitarist Barney Kessel. It includes relaxed versions of standards like \"I'm Confessin'\" and \"Fools Rush In\"."
   },
   {
     "id": "roy-orbison-in-dreams",
@@ -13179,6 +13249,16 @@ window.DJ_ALBUMS = [
     "history": "Bobby Vee was an American singer from North Dakota whose career began in 1959 when he and his band filled in for Buddy Holly, who had died in a plane crash on the way to their town. Take Good Care of My Baby includes the title song, written by Gerry Goffin and Carole King, which became a number-one hit."
   },
   {
+    "id": "elvis-presley-elvis-is-back",
+    "title": "Elvis Is Back!",
+    "artist": "Elvis Presley",
+    "releaseDate": "1960",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Elvis Presley was an American singer from Tupelo, Mississippi. Elvis Is Back! was his first album after two years in the U.S. Army, recorded in Nashville. It mixes rock and roll with blues and smooth ballads, and includes \"Fever\" and \"Reconsider Baby\"."
+  },
+  {
     "id": "bobby-darin-that-s-all",
     "title": "That's All",
     "artist": "Bobby Darin",
@@ -13197,6 +13277,46 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Connie Francis is an American singer from New Jersey and one of the biggest female pop stars of the late 1950s and early 1960s. Her debut album is named after \"Who's Sorry Now?\", an old 1920s song her father urged her to record. Her emotional version became a huge hit and launched her career."
+  },
+  {
+    "id": "frank-sinatra-come-fly-with-me",
+    "title": "Come Fly with Me",
+    "artist": "Frank Sinatra",
+    "releaseDate": "1958",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Frank Sinatra was an American singer and actor from Hoboken, New Jersey. Come Fly with Me is a concept album about traveling around the world, arranged by Billy May. Its swinging title song, written for Sinatra by Sammy Cahn and Jimmy Van Heusen, became one of his signature songs."
+  },
+  {
+    "id": "nat-king-cole-love-is-the-thing",
+    "title": "Love Is the Thing",
+    "artist": "Nat King Cole",
+    "releaseDate": "1957",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Nat King Cole was an American singer and pianist from Alabama, raised in Chicago. Love Is the Thing was his first album with arranger Gordon Jenkins, with lush strings behind his warm, smooth voice. It reached number one in America and includes \"Stardust\" and \"When I Fall in Love\"."
+  },
+  {
+    "id": "patsy-cline-patsy-cline",
+    "title": "Patsy Cline",
+    "artist": "Patsy Cline",
+    "releaseDate": "1957",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Patsy Cline was an American singer from Winchester, Virginia, who mixed country and pop. Her self-titled debut album includes \"Walkin' After Midnight\", her first big hit, which she performed on the TV show Arthur Godfrey's Talent Scouts. She later became one of the most influential female singers in country music."
+  },
+  {
+    "id": "doris-day-day-by-day",
+    "title": "Day by Day",
+    "artist": "Doris Day",
+    "releaseDate": "1956",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Doris Day was an American singer and actress from Cincinnati, Ohio. Day by Day is a gentle album of love songs arranged by Paul Weston. Her soft, warm voice on standards like \"Autumn Leaves\" and \"The Song Is You\" shows why she was one of the most popular singers of the 1950s."
   },
   {
     "id": "clipse-let-god-sort-em-out",
