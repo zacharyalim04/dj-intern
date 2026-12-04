@@ -47496,7 +47496,7 @@ window.DJ_ALBUMS = [
     "genre": "Metal",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "Iron Maiden are an English heavy metal band from London. Virtual XI was the second and last album with singer Blaze Bayley, released alongside a video game featuring the band. It includes \"Futureal\" and \"The Clansman\", a long song inspired by the film Braveheart."
+    "history": "Iron Maiden are an English heavy metal band from London. Virtual XI was the second and last album with singer Blaze Bayley, released around the time the band made a video game, Ed Hunter. It includes \"Futureal\" and \"The Clansman\", a long song inspired by the film Braveheart."
   },
   {
     "id": "slayer-diabolus-in-musica",
