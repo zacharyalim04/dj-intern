@@ -552,7 +552,7 @@ window.DJ_ALBUMS = [
     "id": "jeff-buckley-grace",
     "title": "Grace",
     "artist": "Jeff Buckley",
-    "releaseDate": "1994-08-23",
+    "releaseDate": "1994-08-15",
     "genre": "Rock",
     "popularity": "hit",
     "addedOn": "2026-12-04",
@@ -632,7 +632,7 @@ window.DJ_ALBUMS = [
     "id": "pearl-jam-vs",
     "title": "Vs.",
     "artist": "Pearl Jam",
-    "releaseDate": "1993-10-19",
+    "releaseDate": "1993-10-11",
     "genre": "Rock",
     "popularity": "mega",
     "addedOn": "2026-12-04",
@@ -1512,7 +1512,7 @@ window.DJ_ALBUMS = [
     "id": "patti-smith-group-easter",
     "title": "Easter",
     "artist": "Patti Smith Group",
-    "releaseDate": "1978-03-02",
+    "releaseDate": "1978-03-03",
     "genre": "Rock",
     "popularity": "hit",
     "addedOn": "2026-12-04",
@@ -1569,6 +1569,16 @@ window.DJ_ALBUMS = [
     "history": "The Sex Pistols' only studio album arrived after a year of scandals, including swearing on live TV and being dropped by two record labels. \"God Save the Queen\" was released during Queen Elizabeth's Silver Jubilee in 1977 and was banned by the BBC. Manager Malcolm McLaren used shock as a marketing tool. Bassist Sid Vicious barely played on the album, so guitarist Steve Jones covered most bass parts. Its rude title led to an obscenity trial that the band won."
   },
   {
+    "id": "electric-light-orchestra-out-of-the-blue",
+    "title": "Out of the Blue",
+    "artist": "Electric Light Orchestra",
+    "releaseDate": "1977-10-22",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jeff Lynne wrote Out of the Blue in a rented chalet in Switzerland during weeks of rainy weather. According to Lynne, \"Mr. Blue Sky\" came to him when the sun finally came out. The double album blends Beatles-style pop with orchestral strings and spaceship imagery, and it became ELO's biggest success."
+  },
+  {
     "id": "david-bowie-heroes",
     "title": "\"Heroes\"",
     "artist": "David Bowie",
@@ -1592,7 +1602,7 @@ window.DJ_ALBUMS = [
     "id": "iggy-pop-lust-for-life",
     "title": "Lust for Life",
     "artist": "Iggy Pop",
-    "releaseDate": "1977-08-29",
+    "releaseDate": "1977-09-09",
     "genre": "Rock",
     "popularity": "hit",
     "addedOn": "2026-12-04",
@@ -1679,16 +1689,6 @@ window.DJ_ALBUMS = [
     "history": "Wire were art school students in London who joined the punk scene but stripped it down even further. Pink Flag has 21 songs in about 35 minutes, some lasting less than a minute and ending abruptly. Its minimal, clever approach influenced hardcore punk and indie rock, with bands like Minor Threat and R.E.M. covering their songs."
   },
   {
-    "id": "electric-light-orchestra-out-of-the-blue",
-    "title": "Out of the Blue",
-    "artist": "Electric Light Orchestra",
-    "releaseDate": "1977",
-    "genre": "Rock",
-    "popularity": "hit",
-    "addedOn": "2026-12-04",
-    "history": "Jeff Lynne wrote Out of the Blue in a rented chalet in Switzerland during weeks of rainy weather. According to Lynne, \"Mr. Blue Sky\" came to him when the sun finally came out. The double album blends Beatles-style pop with orchestral strings and spaceship imagery, and it became ELO's biggest success."
-  },
-  {
     "id": "eagles-hotel-california",
     "title": "Hotel California",
     "artist": "Eagles",
@@ -1729,16 +1729,6 @@ window.DJ_ALBUMS = [
     "history": "Four misfits from Forest Hills, Queens, all took the surname Ramone and played songs that rarely lasted more than two and a half minutes. Their debut cost about $6,400 to make and stripped rock down to fast, loud chords and catchy melodies inspired by 1960s girl groups. \"Blitzkrieg Bop\" opens with the famous chant \"Hey! Ho! Let's go!\" Though it sold poorly at first, it lit the fuse for punk in New York and London."
   },
   {
-    "id": "rush-2112",
-    "title": "2112",
-    "artist": "Rush",
-    "releaseDate": "1976-04-01",
-    "genre": "Rock",
-    "popularity": "hit",
-    "addedOn": "2026-12-04",
-    "history": "Rush were a Canadian trio who were under pressure from their label to make more commercial music after a poorly selling album. Instead, they made 2112, whose title track is a 20-minute science fiction story about a future without music, inspired by Ayn Rand's novella Anthem. It became their breakthrough."
-  },
-  {
     "id": "thin-lizzy-jailbreak",
     "title": "Jailbreak",
     "artist": "Thin Lizzy",
@@ -1747,6 +1737,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Thin Lizzy were led by Phil Lynott, a Black Irish singer and bassist who grew up in Dublin. Jailbreak, with its twin lead guitars played by Scott Gorham and Brian Robertson, gave the band their breakthrough. \"The Boys Are Back in Town\" became a worldwide hit and a rock anthem. Lynott died in 1986."
+  },
+  {
+    "id": "rush-2112",
+    "title": "2112",
+    "artist": "Rush",
+    "releaseDate": "1976-03-24",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rush were a Canadian trio who were under pressure from their label to make more commercial music after a poorly selling album. Instead, they made 2112, whose title track is a 20-minute science fiction story about a future without music, inspired by Ayn Rand's novella Anthem. It became their breakthrough."
   },
   {
     "id": "kiss-destroyer",
@@ -1919,6 +1919,16 @@ window.DJ_ALBUMS = [
     "history": "Genesis were led by Peter Gabriel, who wore elaborate costumes on stage. Selling England by the Pound takes its title from a Labour Party slogan and is about the loss of English identity to commercialism. It includes \"Firth of Fifth\" and \"I Know What I Like (In Your Wardrobe),\" their first UK hit."
   },
   {
+    "id": "lou-reed-berlin",
+    "title": "Berlin",
+    "artist": "Lou Reed",
+    "releaseDate": "1973-10-05",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Berlin is a dark concept album about a doomed couple in Berlin, dealing with drug addiction, abuse and the loss of their children. Produced by Bob Ezrin with orchestral arrangements, it was panned by critics after the success of Transformer. Decades later, Reed finally performed it live in 2006."
+  },
+  {
     "id": "lynyrd-skynyrd-pronounced-leh-nerd-skin-nerd",
     "title": "(Pronounced 'Lĕh-'nérd 'Skin-'nérd)",
     "artist": "Lynyrd Skynyrd",
@@ -1957,16 +1967,6 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Faust were a German band signed to Polydor with a large budget and given a converted schoolhouse in Wümme to live and record in. Faust IV, recorded in England, includes \"Krautrock,\" a 12-minute track named after the term the British press used for German experimental bands. Faust were known for chaotic concerts using pinball machines and jackhammers."
-  },
-  {
-    "id": "lou-reed-berlin",
-    "title": "Berlin",
-    "artist": "Lou Reed",
-    "releaseDate": "1973",
-    "genre": "Rock",
-    "popularity": "cult",
-    "addedOn": "2026-12-04",
-    "history": "Berlin is a dark concept album about a doomed couple in Berlin, dealing with drug addiction, abuse and the loss of their children. Produced by Bob Ezrin with orchestral arrangements, it was panned by critics after the success of Transformer. Decades later, Reed finally performed it live in 2006."
   },
   {
     "id": "roxy-music-for-your-pleasure",
@@ -15509,6 +15509,16 @@ window.DJ_ALBUMS = [
     "history": "Spiritbox were formed in Victoria, British Columbia, by married couple Courtney LaPlante and Mike Stringer after their previous band ended. LaPlante switches between soaring clean singing and brutal screams. Their debut album Eternal Blue mixes heavy riffs with dreamy atmosphere, and its success during the pandemic, built mainly online, made them one of metal's fastest-rising bands."
   },
   {
+    "id": "gojira-fortitude",
+    "title": "Fortitude",
+    "artist": "Gojira",
+    "releaseDate": "2021-04-30",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gojira are a French band led by brothers Joe and Mario Duplantier, known for songs about the environment. Fortitude includes \"Amazonia,\" about deforestation, which they used to raise money for Indigenous rights in Brazil. In 2024, they performed at the opening ceremony of the Paris Olympics."
+  },
+  {
     "id": "bell-witch-mirror-reaper",
     "title": "Mirror Reaper",
     "artist": "Bell Witch",
@@ -15517,6 +15527,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Bell Witch are a duo from Seattle who play extremely slow funeral doom metal with bass, drums and organ. Mirror Reaper is a single song of about 83 minutes. It was made after the death of their former drummer, Adrian Guerra, in 2016, and it includes vocals he recorded before he died. It is a meditation on grief and memory."
+  },
+  {
+    "id": "primitive-man-caustic",
+    "title": "Caustic",
+    "artist": "Primitive Man",
+    "releaseDate": "2017-10-06",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Primitive Man are a Denver band who play extremely heavy, slow sludge and doom metal. Caustic is over 75 minutes of crushing noise and despair, with lyrics about addiction, poverty and violence. Their singer and guitarist, Ethan Lee McCarthy, is known for his terrifying growls."
   },
   {
     "id": "gojira-magma",
@@ -15559,6 +15579,36 @@ window.DJ_ALBUMS = [
     "history": "Meliora, Latin for \"the pursuit of something better,\" was Ghost's third album and imagines a futuristic city without God. Tobias Forge performed as Papa Emeritus III in skeleton face paint. \"Cirice\" won the Grammy for Best Metal Performance, a breakthrough for the anonymous Swedish band. Its 1970s-influenced hooks made Ghost one of metal's most popular acts."
   },
   {
+    "id": "powerwolf-blessed-and-possessed",
+    "title": "Blessed & Possessed",
+    "artist": "Powerwolf",
+    "releaseDate": "2015-07-17",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Powerwolf are a German power metal band who perform in corpse paint and religious costumes, singing about werewolves and the church. Blessed & Possessed includes \"Army of the Night\" and \"Armata Strigoi.\" Their bombastic, organ-heavy sound made them stars in Europe."
+  },
+  {
+    "id": "yob-clearing-the-path-to-ascend",
+    "title": "Clearing the Path to Ascend",
+    "artist": "Yob",
+    "releaseDate": "2014-09-02",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Yob are a doom metal band from Eugene, Oregon, led by Mike Scheidt. Clearing the Path to Ascend has only four long songs, ending with the 19-minute \"Marrow,\" an emotional, uplifting track. Scheidt later survived a life-threatening illness, which inspired their next album."
+  },
+  {
+    "id": "avenged-sevenfold-hail-to-the-king",
+    "title": "Hail to the King",
+    "artist": "Avenged Sevenfold",
+    "releaseDate": "2013-08-23",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Hail to the King was Avenged Sevenfold's tribute to classic heavy metal like Metallica's Black Album and Guns N' Roses. It was their first album with drummer Arin Ilejay after the death of drummer The Rev in 2009. It debuted at number one in the US and UK."
+  },
+  {
     "id": "deafheaven-sunbather",
     "title": "Sunbather",
     "artist": "Deafheaven",
@@ -15579,6 +15629,26 @@ window.DJ_ALBUMS = [
     "history": "Bring Me the Horizon started as a deathcore band from Sheffield. Before Sempiternal, singer Oli Sykes was addicted to ketamine and went to rehab, and the album is about that struggle. Keyboardist Jordan Fish joined and added electronic textures. Songs like \"Can You Feel My Heart\" and \"Shadow Moses\" made them one of the biggest bands in modern metal."
   },
   {
+    "id": "om-advaitic-songs",
+    "title": "Advaitic Songs",
+    "artist": "Om",
+    "releaseDate": "2012-07-24",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Om were formed by bassist Al Cisneros and drummer Chris Hakius from the stoner metal band Sleep. Advaitic Songs, with drummer Emil Amos, mixes heavy bass drones with cello, tabla and Middle Eastern chants. Its meditative, spiritual sound drew on several religious traditions."
+  },
+  {
+    "id": "panopticon-kentucky",
+    "title": "Kentucky",
+    "artist": "Panopticon",
+    "releaseDate": "2012-06-12",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Panopticon is the solo project of Austin Lunn, who blends black metal with American bluegrass and folk music. Kentucky is about the history of coal mining in Kentucky, including songs about labor struggles and the destruction of mountains. It includes versions of old labor songs like \"Which Side Are You On?\""
+  },
+  {
     "id": "pallbearer-sorrow-and-extinction",
     "title": "Sorrow and Extinction",
     "artist": "Pallbearer",
@@ -15597,6 +15667,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Avenged Sevenfold were working on Nightmare when their drummer and co-writer Jimmy \"The Rev\" Sullivan died in December 2009. Dream Theater's Mike Portnoy stepped in to record the drums, playing parts the Rev had written. The album is about loss and mourning, and \"So Far Away\" is a tribute to their friend. It debuted at number one in the US."
+  },
+  {
+    "id": "deftones-diamond-eyes",
+    "title": "Diamond Eyes",
+    "artist": "Deftones",
+    "releaseDate": "2010-05-04",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Deftones' bassist Chi Cheng was badly injured in a car accident in 2008 and spent years in a semi-conscious state before dying in 2013. The band shelved a nearly finished album and made Diamond Eyes with bassist Sergio Vega, choosing to make a hopeful record. It includes \"Diamond Eyes\" and \"Sextape.\""
   },
   {
     "id": "baroness-blue-record",
@@ -15629,6 +15709,36 @@ window.DJ_ALBUMS = [
     "history": "Mastodon were from Atlanta, and Crack the Skye is a concept album combining astral travel, Russian history and Rasputin. It was dedicated to drummer Brann Dailor's sister, Skye, who died by suicide as a teenager. The progressive, emotional album became their most acclaimed."
   },
   {
+    "id": "amon-amarth-twilight-of-the-thunder-god",
+    "title": "Twilight of the Thunder God",
+    "artist": "Amon Amarth",
+    "releaseDate": "2008-09-17",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Amon Amarth are a Swedish band who play melodic death metal about Vikings and Norse mythology. Twilight of the Thunder God is about the god Thor's final battle at Ragnarök. Guests include Roope Latvala of Children of Bodom and the cello group Apocalyptica."
+  },
+  {
+    "id": "slipknot-all-hope-is-gone",
+    "title": "All Hope Is Gone",
+    "artist": "Slipknot",
+    "releaseDate": "2008-08-20",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "All Hope Is Gone was the last Slipknot album with bassist Paul Gray, who died in 2010, and drummer Joey Jordison. It debuted at number one in the US, their first album to do so. \"Psychosocial\" became one of their best-known songs, and \"Snuff\" showed their softer side."
+  },
+  {
+    "id": "sabaton-the-art-of-war",
+    "title": "The Art of War",
+    "artist": "Sabaton",
+    "releaseDate": "2008-05-30",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sabaton are a Swedish power metal band whose songs are about historical battles and wars. The Art of War is based on Sun Tzu's ancient military treatise, with songs about World War I and II. \"40:1,\" about a Polish defense against German forces in 1939, became popular in Poland."
+  },
+  {
     "id": "wolves-in-the-throne-room-two-hunters",
     "title": "Two Hunters",
     "artist": "Wolves in the Throne Room",
@@ -15649,6 +15759,16 @@ window.DJ_ALBUMS = [
     "history": "Alcest is the project of French musician Neige, who said he had visions of a fairy-like other world as a child. Souvenirs d'un autre monde mixes black metal with shoegaze, creating a dreamy, wistful sound. It helped create the genre later called blackgaze, which influenced bands like Deafheaven."
   },
   {
+    "id": "five-finger-death-punch-the-way-of-the-fist",
+    "title": "The Way of the Fist",
+    "artist": "Five Finger Death Punch",
+    "releaseDate": "2007-07-31",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Five Finger Death Punch formed in Los Angeles, named after a kung fu move. Their debut, The Way of the Fist, mixes groove metal with melodic choruses. \"The Bleeding,\" a song about an abusive relationship, became their breakthrough hit. They became one of the most commercially successful metal bands of the 2010s."
+  },
+  {
     "id": "linkin-park-minutes-to-midnight",
     "title": "Minutes to Midnight",
     "artist": "Linkin Park",
@@ -15657,6 +15777,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "After two huge nu-metal albums, Linkin Park spent over a year working with producer Rick Rubin and threw away much of the material they wrote. Minutes to Midnight moves toward alternative rock and ballads, with songs about war and politics. \"What I've Done\" appeared in the first Transformers film, and \"Shadow of the Day\" showed their gentler side."
+  },
+  {
+    "id": "mastodon-blood-mountain",
+    "title": "Blood Mountain",
+    "artist": "Mastodon",
+    "releaseDate": "2006-09-12",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Blood Mountain is a concept album about a man climbing a mountain in search of a crystal skull, encountering strange creatures along the way. Mastodon worked with guests including Scott Kelly of Neurosis and Josh Homme of Queens of the Stone Age. \"Colony of Birchmen\" earned a Grammy nomination."
+  },
+  {
+    "id": "lamb-of-god-sacrament",
+    "title": "Sacrament",
+    "artist": "Lamb of God",
+    "releaseDate": "2006-08-22",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lamb of God are from Richmond, Virginia, and were originally called Burn the Priest. Sacrament, their fifth album, includes \"Redneck,\" whose video shows the band playing a teenager's birthday party, and \"Walk with Me in Hell.\" It was their first album to reach the top ten in the US and earned a Grammy nomination."
+  },
+  {
+    "id": "katatonia-the-great-cold-distance",
+    "title": "The Great Cold Distance",
+    "artist": "Katatonia",
+    "releaseDate": "2006-03-13",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Katatonia are a Swedish band who started in death and doom metal before moving to melancholic, melodic rock with heavy guitars. The Great Cold Distance, with Jonas Renkse's mournful voice, includes \"My Twin\" and \"Deliberation.\" It is considered one of their best albums."
   },
   {
     "id": "bullet-for-my-valentine-the-poison",
@@ -15679,6 +15829,26 @@ window.DJ_ALBUMS = [
     "history": "Gojira are a French band led by brothers Joe and Mario Duplantier, who grew up on the Atlantic coast. From Mars to Sirius is a concept album about bringing life back to a dying planet, with whales as a central symbol. Its crushing riffs and environmental themes made them heroes in metal. In 2024 they played at the opening ceremony of the Paris Olympics."
   },
   {
+    "id": "disturbed-ten-thousand-fists",
+    "title": "Ten Thousand Fists",
+    "artist": "Disturbed",
+    "releaseDate": "2005-09-20",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Disturbed are a Chicago band led by David Draiman, known for his staccato vocals and animal-like sounds. Ten Thousand Fists debuted at number one and includes a cover of Genesis's \"Land of Confusion,\" with a video animated by comic artist Todd McFarlane. Later, their cover of \"The Sound of Silence\" became a huge hit."
+  },
+  {
+    "id": "opeth-ghost-reveries",
+    "title": "Ghost Reveries",
+    "artist": "Opeth",
+    "releaseDate": "2005-08-29",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Opeth are a Swedish band led by Mikael Åkerfeldt, who alternates between death growls and clean singing. Ghost Reveries was their first album with keyboardist Per Wiberg and their first for Roadrunner Records. Its songs are inspired partly by stories of satanic worship and guilt, with \"Ghost of Perdition\" a fan favorite."
+  },
+  {
     "id": "avenged-sevenfold-city-of-evil",
     "title": "City of Evil",
     "artist": "Avenged Sevenfold",
@@ -15699,6 +15869,16 @@ window.DJ_ALBUMS = [
     "history": "System of a Down were Armenian American musicians from Los Angeles, and they often wrote about the Armenian genocide and US politics. Mezmerize, the first half of a double album completed by Hypnotize, includes \"B.Y.O.B.,\" an anti-war song, which won a Grammy. Both halves debuted at number one the same year."
   },
   {
+    "id": "trivium-ascendancy",
+    "title": "Ascendancy",
+    "artist": "Trivium",
+    "releaseDate": "2005-03-15",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Trivium formed in Orlando, Florida, when singer and guitarist Matt Heafy was a teenager. Ascendancy combines thrash metal, metalcore and melodic choruses, with \"Pull Harder on the Strings of Your Martyr\" and \"A Gunshot to the Head of Trepidation.\" Kerrang! magazine named it album of the year."
+  },
+  {
     "id": "boris-pink",
     "title": "Pink",
     "artist": "Boris",
@@ -15717,6 +15897,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Isis were a Boston band, later based in Los Angeles, led by Aaron Turner, who also ran the label Hydra Head. Panopticon is named after a prison design by philosopher Jeremy Bentham, where prisoners can always be watched, and it is about government surveillance. Its long songs move between quiet, shimmering guitars and heavy crescendos."
+  },
+  {
+    "id": "converge-you-fail-me",
+    "title": "You Fail Me",
+    "artist": "Converge",
+    "releaseDate": "2004-09-21",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "You Fail Me was Converge's follow-up to Jane Doe and their first album on Epitaph Records. It is darker and slower in places, with Jacob Bannon's lyrics about loss and failure. Bannon, also a graphic artist, designed its cover, as he does for most of the band's albums."
   },
   {
     "id": "mastodon-leviathan",
@@ -15797,6 +15987,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Sleep were a doom metal trio from San Jose who signed to a major label and recorded a single hour-long song about marijuana smokers on a pilgrimage. The label refused to release it, and the band broke up. The full recording was finally released in 2003 as Dopesmoker, and it became a doom metal monument."
+  },
+  {
+    "id": "blut-aus-nord-the-work-which-transforms-god",
+    "title": "The Work Which Transforms God",
+    "artist": "Blut Aus Nord",
+    "releaseDate": "2003",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Blut Aus Nord are a French black metal band known for experimental, dissonant music. The Work Which Transforms God uses bending, warped guitars and industrial sounds to create a disorienting atmosphere. It influenced the wave of avant-garde black metal that followed."
   },
   {
     "id": "agalloch-the-mantle",
@@ -15919,6 +16119,16 @@ window.DJ_ALBUMS = [
     "history": "Cave In were a band from Methuen, Massachusetts, who started out playing chaotic metalcore. On Jupiter, singer Stephen Brodsky replaced his screams with melodic singing, and the band moved toward spacey alternative rock. The change surprised fans but made Jupiter a cult classic. Bassist Caleb Scofield died in a car accident in 2018."
   },
   {
+    "id": "in-flames-clayman",
+    "title": "Clayman",
+    "artist": "In Flames",
+    "releaseDate": "2000-07-03",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "In Flames were pioneers of the Gothenburg sound of melodic death metal in Sweden. Clayman blends heavy riffs with melodic guitar harmonies and catchy choruses, and \"Only for the Weak\" became a concert favorite where fans jump together. It influenced many American metalcore bands."
+  },
+  {
     "id": "deftones-white-pony",
     "title": "White Pony",
     "artist": "Deftones",
@@ -15949,6 +16159,16 @@ window.DJ_ALBUMS = [
     "history": "Disturbed came from Chicago, and singer David Draiman had studied to be a rabbi before turning to metal. The Sickness mixes nu metal grooves with Draiman's distinctive staccato vocals. \"Down with the Sickness,\" with its famous \"ooh-wah-ah-ah-ah\" cry, became an enduring metal anthem."
   },
   {
+    "id": "korn-issues",
+    "title": "Issues",
+    "artist": "Korn",
+    "releaseDate": "1999-11-16",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Korn's fourth album, Issues, debuted at number one on the Billboard 200. Its cover was chosen through an MTV contest won by a fan. Jonathan Davis's songs about anger, addiction and childhood trauma included \"Falling Away from Me\" and \"Make Me Bad.\" The band played a famous concert at the Apollo Theater to promote it."
+  },
+  {
     "id": "botch-we-are-the-romans",
     "title": "We Are the Romans",
     "artist": "Botch",
@@ -15977,6 +16197,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Slipknot were nine musicians from Des Moines, Iowa, who wore horror masks and matching jumpsuits with numbers instead of names. They said the masks were about making the music more important than the faces. Their self-titled debut, produced by Ross Robinson, is chaotic and furious, with songs like \"Wait and Bleed\" and \"Spit It Out.\" Its success turned the band into a global phenomenon."
+  },
+  {
+    "id": "children-of-bodom-hatebreeder",
+    "title": "Hatebreeder",
+    "artist": "Children of Bodom",
+    "releaseDate": "1999-04-26",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Children of Bodom were from Espoo, Finland, named after a notorious unsolved 1960 triple murder at Lake Bodom. Alexi Laiho's shredding guitar and keyboard duels with Janne Wirman defined their sound. Laiho died in 2020 at 41."
   },
   {
     "id": "korn-follow-the-leader",
@@ -16069,6 +16299,16 @@ window.DJ_ALBUMS = [
     "history": "Ænima is dedicated to comedian Bill Hicks, whom the band admired and who died of cancer in 1994. The title is a pun combining Carl Jung's idea of the anima with an enema. The title track imagines Los Angeles being washed into the ocean in a disaster. The album won the band a Grammy for Best Metal Performance for \"Ænema.\""
   },
   {
+    "id": "dissection-storm-of-the-light-s-bane",
+    "title": "Storm of the Light's Bane",
+    "artist": "Dissection",
+    "releaseDate": "1995-11-17",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Dissection were a Swedish band led by Jon Nödtveidt that combined black metal atmosphere with melodic death metal guitars. Storm of the Light's Bane, with a cover painted by Necrolord, is their best-known album. Nödtveidt was later imprisoned for being an accessory to murder and died in 2006."
+  },
+  {
     "id": "at-the-gates-slaughter-of-the-soul",
     "title": "Slaughter of the Soul",
     "artist": "At the Gates",
@@ -16077,6 +16317,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "At the Gates were from Gothenburg, Sweden, and Slaughter of the Soul helped define the \"Gothenburg sound\" of melodic death metal, combining fast, catchy guitar harmonies with harsh vocals. The band broke up soon after, but the album became a blueprint for metalcore bands in the US."
+  },
+  {
+    "id": "paradise-lost-draconian-times",
+    "title": "Draconian Times",
+    "artist": "Paradise Lost",
+    "releaseDate": "1995-06-12",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Paradise Lost are from Halifax, England, and helped create gothic metal and death-doom. Draconian Times was their most commercial album, with \"The Last Time\" and \"Forever Failure,\" which samples cult leader Charles Manson. It became their biggest seller."
   },
   {
     "id": "death-symbolic",
@@ -16107,6 +16357,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Korn came from Bakersfield, California, and helped invent nu metal with seven-string guitars tuned very low and hip-hop rhythms. Singer Jonathan Davis had worked at a coroner's office, and the album deals with bullying and childhood abuse. The final track, \"Daddy,\" ends with Davis breaking down in tears, and he has rarely performed it."
+  },
+  {
+    "id": "machine-head-burn-my-eyes",
+    "title": "Burn My Eyes",
+    "artist": "Machine Head",
+    "releaseDate": "1994-08-09",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Machine Head formed in Oakland, California, led by Robb Flynn. Burn My Eyes mixes thrash and groove metal with lyrics about the 1992 Los Angeles riots and gang violence. \"Davidian,\" named after the Waco siege, became a metal anthem. It was Roadrunner's best-selling debut at the time."
   },
   {
     "id": "kyuss-welcome-to-sky-valley",
@@ -16199,6 +16459,16 @@ window.DJ_ALBUMS = [
     "history": "Cynic were a band from Miami who mixed death metal with jazz fusion and robotic, vocoder-treated vocals. Focus was so ahead of its time that many metal fans did not know what to make of it. The band broke up soon after. Two members later came out as gay, rare in metal at the time."
   },
   {
+    "id": "my-dying-bride-turn-loose-the-swans",
+    "title": "Turn Loose the Swans",
+    "artist": "My Dying Bride",
+    "releaseDate": "1993",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "My Dying Bride are from Bradford, England, and play slow, gothic doom metal with violin and keyboards. Turn Loose the Swans mixes Aaron Stainthorpe's growls with clean, mournful singing. It is considered a cornerstone of British doom alongside Paradise Lost and Anathema."
+  },
+  {
     "id": "rage-against-the-machine-rage-against-the-machine",
     "title": "Rage Against the Machine",
     "artist": "Rage Against the Machine",
@@ -16279,6 +16549,16 @@ window.DJ_ALBUMS = [
     "history": "For their fifth album, known as the Black Album for its all-black cover, Metallica hired producer Bob Rock and slowed down to make heavier, groovier songs with room to breathe. The long, tense sessions coincided with divorces for several members. Longtime fans accused them of selling out, but \"Enter Sandman,\" \"The Unforgiven\" and \"Nothing Else Matters\" turned Metallica into one of the biggest bands on Earth."
   },
   {
+    "id": "cathedral-forest-of-equilibrium",
+    "title": "Forest of Equilibrium",
+    "artist": "Cathedral",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cathedral were formed by Lee Dorrian after he left the grindcore band Napalm Death. Forest of Equilibrium is extremely slow and heavy doom, a reaction against the speed of grindcore. Its cover painting by Dave Patchett is famous. Dorrian also ran the influential label Rise Above Records."
+  },
+  {
     "id": "slayer-seasons-in-the-abyss",
     "title": "Seasons in the Abyss",
     "artist": "Slayer",
@@ -16319,6 +16599,16 @@ window.DJ_ALBUMS = [
     "history": "Cowboys from Hell was the album where Pantera dropped their glam rock past and found their tough, groove-based sound. Dimebag Darrell's sharp, twisting riffs and Phil Anselmo's growl made songs like the title track and \"Cemetery Gates\" metal classics. It led directly to their breakthrough with Vulgar Display of Power."
   },
   {
+    "id": "entombed-left-hand-path",
+    "title": "Left Hand Path",
+    "artist": "Entombed",
+    "releaseDate": "1990-06-04",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Entombed were from Stockholm and created the Swedish death metal sound with a distinctive buzzing guitar tone, made by turning up a Boss HM-2 pedal fully. Left Hand Path's title track ends with a melody borrowed from the horror film Phantasm. It influenced many later bands."
+  },
+  {
     "id": "godflesh-streetcleaner",
     "title": "Streetcleaner",
     "artist": "Godflesh",
@@ -16337,6 +16627,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Mötley Crüe were a Los Angeles band famous for wild excess. Bassist Nikki Sixx nearly died of a heroin overdose in 1987, and the band got sober before recording Dr. Feelgood with producer Bob Rock. It became their only US number one album, with hits like \"Kickstart My Heart,\" inspired by Sixx's overdose."
+  },
+  {
+    "id": "obituary-slowly-we-rot",
+    "title": "Slowly We Rot",
+    "artist": "Obituary",
+    "releaseDate": "1989-06-01",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Obituary formed in Tampa, Florida, and singer John Tardy's vocals were often barely words at all, just guttural sounds. Slowly We Rot, recorded when the members were teenagers, is slow, crushing death metal. It helped make Tampa the center of the early death metal scene."
   },
   {
     "id": "morbid-angel-altars-of-madness",
@@ -16369,6 +16669,26 @@ window.DJ_ALBUMS = [
     "history": "...And Justice for All was Metallica's first album after bassist Cliff Burton's death, with new bassist Jason Newsted, whose bass is famously almost inaudible in the mix. The songs attack corruption, censorship and war. \"One,\" inspired by Dalton Trumbo's novel Johnny Got His Gun about a badly wounded soldier, was Metallica's first music video and won a Grammy."
   },
   {
+    "id": "death-leprosy",
+    "title": "Leprosy",
+    "artist": "Death",
+    "releaseDate": "1988-08-16",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Death was led by Chuck Schuldiner, a Florida guitarist often called the father of death metal. Leprosy, recorded at Morrisound Recording in Tampa, is a landmark of early death metal. Schuldiner died of brain cancer in 2001 at 34."
+  },
+  {
+    "id": "slayer-south-of-heaven",
+    "title": "South of Heaven",
+    "artist": "Slayer",
+    "releaseDate": "1988-07-05",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "After the blistering speed of Reign in Blood, Slayer deliberately slowed down on South of Heaven, building heavier, more ominous songs. Produced by Rick Rubin, it includes the title track and \"Mandatory Suicide,\" as well as a cover of Judas Priest's \"Dissident Aggressor.\""
+  },
+  {
     "id": "voivod-dimension-hatross",
     "title": "Dimension Hatröss",
     "artist": "Voivod",
@@ -16377,6 +16697,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Voivod were a band from Jonquière, Quebec, who mixed thrash metal with progressive rock and science fiction. Dimension Hatröss is a concept album about a scientist who creates a universe in his lab. Drummer Away drew the band's artwork. Guitarist Piggy's unusual chords inspired many experimental metal musicians."
+  },
+  {
+    "id": "iron-maiden-seventh-son-of-a-seventh-son",
+    "title": "Seventh Son of a Seventh Son",
+    "artist": "Iron Maiden",
+    "releaseDate": "1988-04-11",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Seventh Son of a Seventh Son is a concept album about a child born with supernatural powers, inspired partly by Orson Scott Card's novel Seventh Son. Iron Maiden made heavy use of keyboards for the first time. \"The Clairvoyant\" and \"Can I Play with Madness\" were hits, and it became their first album to top the UK chart since 1982."
   },
   {
     "id": "napalm-death-scum",
@@ -16397,6 +16727,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "After Mercyful Fate split, King Diamond started his own band. Abigail is a horror concept album set in 1845, about a couple who move into a mansion and are haunted by the ghost of a stillborn child. Its theatrical storytelling and falsetto vocals made it a landmark of horror metal."
+  },
+  {
+    "id": "testament-the-legacy",
+    "title": "The Legacy",
+    "artist": "Testament",
+    "releaseDate": "1987-04-21",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Testament were part of the San Francisco Bay Area thrash scene, originally called Legacy. Their debut features guitarist Alex Skolnick, then a teenager, whose melodic, jazz-influenced solos stood out. Singer Chuck Billy, of Native American descent, joined just before recording."
   },
   {
     "id": "anthrax-among-the-living",
@@ -16459,6 +16799,16 @@ window.DJ_ALBUMS = [
     "history": "Saint Vitus were a doom metal band from Los Angeles who played slow, Black Sabbath-style riffs at a time when metal was getting faster. Born Too Late was their first album with singer Scott \"Wino\" Weinrich, and its title track became an anthem for outsiders who felt they belonged to another era."
   },
   {
+    "id": "kreator-pleasure-to-kill",
+    "title": "Pleasure to Kill",
+    "artist": "Kreator",
+    "releaseDate": "1986",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Kreator are from Essen, in Germany's industrial Ruhr region, led by Mille Petrozza. Pleasure to Kill is extremely fast and brutal, and it influenced the early death metal bands of Florida and Sweden. Kreator are considered part of the \"big four\" of German thrash."
+  },
+  {
     "id": "celtic-frost-to-mega-therion",
     "title": "To Mega Therion",
     "artist": "Celtic Frost",
@@ -16467,6 +16817,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Celtic Frost were a Swiss band led by Tom G. Warrior, who had previously played in the crude band Hellhammer. To Mega Therion features a cover by Swiss artist H.R. Giger, who designed the creature in the film Alien, and adds French horn and timpani to dark, heavy metal. It influenced death metal and black metal."
+  },
+  {
+    "id": "exodus-bonded-by-blood",
+    "title": "Bonded by Blood",
+    "artist": "Exodus",
+    "releaseDate": "1985-04-25",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Exodus were one of the first Bay Area thrash bands, and their early guitarist Kirk Hammett left to join Metallica. Bonded by Blood, with singer Paul Baloff, was recorded in 1984 but delayed by label problems. Its violent energy influenced many thrash bands."
   },
   {
     "id": "pentagram-relentless",
@@ -16569,6 +16929,16 @@ window.DJ_ALBUMS = [
     "history": "Venom were a band from Newcastle, England, who played raw, crude heavy metal with Satanic imagery, partly as a joke. Their second album gave a name to an entire genre, black metal. Their primitive sound and image influenced thrash bands like Metallica and the Norwegian black metal scene."
   },
   {
+    "id": "ozzy-osbourne-diary-of-a-madman",
+    "title": "Diary of a Madman",
+    "artist": "Ozzy Osbourne",
+    "releaseDate": "1981-11-07",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Diary of a Madman was Ozzy Osbourne's second solo album and the last with guitarist Randy Rhoads, whose neoclassical playing defined Ozzy's early solo career. Months after its release, Rhoads was killed in a plane crash while on tour, at 25. \"Over the Mountain\" and \"Flying High Again\" are its best-known songs."
+  },
+  {
     "id": "motorhead-ace-of-spades",
     "title": "Ace of Spades",
     "artist": "Motörhead",
@@ -16617,6 +16987,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Iron Maiden were founded in east London by bassist Steve Harris, who wrote most of their songs. Their debut, with singer Paul Di'Anno, mixes punk energy with galloping twin-guitar metal. Its cover introduced Eddie, the zombie mascot who appears on all of their albums. It helped launch the New Wave of British Heavy Metal."
+  },
+  {
+    "id": "black-sabbath-sabbath-bloody-sabbath",
+    "title": "Sabbath Bloody Sabbath",
+    "artist": "Black Sabbath",
+    "releaseDate": "1973-12-01",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Black Sabbath struggled with writer's block until they moved to Clearwell Castle in England, which they believed was haunted. Tony Iommi then wrote the riff for \"Sabbath Bloody Sabbath.\" The album added synthesizers and strings, with Rick Wakeman of Yes playing keyboards on one track."
   },
   {
     "id": "black-sabbath-master-of-reality",
@@ -16677,6 +17057,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Mabe Fratti is a cellist and singer from Guatemala who lives in Mexico City and is part of its experimental music scene. Sentir que no sabes, meaning \"to feel that you don't know,\" mixes cello, horns and pop melodies in surprising ways. It was named one of the best albums of the year by several critics."
+  },
+  {
+    "id": "peso-pluma-exodo",
+    "title": "Éxodo",
+    "artist": "Peso Pluma",
+    "releaseDate": "2024-06-20",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Peso Pluma is from Zapopan, Jalisco, and helped bring corridos tumbados, a mix of Mexican regional music with hip-hop and trap, to a global audience. Éxodo is a double album with collaborations including Cardi B, Anitta and Quavo. It followed his breakthrough album Génesis."
   },
   {
     "id": "shakira-las-mujeres-ya-no-lloran",
@@ -16819,6 +17209,16 @@ window.DJ_ALBUMS = [
     "history": "Un Verano Sin Ti (\"A Summer Without You\") is Bad Bunny's beach album, mixing reggaeton, dembow, bachata, indie pop and Caribbean rhythms into a soundtrack for a Puerto Rican summer. Songs move between partying and heartbreak, and \"El Apagón\" protests power outages and gentrification on the island. It was the most-streamed album in the world on Spotify in both 2022 and 2023, and the first all-Spanish album nominated for the Grammy for Album of the Year."
   },
   {
+    "id": "daddy-yankee-legendaddy",
+    "title": "Legendaddy",
+    "artist": "Daddy Yankee",
+    "releaseDate": "2022-03-24",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Daddy Yankee grew up in Río Piedras, Puerto Rico, and once hoped to be a professional baseball player before he was hit by a stray bullet. His 2004 hit \"Gasolina\" brought reggaeton to the world. Legendaddy was announced as his final album before retirement, and in late 2023 he said he was devoting his life to Christianity."
+  },
+  {
     "id": "rosalia-motomami",
     "title": "MOTOMAMI",
     "artist": "Rosalía",
@@ -16827,6 +17227,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "The title of MOTOMAMI combines \"moto\" and \"mami,\" representing two sides of Rosalía: speed and strength, and vulnerability. The album jumps from reggaeton and bachata to jazz and experimental noise. She performed songs in a tour filmed vertically like TikTok videos. It won the Latin Grammy for Album of the Year and was praised as one of the boldest pop albums of the decade."
+  },
+  {
+    "id": "sebastian-yatra-dharma",
+    "title": "Dharma",
+    "artist": "Sebastián Yatra",
+    "releaseDate": "2022-01-28",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Sebastián Yatra is a Colombian singer who moved to Miami as a child. Dharma includes \"Tacones Rojos\" and \"Pareja del Año,\" with Myke Towers. He also sang \"Dos Oruguitas\" for Disney's Encanto, which was nominated for the Academy Award for Best Original Song."
   },
   {
     "id": "silvana-estrada-marchita",
@@ -16847,6 +17257,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Rauw Alejandro played soccer in Puerto Rico before deciding to pursue music, and he is known for his dancing as much as his singing. Vice Versa mixes reggaeton with 1980s synth-pop and R&B. \"Todo de Ti,\" with a roller-skating video, became a worldwide hit. He was later engaged to Rosalía, though the couple split in 2023."
+  },
+  {
+    "id": "junior-h-ad-boyz-4-life",
+    "title": "$ad Boyz 4 Life",
+    "artist": "Junior H",
+    "releaseDate": "2021-06-11",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Junior H is a Mexican singer who moved to Utah as a teenager and uploaded his songs to YouTube. $ad Boyz 4 Life blends corridos with melancholy, emo-style lyrics about heartbreak and drugs, creating what fans called \"sad corridos.\" It helped make Mexican regional music popular with young listeners."
+  },
+  {
+    "id": "karol-g-kg0516",
+    "title": "KG0516",
+    "artist": "Karol G",
+    "releaseDate": "2021-03-25",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Karol G is from Medellín, Colombia, and appeared on a Colombian singing competition show as a teenager. KG0516 is named after the flight number on which she first traveled to Miami to pursue her career. It includes \"Bichota\" and \"Tusa,\" with Nicki Minaj."
   },
   {
     "id": "c-tangana-el-madrileno",
@@ -16877,6 +17307,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Kali Uchis was born in Virginia and raised partly in Colombia. Her first Spanish-language album, Sin Miedo, draws on bolero, reggaeton and dream pop. \"Telepatía,\" a soft love song about long-distance connection, went viral on TikTok and became one of her biggest hits, introducing her to millions of new listeners."
+  },
+  {
+    "id": "ela-minus-acts-of-rebellion",
+    "title": "Acts of Rebellion",
+    "artist": "Ela Minus",
+    "releaseDate": "2020-10-23",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Ela Minus is Gabriela Jimeno, a Colombian musician who played drums in a hardcore punk band before studying music in Boston. She builds her electronic music with hardware synthesizers she sometimes makes herself. Acts of Rebellion, released on Domino, is about small acts of resistance."
   },
   {
     "id": "lido-pimienta-miss-colombia",
@@ -16917,6 +17357,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Myke Towers grew up in Río Piedras, Puerto Rico, and started writing raps as a teenager. He built his following with mixtapes on SoundCloud and YouTube. Easy Money Baby, his debut studio album, mixes Latin trap and reggaeton, with his fast, smooth flow, and \"La Playa\" became a summer hit."
+  },
+  {
+    "id": "becky-g-mala-santa",
+    "title": "Mala Santa",
+    "artist": "Becky G",
+    "releaseDate": "2019-10-17",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Becky G is a singer from Inglewood, California, of Mexican descent, who first became known posting covers on YouTube. Mala Santa, her first Spanish-language album, includes \"Sin Pijama,\" with Natti Natasha, and \"Mayores,\" with Bad Bunny. She also played the Yellow Ranger in the 2017 Power Rangers film."
   },
   {
     "id": "cuco-para-mi",
@@ -16997,6 +17447,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Combo Chimbita are a New York band of Colombian heritage who call their music \"tropical futurism.\" Led by singer Carolina Oliveros, they mix cumbia and Afro-Caribbean rhythms with psychedelic synths and heavy guitars. Ahomale is a tribute to ancestors and to the strength of women."
+  },
+  {
+    "id": "natanael-cano-corridos-tumbados",
+    "title": "Corridos Tumbados",
+    "artist": "Natanael Cano",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Natanael Cano is from Hermosillo, Sonora, and is often credited with creating corridos tumbados, a mix of traditional Mexican corridos with trap music and hip-hop attitude. His debut album gave the genre its name. Bad Bunny appeared on a remix of his song \"Soy el Diablo.\""
+  },
+  {
+    "id": "sessa-grandeza",
+    "title": "Grandeza",
+    "artist": "Sessa",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sessa is a São Paulo singer and guitarist. Grandeza is a quiet, intimate album of nylon-string guitar, soft percussion and female backing vocals, recalling 1970s Brazilian music. It earned international praise from indie music critics."
   },
   {
     "id": "bad-bunny-x-100pre",
@@ -17209,6 +17679,46 @@ window.DJ_ALBUMS = [
     "history": "Carla Morrison grew up in Tecate, Baja California, on the US-Mexico border, and spent time in Arizona as a teenager. Déjenme llorar, meaning \"let me cry,\" is a set of tender, heartbroken songs sung in her delicate voice. It won the Latin Grammy for Best Alternative Music Album."
   },
   {
+    "id": "ondatropica-ondatropica",
+    "title": "Ondatrópica",
+    "artist": "Ondatrópica",
+    "releaseDate": "2012",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ondatrópica is a project led by English producer Will Holland, known as Quantic, and Colombian bassist Mario Galeano. They recorded with veteran Colombian musicians at Discos Fuentes's studio in Medellín, mixing cumbia, salsa and Afro-Colombian music. It celebrates Colombia's musical history."
+  },
+  {
+    "id": "meridian-brothers-donde-estas-maria",
+    "title": "¿Dónde Estás María?",
+    "artist": "Meridian Brothers",
+    "releaseDate": "2012",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Meridian Brothers are a Bogotá project led by Eblis Álvarez, who plays most of the instruments. ¿Dónde Estás María? is a strange, playful mix of cumbia, salsa and psychedelic sounds with warped tuning. Their music has been praised for twisting Colombian traditions in surprising ways."
+  },
+  {
+    "id": "gepe-gp",
+    "title": "GP",
+    "artist": "Gepe",
+    "releaseDate": "2012",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gepe is the Chilean singer Daniel Riveros, who blends indie pop with Andean folk rhythms and traditional instruments. GP is a bright, colorful album with \"Por la Ventana\" and \"Fruta y Té.\" He became one of the most popular artists of Chile's 2010s pop scene."
+  },
+  {
+    "id": "jesse-and-joy-con-quien-se-queda-el-perro",
+    "title": "¿Con Quién Se Queda el Perro?",
+    "artist": "Jesse & Joy",
+    "releaseDate": "2011-11-01",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jesse & Joy are siblings Jesse and Joy Huerta from Mexico City, born to a Mexican father and an American mother. Their third album, whose title means \"Who gets the dog?\", includes \"¡Corre!,\" a breakup song that became a huge hit and won Latin Grammys for Song and Record of the Year."
+  },
+  {
     "id": "calle-13-entren-los-que-quieran",
     "title": "Entren Los Que Quieran",
     "artist": "Calle 13",
@@ -17239,6 +17749,16 @@ window.DJ_ALBUMS = [
     "history": "Prince Royce is Geoffrey Royce Rojas, a Bronx-born singer of Dominican and Puerto Rican descent. His debut includes a bachata version of Ben E. King's \"Stand by Me,\" which became a hit. He brought bachata to a younger generation and won many Latin music awards."
   },
   {
+    "id": "camila-dejarte-de-amar",
+    "title": "Dejarte de Amar",
+    "artist": "Camila",
+    "releaseDate": "2010-02-02",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Camila are a Mexican pop trio led by Mario Domm, known for dramatic romantic ballads. Dejarte de Amar includes \"Mientes\" and \"Aléjate de Mí,\" and won Latin Grammys. Their emotional style made them one of Mexico's most popular groups of the 2000s and 2010s."
+  },
+  {
     "id": "rita-indiana-y-los-misterios-el-juidero",
     "title": "El juidero",
     "artist": "Rita Indiana y los Misterios",
@@ -17247,6 +17767,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Rita Indiana is a writer and musician from Santo Domingo, Dominican Republic. With her band Los Misterios, she mixed merengue with electronic music, rock and Caribbean rhythms, and \"La hora de volvé,\" about the Dominican diaspora, became a hit. She later stepped back from music to write acclaimed novels."
+  },
+  {
+    "id": "javiera-mena-mena",
+    "title": "Mena",
+    "artist": "Javiera Mena",
+    "releaseDate": "2010",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Javiera Mena is a Chilean singer and producer who became a leader of Chile's new wave of indie pop. Mena is full of synth-pop and dance songs, including \"Hasta la Verdad.\" She became an icon of Latin American queer pop."
   },
   {
     "id": "ana-tijoux-1977",
@@ -17259,6 +17789,26 @@ window.DJ_ALBUMS = [
     "history": "Ana Tijoux was born in France in 1977 to Chilean parents exiled during Augusto Pinochet's dictatorship, and moved to Chile as a teenager. Her album 1977 tells her own story, and its title track became famous after it was used in the TV series Breaking Bad. She became one of Latin America's most respected rappers."
   },
   {
+    "id": "vicente-fernandez-para-siempre",
+    "title": "Para Siempre",
+    "artist": "Vicente Fernández",
+    "releaseDate": "2007",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Vicente Fernández was called \"El Rey de la Música Ranchera.\" He began singing for coins in Guadalajara and became one of Mexico's biggest stars. Para Siempre includes \"Para Siempre\" and \"Estos Celos,\" and became one of his best-selling albums. He died in 2021."
+  },
+  {
+    "id": "el-guincho-alegranza",
+    "title": "Alegranza",
+    "artist": "El Guincho",
+    "releaseDate": "2007",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "El Guincho is Pablo Díaz-Reixa from the Canary Islands. Alegranza, named after an island in the archipelago, is built from loops of samples, steel drums and tropical rhythms. He later co-produced Rosalía's El Mal Querer and Motomami."
+  },
+  {
     "id": "don-omar-king-of-kings",
     "title": "King of Kings",
     "artist": "Don Omar",
@@ -17267,6 +17817,46 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Don Omar grew up in Puerto Rico and was a preacher in his youth before turning to reggaeton. King of Kings, with hits like \"Angelito\" and \"Salió el Sol,\" became the highest-charting reggaeton album on the Billboard 200 at the time. Its success helped bring reggaeton into the American mainstream alongside Daddy Yankee."
+  },
+  {
+    "id": "zoe-memo-rex-commander-y-el-corazon-atomico-de-la-via-lactea",
+    "title": "Memo Rex Commander y el Corazón Atómico de la Vía Láctea",
+    "artist": "Zoé",
+    "releaseDate": "2006",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Zoé are a Mexican rock band led by León Larregui, known for spacey, psychedelic songs. Memo Rex Commander y el Corazón Atómico de la Vía Láctea includes \"Vía Láctea\" and \"Dead.\" It became their breakthrough album and made them one of the biggest rock bands in Mexico."
+  },
+  {
+    "id": "wisin-and-yandel-pa-l-mundo",
+    "title": "Pa'l Mundo",
+    "artist": "Wisin & Yandel",
+    "releaseDate": "2005-11-08",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wisin & Yandel are a Puerto Rican reggaeton duo, known as \"el dúo de la historia.\" Pa'l Mundo includes \"Rakata\" and \"Llamé pa' Verte,\" and it became one of the best-selling reggaeton albums of the 2000s. Its success helped reggaeton break into the US mainstream."
+  },
+  {
+    "id": "seu-jorge-the-life-aquatic-studio-sessions",
+    "title": "The Life Aquatic Studio Sessions",
+    "artist": "Seu Jorge",
+    "releaseDate": "2005-11-08",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Seu Jorge is a Brazilian singer and actor who grew up poor near Rio de Janeiro and spent years homeless. In Wes Anderson's film The Life Aquatic with Steve Zissou, he played a sailor who sings David Bowie songs in Portuguese on acoustic guitar. Bowie praised his versions."
+  },
+  {
+    "id": "shakira-fijacion-oral-vol-1",
+    "title": "Fijación Oral, Vol. 1",
+    "artist": "Shakira",
+    "releaseDate": "2005-06-03",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fijación Oral, Vol. 1 was Shakira's Spanish-language half of a two-album project, with the English Oral Fixation, Vol. 2 following months later. It includes \"La Tortura,\" with Alejandro Sanz, which became a huge hit. It won the Grammy for Best Latin Rock/Alternative Album."
   },
   {
     "id": "juanes-mi-sangre",
@@ -17299,6 +17889,16 @@ window.DJ_ALBUMS = [
     "history": "Julieta Venegas grew up in Tijuana, Mexico, and plays the accordion, an instrument rarely associated with pop. Sí, produced by Cachorro López, is a bright, sweet pop album that made her a star across Latin America, with \"Andar Conmigo\" and \"Lento.\""
   },
   {
+    "id": "juanes-un-dia-normal",
+    "title": "Un Día Normal",
+    "artist": "Juanes",
+    "releaseDate": "2002-05-21",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Juanes is from Medellín, Colombia, and began in the metal band Ekhymosis before going solo. Un Día Normal, mixing rock with Colombian folk rhythms, includes \"A Dios le Pido\" and \"Es por Ti.\" It won several Latin Grammys and made him an international star."
+  },
+  {
     "id": "aventura-we-broke-the-rules",
     "title": "We Broke the Rules",
     "artist": "Aventura",
@@ -17317,6 +17917,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bebel Gilberto is the daughter of João Gilberto and singer Miúcha. Tanto Tempo blends bossa nova with gentle electronic beats, produced with Suba, a Serbian producer living in Brazil who died in a fire shortly before the album was released. It became one of the best-selling Brazilian albums in the US."
+  },
+  {
+    "id": "gustavo-cerati-bocanada",
+    "title": "Bocanada",
+    "artist": "Gustavo Cerati",
+    "releaseDate": "1999-06-15",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "After Soda Stereo split, Gustavo Cerati made Bocanada, mixing rock with electronic beats, trip-hop and orchestral samples. It includes \"Puente\" and \"Engaña.\" Cerati suffered a stroke in 2010 and remained in a coma until his death in 2014."
+  },
+  {
+    "id": "ricky-martin-ricky-martin",
+    "title": "Ricky Martin",
+    "artist": "Ricky Martin",
+    "releaseDate": "1999-05-11",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ricky Martin was a member of the Puerto Rican boy band Menudo as a teenager. His performance of \"La Copa de la Vida\" at the 1999 Grammys made him a sensation. His first English-language album includes \"Livin' la Vida Loca,\" which became a worldwide number one and helped start a Latin pop boom."
   },
   {
     "id": "shakira-donde-estan-los-ladrones",
@@ -17349,6 +17969,26 @@ window.DJ_ALBUMS = [
     "history": "After his band Mano Negra broke up, French-Spanish singer Manu Chao traveled through Latin America with a portable recording setup. Clandestino was built from those recordings, sung in Spanish, French, English and Portuguese. Its songs are about migrants and people living without papers. Despite little promotion, it became a word-of-mouth hit around the world."
   },
   {
+    "id": "marc-anthony-contra-la-corriente",
+    "title": "Contra la Corriente",
+    "artist": "Marc Anthony",
+    "releaseDate": "1997-11-04",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Marc Anthony was born in New York to Puerto Rican parents and started out singing freestyle and house music before turning to salsa. Contra la Corriente, meaning \"against the current,\" includes \"Y Hubo Alguien\" and \"Contra la Corriente.\" It won the Grammy for Best Tropical Latin Performance."
+  },
+  {
+    "id": "mana-suenos-liquidos",
+    "title": "Sueños Líquidos",
+    "artist": "Maná",
+    "releaseDate": "1997-10-14",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Maná are a rock band from Guadalajara, Mexico, and one of the best-selling Latin bands ever. Sueños Líquidos includes \"Clavado en un Bar\" and \"En el Muelle de San Blas,\" a sad song about a woman who waits for years for her lover lost at sea. It won a Grammy."
+  },
+  {
     "id": "buena-vista-social-club-buena-vista-social-club",
     "title": "Buena Vista Social Club",
     "artist": "Buena Vista Social Club",
@@ -17357,6 +17997,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "American guitarist Ry Cooder went to Havana in 1996 to record with Cuban and Malian musicians, but the Malian players could not get visas. Instead, producer Juan de Marcos González gathered elderly Cuban musicians, many forgotten since the 1950s, including Compay Segundo and singer Ibrahim Ferrer, who had been shining shoes. Recorded in six days, the album and Wim Wenders' documentary made them global stars."
+  },
+  {
+    "id": "alejandro-sanz-mas",
+    "title": "Más",
+    "artist": "Alejandro Sanz",
+    "releaseDate": "1997-09-10",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alejandro Sanz is a Spanish singer-songwriter from Madrid, whose family came from Andalusia. Más includes \"Corazón Partío,\" a flamenco-pop song that became one of the most successful Spanish songs ever. The album became the best-selling album in Spanish history at the time."
   },
   {
     "id": "molotov-donde-jugaran-las-ninas",
@@ -17369,6 +18019,36 @@ window.DJ_ALBUMS = [
     "history": "Molotov are a Mexican rock band who mix rap, funk and metal, singing in Spanish and English. Their debut's title parodies Maná's album ¿Dónde Jugarán los Niños?, and its cover showed a schoolgirl's legs, which caused stores to refuse to sell it. Their song \"Gimme Tha Power\" became an anthem against government corruption."
   },
   {
+    "id": "thalia-amor-a-la-mexicana",
+    "title": "Amor a la Mexicana",
+    "artist": "Thalía",
+    "releaseDate": "1997-06-24",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Thalía is a Mexican singer and actress who became famous worldwide starring in telenovelas, particularly the \"Marías\" trilogy. Amor a la Mexicana, produced by Emilio Estefan, mixes Mexican and Latin rhythms with pop. The title track became one of her signature songs."
+  },
+  {
+    "id": "los-tigres-del-norte-jefe-de-jefes",
+    "title": "Jefe de Jefes",
+    "artist": "Los Tigres del Norte",
+    "releaseDate": "1997",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Tigres del Norte are a norteño band from Sinaloa, Mexico, who moved to San Jose, California, as teenagers. Jefe de Jefes is a double album of corridos telling stories of drug lords, immigrants and politics. Its title track is about a powerful cartel boss."
+  },
+  {
+    "id": "aterciopelados-la-pipa-de-la-paz",
+    "title": "La Pipa de la Paz",
+    "artist": "Aterciopelados",
+    "releaseDate": "1996",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Aterciopelados are a Bogotá band led by Andrea Echeverri and Héctor Buitrago. La Pipa de la Paz, recorded in London with producer Phil Manzanera of Roxy Music, mixes rock with Colombian folk rhythms. Their songs often deal with feminism and the environment."
+  },
+  {
     "id": "shakira-pies-descalzos",
     "title": "Pies Descalzos",
     "artist": "Shakira",
@@ -17377,6 +18057,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Shakira grew up in Barranquilla, Colombia, and released two albums as a young teenager that flopped. Pies Descalzos, which means \"bare feet,\" was the first album she wrote and produced with real creative control, blending rock and pop with Arabic and Colombian influences. Its success made her a star across Latin America, and she named her children's charity after it."
+  },
+  {
+    "id": "selena-dreaming-of-you",
+    "title": "Dreaming of You",
+    "artist": "Selena",
+    "releaseDate": "1995-07-18",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Selena Quintanilla was the queen of Tejano music, and she was working on her first English-language album when she was murdered in March 1995 by the president of her fan club. Dreaming of You, released months later, debuted at number one on the Billboard 200, the first mostly Spanish-language album to do so."
+  },
+  {
+    "id": "carlos-vives-la-tierra-del-olvido",
+    "title": "La Tierra del Olvido",
+    "artist": "Carlos Vives",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Carlos Vives was a Colombian TV actor who played the vallenato singer Rafael Escalona in a TV series. On La Tierra del Olvido, he mixed vallenato, the accordion-driven music of Colombia's Caribbean coast, with rock and pop. It helped make vallenato popular across Latin America."
   },
   {
     "id": "selena-amor-prohibido",
@@ -17399,6 +18099,16 @@ window.DJ_ALBUMS = [
     "history": "Café Tacvba came from Ciudad Satélite, a suburb of Mexico City. On Re, each song jumps to a different genre, from punk and ska to norteño, bolero and Mexican folk. The band used traditional instruments alongside electric guitars, mixing Mexican identity with rock. Re is often called one of the most important albums in Latin American rock."
   },
   {
+    "id": "marisa-monte-verde-anil-amarelo-cor-de-rosa-e-carvao",
+    "title": "Verde, Anil, Amarelo, Cor-de-Rosa e Carvão",
+    "artist": "Marisa Monte",
+    "releaseDate": "1994",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Marisa Monte is a Brazilian singer from Rio de Janeiro trained in opera. Verde, Anil, Amarelo, Cor-de-Rosa e Carvão, produced with Arto Lindsay, includes collaborations with Velha Guarda da Portela, a group of veteran samba musicians. She later formed the trio Tribalistas."
+  },
+  {
     "id": "gloria-estefan-mi-tierra",
     "title": "Mi Tierra",
     "artist": "Gloria Estefan",
@@ -17419,6 +18129,16 @@ window.DJ_ALBUMS = [
     "history": "Totó la Momposina is a Colombian singer from a family of musicians on the Caribbean coast. She dedicated her career to preserving the music of Afro-Colombian and Indigenous communities, such as cumbia and bullerengue, in their traditional forms. La Candela Viva was released on Peter Gabriel's label Real World and introduced her to the world."
   },
   {
+    "id": "los-fabulosos-cadillacs-vasos-vacios",
+    "title": "Vasos Vacíos",
+    "artist": "Los Fabulosos Cadillacs",
+    "releaseDate": "1993",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Fabulosos Cadillacs are a Buenos Aires band who mix ska, reggae, rock and Latin rhythms. Vasos Vacíos is a compilation that includes their song \"Vasos Vacíos,\" sung with Cuban salsa star Celia Cruz, and \"Matador.\" They later won a Grammy for Best Latin Rock/Alternative Album."
+  },
+  {
     "id": "mana-donde-jugaran-los-ninos",
     "title": "¿Dónde Jugarán los Niños?",
     "artist": "Maná",
@@ -17437,6 +18157,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Caifanes were a Mexico City rock band led by Saúl Hernández, known for their dark, gothic-influenced sound and Mexican themes. El Silencio was produced by Adrian Belew, guitarist for King Crimson, who pushed them toward richer textures. It is often ranked among the most important albums of Mexican rock."
+  },
+  {
+    "id": "fito-paez-el-amor-despues-del-amor",
+    "title": "El Amor Después del Amor",
+    "artist": "Fito Páez",
+    "releaseDate": "1992",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fito Páez is an Argentine singer-songwriter from Rosario. El Amor Después del Amor, made while he was in a relationship with actress Cecilia Roth, features guests including Charly García. It became the best-selling album in the history of Argentine rock."
+  },
+  {
+    "id": "cafe-tacvba-cafe-tacvba",
+    "title": "Café Tacvba",
+    "artist": "Café Tacvba",
+    "releaseDate": "1992",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Café Tacvba are a band from Ciudad Satélite, near Mexico City, named after a famous old café in the city. Their debut album mixes punk with Mexican folk styles like norteño and son jarocho. It includes \"La Chica Banda\" and \"Las Batallas.\" They became one of the most acclaimed bands in Latin rock."
   },
   {
     "id": "luis-miguel-romance",
@@ -17467,6 +18207,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Soda Stereo were the biggest band in Latin American rock, led by Argentine singer and guitarist Gustavo Cerati. Canción Animal was a turn toward heavier, guitar-driven rock inspired by 1970s classic rock. \"De Música Ligera\" became one of the most famous Spanish-language rock songs ever. Cerati fell into a coma in 2010 after a stroke and died in 2014."
+  },
+  {
+    "id": "soda-stereo-signos",
+    "title": "Signos",
+    "artist": "Soda Stereo",
+    "releaseDate": "1986-11-10",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Soda Stereo were an Argentine rock trio led by Gustavo Cerati. Signos includes \"Persiana Americana\" and \"Prófugos,\" and it was the first Argentine album released on CD. Its success helped Soda Stereo become one of the first Latin American rock bands to tour across the continent."
   },
   {
     "id": "astor-piazzolla-tango-zero-hour",
@@ -17547,6 +18297,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Tom Zé was part of the Tropicália movement in Brazil, but his music was too strange for wide success, and he fell into obscurity. Estudando o Samba deconstructs samba with unusual instruments like typewriters and floor polishers. In the 1990s, David Byrne found the album in a Rio record shop, reissued his music, and revived his career."
+  },
+  {
+    "id": "jorge-ben-africa-brasil",
+    "title": "África Brasil",
+    "artist": "Jorge Ben",
+    "releaseDate": "1976",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "África Brasil was Jorge Ben's first album on electric guitar after years of playing acoustic. Its funk-heavy grooves celebrate Black heroes, football and African heritage, with songs like \"Ponta de Lança Africano (Umbabarauma).\" Its songs were later widely sampled and reached new audiences abroad."
   },
   {
     "id": "hector-lavoe-la-voz",
@@ -17817,6 +18577,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Joe Bataan was a Filipino and African American singer from Spanish Harlem who spent time in reform school before turning to music. Riot! mixes Latin boogaloo with doo-wop and soul, and its mix of street toughness and sweet ballads made him a hero in New York's Latino neighborhoods."
+  },
+  {
+    "id": "caetano-veloso-caetano-veloso",
+    "title": "Caetano Veloso",
+    "artist": "Caetano Veloso",
+    "releaseDate": "1968",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Caetano Veloso is a Brazilian singer-songwriter from Bahia who co-founded the Tropicália movement. His 1968 debut solo album includes \"Tropicália\" and \"Alegria, Alegria,\" and it mixes Brazilian music with rock and psychedelia. Months later, he was arrested by the military government and exiled to London."
   },
   {
     "id": "violeta-parra-las-ultimas-composiciones",
