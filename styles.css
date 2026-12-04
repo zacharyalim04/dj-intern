@@ -400,3 +400,7 @@ tbody tr:nth-child(1) td.rank { color: var(--butter); text-shadow: 0 0 10px rgba
 }
 
 [hidden] { display: none !important; }
+.picks + .picks { margin-top: 26px; }
+.picks .hint { margin: -6px 0 12px; }
+.artist-row .row-title { display: flex; align-items: baseline; gap: 10px; }
+.artist-rank { font-family: var(--script); font-size: 1.6rem; color: var(--hot); line-height: 1; min-width: 1ch; }

@@ -711,22 +711,44 @@
     ));
 
     if (!hasSignal()) return;
-    // Top picks: best-scoring albums, at most two per artist so it stays varied.
+    // New artists for you, in two sizes. An artist's size is their biggest album in the catalog:
+    // medium = Cult Favorite at most (10M–100M listens), small = Rising or Underground (under 10M).
     const ranked = Taste.rank(catalog, p, tasteCtx());
-    const perArtist = {}, picks = [];
+    const yours = new Set((state.taste?.artists || []).map((a) => Taste.norm(a.name)));
+    const binIdx = Object.fromEntries(bins.map((b, i) => [b.key, i]));
+    const biggest = {};
+    for (const a of catalog) {
+      const k = Taste.norm(a.artist);
+      biggest[k] = Math.max(biggest[k] ?? -1, binIdx[a.popularity] ?? 0);
+    }
+    const artists = new Map(); // artist -> { best ranked album, other albums }
     for (const r of ranked) {
       const k = Taste.norm(r.album.artist);
-      if ((perArtist[k] = (perArtist[k] || 0) + 1) > 2) continue;
-      picks.push(r);
-      if (picks.length === 10) break;
+      if (Taste.splitArtists(r.album.artist).some((n) => yours.has(Taste.norm(n)))) continue; // you already know them
+      if (p.disliked.has(k)) continue;
+      if (!artists.has(k)) artists.set(k, { best: r, count: 0, size: biggest[k] });
+      artists.get(k).count++;
     }
-    const list = el("div", { class: "list" });
-    picks.forEach((r) => list.append(el("div", { class: "row", onclick: () => openInSearch(r.album) },
-      el("div", { class: "row-title" }, `${r.album.title} — ${r.album.artist}`),
-      el("div", { class: "row-sub" }, `${r.album.genre} · ${binFor(r.album.popularity)?.label || ""} · ${year(r.album)}`),
-      r.why.length ? el("span", { class: "pick-why" }, "↳ " + r.why.join(" · ")) : null
-    )));
-    picksBox.append(el("div", { class: "picks" }, el("h3", {}, "Your top 10 picks"), list));
+    const tier = (test) => [...artists.values()].filter((a) => test(a.size)).slice(0, 5);
+    const medium = tier((i) => i === binIdx.cult);
+    const small = tier((i) => i <= binIdx.rising);
+
+    const artistList = (items) => {
+      const list = el("div", { class: "list" });
+      items.forEach(({ best: r, count }, i) => list.append(el("div", { class: "row artist-row", onclick: () => openInSearch(r.album) },
+        el("div", { class: "row-title" }, el("span", { class: "artist-rank" }, `${i + 1}`), r.album.artist),
+        el("div", { class: "row-sub" }, `${r.album.genre} · start with ${r.album.title} (${year(r.album)})${count > 1 ? ` · ${count} albums here` : ""}`),
+        r.why.length ? el("span", { class: "pick-why" }, "↳ " + r.why.join(" · ")) : null
+      )));
+      return list;
+    };
+    const section = (title, sub, items) => el("div", { class: "picks" },
+      el("h3", {}, title), el("p", { class: "hint" }, sub),
+      items.length ? artistList(items) : el("p", { class: "empty" }, "No matches yet. Add more artists or genres above."));
+    picksBox.append(
+      section("Top 5 medium-popular artists for you", "Cult favorites: 10M–100M listens. Known, but not everywhere.", medium),
+      section("Top 5 small artists for you", "Under 10M listens. Rising and underground finds before everyone else.", small)
+    );
   }
 
   // ---------- Start ----------
