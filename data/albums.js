@@ -18446,7 +18446,7 @@ window.DJ_ALBUMS = [
     "genre": "R&B / Soul",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Cherrelle is an American R&B singer from Los Angeles who was a family friend and neighbor of Michael Jackson's family as a girl. Fragile was her debut album, produced by Jimmy Jam and Terry Lewis, and includes \"I Didn't Mean to Turn You On\", later a hit for Robert Palmer. She later recorded hit duets with Alexander O'Neal."
+    "history": "Cherrelle is an American R&B singer from Los Angeles, known for her bright, soulful voice. Fragile was her debut album, produced by Jimmy Jam and Terry Lewis, and includes \"I Didn't Mean to Turn You On\", later a hit for Robert Palmer. She later recorded hit duets with Alexander O'Neal."
   },
   {
     "id": "lionel-richie-can-t-slow-down",
