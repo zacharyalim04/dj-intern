@@ -22029,6 +22029,16 @@ window.DJ_ALBUMS = [
     "history": "Roscoe Mitchell is an American saxophonist from Chicago and a founder of the Art Ensemble of Chicago. Sound, released by Delmark, was the first album by a member of the AACM, the Chicago collective of experimental Black musicians. With trumpeter Lester Bowie, it uses silence, small instruments and free improvisation."
   },
   {
+    "id": "sonny-criss-this-is-criss",
+    "title": "This Is Criss!",
+    "artist": "Sonny Criss",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sonny Criss was an American alto saxophonist from Memphis, raised in Los Angeles, who played with Charlie Parker in the 1940s. This Is Criss! was recorded for Prestige with pianist Walter Davis Jr. and shows his bright, bluesy, singing tone on ballads and standards. Many fans see it as his best album."
+  },
+  {
     "id": "herbie-hancock-maiden-voyage",
     "title": "Maiden Voyage",
     "artist": "Herbie Hancock",
@@ -22629,6 +22639,16 @@ window.DJ_ALBUMS = [
     "history": "Jimmy McGriff was an American jazz organist from Philadelphia, known for bluesy, gospel-flavored playing on the Hammond organ. I've Got a Woman includes his instrumental version of Ray Charles's song, which became a surprise hit on both R&B and pop charts. It made him one of the most popular soul-jazz organists."
   },
   {
+    "id": "don-wilkerson-preach-brother",
+    "title": "Preach Brother!",
+    "artist": "Don Wilkerson",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Don Wilkerson was an American tenor saxophonist from Louisiana, raised in Texas, who played in Ray Charles's band. Preach Brother! was recorded for Blue Note with guitarist Grant Green and has a rough, gospel-flavored, rhythm-and-blues style. It later became a favorite of soul-jazz collectors and DJs."
+  },
+  {
     "id": "miles-davis-someday-my-prince-will-come",
     "title": "Someday My Prince Will Come",
     "artist": "Miles Davis",
@@ -22787,6 +22807,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ray Bryant was an American jazz pianist from Philadelphia, known for his strong blues and gospel feeling. Con Alma is a piano-trio album recorded for Columbia, named after a tune by Dizzy Gillespie. It mixes standards and soulful originals, and shows his rich, rolling, two-handed style at its best."
+  },
+  {
+    "id": "baby-face-willette-face-to-face",
+    "title": "Face to Face",
+    "artist": "Baby Face Willette",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Baby Face Willette was an American jazz organist from New Orleans who grew up playing in churches and later played rhythm and blues. Face to Face was his first album for Blue Note, with guitarist Grant Green and saxophonist Fred Jackson. Its earthy, bluesy organ grooves made it a soul-jazz classic."
+  },
+  {
+    "id": "hank-crawford-more-soul",
+    "title": "More Soul",
+    "artist": "Hank Crawford",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hank Crawford was an American alto saxophonist and arranger from Memphis who was the musical director of Ray Charles's band. More Soul was his first album as a leader, recorded for Atlantic with members of Charles's band. Its crying, bluesy alto sound made him a leading voice of soul jazz."
+  },
+  {
+    "id": "ray-charles-the-genius-after-hours",
+    "title": "The Genius After Hours",
+    "artist": "Ray Charles",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ray Charles was an American singer and pianist from Georgia, raised in Florida, who helped create soul music by mixing gospel with rhythm and blues. The Genius After Hours is an instrumental album recorded in the late 1950s, with Charles playing jazz and blues piano in a small group. It shows his deep roots in jazz."
   },
   {
     "id": "miles-davis-sketches-of-spain",
@@ -22989,6 +23039,36 @@ window.DJ_ALBUMS = [
     "history": "Nat Adderley was an American cornet player from Florida, the younger brother of saxophonist Cannonball Adderley. Work Song features guitarist Wes Montgomery and pianist Bobby Timmons. Its title track, an earthy, bluesy tune inspired by prison chain-gang songs, became a jazz standard and was later sung by Oscar Brown Jr. and Nina Simone."
   },
   {
+    "id": "teddy-edwards-teddy-s-ready",
+    "title": "Teddy's Ready!",
+    "artist": "Teddy Edwards",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Teddy Edwards was an American tenor saxophonist from Mississippi who became a key player in the Los Angeles jazz scene from the 1940s. Teddy's Ready! was recorded for Contemporary Records with pianist Joe Castro and drummer Billy Higgins. It mixes hard bop with relaxed, warm West Coast swing."
+  },
+  {
+    "id": "kai-winding-and-j-j-johnson-the-great-kai-and-j-j",
+    "title": "The Great Kai & J.J.",
+    "artist": "Kai Winding & J.J. Johnson",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kai Winding was a Danish-born American trombonist and J.J. Johnson was an American trombonist from Indianapolis, often called the greatest jazz trombonist. They led a popular two-trombone group in the 1950s, and The Great Kai & J.J. reunited them for one of the first releases on the new Impulse! label."
+  },
+  {
+    "id": "zoot-sims-down-home",
+    "title": "Down Home",
+    "artist": "Zoot Sims",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Zoot Sims was an American tenor saxophonist from California who first became famous in Woody Herman's big band. Down Home was recorded for the Bethlehem label with pianist Dave McKenna and is a relaxed, swinging album of standards and blues. His warm, easygoing tone is at its best here."
+  },
+  {
     "id": "the-dave-brubeck-quartet-time-out",
     "title": "Time Out",
     "artist": "The Dave Brubeck Quartet",
@@ -23169,6 +23249,16 @@ window.DJ_ALBUMS = [
     "history": "Jimmy Heath was an American saxophonist, composer and arranger from Philadelphia, the middle brother of bassist Percy Heath and drummer Albert Heath. The Thumper was his first album as a leader, recorded for Riverside with Nat Adderley and Curtis Fuller. It shows off his skill as an arranger for small groups."
   },
   {
+    "id": "david-fathead-newman-fathead-ray-charles-presents-david-newman",
+    "title": "Fathead: Ray Charles Presents David Newman",
+    "artist": "David \"Fathead\" Newman",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "David \"Fathead\" Newman was an American saxophonist from Texas who was a key member of Ray Charles's band for many years. His debut album was produced with Charles, who also plays piano on it. It includes \"Hard Times\", a slow, bluesy tune that became Newman's signature piece."
+  },
+  {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
     "title": "Moanin'",
     "artist": "Art Blakey and the Jazz Messengers",
@@ -23277,6 +23367,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Pepper Adams was an American baritone saxophonist, raised partly in Detroit, known for his fast, biting sound on a large, heavy instrument. 10 to 4 at the 5-Spot was recorded live at the Five Spot Café in New York with trumpeter Donald Byrd. It captures hard bop played with energy in front of a real club audience."
+  },
+  {
+    "id": "eddie-lockjaw-davis-the-eddie-lockjaw-davis-cookbook",
+    "title": "The Eddie \"Lockjaw\" Davis Cookbook",
+    "artist": "Eddie \"Lockjaw\" Davis",
+    "releaseDate": "1958",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Eddie \"Lockjaw\" Davis was an American tenor saxophonist from New York, known for his big, gruff, bluesy sound and his years with Count Basie. The Cookbook was recorded for Prestige with organist Shirley Scott, and its greasy, soulful grooves helped create the tenor-and-organ soul-jazz style."
   },
   {
     "id": "the-miles-davis-quintet-round-about-midnight",
