@@ -20579,6 +20579,16 @@ window.DJ_ALBUMS = [
     "history": "Gold Panda is Derwin Dicker, a producer from Essex who spent time living in Japan. Lucky Shiner, named after his grandmother's nickname, mixes chopped samples, gentle melodies and house beats. Tracks like \"You\" made him popular, and the album won the Guardian First Album Award."
   },
   {
+    "id": "baths-cerulean",
+    "title": "Cerulean",
+    "artist": "Baths",
+    "releaseDate": "2010",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Baths is Will Wiesenfeld, a producer and singer from Los Angeles who studied classical piano. Cerulean mixes glitchy beats, samples and his high, soft voice, with joyful and sad songs. It was praised as a highlight of the Los Angeles beat scene."
+  },
+  {
     "id": "deadmau5-for-lack-of-a-better-name",
     "title": "For Lack of a Better Name",
     "artist": "deadmau5",
@@ -20627,6 +20637,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sub Focus is Nick Douwma, an English drum and bass producer on the label RAM Records. His self-titled debut mixes heavy drum and bass with dubstep and electro sounds. Tracks like \"Timewarp\" and \"Rock It\" made him one of the leading names in UK bass music."
+  },
+  {
+    "id": "nosaj-thing-drift",
+    "title": "Drift",
+    "artist": "Nosaj Thing",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Nosaj Thing is Jason Chung, a producer from Los Angeles who was part of the Low End Theory club scene. Drift mixes hip-hop beats with dreamy, glitchy electronic sounds. He later produced tracks for Kendrick Lamar and Kid Cudi."
   },
   {
     "id": "deadmau5-random-album-title",
@@ -20707,6 +20727,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Paul Kalkbrenner is a German techno producer from Leipzig who grew up in East Berlin. Berlin Calling is the soundtrack to a film in which he starred as a DJ struggling with drug addiction. Its melodic track \"Sky and Sand\", made with his brother Fritz, became a huge hit in Germany."
+  },
+  {
+    "id": "zomby-where-were-u-in-92",
+    "title": "Where Were U in '92?",
+    "artist": "Zomby",
+    "releaseDate": "2008",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Zomby is an anonymous English producer who wears a mask in public. Where Were U in '92? is a tribute to the early British rave and jungle scene of 1992, using old breakbeats and piano riffs. It was released on Werk Discs and won praise as a loving recreation of rave history."
   },
   {
     "id": "daft-punk-alive-2007",
@@ -20807,6 +20837,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Simian Mobile Disco are an English duo of James Ford and Jas Shaw, who were in the indie band Simian. Their debut mixes electro and acid house with catchy vocals. Tracks like \"Hustler\" and \"It's the Beat\" made it a key album of the late-2000s British dance scene."
+  },
+  {
+    "id": "chromeo-fancy-footwork",
+    "title": "Fancy Footwork",
+    "artist": "Chromeo",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Chromeo are a duo from Montreal, Dave 1 and P-Thugg, who call themselves the only successful Arab-Jewish partnership since the dawn of human civilization. Fancy Footwork is playful electro-funk inspired by 1980s funk and boogie, with vocoders and talkbox. Its title track became an indie dance hit."
+  },
+  {
+    "id": "boys-noize-oi-oi-oi",
+    "title": "Oi Oi Oi",
+    "artist": "Boys Noize",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Boys Noize is Alexander Ridha, a German DJ and producer from Hamburg who runs the label Boysnoize Records. His debut Oi Oi Oi is loud, distorted electro house with acid and techno influences. It made him a leading name in the late-2000s electro scene."
   },
   {
     "id": "hot-chip-the-warning",
@@ -21779,6 +21829,16 @@ window.DJ_ALBUMS = [
     "history": "Jamiroquai are a London band led by Jay Kay, famous for his big hats and dancing. Travelling Without Moving mixes funk, acid jazz and disco. It includes \"Virtual Insanity\", whose video, with Kay dancing on a moving floor, won MTV awards, and \"Cosmic Girl\". It is one of the best-selling funk albums ever."
   },
   {
+    "id": "robert-miles-dreamland",
+    "title": "Dreamland",
+    "artist": "Robert Miles",
+    "releaseDate": "1996",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Robert Miles was an Italian-Swiss DJ and producer. Dreamland includes \"Children\", a dreamy piano melody over a trance beat, which he wrote partly so ravers could calm down before driving home. It became a huge worldwide hit and helped create the dream house style."
+  },
+  {
     "id": "autechre-tri-repetae",
     "title": "Tri Repetae",
     "artist": "Autechre",
@@ -22019,6 +22079,26 @@ window.DJ_ALBUMS = [
     "history": "Plastikman is a project of Richie Hawtin, a producer who grew up in Windsor, Ontario, across the river from Detroit. Sheet One is a minimal acid techno album made mostly with the Roland TB-303 bass synthesizer. Its original cover was printed to look like a sheet of LSD blotter paper, which got it banned in some places."
   },
   {
+    "id": "haddaway-the-album",
+    "title": "The Album",
+    "artist": "Haddaway",
+    "releaseDate": "1993",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Haddaway is a singer born in Trinidad and raised in the US who moved to Germany. His debut The Album is Eurodance with dramatic synths and big choruses. It includes \"What Is Love\", a worldwide hit later made famous again by the Saturday Night Live sketch about the Roxbury guys."
+  },
+  {
+    "id": "culture-beat-serenity",
+    "title": "Serenity",
+    "artist": "Culture Beat",
+    "releaseDate": "1993",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Culture Beat were a German Eurodance group created by producer Torsten Fenslau, with singer Tania Evans and rapper Jay Supreme. Serenity includes \"Mr. Vain\", which reached number one across Europe. Fenslau died in a car crash soon after the album's success."
+  },
+  {
     "id": "aphex-twin-selected-ambient-works-85-92",
     "title": "Selected Ambient Works 85–92",
     "artist": "Aphex Twin",
@@ -22057,6 +22137,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Deep Forest were French musicians Michel Sanchez and Éric Mouquet. Their debut mixes chill-out beats with recordings of singing from Central Africa and other places. \"Sweet Lullaby\" became a hit, though the album was criticized for how it used recordings of Indigenous people. It was nominated for a Grammy."
+  },
+  {
+    "id": "2-unlimited-get-ready",
+    "title": "Get Ready!",
+    "artist": "2 Unlimited",
+    "releaseDate": "1992",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "2 Unlimited were a Belgian-Dutch Eurodance group with rapper Ray Slijngaard and singer Anita Doth, created by two Belgian producers. Their debut Get Ready! includes \"Get Ready for This\", which became a famous sports-arena anthem, and \"Twilight Zone\"."
   },
   {
     "id": "massive-attack-blue-lines",
@@ -22149,6 +22239,16 @@ window.DJ_ALBUMS = [
     "history": "The Shamen were a Scottish band from Aberdeen who started as psychedelic rock and turned to acid house. En-Tact mixes rave beats with pop songs and psychedelic ideas. It includes \"Move Any Mountain\" and \"Pro>Gen\", and the band soon had a UK number one with \"Ebeneezer Goode\"."
   },
   {
+    "id": "black-box-dreamland",
+    "title": "Dreamland",
+    "artist": "Black Box",
+    "releaseDate": "1990",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Black Box were an Italian house music project of producers Daniele Davoli, Mirko Limoni and Valerio Semplici. Dreamland includes \"Ride on Time\", the best-selling UK single of 1989, built on a sample of Loleatta Holloway's voice, and \"Everybody Everybody\". Their model, Katrin Quinol, mimed the vocals in videos."
+  },
+  {
     "id": "808-state-90",
     "title": "90",
     "artist": "808 State",
@@ -22187,6 +22287,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Front 242 are a Belgian group who coined the term electronic body music for their hard, rhythmic electronic sound. Front by Front includes \"Headhunter\", which became their most famous song. Their military image and aggressive beats influenced industrial and techno music."
+  },
+  {
+    "id": "bomb-the-bass-into-the-dragon",
+    "title": "Into the Dragon",
+    "artist": "Bomb the Bass",
+    "releaseDate": "1988",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bomb the Bass is the project of Tim Simenon, an English producer from London. His single \"Beat Dis\", built entirely from samples of other records, became a UK hit in 1988. Into the Dragon mixes hip-hop, house and breakbeats, and helped bring sampling culture into British pop."
   },
   {
     "id": "pet-shop-boys-actually",
