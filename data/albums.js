@@ -43319,6 +43319,16 @@ window.DJ_ALBUMS = [
     "history": "Kacey Musgraves is an American country singer-songwriter from Golden, Texas. Pageant Material, her second major-label album, mixes classic country sounds with witty lyrics about small-town life and being yourself. It includes \"Biscuits\" and \"Dime Store Cowgirl\" and debuted at number one on the country chart."
   },
   {
+    "id": "kelsea-ballerini-the-first-time",
+    "title": "The First Time",
+    "artist": "Kelsea Ballerini",
+    "releaseDate": "2015",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Kelsea Ballerini is an American country-pop singer from Knoxville, Tennessee. The First Time was her debut album. It includes \"Love Me Like You Mean It\", \"Dibs\" and \"Peter Pan\", making her one of the few women to have several number-one country hits from a debut."
+  },
+  {
     "id": "sam-hunt-montevallo",
     "title": "Montevallo",
     "artist": "Sam Hunt",
@@ -43397,6 +43407,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Rosanne Cash is an American singer-songwriter from Memphis and the daughter of Johnny Cash. The River & the Thread was inspired by trips through the American South, where she was born. Co-written with her husband John Leventhal, it won three Grammys and includes \"A Feather's Not a Bird\"."
+  },
+  {
+    "id": "dierks-bentley-riser",
+    "title": "Riser",
+    "artist": "Dierks Bentley",
+    "releaseDate": "2014",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dierks Bentley is an American country singer from Phoenix, Arizona. Riser was written around the time his father died and his son was born, and it mixes serious songs with lighter ones. It includes \"I Hold On\" and the humorous hit \"Drunk on a Plane\"."
   },
   {
     "id": "luke-bryan-crash-my-party",
@@ -43547,6 +43567,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Shovels & Rope are husband and wife Michael Trent and Cary Ann Hearst from Charleston, South Carolina, who switch between guitar and drums on stage. O' Be Joyful mixes country, folk and rock and roll with raw, energetic harmonies. It won them the Americana Music Award for Emerging Artist."
+  },
+  {
+    "id": "mumford-and-sons-babel",
+    "title": "Babel",
+    "artist": "Mumford & Sons",
+    "releaseDate": "2012",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Mumford & Sons are an English folk-rock band from London, known for banjo, acoustic guitar and big, stomping choruses. Babel was one of the fastest-selling albums of 2012 in America and won the Grammy Award for Album of the Year. It includes \"I Will Wait\"."
   },
   {
     "id": "eric-church-chief",
@@ -43939,6 +43969,16 @@ window.DJ_ALBUMS = [
     "history": "Johnny Cash was an American country singer from Arkansas. American V: A Hundred Highways was released after his death in 2003, made from some of the last songs he recorded with producer Rick Rubin. It includes \"God's Gonna Cut You Down\" and debuted at number one on the Billboard 200."
   },
   {
+    "id": "rascal-flatts-me-and-my-gang",
+    "title": "Me and My Gang",
+    "artist": "Rascal Flatts",
+    "releaseDate": "2006",
+    "genre": "Country / Folk",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Rascal Flatts are an American country band with singer Gary LeVox. Me and My Gang debuted at number one on the main American album chart. It includes \"What Hurts the Most\", a heartbreaking ballad that became one of their biggest hits, and \"My Wish\"."
+  },
+  {
     "id": "carrie-underwood-some-hearts",
     "title": "Some Hearts",
     "artist": "Carrie Underwood",
@@ -44017,6 +44057,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Faith Hill is an American country singer from Mississippi. Fireflies was a return to a more country sound after her pop-influenced album Cry. It includes \"Mississippi Girl\", about staying true to her roots, and debuted at number one in America."
+  },
+  {
+    "id": "little-big-town-the-road-to-here",
+    "title": "The Road to Here",
+    "artist": "Little Big Town",
+    "releaseDate": "2005",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Little Big Town are an American country group with two men and two women who all sing lead and harmony. The Road to Here was their breakthrough album. It includes \"Boondocks\", a proud song about small-town life, and \"Bring It On Home\"."
   },
   {
     "id": "old-crow-medicine-show-o-c-m-s",
@@ -44519,6 +44569,26 @@ window.DJ_ALBUMS = [
     "history": "Alison Krauss is an American bluegrass singer and fiddler from Illinois. Forget About It is a gentle, mostly acoustic album that mixes bluegrass with pop and country. It includes a cover of Todd Rundgren's \"It Wouldn't Have Made Any Difference\" and features musicians from her band Union Station."
   },
   {
+    "id": "montgomery-gentry-tattoos-and-scars",
+    "title": "Tattoos & Scars",
+    "artist": "Montgomery Gentry",
+    "releaseDate": "1999",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Montgomery Gentry were an American country duo from Kentucky, Eddie Montgomery and Troy Gentry. Tattoos & Scars was their debut album, mixing country with Southern rock. It includes \"Hillbilly Shoes\", a proud song about growing up in the country."
+  },
+  {
+    "id": "gary-allan-smoke-rings-in-the-dark",
+    "title": "Smoke Rings in the Dark",
+    "artist": "Gary Allan",
+    "releaseDate": "1999",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gary Allan is an American country singer from California, known for his rough, emotional voice. Smoke Rings in the Dark has a moody, traditional sound influenced by Bakersfield country. Its title track and \"Lovin' You Against My Will\" are among his best-known early songs."
+  },
+  {
     "id": "lucinda-williams-car-wheels-on-a-gravel-road",
     "title": "Car Wheels on a Gravel Road",
     "artist": "Lucinda Williams",
@@ -44557,6 +44627,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Willie Nelson is an American country singer and songwriter from Texas. Teatro was produced by Daniel Lanois, known for his work with U2 and Bob Dylan, and recorded in an old theater in California. It has a dark, atmospheric sound with Latin rhythms, and Emmylou Harris sings harmony on many songs."
+  },
+  {
+    "id": "jo-dee-messina-i-m-alright",
+    "title": "I'm Alright",
+    "artist": "Jo Dee Messina",
+    "releaseDate": "1998",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jo Dee Messina is an American country singer from Massachusetts. I'm Alright, produced by Byron Gallimore and Tim McGraw, was her breakthrough album. It includes \"Bye Bye\", \"I'm Alright\" and \"Stand Beside Me\", all number-one country hits."
   },
   {
     "id": "shania-twain-come-on-over",
@@ -44879,6 +44959,26 @@ window.DJ_ALBUMS = [
     "history": "Garth Brooks is an American country singer from Oklahoma. In Pieces has a rowdier, more rock-influenced sound than his earlier albums. It includes \"Ain't Goin' Down ('Til the Sun Comes Up)\" and \"American Honky-Tonk Bar Association\", and debuted at number one on the Billboard 200."
   },
   {
+    "id": "tracy-lawrence-alibis",
+    "title": "Alibis",
+    "artist": "Tracy Lawrence",
+    "releaseDate": "1993",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tracy Lawrence is an American country singer raised in Arkansas. Alibis, his second album, was his biggest success. It includes the title track, \"Can't Break It to My Heart\" and \"My Second Home\", all big country hits, sung in his strong, traditional voice."
+  },
+  {
+    "id": "clay-walker-clay-walker",
+    "title": "Clay Walker",
+    "artist": "Clay Walker",
+    "releaseDate": "1993",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Clay Walker is an American country singer from Beaumont, Texas. His debut album has traditional, Texas-style country with fiddles and steel guitar. It includes \"What's It to You\" and \"Live Until I Die\", both number-one country hits."
+  },
+  {
     "id": "george-strait-pure-country",
     "title": "Pure Country",
     "artist": "George Strait",
@@ -44997,6 +45097,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Guy Clark was an American singer-songwriter from Texas known for his carefully crafted songs. Boats to Build was his first album for Asylum Records and has a warm, acoustic sound. It includes the title song, about starting over, and \"Picasso's Mandolin\"."
+  },
+  {
+    "id": "pam-tillis-homeward-looking-angel",
+    "title": "Homeward Looking Angel",
+    "artist": "Pam Tillis",
+    "releaseDate": "1992",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pam Tillis is an American country singer from Florida and the daughter of country star Mel Tillis. Homeward Looking Angel includes \"Shake the Sugar Tree\", \"Let That Pony Run\" and the playful \"Cleopatra, Queen of Denial\". It made her one of the leading women in 1990s country."
   },
   {
     "id": "reba-mcentire-for-my-broken-heart",
@@ -45119,6 +45229,16 @@ window.DJ_ALBUMS = [
     "history": "Vince Gill is an American country singer and guitarist from Oklahoma, famous for his clear, high voice. Pocket Full of Gold was one of his most successful albums. It includes \"Look at Us\" and the title song, and sold over a million copies."
   },
   {
+    "id": "lorrie-morgan-something-in-red",
+    "title": "Something in Red",
+    "artist": "Lorrie Morgan",
+    "releaseDate": "1991",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lorrie Morgan is an American country singer from Nashville, Tennessee, and the daughter of Grand Ole Opry singer George Morgan. Something in Red includes its title track, a dramatic ballad that follows a woman's life through the red dresses she wears. It was one of her most successful albums."
+  },
+  {
     "id": "garth-brooks-no-fences",
     "title": "No Fences",
     "artist": "Garth Brooks",
@@ -45167,6 +45287,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Mark Chesnutt is an American country singer from Beaumont, Texas, known for his traditional honky-tonk style. Too Cold at Home was his debut album for a major label, and its title song, about a man who stays at the bar because things are cold at home, became a hit. It helped bring back old-school country in the early 1990s."
+  },
+  {
+    "id": "reba-mcentire-rumor-has-it",
+    "title": "Rumor Has It",
+    "artist": "Reba McEntire",
+    "releaseDate": "1990",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Reba McEntire is an American country singer and actor from Oklahoma. Rumor Has It includes her dramatic cover of Bobbie Gentry's \"Fancy\", about a poor girl whose mother sends her out to make a better life, which became one of her signature songs. It also includes \"You Lie\"."
   },
   {
     "id": "blaze-foley-live-at-the-austin-outhouse",
@@ -47457,6 +47587,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Simon & Garfunkel were an American folk duo made up of Paul Simon and Art Garfunkel. Parsley, Sage, Rosemary and Thyme takes its title from the traditional song \"Scarborough Fair\", which they recorded with a second melody added. It also includes \"Homeward Bound\" and \"The 59th Street Bridge Song (Feelin' Groovy)\"."
+  },
+  {
+    "id": "charley-pride-country-charley-pride",
+    "title": "Country Charley Pride",
+    "artist": "Charley Pride",
+    "releaseDate": "1966",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Charley Pride was an American country singer from Mississippi who became the first Black superstar of country music. Before music he played professional baseball. Country Charley Pride was his debut album, and his warm, traditional voice won over country fans across America."
   },
   {
     "id": "bert-jansch-bert-jansch",
