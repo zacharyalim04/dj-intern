@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=DM+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
   <header>
@@ -87,6 +87,9 @@
         <label>Genre
           <select id="genre-select"></select>
         </label>
+        <label>Subgenre
+          <select id="sub-select"></select>
+        </label>
         <label>Popularity
           <select id="pop-select"></select>
         </label>
@@ -115,7 +118,7 @@
 
     <section id="search" class="panel">
       <form id="search-form" class="controls">
-        <input id="search-input" type="search" placeholder="Search an album or artist" autocomplete="off">
+        <input id="search-input" type="search" placeholder="Search an album, artist, or vibe: 90s shoegaze, underground boom bap…" autocomplete="off">
         <button class="primary" type="submit">Search</button>
       </form>
       <div id="search-results"></div>
@@ -148,7 +151,7 @@
 
     <section id="diary" class="panel">
       <h2>Diary</h2>
-      <p class="hint">Albums you've liked, with your rating and notes.</p>
+      <p class="hint">Your boards and liked albums, pinned like a mood board. Save any album to a board from its card.</p>
       <div id="diary-list"></div>
     </section>
 
@@ -158,11 +161,12 @@
     </section>
   </main>
 
-  <script src="data/albums.js?v=6"></script>
-  <script src="data/weekly.js?v=6"></script>
-  <script src="data/similar.js?v=6"></script>
-  <script src="taste.js?v=6"></script>
-  <script src="app.js?v=6"></script>
+  <script src="data/albums.js?v=7"></script>
+  <script src="data/weekly.js?v=7"></script>
+  <script src="data/similar.js?v=7"></script>
+  <script src="data/subgenres.js?v=7"></script>
+  <script src="taste.js?v=7"></script>
+  <script src="app.js?v=7"></script>
   <script>
     if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
       navigator.serviceWorker.register("sw.js", { updateViaCache: "none" });

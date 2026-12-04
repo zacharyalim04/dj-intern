@@ -1,6 +1,6 @@
 // DJ INTERN service worker: always tries the network first so new albums and charts
 // show up right away, and falls back to the last saved copy when offline.
-const CACHE = "djintern-v6";
+const CACHE = "djintern-v7";
 
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) =>

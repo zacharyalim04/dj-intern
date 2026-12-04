@@ -12,7 +12,8 @@
     filters: "djintern.filters",   // { genre, popularity }
     covers:  "djintern.covers",    // { albumId: url | "" }
     taste:   "djintern.taste",     // Spotify Wrapped / export data: { artists, genres, songs, known, minutes, sources }
-    tasteOn: "djintern.tasteOn"    // use the taste profile on the dashboard
+    tasteOn: "djintern.tasteOn",   // use the taste profile on the dashboard
+    boards:  "djintern.boards"     // [ { id, name, albums: [albumId, newest first], createdAt } ]
   };
 
   const load = (k, fallback) => {
@@ -25,15 +26,19 @@
     current: load(KEYS.current, {}),
     history: load(KEYS.history, []),
     extra: load(KEYS.extra, {}),
-    filters: load(KEYS.filters, { genre: ANY, popularity: ANY }),
+    filters: { genre: ANY, sub: ANY, popularity: ANY, ...load(KEYS.filters, {}) },
     covers: load(KEYS.covers, {}),
     taste: load(KEYS.taste, null),
-    tasteOn: load(KEYS.tasteOn, true)
+    tasteOn: load(KEYS.tasteOn, true),
+    boards: load(KEYS.boards, [])
   };
 
   const catalog = window.DJ_ALBUMS || [];
   const bins = window.DJ_BINS || [];
   const genres = window.DJ_GENRES || [];
+  const SUBS = window.DJ_SUBGENRES || [];
+  const ALBUM_SUBS = window.DJ_ALBUM_SUBS || {};
+  const subsOf = (a) => (ALBUM_SUBS[a.id] || []).map((i) => SUBS[i].name);
 
   const $ = (sel) => document.querySelector(sel);
   const el = (tag, attrs = {}, ...children) => {
@@ -71,19 +76,28 @@
   }
 
   // ---------- Cover art (iTunes Search, cached) ----------
-  async function loadCover(album, holder) {
+  const coverJobs = new Map();
+  function coverUrl(album) {
     const cached = state.covers[album.id];
-    if (cached) return setCover(holder, cached);
-    if (cached === "") return;
-    try {
-      const term = encodeURIComponent(`${album.artist} ${album.title}`);
-      const res = await fetch(`https://itunes.apple.com/search?term=${term}&entity=album&limit=1`);
-      const data = await res.json();
-      const url = data.results?.[0]?.artworkUrl100?.replace("100x100", "600x600") || "";
-      state.covers[album.id] = url;
-      save(KEYS.covers, state.covers);
-      if (url) setCover(holder, url);
-    } catch { /* offline or blocked: keep the placeholder */ }
+    if (cached !== undefined) return Promise.resolve(cached);
+    if (coverJobs.has(album.id)) return coverJobs.get(album.id);
+    const job = (async () => {
+      try {
+        const term = encodeURIComponent(`${album.artist} ${album.title}`);
+        const res = await fetch(`https://itunes.apple.com/search?term=${term}&entity=album&limit=1`);
+        const data = await res.json();
+        const url = data.results?.[0]?.artworkUrl100?.replace("100x100", "600x600") || "";
+        state.covers[album.id] = url;
+        save(KEYS.covers, state.covers);
+        return url;
+      } catch { return ""; } // offline or blocked: keep the placeholder (and try again next visit)
+    })();
+    coverJobs.set(album.id, job);
+    return job;
+  }
+  async function loadCover(album, holder) {
+    const url = await coverUrl(album);
+    if (url) setCover(holder, url);
   }
   function setCover(holder, url) {
     const img = el("img", { class: "cover", src: url, alt: "" });
@@ -107,6 +121,9 @@
       year(album) ? el("span", { class: "chip" }, year(album)) : null,
       isNew(album) ? el("span", { class: "chip new" }, "New release") : null
     );
+    const subChips = subsOf(album);
+    const subRow = subChips.length ? el("div", { class: "sub-chips" }, ...subChips.map((n) =>
+      el("button", { type: "button", class: "sub-chip", title: `More ${n}`, onclick: () => runSearch(n) }, "#" + n.toLowerCase().replace(/[^a-z0-9]+/g, "")))) : null;
 
     const stars = el("div", { class: "stars", role: "radiogroup", "aria-label": "Star rating" });
     const drawStars = () => {
@@ -142,6 +159,19 @@
       if (review.liked) { burst(likeLabel); dogSay(pick(["ok this one slaps 🐾", "saving that to the diary 📓", "great taste honestly", "told u 😌"])); }
     });
     const likeLabel = el("label", { class: "like" }, likeBox, el("span", { class: "heart", "aria-hidden": "true" }, "♥"), "Like");
+    const saveBtn = el("button", { type: "button", class: "save-btn", "aria-expanded": "false" });
+    const picker = el("div", { class: "board-picker", hidden: "" });
+    const drawSave = () => {
+      const n = state.boards.filter((b) => b.albums.includes(album.id)).length;
+      saveBtn.textContent = n ? `📌 Saved to ${n} board${n > 1 ? "s" : ""}` : "📌 Save to board";
+      saveBtn.classList.toggle("saved", n > 0);
+    };
+    saveBtn.addEventListener("click", () => {
+      picker.hidden = !picker.hidden;
+      saveBtn.setAttribute("aria-expanded", String(!picker.hidden));
+      if (!picker.hidden) drawPicker(album, picker, drawSave, saveBtn);
+    });
+    drawSave();
 
     target.append(el("article", { class: "card drop" },
       el("div", { class: "card-top" },
@@ -149,7 +179,8 @@
         el("div", {},
           el("h3", {}, album.title),
           el("p", { class: "artist" }, album.artist),
-          chips
+          chips,
+          subRow
         )
       ),
       el("p", { class: "history-text" }, album.history || "No history found yet."),
@@ -157,7 +188,8 @@
       el("div", { class: "review" },
         stars,
         notes,
-        likeLabel
+        el("div", { class: "review-actions" }, likeLabel, saveBtn),
+        picker
       )
     ));
 
@@ -197,6 +229,7 @@
   // ---------- Dashboard ----------
   const genreSelect = $("#genre-select");
   const popSelect = $("#pop-select");
+  const subSelect = $("#sub-select");
 
   genreSelect.append(el("option", { value: ANY }, "Any genre"));
   genres.forEach((g) => genreSelect.append(el("option", { value: g }, g)));
@@ -208,11 +241,27 @@
   if (!genreSelect.value) genreSelect.value = ANY;
   if (!popSelect.value) popSelect.value = ANY;
 
-  const filterKey = () => `${genreSelect.value}|${popSelect.value}`;
+  // Subgenres on offer follow the genre: only ones with a few albums in it, biggest first.
+  function fillSubs(keep) {
+    const counts = new Map();
+    for (const a of catalog) {
+      if (genreSelect.value !== ANY && a.genre !== genreSelect.value) continue;
+      for (const n of subsOf(a)) counts.set(n, (counts.get(n) || 0) + 1);
+    }
+    subSelect.innerHTML = "";
+    subSelect.append(el("option", { value: ANY }, "Any subgenre"));
+    [...counts].filter(([, c]) => c >= 2).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .forEach(([n, c]) => subSelect.append(el("option", { value: n }, `${n} (${c})`)));
+    subSelect.value = keep && counts.get(keep) >= 2 ? keep : ANY;
+  }
+  fillSubs(state.filters.sub);
+
+  const filterKey = () => `${genreSelect.value}|${subSelect.value}|${popSelect.value}`;
 
   function candidates() {
     return catalog.filter((a) =>
       (genreSelect.value === ANY || a.genre === genreSelect.value) &&
+      (subSelect.value === ANY || subsOf(a).includes(subSelect.value)) &&
       (popSelect.value === ANY || a.popularity === popSelect.value)
     );
   }
@@ -233,7 +282,7 @@
   }
 
   function showRecommendation(forceNew) {
-    state.filters = { genre: genreSelect.value, popularity: popSelect.value };
+    state.filters = { genre: genreSelect.value, sub: subSelect.value, popularity: popSelect.value };
     save(KEYS.filters, state.filters);
 
     const key = filterKey();
@@ -245,7 +294,7 @@
       if (!album && forceNew && findAlbum(state.current[key])) {
         // Every album matching these filters is already showing: keep it and say so.
         album = findAlbum(state.current[key]);
-        note.textContent = "That's the only album for these filters so far. More are on the way, or try another genre or popularity level.";
+        note.textContent = "That's the only album for these filters so far. More are on the way, or try another genre, subgenre or popularity level.";
         renderWeekly();
         renderAlbumCard(album, $("#rec-card"));
         return;
@@ -256,6 +305,7 @@
           albumId: album.id,
           at: new Date().toISOString(),
           genre: genreSelect.value,
+          sub: subSelect.value,
           popularity: popSelect.value
         });
         save(KEYS.current, state.current);
@@ -268,13 +318,14 @@
     const target = $("#rec-card");
     if (!album) {
       target.innerHTML = "";
-      target.append(el("p", { class: "empty" }, "No albums match these filters yet. Try another genre or popularity level."));
+      target.append(el("p", { class: "empty" }, "No albums match these filters yet. Try another genre, subgenre or popularity level."));
       return;
     }
     renderAlbumCard(album, target);
   }
 
-  genreSelect.addEventListener("change", () => showRecommendation(false));
+  genreSelect.addEventListener("change", () => { fillSubs(subSelect.value); showRecommendation(false); });
+  subSelect.addEventListener("change", () => showRecommendation(false));
   popSelect.addEventListener("change", () => showRecommendation(false));
   $("#new-rec").addEventListener("click", (e) => {
     const btn = e.currentTarget;
@@ -298,13 +349,20 @@
     const local = [...catalog, ...Object.values(state.extra)].filter((a) =>
       `${a.title} ${a.artist}`.toLowerCase().includes(needle)
     );
+    const vibe = interpretQuery(q);
+    const strongVibe = vibe && (vibe.score >= 80 || (!local.length && vibe.score >= 45));
 
-    const list = el("div", { class: "list" });
-    local.forEach((a) => list.append(resultRow(a)));
-    results.append(list);
-
-    if (local.length === 1) renderAlbumCard(local[0], $("#search-card"));
-    if (local.length) return;
+    const exactVibe = strongVibe && vibe.score >= 95;
+    if (exactVibe) renderVibe(vibe, results);
+    if (local.length) {
+      const list = el("div", { class: "list" });
+      local.forEach((a) => list.append(resultRow(a)));
+      if (strongVibe) results.append(el("h3", { class: "result-head" }, exactVibe ? "Titles and artists that match" : "Albums and artists"));
+      results.append(list);
+      if (local.length === 1 && !strongVibe) renderAlbumCard(local[0], $("#search-card"));
+    }
+    if (strongVibe && !exactVibe) renderVibe(vibe, results);
+    if (strongVibe || local.length) return;
 
     // Not in the catalog: look it up on Wikipedia.
     results.append(el("p", { class: "empty" }, "Not in the DJ INTERN catalog yet. Searching the web…"));
@@ -329,6 +387,108 @@
       results.append(el("p", { class: "empty" }, "Couldn't reach the web search right now."));
     }
   });
+
+  // ---------- Understanding typed genres ("90s shoegaze", "underground boom bap", "rnb") ----------
+  const fold = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
+  const squash = (s) => fold(s).replace(/ /g, "");
+  const GENRE_WORDS = {
+    "Rock": ["rock", "rock music", "guitar music", "classic", "rock and roll"],
+    "Pop": ["pop", "pop music", "top 40", "mainstream pop", "chart"],
+    "Hip-Hop": ["hip hop", "hiphop", "rap", "rap music", "hip-hop", "rapper", "bars"],
+    "R&B / Soul": ["r&b", "rnb", "r and b", "rhythm and blues", "soul", "soul music", "rb"],
+    "Jazz": ["jazz", "jazz music", "jazzy"],
+    "Electronic": ["electronic", "edm", "electronica", "dance music", "dance", "techno house", "club music", "electro"],
+    "Indie / Alternative": ["indie", "alternative", "alt", "indie alternative"],
+    "Country / Folk": ["country", "folk", "country folk", "americana", "country music", "folk music", "cowboy"],
+    "Metal": ["metal", "heavy", "heavy music", "metalhead"],
+    "Latin": ["latin", "latino", "latina", "spanish", "espanol", "musica latina", "latin music"]
+  };
+  const MATCHERS = [
+    ...SUBS.map((sg) => ({ kind: "sub", name: sg.name, parent: sg.parent, keys: [sg.name, ...sg.alias] })),
+    ...genres.map((g) => ({ kind: "genre", name: g, parent: g, keys: [g, ...(GENRE_WORDS[g] || [])] }))
+  ].map((m) => ({ ...m, keys: [...new Set(m.keys.map(fold).filter(Boolean))] }));
+  function editDistance(a, b) {
+    if (Math.abs(a.length - b.length) > 3) return 99;
+    const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+    for (let j = 1; j <= b.length; j++) d[0][j] = j;
+    for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    return d[a.length][b.length];
+  }
+  function keyScore(text, key) {
+    const t = text, k = key, ts = t.replace(/ /g, ""), ks = k.replace(/ /g, "");
+    if (!ts || !ks) return 0;
+    if (t === k || ts === ks) return 100;
+    if (k.length >= 3 && (" " + t + " ").includes(" " + k + " ")) return 70 + Math.min(k.length, 20);
+    if (ts.length >= 4 && ks.startsWith(ts)) return 62 + Math.min(ts.length, 10);
+    if (ks.length >= 4 && ts.includes(ks)) return 60 + Math.min(ks.length, 15);
+    const d = editDistance(ts, ks);
+    const allowed = ks.length >= 9 ? 3 : ks.length >= 6 ? 2 : ks.length >= 4 ? 1 : 0;
+    if (d <= allowed) return 78 - d * 9;
+    const tw = new Set(t.split(" ")), kw = k.split(" ");
+    const shared = kw.filter((w) => w.length > 2 && tw.has(w)).length;
+    return shared ? 40 * shared / Math.max(kw.length, tw.size) : 0;
+  }
+  function interpretQuery(raw) {
+    let text = " " + fold(raw) + " ";
+    let decade = null, pops = null;
+    const dm = text.match(/ (?:(19|20)(\d)0s|(\d)0s|(19|20)(\d)0) /);
+    if (dm) {
+      decade = dm[1] ? +(dm[1] + dm[2] + "0") : dm[3] ? +((+dm[3] <= 2 ? "20" : "19") + dm[3] + "0") : +(dm[4] + dm[5] + "0");
+      text = text.replace(dm[0], " ");
+    }
+    const POP_WORDS = [
+      [/ (underground|obscure|hidden gems?|deep cuts?|niche|unknown|lesser known|small artists?) /, ["underground", "rising"]],
+      [/ (popular|mainstream|hits|biggest|famous|essential|classics?) /, ["hit", "mega", "legendary"]],
+      [/ (cult|cult classics?) /, ["cult"]]
+    ];
+    for (const [re, keys] of POP_WORDS) if (re.test(text)) { pops = keys; text = text.replace(re, " "); break; }
+    text = text.replace(/ (music|albums?|songs?|records?|vibes?|stuff|some|give me|recommend|like|best|good|type|kind of|sound|genre) /g, " ")
+      .replace(/ (music|albums?|songs?|vibes?|the) /g, " ").replace(/\s+/g, " ").trim();
+    if (!text) return decade || pops ? { kind: "any", name: "Everything", parent: null, score: 90, decade, pops, alts: [] } : null;
+    const scored = MATCHERS.map((m) => ({ m, s: Math.max(...m.keys.map((k) => keyScore(text, k))) + (m.kind === "genre" ? 2 : 1) }))
+      .filter((x) => x.s > 0).sort((a, b) => b.s - a.s);
+    if (!scored.length) return null;
+    const best = scored[0];
+    const alts = scored.slice(1).filter((x) => x.s >= Math.max(40, best.s - 25)).slice(0, 4).map((x) => x.m);
+    return { ...best.m, score: best.s, decade, pops, alts, text };
+  }
+  function vibeAlbums(v) {
+    return catalog.filter((a) =>
+      (v.kind === "any" || (v.kind === "genre" ? a.genre === v.name : subsOf(a).includes(v.name))) &&
+      (!v.decade || (parseInt(a.releaseDate, 10) >= v.decade && parseInt(a.releaseDate, 10) < v.decade + 10)) &&
+      (!v.pops || v.pops.includes(a.popularity)));
+  }
+  function renderVibe(v, box) {
+    let albums = vibeAlbums(v);
+    if (tasteActive()) albums = Taste.rank(albums, profile(), tasteCtx()).map((r) => r.album);
+    else {
+      const order = Object.fromEntries(bins.map((b, i) => [b.key, i]));
+      albums.sort((a, b) => (order[b.popularity] - order[a.popularity]) || (a.releaseDate || "").localeCompare(b.releaseDate || ""));
+    }
+    const bits = [v.kind === "any" ? null : v.name, v.kind === "sub" ? v.parent : null, v.decade ? `${v.decade}s` : null,
+      v.pops ? v.pops.map((k) => binFor(k)?.label || k).join(" + ") : null].filter(Boolean);
+    const banner = el("div", { class: "vibe-banner" },
+      el("div", { class: "vibe-title" }, "🎧 ", el("strong", {}, bits.join(" · ")), ` — ${albums.length} album${albums.length === 1 ? "" : "s"}`));
+    if (v.score < 100 && v.kind !== "any" && v.text) banner.append(el("div", { class: "vibe-note" }, `Closest match for "${v.text}"`));
+    if (v.alts.length) banner.append(el("div", { class: "vibe-alts" }, "Did you mean ",
+      ...v.alts.map((m) => el("button", { type: "button", class: "sub-chip", onclick: () => runSearch([m.name, v.decade ? v.decade + "s" : ""].join(" ").trim()) }, m.name))));
+    if (v.kind !== "any") banner.append(el("button", { type: "button", class: "vibe-dash", onclick: () => {
+      genreSelect.value = v.kind === "genre" ? v.name : ANY; fillSubs(v.kind === "sub" ? v.name : ANY);
+      if (v.pops && v.pops.length === 1) popSelect.value = v.pops[0];
+      showTab("dashboard"); showRecommendation(true);
+    } }, `🎲 Recommend me ${v.name}`));
+    box.append(banner);
+    if (!albums.length) { box.append(el("p", { class: "empty" }, "Nothing in the catalog matches all of that yet. Try dropping the decade or popularity.")); return; }
+    const list = el("div", { class: "list" });
+    const show = (n) => { list.innerHTML = ""; albums.slice(0, n).forEach((a) => list.append(resultRow(a))); };
+    show(40);
+    box.append(list);
+    if (albums.length > 40) {
+      const more = el("button", { type: "button", class: "more-btn", onclick: () => { show(albums.length); more.remove(); } }, `Show all ${albums.length}`);
+      box.append(more);
+    }
+  }
 
   function resultRow(a) {
     return el("div", { class: "row", onclick: () => renderAlbumCard(a, $("#search-card")) },
@@ -369,28 +529,144 @@
     };
   }
 
+  // ---------- Boards (Pinterest-style collections) ----------
+  const BOARD_IDEAS = ["Late night drives", "Sunday morning", "Main character energy", "Rainy day", "Study session", "Pregame", "Heartbreak hotel", "Summer '26"];
+  const saveBoards = () => save(KEYS.boards, state.boards);
+  function createBoard(name) {
+    name = name.trim().slice(0, 40);
+    if (!name) return null;
+    const existing = state.boards.find((b) => b.name.toLowerCase() === name.toLowerCase());
+    if (existing) return existing;
+    const board = { id: "b" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name, albums: [], createdAt: new Date().toISOString() };
+    state.boards.unshift(board);
+    saveBoards();
+    return board;
+  }
+  function togglePin(board, album) {
+    const i = board.albums.indexOf(album.id);
+    if (i >= 0) board.albums.splice(i, 1);
+    else {
+      board.albums.unshift(album.id);
+      // Albums found on the web aren't in the catalog: keep a copy so boards can show them.
+      if (!catalog.some((a) => a.id === album.id)) { state.extra[album.id] = album; save(KEYS.extra, state.extra); }
+    }
+    saveBoards();
+    return i < 0;
+  }
+  function drawPicker(album, picker, onChange, anchor) {
+    picker.innerHTML = "";
+    const list = el("div", { class: "board-options" });
+    state.boards.forEach((b) => {
+      const on = b.albums.includes(album.id);
+      list.append(el("button", {
+        type: "button", class: "board-option" + (on ? " on" : ""), "aria-pressed": String(on),
+        onclick: () => {
+          const added = togglePin(b, album);
+          if (added) { burst(anchor); dogSay(pick([`pinned to ${b.name} 📌`, `${b.name} is getting good`, "curating era 🖼️"])); }
+          drawPicker(album, picker, onChange, anchor); onChange();
+        }
+      }, el("span", { class: "board-dot" }, on ? "✓" : "+"), b.name, el("span", { class: "board-n" }, String(b.albums.length))));
+    });
+    const input = el("input", { type: "text", placeholder: "New board name", maxlength: "40", "aria-label": "New board name" });
+    const add = (name) => {
+      const b = createBoard(name);
+      if (!b) return;
+      if (!b.albums.includes(album.id)) togglePin(b, album);
+      burst(anchor); dogSay(`new board: ${b.name} ✨`);
+      drawPicker(album, picker, onChange, anchor); onChange();
+    };
+    const form = el("form", { class: "board-new", onsubmit: (e) => { e.preventDefault(); add(input.value); } },
+      input, el("button", { type: "submit", class: "primary" }, "Create"));
+    const ideas = BOARD_IDEAS.filter((n) => !state.boards.some((b) => b.name === n)).slice(0, 4);
+    picker.append(
+      el("p", { class: "picker-title" }, state.boards.length ? "Save to a board" : "Make your first board"),
+      list, form,
+      ideas.length ? el("div", { class: "board-ideas" }, ...ideas.map((n) => el("button", { type: "button", class: "idea", onclick: () => add(n) }, "+ " + n))) : null
+    );
+  }
+
+  // A saved album as a record half out of its sleeve; the label is the album art.
+  function vinylPin(album, extra) {
+    const sleeve = el("div", { class: "pin-sleeve" }, album.title.charAt(0).toUpperCase());
+    const label = el("span", { class: "pin-label" });
+    const disc = el("div", { class: "pin-vinyl", "aria-hidden": "true" }, label);
+    const art = el("div", { class: "pin-art" }, disc, sleeve);
+    coverUrl(album).then((url) => {
+      if (!url) return;
+      const img = el("img", { class: "pin-sleeve", src: url, alt: `${album.title} cover` });
+      img.addEventListener("load", () => { sleeve.replaceWith(img); label.style.backgroundImage = `url("${url}")`; });
+    });
+    return el("div", { class: "pin", tabindex: "0", role: "button", onclick: () => openInSearch(album), onkeydown: (e) => { if (e.key === "Enter") openInSearch(album); } },
+      art,
+      el("div", { class: "pin-title" }, album.title),
+      el("div", { class: "pin-artist" }, album.artist),
+      extra
+    );
+  }
+  function boardTile(name, ids, onclick, sub) {
+    const grid = el("div", { class: "tile-collage" });
+    const shown = ids.slice(0, 3);
+    for (let i = 0; i < 3; i++) {
+      const a = findAlbum(shown[i]);
+      const cell = el("div", { class: "tile-cell c" + i }, a ? a.title.charAt(0).toUpperCase() : "");
+      grid.append(cell);
+      if (a) coverUrl(a).then((url) => { if (url) { cell.textContent = ""; cell.style.backgroundImage = `url("${url}")`; } });
+    }
+    return el("button", { type: "button", class: "board-tile", onclick },
+      grid, el("div", { class: "tile-name" }, name), el("div", { class: "tile-sub" }, sub ?? `${ids.length} album${ids.length === 1 ? "" : "s"}`));
+  }
+
   // ---------- Diary ----------
+  let openBoard = null; // board id, "liked", or null for the overview
   function renderDiary() {
     const list = $("#diary-list");
     list.innerHTML = "";
     const liked = Object.entries(state.reviews)
       .filter(([, r]) => r.liked)
-      .sort((a, b) => (b[1].likedAt || "").localeCompare(a[1].likedAt || ""));
-    if (!liked.length) {
-      list.append(el("p", { class: "empty" }, "Nothing here yet. Tick \"Like\" on an album to add it."));
+      .sort((a, b) => (b[1].likedAt || "").localeCompare(a[1].likedAt || ""))
+      .map(([id]) => id).filter((id) => findAlbum(id));
+    const pinExtra = (id) => {
+      const r = state.reviews[id];
+      return r && (r.rating || r.notes) ? el("div", { class: "pin-meta" },
+        r.rating ? el("div", { class: "row-stars" }, starText(r.rating)) : null,
+        r.notes ? el("div", { class: "pin-notes" }, r.notes) : null) : null;
+    };
+    const pins = (ids) => {
+      const wall = el("div", { class: "pins" });
+      ids.forEach((id) => { const a = findAlbum(id); if (a) wall.append(vinylPin(a, pinExtra(id))); });
+      return wall;
+    };
+
+    const board = state.boards.find((b) => b.id === openBoard);
+    if (openBoard === "liked" || board) {
+      const ids = board ? board.albums.filter((id) => findAlbum(id)) : liked;
+      const head = el("div", { class: "board-head" },
+        el("button", { type: "button", class: "back", onclick: () => { openBoard = null; renderDiary(); } }, "← All boards"),
+        el("h3", { class: "board-title" }, board ? board.name : "♥ Liked"),
+        el("span", { class: "tile-sub" }, `${ids.length} album${ids.length === 1 ? "" : "s"}`));
+      if (board) head.append(el("div", { class: "board-tools" },
+        el("button", { type: "button", onclick: () => {
+          const name = prompt("Rename board", board.name);
+          if (name && name.trim()) { board.name = name.trim().slice(0, 40); saveBoards(); renderDiary(); }
+        } }, "Rename"),
+        el("button", { type: "button", onclick: () => {
+          if (confirm(`Delete the board "${board.name}"? The albums stay in the app.`)) { state.boards = state.boards.filter((b) => b !== board); saveBoards(); openBoard = null; renderDiary(); }
+        } }, "Delete")));
+      list.append(head, ids.length ? pins(ids) : el("p", { class: "empty" }, "No albums pinned yet. Open any album and tap \"📌 Save to board\"."));
       return;
     }
-    const wrap = el("div", { class: "list" });
-    liked.forEach(([id, r]) => {
-      const a = findAlbum(id);
-      if (!a) return;
-      wrap.append(el("div", { class: "row", onclick: () => openInSearch(a) },
-        el("div", { class: "row-title" }, `${a.title} — ${a.artist}`),
-        el("div", { class: "row-sub" }, `Liked ${r.likedAt ? fmtDate(r.likedAt) : ""} · `, el("span", { class: "row-stars" }, starText(r.rating))),
-        r.notes ? el("div", { class: "row-notes" }, r.notes) : null
-      ));
-    });
-    list.append(wrap);
+    openBoard = null;
+
+    const tiles = el("div", { class: "board-grid" });
+    tiles.append(boardTile("♥ Liked", liked, () => { openBoard = "liked"; renderDiary(); }));
+    state.boards.forEach((b) => tiles.append(boardTile(b.name, b.albums.filter((id) => findAlbum(id)), () => { openBoard = b.id; renderDiary(); })));
+    const nameIn = el("input", { type: "text", placeholder: "New board", maxlength: "40", "aria-label": "New board name" });
+    tiles.append(el("form", { class: "board-tile new-tile", onsubmit: (e) => { e.preventDefault(); if (createBoard(nameIn.value)) renderDiary(); } },
+      el("div", { class: "tile-plus", "aria-hidden": "true" }, "+"), nameIn, el("button", { type: "submit", class: "primary" }, "Create board")));
+    list.append(el("h3", { class: "diary-sub" }, "Your boards"), tiles);
+
+    list.append(el("h3", { class: "diary-sub" }, "Recently liked"));
+    list.append(liked.length ? pins(liked.slice(0, 12)) : el("p", { class: "empty" }, "Nothing here yet. Tick \"Like\" on an album, or pin it to a board."));
   }
 
   // ---------- History ----------
