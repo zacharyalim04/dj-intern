@@ -27949,6 +27949,16 @@ window.DJ_ALBUMS = [
     "history": "Cold War Kids are a band from Long Beach, California, led by singer Nathan Willett. Robbers & Cowards mixes indie rock with piano, blues and soul influences, and its lyrics tell stories of crime, guilt and poverty. \"Hang Me Up to Dry\" became their breakthrough song."
   },
   {
+    "id": "califone-roots-and-crowns",
+    "title": "Roots & Crowns",
+    "artist": "Califone",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Califone are a band from Chicago led by Tim Rutili, formerly of Red Red Meat. Roots & Crowns, released by Thrill Jockey, mixes folk and blues with glitchy electronic sounds and found percussion. Its dusty, dreamlike mood made it one of their most praised albums."
+  },
+  {
     "id": "wolf-parade-apologies-to-the-queen-mary",
     "title": "Apologies to the Queen Mary",
     "artist": "Wolf Parade",
@@ -28719,6 +28729,16 @@ window.DJ_ALBUMS = [
     "history": "Travis are a band from Glasgow led by Fran Healy. The Man Who, produced by Nigel Godrich, is soft, melancholy guitar pop. \"Why Does It Always Rain on Me?\" became a hit after it started to rain during their Glastonbury performance. The album reached number one in the UK and paved the way for Coldplay."
   },
   {
+    "id": "beulah-when-your-heartstrings-break",
+    "title": "When Your Heartstrings Break",
+    "artist": "Beulah",
+    "releaseDate": "1999",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Beulah were a band from San Francisco led by Miles Kurosky and connected to the Elephant 6 collective. When Your Heartstrings Break mixes sunny 1960s-style pop with horns, strings and bittersweet lyrics. It is a cult favorite of late-1990s indie pop."
+  },
+  {
     "id": "silver-jews-american-water",
     "title": "American Water",
     "artist": "Silver Jews",
@@ -29479,6 +29499,26 @@ window.DJ_ALBUMS = [
     "history": "Seefeel were an English band from London who mixed the dreamy guitars of shoegaze with the loops and beats of ambient techno. Quique, released by Too Pure, is slow, hazy and hypnotic, with soft, wordless vocals. They later signed to the electronic label Warp."
   },
   {
+    "id": "palace-brothers-there-is-no-one-what-will-take-care-of-you",
+    "title": "There Is No-One What Will Take Care of You",
+    "artist": "Palace Brothers",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Palace Brothers was the first name used by Will Oldham, a singer-songwriter from Louisville, Kentucky, who later recorded as Bonnie \"Prince\" Billy. This debut, released by Drag City, is ragged, haunting folk influenced by old Appalachian music, with members of Slint playing along."
+  },
+  {
+    "id": "swirlies-blonder-tongue-audio-baton",
+    "title": "Blonder Tongue Audio Baton",
+    "artist": "Swirlies",
+    "releaseDate": "1993",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Swirlies were a band from Boston who mixed shoegaze with noisy, lo-fi indie rock. Blonder Tongue Audio Baton is full of warped guitars, sweet boy-girl vocals and strange tape experiments. It became a cult favorite of American shoegaze."
+  },
+  {
     "id": "r-e-m-automatic-for-the-people",
     "title": "Automatic for the People",
     "artist": "R.E.M.",
@@ -29539,6 +29579,26 @@ window.DJ_ALBUMS = [
     "history": "Heavenly were a band from Oxford, England, formed by Amelia Fletcher after Talulah Gosh, and signed to Sarah Records. Le Jardin de Heavenly mixes sweet, catchy indie pop with lyrics about love and sexism. The band ended after drummer Mathew Fletcher, Amelia's brother, died in 1996."
   },
   {
+    "id": "drop-nineteens-delaware",
+    "title": "Delaware",
+    "artist": "Drop Nineteens",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Drop Nineteens were a band from Boston formed by students at Boston University, led by Greg Ackell. Delaware is dreamy, noisy shoegaze inspired by My Bloody Valentine, with songs like \"Winona\". It was later rediscovered online, and the band reunited in 2023."
+  },
+  {
+    "id": "medicine-shot-forth-self-living",
+    "title": "Shot Forth Self Living",
+    "artist": "Medicine",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Medicine were a band from Los Angeles led by Brad Laner, signed to Rick Rubin's label Def American. Shot Forth Self Living is extremely noisy shoegaze, with sweet vocals buried under distorted guitars. The band appeared in the film The Crow and is now a cult favorite."
+  },
+  {
     "id": "my-bloody-valentine-loveless",
     "title": "Loveless",
     "artist": "My Bloody Valentine",
@@ -29597,6 +29657,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Field Mice were a band from London led by Bobby Wratten and signed to Sarah Records, the home of gentle indie pop. For Keeps, their last album, mixes jangly guitars with electronic beats and sad, romantic lyrics. They broke up soon after and became one of the most loved Sarah bands."
+  },
+  {
+    "id": "chapterhouse-whirlpool",
+    "title": "Whirlpool",
+    "artist": "Chapterhouse",
+    "releaseDate": "1991",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Chapterhouse were an English shoegaze band from Reading. Their debut Whirlpool mixes dreamy guitars with dance-influenced rhythms and soft vocals. It includes \"Pearl\", featuring Rachel Goswell of Slowdive, which became a hit in the UK indie charts."
   },
   {
     "id": "ride-nowhere",
@@ -29707,6 +29777,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Chills were a band from Dunedin, New Zealand, led by Martin Phillipps and part of the Flying Nun label's famous Dunedin sound. Submarine Bells, their first album on a major label, is dreamy, melodic jangle pop. It includes \"Heavenly Pop Hit\", which became a hit in New Zealand."
+  },
+  {
+    "id": "pale-saints-the-comforts-of-madness",
+    "title": "The Comforts of Madness",
+    "artist": "Pale Saints",
+    "releaseDate": "1990",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pale Saints were a band from Leeds, England, signed to 4AD and led by singer Ian Masters. The Comforts of Madness, produced by Gil Norton, mixes dreamy shoegaze with noisy guitar bursts and short, flowing songs. It is a key album of early shoegaze."
   },
   {
     "id": "galaxie-500-on-fire",
