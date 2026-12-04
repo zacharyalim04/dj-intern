@@ -5319,6 +5319,16 @@ window.DJ_ALBUMS = [
     "history": "Tyler, the Creator made CHROMAKOPIA as he turned 33, thinking about fatherhood, fame and his own anxieties. Throughout the album, his mother's voice offers advice. He wore a green mask during the album's rollout, presenting a character hiding behind authority. It debuted at number one and features artists like Doechii and Childish Gambino."
   },
   {
+    "id": "glorilla-glorious",
+    "title": "Glorious",
+    "artist": "GloRilla",
+    "releaseDate": "2024-10-11",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "GloRilla is a rapper from Memphis, Tennessee, who became famous with \"F.N.F. (Let's Go)\" in 2022. Glorious, her debut album, includes \"TGIF\" and features Sexyy Red and Megan Thee Stallion. Her loud, confident delivery made her one of rap's breakout stars."
+  },
+  {
     "id": "doechii-alligator-bites-never-heal",
     "title": "Alligator Bites Never Heal",
     "artist": "Doechii",
@@ -5327,6 +5337,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Doechii grew up in Tampa, Florida, and first gained attention online with her song \"Yucky Blucky Fruitcake.\" Alligator Bites Never Heal, released as a mixtape, shows her switching between rapping and singing, humor and vulnerability, often drawing on jazz and house. It won the Grammy for Best Rap Album, making her only the third woman to win it."
+  },
+  {
+    "id": "ice-spice-y2k",
+    "title": "Y2K!",
+    "artist": "Ice Spice",
+    "releaseDate": "2024-07-26",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ice Spice is a rapper from the Bronx, New York, known for her calm flow and orange curly hair. She became famous with \"Munch (Feelin' U)\" and worked with Taylor Swift and Nicki Minaj. Y2K!, her debut album, includes \"Think U the Shit (Fart).\""
   },
   {
     "id": "mike-burning-desire",
@@ -5339,6 +5359,26 @@ window.DJ_ALBUMS = [
     "history": "MIKE is a rapper and producer born in New Jersey who spent part of his youth in London before settling in New York. He produces many of his own beats under the name dj blackpower, using murky, looping soul samples. Burning Desire is a long, warm album about love and growth, released on his own label, 10k."
   },
   {
+    "id": "lil-uzi-vert-pink-tape",
+    "title": "Pink Tape",
+    "artist": "Lil Uzi Vert",
+    "releaseDate": "2023-06-30",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lil Uzi Vert is a rapper from Philadelphia known for colorful style and punk-influenced energy. Pink Tape, a long album mixing rap with rock and metal, includes \"Just Wanna Rock,\" which inspired a viral dance. It debuted at number one on the Billboard 200."
+  },
+  {
+    "id": "gunna-a-gift-and-a-curse",
+    "title": "A Gift & a Curse",
+    "artist": "Gunna",
+    "releaseDate": "2023-06-16",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gunna is a rapper from College Park, Georgia, known for his smooth, melodic flow. A Gift & a Curse came after he was released from jail in a major racketeering case. It includes \"Fukumean,\" which became one of his biggest hits."
+  },
+  {
     "id": "larry-june-and-the-alchemist-the-great-escape",
     "title": "The Great Escape",
     "artist": "Larry June & The Alchemist",
@@ -5347,6 +5387,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Larry June is a rapper from San Francisco known for laid-back songs about healthy living, orange juice, nice cars and hustling. The Great Escape, produced entirely by The Alchemist, features guests like Action Bronson and Big Sean. It was praised as one of the best rap albums of the year."
+  },
+  {
+    "id": "lil-yachty-let-s-start-here",
+    "title": "Let's Start Here.",
+    "artist": "Lil Yachty",
+    "releaseDate": "2023-01-27",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lil Yachty is a rapper from Atlanta known for playful, bubbly songs like \"One Night.\" Let's Start Here. shocked fans by switching to psychedelic rock inspired by Pink Floyd, with live bands and singers. Many critics who had dismissed him called it a brave reinvention."
   },
   {
     "id": "jid-the-forever-story",
@@ -5399,6 +5449,16 @@ window.DJ_ALBUMS = [
     "history": "Denzel Curry grew up in Carol City, Florida, and became known for aggressive SoundCloud rap. Melt My Eyez See Your Future is a calmer, more reflective album inspired by samurai films and anime, with jazz and drum-and-bass influences. It deals with his depression, anger and the death of his brother."
   },
   {
+    "id": "latto-777",
+    "title": "777",
+    "artist": "Latto",
+    "releaseDate": "2022-03-25",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Latto is a rapper from Atlanta who first appeared on the reality show The Rap Game as a teenager. She changed her name from Mulatto after criticism. 777 includes \"Big Energy,\" which samples Tom Tom Club's \"Genius of Love\" and became a top ten hit."
+  },
+  {
     "id": "boldy-james-and-the-alchemist-bo-jackson",
     "title": "Bo Jackson",
     "artist": "Boldy James & The Alchemist",
@@ -5429,6 +5489,16 @@ window.DJ_ALBUMS = [
     "history": "Injury Reserve were a trio from Phoenix, Arizona. In 2020, rapper Stepa J. Groggs died at 32, while the group was working on their second album. By the Time I Get to Phoenix is a chaotic, experimental album of fractured beats and noise, finished by the remaining members as a reflection on grief and disorder."
   },
   {
+    "id": "baby-keem-the-melodic-blue",
+    "title": "The Melodic Blue",
+    "artist": "Baby Keem",
+    "releaseDate": "2021-09-10",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Baby Keem is a rapper and producer from Las Vegas and the cousin of Kendrick Lamar. The Melodic Blue, his debut album, features Kendrick on \"Family Ties,\" which won the Grammy for Best Rap Performance, and \"Range Brothers.\" Travis Scott also appears."
+  },
+  {
     "id": "little-simz-sometimes-i-might-be-introvert",
     "title": "Sometimes I Might Be Introvert",
     "artist": "Little Simz",
@@ -5437,6 +5507,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Little Simz grew up in North London to Nigerian parents and started rapping as a child. Sometimes I Might Be Introvert, produced by Inflo, is a grand, cinematic album with strings and choirs, exploring her shyness, her family and her strained relationship with her father. It won the Mercury Prize in 2022."
+  },
+  {
+    "id": "dave-we-re-all-alone-in-this-together",
+    "title": "We're All Alone in This Together",
+    "artist": "Dave",
+    "releaseDate": "2021-07-23",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dave is a rapper from Streatham, South London, whose debut Psychodrama won the Mercury Prize. We're All Alone in This Together looks at immigration, fame and mental health, with guests like Stormzy and Wizkid. It debuted at number one in the UK."
   },
   {
     "id": "tyler-the-creator-call-me-if-you-get-lost",
@@ -5647,6 +5727,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "On IGOR, Tyler, the Creator played a character in a blond bob wig, telling the story of a love triangle in which the man he loves goes back to a woman. He produced the album himself, mixing soul samples, distorted synths and his own singing. IGOR won the Grammy for Best Rap Album, though Tyler criticized the category for boxing Black artists in."
+  },
+  {
+    "id": "slowthai-nothing-great-about-britain",
+    "title": "Nothing Great About Britain",
+    "artist": "slowthai",
+    "releaseDate": "2019-05-17",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "slowthai is a rapper from Northampton, England, known for wild live shows. Nothing Great About Britain is a sharp, angry look at British class and politics, mixing grime and punk energy. It was nominated for the Mercury Prize."
   },
   {
     "id": "billy-woods-and-kenny-segal-hiding-places",
@@ -5907,6 +5997,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Vince Staples is a rapper from Long Beach, California, known for his dry humor and sharp lyrics. Big Fish Theory mixes rap with electronic music, house and UK garage, with production from SOPHIE and Flume. Kendrick Lamar appears on \"Yeah Right.\""
+  },
+  {
+    "id": "j-hus-common-sense",
+    "title": "Common Sense",
+    "artist": "J Hus",
+    "releaseDate": "2017-05-12",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "J Hus is a rapper from East London of Gambian heritage. Common Sense mixes rap with Afrobeats, dancehall and R&B, a style called Afroswing. It includes \"Did You See\" and was nominated for the Mercury Prize. It helped define the sound of UK rap in the late 2010s."
   },
   {
     "id": "kendrick-lamar-damn",
