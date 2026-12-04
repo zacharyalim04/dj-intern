@@ -42179,6 +42179,26 @@ window.DJ_ALBUMS = [
     "history": "Kiko Veneno is a Spanish singer-songwriter born in Figueres who grew up in Andalusia. Échate un Cantecito was a big comeback that mixed rumba, flamenco, rock and pop with funny, warm lyrics about everyday life. Songs like \"Echo de Menos\" made it one of the most loved Spanish albums of the 1990s."
   },
   {
+    "id": "jerry-rivera-cuenta-conmigo",
+    "title": "Cuenta Conmigo",
+    "artist": "Jerry Rivera",
+    "releaseDate": "1992",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jerry Rivera is a Puerto Rican salsa singer who became a teen star known as the Baby Face of Salsa. Cuenta Conmigo includes \"Amores Como el Nuestro\", a big romantic hit, and became one of the best-selling salsa albums of its time. Its smooth salsa romántica style made him hugely popular with young fans."
+  },
+  {
+    "id": "adriana-calcanhotto-senhas",
+    "title": "Senhas",
+    "artist": "Adriana Calcanhotto",
+    "releaseDate": "1992",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Adriana Calcanhotto is a Brazilian singer and songwriter from Porto Alegre known for her cool, poetic style and her mix of MPB, pop and art. Senhas was her second album and includes \"Mentiras\", which became one of her best-known songs. Her clever, gentle songs made her a leading voice of 1990s MPB."
+  },
+  {
     "id": "luis-miguel-romance",
     "title": "Romance",
     "artist": "Luis Miguel",
@@ -42357,6 +42377,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pata Negra were a duo of brothers Raimundo and Rafael Amador, gypsy guitarists from Seville. Blues de la Frontera mixes flamenco with blues and rock, with fiery electric and acoustic guitars. It is often named one of the greatest Spanish albums ever."
+  },
+  {
+    "id": "engenheiros-do-hawaii-a-revolta-dos-dandis",
+    "title": "A Revolta dos Dândis",
+    "artist": "Engenheiros do Hawaii",
+    "releaseDate": "1987",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Engenheiros do Hawaii are a Brazilian rock band from Porto Alegre, led by singer, bassist and songwriter Humberto Gessinger. A Revolta dos Dândis was their second album, with clever, philosophical lyrics and catchy rock songs. It includes \"Infinita Highway\", one of their most famous songs, and made them national stars."
   },
   {
     "id": "soda-stereo-signos",
@@ -42549,6 +42579,16 @@ window.DJ_ALBUMS = [
     "history": "Alaska y Dinarama were a band from Madrid led by Mexican-born singer Alaska, a key figure of La Movida Madrileña, the explosion of art and music after the end of Franco's dictatorship. Deseo carnal mixes synth-pop with punk attitude, and \"Cómo pudiste hacerme esto a mí\" became an anthem."
   },
   {
+    "id": "barao-vermelho-maior-abandonado",
+    "title": "Maior Abandonado",
+    "artist": "Barão Vermelho",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Barão Vermelho are a Brazilian rock band from Rio de Janeiro, formed by singer Cazuza and guitarist Roberto Frejat. Maior Abandonado was the last album before Cazuza left for a solo career, and its title song became a big hit. It is one of the classic records of the Brazilian rock boom of the 1980s."
+  },
+  {
     "id": "charly-garcia-clics-modernos",
     "title": "Clics Modernos",
     "artist": "Charly García",
@@ -42669,6 +42709,16 @@ window.DJ_ALBUMS = [
     "history": "Trombonist Willie Colón and Panamanian singer-songwriter Rubén Blades made Siembra for New York's Fania Records. It brought social commentary to salsa, criticizing consumerism and calling for Latin American unity. \"Pedro Navaja\" tells the story of a street hustler, inspired by \"Mack the Knife.\" It became one of the best-selling salsa albums ever."
   },
   {
+    "id": "maria-bethania-alibi",
+    "title": "Álibi",
+    "artist": "Maria Bethânia",
+    "releaseDate": "1978",
+    "genre": "Latin",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Maria Bethânia is a Brazilian singer from Santo Amaro, Bahia, the younger sister of Caetano Veloso, known for her deep, dramatic voice. Álibi became the first album by a female singer in Brazil to sell a million copies. It includes songs by her brother, Chico Buarque and Gilberto Gil, among other great writers."
+  },
+  {
     "id": "banda-black-rio-maria-fumaca",
     "title": "Maria Fumaça",
     "artist": "Banda Black Rio",
@@ -42747,6 +42797,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Belchior was a Brazilian singer-songwriter from Ceará in the Northeast, known for his poetic lyrics and thick mustache. Alucinação mixes folk rock with Brazilian music and lyrics about youth, politics and life under the dictatorship. It includes \"Como Nossos Pais\", made famous by Elis Regina."
+  },
+  {
+    "id": "joao-bosco-galos-de-briga",
+    "title": "Galos de Briga",
+    "artist": "João Bosco",
+    "releaseDate": "1976",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "João Bosco is a Brazilian singer, guitarist and songwriter from Minas Gerais, known for his rhythmic guitar playing. Most of his famous songs were written with the lyricist Aldir Blanc. Galos de Briga mixes samba, jazz and Afro-Brazilian rhythms with sharp lyrics written under the military dictatorship."
   },
   {
     "id": "hector-lavoe-la-voz",
@@ -42837,6 +42897,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Di Melo is a Brazilian singer and songwriter from Recife who moved to São Paulo. His only album for decades mixes samba, soul and funk with joyful energy. It sold little at the time, and rumors said he had died, but DJs rediscovered songs like \"Kilariô\" and he returned to the stage."
+  },
+  {
+    "id": "ney-matogrosso-agua-do-ceu-passaro",
+    "title": "Água do Céu-Pássaro",
+    "artist": "Ney Matogrosso",
+    "releaseDate": "1975",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ney Matogrosso is a Brazilian singer from Mato Grosso do Sul, known for his high, unusual voice and bold, flamboyant stage costumes. He first became famous as the singer of Secos & Molhados. Água do Céu-Pássaro was his first solo album and mixes rock, folk and Brazilian sounds with nature imagery."
   },
   {
     "id": "celia-cruz-and-johnny-pacheco-celia-and-johnny",
