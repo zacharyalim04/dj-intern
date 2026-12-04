@@ -21426,7 +21426,7 @@ window.DJ_ALBUMS = [
     "genre": "R&B / Soul",
     "popularity": "rising",
     "addedOn": "2026-12-04",
-    "history": "Yemi Alade is a Nigerian singer from Abia State known as Mama Africa, famous for her colorful style and energetic Afropop. Woman of Steel celebrates strong women and mixes Afrobeats with styles from across Africa. She sings in English, Yoruba, Igbo, French and Swahili."
+    "history": "Yemi Alade is a Nigerian singer from Abia State known as Mama Africa, famous for her colorful style and energetic Afropop. Woman of Steel celebrates strong women and mixes Afrobeats with styles from across Africa. She often sings in several languages, including English, Yoruba and Igbo."
   },
   {
     "id": "georgia-anne-muldrow-overload",
