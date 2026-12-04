@@ -14849,6 +14849,16 @@ window.DJ_ALBUMS = [
     "history": "Drake is a Canadian rapper and singer from Toronto, one of the most streamed artists of all time. For All the Dogs is a long album with a cover drawn by his young son Adonis. It debuted at number one in America and includes \"First Person Shooter\" with J. Cole."
   },
   {
+    "id": "lil-durk-almost-healed",
+    "title": "Almost Healed",
+    "artist": "Lil Durk",
+    "releaseDate": "2023",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lil Durk is an American rapper from Chicago known for emotional, melodic drill music. Almost Healed deals with grief, trauma and healing. It includes \"All My Life\" with J. Cole, a hopeful song that became one of his biggest hits."
+  },
+  {
     "id": "metro-boomin-heroes-and-villains",
     "title": "Heroes & Villains",
     "artist": "Metro Boomin",
@@ -14987,6 +14997,46 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Aitch is a British rapper from Manchester known for his quick flow and humor. Close to Home, his debut album, includes songs about his family, including his younger sister who has Down syndrome. It reached number two in the United Kingdom and includes \"Baby\" with Ashanti."
+  },
+  {
+    "id": "drake-and-21-savage-her-loss",
+    "title": "Her Loss",
+    "artist": "Drake & 21 Savage",
+    "releaseDate": "2022",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Drake is a Canadian rapper and singer from Toronto, and 21 Savage is a rapper from Atlanta. Their joint album Her Loss debuted at number one in America. It includes \"Rich Flex\" and \"Jimmy Cooks\", and shows the easy chemistry between Drake's melodies and 21 Savage's cold, calm delivery."
+  },
+  {
+    "id": "drake-honestly-nevermind",
+    "title": "Honestly, Nevermind",
+    "artist": "Drake",
+    "releaseDate": "2022",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Drake is a Canadian rapper and singer from Toronto. Honestly, Nevermind was a surprise release that swapped rap for dance music, mixing house, Jersey club and Baltimore club beats. It divided fans at first but debuted at number one in America and includes \"Sticky\" and \"Jimmy Cooks\" with 21 Savage."
+  },
+  {
+    "id": "future-i-never-liked-you",
+    "title": "I Never Liked You",
+    "artist": "Future",
+    "releaseDate": "2022",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Future is an American rapper from Atlanta. I Never Liked You debuted at number one in America. It includes \"Wait for U\" with Drake and Tems, which samples a Tems song and became Future's first number-one single as a lead artist, later winning a Grammy Award."
+  },
+  {
+    "id": "little-simz-no-thank-you",
+    "title": "No Thank You",
+    "artist": "Little Simz",
+    "releaseDate": "2022",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Little Simz is a British rapper and actor from north London. No Thank You was released by surprise soon after her award-winning album Sometimes I Might Be Introvert. Produced by Inflo, it has soulful, gospel-influenced beats and sharp lyrics about the music industry."
   },
   {
     "id": "boldy-james-and-the-alchemist-bo-jackson",
@@ -15669,6 +15719,36 @@ window.DJ_ALBUMS = [
     "history": "PNL are a French rap duo of two brothers, Ademo and N.O.S., from Corbeil-Essonnes near Paris. They are famous for avoiding interviews and releasing music on their own. Deux frères, about their bond as brothers, broke streaming records in France. It includes \"Au DD\", whose video was filmed on the Eiffel Tower."
   },
   {
+    "id": "cordae-the-lost-boy",
+    "title": "The Lost Boy",
+    "artist": "Cordae",
+    "releaseDate": "2019",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Cordae is an American rapper from the Washington, D.C., area. The Lost Boy, his debut album, has thoughtful songs about growing up and chasing his dreams. It features guests including Anderson .Paak, Pusha T and Chance the Rapper, and it was nominated for a Grammy Award."
+  },
+  {
+    "id": "rapsody-eve",
+    "title": "Eve",
+    "artist": "Rapsody",
+    "releaseDate": "2019",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Rapsody is an American rapper from North Carolina known for thoughtful, skillful lyrics. On Eve, every song is named after an influential Black woman, such as Nina Simone, Oprah and Serena Williams. Each song honors its subject while exploring Black womanhood."
+  },
+  {
+    "id": "polo-g-die-a-legend",
+    "title": "Die a Legend",
+    "artist": "Polo G",
+    "releaseDate": "2019",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Polo G is an American rapper from Chicago known for melodic, emotional songs about life in his neighborhood. Die a Legend, his debut album, includes \"Pop Out\" with Lil Tjay and \"Finer Things\". It reached the top ten in America."
+  },
+  {
     "id": "21-savage-i-am-i-was",
     "title": "i am > i was",
     "artist": "21 Savage",
@@ -15909,6 +15989,46 @@ window.DJ_ALBUMS = [
     "history": "Quavo is an American rapper from Georgia and a member of the trio Migos. Quavo Huncho was his debut solo album, and his bandmates Takeoff and Offset also released solo albums around the same period. It reached the top five in America and features many guest artists."
   },
   {
+    "id": "metro-boomin-not-all-heroes-wear-capes",
+    "title": "Not All Heroes Wear Capes",
+    "artist": "Metro Boomin",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Metro Boomin is an American record producer from St. Louis, famous for dark, cinematic trap beats. Not All Heroes Wear Capes, his debut solo album, features rappers such as Travis Scott, 21 Savage, Gunna and Swae Lee. It debuted at number one in America."
+  },
+  {
+    "id": "migos-culture-ii",
+    "title": "Culture II",
+    "artist": "Migos",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Migos are an American hip-hop trio from Georgia: Quavo, Offset and Takeoff. Culture II is a long album with twenty-four songs and many producers. It debuted at number one in America and includes \"Stir Fry\", produced by Pharrell Williams, and \"MotorSport\" with Nicki Minaj and Cardi B."
+  },
+  {
+    "id": "denzel-curry-ta13oo",
+    "title": "TA13OO",
+    "artist": "Denzel Curry",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Denzel Curry is an American rapper from Carol City, Florida. TA13OO, pronounced taboo, is split into three acts, Light, Gray and Dark, moving from calm songs to aggressive ones. It deals with mental health and abuse and includes \"Clout Cobain\"."
+  },
+  {
+    "id": "jid-dicaprio-2",
+    "title": "DiCaprio 2",
+    "artist": "JID",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "JID is an American rapper from Atlanta known for his fast, twisting flows, signed to J. Cole's label Dreamville. DiCaprio 2 is his second album and the sequel to an earlier mixtape. It shows his technical skill and includes \"Off Deez\" with J. Cole."
+  },
+  {
     "id": "rapsody-laila-s-wisdom",
     "title": "Laila's Wisdom",
     "artist": "Rapsody",
@@ -16097,6 +16217,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Big K.R.I.T. is an American rapper and producer from Meridian, Mississippi. 4eva Is a Mighty Long Time is a double album divided into two sides of his personality: Big K.R.I.T., the confident rapper, and Justin Scott, the person behind him. It mixes Southern hip-hop with soul, gospel and jazz."
+  },
+  {
+    "id": "future-hndrxx",
+    "title": "Hndrxx",
+    "artist": "Future",
+    "releaseDate": "2017",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Future is an American rapper and singer from Atlanta. Hndrxx was released just one week after his album Future, and the two albums debuted at number one in America in back-to-back weeks. Hndrxx shows his softer, melodic side, with R&B songs and guests including Rihanna and The Weeknd."
   },
   {
     "id": "danny-brown-atrocity-exhibition",
@@ -17817,6 +17947,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Lloyd Banks is an American rapper from Queens, New York, and a member of G-Unit. The Hunger for More, his debut album, debuted at number one in America. It includes \"On Fire\", produced by Eminem, and \"Karma\"."
+  },
+  {
+    "id": "snoop-dogg-r-and-g-rhythm-and-gangsta-the-masterpiece",
+    "title": "R&G (Rhythm & Gangsta): The Masterpiece",
+    "artist": "Snoop Dogg",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Snoop Dogg is an American rapper from Long Beach, California. R&G (Rhythm & Gangsta): The Masterpiece mixes rap with smooth R&B. It includes \"Drop It Like It's Hot\" with Pharrell Williams, which became his first number-one single in America."
   },
   {
     "id": "jay-z-the-black-album",
