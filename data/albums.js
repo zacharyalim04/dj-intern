@@ -19319,6 +19319,16 @@ window.DJ_ALBUMS = [
     "history": "Sepultura were a thrash band from Belo Horizonte, Brazil, and on Roots they explored their country's Indigenous and Afro-Brazilian heritage. The band traveled to Mato Grosso to record with the Xavante people, and used Brazilian percussion throughout. Producer Ross Robinson gave it a down-tuned groove. Singer Max Cavalera left the band soon after."
   },
   {
+    "id": "in-flames-the-jester-race",
+    "title": "The Jester Race",
+    "artist": "In Flames",
+    "releaseDate": "1996-02-20",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "In Flames are a band from Gothenburg, Sweden, who helped create melodic death metal, mixing heavy growls with catchy guitar harmonies. The Jester Race was the first album with singer Anders Fridén. It became one of the key records of the Gothenburg sound."
+  },
+  {
     "id": "tool-nima",
     "title": "Ænima",
     "artist": "Tool",
@@ -19327,6 +19337,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ænima is dedicated to comedian Bill Hicks, whom the band admired and who died of cancer in 1994. The title is a pun combining Carl Jung's idea of the anima with an enema. The title track imagines Los Angeles being washed into the ocean in a disaster. The album won the band a Grammy for Best Metal Performance for \"Ænema.\""
+  },
+  {
+    "id": "dark-tranquillity-the-gallery",
+    "title": "The Gallery",
+    "artist": "Dark Tranquillity",
+    "releaseDate": "1995-11-27",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dark Tranquillity are a band from Gothenburg, Sweden, and Anders Fridén of In Flames was their first singer. The Gallery mixes fast, melodic death metal with clean female vocals and poetic lyrics sung by Mikael Stanne. It is considered a classic of the Gothenburg scene."
   },
   {
     "id": "dissection-storm-of-the-light-s-bane",
@@ -19867,6 +19887,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Pentagram were formed in Virginia in 1971 by singer Bobby Liebling and were among the first American doom metal bands, but they struggled for years without releasing an album. Relentless, their first, finally came out in 1985. Liebling's long battle with addiction was shown in the documentary Last Days Here."
+  },
+  {
+    "id": "mercyful-fate-don-t-break-the-oath",
+    "title": "Don't Break the Oath",
+    "artist": "Mercyful Fate",
+    "releaseDate": "1984-09-07",
+    "genre": "Metal",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mercyful Fate are a Danish band led by King Diamond, known for his high falsetto and corpse face paint. Don't Break the Oath is full of twisting guitar riffs and occult stories. Metallica later recorded a medley of their songs, and the band influenced early black metal."
   },
   {
     "id": "iron-maiden-powerslave",
