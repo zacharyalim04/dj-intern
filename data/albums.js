@@ -16959,6 +16959,16 @@ window.DJ_ALBUMS = [
     "history": "John Scofield is a jazz guitarist from Ohio who played with Miles Davis. A Go Go was recorded with the trio Medeski Martin & Wood. It mixes jazz with funk and soul-jazz grooves, and its loose, catchy tunes made it popular with fans of jam bands as well as jazz."
   },
   {
+    "id": "erik-truffaz-the-dawn",
+    "title": "The Dawn",
+    "artist": "Erik Truffaz",
+    "releaseDate": "1998",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Erik Truffaz is a French-Swiss trumpeter whose soft, airy tone is often compared to Miles Davis. The Dawn, released on the Blue Note label, mixes jazz with drum and bass and hip-hop grooves, with a rapper on some tracks. It made him a leading name in European electronic jazz."
+  },
+  {
     "id": "nils-petter-molv-r-khmer",
     "title": "Khmer",
     "artist": "Nils Petter Molvær",
@@ -16999,6 +17009,16 @@ window.DJ_ALBUMS = [
     "history": "Medeski Martin & Wood are a trio of organist John Medeski, drummer Billy Martin and bassist Chris Wood. Shack-man was recorded in a shack in Hawaii. It mixes jazz with funk, soul and hip-hop grooves, and their live shows made them popular with the jam band audience."
   },
   {
+    "id": "bugge-wesseltoft-new-conception-of-jazz",
+    "title": "New Conception of Jazz",
+    "artist": "Bugge Wesseltoft",
+    "releaseDate": "1996",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bugge Wesseltoft is a Norwegian pianist and keyboardist who founded the record label Jazzland. New Conception of Jazz mixes jazz improvisation with house and electronic beats, samples and loops. It helped start the Nordic future jazz sound of the late 1990s."
+  },
+  {
     "id": "jan-garbarek-and-the-hilliard-ensemble-officium",
     "title": "Officium",
     "artist": "Jan Garbarek & The Hilliard Ensemble",
@@ -17027,6 +17047,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Joshua Redman is an American tenor saxophonist and son of jazz saxophonist Dewey Redman, who chose music over law school at Yale. Wish was recorded with guitarist Pat Metheny, bassist Charlie Haden and drummer Billy Higgins. It mixes jazz standards with covers of Eric Clapton and Stevie Wonder songs."
+  },
+  {
+    "id": "us3-hand-on-the-torch",
+    "title": "Hand on the Torch",
+    "artist": "Us3",
+    "releaseDate": "1993",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Us3 were an English group from London created by producers Geoff Wilkinson and Mel Simpson, who were allowed to sample the Blue Note Records catalog. Hand on the Torch mixes hip-hop with classic jazz samples and live playing. Its single \"Cantaloop (Flip Fantasia)\", built on Herbie Hancock's \"Cantaloupe Island\", became a worldwide hit."
   },
   {
     "id": "kenny-g-breathless",
@@ -17087,6 +17117,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Michael Brecker was an American tenor saxophonist who played on hundreds of pop and rock records and with his brother Randy in the Brecker Brothers. This was his first album under his own name, made at age 38 with guitarist Pat Metheny, bassist Charlie Haden and drummer Jack DeJohnette."
+  },
+  {
+    "id": "courtney-pine-journey-to-the-urge-within",
+    "title": "Journey to the Urge Within",
+    "artist": "Courtney Pine",
+    "releaseDate": "1986",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Courtney Pine is an English saxophonist from London of Jamaican descent who helped lead a revival of British jazz in the 1980s. His debut Journey to the Urge Within became a surprise top-forty hit in the UK. It helped inspire many young Black British musicians to play jazz."
   },
   {
     "id": "hailu-mergia-hailu-mergia-and-his-classical-instrument",
@@ -17247,6 +17287,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Egberto Gismonti is a Brazilian guitarist and pianist who studied classical music in Paris. Dança das cabeças, recorded for ECM with percussionist Naná Vasconcelos, mixes Brazilian folk, jazz and classical music with the sounds of the Amazon rainforest. It won awards in Europe and introduced Gismonti to the world."
+  },
+  {
+    "id": "al-di-meola-elegant-gypsy",
+    "title": "Elegant Gypsy",
+    "artist": "Al Di Meola",
+    "releaseDate": "1977",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Al Di Meola is an American guitarist from New Jersey who became famous in Chick Corea's band Return to Forever. Elegant Gypsy mixes jazz fusion with rock and Spanish flamenco influences and his very fast picking. It includes \"Mediterranean Sundance\", a duet with flamenco guitarist Paco de Lucía."
   },
   {
     "id": "george-benson-breezin",
@@ -17889,6 +17939,16 @@ window.DJ_ALBUMS = [
     "history": "Duke Pearson was a pianist and composer from Atlanta who also worked as a producer and talent scout for Blue Note Records. Sweet Honey Bee, with Freddie Hubbard, James Spaulding and Joe Henderson, is light, melodic hard bop. Its title track has been sampled by hip-hop producers."
   },
   {
+    "id": "pat-martino-el-hombre",
+    "title": "El Hombre",
+    "artist": "Pat Martino",
+    "releaseDate": "1967",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pat Martino was an American guitarist from Philadelphia known for his fast, flowing lines. El Hombre, his first album as a leader, recorded for Prestige, is soul jazz with organ and Latin percussion. In 1980 he lost his memory after brain surgery and had to relearn the guitar."
+  },
+  {
     "id": "wayne-shorter-speak-no-evil",
     "title": "Speak No Evil",
     "artist": "Wayne Shorter",
@@ -18379,6 +18439,16 @@ window.DJ_ALBUMS = [
     "history": "Booker Ervin was an American tenor saxophonist from Texas who played with Charles Mingus, known for his big, searing tone. The Freedom Book, with pianist Jaki Byard, bassist Richard Davis and drummer Alan Dawson, is a bold album of hard bop that pushes toward freer playing."
   },
   {
+    "id": "big-john-patton-along-came-john",
+    "title": "Along Came John",
+    "artist": "Big John Patton",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Big John Patton was an American organist from Kansas City who played the Hammond B-3 with Lou Donaldson. Along Came John was his first album for Blue Note, with guitarist Grant Green and two tenor saxophones. It is greasy, funky soul jazz full of blues grooves."
+  },
+  {
     "id": "bill-evans-trio-waltz-for-debby",
     "title": "Waltz for Debby",
     "artist": "Bill Evans Trio",
@@ -18699,6 +18769,46 @@ window.DJ_ALBUMS = [
     "history": "Gene Ammons was an American tenor saxophonist from Chicago known as Jug, famous for his big, warm sound. Boss Tenor is a relaxed soul-jazz record with conga player Ray Barretto, mixing blues, ballads and Latin rhythms. It is one of his best-loved albums on Prestige."
   },
   {
+    "id": "art-farmer-and-benny-golson-meet-the-jazztet",
+    "title": "Meet the Jazztet",
+    "artist": "Art Farmer & Benny Golson",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Jazztet was a sextet led by trumpeter Art Farmer and saxophonist and composer Benny Golson. Meet the Jazztet includes the first recording of Golson's \"Killer Joe\" and versions of his \"I Remember Clifford\" and \"Blues March\". The young pianist McCoy Tyner played on it before joining John Coltrane."
+  },
+  {
+    "id": "horace-parlan-us-three",
+    "title": "Us Three",
+    "artist": "Horace Parlan",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Horace Parlan was an American pianist from Pittsburgh who had polio as a child, which partly paralyzed his right hand. He developed a unique, bluesy style using mostly his left hand. Us Three is a funky trio album for Blue Note with bassist George Tucker and drummer Al Harewood."
+  },
+  {
+    "id": "kenny-drew-undercurrent",
+    "title": "Undercurrent",
+    "artist": "Kenny Drew",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kenny Drew was an American pianist from New York who played with John Coltrane on Blue Train and later moved to Copenhagen, Denmark. Undercurrent is a hard bop record for Blue Note with trumpeter Freddie Hubbard and tenor saxophonist Hank Mobley, full of strong, bluesy tunes."
+  },
+  {
+    "id": "duke-jordan-flight-to-jordan",
+    "title": "Flight to Jordan",
+    "artist": "Duke Jordan",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Duke Jordan was an American pianist from New York who played in Charlie Parker's quintet in the 1940s. Flight to Jordan, recorded for Blue Note with trumpeter Dizzy Reece and saxophonist Stanley Turrentine, is full of his own elegant tunes. He later lived and recorded in Copenhagen."
+  },
+  {
     "id": "the-dave-brubeck-quartet-time-out",
     "title": "Time Out",
     "artist": "The Dave Brubeck Quartet",
@@ -18817,6 +18927,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Curtis Fuller was an American trombonist from Detroit who grew up in an orphanage and later played with John Coltrane on Blue Train. Blues-ette, with saxophonist Benny Golson and pianist Tommy Flanagan, is a relaxed hard bop album. Its title track became a jazz standard."
+  },
+  {
+    "id": "harold-land-the-fox",
+    "title": "The Fox",
+    "artist": "Harold Land",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Harold Land was an American tenor saxophonist who played in the famous quintet of Clifford Brown and Max Roach. The Fox, recorded in Los Angeles, is fast, fiery hard bop with the young trumpeter Dupree Bolton and pianist Elmo Hope. It is a favorite of West Coast jazz fans."
   },
   {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
@@ -19017,6 +19137,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Tommy Flanagan was an American pianist from Detroit known for his elegant, tasteful playing, who later accompanied Ella Fitzgerald for years. Overseas was recorded in Stockholm with bassist Wilbur Little and drummer Elvin Jones while on tour with J.J. Johnson. It is a classic piano trio record."
+  },
+  {
+    "id": "coleman-hawkins-the-hawk-flies-high",
+    "title": "The Hawk Flies High",
+    "artist": "Coleman Hawkins",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Coleman Hawkins was an American tenor saxophonist, known as Hawk or Bean, who made the saxophone a leading solo instrument in jazz with his 1939 recording of \"Body and Soul\". The Hawk Flies High, recorded for Riverside, shows the older master playing strongly with younger hard bop musicians."
+  },
+  {
+    "id": "johnny-griffin-a-blowin-session",
+    "title": "A Blowin' Session",
+    "artist": "Johnny Griffin",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Griffin was an American tenor saxophonist from Chicago, nicknamed the Little Giant, famous for playing extremely fast. A Blowin' Session, recorded for Blue Note, is a friendly battle between three tenor players: Griffin, John Coltrane and Hank Mobley, with Art Blakey on drums."
   },
   {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
