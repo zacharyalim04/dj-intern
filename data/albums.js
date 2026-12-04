@@ -35439,6 +35439,16 @@ window.DJ_ALBUMS = [
     "history": "Wos is an Argentine rapper from Buenos Aires who first became famous by winning freestyle battle competitions as a teenager. His debut album Caravana mixes rap with rock, funk and live instruments, and his lyrics talk about society and inequality. It won him a Latin Grammy."
   },
   {
+    "id": "manuel-turizo-adn",
+    "title": "ADN",
+    "artist": "Manuel Turizo",
+    "releaseDate": "2019",
+    "genre": "Latin",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Manuel Turizo is a Colombian singer from Montería who first became famous as a teenager with the hit \"Una Lady Como Tú\". His debut album ADN mixes reggaeton with romantic pop and his deep, smooth voice. He later had a worldwide hit with \"La Bachata\"."
+  },
+  {
     "id": "bad-bunny-x-100pre",
     "title": "X 100PRE",
     "artist": "Bad Bunny",
@@ -36027,6 +36037,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Kany García is a singer-songwriter from Puerto Rico who first appeared on a TV talent show. Her debut Cualquier Día is full of emotional pop ballads with personal lyrics. It made her a star and won her the Latin Grammy for Best New Artist."
+  },
+  {
+    "id": "porter-atemahawke",
+    "title": "Atemahawke",
+    "artist": "Porter",
+    "releaseDate": "2007",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Porter are an indie rock band from Guadalajara, Mexico, whose first singer was Juan Son. Atemahawke is dreamy and experimental, mixing rock, electronic sounds and Mexican influences, with lyrics in Spanish and English. It made them one of the most loved Mexican indie bands of the 2000s."
   },
   {
     "id": "don-omar-king-of-kings",
@@ -36889,6 +36909,16 @@ window.DJ_ALBUMS = [
     "history": "La Renga are a hard rock band from Mataderos, a working-class neighborhood of Buenos Aires, led by singer and guitarist Chizzo Nápoli. Despedazado por Mil Partes, whose title means Torn into a Thousand Pieces, was their breakthrough. Their raw, heavy rock made them one of Argentina's most loved bands."
   },
   {
+    "id": "robi-draco-rosa-vagabundo",
+    "title": "Vagabundo",
+    "artist": "Robi Draco Rosa",
+    "releaseDate": "1996",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Robi Draco Rosa is a Puerto Rican singer who was a member of the boy band Menudo and later co-wrote Ricky Martin's \"Livin' la Vida Loca\". Vagabundo, produced by Phil Manzanera of Roxy Music, is dark, poetic rock in Spanish. It became a cult classic of Latin rock."
+  },
+  {
     "id": "shakira-pies-descalzos",
     "title": "Pies Descalzos",
     "artist": "Shakira",
@@ -37259,6 +37289,16 @@ window.DJ_ALBUMS = [
     "history": "Grupo Niche are a salsa orchestra from Cali, Colombia, led by Jairo Varela. Cielo de tambores shows their polished, romantic salsa sound, with lush horn arrangements and smooth vocals. Varela wrote many of the songs that made Cali proud, and the band helped the city become known as the world capital of salsa."
   },
   {
+    "id": "texas-tornados-texas-tornados",
+    "title": "Texas Tornados",
+    "artist": "Texas Tornados",
+    "releaseDate": "1990",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Texas Tornados were a Tex-Mex supergroup of Doug Sahm, Augie Meyers, Freddy Fender and accordion player Flaco Jiménez. Their debut mixes conjunto, country, rock and roll and blues, sung in English and Spanish. It won a Grammy and celebrated the border music of Texas."
+  },
+  {
     "id": "mano-negra-puta-s-fever",
     "title": "Puta's Fever",
     "artist": "Mano Negra",
@@ -37277,6 +37317,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Los Lobos are a Mexican-American band from East Los Angeles who had just had a worldwide hit with their cover of \"La Bamba\". Rather than chase more pop success, they released this short acoustic album of traditional Mexican folk songs in Spanish. It won the Grammy Award for Best Mexican-American Performance."
+  },
+  {
+    "id": "cazuza-ideologia",
+    "title": "Ideologia",
+    "artist": "Cazuza",
+    "releaseDate": "1988",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cazuza was a Brazilian singer and poet from Rio de Janeiro who first found fame with the rock band Barão Vermelho. Ideologia was recorded after he learned he had HIV. Its songs \"Ideologia\" and \"Brasil\" criticize Brazilian society and politics, and he died in 1990."
   },
   {
     "id": "gipsy-kings-gipsy-kings",
@@ -37407,6 +37457,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Virus were an Argentine new wave band from La Plata led by singer Federico Moura. Locura is full of catchy synth-pop songs like \"Una luna de miel en la mano\" and \"Imágenes paganas\". Moura was one of the first public figures in Argentina to die of AIDS, in 1988."
+  },
+  {
+    "id": "sumo-divididos-por-la-felicidad",
+    "title": "Divididos por la Felicidad",
+    "artist": "Sumo",
+    "releaseDate": "1985",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sumo were an Argentine band led by Luca Prodan, an Italian-born singer raised partly in Scotland who moved to Argentina. Their debut mixes post-punk and reggae with lyrics in English and Spanish. Prodan died in 1987, and the other members went on to form the bands Divididos and Las Pelotas."
   },
   {
     "id": "ruben-blades-y-seis-del-solar-buscando-america",
@@ -38059,6 +38119,16 @@ window.DJ_ALBUMS = [
     "history": "Antônio Carlos Jobim was the Brazilian composer behind bossa nova classics like \"The Girl from Ipanema\". Wave, produced by Creed Taylor and arranged by Claus Ogerman, is mostly instrumental, with Jobim on piano and guitar over soft strings and flutes. Its title track became a jazz standard, and the album is a gentle, sunny classic."
   },
   {
+    "id": "pete-rodriguez-i-like-it-like-that",
+    "title": "I Like It Like That",
+    "artist": "Pete Rodríguez",
+    "releaseDate": "1967",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pete Rodríguez was a pianist and bandleader from the Bronx, New York, and a star of the boogaloo craze. The title track of I Like It Like That, with its catchy piano riff and shouted chorus, became a hit and was sampled decades later in Cardi B's number-one song \"I Like It\"."
+  },
+  {
     "id": "violeta-parra-las-ultimas-composiciones",
     "title": "Las Últimas Composiciones",
     "artist": "Violeta Parra",
@@ -38097,6 +38167,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Guitarist Baden Powell and poet Vinicius de Moraes wrote these songs after studying Afro-Brazilian religious music from Bahia. They mixed samba with the rhythms and chants of candomblé. The album's dark, spiritual sound was very different from bossa nova, and it is considered one of the most important Brazilian albums."
+  },
+  {
+    "id": "joe-cuba-sextet-wanted-dead-or-alive",
+    "title": "Wanted Dead or Alive",
+    "artist": "Joe Cuba Sextet",
+    "releaseDate": "1966",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Joe Cuba Sextet was a band from Spanish Harlem in New York led by conga player Joe Cuba, known for its vibraphone sound. This album includes \"Bang! Bang!\", a party song with shouted chants that became a hit and helped launch boogaloo, a mix of Latin music with R&B and soul."
   },
   {
     "id": "astrud-gilberto-the-astrud-gilberto-album",
@@ -38147,6 +38227,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Tito Puente was a New York-born timbales player of Puerto Rican descent who became the \"King of Mambo\" at the Palladium Ballroom, where dancers of all backgrounds came together. Dance Mania captured his big band at its peak, with fiery rhythms and brass. It is one of the best-selling Latin albums of the 1950s."
+  },
+  {
+    "id": "machito-and-his-afro-cubans-kenya",
+    "title": "Kenya",
+    "artist": "Machito and His Afro-Cubans",
+    "releaseDate": "1958",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Machito was a Cuban-born bandleader in New York who, with his brother-in-law Mario Bauzá, helped create Afro-Cuban jazz in the 1940s. Kenya mixes big band jazz with powerful Cuban percussion, and features guests including saxophonist Cannonball Adderley. It is a classic of Latin jazz."
   },
   {
     "id": "perez-prado-havana-3-a-m",
