@@ -50696,7 +50696,7 @@ window.DJ_ALBUMS = [
     "genre": "Country / Folk",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "The Dubliners were an Irish folk band from Dublin known for their rough voices and lively pub songs. A Drop of the Hard Stuff was their breakthrough album. It includes \"Seven Drunken Nights\", a humorous song that became a top-ten hit in the United Kingdom despite being banned in Ireland."
+    "history": "The Dubliners were an Irish folk band from Dublin known for their rough voices and lively pub songs. A Drop of the Hard Stuff was their breakthrough album. It includes \"Seven Drunken Nights\", a humorous song that became a top-ten hit in the United Kingdom despite being banned from Irish radio."
   },
   {
     "id": "fred-neil-fred-neil",
