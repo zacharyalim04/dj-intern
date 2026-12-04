@@ -15759,6 +15759,26 @@ window.DJ_ALBUMS = [
     "history": "Jelly Roll is Jason DeFord from Antioch, Tennessee, who spent years in and out of jail as a young man before becoming a rapper and then a country singer. Whitsitt Chapel is named after a church near his childhood home. \"Need a Favor\" became a hit, and he became an advocate for addiction recovery and prison reform."
   },
   {
+    "id": "bailey-zimmerman-religiously-the-album",
+    "title": "Religiously. The Album.",
+    "artist": "Bailey Zimmerman",
+    "releaseDate": "2023-05-12",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bailey Zimmerman is a country singer from Louisville, Illinois, who worked on a gas pipeline before going viral on TikTok. His debut album mixes country with rock, including \"Rock and a Hard Place\" and \"Fall in Love.\" His raspy voice became his trademark."
+  },
+  {
+    "id": "megan-moroney-lucky",
+    "title": "Lucky",
+    "artist": "Megan Moroney",
+    "releaseDate": "2023-05-05",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Megan Moroney is a country singer from Savannah, Georgia, who worked as an accountant before moving to Nashville. Lucky, her debut album, includes \"Tennessee Orange,\" about falling for a boy who roots for a rival college football team, which went viral on TikTok."
+  },
+  {
     "id": "luke-combs-gettin-old",
     "title": "Gettin' Old",
     "artist": "Luke Combs",
@@ -15839,6 +15859,16 @@ window.DJ_ALBUMS = [
     "history": "Adeem the Artist is a nonbinary country singer from Tennessee. White Trash Revelry is a funny and sharp album that criticizes racism, guns and politics in the American South while showing love for the people who live there. Critics named it one of the best country albums of 2022."
   },
   {
+    "id": "cody-johnson-human-the-double-album",
+    "title": "Human: The Double Album",
+    "artist": "Cody Johnson",
+    "releaseDate": "2021-10-08",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cody Johnson is a singer from Sulphur Springs, Texas, who rode bulls in rodeos and worked as a prison guard before music took off. Human is a double album of traditional country, including \"'Til You Can't,\" which won a CMA Award for Single of the Year."
+  },
+  {
     "id": "watchhouse-watchhouse",
     "title": "Watchhouse",
     "artist": "Watchhouse",
@@ -15847,6 +15877,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Watchhouse are Andrew Marlin and Emily Frantz, a duo from North Carolina formerly known as Mandolin Orange. Their self-titled album, the first under their new name, is quiet, gentle folk music with harmonies, mandolin and fiddle. They changed their name to leave behind its old associations."
+  },
+  {
+    "id": "parker-mccollum-gold-chain-cowboy",
+    "title": "Gold Chain Cowboy",
+    "artist": "Parker McCollum",
+    "releaseDate": "2021-07-30",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Parker McCollum is a singer from Conroe, Texas, who built a following in the Texas country scene before signing with a major label. Gold Chain Cowboy, his major-label debut, includes \"Pretty Heart\" and \"To Be Loved by You,\" both number one country hits."
   },
   {
     "id": "allison-russell-outside-child",
@@ -15867,6 +15907,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Morgan Wallen grew up in Sneedville, Tennessee, and first gained attention on the TV show The Voice. Dangerous, a 30-song double album, mixes heartbreak, small-town life and drinking songs with hip-hop and rock touches. Weeks after its release, a video of him using a racial slur led radio stations to drop him and his label to suspend him. Sales of the album rose anyway, and it spent ten weeks at number one."
+  },
+  {
+    "id": "chris-stapleton-starting-over",
+    "title": "Starting Over",
+    "artist": "Chris Stapleton",
+    "releaseDate": "2020-11-13",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chris Stapleton is a singer-songwriter from Kentucky who wrote hits for other country stars before his own breakthrough. Starting Over, produced with Dave Cobb, mixes country, Southern rock and soul, and includes covers of John Fogerty and Guy Clark. It won the Grammy for Best Country Album."
   },
   {
     "id": "courtney-marie-andrews-old-flowers",
@@ -16039,6 +16089,16 @@ window.DJ_ALBUMS = [
     "history": "Kacey Musgraves grew up in the small town of Golden, Texas, and made her name with witty, open-minded country songs. Golden Hour was written after she fell in love and married singer Ruston Kelly. She has said a rare psychedelic experience inspired songs like \"Slow Burn\" and \"Mother.\" Mixing country with disco on \"High Horse\" and soft 1970s pop, it won the Grammy for Album of the Year."
   },
   {
+    "id": "ashley-mcbryde-girl-going-nowhere",
+    "title": "Girl Going Nowhere",
+    "artist": "Ashley McBryde",
+    "releaseDate": "2018-03-30",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Ashley McBryde is a singer from Arkansas who spent years playing biker bars before getting a record deal. The title track of Girl Going Nowhere is about a teacher who told her she would never make it. The album earned her a Grammy nomination for Best Country Album."
+  },
+  {
     "id": "brandi-carlile-by-the-way-i-forgive-you",
     "title": "By the Way, I Forgive You",
     "artist": "Brandi Carlile",
@@ -16047,6 +16107,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Brandi Carlile grew up poor in rural Washington State and came out as gay as a teenager. By the Way, I Forgive You, produced by Dave Cobb and Shooter Jennings, is about forgiveness and family. \"The Joke\" is a powerful ballad for people who feel like outsiders. The album won three Grammys."
+  },
+  {
+    "id": "midland-on-the-rocks",
+    "title": "On the Rocks",
+    "artist": "Midland",
+    "releaseDate": "2017-09-22",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Midland are a trio from Dripping Springs, Texas, who dress in 1970s Western style and play classic country sound. Their debut album On the Rocks includes \"Drinkin' Problem,\" which was nominated for a Grammy. Members had worked as an actor, model and music video director."
   },
   {
     "id": "thomas-rhett-life-changes",
@@ -16139,6 +16209,16 @@ window.DJ_ALBUMS = [
     "history": "Kane Brown grew up in Georgia and Tennessee, sometimes homeless, and became known through cover videos on social media. His debut album includes \"Heaven\" and \"What Ifs.\" He became one of the first artists to top all five of Billboard's main country charts at once."
   },
   {
+    "id": "miranda-lambert-the-weight-of-these-wings",
+    "title": "The Weight of These Wings",
+    "artist": "Miranda Lambert",
+    "releaseDate": "2016-11-18",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miranda Lambert is a country star from Texas. The Weight of These Wings, a double album released after her divorce from Blake Shelton, is raw and personal, including \"Vice\" and \"Tin Man.\" Critics called it the best album of her career."
+  },
+  {
     "id": "brent-cobb-shine-on-rainy-day",
     "title": "Shine On Rainy Day",
     "artist": "Brent Cobb",
@@ -16167,6 +16247,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sturgill Simpson grew up in Kentucky and served in the Navy before his music career. A Sailor's Guide to Earth is a letter to his young son, with horns from the Dap-Kings and a cover of Nirvana's \"In Bloom.\" It was nominated for the Grammy for Album of the Year and won Best Country Album."
+  },
+  {
+    "id": "the-lumineers-cleopatra",
+    "title": "Cleopatra",
+    "artist": "The Lumineers",
+    "releaseDate": "2016-04-08",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Lumineers are a folk-rock band from Denver led by Wesley Schultz and Jeremiah Fraites. Cleopatra, their second album, includes \"Ophelia\" and \"Sleep on the Floor.\" It debuted at number one in both the US and the UK."
   },
   {
     "id": "margo-price-midwest-farmer-s-daughter",
@@ -16339,6 +16429,16 @@ window.DJ_ALBUMS = [
     "history": "Jason Aldean grew up in Macon, Georgia, and mixed country with hard rock and hip-hop influences. My Kinda Party includes \"Dirt Road Anthem,\" which features him rapping, and \"Don't You Wanna Stay,\" a duet with Kelly Clarkson. In 2017, a gunman opened fire during his set at a Las Vegas festival, killing 60 people."
   },
   {
+    "id": "trampled-by-turtles-palomino",
+    "title": "Palomino",
+    "artist": "Trampled by Turtles",
+    "releaseDate": "2010-04-13",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Trampled by Turtles are a bluegrass band from Duluth, Minnesota, who play fast, energetic acoustic music without drums. Palomino mixes speedy bluegrass with gentle folk songs like \"Wait So Long,\" which later appeared in film and TV."
+  },
+  {
     "id": "lady-antebellum-need-you-now",
     "title": "Need You Now",
     "artist": "Lady Antebellum",
@@ -16367,6 +16467,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Miranda Lambert grew up in Lindale, Texas, and competed on the talent show Nashville Star. Revolution, her third album, includes \"The House That Built Me,\" a song about returning to a childhood home, which won a Grammy. Her mix of tough attitude and tender ballads made her one of the most respected country songwriters of her generation."
+  },
+  {
+    "id": "the-avett-brothers-i-and-love-and-you",
+    "title": "I and Love and You",
+    "artist": "The Avett Brothers",
+    "releaseDate": "2009-09-29",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Avett Brothers are brothers Scott and Seth Avett from Concord, North Carolina, who mix folk, bluegrass and punk energy. I and Love and You, produced by Rick Rubin, was their major-label debut and includes the title track and \"Head Full of Doubt/Road Full of Promise.\""
   },
   {
     "id": "connie-converse-how-sad-how-lovely",
