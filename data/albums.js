@@ -29129,6 +29129,16 @@ window.DJ_ALBUMS = [
     "history": "Javiera Mena is a Chilean singer and producer who became a leader of Chile's new wave of indie pop. Mena is full of synth-pop and dance songs, including \"Hasta la Verdad.\" She became an icon of Latin American queer pop."
   },
   {
+    "id": "chocquibtown-oro",
+    "title": "Oro",
+    "artist": "ChocQuibTown",
+    "releaseDate": "2010",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "ChocQuibTown are a group from Colombia's Chocó region, on the Pacific coast, where most people are Afro-Colombian. Oro mixes hip-hop and funk with the Pacific region's marimba and drum music. Its title track won a Latin Grammy and helped bring attention to Afro-Colombian culture."
+  },
+  {
     "id": "ana-tijoux-1977",
     "title": "1977",
     "artist": "Ana Tijoux",
@@ -29339,6 +29349,16 @@ window.DJ_ALBUMS = [
     "history": "Ivy Queen, from Puerto Rico, is known as the Queen of Reggaeton and was one of the first women to break into the male-dominated genre. Diva includes \"Quiero bailar\", a hit in which she sings that agreeing to dance with a man doesn't mean agreeing to anything more. The album helped carry reggaeton beyond Puerto Rico."
   },
   {
+    "id": "bebo-and-cigala-lagrimas-negras",
+    "title": "Lágrimas negras",
+    "artist": "Bebo & Cigala",
+    "releaseDate": "2003",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pianist Bebo Valdés was a Cuban jazz legend who had lived in Sweden for decades. Flamenco singer Diego El Cigala is from Madrid. Lágrimas negras combines Cuban boleros with flamenco singing. Produced by Fernando Trueba, it was a huge success in Spain and won a Latin Grammy."
+  },
+  {
     "id": "juanes-un-dia-normal",
     "title": "Un Día Normal",
     "artist": "Juanes",
@@ -29429,6 +29449,16 @@ window.DJ_ALBUMS = [
     "history": "Celso Piña was an accordion player from Monterrey, Mexico, known as the Rebel of the Accordion. He played Colombian cumbia in his own style. Barrio Bravo mixes cumbia with hip-hop, ska and electronic music. Its song \"Cumbia sobre el río\" became a hit."
   },
   {
+    "id": "lila-downs-la-linea",
+    "title": "La Línea",
+    "artist": "Lila Downs",
+    "releaseDate": "2001",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lila Downs is a singer with a Mixtec mother from Oaxaca and an American father. La Línea, meaning The Line, is about the US-Mexico border and the migrants who cross it. It mixes Mexican folk with jazz, hip-hop and Indigenous languages, and her powerful voice made her internationally famous."
+  },
+  {
     "id": "la-oreja-de-van-gogh-el-viaje-de-copperpot",
     "title": "El Viaje de Copperpot",
     "artist": "La Oreja de Van Gogh",
@@ -29477,6 +29507,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Mala Rodríguez is a rapper from Seville, Spain, one of the first women to succeed in Spanish hip-hop. Her debut album mixes hip-hop beats with flamenco influences, and her sharp, fast delivery and lyrics about life on the street made her a pioneer. She later won Latin Grammys."
+  },
+  {
+    "id": "omara-portuondo-buena-vista-social-club-presents-omara-portuondo",
+    "title": "Buena Vista Social Club Presents Omara Portuondo",
+    "artist": "Omara Portuondo",
+    "releaseDate": "2000",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Omara Portuondo is a Cuban singer who first became famous in the 1950s with the vocal group Cuarteto d'Aida. After appearing in the Buena Vista Social Club project, she recorded this solo album of boleros and son. Her warm, expressive voice brought her late international fame, and she became known as the Cuban Edith Piaf."
   },
   {
     "id": "gustavo-cerati-bocanada",
@@ -29537,6 +29577,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Estopa are the brothers José and David Muñoz from Cornellà, near Barcelona, who worked in a car factory before becoming famous. Their debut mixes rumba with rock and pop, with humorous lyrics about everyday life. \"La raja de tu falda\" became a huge hit, and the album sold over a million copies in Spain."
+  },
+  {
+    "id": "orishas-a-lo-cubano",
+    "title": "A lo cubano",
+    "artist": "Orishas",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Orishas are a Cuban hip-hop group who formed in Paris. Their debut mixes rap with traditional Cuban music like son, rumba and guaguancó. \"537 C.U.B.A.\", which uses the melody of the classic \"Chan Chan\", became a hit in Europe, and the album helped bring Cuban hip-hop to the world."
   },
   {
     "id": "shakira-donde-estan-los-ladrones",
@@ -29607,6 +29657,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Vico C is a rapper from Puerto Rico who was one of the pioneers of Spanish-language rap in the late 80s. After a car crash and struggles with addiction, he made a comeback with this album, whose title means \"He who had died\". It includes songs about his religious conversion, and it was a big success."
+  },
+  {
+    "id": "bersuit-vergarabat-libertinaje",
+    "title": "Libertinaje",
+    "artist": "Bersuit Vergarabat",
+    "releaseDate": "1998",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bersuit Vergarabat are an Argentine band known for mixing rock with folk, cumbia and tango, with funny, political lyrics. Libertinaje was their breakthrough album, with songs like \"Se viene\", about a coming social uprising. It became one of the best-selling Argentine rock albums of the 90s."
+  },
+  {
+    "id": "los-amigos-invisibles-the-new-sound-of-the-venezuelan-gozadera",
+    "title": "The New Sound of the Venezuelan Gozadera",
+    "artist": "Los Amigos Invisibles",
+    "releaseDate": "1998",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Amigos Invisibles are a band from Caracas, Venezuela, who mix funk, disco and acid jazz with Latin rhythms. This album was released on David Byrne's Luaka Bop label. Its playful, sexy dance music made them popular in the US, and they later moved to New York."
   },
   {
     "id": "marc-anthony-contra-la-corriente",
@@ -29699,6 +29769,16 @@ window.DJ_ALBUMS = [
     "history": "Racionais MC's are a hip-hop group from the outskirts of São Paulo led by Mano Brown. Sobrevivendo no Inferno, which means Surviving in Hell, has raw songs about poverty, police violence and racism. \"Diário de um detento\", written from the diary of a prisoner, became a classic. It sold over a million copies independently."
   },
   {
+    "id": "ruben-gonzalez-introducing-ruben-gonzalez",
+    "title": "Introducing...Rubén González",
+    "artist": "Rubén González",
+    "releaseDate": "1997",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rubén González was a Cuban pianist who had played with the great bandleader Arsenio Rodríguez. He had retired and no longer owned a piano when he was invited to join the Buena Vista Social Club sessions. This solo album, recorded in two days, shows his playful, elegant style, mixing son, danzón and jazz."
+  },
+  {
     "id": "aterciopelados-la-pipa-de-la-paz",
     "title": "La Pipa de la Paz",
     "artist": "Aterciopelados",
@@ -29737,6 +29817,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ricardo Arjona is a singer-songwriter from Guatemala known for his story-like lyrics and social comment. Si el norte fuera el sur is a pop-rock album whose title song imagines a world where Latin America was more powerful than the United States. It sold millions across Latin America."
+  },
+  {
+    "id": "jaguares-el-equilibrio-de-los-jaguares",
+    "title": "El equilibrio de los Jaguares",
+    "artist": "Jaguares",
+    "releaseDate": "1996",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jaguares were formed by Saúl Hernández after his band Caifanes broke up. Their debut album mixes dark, atmospheric rock with Mexican folk and mystical lyrics. Songs like \"Detrás de los cerros\" and \"Dime jaguar\" made it a big success with Mexican rock fans."
   },
   {
     "id": "shakira-pies-descalzos",
@@ -29849,6 +29939,16 @@ window.DJ_ALBUMS = [
     "history": "Los Fabulosos Cadillacs are a Buenos Aires band who mix ska, reggae, rock and Latin rhythms. Vasos Vacíos is a compilation that includes their song \"Vasos Vacíos,\" sung with Cuban salsa star Celia Cruz, and \"Matador.\" They later won a Grammy for Best Latin Rock/Alternative Album."
   },
   {
+    "id": "divididos-la-era-de-la-boludez",
+    "title": "La era de la boludez",
+    "artist": "Divididos",
+    "releaseDate": "1993",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Divididos are an Argentine rock trio formed by Ricardo Mollo and Diego Arnedo after the death of their bandmate Luca Prodan in Sumo. La era de la boludez mixes hard rock with Argentine folk music. Its cover of the folk song \"El arriero\" became famous, and it is often called one of the best Argentine albums."
+  },
+  {
     "id": "mana-donde-jugaran-los-ninos",
     "title": "¿Dónde Jugarán los Niños?",
     "artist": "Maná",
@@ -29939,6 +30039,16 @@ window.DJ_ALBUMS = [
     "history": "Gloria Trevi is a singer from Monterrey, Mexico, famous in the early 90s for her wild hair, torn clothes and rebellious lyrics. Her second album includes \"Pelo suelto\", a song about freedom that became an anthem for young women. Her provocative image made her one of the most talked-about stars in Mexico."
   },
   {
+    "id": "maldita-vecindad-y-los-hijos-del-quinto-patio-el-circo",
+    "title": "El circo",
+    "artist": "Maldita Vecindad y los Hijos del Quinto Patio",
+    "releaseDate": "1991",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Maldita Vecindad are a band from Mexico City who mixed rock with ska, punk and Mexican music. El circo, about life in the city's poor neighborhoods, includes \"Pachuco\", about the zoot-suited Mexican-American youth of the 1940s. It was one of the most important albums of Mexican rock."
+  },
+  {
     "id": "juan-luis-guerra-y-440-bachata-rosa",
     "title": "Bachata Rosa",
     "artist": "Juan Luis Guerra y 440",
@@ -29967,6 +30077,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Héroes del Silencio were a rock band from Zaragoza, Spain, led by singer Enrique Bunbury. Senderos de Traición includes \"Entre Dos Tierras\" and \"Maldito Duende,\" and became a huge success in Spain, Latin America and Germany."
+  },
+  {
+    "id": "grupo-niche-cielo-de-tambores",
+    "title": "Cielo de tambores",
+    "artist": "Grupo Niche",
+    "releaseDate": "1990",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Grupo Niche are a salsa orchestra from Cali, Colombia, led by Jairo Varela. Cielo de tambores includes \"Una aventura\" and \"Cali pachanguero\", which became one of the most famous songs about the city of Cali. Their style helped make Cali known as the world capital of salsa."
   },
   {
     "id": "mano-negra-puta-s-fever",
@@ -30079,6 +30199,16 @@ window.DJ_ALBUMS = [
     "history": "Os Paralamas do Sucesso are a rock band from Rio de Janeiro led by Herbert Vianna. Selvagem? mixes rock with reggae, ska and Afro-Brazilian rhythms, and its lyrics focus on poverty and violence. Songs like \"Alagados\" made it a big success in Brazil and Argentina."
   },
   {
+    "id": "patricio-rey-y-sus-redonditos-de-ricota-oktubre",
+    "title": "Oktubre",
+    "artist": "Patricio Rey y sus Redonditos de Ricota",
+    "releaseDate": "1986",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Patricio Rey y sus Redonditos de Ricota, called Los Redondos, were an Argentine band led by singer Indio Solari and guitarist Skay Beilinson. They refused to work with major labels and released their own records. Oktubre, inspired by the Russian Revolution, is dark and political, and it is one of the most loved Argentine rock albums."
+  },
+  {
     "id": "hombres-g-hombres-g",
     "title": "Hombres G",
     "artist": "Hombres G",
@@ -30087,6 +30217,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Hombres G are a pop-rock band from Madrid. Their debut album includes \"Devuélveme a Mi Chica,\" famous for its chorus \"sufre mamón,\" and \"Venecia.\" Their fun, catchy songs made them one of the most popular Spanish bands of the 1980s."
+  },
+  {
+    "id": "virus-locura",
+    "title": "Locura",
+    "artist": "Virus",
+    "releaseDate": "1985",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Virus were an Argentine new wave band from La Plata led by singer Federico Moura. Locura is full of catchy synth-pop songs like \"Una luna de miel en la mano\" and \"Imágenes paganas\". Moura was one of the first public figures in Argentina to die of AIDS, in 1988."
   },
   {
     "id": "ruben-blades-y-seis-del-solar-buscando-america",
@@ -30567,6 +30707,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Trombonist Willie Colón was still a teenager when he recorded this album for Fania with singer Héctor Lavoe. Its cover shows the band dumping a body into a river, playing up their gangster image. Its rough, horn-heavy sound helped define New York salsa, and it was one of the duo's first big successes."
+  },
+  {
+    "id": "almendra-almendra",
+    "title": "Almendra",
+    "artist": "Almendra",
+    "releaseDate": "1969",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Almendra were an Argentine band led by Luis Alberto Spinetta, who was still a teenager. Their debut album mixes rock with jazz, tango and poetic lyrics in Spanish. Its song \"Muchacha (ojos de papel)\" became a classic, and the album is seen as a founding record of Argentine rock."
   },
   {
     "id": "various-artists-tropicalia-ou-panis-et-circencis",
