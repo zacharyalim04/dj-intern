@@ -5799,6 +5799,16 @@ window.DJ_ALBUMS = [
     "history": "Yoasobi are a Japanese duo of producer Ayase and singer Ikura. Each of their songs is based on a short story. The Book, their first album, includes \"Yoru ni Kakeru\", which became a huge streaming hit in Japan. Their fast, catchy music made them one of the most popular J-pop acts of the 2020s."
   },
   {
+    "id": "spellling-the-turning-wheel",
+    "title": "The Turning Wheel",
+    "artist": "Spellling",
+    "releaseDate": "2021",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Spellling is Chrystia Cabral, a singer and composer from Oakland, California. The Turning Wheel, released by Sacred Bones, is a huge, theatrical art pop album recorded with dozens of musicians, including strings and horns. Its mix of 1970s soul, prog and fantasy made it one of the most praised albums of 2021."
+  },
+  {
     "id": "bree-runway-2000and4eva",
     "title": "2000AND4EVA",
     "artist": "Bree Runway",
@@ -6159,6 +6169,16 @@ window.DJ_ALBUMS = [
     "history": "Ariana Grande made Thank U, Next in a rush of grief and change. In 2017 a bomb attack at her concert in Manchester killed 22 people; in 2018 her ex-boyfriend Mac Miller died and her engagement to Pete Davidson ended. She recorded the album quickly with close friends. The title track thanks her exes, and \"7 rings\" borrows \"My Favorite Things\" from The Sound of Music."
   },
   {
+    "id": "maggie-rogers-heard-it-in-a-past-life",
+    "title": "Heard It in a Past Life",
+    "artist": "Maggie Rogers",
+    "releaseDate": "2019",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Maggie Rogers is an American singer-songwriter from Maryland. She became famous when a video of Pharrell Williams reacting with amazement to her song \"Alaska\" in a class at New York University went viral. Her debut album mixes folk, pop and electronic dance music and reached number two in the US."
+  },
+  {
     "id": "sabrina-carpenter-singular-act-i",
     "title": "Singular: Act I",
     "artist": "Sabrina Carpenter",
@@ -6267,6 +6287,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "George Ezra is an English singer-songwriter from Hertford known for his deep, warm voice. Staying at Tamara's is named after a woman whose home he rented in Barcelona while writing. It reached number one in the UK and includes \"Paradise\" and \"Shotgun\", which also reached number one."
+  },
+  {
+    "id": "tove-styrke-sway",
+    "title": "Sway",
+    "artist": "Tove Styrke",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Tove Styrke is a Swedish pop singer from Umeå who first became known on the TV show Swedish Idol. Sway is a short, minimal and catchy pop album with bright synthesizers and quirky rhythms. Songs like \"Say My Name\" and \"Mistakes\" were praised by pop critics."
   },
   {
     "id": "charli-xcx-pop-2",
@@ -8769,6 +8799,26 @@ window.DJ_ALBUMS = [
     "history": "Modern Talking were a German pop duo of producer Dieter Bohlen and singer Thomas Anders. Their debut is full of sugary synth-pop with falsetto choruses. It includes \"You're My Heart, You're My Soul\", which became a huge hit across Europe, and made them one of Germany's best-selling acts."
   },
   {
+    "id": "strawberry-switchblade-strawberry-switchblade",
+    "title": "Strawberry Switchblade",
+    "artist": "Strawberry Switchblade",
+    "releaseDate": "1985",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Strawberry Switchblade were a duo from Glasgow of Jill Bryson and Rose McDowall, famous for their polka-dot dresses and bows. Their only album mixes sweet pop melodies with sad, dark lyrics. It includes \"Since Yesterday\", which became a hit in the UK and Japan."
+  },
+  {
+    "id": "scritti-politti-cupid-and-psyche-85",
+    "title": "Cupid & Psyche 85",
+    "artist": "Scritti Politti",
+    "releaseDate": "1985",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Scritti Politti began as a political post-punk band led by Green Gartside before turning to glossy pop. Cupid & Psyche 85 mixes sophisticated synth-pop, funk and R&B with very polished production and clever lyrics. It includes \"Wood Beez\" and \"Perfect Way\", which Miles Davis later covered."
+  },
+  {
     "id": "madonna-like-a-virgin",
     "title": "Like a Virgin",
     "artist": "Madonna",
@@ -9109,6 +9159,26 @@ window.DJ_ALBUMS = [
     "history": "Hiroshi Sato was a Japanese keyboardist, singer and producer who played on many city pop records. Awakening is smooth, polished city pop with synthesizers, funk grooves and jazzy chords, and features vocals by Wendy Matthews. It became a cult favorite when city pop was rediscovered online."
   },
   {
+    "id": "nina-hagen-nunsexmonkrock",
+    "title": "NunSexMonkRock",
+    "artist": "Nina Hagen",
+    "releaseDate": "1982",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nina Hagen is a German singer from East Berlin famous for her wild, operatic voice and outrageous style, often called the godmother of punk. NunSexMonkRock, her first album in English, mixes punk, funk, reggae and opera with lyrics about religion, aliens and motherhood. It is chaotic and fearless."
+  },
+  {
+    "id": "haircut-one-hundred-pelican-west",
+    "title": "Pelican West",
+    "artist": "Haircut One Hundred",
+    "releaseDate": "1982",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Haircut One Hundred were an English band from Beckenham led by singer Nick Heyward. Pelican West mixes pop with funk, Latin percussion and jangly guitars, and their preppy style made them teen idols. It includes \"Love Plus One\" and \"Favourite Shirts (Boy Meets Girl)\"."
+  },
+  {
     "id": "japan-tin-drum",
     "title": "Tin Drum",
     "artist": "Japan",
@@ -9207,6 +9277,46 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Franco Battiato was an Italian singer-songwriter from Sicily who began as an experimental musician. La voce del padrone mixes synth-pop with clever, philosophical lyrics. It includes \"Centro di gravità permanente\" and \"Cuccurucucù\", and was the first Italian album to sell over a million copies."
+  },
+  {
+    "id": "lizzy-mercier-descloux-mambo-nassau",
+    "title": "Mambo Nassau",
+    "artist": "Lizzy Mercier Descloux",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lizzy Mercier Descloux was a French singer and artist who was part of New York's no wave scene and signed to ZE Records. Mambo Nassau, recorded at Compass Point Studios in the Bahamas, mixes post-punk with funk, disco and African music. It is a cult classic of the early 1980s."
+  },
+  {
+    "id": "grace-jones-nightclubbing",
+    "title": "Nightclubbing",
+    "artist": "Grace Jones",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Grace Jones is a Jamaican singer, model and actress famous for her striking look. Nightclubbing, recorded in the Bahamas with the rhythm section Sly and Robbie, mixes reggae, funk and new wave. It includes \"Pull Up to the Bumper\" and \"I've Seen That Face Before (Libertango)\", and its cover photo by Jean-Paul Goude is iconic."
+  },
+  {
+    "id": "altered-images-happy-birthday",
+    "title": "Happy Birthday",
+    "artist": "Altered Images",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Altered Images were a band from Glasgow led by singer Clare Grogan, who was also an actress in the film Gregory's Girl. Their debut was produced by Steve Severin of Siouxsie and the Banshees. Its title track, a bouncy, joyful pop song, reached number two in the UK."
+  },
+  {
+    "id": "tom-tom-club-tom-tom-club",
+    "title": "Tom Tom Club",
+    "artist": "Tom Tom Club",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tom Tom Club were a side project of Tina Weymouth and Chris Frantz, the bassist and drummer of Talking Heads. Their debut, recorded in the Bahamas, mixes funk, rap and pop. It includes \"Genius of Love\", which was sampled by many hip-hop artists and in Mariah Carey's \"Fantasy\", and \"Wordy Rappinghood\"."
   },
   {
     "id": "miki-matsubara-pocket-park",
