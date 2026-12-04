@@ -21899,6 +21899,16 @@ window.DJ_ALBUMS = [
     "history": "Charles McPherson is an American alto saxophonist, raised in Detroit, who played for many years with Charles Mingus. Bebop Revisited! was his debut album as a leader, recorded for Prestige, with trumpeter Carmell Jones. As the title says, it brings back the sound of 1940s bebop, inspired by Charlie Parker."
   },
   {
+    "id": "chico-hamilton-man-from-two-worlds",
+    "title": "Man from Two Worlds",
+    "artist": "Chico Hamilton",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Chico Hamilton was an American jazz drummer from Los Angeles, a leader of West Coast jazz who discovered many young talents. Man from Two Worlds was recorded for Impulse! and features saxophonist Charles Lloyd, who also wrote much of the music. It mixes hard bop with Latin and modal ideas."
+  },
+  {
     "id": "charles-mingus-the-black-saint-and-the-sinner-lady",
     "title": "The Black Saint and the Sinner Lady",
     "artist": "Charles Mingus",
@@ -22087,16 +22097,6 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Paul Bley was a Canadian jazz pianist from Montreal who played with Ornette Coleman and Charles Mingus. Footloose!, a trio album with bassist Steve Swallow and drummer Pete LaRoca, features several tunes by Carla Bley. Its open, floating style influenced Keith Jarrett and other pianists."
-  },
-  {
-    "id": "chico-hamilton-man-from-two-worlds",
-    "title": "Man from Two Worlds",
-    "artist": "Chico Hamilton",
-    "releaseDate": "1964",
-    "genre": "Jazz",
-    "popularity": "underground",
-    "addedOn": "2026-12-04",
-    "history": "Chico Hamilton was an American jazz drummer from Los Angeles, a leader of West Coast jazz who discovered many young talents. Man from Two Worlds was recorded for Impulse! and features saxophonist Charles Lloyd, who also wrote much of the music. It mixes hard bop with Latin and modal ideas."
   },
   {
     "id": "bill-evans-trio-waltz-for-debby",
@@ -25039,6 +25039,16 @@ window.DJ_ALBUMS = [
     "history": "Clark is the alias of Chris Clark, an English electronic musician who signed to Warp Records while still young. Body Riddle mixes crunchy, broken drums with lush melodies and live instruments, sounding both rough and beautiful. Many fans consider it his best album and a high point of 2000s Warp."
   },
   {
+    "id": "trentem-ller-the-last-resort",
+    "title": "The Last Resort",
+    "artist": "Trentemøller",
+    "releaseDate": "2006",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Trentemøller is the alias of Anders Trentemøller, a Danish producer from Copenhagen who started out making minimal techno for clubs. The Last Resort was his debut album and is slower and darker, mixing soft beats, guitars, eerie melodies and cinematic moods. Critics praised it, and it became a favorite for late-night listening."
+  },
+  {
     "id": "pendulum-hold-your-colour",
     "title": "Hold Your Colour",
     "artist": "Pendulum",
@@ -25107,6 +25117,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ladytron are a band from Liverpool with singers Helen Marnie and Mira Aroyo. Witching Hour mixes cold synth-pop with noisy, shoegaze-style textures. Songs like \"Destroy Everything You Touch\" made it their best-known album, and it influenced many later electronic pop acts."
+  },
+  {
+    "id": "lindstr-m-and-prins-thomas-lindstr-m-and-prins-thomas",
+    "title": "Lindstrøm & Prins Thomas",
+    "artist": "Lindstrøm & Prins Thomas",
+    "releaseDate": "2005",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hans-Peter Lindstrøm and Prins Thomas are Norwegian producers from Oslo who led a style known as space disco. Their first album together mixes slow disco grooves with long, spacey jams, live bass and guitar, and 1970s krautrock and jazz-rock influences. It became a key record of the Scandinavian nu-disco scene."
   },
   {
     "id": "air-talkie-walkie",
@@ -25207,6 +25227,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bonobo is the alias of Simon Green, an English producer and multi-instrumentalist from Brighton. Dial 'M' for Monkey was his first album for the label Ninja Tune and mixes jazzy samples, live instruments and laid-back downtempo beats. Its gentle, warm grooves made it a favorite for late-night listening."
+  },
+  {
+    "id": "ulrich-schnauss-a-strangely-isolated-place",
+    "title": "A Strangely Isolated Place",
+    "artist": "Ulrich Schnauss",
+    "releaseDate": "2003",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ulrich Schnauss is a German electronic musician from Kiel, later based in Berlin and London. A Strangely Isolated Place mixes soft electronic beats with layers of hazy, glowing synths inspired by shoegaze bands like Slowdive. Its dreamy, nostalgic sound made it a cult favorite and an influence on chillwave."
+  },
+  {
+    "id": "manitoba-up-in-flames",
+    "title": "Up in Flames",
+    "artist": "Manitoba",
+    "releaseDate": "2003",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Manitoba was the first name used by Dan Snaith, a Canadian musician from Ontario who studied mathematics in London. Up in Flames mixes psychedelic pop, jazz drums, chimes and layered samples into a bright, joyful sound. Soon after, a lawsuit from a punk singer named Handsome Dick Manitoba led him to rename the project Caribou."
   },
   {
     "id": "moby-18",
@@ -25677,6 +25717,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Nitin Sawhney is an English musician and composer from Kent with Indian parents. Beyond Skin mixes flamenco guitar, Indian music, drum and bass, jazz and spoken word, and its lyrics explore identity and nuclear tests in India. It was nominated for the Mercury Prize."
+  },
+  {
+    "id": "leftfield-rhythm-and-stealth",
+    "title": "Rhythm and Stealth",
+    "artist": "Leftfield",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Leftfield were an English electronic duo from London, made up of Neil Barnes and Paul Daley. Rhythm and Stealth was their second album, darker and heavier than their debut. It includes \"Phat Planet\", used in a famous Guinness television advert with surfers and white horses, and \"Afrika Shox\" with Afrika Bambaataa."
   },
   {
     "id": "fatboy-slim-you-ve-come-a-long-way-baby",
@@ -26469,6 +26519,16 @@ window.DJ_ALBUMS = [
     "history": "2 Unlimited were a Belgian-Dutch Eurodance group with rapper Ray Slijngaard and singer Anita Doth, created by two Belgian producers. Their debut Get Ready! includes \"Get Ready for This\", which became a famous sports-arena anthem, and \"Twilight Zone\"."
   },
   {
+    "id": "the-irresistible-force-flying-high",
+    "title": "Flying High",
+    "artist": "The Irresistible Force",
+    "releaseDate": "1992",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Irresistible Force is the alias of Mixmaster Morris, an English DJ famous for his ambient chill-out room sets in the early 1990s. Flying High was his debut album and mixes soft beats, floating synths and dreamy samples. It became a key record of the ambient house scene that grew around rave culture."
+  },
+  {
     "id": "massive-attack-blue-lines",
     "title": "Blue Lines",
     "artist": "Massive Attack",
@@ -27207,6 +27267,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kraftwerk are a German electronic band from Düsseldorf founded by Ralf Hütter and Florian Schneider. Ralf und Florian was their third album, made mostly by the two of them, and mixes gentle flute, organ and early drum machines. It points toward the fully electronic pop sound they would create on Autobahn the following year."
+  },
+  {
+    "id": "conrad-schnitzler-rot",
+    "title": "Rot",
+    "artist": "Conrad Schnitzler",
+    "releaseDate": "1973",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Conrad Schnitzler was a German electronic musician from Berlin who was an early member of Tangerine Dream and Kluster. Rot, which means red, was his first solo album and is made of two long pieces of raw, harsh and strange synthesizer sounds. It influenced many later experimental and electronic musicians."
   },
   {
     "id": "tonto-s-expanding-head-band-zero-time",
