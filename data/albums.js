@@ -9129,6 +9129,16 @@ window.DJ_ALBUMS = [
     "history": "Eiichi Ohtaki was a Japanese singer, songwriter and producer who was a member of the band Happy End. A Long Vacation mixes Phil Spector's wall of sound with American oldies and Japanese pop, and its cover shows a painting by Hiroshi Nagai. It became one of the most loved albums in Japanese pop history."
   },
   {
+    "id": "franco-battiato-la-voce-del-padrone",
+    "title": "La voce del padrone",
+    "artist": "Franco Battiato",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Franco Battiato was an Italian singer-songwriter from Sicily who began as an experimental musician. La voce del padrone mixes synth-pop with clever, philosophical lyrics. It includes \"Centro di gravità permanente\" and \"Cuccurucucù\", and was the first Italian album to sell over a million copies."
+  },
+  {
     "id": "miki-matsubara-pocket-park",
     "title": "Pocket Park",
     "artist": "Miki Matsubara",
@@ -9239,6 +9249,16 @@ window.DJ_ALBUMS = [
     "history": "Akiko Yano is a Japanese singer and pianist who later worked with Yellow Magic Orchestra. Her debut Japanese Girl mixes Japanese folk melodies with pop, jazz and funk. Half of it was recorded in Los Angeles with members of the American band Little Feat."
   },
   {
+    "id": "10cc-the-original-soundtrack",
+    "title": "The Original Soundtrack",
+    "artist": "10cc",
+    "releaseDate": "1975",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "10cc were an English band from Stockport, near Manchester, who built their own studio, Strawberry Studios. The Original Soundtrack includes \"I'm Not in Love\", famous for its dreamy background of dozens of layered voices on tape loops, and \"Life Is a Minestrone\". It was a big hit in Britain and the US."
+  },
+  {
     "id": "sparks-kimono-my-house",
     "title": "Kimono My House",
     "artist": "Sparks",
@@ -9257,6 +9277,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Linda Ronstadt was a singer from Tucson, Arizona, who mixed rock, pop and country. Heart Like a Wheel, produced by Peter Asher, made her a superstar. It includes \"You're No Good\", which topped the US chart, and \"When Will I Be Loved\". She became one of the best-selling female singers of the 1970s."
+  },
+  {
+    "id": "lucio-battisti-anima-latina",
+    "title": "Anima latina",
+    "artist": "Lucio Battisti",
+    "releaseDate": "1974",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lucio Battisti was an Italian singer-songwriter and one of Italy's most loved pop stars, writing with lyricist Mogol. After a trip to South America, he made Anima latina, which mixes Italian pop with Latin American rhythms, progressive rock and experimental production. It is considered one of his masterpieces."
   },
   {
     "id": "elton-john-goodbye-yellow-brick-road",
@@ -9329,6 +9359,36 @@ window.DJ_ALBUMS = [
     "history": "Carly Simon is a singer-songwriter from New York. No Secrets, produced by Richard Perry, includes \"You're So Vain\", a sharp song about a self-obsessed ex-lover. People have argued for decades about who it is about, and Mick Jagger sings backing vocals. The single and the album both reached number one in the US."
   },
   {
+    "id": "bette-midler-the-divine-miss-m",
+    "title": "The Divine Miss M",
+    "artist": "Bette Midler",
+    "releaseDate": "1972",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bette Midler is an American singer and actress from Hawaii who first became famous singing at a gay bathhouse in New York, with Barry Manilow on piano. The Divine Miss M mixes old-fashioned show tunes, girl-group songs and camp humor. It includes \"Boogie Woogie Bugle Boy\" and won her the Grammy for Best New Artist."
+  },
+  {
+    "id": "randy-newman-sail-away",
+    "title": "Sail Away",
+    "artist": "Randy Newman",
+    "releaseDate": "1972",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Randy Newman is an American singer-songwriter and composer from Los Angeles known for his satire. Sail Away includes its title track, sung by a slave trader tempting Africans to come to America, and \"Political Science\". It also includes \"You Can Leave Your Hat On\", later a hit for Joe Cocker."
+  },
+  {
+    "id": "neil-diamond-hot-august-night",
+    "title": "Hot August Night",
+    "artist": "Neil Diamond",
+    "releaseDate": "1972",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Neil Diamond is an American singer-songwriter from Brooklyn who wrote hits for the Monkees before becoming a star himself. Hot August Night is a live double album recorded at the Greek Theatre in Los Angeles. It includes \"Sweet Caroline\" and \"Cracklin' Rosie\", and became one of his best-selling records."
+  },
+  {
     "id": "serge-gainsbourg-histoire-de-melody-nelson",
     "title": "Histoire de Melody Nelson",
     "artist": "Serge Gainsbourg",
@@ -9377,6 +9437,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Françoise Hardy became a star in France at 18 with her shy, melancholy pop songs, and Mick Jagger and Bob Dylan were admirers. La question, made with Brazilian guitarist and composer Tuca, is a quiet, intimate album built on acoustic guitar, strings and her soft voice. It sold modestly but is now considered her masterpiece."
+  },
+  {
+    "id": "dory-previn-mythical-kings-and-iguanas",
+    "title": "Mythical Kings and Iguanas",
+    "artist": "Dory Previn",
+    "releaseDate": "1971",
+    "genre": "Pop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dory Previn was an American songwriter who wrote lyrics for films with her husband, composer André Previn. After he left her and she had a breakdown, she began writing honest, witty and dark songs about her own life. Mythical Kings and Iguanas is a cult classic of confessional singer-songwriter pop."
+  },
+  {
+    "id": "gilbert-o-sullivan-himself",
+    "title": "Himself",
+    "artist": "Gilbert O'Sullivan",
+    "releaseDate": "1971",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gilbert O'Sullivan is an Irish singer-songwriter and pianist who first became known for his odd look, with a bowl haircut, short trousers and a cap. His debut Himself is full of witty, melodic piano pop songs. It includes \"Nothing Rhymed\", and soon after he had a worldwide hit with \"Alone Again (Naturally)\"."
+  },
+  {
+    "id": "michel-polnareff-polnareff-s",
+    "title": "Polnareff's",
+    "artist": "Michel Polnareff",
+    "releaseDate": "1971",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Michel Polnareff is a French singer, pianist and composer, trained in classical music, famous for his white glasses. Polnareff's mixes French pop with orchestral arrangements, rock and classical piano. He was one of the most inventive French pop stars of the late 1960s and 1970s."
   },
   {
     "id": "emitt-rhodes-emitt-rhodes",
@@ -9467,6 +9557,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Van Dyke Parks is an American composer and arranger who wrote lyrics for the Beach Boys' unfinished album Smile. Song Cycle, his first album, mixes American folk songs, show tunes and orchestral music with dense studio effects. It cost a lot to make and sold poorly, but is now seen as a masterpiece of baroque pop."
+  },
+  {
+    "id": "laura-nyro-eli-and-the-thirteenth-confession",
+    "title": "Eli and the Thirteenth Confession",
+    "artist": "Laura Nyro",
+    "releaseDate": "1968",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Laura Nyro was an American singer-songwriter and pianist from the Bronx who mixed pop, soul, jazz and Broadway. Eli and the Thirteenth Confession is a passionate song cycle about growing up and love. Other artists had hits with her songs, including the 5th Dimension's \"Stoned Soul Picnic\" and Three Dog Night's \"Eli's Coming\"."
   },
   {
     "id": "the-free-design-kites-are-fun",
@@ -9587,6 +9687,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Roy Orbison was an American singer from Texas famous for his dark sunglasses and his huge, operatic voice. In Dreams includes its dreamlike title track, which builds through many sections without repeating a chorus, and \"Blue Bayou\". His dramatic ballads influenced Bruce Springsteen and many others."
+  },
+  {
+    "id": "barbra-streisand-the-barbra-streisand-album",
+    "title": "The Barbra Streisand Album",
+    "artist": "Barbra Streisand",
+    "releaseDate": "1963",
+    "genre": "Pop",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Barbra Streisand is an American singer and actress from Brooklyn. Her debut album, released when she was 20, is full of show tunes and standards sung with dramatic emotion. It won the Grammy for Album of the Year and launched one of the longest and most successful careers in pop."
   },
   {
     "id": "clipse-let-god-sort-em-out",
