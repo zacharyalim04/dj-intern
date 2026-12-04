@@ -989,6 +989,16 @@ window.DJ_ALBUMS = [
     "history": "The White Stripes were an American rock duo from Detroit made up of Jack White and Meg White. De Stijl, named after a Dutch art movement, was recorded in Jack's living room and mixes raw blues, garage rock and simple pop. It includes \"Hello Operator\" and \"Apple Blossom\" and was dedicated to the blues musician Blind Willie McTell."
   },
   {
+    "id": "u2-all-that-you-can-t-leave-behind",
+    "title": "All That You Can't Leave Behind",
+    "artist": "U2",
+    "releaseDate": "2000",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "U2 are an Irish rock band from Dublin. All That You Can't Leave Behind returned to a simpler rock sound after their experimental 1990s albums, produced again by Brian Eno and Daniel Lanois. It includes \"Beautiful Day\", \"Elevation\" and \"Walk On\", and won several Grammys."
+  },
+  {
     "id": "red-hot-chili-peppers-californication",
     "title": "Californication",
     "artist": "Red Hot Chili Peppers",
@@ -1589,6 +1599,16 @@ window.DJ_ALBUMS = [
     "history": "Pearl Jam are an American rock band from Seattle led by singer Eddie Vedder. Vitalogy, their third album, was released first on vinyl and was made during their fight with Ticketmaster over concert prices. It mixes punk, ballads and strange experiments, and includes \"Better Man\" and \"Corduroy\"."
   },
   {
+    "id": "pink-floyd-the-division-bell",
+    "title": "The Division Bell",
+    "artist": "Pink Floyd",
+    "releaseDate": "1994",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Pink Floyd were an English rock band from London. The Division Bell was the second album by the band without Roger Waters, led by guitarist David Gilmour. Its lyrics, many co-written by Gilmour's wife Polly Samson, are about communication, and it includes \"High Hopes\" and \"Keep Talking\" with a voice from Stephen Hawking."
+  },
+  {
     "id": "pearl-jam-vs",
     "title": "Vs.",
     "artist": "Pearl Jam",
@@ -2029,6 +2049,16 @@ window.DJ_ALBUMS = [
     "history": "Spacemen 3 were an English band from Rugby, led by Peter Kember, known as Sonic Boom, and Jason Pierce, who later formed Spiritualized. They built songs from one or two chords, drones and tremolo guitar. Playing with Fire mixes soft, hymn-like songs with loud, hypnotic tracks like \"Revolution\"."
   },
   {
+    "id": "the-rolling-stones-steel-wheels",
+    "title": "Steel Wheels",
+    "artist": "The Rolling Stones",
+    "releaseDate": "1989",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Rolling Stones are an English rock band from London. Steel Wheels was made after Mick Jagger and Keith Richards repaired their friendship following a period of public arguments. It launched a huge world tour and includes \"Mixed Emotions\" and \"Rock and a Hard Place\"."
+  },
+  {
     "id": "mudhoney-superfuzz-bigmuff",
     "title": "Superfuzz Bigmuff",
     "artist": "Mudhoney",
@@ -2187,6 +2217,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Butthole Surfers were a band from San Antonio, Texas, famous for their wild, chaotic live shows. Locust Abortion Technician mixes psychedelic rock, noise and punk with strange sound effects and distorted vocals. Its track \"Sweat Loaf\" begins with a parody of Black Sabbath's \"Sweet Leaf\"."
+  },
+  {
+    "id": "bruce-springsteen-tunnel-of-love",
+    "title": "Tunnel of Love",
+    "artist": "Bruce Springsteen",
+    "releaseDate": "1987",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bruce Springsteen is an American rock singer and songwriter from New Jersey. Tunnel of Love is a quieter, more personal album about love, doubt and marriage, made mostly without the E Street Band. It includes \"Brilliant Disguise\" and \"Tougher Than the Rest\" and reached number one in America and the UK."
   },
   {
     "id": "bon-jovi-slippery-when-wet",
@@ -2507,6 +2547,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "U2 are an Irish rock band from Dublin led by singer Bono and guitarist the Edge. War, their third album, is more political and aggressive than their earlier records. It includes \"Sunday Bloody Sunday\" and \"New Year's Day\" and became their first number-one album in the UK."
+  },
+  {
+    "id": "david-bowie-let-s-dance",
+    "title": "Let's Dance",
+    "artist": "David Bowie",
+    "releaseDate": "1983",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "David Bowie was an English singer and songwriter from London. Let's Dance was co-produced by Nile Rodgers of Chic and features blues guitarist Stevie Ray Vaughan. Its dance-pop sound became the best-selling album of his career, with hits like \"Let's Dance\", \"China Girl\" and \"Modern Love\"."
   },
   {
     "id": "mission-of-burma-vs",
@@ -3067,6 +3117,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Rush were a Canadian rock band from Toronto made up of Geddy Lee, Alex Lifeson and Neil Peart. Permanent Waves moved them from long progressive epics toward shorter, more radio-friendly songs. It includes \"The Spirit of Radio\" and \"Freewill\" and was their first top-five album in America."
+  },
+  {
+    "id": "dire-straits-making-movies",
+    "title": "Making Movies",
+    "artist": "Dire Straits",
+    "releaseDate": "1980",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dire Straits were an English rock band from London led by Mark Knopfler. Making Movies has longer, more dramatic songs, with keyboards played by Roy Bittan of Bruce Springsteen's E Street Band. It includes \"Romeo and Juliet\", \"Tunnel of Love\" and \"Skateaway\"."
   },
   {
     "id": "the-clash-london-calling",
@@ -3889,6 +3949,16 @@ window.DJ_ALBUMS = [
     "history": "Mink DeVille were an American rock band from San Francisco who moved to New York and played at the punk club CBGB. Led by singer Willy DeVille, they mixed rock with soul, doo-wop and Latin music. Cabretta, produced by Jack Nitzsche, includes \"Spanish Stroll\", which became a hit in Britain."
   },
   {
+    "id": "ac-dc-let-there-be-rock",
+    "title": "Let There Be Rock",
+    "artist": "AC/DC",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "AC/DC are an Australian rock band formed in Sydney by brothers Malcolm and Angus Young. Let There Be Rock has a raw, loud sound with long guitar solos from Angus. It includes \"Whole Lotta Rosie\" and the title song, which tells a funny version of how rock and roll was born."
+  },
+  {
     "id": "eagles-hotel-california",
     "title": "Hotel California",
     "artist": "Eagles",
@@ -4079,6 +4149,16 @@ window.DJ_ALBUMS = [
     "history": "The Rolling Stones are an English rock band from London. Black and Blue was recorded partly while the band tried out guitarists to replace Mick Taylor, and Ronnie Wood eventually joined. It mixes rock with reggae, funk and soul, and includes the ballad \"Fool to Cry\" and \"Hot Stuff\"."
   },
   {
+    "id": "queen-a-day-at-the-races",
+    "title": "A Day at the Races",
+    "artist": "Queen",
+    "releaseDate": "1976",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Queen were an English rock band from London with Freddie Mercury, Brian May, Roger Taylor and John Deacon. A Day at the Races is a companion to A Night at the Opera, both named after Marx Brothers films. It includes \"Somebody to Love\", with gospel-style vocal harmonies, and \"Tie Your Mother Down\"."
+  },
+  {
     "id": "patti-smith-horses",
     "title": "Horses",
     "artist": "Patti Smith",
@@ -4217,6 +4297,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Neil Young is a Canadian singer-songwriter known for both gentle folk songs and loud rock. Tonight's the Night is a dark, raw album about the drug deaths of roadie Bruce Berry and Crazy Horse guitarist Danny Whitten. It was recorded in 1973 but held back for two years because of its gloomy mood."
+  },
+  {
+    "id": "the-who-the-who-by-numbers",
+    "title": "The Who by Numbers",
+    "artist": "The Who",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Who are an English rock band from London led by Pete Townshend and Roger Daltrey. The Who by Numbers is a personal, sad album with songs about Townshend's doubts and drinking. It includes \"Squeeze Box\", a hit single, and \"However Much I Booze\"; its cover is a dot-to-dot drawing by bassist John Entwistle."
+  },
+  {
+    "id": "david-bowie-young-americans",
+    "title": "Young Americans",
+    "artist": "David Bowie",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "David Bowie was an English singer and songwriter from London. Young Americans moved him from glam rock to soul music, recorded mostly in Philadelphia with singer Luther Vandross on backing vocals. It includes \"Fame\", written with John Lennon, which became his first number-one hit in America."
+  },
+  {
+    "id": "fleetwood-mac-fleetwood-mac",
+    "title": "Fleetwood Mac",
+    "artist": "Fleetwood Mac",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Fleetwood Mac are a British-American rock band. This self-titled album was the first with Lindsey Buckingham and Stevie Nicks, who changed their sound into soft, catchy pop rock. It includes \"Rhiannon\", \"Landslide\" and \"Over My Head\" and reached number one in America."
   },
   {
     "id": "queen-sheer-heart-attack",
@@ -4587,6 +4697,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "David Bowie was an English singer and songwriter from London who constantly changed his style and image. Aladdin Sane was written mostly while touring America and was his first number-one album in the UK. Its famous cover shows him with a lightning bolt across his face, and it includes \"The Jean Genie\" and \"Drive-In Saturday\"."
+  },
+  {
+    "id": "the-rolling-stones-goats-head-soup",
+    "title": "Goats Head Soup",
+    "artist": "The Rolling Stones",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Rolling Stones are an English rock band from London. Goats Head Soup was mostly recorded in Kingston, Jamaica, and has a darker, more relaxed mood than their previous albums. It includes the ballad \"Angie\", a number-one hit in America, and \"Doo Doo Doo Doo Doo (Heartbreaker)\"."
   },
   {
     "id": "lou-reed-transformer",
@@ -4997,6 +5117,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Pink Fairies were an English rock band from London's Ladbroke Grove underground scene, known for playing free concerts and their close ties to Hawkwind. Never Never Land was their debut album and mixes heavy, druggy psychedelic rock with long jams and proto-punk energy. It later influenced punk and space rock bands."
+  },
+  {
+    "id": "the-kinks-muswell-hillbillies",
+    "title": "Muswell Hillbillies",
+    "artist": "The Kinks",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Kinks were an English rock band from London led by Ray Davies. Muswell Hillbillies is named after the area of north London where the Davies brothers grew up. It mixes rock with country, blues and music-hall styles, telling stories about working-class families pushed out of their old neighborhoods."
   },
   {
     "id": "led-zeppelin-led-zeppelin-iii",
