@@ -60729,6 +60729,16 @@ window.DJ_ALBUMS = [
     "history": "Plan B are a Puerto Rican reggaeton duo made up of cousins Chencho Corleone and Maldy. House of Pleasure is full of romantic and sensual reggaeton songs. It includes \"Es un Secreto\" and helped make the duo one of the most popular acts in the genre."
   },
   {
+    "id": "chino-and-nacho-mi-nina-bonita",
+    "title": "Mi Niña Bonita",
+    "artist": "Chino & Nacho",
+    "releaseDate": "2010",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chino & Nacho were a Venezuelan pop duo, Jesús Alberto Miranda and Miguel Ignacio Mendoza. Mi Niña Bonita mixes Latin pop with merengue, reggaeton and tropical rhythms. Its title song became a big hit across Latin America and won a Latin Grammy Award."
+  },
+  {
     "id": "ana-tijoux-1977",
     "title": "1977",
     "artist": "Ana Tijoux",
@@ -61169,6 +61179,16 @@ window.DJ_ALBUMS = [
     "history": "El Canto del Loco were a Spanish pop-rock band from Madrid led by singer Dani Martín. Zapatillas has catchy, upbeat songs about youth, love and friendship. It was one of the best-selling albums in Spain in its year and made them one of the most popular Spanish bands of the 2000s."
   },
   {
+    "id": "thalia-el-sexto-sentido",
+    "title": "El Sexto Sentido",
+    "artist": "Thalía",
+    "releaseDate": "2005",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Thalía is a Mexican singer and actor from Mexico City, famous for starring in telenovelas. El Sexto Sentido mixes Latin pop ballads with dance songs. It includes \"Amar Sin Ser Amada\", a dramatic ballad about loving someone who does not love you back."
+  },
+  {
     "id": "rbd-rebelde",
     "title": "Rebelde",
     "artist": "RBD",
@@ -61247,6 +61267,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Los Lonely Boys are an American rock band from San Angelo, Texas, made up of three brothers, Henry, Jojo and Ringo Garza. Their self-titled debut album mixes rock, blues, country and Tejano music they call \"Texican rock and roll\". It includes \"Heaven\", which won a Grammy."
+  },
+  {
+    "id": "juan-luis-guerra-para-ti",
+    "title": "Para Ti",
+    "artist": "Juan Luis Guerra",
+    "releaseDate": "2004",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Juan Luis Guerra is a singer and songwriter from the Dominican Republic famous for merengue and bachata. Para Ti is a Christian album that mixes his faith with merengue, bachata and pop. It won two Grammy Awards and was a big success on both Latin and gospel charts."
   },
   {
     "id": "julieta-venegas-si",
@@ -61357,6 +61387,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Kinky are a Mexican electronic rock band from Monterrey. Atlas, their second album, mixes rock, electronic beats, cumbia and norteño accordion. Their energetic live shows and danceable fusion helped make Monterrey known for creative alternative music."
+  },
+  {
+    "id": "belinda-belinda",
+    "title": "Belinda",
+    "artist": "Belinda",
+    "releaseDate": "2003",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Belinda is a Spanish-Mexican singer and actor born in Madrid and raised in Mexico, who became famous as a child star in telenovelas. Her debut album has bright Latin pop. It includes \"Ángel\" and \"Boba Niña Nice\", and it made her a teenage pop star."
   },
   {
     "id": "juanes-un-dia-normal",
@@ -61497,6 +61537,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Bersuit Vergarabat are an Argentine rock band from Buenos Aires known for mixing rock with tango, murga, cumbia and folk. De la Cabeza is a live album recorded at a time of deep economic crisis in Argentina. Its playful, angry songs about politics and society made it a huge success."
+  },
+  {
+    "id": "paulina-rubio-border-girl",
+    "title": "Border Girl",
+    "artist": "Paulina Rubio",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paulina Rubio is a Mexican singer and actor from Mexico City, known as the Golden Girl of Latin pop. Border Girl was her first album mostly in English, aimed at the American market. It includes \"Don't Say Goodbye\" and mixes pop with Latin rhythms."
   },
   {
     "id": "celia-cruz-la-negra-tiene-tumbao",
@@ -61847,6 +61897,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jaguares were a Mexican rock band led by Saúl Hernández, formerly the singer of Caifanes. Bajo el Azul de Tu Misterio mixes rock with dark, poetic lyrics and Mexican influences. It helped keep Hernández one of the leading voices of Mexican rock."
+  },
+  {
+    "id": "ruben-blades-tiempos",
+    "title": "Tiempos",
+    "artist": "Rubén Blades",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rubén Blades is a Panamanian singer, songwriter, actor and politician famous for socially aware salsa. Tiempos moves beyond salsa, mixing Latin folk, jazz and classical music with the Costa Rican group Editus. It won a Grammy Award."
   },
   {
     "id": "shakira-donde-estan-los-ladrones",
@@ -62529,6 +62589,16 @@ window.DJ_ALBUMS = [
     "history": "La India is a Puerto Rican-American singer from New York known as the Princess of Salsa. Dicen Que Soy was produced by Sergio George and mixes salsa with strong, emotional lyrics. It includes \"Ese Hombre\", and it made her one of the leading women in salsa."
   },
   {
+    "id": "gloria-trevi-mas-turbada-que-nunca",
+    "title": "Más Turbada Que Nunca",
+    "artist": "Gloria Trevi",
+    "releaseDate": "1994",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gloria Trevi is a Mexican singer and songwriter from Monterrey, famous in the early 1990s for her wild hair, rebellious attitude and bold lyrics. Más Turbada Que Nunca mixes pop and rock with humor and defiance. She was one of the most popular and controversial Mexican stars of her time."
+  },
+  {
     "id": "gloria-estefan-mi-tierra",
     "title": "Mi Tierra",
     "artist": "Gloria Estefan",
@@ -62647,6 +62717,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Fobia are a Mexican rock band from Mexico City led by singer Leonardo de Lozanne. Leche, their third album, has playful, quirky pop-rock with surreal lyrics. It helped make them one of the leading bands of the rock en español movement in Mexico in the 1990s."
+  },
+  {
+    "id": "ricardo-arjona-animal-nocturno",
+    "title": "Animal Nocturno",
+    "artist": "Ricardo Arjona",
+    "releaseDate": "1993",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ricardo Arjona is a Guatemalan singer and songwriter known for poetic, storytelling lyrics. Animal Nocturno was his breakthrough album across Latin America. It includes \"Señora de las Cuatro Décadas\", a tender song praising an older woman, and helped make him one of the leading Latin songwriters."
   },
   {
     "id": "mana-donde-jugaran-los-ninos",
@@ -62857,6 +62937,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Alejandro Sanz is a Spanish singer and songwriter from Madrid. Viviendo Deprisa was his first major album, and it became a huge success in Spain. Its romantic pop ballads, written by Sanz himself, launched a career that made him one of the most important Latin artists of his generation."
+  },
+  {
+    "id": "magneto-vuela-vuela",
+    "title": "Vuela, Vuela",
+    "artist": "Magneto",
+    "releaseDate": "1991",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Magneto were a Mexican boy band known for their coordinated dancing and bright pop. Vuela, Vuela includes its title song, a Spanish version of the French hit \"Voyage, Voyage\" by Desireless. It became one of the biggest Latin pop songs of the early 1990s."
   },
   {
     "id": "juan-luis-guerra-y-440-bachata-rosa",
@@ -63487,6 +63577,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "El Tri are a Mexican rock band from Mexico City led by singer Alex Lora, who earlier led the band Three Souls in My Mind. Simplemente was their first album under the name El Tri. Their raw blues-rock songs about the struggles of ordinary people made them legends of Mexican rock."
+  },
+  {
+    "id": "menudo-reaching-out",
+    "title": "Reaching Out",
+    "artist": "Menudo",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Menudo were a Puerto Rican boy band famous for replacing members when they turned sixteen. Reaching Out was their first album in English, aimed at fans in America. At the time the group was hugely popular across Latin America, and Ricky Martin later became one of its members."
   },
   {
     "id": "charly-garcia-clics-modernos",
