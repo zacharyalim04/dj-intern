@@ -2159,6 +2159,16 @@ window.DJ_ALBUMS = [
     "history": "The Outfield were an English rock band from London who were much more popular in the US than at home. Their debut Play Deep sold millions in America. It includes \"Your Love\", with its famous opening line \"Josie's on a vacation far away\", which became a classic of 1980s rock radio."
   },
   {
+    "id": "naked-raygun-throb-throb",
+    "title": "Throb Throb",
+    "artist": "Naked Raygun",
+    "releaseDate": "1985",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Naked Raygun were a punk band from Chicago known for their big, chanted \"whoa-oh\" choruses. Throb Throb, released on Homestead Records, mixes fast punk with post-punk guitars and catchy melodies. Songs like \"Rat Patrol\" made them heroes of the Chicago punk scene and influenced later pop punk bands."
+  },
+  {
     "id": "the-replacements-let-it-be",
     "title": "Let It Be",
     "artist": "The Replacements",
@@ -2389,6 +2399,16 @@ window.DJ_ALBUMS = [
     "history": "Asia were an English supergroup of singer and bassist John Wetton, guitarist Steve Howe of Yes, keyboardist Geoff Downes of the Buggles and drummer Carl Palmer. Their debut mixes progressive rock skill with short, catchy songs. It includes \"Heat of the Moment\" and was the best-selling album of 1982 in the US."
   },
   {
+    "id": "the-dream-syndicate-the-days-of-wine-and-roses",
+    "title": "The Days of Wine and Roses",
+    "artist": "The Dream Syndicate",
+    "releaseDate": "1982",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Dream Syndicate were a band from Los Angeles led by Steve Wynn, part of the Paisley Underground scene of 1960s-inspired bands. Their debut mixes the noisy guitars of the Velvet Underground with Crazy Horse-style jams and dark lyrics. It is a cult classic of 1980s American rock."
+  },
+  {
     "id": "journey-escape",
     "title": "Escape",
     "artist": "Journey",
@@ -2527,6 +2547,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Billy Squier is an American rock singer and guitarist from Massachusetts. Don't Say No mixes hard rock riffs with catchy pop hooks and sold millions. Its songs \"The Stroke\" and \"Lonely Is the Night\" became radio favorites, and its drums on \"The Big Beat\" were sampled by many rap producers."
+  },
+  {
+    "id": "the-flesh-eaters-a-minute-to-pray-a-second-to-die",
+    "title": "A Minute to Pray, a Second to Die",
+    "artist": "The Flesh Eaters",
+    "releaseDate": "1981",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Flesh Eaters were a band from Los Angeles led by singer and poet Chris D. On A Minute to Pray, a Second to Die he was backed by members of X and The Blasters, including John Doe and Dave Alvin. It mixes punk, rockabilly and swampy blues with horror-movie lyrics."
   },
   {
     "id": "talking-heads-remain-in-light",
@@ -3019,6 +3049,26 @@ window.DJ_ALBUMS = [
     "history": "The Jam were a trio from Woking, England, led by Paul Weller. All Mod Cons mixes punk energy with 60s mod influences like the Kinks and the Who. Songs like \"Down in the Tube Station at Midnight\", about a violent attack, made it their breakthrough."
   },
   {
+    "id": "the-only-ones-the-only-ones",
+    "title": "The Only Ones",
+    "artist": "The Only Ones",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Only Ones were an English band from London led by singer and songwriter Peter Perrett, known for his drawling voice. Their debut mixes punk energy with more melodic rock and pop. It includes \"Another Girl, Another Planet\", which became one of the most loved songs of the punk era."
+  },
+  {
+    "id": "magazine-real-life",
+    "title": "Real Life",
+    "artist": "Magazine",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Magazine were an English band from Manchester formed by singer Howard Devoto after he left the Buzzcocks. Real Life mixes punk with keyboards, dramatic songs and clever lyrics, and helped create post-punk. It includes \"Shot by Both Sides\", and bassist Barry Adamson later became a film composer."
+  },
+  {
     "id": "queen-news-of-the-world",
     "title": "News of the World",
     "artist": "Queen",
@@ -3217,6 +3267,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "UFO are an English hard rock band from London whose guitarist at the time was Michael Schenker from Germany. Lights Out mixes hard rock riffs with melodic songs and strings. Its title track and \"Too Hot to Handle\" made it one of their best albums and an influence on heavy metal."
+  },
+  {
+    "id": "radio-birdman-radios-appear",
+    "title": "Radios Appear",
+    "artist": "Radio Birdman",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Radio Birdman were a band from Sydney, Australia, led by American guitarist Deniz Tek and singer Rob Younger. Radios Appear is fast, loud rock inspired by the Stooges and MC5, with surf guitar touches. It was a foundation of Australian punk and underground rock."
   },
   {
     "id": "eagles-hotel-california",
@@ -3467,6 +3527,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Foghat are an English rock band formed by former members of the blues band Savoy Brown, who became more popular in the US than at home. Fool for the City mixes boogie rock with blues. It includes \"Slow Ride\", a long, driving song that became a classic of rock radio."
+  },
+  {
+    "id": "the-dictators-go-girl-crazy",
+    "title": "Go Girl Crazy!",
+    "artist": "The Dictators",
+    "releaseDate": "1975",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Dictators were a band from New York led by Handsome Dick Manitoba and songwriter Andy Shernoff. Go Girl Crazy! mixes loud rock and roll with jokes about junk food, wrestling and TV, and covers of \"I Got You Babe\" and \"California Sun\". It sold poorly but is now seen as one of the first punk albums."
   },
   {
     "id": "queen-sheer-heart-attack",
