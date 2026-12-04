@@ -21329,6 +21329,16 @@ window.DJ_ALBUMS = [
     "history": "Avatar are a band from Gothenburg, Sweden, whose singer Johannes Eckerström performs in clown makeup. Hail the Apocalypse mixes groove metal with theatrical, circus-like showmanship. Their live shows are known for being wild and full of costumes."
   },
   {
+    "id": "behemoth-the-satanist",
+    "title": "The Satanist",
+    "artist": "Behemoth",
+    "releaseDate": "2014",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Behemoth are a Polish band led by Adam \"Nergal\" Darski. The Satanist was their first album after Nergal recovered from leukemia, with a bone marrow transplant. It is slower and more atmospheric than earlier albums, with horns and grand, dark arrangements, and it was widely praised as their best work."
+  },
+  {
     "id": "avenged-sevenfold-hail-to-the-king",
     "title": "Hail to the King",
     "artist": "Avenged Sevenfold",
@@ -21499,6 +21509,16 @@ window.DJ_ALBUMS = [
     "history": "Sabaton are a Swedish power metal band whose songs are about historical battles and wars. The Art of War is based on Sun Tzu's ancient military treatise, with songs about World War I and II. \"40:1,\" about a Polish defense against German forces in 1939, became popular in Poland."
   },
   {
+    "id": "enslaved-vertebrae",
+    "title": "Vertebrae",
+    "artist": "Enslaved",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Enslaved are a Norwegian band that began as a black metal group singing about Viking history. Vertebrae mixes their harsh roots with progressive rock, clean vocals and spacey guitar effects. Its blend of extreme and melodic sounds is often compared to Pink Floyd, and critics praised it highly."
+  },
+  {
     "id": "wolves-in-the-throne-room-two-hunters",
     "title": "Two Hunters",
     "artist": "Wolves in the Throne Room",
@@ -21537,6 +21557,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "After two huge nu-metal albums, Linkin Park spent over a year working with producer Rick Rubin and threw away much of the material they wrote. Minutes to Midnight moves toward alternative rock and ballads, with songs about war and politics. \"What I've Done\" appeared in the first Transformers film, and \"Shadow of the Day\" showed their gentler side."
+  },
+  {
+    "id": "between-the-buried-and-me-colors",
+    "title": "Colors",
+    "artist": "Between the Buried and Me",
+    "releaseDate": "2007",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Between the Buried and Me are a band from North Carolina. Colors is a progressive metal album that plays as one continuous piece, switching between brutal metalcore, jazz, bluegrass, polka and soft piano passages. Its ambition made it a landmark for progressive metal in the 2000s."
   },
   {
     "id": "mastodon-blood-mountain",
@@ -21779,6 +21809,16 @@ window.DJ_ALBUMS = [
     "history": "Meshuggah came from Umeå, Sweden, and built their music on complex, interlocking polyrhythms that seem to fight against the steady pulse of the drums. Nothing slowed down their tempos for heavier, more hypnotic grooves, and the band later re-recorded its guitars on eight-string instruments. Their sound inspired a whole subgenre called djent."
   },
   {
+    "id": "nile-in-their-darkened-shrines",
+    "title": "In Their Darkened Shrines",
+    "artist": "Nile",
+    "releaseDate": "2002",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Nile are a death metal band from South Carolina whose songs are based on ancient Egyptian history and myths. Their music mixes extremely technical riffs with Middle Eastern scales and instruments. In Their Darkened Shrines includes a four-part suite and is often named their best album."
+  },
+  {
     "id": "system-of-a-down-toxicity",
     "title": "Toxicity",
     "artist": "System of a Down",
@@ -21837,6 +21877,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Opeth are a Swedish band led by Mikael Åkerfeldt, who blends death metal growls with clean singing, acoustic guitars and progressive rock. Blackwater Park was produced by Steven Wilson of Porcupine Tree, who brought layered textures and a cleaner sound. The title comes from a little-known 1970s German rock band. It became the album that introduced Opeth to a wider audience."
+  },
+  {
+    "id": "drowning-pool-sinner",
+    "title": "Sinner",
+    "artist": "Drowning Pool",
+    "releaseDate": "2001",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Drowning Pool are a band from Dallas. Sinner includes \"Bodies\", with its shouted chorus \"Let the bodies hit the floor\", which became a sports-arena and wrestling anthem. Singer Dave Williams died of a heart condition on tour the following year, and the band continued with new singers."
   },
   {
     "id": "linkin-park-hybrid-theory",
@@ -21919,6 +21969,26 @@ window.DJ_ALBUMS = [
     "history": "Disturbed came from Chicago, and singer David Draiman had studied to be a rabbi before turning to metal. The Sickness mixes nu metal grooves with Draiman's distinctive staccato vocals. \"Down with the Sickness,\" with its famous \"ooh-wah-ah-ah-ah\" cry, became an enduring metal anthem."
   },
   {
+    "id": "mudvayne-l-d-50",
+    "title": "L.D. 50",
+    "artist": "Mudvayne",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mudvayne were a band from Peoria, Illinois, known at first for wearing strange makeup and costumes. Their debut mixes nu metal with complex, jazz-influenced rhythms and bass playing. The single \"Dig\" won an MTV award, and the album's odd time signatures set them apart from other nu metal bands."
+  },
+  {
+    "id": "immolation-close-to-a-world-below",
+    "title": "Close to a World Below",
+    "artist": "Immolation",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Immolation are a death metal band from New York. Close to a World Below is famous for its twisting, dissonant guitar riffs and unusual drumming. Its dark sound and complex songwriting made it one of the most respected death metal albums of its time."
+  },
+  {
     "id": "korn-issues",
     "title": "Issues",
     "artist": "Korn",
@@ -21979,6 +22049,16 @@ window.DJ_ALBUMS = [
     "history": "Immortal are a black metal band from Bergen, Norway, famous for their corpse paint and snowy, icy imagery. At the Heart of Winter moved toward a slower, more epic sound inspired by thrash and classic heavy metal. It is considered one of their best albums."
   },
   {
+    "id": "static-x-wisconsin-death-trip",
+    "title": "Wisconsin Death Trip",
+    "artist": "Static-X",
+    "releaseDate": "1999",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Static-X were a Los Angeles band led by Wayne Static, known for his tall, upright hair. Their debut mixes industrial metal with electronic beats and dance rhythms, which they called evil disco. \"Push It\" and \"I'm with Stupid\" became hits, and the album went platinum."
+  },
+  {
     "id": "korn-follow-the-leader",
     "title": "Follow the Leader",
     "artist": "Korn",
@@ -22027,6 +22107,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Rammstein's second album, Sehnsucht, meaning \"longing,\" made them known outside Germany. Director David Lynch used two of their songs in his film Lost Highway. \"Du hast\" plays with the German words for \"you have\" and \"you hate,\" building to a wedding vow refused. Its booming, industrial sound became known as Neue Deutsche Härte."
+  },
+  {
+    "id": "dimmu-borgir-enthrone-darkness-triumphant",
+    "title": "Enthrone Darkness Triumphant",
+    "artist": "Dimmu Borgir",
+    "releaseDate": "1997",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dimmu Borgir are a Norwegian black metal band. Enthrone Darkness Triumphant was their first album for the label Nuclear Blast. It uses keyboards and orchestral sounds to make black metal grander and more polished. Its success helped bring symphonic black metal to a wider audience."
+  },
+  {
+    "id": "strapping-young-lad-city",
+    "title": "City",
+    "artist": "Strapping Young Lad",
+    "releaseDate": "1997",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Strapping Young Lad was a project of Canadian musician Devin Townsend, with drummer Gene Hoglan. City is extremely loud and dense industrial metal, packed with layers of screaming vocals and guitars. Townsend later called it an expression of his anger, and many musicians see it as one of the heaviest albums of the 1990s."
   },
   {
     "id": "type-o-negative-october-rust",
@@ -22089,6 +22189,26 @@ window.DJ_ALBUMS = [
     "history": "Satyricon are a black metal band from Oslo, Norway, led by Satyr and drummer Frost. Nemesis Divina includes \"Mother North,\" one of the most famous black metal songs, whose music video was filmed in a forest. It is considered a classic of Norwegian black metal."
   },
   {
+    "id": "cryptopsy-none-so-vile",
+    "title": "None So Vile",
+    "artist": "Cryptopsy",
+    "releaseDate": "1996",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cryptopsy are a death metal band from Montreal. None So Vile, with singer Lord Worm, is famous for its speed and chaos, with drummer Flo Mounier playing extremely fast blast beats. Lord Worm's vocals are almost inhuman growls and shrieks, and many fans call it one of the most extreme death metal albums ever made."
+  },
+  {
+    "id": "cradle-of-filth-dusk-and-her-embrace",
+    "title": "Dusk... and Her Embrace",
+    "artist": "Cradle of Filth",
+    "releaseDate": "1996",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cradle of Filth are an English band from Suffolk led by singer Dani Filth, known for his high-pitched shrieks. Dusk... and Her Embrace is gothic and theatrical, inspired by vampires, Victorian horror and the poetry of Lord Byron. It mixed black metal with keyboards and horror-film atmosphere."
+  },
+  {
     "id": "dark-tranquillity-the-gallery",
     "title": "The Gallery",
     "artist": "Dark Tranquillity",
@@ -22147,6 +22267,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ulver formed in Oslo around singer Kristoffer Rygg. Their debut, Bergtatt, which means \"taken into the mountain,\" tells a Norwegian folk tale about a girl lured into the forest by mysterious spirits. It blends black metal with acoustic folk passages and choral singing. Ulver later abandoned metal for electronic music and experimental styles."
+  },
+  {
+    "id": "fear-factory-demanufacture",
+    "title": "Demanufacture",
+    "artist": "Fear Factory",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fear Factory are a Los Angeles band who combined metal with industrial and electronic music. Demanufacture is a concept album about a man fighting a machine-controlled government. Its precise, machine-gun riffs and drums, plus Burton C. Bell's mix of screams and clean singing, influenced many later bands."
+  },
+  {
+    "id": "white-zombie-astro-creep-2000",
+    "title": "Astro-Creep: 2000",
+    "artist": "White Zombie",
+    "releaseDate": "1995",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "White Zombie were a New York band led by Rob Zombie. Astro-Creep: 2000 mixes groovy metal riffs with samples from horror and sci-fi films and touches of electronic music. \"More Human than Human\" became their biggest hit, and the album sold millions before the band split up."
   },
   {
     "id": "korn-korn",
@@ -22339,6 +22479,26 @@ window.DJ_ALBUMS = [
     "history": "Pantera started as a glam metal band in Texas before reinventing themselves with a harder, groove-based sound. Vulgar Display of Power features the crushing riffs of guitarist Dimebag Darrell and the shouts of Phil Anselmo, on songs like \"Walk\" and \"Mouth for War\". The cover shows a man being punched in the face. Dimebag was shot and killed on stage in 2004."
   },
   {
+    "id": "ministry-psalm-69",
+    "title": "Psalm 69",
+    "artist": "Ministry",
+    "releaseDate": "1992",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Ministry are a band led by Al Jourgensen. Psalm 69, whose full title is in Greek, mixes heavy metal riffs with industrial electronics and samples. \"Jesus Built My Hotrod\", featuring Gibby Haynes of the Butthole Surfers, became a hit, and the album went platinum."
+  },
+  {
+    "id": "incantation-onward-to-golgotha",
+    "title": "Onward to Golgotha",
+    "artist": "Incantation",
+    "releaseDate": "1992",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Incantation are a death metal band from New Jersey. Their debut is dark, murky and slow at times, with deep growls and anti-Christian themes. Its cavernous sound became a model for later death metal bands, and fans see it as a classic of the American scene."
+  },
+  {
     "id": "ozzy-osbourne-no-more-tears",
     "title": "No More Tears",
     "artist": "Ozzy Osbourne",
@@ -22367,6 +22527,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Cathedral were formed by Lee Dorrian after he left the grindcore band Napalm Death. Forest of Equilibrium is extremely slow and heavy doom, a reaction against the speed of grindcore. Its cover painting by Dave Patchett is famous. Dorrian also ran the influential label Rise Above Records."
+  },
+  {
+    "id": "suffocation-effigy-of-the-forgotten",
+    "title": "Effigy of the Forgotten",
+    "artist": "Suffocation",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Suffocation are a death metal band from Long Island, New York. Their debut album combined extremely fast, technical riffs with slow, crushing breakdowns, which became standard in later deathcore. Frank Mullen's guttural growls and Mike Smith's drumming helped create the brutal death metal style."
+  },
+  {
+    "id": "atheist-unquestionable-presence",
+    "title": "Unquestionable Presence",
+    "artist": "Atheist",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Atheist were a band from Florida who played technical death metal with influences from jazz. Their bassist Roger Patterson died in a road accident before this album was recorded, and Tony Choy replaced him. Its complex rhythms and jazzy bass playing made it a cult classic among progressive metal fans."
+  },
+  {
+    "id": "autopsy-mental-funeral",
+    "title": "Mental Funeral",
+    "artist": "Autopsy",
+    "releaseDate": "1991",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Autopsy are a band from California formed by drummer and singer Chris Reifert, who had played on Death's first album. Mental Funeral mixes death metal with slow, sludgy doom passages. Its grimy, disgusting sound and gory themes influenced many later death metal bands."
   },
   {
     "id": "slayer-seasons-in-the-abyss",
@@ -22519,6 +22709,16 @@ window.DJ_ALBUMS = [
     "history": "Seventh Son of a Seventh Son is a concept album about a child born with supernatural powers, inspired partly by Orson Scott Card's novel Seventh Son. Iron Maiden made heavy use of keyboards for the first time. \"The Clairvoyant\" and \"Can I Play with Madness\" were hits, and it became their first album to top the UK chart since 1982."
   },
   {
+    "id": "queensryche-operation-mindcrime",
+    "title": "Operation: Mindcrime",
+    "artist": "Queensrÿche",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Queensrÿche are a band from the Seattle area. Operation: Mindcrime is a concept album about a drug addict who is brainwashed by a revolutionary leader into committing political murders. Its story, sound effects and dramatic songs made it one of the most famous concept albums in metal."
+  },
+  {
     "id": "napalm-death-scum",
     "title": "Scum",
     "artist": "Napalm Death",
@@ -22557,6 +22757,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Anthrax were a New York thrash band who loved comic books and Stephen King. Among the Living takes its title track from King's novel The Stand, and \"I Am the Law\" is about comic-book hero Judge Dredd. \"Indians\" addresses the mistreatment of Native Americans. Their skate-punk style set them apart from the darker thrash bands of the era."
+  },
+  {
+    "id": "helloween-keeper-of-the-seven-keys-part-i",
+    "title": "Keeper of the Seven Keys: Part I",
+    "artist": "Helloween",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Helloween are a band from Hamburg, Germany. Keeper of the Seven Keys: Part I was the first album with teenage singer Michael Kiske, whose soaring high voice joined fast double-kick drumming and twin guitar melodies. It almost single-handedly invented European power metal, and a second part followed in 1988."
+  },
+  {
+    "id": "savatage-hall-of-the-mountain-king",
+    "title": "Hall of the Mountain King",
+    "artist": "Savatage",
+    "releaseDate": "1987",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Savatage were a Florida band led by brothers Jon and Criss Oliva. This album was their first with producer Paul O'Neill, with whom they later formed the Trans-Siberian Orchestra. Its title track borrows from Edvard Grieg's famous piece, and the album mixes heavy riffs with classical drama."
   },
   {
     "id": "slayer-reign-in-blood",
@@ -22679,6 +22899,16 @@ window.DJ_ALBUMS = [
     "history": "Ride the Lightning was recorded in Copenhagen when Metallica were young and broke. They expanded their thrash sound with acoustic guitars and longer songs. \"Fade to Black\" was written after their gear was stolen and is one of the first metal ballads about suicide. \"For Whom the Bell Tolls\" takes its title from Ernest Hemingway's novel about the Spanish Civil War."
   },
   {
+    "id": "manowar-hail-to-england",
+    "title": "Hail to England",
+    "artist": "Manowar",
+    "releaseDate": "1984",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Manowar are an American band famous for songs about warriors, swords and the glory of metal, often playing in loincloths. They claimed to be the loudest band in the world. Hail to England, recorded quickly in Canada, includes \"Blood of My Enemies\" and is seen by fans as one of the purest examples of epic heavy metal."
+  },
+  {
     "id": "mercyful-fate-melissa",
     "title": "Melissa",
     "artist": "Mercyful Fate",
@@ -22719,6 +22949,16 @@ window.DJ_ALBUMS = [
     "history": "Piece of Mind was Iron Maiden's first album with drummer Nicko McBrain. It includes \"The Trooper,\" about the Charge of the Light Brigade in the Crimean War, and songs inspired by the films Where Eagles Dare and Quest for Fire and Frank Herbert's novel Dune. The band's interest in history and literature set them apart from other metal bands."
   },
   {
+    "id": "accept-balls-to-the-wall",
+    "title": "Balls to the Wall",
+    "artist": "Accept",
+    "releaseDate": "1983",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Accept are a German band led by singer Udo Dirkschneider, known for his gritty, screeching voice. Balls to the Wall was their breakthrough in America. Its title track, with a slow, stomping riff and chanted chorus, became an anthem of 80s metal. The lyrics speak out against oppression and slavery."
+  },
+  {
     "id": "judas-priest-screaming-for-vengeance",
     "title": "Screaming for Vengeance",
     "artist": "Judas Priest",
@@ -22747,6 +22987,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Venom were a band from Newcastle, England, who played raw, crude heavy metal with Satanic imagery, partly as a joke. Their second album gave a name to an entire genre, black metal. Their primitive sound and image influenced thrash bands like Metallica and the Norwegian black metal scene."
+  },
+  {
+    "id": "scorpions-blackout",
+    "title": "Blackout",
+    "artist": "Scorpions",
+    "releaseDate": "1982",
+    "genre": "Metal",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Scorpions are a German band from Hanover led by singer Klaus Meine. Blackout was recorded while Meine was recovering from throat surgery that nearly ended his career. Songs like \"No One Like You\" were hits in America, and the cover, a self-portrait by the Austrian artist Gottfried Helnwein, is famous."
   },
   {
     "id": "ozzy-osbourne-diary-of-a-madman",
@@ -22807,6 +23057,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Iron Maiden were founded in east London by bassist Steve Harris, who wrote most of their songs. Their debut, with singer Paul Di'Anno, mixes punk energy with galloping twin-guitar metal. Its cover introduced Eddie, the zombie mascot who appears on all of their albums. It helped launch the New Wave of British Heavy Metal."
+  },
+  {
+    "id": "saxon-wheels-of-steel",
+    "title": "Wheels of Steel",
+    "artist": "Saxon",
+    "releaseDate": "1980",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Saxon are an English band from Barnsley, part of the New Wave of British Heavy Metal along with Iron Maiden and Def Leppard. Wheels of Steel was their breakthrough, with fast, simple riffs and songs about motorbikes and the road. It reached the UK top 5 and made them stars."
+  },
+  {
+    "id": "diamond-head-lightning-to-the-nations",
+    "title": "Lightning to the Nations",
+    "artist": "Diamond Head",
+    "releaseDate": "1980",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Diamond Head were a band from Stourbridge, England, part of the New Wave of British Heavy Metal. Their first album was released in a plain white sleeve on their own label. It never sold widely, but Metallica covered several of its songs, including \"Am I Evil?\", which made the band famous among metal fans."
   },
   {
     "id": "black-sabbath-sabbath-bloody-sabbath",
