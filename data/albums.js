@@ -16829,6 +16829,16 @@ window.DJ_ALBUMS = [
     "history": "Allen Toussaint was a New Orleans producer, pianist and songwriter who wrote hits for many artists. Southern Nights is one of his own albums, with dreamy, psychedelic soul arrangements. Its title song, about childhood nights in Louisiana, was later a number-one hit for Glen Campbell."
   },
   {
+    "id": "leroy-hutson-hutson",
+    "title": "Hutson",
+    "artist": "Leroy Hutson",
+    "releaseDate": "1975",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Leroy Hutson is an American singer, songwriter and producer from New Jersey who replaced Curtis Mayfield as lead singer of the Impressions. At Howard University he roomed with Donny Hathaway, with whom he co-wrote \"The Ghetto\". Hutson, released on Mayfield's Curtom label, is smooth, warm and jazzy soul."
+  },
+  {
     "id": "labelle-nightbirds",
     "title": "Nightbirds",
     "artist": "Labelle",
@@ -17079,6 +17089,16 @@ window.DJ_ALBUMS = [
     "history": "O.V. Wright was an American soul singer from Tennessee with a raw, gospel-trained voice, known as one of the greatest deep soul singers. Memphis Unlimited was produced by Willie Mitchell, who also worked with Al Green. Though never a big star, Wright influenced many singers and is loved by soul collectors."
   },
   {
+    "id": "willie-hutch-the-mack",
+    "title": "The Mack",
+    "artist": "Willie Hutch",
+    "releaseDate": "1973",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Willie Hutch was an American singer, songwriter and producer for Motown who co-wrote the Jackson 5's \"I'll Be There\". The Mack is his soundtrack to a blaxploitation film about a pimp in Oakland. Its funky songs, like \"Brother's Gonna Work It Out\", were later sampled by many hip-hop producers."
+  },
+  {
     "id": "stevie-wonder-talking-book",
     "title": "Talking Book",
     "artist": "Stevie Wonder",
@@ -17217,6 +17237,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "War were a band from Long Beach, California, that mixed funk, soul, rock, Latin and jazz, with members from different backgrounds. The World Is a Ghetto includes the title song and \"The Cisco Kid\". It was the best-selling album of 1973 in the US, according to Billboard."
+  },
+  {
+    "id": "eddie-kendricks-people-hold-on",
+    "title": "People... Hold On",
+    "artist": "Eddie Kendricks",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Eddie Kendricks was an American singer from Alabama whose high falsetto led many of the Temptations' hits. People... Hold On, his second solo album, mixes soul with funk and social themes. Its long track \"Girl You Need a Change of Mind\" became a favorite of DJs and helped shape disco."
   },
   {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
@@ -17509,6 +17539,26 @@ window.DJ_ALBUMS = [
     "history": "Jerry Butler is an American soul singer from Chicago, nicknamed the Ice Man for his smooth, cool voice, who first sang with the Impressions. The Ice Man Cometh was produced by Kenny Gamble and Leon Huff before they founded Philadelphia International. It includes \"Hey, Western Union Man\" and \"Never Give You Up\"."
   },
   {
+    "id": "rotary-connection-rotary-connection",
+    "title": "Rotary Connection",
+    "artist": "Rotary Connection",
+    "releaseDate": "1968",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rotary Connection were a band from Chicago created by Marshall Chess with arranger Charles Stepney, featuring a young Minnie Riperton. Their debut mixes soul with psychedelic rock, orchestral strings and studio effects. It was an early and unusual mix of Black and white pop styles."
+  },
+  {
+    "id": "clarence-carter-this-is-clarence-carter",
+    "title": "This Is Clarence Carter",
+    "artist": "Clarence Carter",
+    "releaseDate": "1968",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Clarence Carter is an American soul singer and guitarist from Alabama who has been blind since birth. This Is Clarence Carter was recorded at FAME Studios in Muscle Shoals with its famous session musicians. It includes \"Slip Away\", a slow, sad song about a secret love that became a big hit."
+  },
+  {
     "id": "aretha-franklin-i-never-loved-a-man-the-way-i-love-you",
     "title": "I Never Loved a Man the Way I Love You",
     "artist": "Aretha Franklin",
@@ -17587,6 +17637,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Jackie Wilson was an American singer from Detroit known as Mr. Excitement for his wild dancing and powerful voice, who influenced Elvis Presley and Michael Jackson. Higher and Higher includes \"(Your Love Keeps Lifting Me) Higher and Higher\", recorded in Chicago, which became one of the most famous soul songs ever."
+  },
+  {
+    "id": "howard-tate-get-it-while-you-can",
+    "title": "Get It While You Can",
+    "artist": "Howard Tate",
+    "releaseDate": "1967",
+    "genre": "R&B / Soul",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Howard Tate was an American soul singer from Georgia who grew up in Philadelphia. Get It While You Can, produced by songwriter Jerry Ragovoy, shows off his high, gospel-trained voice. Its title song was later covered by Janis Joplin. Tate disappeared from music for decades before being rediscovered in 2001."
   },
   {
     "id": "sam-and-dave-hold-on-i-m-comin",
@@ -17807,6 +17867,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Howlin' Wolf was a blues singer from Mississippi famous for his huge size and powerful, growling voice. Moanin' in the Moonlight collects singles from Chess Records, including \"Smokestack Lightnin'\" and \"Evil\". His raw sound influenced the Rolling Stones, Led Zeppelin and many others."
+  },
+  {
+    "id": "big-joe-turner-the-boss-of-the-blues",
+    "title": "The Boss of the Blues",
+    "artist": "Big Joe Turner",
+    "releaseDate": "1956",
+    "genre": "R&B / Soul",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Big Joe Turner was an American blues shouter from Kansas City whose 1954 hit \"Shake, Rattle and Roll\" helped create rock and roll. The Boss of the Blues reunites him with boogie-woogie pianist Pete Johnson, his partner from the 1930s, and a band of jazz musicians. His huge voice rolls through classic blues songs."
   },
   {
     "id": "laufey-a-matter-of-time",
