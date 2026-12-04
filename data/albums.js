@@ -17089,6 +17089,16 @@ window.DJ_ALBUMS = [
     "history": "American Aquarium are a band from Raleigh, North Carolina, led by singer BJ Barham. Lamentations looks at life in the struggling small towns of the American South, with politics, family and faith. Barham rebuilt the band after the rest of the members left in 2017."
   },
   {
+    "id": "bonny-light-horseman-bonny-light-horseman",
+    "title": "Bonny Light Horseman",
+    "artist": "Bonny Light Horseman",
+    "releaseDate": "2020-01-24",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bonny Light Horseman are a folk trio of Anaïs Mitchell, who wrote the Broadway musical Hadestown, Eric D. Johnson of Fruit Bats and Josh Kaufman. Their debut album reworks traditional British and Irish folk songs. It was nominated for two Grammys."
+  },
+  {
     "id": "colter-wall-western-swing-and-waltzes-and-other-punchy-songs",
     "title": "Western Swing & Waltzes and Other Punchy Songs",
     "artist": "Colter Wall",
@@ -17449,6 +17459,16 @@ window.DJ_ALBUMS = [
     "history": "Chris Stapleton spent years writing hits for other country stars. After his father died in 2013, he and his wife Morgane drove from Phoenix to Nashville in an old Jeep, a trip that inspired the title song. Traveller was a modest debut until he performed with Justin Timberlake at the 2015 CMA Awards, after which sales soared. His version of \"Tennessee Whiskey\" became a modern standard."
   },
   {
+    "id": "lord-huron-strange-trails",
+    "title": "Strange Trails",
+    "artist": "Lord Huron",
+    "releaseDate": "2015-04-07",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lord Huron is a band from Los Angeles led by Ben Schneider, who started the project in Michigan. Strange Trails is a folk-rock album inspired by old Westerns and adventure stories. Its song \"The Night We Met\" became a huge hit after appearing in the series 13 Reasons Why."
+  },
+  {
     "id": "sufjan-stevens-carrie-and-lowell",
     "title": "Carrie & Lowell",
     "artist": "Sufjan Stevens",
@@ -17477,6 +17497,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Little Big Town are a four-person country group, two men and two women, known for their harmonies. Pain Killer includes \"Girl Crush,\" a song about jealousy that some radio stations refused to play because they misunderstood it as a same-sex love song. It won two Grammys."
+  },
+  {
+    "id": "vance-joy-dream-your-life-away",
+    "title": "Dream Your Life Away",
+    "artist": "Vance Joy",
+    "releaseDate": "2014-09-05",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Vance Joy is James Keogh, an Australian singer-songwriter who played Australian rules football before music. Dream Your Life Away includes \"Riptide,\" a ukulele song that became one of the most streamed songs of the 2010s. He later toured with Taylor Swift."
   },
   {
     "id": "miranda-lambert-platinum",
@@ -17519,6 +17549,16 @@ window.DJ_ALBUMS = [
     "history": "Jason Isbell played in the Drive-By Truckers before his drinking got him fired. Encouraged by fiddler and singer Amanda Shires, he went to rehab, and they married. Southeastern is the first album he made sober, full of honest songs about recovery and love. \"Cover Me Up\" is about his relationship with Shires, and \"Elephant\" is about a friend dying of cancer."
   },
   {
+    "id": "laura-marling-once-i-was-an-eagle",
+    "title": "Once I Was an Eagle",
+    "artist": "Laura Marling",
+    "releaseDate": "2013-05-27",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Laura Marling is an English folk singer-songwriter who released her first album at 18. Once I Was an Eagle, produced by Ethan Johns, is a long album about love, independence and growing up, with its first four songs flowing together as one. It was nominated for the Mercury Prize."
+  },
+  {
     "id": "the-milk-carton-kids-the-ash-and-clay",
     "title": "The Ash & Clay",
     "artist": "The Milk Carton Kids",
@@ -17539,6 +17579,16 @@ window.DJ_ALBUMS = [
     "history": "Kacey Musgraves' major-label debut was full of sharp, honest songs about small-town life. \"Merry Go 'Round\" punctures the idea of the happy country hometown, and \"Follow Your Arrow\" encourages listeners to kiss whoever they want, a bold message for country radio at the time. It won the Grammy for Best Country Album."
   },
   {
+    "id": "phosphorescent-muchacho",
+    "title": "Muchacho",
+    "artist": "Phosphorescent",
+    "releaseDate": "2013-03-19",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Phosphorescent is Matthew Houck, a singer-songwriter from Alabama based in Brooklyn. Muchacho, written after a breakup while staying in Mexico, mixes country, folk and electronic sounds. It includes \"Song for Zula,\" his most famous song."
+  },
+  {
     "id": "florida-georgia-line-here-s-to-the-good-times",
     "title": "Here's to the Good Times",
     "artist": "Florida Georgia Line",
@@ -17549,6 +17599,16 @@ window.DJ_ALBUMS = [
     "history": "Tyler Hubbard from Georgia and Brian Kelley from Florida met as students at Belmont University in Nashville. Their debut, Here's to the Good Times, mixes country with rock and hip-hop and helped define the party-focused style critics called \"bro-country.\" A remix of \"Cruise\" with rapper Nelly made it one of the best-selling country singles ever."
   },
   {
+    "id": "passenger-all-the-little-lights",
+    "title": "All the Little Lights",
+    "artist": "Passenger",
+    "releaseDate": "2012-07-24",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Passenger is Mike Rosenberg, an English singer-songwriter who spent years busking in Australia and Europe. All the Little Lights includes \"Let Her Go,\" which became a number one hit in many countries and one of the most viewed music videos on YouTube."
+  },
+  {
     "id": "the-lumineers-the-lumineers",
     "title": "The Lumineers",
     "artist": "The Lumineers",
@@ -17557,6 +17617,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "The Lumineers began after Jeremiah Fraites' brother Josh died of an overdose, and his best friend Wesley Schultz started writing songs with him to cope. They moved from New Jersey to Denver for cheaper rent. Their debut album's stomping, sing-along folk, led by \"Ho Hey,\" became a surprise hit."
+  },
+  {
+    "id": "first-aid-kit-the-lion-s-roar",
+    "title": "The Lion's Roar",
+    "artist": "First Aid Kit",
+    "releaseDate": "2012",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "First Aid Kit are Swedish sisters Johanna and Klara Söderberg, who became known after posting a cover of Fleet Foxes on YouTube. The Lion's Roar, produced by Mike Mogis, includes \"Emmylou,\" a tribute to Emmylou Harris and Gram Parsons. Their close harmonies are their trademark."
+  },
+  {
+    "id": "shovels-and-rope-o-be-joyful",
+    "title": "O' Be Joyful",
+    "artist": "Shovels & Rope",
+    "releaseDate": "2012",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Shovels & Rope are husband and wife Michael Trent and Cary Ann Hearst from Charleston, South Carolina, who switch between guitar and drums on stage. O' Be Joyful mixes country, folk and rock and roll with raw, energetic harmonies. It won them the Americana Music Award for Emerging Artist."
   },
   {
     "id": "eric-church-chief",
@@ -17607,6 +17687,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Trampled by Turtles are a bluegrass band from Duluth, Minnesota, who play fast, energetic acoustic music without drums. Palomino mixes speedy bluegrass with gentle folk songs like \"Wait So Long,\" which later appeared in film and TV."
+  },
+  {
+    "id": "the-tallest-man-on-earth-the-wild-hunt",
+    "title": "The Wild Hunt",
+    "artist": "The Tallest Man on Earth",
+    "releaseDate": "2010-04-13",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Tallest Man on Earth is Kristian Matsson, a Swedish singer-songwriter known for fast, intricate guitar playing and a raspy voice often compared to Bob Dylan. The Wild Hunt, recorded mostly at home, includes \"King of Spain\" and \"Love Is All.\""
   },
   {
     "id": "lady-antebellum-need-you-now",
@@ -17749,6 +17839,26 @@ window.DJ_ALBUMS = [
     "history": "Old Crow Medicine Show began as buskers in North Carolina and New York and were discovered by Doc Watson. O.C.M.S. includes \"Wagon Wheel,\" built on an unfinished Bob Dylan sketch. Darius Rucker's 2013 cover made it a country hit, and it became one of the most played bar songs in America."
   },
   {
+    "id": "ray-lamontagne-trouble",
+    "title": "Trouble",
+    "artist": "Ray LaMontagne",
+    "releaseDate": "2004-09-14",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ray LaMontagne is a singer-songwriter from New Hampshire who was working in a shoe factory when he heard a Stephen Stills song and decided to become a musician. Trouble, his debut album, mixes folk and soul with his raspy voice. Its title track became his signature song."
+  },
+  {
+    "id": "iron-and-wine-our-endless-numbered-days",
+    "title": "Our Endless Numbered Days",
+    "artist": "Iron & Wine",
+    "releaseDate": "2004-03-23",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Iron & Wine is Sam Beam, a singer-songwriter from South Carolina who was teaching film in Miami when he started recording songs at home. Our Endless Numbered Days, his first album in a real studio, includes \"Naked as We Came.\" His whispery voice became his trademark."
+  },
+  {
     "id": "brad-paisley-mud-on-the-tires",
     "title": "Mud on the Tires",
     "artist": "Brad Paisley",
@@ -17757,6 +17867,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Brad Paisley grew up in West Virginia and got his first guitar from his grandfather at age eight. Mud on the Tires includes \"Whiskey Lullaby,\" a tragic duet with Alison Krauss about two lovers who drink themselves to death. Paisley is known for his virtuosic guitar playing and humor."
+  },
+  {
+    "id": "jose-gonzalez-veneer",
+    "title": "Veneer",
+    "artist": "José González",
+    "releaseDate": "2003",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "José González is a Swedish singer-songwriter from Gothenburg, born to Argentine parents. Veneer is a quiet album of nylon-string guitar songs. His cover of The Knife's \"Heartbeats,\" used in a famous TV ad with bouncing balls, made him internationally known."
   },
   {
     "id": "johnny-cash-american-iv-the-man-comes-around",
@@ -17817,6 +17937,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kenny Chesney grew up in East Tennessee and built a beach-loving, laid-back image. No Shoes, No Shirt, No Problems includes \"The Good Stuff,\" a song about what matters in life, which became one of the biggest country hits of 2002. His summer stadium tours became huge events."
+  },
+  {
+    "id": "damien-rice-o",
+    "title": "O",
+    "artist": "Damien Rice",
+    "releaseDate": "2002-02-01",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Damien Rice is an Irish singer-songwriter who busked around Europe before recording O at home. Singer Lisa Hannigan duets on several songs. \"The Blower's Daughter\" became famous after it was used in the film Closer, and \"Cannonball\" became a hit."
   },
   {
     "id": "alan-jackson-drive",
@@ -18189,6 +18319,16 @@ window.DJ_ALBUMS = [
     "history": "Emmylou Harris was a folk singer in Washington, D.C., when Gram Parsons invited her to sing with him. After Parsons died in 1973, she continued their mission of blending country and rock. Pieces of the Sky, her major-label debut, includes \"Boulder to Birmingham,\" her tribute to Parsons."
   },
   {
+    "id": "joan-baez-diamonds-and-rust",
+    "title": "Diamonds & Rust",
+    "artist": "Joan Baez",
+    "releaseDate": "1975",
+    "genre": "Country / Folk",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Joan Baez is a folk singer and activist from New York who sang at the 1963 March on Washington. Diamonds & Rust mixes folk with pop and jazz, and its title track is a bittersweet song about her past romance with Bob Dylan. It became one of her best-selling albums."
+  },
+  {
     "id": "dolly-parton-jolene",
     "title": "Jolene",
     "artist": "Dolly Parton",
@@ -18197,6 +18337,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Dolly Parton wrote the title song after a red-haired bank teller flirted with her husband, Carl Dean. Instead of anger, the song is a plea for mercy, sung from a place of insecurity. The album also introduced \"I Will Always Love You,\" which Parton wrote as a goodbye to her mentor Porter Wagoner when she left his TV show. Whitney Houston later made it a worldwide hit."
+  },
+  {
+    "id": "joni-mitchell-court-and-spark",
+    "title": "Court and Spark",
+    "artist": "Joni Mitchell",
+    "releaseDate": "1974-01-17",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joni Mitchell is a Canadian singer-songwriter and painter. Court and Spark added jazz musicians from the L.A. Express to her folk songs, creating a smooth, sophisticated sound. It includes \"Help Me\" and \"Free Man in Paris,\" and became the best-selling album of her career."
   },
   {
     "id": "gram-parsons-grievous-angel",
@@ -18407,6 +18557,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Anne Briggs was an English folk singer who influenced Bert Jansch, Richard Thompson and Sandy Denny. The Time Has Come is her only album of mostly self-written songs. She disliked recording and hearing her own voice, and she retired from music in the early 1970s."
+  },
+  {
+    "id": "sandy-denny-the-north-star-grassman-and-the-ravens",
+    "title": "The North Star Grassman and the Ravens",
+    "artist": "Sandy Denny",
+    "releaseDate": "1971",
+    "genre": "Country / Folk",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sandy Denny was an English singer who sang with Fairport Convention and on Led Zeppelin's \"The Battle of Evermore.\" The North Star Grassman and the Ravens, her first solo album, includes \"Late November.\" She died in 1978 at age 31."
   },
   {
     "id": "cat-stevens-tea-for-the-tillerman",
