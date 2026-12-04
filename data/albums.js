@@ -28686,7 +28686,7 @@ window.DJ_ALBUMS = [
     "genre": "Jazz",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "Dave Holland is an English jazz bassist who played with Miles Davis. Extensions features guitarist Kevin Eubanks, saxophonist Steve Coleman and drummer Marvin \"Smitty\" Smith. Its complex, grooving modern jazz was named album of the year by DownBeat magazine."
+    "history": "Dave Holland is an English jazz bassist who played with Miles Davis. Extensions features guitarist Kevin Eubanks, saxophonist Steve Coleman and drummer Marvin \"Smitty\" Smith. Its complex, grooving modern jazz was widely praised by critics."
   },
   {
     "id": "harry-connick-jr-when-harry-met-sally",
