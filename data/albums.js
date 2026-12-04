@@ -11779,6 +11779,16 @@ window.DJ_ALBUMS = [
     "history": "Eros Ramazzotti is an Italian pop singer from Rome, popular across Europe and Latin America. Tutte storie was released in both Italian and Spanish versions. It includes \"Cose della vita\", one of his best-known songs, and became one of his most successful albums."
   },
   {
+    "id": "billy-joel-river-of-dreams",
+    "title": "River of Dreams",
+    "artist": "Billy Joel",
+    "releaseDate": "1993",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Billy Joel is an American singer, pianist and songwriter from Long Island, New York. River of Dreams reached number one in America and was his last album of pop songs. Its title track mixes gospel and doo-wop and became a big hit, and the album includes \"Lullabye (Goodnight, My Angel)\", written for his daughter."
+  },
+  {
     "id": "annie-lennox-diva",
     "title": "Diva",
     "artist": "Annie Lennox",
@@ -13079,6 +13089,16 @@ window.DJ_ALBUMS = [
     "history": "Donna Summer was an American singer from Boston known as the Queen of Disco. She Works Hard for the Money moved away from disco toward pop and new wave. Its title track, inspired by a tired restroom attendant she met, became an anthem for working women and a big hit."
   },
   {
+    "id": "christopher-cross-another-page",
+    "title": "Another Page",
+    "artist": "Christopher Cross",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Christopher Cross is an American singer and songwriter from San Antonio, Texas, famous for his gentle voice. Another Page followed his hugely successful debut. It includes \"Think of Laura\", a ballad that became a hit after it was used on a television soap opera."
+  },
+  {
     "id": "michael-jackson-thriller",
     "title": "Thriller",
     "artist": "Michael Jackson",
@@ -13247,6 +13267,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Dionne Warwick is an American singer from New Jersey famous for her songs by Burt Bacharach and Hal David. Heartbreaker was written and produced mostly by Barry Gibb of the Bee Gees. Its title track became a big hit in the United Kingdom and around the world."
+  },
+  {
+    "id": "hall-and-oates-h2o",
+    "title": "H2O",
+    "artist": "Hall & Oates",
+    "releaseDate": "1982",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Hall & Oates are an American pop duo from Philadelphia, Daryl Hall and John Oates. H2O was one of their most successful albums. It includes \"Maneater\", which reached number one in America, \"One on One\" and \"Family Man\"."
   },
   {
     "id": "japan-tin-drum",
@@ -13449,6 +13479,26 @@ window.DJ_ALBUMS = [
     "history": "Phil Collins is an English singer and drummer from London, also known as the drummer and singer of Genesis. Face Value, his first solo album, was written during his divorce. It includes \"In the Air Tonight\", famous for its huge drum break, and reached number one in the UK."
   },
   {
+    "id": "air-supply-the-one-that-you-love",
+    "title": "The One That You Love",
+    "artist": "Air Supply",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Air Supply are an Australian soft rock duo, Russell Hitchcock and Graham Russell. The One That You Love includes its title track, which reached number one in America, and \"Here I Am\" and \"Sweet Dreams\". Their romantic ballads made them one of the biggest soft rock acts of the early 1980s."
+  },
+  {
+    "id": "dan-fogelberg-the-innocent-age",
+    "title": "The Innocent Age",
+    "artist": "Dan Fogelberg",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Dan Fogelberg was an American singer and songwriter from Peoria, Illinois. The Innocent Age is a double album about growing up and life's changes. It includes \"Leader of the Band\", a tribute to his father, a bandleader, and \"Same Old Lang Syne\", about meeting an old love on Christmas Eve."
+  },
+  {
     "id": "miki-matsubara-pocket-park",
     "title": "Pocket Park",
     "artist": "Miki Matsubara",
@@ -13649,6 +13699,26 @@ window.DJ_ALBUMS = [
     "history": "Rod Stewart is a British rock and pop singer with a famous raspy voice, raised in London. Blondes Have More Fun reached number one in America. It includes \"Da Ya Think I'm Sexy?\", a disco-influenced song that became a worldwide number-one hit, though some rock fans disliked his turn toward disco."
   },
   {
+    "id": "barry-manilow-even-now",
+    "title": "Even Now",
+    "artist": "Barry Manilow",
+    "releaseDate": "1978",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Barry Manilow is an American singer, songwriter and pianist from Brooklyn, New York. Even Now has romantic pop ballads and upbeat songs. It includes \"Copacabana (At the Copa)\", a story song about a nightclub dancer that won a Grammy Award, and \"Can't Smile Without You\"."
+  },
+  {
+    "id": "little-river-band-sleeper-catcher",
+    "title": "Sleeper Catcher",
+    "artist": "Little River Band",
+    "releaseDate": "1978",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Little River Band are an Australian soft rock band from Melbourne known for smooth vocal harmonies. Sleeper Catcher was their most successful album in America. It includes \"Reminiscing\", a nostalgic song about an old romance, and \"Lady\"."
+  },
+  {
     "id": "billy-joel-the-stranger",
     "title": "The Stranger",
     "artist": "Billy Joel",
@@ -13687,6 +13757,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Linda Ronstadt is an American singer from Tucson, Arizona, famous for singing many different styles. Simple Dreams was produced by Peter Asher and spent five weeks at number one in America. It includes her versions of Buddy Holly's \"It's So Easy\", the Rolling Stones' \"Tumbling Dice\" and Warren Zevon's \"Poor Poor Pitiful Me\"."
+  },
+  {
+    "id": "james-taylor-jt",
+    "title": "JT",
+    "artist": "James Taylor",
+    "releaseDate": "1977",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "James Taylor is an American singer and songwriter from Boston, a leading figure of soft rock. JT has warm, relaxed songs played by skilled studio musicians. It includes his gentle version of \"Handy Man\", which won a Grammy Award, and \"Your Smiling Face\"."
+  },
+  {
+    "id": "kenny-loggins-celebrate-me-home",
+    "title": "Celebrate Me Home",
+    "artist": "Kenny Loggins",
+    "releaseDate": "1977",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kenny Loggins is an American singer and songwriter, first famous in the duo Loggins and Messina. Celebrate Me Home was his first solo album. Its title track, a warm song about coming home for the holidays, became one of his best-loved songs."
+  },
+  {
+    "id": "player-player",
+    "title": "Player",
+    "artist": "Player",
+    "releaseDate": "1977",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Player were an American soft rock band from Los Angeles formed by Peter Beckett and J.C. Crowley. Their debut album includes \"Baby Come Back\", a smooth song about regret after a breakup, which reached number one in America and became a soft rock classic."
   },
   {
     "id": "abba-arrival",
@@ -13789,6 +13889,16 @@ window.DJ_ALBUMS = [
     "history": "Barry Manilow is an American singer, songwriter and pianist from Brooklyn, New York. This One's for You includes the ballad \"Looks Like We Made It\", which reached number one in America, and \"Weekend in New England\". Its warm, romantic pop made him one of the biggest stars of the 1970s."
   },
   {
+    "id": "elton-john-blue-moves",
+    "title": "Blue Moves",
+    "artist": "Elton John",
+    "releaseDate": "1976",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Elton John is an English singer, pianist and songwriter. Blue Moves is a long double album with a darker, sadder mood than his earlier hits, written with Bernie Taupin. It includes \"Sorry Seems to Be the Hardest Word\", one of his most famous ballads."
+  },
+  {
     "id": "10cc-the-original-soundtrack",
     "title": "The Original Soundtrack",
     "artist": "10cc",
@@ -13827,6 +13937,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Elton John is an English singer and pianist. Captain Fantastic and the Brown Dirt Cowboy is an autobiographical album about the early years of his partnership with lyricist Bernie Taupin. It includes \"Someone Saved My Life Tonight\" and was the first album ever to debut at number one on the Billboard 200."
+  },
+  {
+    "id": "paul-simon-still-crazy-after-all-these-years",
+    "title": "Still Crazy After All These Years",
+    "artist": "Paul Simon",
+    "releaseDate": "1975",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Paul Simon is an American singer and songwriter from New Jersey, formerly of Simon & Garfunkel. Still Crazy After All These Years mixes pop, jazz and soul with thoughtful lyrics about middle age and divorce. It includes \"50 Ways to Leave Your Lover\" and won the Grammy Award for Album of the Year."
   },
   {
     "id": "sparks-kimono-my-house",
@@ -14007,6 +14127,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Seals and Crofts were an American soft rock duo from Texas, Jim Seals and Dash Crofts, who were followers of the Bahá'í faith. Summer Breeze mixes folk, pop and soft rock with gentle harmonies and mandolin. Its title track, a warm song about home and family, became their signature hit."
+  },
+  {
+    "id": "cat-stevens-catch-bull-at-four",
+    "title": "Catch Bull at Four",
+    "artist": "Cat Stevens",
+    "releaseDate": "1972",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Cat Stevens, later known as Yusuf Islam, is an English singer and songwriter from London. Catch Bull at Four has spiritual, searching songs with acoustic guitar, piano and synthesizer. It reached number one in America and includes \"Sitting\"."
+  },
+  {
+    "id": "america-homecoming",
+    "title": "Homecoming",
+    "artist": "America",
+    "releaseDate": "1972",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "America are an American soft rock band formed in London by the sons of American servicemen stationed there. Homecoming, their second album, has warm acoustic guitars and gentle harmonies. It includes \"Ventura Highway\", a breezy song about traveling and freedom."
   },
   {
     "id": "serge-gainsbourg-histoire-de-melody-nelson",
