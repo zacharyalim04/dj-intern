@@ -699,6 +699,16 @@ window.DJ_ALBUMS = [
     "history": "The Black Angels are an American psychedelic rock band from Austin, Texas, named after the Velvet Underground song \"The Black Angel's Death Song\". Passover was their debut album, with droning guitars, heavy rhythms and dark songs about war and death. They helped lead a revival of 1960s-style psychedelic rock."
   },
   {
+    "id": "red-hot-chili-peppers-stadium-arcadium",
+    "title": "Stadium Arcadium",
+    "artist": "Red Hot Chili Peppers",
+    "releaseDate": "2006",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Red Hot Chili Peppers are an American rock band from Los Angeles. Stadium Arcadium is a double album produced by Rick Rubin, full of John Frusciante's guitar playing. It includes \"Dani California\" and \"Snow (Hey Oh)\", debuted at number one and won the Grammy for Best Rock Album."
+  },
+  {
     "id": "panic-at-the-disco-a-fever-you-can-t-sweat-out",
     "title": "A Fever You Can't Sweat Out",
     "artist": "Panic! at the Disco",
@@ -747,6 +757,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Comets on Fire were a Santa Cruz band who played loud, explosive psychedelic rock, with singer Ethan Miller's voice fed through an Echoplex tape delay. Blue Cathedral, released on Sub Pop, combines heavy jams with moments of beauty. Guitarist Ben Chasny also leads the folk project Six Organs of Admittance."
+  },
+  {
+    "id": "u2-how-to-dismantle-an-atomic-bomb",
+    "title": "How to Dismantle an Atomic Bomb",
+    "artist": "U2",
+    "releaseDate": "2004",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "U2 are an Irish rock band from Dublin. How to Dismantle an Atomic Bomb is a guitar-driven rock album with songs about Bono's late father. It includes \"Vertigo\", famous from an iPod commercial, and \"City of Blinding Lights\", and won Grammys including Album of the Year."
   },
   {
     "id": "muse-absolution",
@@ -877,6 +897,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Porcupine Tree were an English band led by Steven Wilson. In Absentia mixes progressive rock with heavier, metal-influenced guitars and dark lyrics about serial killers and loneliness. Songs like \"Trains\" and \"Blackest Eyes\" made it a favorite of progressive rock fans."
+  },
+  {
+    "id": "bruce-springsteen-the-rising",
+    "title": "The Rising",
+    "artist": "Bruce Springsteen",
+    "releaseDate": "2002",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Bruce Springsteen is an American rock singer and songwriter from New Jersey. The Rising was his first studio album with the E Street Band in almost twenty years, and many of its songs respond to the September 11 attacks. It won the Grammy for Best Rock Album and debuted at number one in America."
   },
   {
     "id": "the-white-stripes-white-blood-cells",
@@ -1269,6 +1299,16 @@ window.DJ_ALBUMS = [
     "history": "Rage Against the Machine were an American rock band from Los Angeles who mixed rap, metal and funk with radical politics. Evil Empire was their second album, with Tom Morello's inventive guitar sounds and Zack de la Rocha's furious rapping. It includes \"Bulls on Parade\" and debuted at number one."
   },
   {
+    "id": "pearl-jam-no-code",
+    "title": "No Code",
+    "artist": "Pearl Jam",
+    "releaseDate": "1996",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pearl Jam are an American rock band from Seattle led by singer Eddie Vedder. No Code is a quieter, more experimental album influenced by world music, folk and garage rock. It debuted at number one in America and includes \"Who You Are\" and \"Hail, Hail\"."
+  },
+  {
     "id": "oasis-what-s-the-story-morning-glory",
     "title": "(What's the Story) Morning Glory?",
     "artist": "Oasis",
@@ -1387,6 +1427,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Alice in Chains were an American rock band from Seattle, known for the dark, harmonized vocals of Layne Staley and Jerry Cantrell. Their self-titled album, nicknamed Tripod for the three-legged dog on its cover, is heavy, slow and bleak. It includes \"Grind\" and \"Heaven Beside You\" and debuted at number one."
+  },
+  {
+    "id": "green-day-insomniac",
+    "title": "Insomniac",
+    "artist": "Green Day",
+    "releaseDate": "1995",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Green Day are an American punk rock band from the San Francisco Bay Area led by singer Billie Joe Armstrong. Insomniac, made after their huge breakthrough Dookie, has a darker, angrier sound. It includes \"Brain Stew\", \"Jaded\" and \"Geek Stink Breath\"."
   },
   {
     "id": "nirvana-mtv-unplugged-in-new-york",
@@ -1717,6 +1767,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Morphine were a Boston trio of Mark Sandman on two-string slide bass, Dana Colley on baritone saxophone and a drummer, with no guitar. Cure for Pain is dark, smoky and sexy, with Sandman's deep voice. Songs like \"Buena\" made it a cult classic. Sandman died on stage in 1999."
+  },
+  {
+    "id": "u2-zooropa",
+    "title": "Zooropa",
+    "artist": "U2",
+    "releaseDate": "1993",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "U2 are an Irish rock band from Dublin. Zooropa was recorded quickly during a break in their Zoo TV tour and mixes rock with electronic and dance sounds. It includes \"Numb\", sung by the Edge, \"Stay (Faraway, So Close!)\" and \"The Wanderer\" with Johnny Cash, and won a Grammy."
   },
   {
     "id": "stone-temple-pilots-core",
@@ -2059,6 +2119,16 @@ window.DJ_ALBUMS = [
     "history": "The Rolling Stones are an English rock band from London. Steel Wheels was made after Mick Jagger and Keith Richards repaired their friendship following a period of public arguments. It launched a huge world tour and includes \"Mixed Emotions\" and \"Rock and a Hard Place\"."
   },
   {
+    "id": "aerosmith-pump",
+    "title": "Pump",
+    "artist": "Aerosmith",
+    "releaseDate": "1989",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Aerosmith are an American rock band from Boston led by Steven Tyler and Joe Perry. Pump continued their big comeback in the late 1980s and sold millions of copies. It includes \"Love in an Elevator\", \"Janie's Got a Gun\", which won a Grammy, and \"What It Takes\"."
+  },
+  {
     "id": "mudhoney-superfuzz-bigmuff",
     "title": "Superfuzz Bigmuff",
     "artist": "Mudhoney",
@@ -2227,6 +2297,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Bruce Springsteen is an American rock singer and songwriter from New Jersey. Tunnel of Love is a quieter, more personal album about love, doubt and marriage, made mostly without the E Street Band. It includes \"Brilliant Disguise\" and \"Tougher Than the Rest\" and reached number one in America and the UK."
+  },
+  {
+    "id": "aerosmith-permanent-vacation",
+    "title": "Permanent Vacation",
+    "artist": "Aerosmith",
+    "releaseDate": "1987",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Aerosmith are an American rock band from Boston. Permanent Vacation was their comeback album after the band members got sober, working with outside songwriters like Desmond Child. It includes \"Dude (Looks Like a Lady)\", \"Rag Doll\" and \"Angel\"."
   },
   {
     "id": "bon-jovi-slippery-when-wet",
@@ -2557,6 +2637,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "David Bowie was an English singer and songwriter from London. Let's Dance was co-produced by Nile Rodgers of Chic and features blues guitarist Stevie Ray Vaughan. Its dance-pop sound became the best-selling album of his career, with hits like \"Let's Dance\", \"China Girl\" and \"Modern Love\"."
+  },
+  {
+    "id": "pink-floyd-the-final-cut",
+    "title": "The Final Cut",
+    "artist": "Pink Floyd",
+    "releaseDate": "1983",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pink Floyd were an English rock band from London. The Final Cut was written almost entirely by Roger Waters as a requiem for his father, who died in World War II. It was the last album with Waters, and keyboardist Richard Wright does not appear on it at all."
   },
   {
     "id": "mission-of-burma-vs",
@@ -3129,6 +3219,16 @@ window.DJ_ALBUMS = [
     "history": "Dire Straits were an English rock band from London led by Mark Knopfler. Making Movies has longer, more dramatic songs, with keyboards played by Roy Bittan of Bruce Springsteen's E Street Band. It includes \"Romeo and Juliet\", \"Tunnel of Love\" and \"Skateaway\"."
   },
   {
+    "id": "the-rolling-stones-emotional-rescue",
+    "title": "Emotional Rescue",
+    "artist": "The Rolling Stones",
+    "releaseDate": "1980",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Rolling Stones are an English rock band from London. Emotional Rescue was made from sessions in Paris and the Bahamas and mixes rock with disco, reggae and country. Its title song, sung by Mick Jagger in falsetto, was a big hit, and the album reached number one in America and the UK."
+  },
+  {
     "id": "the-clash-london-calling",
     "title": "London Calling",
     "artist": "The Clash",
@@ -3439,6 +3539,16 @@ window.DJ_ALBUMS = [
     "history": "David Bowie was an English singer and songwriter from London. Lodger was the last of his three albums made with Brian Eno, known as the Berlin Trilogy, though it was mostly recorded in Switzerland and New York. It mixes world-music influences with art rock and includes \"Boys Keep Swinging\" and \"DJ\"."
   },
   {
+    "id": "the-police-reggatta-de-blanc",
+    "title": "Reggatta de Blanc",
+    "artist": "The Police",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Police were an English rock band from London made up of Sting, Andy Summers and Stewart Copeland. Reggatta de Blanc, French-sounding slang for \"white reggae\", mixes rock and reggae. It includes \"Message in a Bottle\" and \"Walking on the Moon\", both UK number-one hits."
+  },
+  {
     "id": "cheap-trick-cheap-trick-at-budokan",
     "title": "Cheap Trick at Budokan",
     "artist": "Cheap Trick",
@@ -3727,6 +3837,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Queen were an English rock band from London with singer Freddie Mercury and guitarist Brian May. Jazz, despite its name, is a rock album that mixes many styles, recorded partly in France and Switzerland. It includes \"Bicycle Race\", \"Fat Bottomed Girls\" and \"Don't Stop Me Now\", which later became one of their most loved songs."
+  },
+  {
+    "id": "rush-hemispheres",
+    "title": "Hemispheres",
+    "artist": "Rush",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rush were a Canadian rock band from Toronto made up of Geddy Lee, Alex Lifeson and Neil Peart. Hemispheres has a side-long song about the battle between the gods of reason and emotion. It also includes \"La Villa Strangiato\", a complex nine-minute instrumental."
   },
   {
     "id": "queen-news-of-the-world",
@@ -5407,6 +5527,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Johnny Winter was an American blues guitarist and singer from Texas, known for his fast, fiery playing. Johnny Winter And was made with a new rock band featuring guitarist Rick Derringer, and moved him from straight blues to hard rock. It includes \"Rock and Roll, Hoochie Koo\", later a hit for Derringer."
+  },
+  {
+    "id": "pink-floyd-atom-heart-mother",
+    "title": "Atom Heart Mother",
+    "artist": "Pink Floyd",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pink Floyd were an English rock band from London. Atom Heart Mother was their first number-one album in the UK. Its side-long title piece features a brass band and choir arranged with composer Ron Geesin, and its famous cover shows just a cow in a field, with no band name or title."
   },
   {
     "id": "the-rolling-stones-let-it-bleed",
