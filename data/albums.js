@@ -8079,6 +8079,26 @@ window.DJ_ALBUMS = [
     "history": "Lisa Stansfield is an English singer from Rochdale, near Manchester, with a soulful voice. Her debut Affection mixes pop, dance and soul. It includes \"All Around the World\", which reached number one in the UK and topped the R&B chart in the US, a rare feat for a British white singer."
   },
   {
+    "id": "jason-donovan-ten-good-reasons",
+    "title": "Ten Good Reasons",
+    "artist": "Jason Donovan",
+    "releaseDate": "1989",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jason Donovan is an Australian singer and actor who became famous on the soap opera Neighbours with Kylie Minogue. Ten Good Reasons, produced by Stock Aitken Waterman, was the best-selling album of 1989 in the UK. It includes \"Too Many Broken Hearts\" and \"Sealed with a Kiss\"."
+  },
+  {
+    "id": "milli-vanilli-girl-you-know-it-s-true",
+    "title": "Girl You Know It's True",
+    "artist": "Milli Vanilli",
+    "releaseDate": "1989",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Milli Vanilli were a pop duo of Rob Pilatus and Fab Morvan, created by German producer Frank Farian. Their album sold millions and won them the Grammy for Best New Artist. In 1990 it was revealed that they had not sung on the record at all, and their Grammy was taken away, one of pop's biggest scandals."
+  },
+  {
     "id": "roxette-look-sharp",
     "title": "Look Sharp!",
     "artist": "Roxette",
@@ -8147,6 +8167,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Enya is an Irish singer and musician from Donegal who was briefly part of her family's band Clannad. Watermark is built from many layers of her own voice and soft keyboards. \"Orinoco Flow\" topped the UK chart, and the album sold millions, creating a popular new style of new age pop."
+  },
+  {
+    "id": "johnny-hates-jazz-turn-back-the-clock",
+    "title": "Turn Back the Clock",
+    "artist": "Johnny Hates Jazz",
+    "releaseDate": "1988",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Hates Jazz were an English pop trio from London led by singer Clark Datchler. Their only album with him, Turn Back the Clock, reached number one in the UK. It includes \"Shattered Dreams\", a hit in the US too, and \"I Don't Want to Be a Hero\", polished pop with sad lyrics."
+  },
+  {
+    "id": "bros-push",
+    "title": "Push",
+    "artist": "Bros",
+    "releaseDate": "1988",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Bros were an English pop group of twin brothers Matt and Luke Goss and bassist Craig Logan. Push mixes pop with dance beats and made them teen idols, with fans called Brosettes. It includes \"When Will I Be Famous?\" and \"I Owe You Nothing\", a UK number one."
+  },
+  {
+    "id": "martika-martika",
+    "title": "Martika",
+    "artist": "Martika",
+    "releaseDate": "1988",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Martika is an American singer from Los Angeles with Cuban parents who started as a child actress on the TV show Kids Incorporated. Her debut includes \"Toy Soldiers\", a song about drug addiction that reached number one in the US, and a cover of Carole King's \"I Feel the Earth Move\"."
   },
   {
     "id": "george-michael-faith",
@@ -8259,6 +8309,36 @@ window.DJ_ALBUMS = [
     "history": "Taylor Dayne is an American singer from Long Island, New York, with a powerful voice. Her debut album mixes dance-pop with big ballads. It includes the title track, \"Prove Your Love\" and \"I'll Always Love You\", all top-ten hits in the US."
   },
   {
+    "id": "t-pau-bridge-of-spies",
+    "title": "Bridge of Spies",
+    "artist": "T'Pau",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "T'Pau were an English band from Shropshire led by singer Carol Decker, named after a Vulcan character in Star Trek. Bridge of Spies mixes pop with rock guitars and big choruses. It includes \"China in Your Hand\", a UK number one, and \"Heart and Soul\", a hit in the US."
+  },
+  {
+    "id": "deacon-blue-raintown",
+    "title": "Raintown",
+    "artist": "Deacon Blue",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Deacon Blue are a Scottish band from Glasgow led by singer Ricky Ross. Their debut Raintown is a moody, soulful pop album about life in Glasgow. It includes \"Dignity\", about a council worker who dreams of buying a boat, and \"When Will You (Make My Telephone Ring)\"."
+  },
+  {
+    "id": "wet-wet-wet-popped-in-souled-out",
+    "title": "Popped In Souled Out",
+    "artist": "Wet Wet Wet",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wet Wet Wet are a Scottish band from Clydebank led by singer Marti Pellow, known for his big smile. Their debut mixes pop with soul influences and reached number one in the UK. It includes \"Wishing I Was Lucky\", \"Sweet Little Mystery\" and \"Angel Eyes\"."
+  },
+  {
     "id": "xtc-skylarking",
     "title": "Skylarking",
     "artist": "XTC",
@@ -8317,6 +8397,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Colour of Spring was Talk Talk's move away from synth-pop toward organic instruments, with organ, piano and acoustic sounds. \"Life's What You Make It\" became a hit. It was their best-selling album and gave Mark Hollis the freedom to make the experimental Spirit of Eden."
+  },
+  {
+    "id": "the-bangles-different-light",
+    "title": "Different Light",
+    "artist": "The Bangles",
+    "releaseDate": "1986",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Bangles were an American band from Los Angeles led by singers Susanna Hoffs and Vicki Peterson, who started in the 1960s-influenced Paisley Underground scene. Different Light includes \"Manic Monday\", written by Prince, and \"Walk Like an Egyptian\", which became a US number one."
   },
   {
     "id": "kate-bush-hounds-of-love",
@@ -8497,6 +8587,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Nik Kershaw is an English singer and guitarist who became a teen idol in the mid-1980s. His debut Human Racing includes \"Wouldn't It Be Good\" and \"I Won't Let the Sun Go Down on Me\", both big UK hits. He played at Live Aid in 1985 and later wrote hits for other singers."
+  },
+  {
+    "id": "bronski-beat-the-age-of-consent",
+    "title": "The Age of Consent",
+    "artist": "Bronski Beat",
+    "releaseDate": "1984",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bronski Beat were an English synth-pop trio from London whose members were openly gay, with singer Jimmy Somerville's high falsetto. The Age of Consent includes \"Smalltown Boy\", about a gay teenager who leaves his family and hometown. Its title protested Britain's unequal age-of-consent laws."
+  },
+  {
+    "id": "frankie-goes-to-hollywood-welcome-to-the-pleasuredome",
+    "title": "Welcome to the Pleasuredome",
+    "artist": "Frankie Goes to Hollywood",
+    "releaseDate": "1984",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Frankie Goes to Hollywood were an English band from Liverpool led by singer Holly Johnson. Their double album debut, produced by Trevor Horn, includes \"Relax\", which was banned by the BBC and became one of the biggest UK singles ever, along with \"Two Tribes\" and \"The Power of Love\"."
+  },
+  {
+    "id": "alison-moyet-alf",
+    "title": "Alf",
+    "artist": "Alison Moyet",
+    "releaseDate": "1984",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alison Moyet is an English singer from Basildon with a deep, bluesy voice who was half of the synth-pop duo Yazoo. Her solo debut Alf, named after her nickname, reached number one in the UK. It includes \"Love Resurrection\" and \"All Cried Out\"."
   },
   {
     "id": "anri-timely",
