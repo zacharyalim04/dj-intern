@@ -36179,6 +36179,16 @@ window.DJ_ALBUMS = [
     "history": "The Wailin' Jennys are a Canadian folk group from Winnipeg, known for close three-part harmonies between three women singers. 40 Days was their first full album and mixes original songs with traditional folk tunes. Their gentle, beautiful singing later made them regulars on the radio show A Prairie Home Companion."
   },
   {
+    "id": "loretta-lynn-van-lear-rose",
+    "title": "Van Lear Rose",
+    "artist": "Loretta Lynn",
+    "releaseDate": "2004",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Loretta Lynn was an American country singer from Kentucky, the coal miner's daughter who became a legend. Van Lear Rose was produced by Jack White of the White Stripes, who also plays guitar on it, and mixes her classic country storytelling with raw garage-rock energy. It won two Grammy Awards."
+  },
+  {
     "id": "brad-paisley-mud-on-the-tires",
     "title": "Mud on the Tires",
     "artist": "Brad Paisley",
@@ -36349,6 +36359,16 @@ window.DJ_ALBUMS = [
     "history": "Pat Green is an American country singer from Texas who built a huge following at college bars and dance halls before signing with a major label. Three Days was his first major-label album and mixes Texas country with rock energy. He became a leading figure of the Red Dirt and Texas country scenes."
   },
   {
+    "id": "patty-loveless-mountain-soul",
+    "title": "Mountain Soul",
+    "artist": "Patty Loveless",
+    "releaseDate": "2001",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Patty Loveless is an American country singer from Kentucky, the daughter of a coal miner and a distant cousin of Loretta Lynn. Mountain Soul was a return to the bluegrass and Appalachian music of her childhood, with acoustic instruments and traditional songs. Critics praised it as one of her best records."
+  },
+  {
     "id": "emmylou-harris-red-dirt-girl",
     "title": "Red Dirt Girl",
     "artist": "Emmylou Harris",
@@ -36449,6 +36469,16 @@ window.DJ_ALBUMS = [
     "history": "Marty Stuart is an American country singer and guitarist from Mississippi who played with Johnny Cash as a young man. The Pilgrim is a concept album based on a true story of love and loss in his hometown, mixing country, bluegrass and rock. Guests include Johnny Cash, Ralph Stanley, Emmylou Harris and Earl Scruggs."
   },
   {
+    "id": "dolly-parton-the-grass-is-blue",
+    "title": "The Grass Is Blue",
+    "artist": "Dolly Parton",
+    "releaseDate": "1999",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dolly Parton is an American country singer and songwriter from Tennessee, one of the most famous figures in country music. The Grass Is Blue was her first full bluegrass album, a return to the mountain music of her childhood, with top bluegrass players. It won the Grammy Award for Best Bluegrass Album."
+  },
+  {
     "id": "lucinda-williams-car-wheels-on-a-gravel-road",
     "title": "Car Wheels on a Gravel Road",
     "artist": "Lucinda Williams",
@@ -36477,6 +36507,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ralph Stanley was an American bluegrass singer and banjo player from Virginia who formed the Stanley Brothers with his brother Carter in the 1940s. Clinch Mountain Country is a double album of duets with stars like Bob Dylan, George Jones and Dwight Yoakam. His singing in O Brother, Where Art Thou? made him famous to a new audience."
+  },
+  {
+    "id": "willie-nelson-teatro",
+    "title": "Teatro",
+    "artist": "Willie Nelson",
+    "releaseDate": "1998",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Willie Nelson is an American country singer and songwriter from Texas. Teatro was produced by Daniel Lanois, known for his work with U2 and Bob Dylan, and recorded in an old theater in California. It has a dark, atmospheric sound with Latin rhythms, and Emmylou Harris sings harmony on many songs."
   },
   {
     "id": "shania-twain-come-on-over",
@@ -36637,6 +36677,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "David Ball is an American country singer and songwriter from South Carolina who earlier played in the Texas band Uncle Walt's Band. Thinkin' Problem includes the title song, a clever play on the phrase drinking problem about a man who cannot stop thinking about his ex. It became a big hit."
+  },
+  {
+    "id": "johnny-cash-american-recordings",
+    "title": "American Recordings",
+    "artist": "Johnny Cash",
+    "releaseDate": "1994",
+    "genre": "Country / Folk",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Cash was an American country singer from Arkansas, known as the Man in Black. American Recordings was the first of his albums produced by Rick Rubin and features only his voice and acoustic guitar, with songs old and new, including some recorded live. It revived his career and introduced him to younger listeners."
   },
   {
     "id": "nanci-griffith-other-voices-other-rooms",
@@ -37039,6 +37089,26 @@ window.DJ_ALBUMS = [
     "history": "Vern Gosdin was an American country singer from Alabama known as The Voice for his deep, aching delivery of sad songs. Chiseled in Stone includes the title song, about a man who learns the real meaning of loss from a widower, which won the CMA Song of the Year award. It is one of the great traditional country records of the 1980s."
   },
   {
+    "id": "lucinda-williams-lucinda-williams",
+    "title": "Lucinda Williams",
+    "artist": "Lucinda Williams",
+    "releaseDate": "1988",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lucinda Williams is an American singer and songwriter from Louisiana, the daughter of poet Miller Williams. Her self-titled album, released by the small punk label Rough Trade, mixes country, folk, blues and rock. It includes \"Passionate Kisses\", later a Grammy-winning hit for Mary Chapin Carpenter, and \"Changed the Locks\"."
+  },
+  {
+    "id": "steve-earle-copperhead-road",
+    "title": "Copperhead Road",
+    "artist": "Steve Earle",
+    "releaseDate": "1988",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Steve Earle is an American singer and songwriter from Virginia, raised in Texas. Copperhead Road mixes country with hard rock, and its title song, about a Vietnam veteran who grows marijuana in the Tennessee hills, became his most famous song. The album includes a duet with the Irish band the Pogues."
+  },
+  {
     "id": "dolly-parton-linda-ronstadt-and-emmylou-harris-trio",
     "title": "Trio",
     "artist": "Dolly Parton, Linda Ronstadt & Emmylou Harris",
@@ -37097,6 +37167,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kathy Mattea is an American country singer from West Virginia, known for her warm alto voice and interest in folk and acoustic music. Untasted Honey was her breakthrough album and includes \"Goin' Gone\", her first number-one hit, and \"Eighteen Wheels and a Dozen Roses\", a story song about a retiring truck driver."
+  },
+  {
+    "id": "dwight-yoakam-hillbilly-deluxe",
+    "title": "Hillbilly Deluxe",
+    "artist": "Dwight Yoakam",
+    "releaseDate": "1987",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dwight Yoakam is an American country singer from Kentucky, raised in Ohio, who built his career in the Los Angeles club scene playing honky-tonk with punk energy. Hillbilly Deluxe was his second album, with his twangy Bakersfield sound, and includes \"Little Sister\" and \"Always Late with Your Kisses\"."
+  },
+  {
+    "id": "randy-travis-always-and-forever",
+    "title": "Always & Forever",
+    "artist": "Randy Travis",
+    "releaseDate": "1987",
+    "genre": "Country / Folk",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Randy Travis is an American country singer from North Carolina with a deep, rich baritone that helped bring back traditional country. Always & Forever includes \"Forever and Ever, Amen\", a sweet love song that became a number-one hit and won awards. The album spent many weeks at the top of the country chart."
   },
   {
     "id": "randy-travis-storms-of-life",
@@ -37439,6 +37529,16 @@ window.DJ_ALBUMS = [
     "history": "Johnny Paycheck was an American country singer from Ohio who played with George Jones and became an outlaw country figure. The title song of Take This Job and Shove It was written by David Allan Coe and became a number-one country hit and an anthem for fed-up workers. It later inspired a 1981 movie of the same name."
   },
   {
+    "id": "emmylou-harris-luxury-liner",
+    "title": "Luxury Liner",
+    "artist": "Emmylou Harris",
+    "releaseDate": "1977",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Emmylou Harris is an American singer from Alabama who sang with Gram Parsons before starting her solo career. Luxury Liner mixes country, rock and folk with her pure, clear voice and her talented Hot Band, featuring guitarist Albert Lee. It includes a version of Townes Van Zandt's \"Pancho and Lefty\"."
+  },
+  {
     "id": "ola-belle-reed-my-epitaph",
     "title": "My Epitaph",
     "artist": "Ola Belle Reed",
@@ -37707,6 +37807,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bob Wills was an American fiddler and bandleader from Texas who led the Texas Playboys and helped create western swing, a mix of country, jazz and big-band music. For the Last Time reunited his old band, with Merle Haggard as a guest. Wills suffered a stroke during the sessions and died the following year."
+  },
+  {
+    "id": "willie-nelson-phases-and-stages",
+    "title": "Phases and Stages",
+    "artist": "Willie Nelson",
+    "releaseDate": "1974",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Willie Nelson is an American country singer and songwriter from Abbott, Texas, a leader of the outlaw country movement. Phases and Stages is a concept album about a divorce, with the first side told from the wife's view and the second from the husband's. It was recorded at Muscle Shoals with producer Jerry Wexler."
   },
   {
     "id": "waylon-jennings-honky-tonk-heroes",
@@ -38457,6 +38567,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Leo Kottke is an American acoustic guitarist from Georgia who grew up partly in Minnesota. 6- and 12-String Guitar, released on John Fahey's Takoma label, is an instrumental album of fast, complex fingerpicking, known as the armadillo album for its cover. It became one of Takoma's best-selling records."
+  },
+  {
+    "id": "townes-van-zandt-our-mother-the-mountain",
+    "title": "Our Mother the Mountain",
+    "artist": "Townes Van Zandt",
+    "releaseDate": "1969",
+    "genre": "Country / Folk",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Townes Van Zandt was an American singer and songwriter from Texas, one of the most admired songwriters in country and folk. Our Mother the Mountain was his second album, with dark, poetic songs like \"Kathleen\" and \"Snake Mountain Blues\". He was little known in his lifetime but hugely influential."
   },
   {
     "id": "glen-campbell-wichita-lineman",
