@@ -1649,6 +1649,16 @@ window.DJ_ALBUMS = [
     "history": "The Tragically Hip were a rock band from Kingston, Ontario, led by poetic singer Gord Downie, and one of the most loved bands in Canada. Fully Completely includes \"Courage\" and \"Fifty Mission Cap\", about hockey player Bill Barilko. It sold over a million copies in Canada."
   },
   {
+    "id": "chris-bell-i-am-the-cosmos",
+    "title": "I Am the Cosmos",
+    "artist": "Chris Bell",
+    "releaseDate": "1992",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Chris Bell was an American singer and guitarist from Memphis who co-founded Big Star with Alex Chilton. He recorded these songs in the 1970s after leaving the band, but they were not released as an album until 1992, years after he died in a car crash in 1978. Its title track and \"You and Your Sister\" are now cult classics."
+  },
+  {
     "id": "u2-achtung-baby",
     "title": "Achtung Baby",
     "artist": "U2",
@@ -3549,6 +3559,26 @@ window.DJ_ALBUMS = [
     "history": "Rory Gallagher was an Irish blues rock guitarist from Cork, famous for his battered Stratocaster guitar and his plaid shirts. Irish Tour '74 was recorded live in Cork, Dublin and Belfast at a time when few musicians played in Northern Ireland because of the Troubles. It is one of the great live rock albums."
   },
   {
+    "id": "gong-you",
+    "title": "You",
+    "artist": "Gong",
+    "releaseDate": "1974",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gong are a band led by Australian musician Daevid Allen, a founder of Soft Machine. You is the third part of the Radio Gnome Invisible trilogy, a silly, spiritual story about flying teapots and pot head pixies. It mixes space rock and jazz with Steve Hillage's glistening guitar."
+  },
+  {
+    "id": "hatfield-and-the-north-hatfield-and-the-north",
+    "title": "Hatfield and the North",
+    "artist": "Hatfield and the North",
+    "releaseDate": "1974",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Hatfield and the North were an English band from the Canterbury scene with bassist Richard Sinclair, guitarist Phil Miller, keyboardist Dave Stewart and drummer Pip Pyle. Their debut mixes jazz, rock, humor and soft vocals, and Robert Wyatt sings on one track. It is a favorite of Canterbury fans."
+  },
+  {
     "id": "the-who-quadrophenia",
     "title": "Quadrophenia",
     "artist": "The Who",
@@ -3677,6 +3707,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Montrose were an American hard rock band led by guitarist Ronnie Montrose, with a young Sammy Hagar on vocals. Their debut is tough, riff-heavy rock with songs like \"Bad Motor Scooter\" and \"Rock the Nation\". It was called America's answer to Led Zeppelin and influenced Van Halen."
+  },
+  {
+    "id": "hawkwind-space-ritual",
+    "title": "Space Ritual",
+    "artist": "Hawkwind",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Hawkwind are an English space rock band whose lineup in 1973 included Lemmy, later of Motörhead, on bass. Space Ritual is a double live album with pounding, hypnotic riffs, swirling electronics and science-fiction poetry by Robert Calvert and Michael Moorcock. It is the classic recording of their famous light shows."
+  },
+  {
+    "id": "magma-mekanik-destruktiw-kommandoh",
+    "title": "Mëkanïk Dëstruktïẁ Kömmandöh",
+    "artist": "Magma",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Magma are a French band led by drummer Christian Vander, who invented a language called Kobaïan for their lyrics. Mëkanïk Dëstruktïẁ Kömmandöh is an intense, repeating, choir-driven piece about a prophet warning humanity. Their style, called zeuhl, mixes rock, jazz and classical music."
+  },
+  {
+    "id": "henry-cow-legend",
+    "title": "Legend",
+    "artist": "Henry Cow",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Henry Cow were an English avant-garde rock band formed at Cambridge University by guitarist Fred Frith and Tim Hodgkinson. Legend, their debut on the Virgin label, mixes rock with jazz, contemporary classical music and improvisation. Its cover shows a painted sock, which became the band's symbol."
   },
   {
     "id": "lou-reed-transformer",
@@ -4229,6 +4289,16 @@ window.DJ_ALBUMS = [
     "history": "The Guess Who were a Canadian rock band from Winnipeg with singer Burton Cummings and guitarist Randy Bachman. American Woman includes its title track, a heavy rock song that became the first number-one hit in the US by a Canadian band, and the ballad \"No Sugar Tonight/New Mother Nature\"."
   },
   {
+    "id": "amon-duul-ii-yeti",
+    "title": "Yeti",
+    "artist": "Amon Düül II",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Amon Düül II were a German band that came from a political commune in Munich. Yeti is a double album mixing heavy psychedelic rock, folk, long improvisations and dramatic vocals. It is one of the most important albums of krautrock, the experimental German rock of the late 1960s and 1970s."
+  },
+  {
     "id": "the-rolling-stones-let-it-bleed",
     "title": "Let It Bleed",
     "artist": "The Rolling Stones",
@@ -4709,6 +4779,26 @@ window.DJ_ALBUMS = [
     "history": "Moby Grape were a San Francisco band with three guitarists and five singers. Their debut mixes rock, country and blues with sharp harmonies. Their label released five singles at once, which looked like hype and hurt them. The album is now seen as one of the best of the San Francisco scene."
   },
   {
+    "id": "the-red-krayola-the-parable-of-arable-land",
+    "title": "The Parable of Arable Land",
+    "artist": "The Red Krayola",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Red Krayola are a band from Houston, Texas, led by Mayo Thompson, released on the same label as the 13th Floor Elevators. The Parable of Arable Land mixes psychedelic songs with noisy \"free form freak-outs\" played by a crowd of friends called the Familiar Ugly. It is a landmark of experimental rock."
+  },
+  {
+    "id": "pearls-before-swine-one-nation-underground",
+    "title": "One Nation Underground",
+    "artist": "Pearls Before Swine",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pearls Before Swine were an American band from Florida led by singer and songwriter Tom Rapp. One Nation Underground, released by ESP-Disk, mixes folk with psychedelic sounds and poetic anti-war lyrics. Its cover shows part of Hieronymus Bosch's painting The Garden of Earthly Delights."
+  },
+  {
     "id": "the-beatles-revolver",
     "title": "Revolver",
     "artist": "The Beatles",
@@ -4767,6 +4857,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Yardbirds were an English band whose guitarists included Eric Clapton, Jeff Beck and Jimmy Page. Roger the Engineer, named after the cartoon of their sound engineer on the cover, was their only album of all-original songs. Beck's inventive guitar playing on songs like \"Over Under Sideways Down\" made it influential."
+  },
+  {
+    "id": "the-fugs-the-fugs",
+    "title": "The Fugs",
+    "artist": "The Fugs",
+    "releaseDate": "1966",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Fugs were a band from New York's Lower East Side formed by poets Ed Sanders and Tuli Kupferberg. Their second album, released by ESP-Disk, mixes folk rock and garage rock with satire about sex, drugs and the Vietnam War, such as \"Kill for Peace\". They were a key band of the 1960s counterculture."
   },
   {
     "id": "the-beatles-rubber-soul",
@@ -12066,7 +12166,7 @@ window.DJ_ALBUMS = [
     "genre": "Hip-Hop",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "Killah Priest is a rapper from Brooklyn connected to the Wu-Tang Clan, first heard on \"B.I.B.L.E.\" on GZA's Liquid Swords. His debut Heavy Mental is full of deep lyrics about religion, history and spirituality over dark Wu-Tang-style beats. It reached the top ten in the US."
+    "history": "Killah Priest is a rapper from Brooklyn connected to the Wu-Tang Clan, first heard on \"B.I.B.L.E.\" on GZA's Liquid Swords. His debut Heavy Mental is full of deep lyrics about religion, history and spirituality over dark Wu-Tang-style beats, and is a cult favorite of Wu-Tang fans."
   },
   {
     "id": "company-flow-funcrusher-plus",
