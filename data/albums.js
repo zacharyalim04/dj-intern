@@ -8169,6 +8169,16 @@ window.DJ_ALBUMS = [
     "history": "Alvvays are a Toronto band led by Molly Rankin, whose father was a member of the famous Canadian folk group the Rankin Family. While making Blue Rev, a thief stole a recorder holding their demos, and a flood damaged their equipment. The band recorded the songs largely in quick live takes, creating a dense, shoegaze-tinged pop record."
   },
   {
+    "id": "beabadoobee-beatopia",
+    "title": "Beatopia",
+    "artist": "beabadoobee",
+    "releaseDate": "2022-07-15",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "beabadoobee is Bea Kristi, born in the Philippines and raised in London. She became known when her song \"Coffee\" was sampled in the viral hit \"Death Bed.\" Beatopia is named after an imaginary world she created when she was seven, and \"Glue Song\" became a hit on TikTok."
+  },
+  {
     "id": "wet-leg-wet-leg",
     "title": "Wet Leg",
     "artist": "Wet Leg",
@@ -8197,6 +8207,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Michelle Zauner's mother died of cancer in 2014, and her first albums as Japanese Breakfast dealt with grief. After writing a bestselling memoir, Crying in H Mart, about her Korean American family, food and loss, she made Jubilee as an album about joy. It earned two Grammy nominations, including Best New Artist."
+  },
+  {
+    "id": "taylor-swift-evermore",
+    "title": "evermore",
+    "artist": "Taylor Swift",
+    "releaseDate": "2020-12-11",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Taylor Swift released evermore just five months after folklore, calling it its \"sister record.\" Made with Aaron Dessner of the National during the pandemic, it continues the quiet, folk-inspired sound with story songs about fictional characters, such as \"no body, no crime,\" a murder ballad with Haim."
+  },
+  {
+    "id": "adrianne-lenker-songs",
+    "title": "songs",
+    "artist": "Adrianne Lenker",
+    "releaseDate": "2020-10-23",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Adrianne Lenker, the singer of Big Thief, spent part of the 2020 lockdown in a small cabin in the woods of western Massachusetts. She recorded songs there on an analog tape machine, capturing the sounds of rain and birds. The album is quiet and raw, about heartbreak after a relationship ended."
   },
   {
     "id": "glass-animals-dreamland",
@@ -8229,6 +8259,26 @@ window.DJ_ALBUMS = [
     "history": "Phoebe Bridgers grew up in Los Angeles and became known for sad, funny songs. Punisher is named after a word for a fan who talks too long without noticing the other person wants to leave. Bridgers said the title track imagines herself as a punisher to her hero Elliott Smith. The album ends with \"I Know the End,\" which builds into a scream about the apocalypse. It came out during the pandemic and earned four Grammy nominations."
   },
   {
+    "id": "fiona-apple-fetch-the-bolt-cutters",
+    "title": "Fetch the Bolt Cutters",
+    "artist": "Fiona Apple",
+    "releaseDate": "2020-04-17",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Fiona Apple recorded Fetch the Bolt Cutters at her home in Venice Beach over several years, using the house itself as an instrument, banging on walls and furniture and including her dogs barking. The title comes from the TV show The Fall. It won two Grammys and received a perfect score from Pitchfork."
+  },
+  {
+    "id": "tame-impala-the-slow-rush",
+    "title": "The Slow Rush",
+    "artist": "Tame Impala",
+    "releaseDate": "2020-02-14",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Kevin Parker, who writes and records all of Tame Impala's music himself, spent five years making The Slow Rush. It is about time passing, memory and change, and it blends psychedelic rock with disco and R&B. His home studio in Malibu was nearly destroyed by wildfires during the album's making."
+  },
+  {
     "id": "alex-g-house-of-sugar",
     "title": "House of Sugar",
     "artist": "Alex G",
@@ -8247,6 +8297,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "On Norman Fucking Rockwell!, Lana Del Rey worked with Jack Antonoff and drew on the Laurel Canyon singer-songwriters of the 1970s. The title mocks the idealized America of painter Norman Rockwell. Songs move from the nine-minute \"Venice Bitch\" to a cover of Sublime's \"Doin' Time.\" It was nominated for Album of the Year at the Grammys."
+  },
+  {
+    "id": "clairo-immunity",
+    "title": "Immunity",
+    "artist": "Clairo",
+    "releaseDate": "2019-08-02",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Clairo is Claire Cottrill from Atlanta and Massachusetts, who became famous at 19 when her lo-fi video for \"Pretty Girl,\" filmed on a webcam, went viral. Immunity, co-produced by Rostam Batmanglij, is a more polished album about her queer identity, her arthritis and growing up. \"Sofia\" became a hit."
   },
   {
     "id": "horse-jumper-of-love-so-divine",
@@ -8289,6 +8349,36 @@ window.DJ_ALBUMS = [
     "history": "Mitski Miyawaki was born in Japan and grew up moving between many countries because of her father's job. On Be the Cowboy, she played characters, writing songs about loneliness and longing. \"Nobody\" is a disco song about isolation. The album was named best album of 2018 by Pitchfork and other outlets."
   },
   {
+    "id": "snail-mail-lush",
+    "title": "Lush",
+    "artist": "Snail Mail",
+    "releaseDate": "2018-06-08",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Snail Mail is Lindsey Jordan from Ellicott City, Maryland, who started playing guitar at five and released her first songs as a teenager. Lush, her debut on Matador Records, is about young love and heartbreak, sung with surprising emotional power. \"Pristine\" became a favorite of indie fans."
+  },
+  {
+    "id": "arctic-monkeys-tranquility-base-hotel-and-casino",
+    "title": "Tranquility Base Hotel & Casino",
+    "artist": "Arctic Monkeys",
+    "releaseDate": "2018-05-11",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alex Turner wrote Tranquility Base Hotel & Casino on a piano given to him for his 30th birthday, imagining a luxury hotel on the moon. The album replaced guitar riffs with lounge music, crooning and science fiction themes. It confused many fans but became a cult favorite."
+  },
+  {
+    "id": "soccer-mommy-clean",
+    "title": "Clean",
+    "artist": "Soccer Mommy",
+    "releaseDate": "2018-03-02",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Soccer Mommy is Sophie Allison, a Nashville songwriter who began by posting songs on Bandcamp while studying at NYU. Clean, her first studio album, is about insecurity, jealousy and relationships. \"Your Dog\" became a fan favorite and an anthem about refusing to be controlled."
+  },
+  {
     "id": "car-seat-headrest-twin-fantasy",
     "title": "Twin Fantasy",
     "artist": "Car Seat Headrest",
@@ -8307,6 +8397,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Hovvdy are Charlie Martin and Will Taylor, two drummers from Austin, Texas, who decided to start a band together where they would trade off singing and songwriting. Cranberry is a soft, warm album of hazy guitar and hushed vocals, sometimes called \"pillowcore.\" Their songs focus on friendship, home and everyday moments."
+  },
+  {
+    "id": "phoebe-bridgers-stranger-in-the-alps",
+    "title": "Stranger in the Alps",
+    "artist": "Phoebe Bridgers",
+    "releaseDate": "2017-09-22",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Phoebe Bridgers grew up in Pasadena, California, and busked at farmers markets as a teenager. Stranger in the Alps, her debut, is a quiet, darkly funny album about death, depression and love. Its title comes from a censored version of a line in the film The Big Lebowski. It made her a voice for a generation of sad, witty songwriters."
   },
   {
     "id": "lorde-melodrama",
@@ -8339,6 +8439,26 @@ window.DJ_ALBUMS = [
     "history": "Mount Eerie is the later project of Phil Elverum. In 2016, his wife, the artist Geneviève Castrée, died of pancreatic cancer, leaving him with their young daughter. A Crow Looked at Me was recorded in the room where she died, using her instruments. Its songs are plain, unflinching descriptions of grief, and many listeners found it hard but important to hear."
   },
   {
+    "id": "mitski-puberty-2",
+    "title": "Puberty 2",
+    "artist": "Mitski",
+    "releaseDate": "2016-06-17",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mitski Miyawaki was born in Japan and moved often as a child because of her father's work, living in many countries. She studied composition at SUNY Purchase. Puberty 2 is about the impossibility of lasting happiness, and \"Your Best American Girl\" became an anthem about feeling like an outsider in an interracial relationship."
+  },
+  {
+    "id": "pinegrove-cardinal",
+    "title": "Cardinal",
+    "artist": "Pinegrove",
+    "releaseDate": "2016-02-12",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pinegrove are a band from Montclair, New Jersey, led by Evan Stephens Hall. Cardinal mixes indie rock with country twang and long, wordy lyrics about friendship and communication. The band's logo, two interlocking squares, became popular as a tattoo among fans. It became a cult favorite among young indie fans."
+  },
+  {
     "id": "beach-house-depression-cherry",
     "title": "Depression Cherry",
     "artist": "Beach House",
@@ -8367,6 +8487,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Andrew Hozier-Byrne grew up in Bray, Ireland, in a family that loved blues, and dropped out of Trinity College Dublin to pursue music. His debut includes \"Take Me to Church,\" a soulful song that criticizes the Catholic Church's treatment of gay people. Its video, showing a gay couple attacked, went viral and turned the song into a worldwide hit."
+  },
+  {
+    "id": "lana-del-rey-ultraviolence",
+    "title": "Ultraviolence",
+    "artist": "Lana Del Rey",
+    "releaseDate": "2014-06-13",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "For Ultraviolence, Lana Del Rey worked with Dan Auerbach of the Black Keys, who recorded the band playing live. The album is darker and more guitar-driven than Born to Die, with songs about toxic love and fame. Its title track's references to violence in relationships sparked controversy."
   },
   {
     "id": "mac-demarco-salad-days",
@@ -8407,6 +8537,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "The 1975 formed as teenagers in Wilmslow, near Manchester, and went through several band names for a decade before breaking through. Singer Matty Healy is the son of actors Denise Welch and Tim Healy. Their debut, with songs like \"Chocolate,\" \"Robbers\" and \"Sex,\" mixes 1980s pop sheen with indie rock, and its black-and-white look became iconic."
+  },
+  {
+    "id": "vampire-weekend-modern-vampires-of-the-city",
+    "title": "Modern Vampires of the City",
+    "artist": "Vampire Weekend",
+    "releaseDate": "2013-05-14",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Modern Vampires of the City is Vampire Weekend's most mature album, dealing with faith, mortality and growing older. Ezra Koenig and producer Ariel Rechtshaid used pitch-shifted vocals and unusual textures. \"Step\" and \"Hannah Hunt\" became fan favorites, and the album won the Grammy for Best Alternative Music Album."
   },
   {
     "id": "the-neighbourhood-i-love-you",
@@ -8489,6 +8629,16 @@ window.DJ_ALBUMS = [
     "history": "Teen Dream was Beach House's first album for Sub Pop and their breakthrough. Recorded in an old church in upstate New York, it sharpened their dream pop with stronger drums and hooks. Songs like \"Zebra\" and \"Norway\" became fan favorites, and the album was widely praised as one of the best of its year."
   },
   {
+    "id": "the-xx-xx",
+    "title": "xx",
+    "artist": "The xx",
+    "releaseDate": "2009-08-14",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The xx were teenage schoolmates in London who recorded their debut mostly at night in a garage studio. Its minimal sound of whispered duets, clean guitar and spare beats from Jamie xx was unlike anything else at the time. xx won the Mercury Prize, and its songs were used in countless TV shows and ads."
+  },
+  {
     "id": "florence-the-machine-lungs",
     "title": "Lungs",
     "artist": "Florence + the Machine",
@@ -8507,6 +8657,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Animal Collective grew up in Baltimore and named this album after an outdoor concert venue in Maryland. It mixes psychedelic pop with electronic loops and Beach Boys-style harmonies. \"My Girls,\" written by Panda Bear, is about wanting nothing more than a home for his wife and daughter. It became the band's most popular album and was released early after a leak."
+  },
+  {
+    "id": "vampire-weekend-vampire-weekend",
+    "title": "Vampire Weekend",
+    "artist": "Vampire Weekend",
+    "releaseDate": "2008-01-29",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Vampire Weekend met as students at Columbia University in New York. Their debut mixes indie rock with African guitar styles, inspired by Paul Simon's Graceland, and lyrics about Ivy League life. Songs like \"A-Punk\" and \"Oxford Comma\" became hits on blogs and in TV shows and films."
   },
   {
     "id": "have-a-nice-life-deathconsciousness",
@@ -8547,6 +8707,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Andrew VanWyngarden and Ben Goldwasser met as students at Wesleyan University in Connecticut and began making music as a joke. Their debut, produced by Dave Fridmann, includes \"Time to Pretend,\" a sarcastic fantasy about rock-star excess, plus \"Kids\" and \"Electric Feel.\" The songs became huge, and MGMT spent years trying to escape the hits with stranger music."
+  },
+  {
+    "id": "the-national-boxer",
+    "title": "Boxer",
+    "artist": "The National",
+    "releaseDate": "2007-05-22",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The National formed in Brooklyn by friends from Cincinnati, Ohio, including two pairs of brothers. Boxer is a quiet, elegant album about life in your thirties, with Matt Berninger's deep baritone and Bryan Devendorf's precise drumming. It slowly built their reputation, and \"Fake Empire\" was used in Barack Obama's campaign."
+  },
+  {
+    "id": "arctic-monkeys-favourite-worst-nightmare",
+    "title": "Favourite Worst Nightmare",
+    "artist": "Arctic Monkeys",
+    "releaseDate": "2007-04-23",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Arctic Monkeys made Favourite Worst Nightmare just a year after their record-breaking debut. It is faster and heavier, with Alex Turner's witty lyrics about nightlife and relationships. \"Fluorescent Adolescent\" and \"505,\" a slow-building love song, became fan favorites, and \"505\" later went viral on TikTok."
+  },
+  {
+    "id": "the-killers-sam-s-town",
+    "title": "Sam's Town",
+    "artist": "The Killers",
+    "releaseDate": "2006-10-02",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "The Killers came from Las Vegas, and Sam's Town is named after a casino there. After their glittery debut, singer Brandon Flowers wanted to make a grand, Springsteen-inspired album about America. \"When You Were Young\" became a hit, and the album later became a favorite of fans despite mixed reviews."
   },
   {
     "id": "arctic-monkeys-whatever-people-say-i-am-that-s-what-i-m-not",
@@ -8609,6 +8799,36 @@ window.DJ_ALBUMS = [
     "history": "The Killers formed in Las Vegas after Brandon Flowers, then working as a hotel bellhop, saw an Oasis concert and decided he wanted to make British-style rock. Their debut Hot Fuss mixes new wave synths with big guitars. \"Mr. Brightside,\" about the jealousy Flowers felt after discovering his girlfriend cheating, was one of the first songs they wrote. In the UK it has stayed on the charts for years."
   },
   {
+    "id": "modest-mouse-good-news-for-people-who-love-bad-news",
+    "title": "Good News for People Who Love Bad News",
+    "artist": "Modest Mouse",
+    "releaseDate": "2004-04-06",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Modest Mouse came from Issaquah, Washington, and spent years as an indie band with a devoted following. Good News for People Who Love Bad News includes \"Float On,\" an upbeat song about staying positive, written after a difficult period for singer Isaac Brock. It became their biggest hit."
+  },
+  {
+    "id": "franz-ferdinand-franz-ferdinand",
+    "title": "Franz Ferdinand",
+    "artist": "Franz Ferdinand",
+    "releaseDate": "2004-02-09",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Franz Ferdinand formed in Glasgow and named themselves after the archduke whose assassination started World War I. Their debut has danceable, angular guitar rock, and \"Take Me Out\" became one of the defining songs of the 2000s. It won the Mercury Prize."
+  },
+  {
+    "id": "the-strokes-room-on-fire",
+    "title": "Room on Fire",
+    "artist": "The Strokes",
+    "releaseDate": "2003-10-28",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "After the success of Is This It, the Strokes began recording their second album with Radiohead producer Nigel Godrich, but scrapped those sessions and returned to their original producer, Gordon Raphael. Room on Fire keeps their tight, retro sound, with Nick Valensi's guitar on \"12:51\" imitating a synthesizer."
+  },
+  {
     "id": "death-cab-for-cutie-transatlanticism",
     "title": "Transatlanticism",
     "artist": "Death Cab for Cutie",
@@ -8617,6 +8837,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Death Cab for Cutie came from Bellingham, Washington. Transatlanticism is about long-distance love and the distance between people, and its title track compares an ocean to tears that separate lovers. The TV show The O.C. featured the band heavily, which helped make the album their breakthrough."
+  },
+  {
+    "id": "yeah-yeah-yeahs-fever-to-tell",
+    "title": "Fever to Tell",
+    "artist": "Yeah Yeah Yeahs",
+    "releaseDate": "2003-04-29",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Yeah Yeah Yeahs formed in New York, led by Karen O, known for wild, theatrical performances. Fever to Tell is mostly raw garage rock, but its ballad \"Maps,\" which Karen O wrote for her boyfriend Angus Andrew, became one of the most beloved love songs of the decade."
   },
   {
     "id": "songs-ohia-the-magnolia-electric-co",
@@ -8669,6 +8899,26 @@ window.DJ_ALBUMS = [
     "history": "The Strokes were five young New Yorkers who brought back stripped-down garage rock inspired by the Velvet Underground and Television. Is This It was recorded quickly with producer Gordon Raphael, aiming for a raw, live sound. After the September 11 attacks, \"New York City Cops\" was removed from the US version, and the original cover photo of a gloved hand on a hip was replaced. The album sparked a rock revival."
   },
   {
+    "id": "the-shins-oh-inverted-world",
+    "title": "Oh, Inverted World",
+    "artist": "The Shins",
+    "releaseDate": "2001-06-19",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Shins were formed in Albuquerque, New Mexico, by James Mercer. Their debut is full of catchy, jangly pop songs. In the 2004 film Garden State, Natalie Portman's character tells Zach Braff that \"New Slang\" will change his life, and the scene made the band famous."
+  },
+  {
+    "id": "low-things-we-lost-in-the-fire",
+    "title": "Things We Lost in the Fire",
+    "artist": "Low",
+    "releaseDate": "2001-01-23",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Low were from Duluth, Minnesota, built around married couple Alan Sparhawk and Mimi Parker, who were Mormons. Their music was slow and quiet, often called slowcore. Things We Lost in the Fire, recorded by Steve Albini, is one of their warmest and best-loved albums. Mimi Parker died of cancer in 2022."
+  },
+  {
     "id": "life-without-buildings-any-other-city",
     "title": "Any Other City",
     "artist": "Life Without Buildings",
@@ -8699,6 +8949,56 @@ window.DJ_ALBUMS = [
     "history": "After touring OK Computer, Thom Yorke suffered from depression and writer's block and grew tired of rock music. Inspired by electronic artists like Aphex Twin, Radiohead made Kid A with synthesizers, drum machines and jazz brass, and Yorke cut up his lyrics and pulled lines out of a hat. They released no singles and few interviews, and leaked streams online helped build excitement. It debuted at number one in the US."
   },
   {
+    "id": "broadcast-the-noise-made-by-people",
+    "title": "The Noise Made by People",
+    "artist": "Broadcast",
+    "releaseDate": "2000-03-20",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Broadcast were a band from Birmingham, England, led by singer Trish Keenan, inspired by 1960s psychedelic pop and old electronic music from library records and film soundtracks. The Noise Made by People is eerie and beautiful. Keenan died of pneumonia in 2011."
+  },
+  {
+    "id": "american-football-american-football",
+    "title": "American Football",
+    "artist": "American Football",
+    "releaseDate": "1999-09-14",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "American Football were students at the University of Illinois who recorded one album and split up when they graduated. Its gentle, intricate guitars and sad lyrics about growing up drew a cult following, and the photo of a house on its cover became famous. They reunited in 2014 to huge demand."
+  },
+  {
+    "id": "the-magnetic-fields-69-love-songs",
+    "title": "69 Love Songs",
+    "artist": "The Magnetic Fields",
+    "releaseDate": "1999-09-07",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Stephin Merritt originally planned to write a hundred love songs for a stage revue, but settled on 69 for an album. The triple album covers every style of love song, from country to punk to show tunes, sung by Merritt and friends. It is witty, sad and clever, and became a landmark of indie pop."
+  },
+  {
+    "id": "elliott-smith-xo",
+    "title": "XO",
+    "artist": "Elliott Smith",
+    "releaseDate": "1998-08-25",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "XO was Elliott Smith's first album on a major label, after his song \"Miss Misery\" from the film Good Will Hunting was nominated for an Oscar. He performed it at the ceremony in a white suit, looking nervous among celebrities. XO adds lush arrangements to his quiet songs about loneliness and addiction."
+  },
+  {
+    "id": "sparklehorse-good-morning-spider",
+    "title": "Good Morning Spider",
+    "artist": "Sparklehorse",
+    "releaseDate": "1998-07-28",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Sparklehorse was the project of Mark Linkous from Virginia. In 1996, he overdosed in a London hotel room, and his legs were crushed under him for hours, leaving him in a wheelchair for months. Good Morning Spider was recorded during his recovery, mixing fragile ballads with noisy rock. He died in 2010."
+  },
+  {
     "id": "neutral-milk-hotel-aeroplane",
     "title": "In the Aeroplane Over the Sea",
     "artist": "Neutral Milk Hotel",
@@ -8717,6 +9017,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Duster were a band from San Jose, California, who recorded Stratosphere on cheap equipment in their home studio. Its slow, hazy songs sound like they are coming from outer space. The band split up a few years later. Their music was rediscovered by a younger generation through YouTube and streaming, and the record label Numero Group reissued their work in 2019."
+  },
+  {
+    "id": "cap-n-jazz-shmap-n-shmazz",
+    "title": "Shmap'n Shmazz",
+    "artist": "Cap'n Jazz",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Cap'n Jazz were a band of teenagers in Chicago, including brothers Tim and Mike Kinsella, who played frantic, emotional punk. They broke up before their members turned 20, but their recordings were collected on Shmap'n Shmazz. Members went on to form American Football, Joan of Arc and the Promise Ring."
+  },
+  {
+    "id": "modest-mouse-the-lonesome-crowded-west",
+    "title": "The Lonesome Crowded West",
+    "artist": "Modest Mouse",
+    "releaseDate": "1997-11-18",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Lonesome Crowded West is a sprawling album about the American Northwest, where shopping malls and strip malls spread over the landscape. Isaac Brock's songs swing between quiet and furious. It influenced many indie bands, and fans still consider it Modest Mouse's masterpiece."
   },
   {
     "id": "radiohead-ok-computer",
@@ -8739,6 +9059,26 @@ window.DJ_ALBUMS = [
     "history": "Elliott Smith grew up in Texas and Portland, Oregon, and played in the punk band Heatmiser before turning to quiet, whispered songs. Either/Or, named after a book by philosopher Søren Kierkegaard, is full of intricate guitar and melancholy lyrics about addiction and loneliness. Director Gus Van Sant used several songs in Good Will Hunting, and Smith performed at the Oscars in a white suit."
   },
   {
+    "id": "built-to-spill-perfect-from-now-on",
+    "title": "Perfect from Now On",
+    "artist": "Built to Spill",
+    "releaseDate": "1997-01-28",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Built to Spill are a band from Boise, Idaho, led by guitarist Doug Martsch. Perfect from Now On, their first album on a major label, has long, winding songs with layered guitars and lyrics about big philosophical questions. It became a model for 1990s indie rock."
+  },
+  {
+    "id": "belle-and-sebastian-if-you-re-feeling-sinister",
+    "title": "If You're Feeling Sinister",
+    "artist": "Belle and Sebastian",
+    "releaseDate": "1996-11-18",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Belle and Sebastian formed in Glasgow around Stuart Murdoch, who had been ill with chronic fatigue syndrome for years. Their gentle, literary songs about outsiders, religion and young love made them cult heroes. They avoided interviews and photos in their early years, which added to their mystique."
+  },
+  {
     "id": "weezer-pinkerton",
     "title": "Pinkerton",
     "artist": "Weezer",
@@ -8749,6 +9089,26 @@ window.DJ_ALBUMS = [
     "history": "After their huge debut, Rivers Cuomo had painful leg surgery and enrolled at Harvard, where he felt isolated. Pinkerton is a raw, noisy record about loneliness and awkward desire, loosely based on Puccini's opera Madame Butterfly. Critics and fans hated it at first, and Cuomo felt humiliated. Over the next decade it was reappraised as a classic of emo."
   },
   {
+    "id": "stereolab-emperor-tomato-ketchup",
+    "title": "Emperor Tomato Ketchup",
+    "artist": "Stereolab",
+    "releaseDate": "1996-03-18",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Stereolab were formed in London by Tim Gane and French singer Lætitia Sadier. They mixed krautrock rhythms with 1960s lounge music and lyrics about Marxist politics, sung in French and English. Emperor Tomato Ketchup, named after a Japanese film, is one of their most popular albums."
+  },
+  {
+    "id": "pulp-different-class",
+    "title": "Different Class",
+    "artist": "Pulp",
+    "releaseDate": "1995-10-30",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pulp were from Sheffield and had been together for over a decade before success arrived. Different Class includes \"Common People,\" in which Jarvis Cocker describes a rich art student who wants to live like the poor. It became an anthem of Britpop, and the album won the Mercury Prize."
+  },
+  {
     "id": "the-smashing-pumpkins-mellon-collie-and-the-infinite-sadness",
     "title": "Mellon Collie and the Infinite Sadness",
     "artist": "The Smashing Pumpkins",
@@ -8757,6 +9117,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Billy Corgan wrote dozens of songs for Mellon Collie and the Infinite Sadness, a double album of 28 tracks meant to capture a full day of a teenager's life. It ranges from heavy rock like \"Bullet with Butterfly Wings\" to the dreamy \"1979,\" about Corgan's nostalgia for his own teenage years. It became one of the best-selling double albums ever."
+  },
+  {
+    "id": "radiohead-the-bends",
+    "title": "The Bends",
+    "artist": "Radiohead",
+    "releaseDate": "1995-03-13",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "After the surprise success of \"Creep,\" Radiohead felt pressure to prove they were more than a one-hit wonder. The Bends, produced by John Leckie, is full of soaring guitars and anxious lyrics about modern life, including \"Fake Plastic Trees\" and \"High and Dry.\" Its success gave the band the freedom to experiment on OK Computer."
   },
   {
     "id": "guided-by-voices-bee-thousand",
@@ -8779,6 +9149,36 @@ window.DJ_ALBUMS = [
     "history": "Weezer's debut was produced by Ric Ocasek of the Cars. It mixes crunchy guitars with nerdy, heartfelt lyrics, and songs like \"Buddy Holly\" and \"Say It Ain't So\" became hits. The \"Buddy Holly\" video, directed by Spike Jonze, inserted the band into the TV show Happy Days and was included on early copies of Windows 95."
   },
   {
+    "id": "sunny-day-real-estate-diary",
+    "title": "Diary",
+    "artist": "Sunny Day Real Estate",
+    "releaseDate": "1994-05-10",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sunny Day Real Estate were a Seattle band on the grunge label Sub Pop, but their sound was more emotional, with quiet passages exploding into cathartic choruses. Diary is often called one of the first great emo albums. The band rarely gave interviews or photos, and they broke up soon after it came out."
+  },
+  {
+    "id": "blur-parklife",
+    "title": "Parklife",
+    "artist": "Blur",
+    "releaseDate": "1994-04-25",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Blur were from Colchester and London, and Parklife is a colorful portrait of British life, from greyhound racing to the suburbs. The title track features actor Phil Daniels speaking the verses. It made Blur leaders of Britpop and sparked a famous chart rivalry with Oasis."
+  },
+  {
+    "id": "jawbreaker-24-hour-revenge-therapy",
+    "title": "24 Hour Revenge Therapy",
+    "artist": "Jawbreaker",
+    "releaseDate": "1994-02-07",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Jawbreaker were a punk trio formed at New York University, later based in San Francisco. Singer Blake Schwarzenbach wrote literary, diary-like lyrics. 24 Hour Revenge Therapy mixes pop punk with poetic, personal songs, and it influenced emo bands of the following decade."
+  },
+  {
     "id": "bedhead-whatfunlifewas",
     "title": "WhatFunLifeWas",
     "artist": "Bedhead",
@@ -8789,6 +9189,16 @@ window.DJ_ALBUMS = [
     "history": "Bedhead were a band from the Dallas area led by brothers Bubba and Matt Kadane. They used three guitars that start soft and repetitive and slowly build into waves of noise, with quiet, murmured vocals. WhatFunLifeWas, their debut, was released by the Texas indie label Trance Syndicate and is a touchstone of slowcore."
   },
   {
+    "id": "mazzy-star-so-tonight-that-i-might-see",
+    "title": "So Tonight That I Might See",
+    "artist": "Mazzy Star",
+    "releaseDate": "1993-10-05",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mazzy Star were singer Hope Sandoval and guitarist David Roback, who had played in the Paisley Underground band Rain Parade. Their slow, dreamy songs blend folk and psychedelic rock. \"Fade Into You\" became a hit and has been used in many films and TV shows, though Sandoval was famously shy on stage."
+  },
+  {
     "id": "the-smashing-pumpkins-siamese-dream",
     "title": "Siamese Dream",
     "artist": "The Smashing Pumpkins",
@@ -8797,6 +9207,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Billy Corgan was battling depression and writer's block while making Siamese Dream, and the band recorded in Atlanta to get away from distractions in Chicago. Drummer Jimmy Chamberlin was struggling with addiction, and tensions ran high. Corgan played most of the guitar and bass parts himself, layering them into a huge, shimmering sound. \"Today,\" which sounds cheerful, was written during a time Corgan felt suicidal."
+  },
+  {
+    "id": "red-house-painters-rollercoaster",
+    "title": "Rollercoaster",
+    "artist": "Red House Painters",
+    "releaseDate": "1993-05-24",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Red House Painters were a San Francisco band led by Mark Kozelek. Their self-titled second album, nicknamed \"Rollercoaster\" because of the photo on its cover, is long, slow and mournful, with songs about lost love. Kozelek later formed Sun Kil Moon."
+  },
+  {
+    "id": "slowdive-souvlaki",
+    "title": "Souvlaki",
+    "artist": "Slowdive",
+    "releaseDate": "1993-05-17",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Slowdive were from Reading, England, and part of the shoegaze scene. Souvlaki, featuring contributions from Brian Eno, was mocked by the British press when it came out, as Britpop was rising. The band was dropped soon after. Decades later, the album found a huge new audience online, and they reunited in 2014."
+  },
+  {
+    "id": "radiohead-pablo-honey",
+    "title": "Pablo Honey",
+    "artist": "Radiohead",
+    "releaseDate": "1993-02-22",
+    "genre": "Indie / Alternative",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Radiohead formed at Abingdon School near Oxford. Their debut, Pablo Honey, is a straightforward guitar rock album, but it includes \"Creep,\" a self-loathing song whose loud guitar crunches were added by Jonny Greenwood. \"Creep\" was a hit in Israel and the US before Britain, and the band grew to resent playing it."
   },
   {
     "id": "r-e-m-automatic-for-the-people",
@@ -8849,6 +9289,26 @@ window.DJ_ALBUMS = [
     "history": "Out of Time was the album that took R.E.M. from college radio heroes to global stars. Peter Buck wrote \"Losing My Religion\" while learning to play the mandolin, and the song's title is a Southern phrase meaning to lose your temper. Rapper KRS-One appears on \"Radio Song.\" The album won three Grammys."
   },
   {
+    "id": "beat-happening-dreamy",
+    "title": "Dreamy",
+    "artist": "Beat Happening",
+    "releaseDate": "1991",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Beat Happening were a trio from Olympia, Washington, led by Calvin Johnson, founder of K Records. They played simple songs with no bass, using cheap guitars and childlike melodies. Kurt Cobain had a K Records logo tattooed on his arm. Beat Happening's do-it-yourself ethic influenced indie pop worldwide."
+  },
+  {
+    "id": "ride-nowhere",
+    "title": "Nowhere",
+    "artist": "Ride",
+    "releaseDate": "1990-10-15",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Ride were teenagers from Oxford when they recorded Nowhere, an album of swirling, loud guitars and gentle harmonies. Its cover features a photo of a wave. It became one of the defining albums of shoegaze. The band later split over creative tensions, and guitarist Andy Bell joined Oasis."
+  },
+  {
     "id": "cocteau-twins-heaven-or-las-vegas",
     "title": "Heaven or Las Vegas",
     "artist": "Cocteau Twins",
@@ -8857,6 +9317,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cocteau Twins were a Scottish trio famous for Elizabeth Fraser's voice, which often sang invented words. Heaven or Las Vegas was their brightest, most accessible album, inspired partly by the birth of her daughter with guitarist Robin Guthrie. Behind the scenes, Guthrie was struggling with addiction. The album became their best-known work and a key dream pop record."
+  },
+  {
+    "id": "the-sundays-reading-writing-and-arithmetic",
+    "title": "Reading, Writing and Arithmetic",
+    "artist": "The Sundays",
+    "releaseDate": "1990-01-15",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Sundays were formed by Harriet Wheeler and David Gavurin, who met as students at the University of Bristol. Their debut album is full of jangly guitar pop and Wheeler's clear, sweet voice. \"Here's Where the Story Ends\" became a hit and has been covered by many artists."
   },
   {
     "id": "codeine-frigid-stars-lp",
@@ -8897,6 +9367,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Robert Smith was approaching 30 and feeling depressed when he wrote Disintegration, a return to the Cure's darker sound after years of pop hits. Their record label feared it would be commercial suicide. Instead it became their best-selling album. \"Lovesong\" was a wedding present to his longtime partner Mary Poole, and it became one of the band's biggest US hits."
+  },
+  {
+    "id": "the-stone-roses-the-stone-roses",
+    "title": "The Stone Roses",
+    "artist": "The Stone Roses",
+    "releaseDate": "1989-05-02",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Stone Roses formed in Manchester and mixed 1960s psychedelic guitar pop with dance rhythms, becoming leaders of the \"Madchester\" scene. Their debut includes \"I Wanna Be Adored\" and \"I Am the Resurrection.\" Its cover features a painting by guitarist John Squire inspired by Jackson Pollock."
   },
   {
     "id": "pixies-doolittle",
