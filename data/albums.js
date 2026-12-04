@@ -869,6 +869,16 @@ window.DJ_ALBUMS = [
     "history": "The Goo Goo Dolls are a band from Buffalo, New York, who began as a punk band. Dizzy Up the Girl includes \"Iris\", a song written for the film City of Angels, which spent 18 weeks at number one on the Billboard airplay chart. The album also includes \"Slide\" and \"Black Balloon\", and it sold millions."
   },
   {
+    "id": "placebo-without-you-i-m-nothing",
+    "title": "Without You I'm Nothing",
+    "artist": "Placebo",
+    "releaseDate": "1998",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Placebo are a London band led by Brian Molko, known for his androgynous look and nasal voice. Their second album mixes glam rock with dark, sexual lyrics. \"Pure Morning\" and \"Every You Every Me\" were hits, and the title track was re-recorded with David Bowie."
+  },
+  {
     "id": "spiritualized-ladies-and-gentlemen-we-are-floating-in-space",
     "title": "Ladies and Gentlemen We Are Floating in Space",
     "artist": "Spiritualized",
@@ -939,6 +949,16 @@ window.DJ_ALBUMS = [
     "history": "Matchbox Twenty are a band from Orlando, Florida, led by Rob Thomas. Their debut album includes \"Push\", \"3AM\" and \"Real World\", all hits on rock and pop radio. It sold millions, and Thomas later co-wrote and sang Santana's huge hit \"Smooth\"."
   },
   {
+    "id": "sublime-sublime",
+    "title": "Sublime",
+    "artist": "Sublime",
+    "releaseDate": "1996",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Sublime were a band from Long Beach, California, mixing punk, reggae, ska and hip-hop. Singer Bradley Nowell died of a heroin overdose two months before this album came out. Songs like \"What I Got\", \"Santeria\" and \"Wrong Way\" made it a huge posthumous success."
+  },
+  {
     "id": "oasis-what-s-the-story-morning-glory",
     "title": "(What's the Story) Morning Glory?",
     "artist": "Oasis",
@@ -977,6 +997,46 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Hum are a band from Champaign, Illinois, known for crushing, heavy guitars combined with dreamy melodies and lyrics about space and science. You'd Prefer an Astronaut includes \"Stars,\" which became an alternative radio hit. They later influenced many heavy shoegaze bands."
+  },
+  {
+    "id": "rancid-and-out-come-the-wolves",
+    "title": "...And Out Come the Wolves",
+    "artist": "Rancid",
+    "releaseDate": "1995",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rancid are a punk band from Berkeley, California, led by Tim Armstrong and Lars Frederiksen. Their third album mixes punk with ska and reggae. Songs like \"Ruby Soho\" and \"Time Bomb\" became hits on rock radio and MTV, and it went platinum."
+  },
+  {
+    "id": "no-doubt-tragic-kingdom",
+    "title": "Tragic Kingdom",
+    "artist": "No Doubt",
+    "releaseDate": "1995",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "No Doubt are a band from Anaheim, California, led by Gwen Stefani. Tragic Kingdom mixes ska, punk and pop. It includes \"Just a Girl\" and \"Don't Speak\", a ballad about her breakup with bassist Tony Kanal. It sold millions around the world and made Stefani a star."
+  },
+  {
+    "id": "garbage-garbage",
+    "title": "Garbage",
+    "artist": "Garbage",
+    "releaseDate": "1995",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Garbage are a band formed by producer Butch Vig, who produced Nirvana's Nevermind, with Scottish singer Shirley Manson. Their debut mixes rock with electronic sounds and samples. Songs like \"Stupid Girl\" and \"Only Happy When It Rains\" made it a multi-platinum success."
+  },
+  {
+    "id": "alanis-morissette-jagged-little-pill",
+    "title": "Jagged Little Pill",
+    "artist": "Alanis Morissette",
+    "releaseDate": "1995",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Alanis Morissette is a Canadian singer who had been a teen pop star. Jagged Little Pill, made with Glen Ballard, is angry and honest, with songs like \"You Oughta Know\", \"Ironic\" and \"Hand in My Pocket\". It sold over 30 million copies and won Album of the Year at the Grammys."
   },
   {
     "id": "nirvana-mtv-unplugged-in-new-york",
@@ -1107,6 +1167,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Bush are a London band led by Gavin Rossdale. Their debut album was influenced by the grunge sound of Nirvana and Pearl Jam. It was much more successful in the US than in Britain, with hits like \"Glycerine\", \"Comedown\" and \"Machinehead\", and it sold millions."
+  },
+  {
+    "id": "nofx-punk-in-drublic",
+    "title": "Punk in Drublic",
+    "artist": "NOFX",
+    "releaseDate": "1994",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "NOFX are a punk band from Los Angeles led by Fat Mike, who also runs the label Fat Wreck Chords. Punk in Drublic is fast, funny skate punk with lyrics about politics, drugs and life. It sold over a million copies without major-label support."
   },
   {
     "id": "pearl-jam-vs",
@@ -1299,6 +1369,16 @@ window.DJ_ALBUMS = [
     "history": "The Gories were a Detroit garage rock trio with no bass player, led by Mick Collins. They played raw, primitive rhythm and blues with cheap equipment. Though they had little success, Jack White of the White Stripes was a fan, and their stripped-down style helped inspire the garage rock revival of the early 2000s."
   },
   {
+    "id": "social-distortion-social-distortion",
+    "title": "Social Distortion",
+    "artist": "Social Distortion",
+    "releaseDate": "1990",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Social Distortion are a punk band from Orange County, California, led by Mike Ness. Their major-label album mixes punk with country and rockabilly. It includes \"Ball and Chain\", about addiction, and a cover of Johnny Cash's \"Ring of Fire\", and it went gold."
+  },
+  {
     "id": "nirvana-bleach",
     "title": "Bleach",
     "artist": "Nirvana",
@@ -1387,6 +1467,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jane's Addiction were a Los Angeles band led by Perry Farrell, who later founded the Lollapalooza festival. Their major-label debut mixes hard rock, punk, funk and psychedelia. Songs like \"Jane Says\" and \"Mountain Song\" helped open the way for the alternative rock boom of the early 90s. Its cover was banned by some stores."
+  },
+  {
+    "id": "bad-religion-suffer",
+    "title": "Suffer",
+    "artist": "Bad Religion",
+    "releaseDate": "1988",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bad Religion are a punk band from Los Angeles whose singer, Greg Graffin, has a PhD in zoology. Suffer mixes fast hardcore with melodic harmonies and intelligent lyrics about society and religion. It is often credited with reviving the Southern California punk scene."
   },
   {
     "id": "dinosaur-jr-you-re-living-all-over-me",
@@ -1747,6 +1837,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Simple Minds are a band from Glasgow, Scotland, led by Jim Kerr. New Gold Dream is a dreamy, atmospheric album of synths and shimmering guitars, including \"Promised You a Miracle\" and \"Glittering Prize.\" They later had a huge hit with \"Don't You (Forget About Me).\""
+  },
+  {
+    "id": "descendents-milo-goes-to-college",
+    "title": "Milo Goes to College",
+    "artist": "Descendents",
+    "releaseDate": "1982",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Descendents are a band from Manhattan Beach, California. Their debut album is fast, catchy punk about girls, food and being a nerd. It was named after singer Milo Aukerman leaving to study biology. Its cartoon cover of Milo became famous, and it influenced pop-punk bands like Green Day."
   },
   {
     "id": "journey-escape",
@@ -2129,6 +2229,56 @@ window.DJ_ALBUMS = [
     "history": "This Heat were a London trio who recorded in a former meat locker they called Cold Storage. Their debut album mixes noise, tape loops, rock and silence, and their lyrics often dealt with the fear of nuclear war. They influenced post-rock and experimental bands for decades."
   },
   {
+    "id": "the-knack-get-the-knack",
+    "title": "Get the Knack",
+    "artist": "The Knack",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Knack were a Los Angeles power pop band. Their debut includes \"My Sharona\", with its stuttering riff, which was the number-one single of 1979 in the US. The album sold millions, but critics attacked the band for copying the Beatles' image, and their fame faded quickly."
+  },
+  {
+    "id": "the-b-52-s-the-b-52-s",
+    "title": "The B-52's",
+    "artist": "The B-52's",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The B-52's are a band from Athens, Georgia, whose name comes from a beehive hairstyle. Their debut is fun, quirky new wave with surf guitar, organ and the voices of Fred Schneider, Kate Pierson and Cindy Wilson. \"Rock Lobster\" became a cult hit, and John Lennon said it inspired him to make music again."
+  },
+  {
+    "id": "stiff-little-fingers-inflammable-material",
+    "title": "Inflammable Material",
+    "artist": "Stiff Little Fingers",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Stiff Little Fingers are a punk band from Belfast. Their debut includes songs like \"Alternative Ulster\" and \"Suspect Device\", about growing up during the Troubles in Northern Ireland. It was the first independent album to reach the UK top 20."
+  },
+  {
+    "id": "the-undertones-the-undertones",
+    "title": "The Undertones",
+    "artist": "The Undertones",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Undertones were a band from Derry, Northern Ireland, led by Feargal Sharkey. Their debut is catchy, fast pop-punk about teenage life. Its single \"Teenage Kicks\" was the favorite song of BBC DJ John Peel, who played it often and had a line from it engraved on his gravestone."
+  },
+  {
+    "id": "germs-gi",
+    "title": "(GI)",
+    "artist": "Germs",
+    "releaseDate": "1979",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Germs were a Los Angeles punk band led by Darby Crash, with guitarist Pat Smear, who later played with Nirvana and Foo Fighters. (GI), produced by Joan Jett, is fast and chaotic. Crash died of an overdose in 1980, and the album became a classic of LA hardcore."
+  },
+  {
     "id": "cheap-trick-cheap-trick-at-budokan",
     "title": "Cheap Trick at Budokan",
     "artist": "Cheap Trick",
@@ -2247,6 +2397,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Big Star's third album was recorded in 1974 in Memphis as the band fell apart, with Alex Chilton working with producer Jim Dickinson and his girlfriend Lesa Aldridge. The songs are fragile and broken, like \"Holocaust\" and \"Kangaroo,\" alongside the sweet \"Thirteen\"-style ballad \"Blue Moon.\" It was shelved for four years, then released to small acclaim, and later became a cult favorite."
+  },
+  {
+    "id": "devo-q-are-we-not-men-a-we-are-devo",
+    "title": "Q: Are We Not Men? A: We Are Devo!",
+    "artist": "Devo",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Devo were a band from Akron, Ohio, whose name came from \"de-evolution\", their idea that humans were going backwards. Their debut, produced by Brian Eno, is jerky, robotic new wave. It includes a strange cover of the Rolling Stones' \"(I Can't Get No) Satisfaction\". They later had a hit with \"Whip It\"."
+  },
+  {
+    "id": "the-jam-all-mod-cons",
+    "title": "All Mod Cons",
+    "artist": "The Jam",
+    "releaseDate": "1978",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Jam were a trio from Woking, England, led by Paul Weller. All Mod Cons mixes punk energy with 60s mod influences like the Kinks and the Who. Songs like \"Down in the Tube Station at Midnight\", about a violent attack, made it their breakthrough."
   },
   {
     "id": "queen-news-of-the-world",
@@ -2409,6 +2579,26 @@ window.DJ_ALBUMS = [
     "history": "Cheap Trick are a band from Rockford, Illinois, mixing Beatles-style pop melodies with hard rock. In Color includes the studio version of \"I Want You to Want Me,\" which became a hit when they released a live version recorded in Tokyo on At Budokan. Guitarist Rick Nielsen is known for his many-necked guitars."
   },
   {
+    "id": "richard-hell-and-the-voidoids-blank-generation",
+    "title": "Blank Generation",
+    "artist": "Richard Hell and the Voidoids",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Richard Hell played bass in Television and the Heartbreakers before forming the Voidoids. His torn T-shirts and spiky hair influenced punk fashion in London. Blank Generation, with Robert Quine's jagged guitar, includes the title song, which became an anthem of the New York punk scene."
+  },
+  {
+    "id": "the-damned-damned-damned-damned",
+    "title": "Damned Damned Damned",
+    "artist": "The Damned",
+    "releaseDate": "1977",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Damned were a London band and the first British punk band to release a single, \"New Rose\". Their debut, produced by Nick Lowe, was the first album by a British punk band. It is fast and chaotic, and its cover shows the band covered in food after a pie fight."
+  },
+  {
     "id": "eagles-hotel-california",
     "title": "Hotel California",
     "artist": "Eagles",
@@ -2537,6 +2727,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Bob Seger was a Detroit rocker who played for years without national success. Night Moves was his breakthrough. Its title track, a nostalgic song about teenage romance, became a big hit, and \"Mainstreet\" and \"Rock and Roll Never Forgets\" became rock radio staples."
+  },
+  {
+    "id": "steve-miller-band-fly-like-an-eagle",
+    "title": "Fly Like an Eagle",
+    "artist": "Steve Miller Band",
+    "releaseDate": "1976",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Steve Miller Band were led by guitarist Steve Miller from Wisconsin. Fly Like an Eagle mixes rock and blues with synthesizers and spacey sounds. Its title track, \"Rock'n Me\" and \"Take the Money and Run\" became classic rock radio staples, and the album sold millions."
   },
   {
     "id": "patti-smith-horses",
@@ -2747,6 +2947,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Roxy Music blended glam rock with art-school experimentation, led by suave singer Bryan Ferry and synth player Brian Eno. For Your Pleasure was Eno's last album with them before he left to go solo. It includes \"In Every Dream Home a Heartache,\" a creepy song about a man in love with an inflatable doll."
+  },
+  {
+    "id": "paul-mccartney-and-wings-band-on-the-run",
+    "title": "Band on the Run",
+    "artist": "Paul McCartney & Wings",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Paul McCartney formed Wings with his wife Linda and guitarist Denny Laine after the Beatles split. They recorded Band on the Run in Lagos, Nigeria, after two members quit and they were robbed at knifepoint. Its title track, \"Jet\" and \"Let Me Roll It\" made it McCartney's most successful post-Beatles album."
+  },
+  {
+    "id": "the-doobie-brothers-the-captain-and-me",
+    "title": "The Captain and Me",
+    "artist": "The Doobie Brothers",
+    "releaseDate": "1973",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Doobie Brothers are a band from San Jose, California. The Captain and Me includes \"Long Train Runnin'\" and \"China Grove\", both with Tom Johnston's chunky guitar riffs. It became their most successful album of the early 70s and is a classic of American rock."
   },
   {
     "id": "lou-reed-transformer",
@@ -2999,6 +3219,26 @@ window.DJ_ALBUMS = [
     "history": "Janis Joplin was a singer from Port Arthur, Texas, famous for her raw, powerful blues voice. Pearl was recorded with her Full Tilt Boogie Band, but she died of a heroin overdose before it was finished. It includes \"Me and Bobby McGee\", written by Kris Kristofferson, which became a posthumous number-one hit."
   },
   {
+    "id": "rod-stewart-every-picture-tells-a-story",
+    "title": "Every Picture Tells a Story",
+    "artist": "Rod Stewart",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rod Stewart was the singer of the Faces when he recorded this solo album. It mixes rock, folk and soul, with Ronnie Wood on guitar. \"Maggie May\", about a young man and an older woman, became a number one in the UK and US at the same time as the album."
+  },
+  {
+    "id": "john-lennon-imagine",
+    "title": "Imagine",
+    "artist": "John Lennon",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "John Lennon recorded Imagine at his home in Ascot, England, with Phil Spector. Its title track, which asks listeners to imagine a world without countries or religion, became one of the most famous songs of all time. The album also includes \"Jealous Guy\" and \"How Do You Sleep?\", an attack on Paul McCartney."
+  },
+  {
     "id": "led-zeppelin-led-zeppelin-iii",
     "title": "Led Zeppelin III",
     "artist": "Led Zeppelin",
@@ -3117,6 +3357,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Mountain were an American band led by guitarist Leslie West, known for his huge guitar tone, and bassist Felix Pappalardi, who had produced Cream. Climbing! includes \"Mississippi Queen\", with its famous cowbell intro and heavy riff, which became a rock radio classic."
+  },
+  {
+    "id": "george-harrison-all-things-must-pass",
+    "title": "All Things Must Pass",
+    "artist": "George Harrison",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "George Harrison had many songs left over from the Beatles. All Things Must Pass, a triple album produced with Phil Spector, released them in a huge \"Wall of Sound\". It includes \"My Sweet Lord\", which topped charts worldwide, and \"What Is Life\". It was the most successful solo album by a former Beatle."
+  },
+  {
+    "id": "derek-and-the-dominos-layla-and-other-assorted-love-songs",
+    "title": "Layla and Other Assorted Love Songs",
+    "artist": "Derek and the Dominos",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Derek and the Dominos were a band led by Eric Clapton, joined by Duane Allman on slide guitar. The album is about Clapton's love for Pattie Boyd, wife of his friend George Harrison. Its title track, with its famous riff and piano coda, became one of the most famous rock songs."
   },
   {
     "id": "the-rolling-stones-let-it-bleed",
@@ -3549,6 +3809,26 @@ window.DJ_ALBUMS = [
     "history": "The Moody Blues were a band from Birmingham, England. Days of Future Passed combines rock songs with orchestral music played by the London Festival Orchestra, following a single day from dawn to night. It includes \"Nights in White Satin\", and it helped create symphonic and progressive rock."
   },
   {
+    "id": "buffalo-springfield-buffalo-springfield-again",
+    "title": "Buffalo Springfield Again",
+    "artist": "Buffalo Springfield",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Buffalo Springfield were a Los Angeles band whose members included Stephen Stills, Neil Young and Richie Furay. Their second album mixes folk rock, country and psychedelic sounds. It includes Young's \"Mr. Soul\" and \"Expecting to Fly\" and Stills's \"Bluebird\". The band split the next year."
+  },
+  {
+    "id": "moby-grape-moby-grape",
+    "title": "Moby Grape",
+    "artist": "Moby Grape",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Moby Grape were a San Francisco band with three guitarists and five singers. Their debut mixes rock, country and blues with sharp harmonies. Their label released five singles at once, which looked like hype and hurt them. The album is now seen as one of the best of the San Francisco scene."
+  },
+  {
     "id": "the-beatles-revolver",
     "title": "Revolver",
     "artist": "The Beatles",
@@ -3649,6 +3929,16 @@ window.DJ_ALBUMS = [
     "history": "The Sonics came from Tacoma, Washington, and played louder and harder than almost any band of the mid-1960s. They recorded their debut on a two-track machine with one microphone for the whole drum kit, which gave it a raw, distorted sound. Gerry Roslie's screaming vocals on songs like \"Strychnine\" and \"Psycho\" made them a garage rock legend, and a key ancestor of punk."
   },
   {
+    "id": "them-the-angry-young-them",
+    "title": "The Angry Young Them",
+    "artist": "Them",
+    "releaseDate": "1965",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Them were a band from Belfast, Northern Ireland, led by a young Van Morrison. Their debut album is tough, garage-style rhythm and blues. It includes \"Gloria\", with its simple three-chord riff, which became one of the most covered songs in rock, and \"Mystic Eyes\". Morrison soon left for a solo career."
+  },
+  {
     "id": "the-beatles-a-hard-day-s-night",
     "title": "A Hard Day's Night",
     "artist": "The Beatles",
@@ -3657,6 +3947,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "A Hard Day's Night was the soundtrack to the Beatles' first film, a comedy about a day in their hectic lives. It was their first album made up entirely of songs by John Lennon and Paul McCartney. The title came from a phrase Ringo Starr used after a long day, and the album's opening chord is one of the most famous sounds in rock."
+  },
+  {
+    "id": "the-animals-the-animals",
+    "title": "The Animals",
+    "artist": "The Animals",
+    "releaseDate": "1964",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Animals were a band from Newcastle led by Eric Burdon, whose deep, bluesy voice was unusual for a young British singer. Their debut album is raw rhythm and blues, and the band's version of the folk song \"The House of the Rising Sun\", with Alan Price's organ, topped charts in the UK and US that year."
   },
   {
     "id": "dick-dale-and-his-del-tones-surfers-choice",
