@@ -7779,6 +7779,16 @@ window.DJ_ALBUMS = [
     "history": "Kelela is a singer from the Washington, D.C., area, born to Ethiopian immigrant parents. Raven, released on Warp Records, mixes R&B with ambient, drum and bass and club music. She described it as an album celebrating Black femme voices in dance music."
   },
   {
+    "id": "mariah-the-scientist-to-be-eaten-alive",
+    "title": "To Be Eaten Alive",
+    "artist": "Mariah the Scientist",
+    "releaseDate": "2023",
+    "genre": "R&B / Soul",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mariah the Scientist is Mariah Buckles, a singer from Atlanta who studied biology in college before leaving to pursue music. To Be Eaten Alive is moody, dreamy R&B about intense relationships, including \"From a Woman\" and \"Spread Thin.\""
+  },
+  {
     "id": "sza-sos",
     "title": "SOS",
     "artist": "SZA",
@@ -7797,6 +7807,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Sudan Archives is Brittney Parks, a self-taught violinist from Cincinnati inspired by fiddle music from Sudan and West Africa. Natural Brown Prom Queen is a sprawling album mixing R&B, hip-hop and electronic beats with her violin. It is about her identity and her home."
+  },
+  {
+    "id": "ari-lennox-age-sex-location",
+    "title": "Age/Sex/Location",
+    "artist": "Ari Lennox",
+    "releaseDate": "2022-09-09",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ari Lennox is a singer from Washington, D.C., who was the first woman signed to J. Cole's label Dreamville. Age/Sex/Location, named after old internet chat-room language, is about dating and looking for love. It includes \"Pressure\" and \"Hoodie.\""
   },
   {
     "id": "steve-lacy-gemini-rights",
@@ -7899,6 +7919,16 @@ window.DJ_ALBUMS = [
     "history": "Cleo Sol is a London singer and a member of SAULT. Mother is a gentle, warm soul album about becoming a mother and the love she wants to pass on to her child. Produced by Inflo, it was released quietly and found an audience through word of mouth."
   },
   {
+    "id": "h-e-r-back-of-my-mind",
+    "title": "Back of My Mind",
+    "artist": "H.E.R.",
+    "releaseDate": "2021-06-18",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "H.E.R. is Gabriella Wilson, a singer and guitarist from Vallejo, California, who released her first music anonymously. Back of My Mind, her debut studio album, features Chris Brown, Ty Dolla $ign and Lil Baby. She has won multiple Grammys and an Oscar for \"Fight for You.\""
+  },
+  {
     "id": "amaarae-the-angel-you-don-t-know",
     "title": "The Angel You Don't Know",
     "artist": "Amaarae",
@@ -7929,6 +7959,16 @@ window.DJ_ALBUMS = [
     "history": "Liv.e is a singer and producer from Dallas who moved to Los Angeles and joined Earl Sweatshirt's circle. Couldn't Wait to Tell You... is a dreamy, collage-like album blending R&B, jazz and lo-fi beats. Its unconventional song structures made it an underground favorite."
   },
   {
+    "id": "lianne-la-havas-lianne-la-havas",
+    "title": "Lianne La Havas",
+    "artist": "Lianne La Havas",
+    "releaseDate": "2020-07-17",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lianne La Havas is a London singer and guitarist of Greek and Jamaican heritage, once mentored by Prince. Her self-titled third album follows a relationship from start to end, and includes a cover of Radiohead's \"Weird Fishes.\" It was nominated for a Grammy."
+  },
+  {
     "id": "sault-untitled-black-is",
     "title": "Untitled (Black Is)",
     "artist": "Sault",
@@ -7937,6 +7977,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sault are an anonymous British collective linked to producer Inflo, who give no interviews and rarely reveal their members. Untitled (Black Is) was released on Juneteenth in 2020, amid the protests that followed the murder of George Floyd. Its mix of soul, funk and spoken word celebrates Black identity and resistance. It became one of the most praised albums of the year."
+  },
+  {
+    "id": "chloe-x-halle-ungodly-hour",
+    "title": "Ungodly Hour",
+    "artist": "Chloe x Halle",
+    "releaseDate": "2020-06-12",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Chloe x Halle are sisters Chloe and Halle Bailey from Atlanta, who were signed by Beyoncé after she saw their YouTube covers. Ungodly Hour mixes R&B with electronic pop and was nominated for Grammys. Halle later starred as Ariel in Disney's The Little Mermaid."
   },
   {
     "id": "moses-sumney-gr",
@@ -7987,6 +8037,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sudan Archives is Brittney Parks, who grew up in Cincinnati and taught herself violin by ear as a child. Inspired by fiddle traditions from Sudan and West Africa, she loops her violin with beats and vocals. Athena, her debut album on Stones Throw Records, is a bold mix of R&B, folk and electronic music."
+  },
+  {
+    "id": "michael-kiwanuka-kiwanuka",
+    "title": "Kiwanuka",
+    "artist": "Michael Kiwanuka",
+    "releaseDate": "2019-11-01",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Michael Kiwanuka is a singer-songwriter from London, of Ugandan heritage, whose song \"Cold Little Heart\" became the theme of the TV show Big Little Lies. Kiwanuka, produced by Danger Mouse and Inflo, is psychedelic soul about self-acceptance. It won the Mercury Prize."
   },
   {
     "id": "summer-walker-over-it",
