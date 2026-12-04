@@ -9009,6 +9009,16 @@ window.DJ_ALBUMS = [
     "history": "Flatbush Zombies are a trio from Brooklyn of Meechy Darko, Zombie Juice and Erick the Architect, who produces their beats. Their debut album is dark and psychedelic, with lyrics about drugs, death and spirituality. Meechy's raspy, intense voice made the group stand out."
   },
   {
+    "id": "kamaiyah-a-good-night-in-the-ghetto",
+    "title": "A Good Night in the Ghetto",
+    "artist": "Kamaiyah",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kamaiyah is a rapper from Oakland, California. Her debut mixtape is full of bouncy, 90s-style Bay Area beats and positive songs about friendship and having fun. \"How Does It Feel\" became popular, and she featured on YG's \"Why You Always Hatin?\" with Drake."
+  },
+  {
     "id": "travis-scott-rodeo",
     "title": "Rodeo",
     "artist": "Travis Scott",
@@ -9479,6 +9489,16 @@ window.DJ_ALBUMS = [
     "history": "Kid Cudi grew up in Cleveland and moved to New York, working at a clothing store while making music. Kanye West signed him after hearing \"Day 'n' Nite.\" His debut album is a concept album about his dreams and depression, narrated by Common. His humming, introspective style influenced Travis Scott and many others."
   },
   {
+    "id": "fashawn-boy-meets-world",
+    "title": "Boy Meets World",
+    "artist": "Fashawn",
+    "releaseDate": "2009",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fashawn is a rapper from Fresno, California. His debut was produced entirely by Exile, with warm, soulful beats. Its honest songs about growing up in hard circumstances, like \"Life as a Shorty\", made it a favorite of fans of underground West Coast rap."
+  },
+  {
     "id": "kanye-west-808s-and-heartbreak",
     "title": "808s & Heartbreak",
     "artist": "Kanye West",
@@ -9507,6 +9527,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Lil Wayne grew up in New Orleans and signed to Cash Money Records at 11. Before Tha Carter III, he released an enormous number of free mixtapes, building a reputation as the best rapper alive. The album sold about a million copies in its first week, and \"Lollipop\" and \"A Milli\" were huge hits. It won the Grammy for Best Rap Album."
+  },
+  {
+    "id": "black-milk-tronic",
+    "title": "Tronic",
+    "artist": "Black Milk",
+    "releaseDate": "2008",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Black Milk is a producer and rapper from Detroit influenced by J Dilla. Tronic mixes his hard drums with synthesizers and electronic sounds, and live instruments. Songs like \"Give the Drummer Sum\" showed his creative production, and it was praised by underground fans."
   },
   {
     "id": "kanye-west-graduation",
@@ -9577,6 +9607,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "T.I. is a rapper from Atlanta who helped make trap music popular. King includes \"What You Know\", a dramatic, booming hit that won a Grammy, and \"Why You Wanna\". It went straight to number one on the US chart and confirmed his title as the King of the South."
+  },
+  {
+    "id": "cunninlynguists-a-piece-of-strange",
+    "title": "A Piece of Strange",
+    "artist": "CunninLynguists",
+    "releaseDate": "2006",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "CunninLynguists are a group from Kentucky and Atlanta led by producer Kno. A Piece of Strange is a concept album about sin, faith and redemption, with soulful Southern beats. It is often named one of the best underground hip-hop albums of the 2000s."
   },
   {
     "id": "lil-wayne-tha-carter-ii",
@@ -10139,6 +10179,16 @@ window.DJ_ALBUMS = [
     "history": "Dead Prez are a duo of stic.man and M-1 from Florida and Brooklyn. Let's Get Free is political rap with lyrics about Black liberation, education and police brutality. \"Hip-Hop\" became famous for its bass line, and \"Be Healthy\" talked about diet, which was unusual in rap."
   },
   {
+    "id": "reflection-eternal-train-of-thought",
+    "title": "Train of Thought",
+    "artist": "Reflection Eternal",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Reflection Eternal was a duo of rapper Talib Kweli and producer DJ Hi-Tek. Train of Thought mixes jazzy, soulful beats with Kweli's thoughtful, socially aware lyrics. Songs like \"The Blast\" made it a classic of the late-90s conscious hip-hop movement."
+  },
+  {
     "id": "dr-dre-2001",
     "title": "2001",
     "artist": "Dr. Dre",
@@ -10389,6 +10439,16 @@ window.DJ_ALBUMS = [
     "history": "Wyclef Jean is a Haitian-American rapper and producer who was a member of the Fugees. His solo debut mixes hip-hop with Haitian kompa, reggae, Cuban music and folk. Songs like \"Gone till November\" and \"We Trying to Stay Alive\" made it a platinum album."
   },
   {
+    "id": "capone-n-noreaga-the-war-report",
+    "title": "The War Report",
+    "artist": "Capone-N-Noreaga",
+    "releaseDate": "1997",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Capone-N-Noreaga were a duo from Queens. Their debut was made while Capone was in prison for part of the time. Its gritty, hard beats and street lyrics made it a classic of late-90s New York rap, with songs like \"T.O.N.Y.\" and \"Bloody Money\"."
+  },
+  {
     "id": "mobb-deep-hell-on-earth",
     "title": "Hell on Earth",
     "artist": "Mobb Deep",
@@ -10507,6 +10567,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Foxy Brown is a rapper from Brooklyn who was still a teenager when she made her debut. Ill Na Na includes \"Get Me Home\" and \"I'll Be\", with Jay-Z. Its glamorous, confident style made her one of the leading women in late-90s rap, along with Lil' Kim."
+  },
+  {
+    "id": "m-o-p-firing-squad",
+    "title": "Firing Squad",
+    "artist": "M.O.P.",
+    "releaseDate": "1996",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "M.O.P., or Mash Out Posse, are a duo of Billy Danze and Lil' Fame from Brooklyn, famous for their loud, shouted delivery. Firing Squad was produced largely by DJ Premier. Its aggressive energy made it a favorite of fans of hardcore New York rap."
   },
   {
     "id": "the-pharcyde-labcabincalifornia",
@@ -10879,6 +10949,26 @@ window.DJ_ALBUMS = [
     "history": "8Ball & MJG are a duo from Memphis who moved to Houston to record. Their debut mixes smooth, slow funk beats with stories of hustling and street life. Its laid-back style helped define Southern rap and influenced later artists such as UGK and OutKast."
   },
   {
+    "id": "krs-one-return-of-the-boom-bap",
+    "title": "Return of the Boom Bap",
+    "artist": "KRS-One",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "KRS-One was the leader of Boogie Down Productions and one of the most respected MCs in hip-hop. His first solo album, with production by DJ Premier, Kid Capri and Showbiz, includes \"Sound of da Police\", an angry song about police brutality, and \"Outta Here\"."
+  },
+  {
+    "id": "onyx-bacdafucup",
+    "title": "Bacdafucup",
+    "artist": "Onyx",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Onyx were a group from Queens with shaved heads and an angry, shouting style. Their debut, produced partly by Jam Master Jay of Run-DMC, includes \"Slam\", which became a crossover hit in the mosh pits of rock fans. It went platinum."
+  },
+  {
     "id": "dr-dre-the-chronic",
     "title": "The Chronic",
     "artist": "Dr. Dre",
@@ -11047,6 +11137,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Black Sheep were a duo of Dres and Mista Lawnge, part of the Native Tongues crew with A Tribe Called Quest and De La Soul. Their debut is witty and playful, mocking the tough-guy rap of the time. \"The Choice Is Yours (Revisited)\", with the line \"You can get with this, or you can get with that\", became a classic."
+  },
+  {
+    "id": "nice-and-smooth-ain-t-a-damn-thing-changed",
+    "title": "Ain't a Damn Thing Changed",
+    "artist": "Nice & Smooth",
+    "releaseDate": "1991",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Nice & Smooth were a New York duo of Greg Nice and Smooth B. Their second album is playful, jazzy hip-hop with funny, off-the-wall rhymes. \"Sometimes I Rhyme Slow\", built on a Tracy Chapman sample, and \"Hip Hop Junkies\" became classics."
+  },
+  {
+    "id": "dj-quik-quik-is-the-name",
+    "title": "Quik Is the Name",
+    "artist": "DJ Quik",
+    "releaseDate": "1991",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "DJ Quik is a rapper and producer from Compton, California, known for his funky, smooth production. His debut includes \"Tonite\" and \"Born and Raised in Compton\". He produced it himself, and his G-funk style influenced later West Coast rap."
   },
   {
     "id": "brand-nubian-one-for-all",
@@ -11247,6 +11357,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Too Short is a rapper from Oakland who sold his early tapes from the trunk of his car. Life Is...Too Short was his breakthrough on Jive Records, with slow, funky beats and frank stories of street life and women. It went double platinum and helped put West Coast rap on the map before N.W.A."
+  },
+  {
+    "id": "biz-markie-goin-off",
+    "title": "Goin' Off",
+    "artist": "Biz Markie",
+    "releaseDate": "1988",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Biz Markie was a rapper and beatboxer from Long Island known as the Clown Prince of Hip-Hop. His debut, produced by Marley Marl, is full of funny songs like \"Vapors\" and \"Pickin' Boogers\". His playful personality made him beloved, and he later had a hit with \"Just a Friend\"."
+  },
+  {
+    "id": "marley-marl-in-control-volume-1",
+    "title": "In Control, Volume 1",
+    "artist": "Marley Marl",
+    "releaseDate": "1988",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Marley Marl was a producer from Queens and the leader of the Juice Crew. He pioneered the use of sampled drums in hip-hop. In Control features his crew, including Big Daddy Kane, Kool G Rap and Masta Ace, and \"The Symphony\" became one of the most famous posse cuts in rap."
+  },
+  {
+    "id": "ice-t-power",
+    "title": "Power",
+    "artist": "Ice-T",
+    "releaseDate": "1988",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ice-T is a rapper from Los Angeles who was one of the pioneers of gangsta rap. Power includes \"I'm Your Pusher\", which samples Curtis Mayfield's \"Pusherman\" but is actually an anti-drug song. Its cover, with Darlene Ortiz holding a shotgun, caused controversy."
   },
   {
     "id": "eric-b-and-rakim-paid-in-full",
