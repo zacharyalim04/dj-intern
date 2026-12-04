@@ -9549,6 +9549,16 @@ window.DJ_ALBUMS = [
     "history": "Laufey is an Icelandic-Chinese singer, cellist and pianist who grew up between Reykjavík and Washington, D.C. A Matter of Time, her third album, mixes jazz-standard songwriting with orchestral pop and bossa nova. It followed Bewitched, which won a Grammy and made her one of jazz's most-streamed young artists."
   },
   {
+    "id": "kamasi-washington-fearless-movement",
+    "title": "Fearless Movement",
+    "artist": "Kamasi Washington",
+    "releaseDate": "2024-05-03",
+    "genre": "Jazz",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Kamasi Washington is a saxophonist from Los Angeles known for long, epic jazz albums. Fearless Movement is what he called his \"dance album,\" made after the birth of his daughter. It features André 3000 on flute on \"Dream State\" and George Clinton."
+  },
+  {
     "id": "shabaka-perceive-its-beauty-acknowledge-its-grace",
     "title": "Perceive Its Beauty, Acknowledge Its Grace",
     "artist": "Shabaka",
@@ -9839,6 +9849,16 @@ window.DJ_ALBUMS = [
     "history": "Yussef Kamaal were London drummer Yussef Dayes and keyboardist Kamaal Williams. Black Focus mixes jazz improvisation with broken beat, funk and hip-hop rhythms from London club culture. It became a key album in the new London jazz scene, though the duo split soon after."
   },
   {
+    "id": "badbadnotgood-iv",
+    "title": "IV",
+    "artist": "BadBadNotGood",
+    "releaseDate": "2016-07-08",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "BadBadNotGood are a band from Toronto who met in a jazz program at Humber College and became famous for jazz covers of hip-hop songs. IV features singer Sam Herring of Future Islands on \"Time Moves Slow,\" saxophonist Colin Stetson, Charlotte Day Wilson and Mick Jenkins."
+  },
+  {
     "id": "jacob-collier-in-my-room",
     "title": "In My Room",
     "artist": "Jacob Collier",
@@ -9857,6 +9877,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Esperanza Spalding is a bassist and singer from Portland, Oregon, who won the Grammy for Best New Artist in 2011, beating Justin Bieber. Emily's D+Evolution, named after her middle name, mixes jazz with prog rock and funk. She performed it as a theatrical show."
+  },
+  {
+    "id": "gogo-penguin-man-made-object",
+    "title": "Man Made Object",
+    "artist": "GoGo Penguin",
+    "releaseDate": "2016-02-05",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "GoGo Penguin are a trio from Manchester, England, of piano, double bass and drums, who play jazz inspired by electronic music like Aphex Twin. Man Made Object was their first album on Blue Note. Their earlier album v2.0 was nominated for the Mercury Prize."
   },
   {
     "id": "kamasi-washington-the-epic",
