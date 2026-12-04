@@ -45366,7 +45366,7 @@ window.DJ_ALBUMS = [
     "genre": "Latin",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "Emmanuel is a Mexican singer from Mexico City, the son of a famous Spanish bullfighter, known for romantic ballads and lively pop. Íntimamente includes \"Quiero Dormir Cansado\", a heartbroken ballad that became one of his biggest hits across Latin America. It made him one of the leading Latin pop stars of the 1980s."
+    "history": "Emmanuel is a Mexican singer from Mexico City, the son of a bullfighter, known for romantic ballads and lively pop. Íntimamente includes \"Quiero Dormir Cansado\", a heartbroken ballad that became one of his biggest hits across Latin America. It made him one of the leading Latin pop stars of the 1980s."
   },
   {
     "id": "camaron-de-la-isla-la-leyenda-del-tiempo",
