@@ -4119,6 +4119,16 @@ window.DJ_ALBUMS = [
     "history": "Humble Pie were an English band formed by Steve Marriott of the Small Faces and Peter Frampton. Performance is a live album recorded at the Fillmore East in New York, with long, heavy blues rock jams like \"I Don't Need No Doctor\". It was their breakthrough in the US, and Frampton left soon after."
   },
   {
+    "id": "link-wray-link-wray",
+    "title": "Link Wray",
+    "artist": "Link Wray",
+    "releaseDate": "1971",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Link Wray was an American guitarist from North Carolina whose 1958 instrumental \"Rumble\" helped invent the power chord. His 1971 album was recorded in a converted chicken shed on his family's farm in Maryland. It mixes rock, country, blues and gospel, and was a surprise rediscovery."
+  },
+  {
     "id": "led-zeppelin-led-zeppelin-iii",
     "title": "Led Zeppelin III",
     "artist": "Led Zeppelin",
@@ -4299,6 +4309,16 @@ window.DJ_ALBUMS = [
     "history": "Amon Düül II were a German band that came from a political commune in Munich. Yeti is a double album mixing heavy psychedelic rock, folk, long improvisations and dramatic vocals. It is one of the most important albums of krautrock, the experimental German rock of the late 1960s and 1970s."
   },
   {
+    "id": "the-groundhogs-thank-christ-for-the-bomb",
+    "title": "Thank Christ for the Bomb",
+    "artist": "The Groundhogs",
+    "releaseDate": "1970",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Groundhogs were an English blues rock trio led by guitarist and singer Tony McPhee. Thank Christ for the Bomb is a concept album about war, alienation and modern life, mixing heavy blues with progressive rock. It reached the top ten in the UK."
+  },
+  {
     "id": "the-rolling-stones-let-it-bleed",
     "title": "Let It Bleed",
     "artist": "The Rolling Stones",
@@ -4457,6 +4477,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Chicago are an American band from Chicago that mixes rock with a horn section of trumpet, trombone and saxophone. Their debut double album includes \"Does Anybody Really Know What Time It Is?\" and \"Beginnings\", plus Terry Kath's wild guitar playing. It stayed on the charts for years."
+  },
+  {
+    "id": "high-tide-sea-shanties",
+    "title": "Sea Shanties",
+    "artist": "High Tide",
+    "releaseDate": "1969",
+    "genre": "Rock",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "High Tide were an English band from London with guitarist Tony Hill and violinist Simon House, who later joined Hawkwind. Sea Shanties is loud, heavy and psychedelic, with distorted guitar and electric violin swirling together. It is now seen as an early example of heavy metal and progressive rock."
   },
   {
     "id": "the-rolling-stones-beggars-banquet",
@@ -4799,6 +4829,16 @@ window.DJ_ALBUMS = [
     "history": "Pearls Before Swine were an American band from Florida led by singer and songwriter Tom Rapp. One Nation Underground, released by ESP-Disk, mixes folk with psychedelic sounds and poetic anti-war lyrics. Its cover shows part of Hieronymus Bosch's painting The Garden of Earthly Delights."
   },
   {
+    "id": "the-electric-prunes-the-electric-prunes",
+    "title": "The Electric Prunes",
+    "artist": "The Electric Prunes",
+    "releaseDate": "1967",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Electric Prunes were a band from Los Angeles known for their studio sound effects. Their debut includes \"I Had Too Much to Dream (Last Night)\", with buzzing fuzz guitar and backwards sounds, which became a hit. It is a key record of American psychedelic rock."
+  },
+  {
     "id": "the-beatles-revolver",
     "title": "Revolver",
     "artist": "The Beatles",
@@ -4867,6 +4907,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "The Fugs were a band from New York's Lower East Side formed by poets Ed Sanders and Tuli Kupferberg. Their second album, released by ESP-Disk, mixes folk rock and garage rock with satire about sex, drugs and the Vietnam War, such as \"Kill for Peace\". They were a key band of the 1960s counterculture."
+  },
+  {
+    "id": "the-seeds-the-seeds",
+    "title": "The Seeds",
+    "artist": "The Seeds",
+    "releaseDate": "1966",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Seeds were a band from Los Angeles led by singer Sky Saxon. Their debut is simple, raw garage rock with droning organ and Saxon's sneering voice. It includes \"Pushin' Too Hard\", which became a hit and a classic of 1960s garage and flower-power rock."
   },
   {
     "id": "the-beatles-rubber-soul",
@@ -4939,6 +4989,16 @@ window.DJ_ALBUMS = [
     "history": "The Animals were a band from Newcastle led by Eric Burdon, whose deep, bluesy voice was unusual for a young British singer. Their debut album is raw rhythm and blues, and the band's version of the folk song \"The House of the Rising Sun\", with Alan Price's organ, topped charts in the UK and US that year."
   },
   {
+    "id": "jerry-lee-lewis-live-at-the-star-club-hamburg",
+    "title": "Live at the Star Club, Hamburg",
+    "artist": "Jerry Lee Lewis",
+    "releaseDate": "1964",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Jerry Lee Lewis was an American rock and roll pianist and singer from Louisiana, nicknamed the Killer. Live at the Star Club, Hamburg, recorded with the British band the Nashville Teens, captures him pounding the piano at furious speed. It is often called one of the greatest live rock and roll albums ever."
+  },
+  {
     "id": "dick-dale-and-his-del-tones-surfers-choice",
     "title": "Surfers' Choice",
     "artist": "Dick Dale and His Del-Tones",
@@ -4957,6 +5017,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Ventures were a guitar band from Tacoma, Washington, who played only instrumentals. The title track, a cover of a jazz tune by Johnny Smith, became a top 5 hit. Their twangy, clean guitar sound influenced surf rock and many later guitarists, and they became especially popular in Japan."
+  },
+  {
+    "id": "wanda-jackson-rockin-with-wanda",
+    "title": "Rockin' with Wanda",
+    "artist": "Wanda Jackson",
+    "releaseDate": "1960",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Wanda Jackson is an American singer from Oklahoma known as the Queen of Rockabilly, who toured with Elvis Presley and dated him for a time. Rockin' with Wanda collects her wild early rock and roll singles, including \"Fujiyama Mama\", sung with a growling voice that was shocking for a woman at the time."
   },
   {
     "id": "chuck-berry-chuck-berry-is-on-top",
@@ -4999,6 +5069,16 @@ window.DJ_ALBUMS = [
     "history": "Little Richard was a singer and pianist from Macon, Georgia, famous for his wild screams, pounding piano and flamboyant image. His debut album collects hits such as \"Tutti Frutti\", \"Long Tall Sally\" and \"Rip It Up\". Its energy shaped rock and roll, influencing artists from the Beatles to Prince."
   },
   {
+    "id": "eddie-cochran-singin-to-my-baby",
+    "title": "Singin' to My Baby",
+    "artist": "Eddie Cochran",
+    "releaseDate": "1957",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Eddie Cochran was an American rock and roll singer and guitarist who grew up in Minnesota and California. Singin' to My Baby, his only album released in his lifetime, includes \"Sittin' in the Balcony\". He later recorded \"Summertime Blues\" and died in a car crash in England in 1960, aged 21."
+  },
+  {
     "id": "elvis-presley-elvis-presley",
     "title": "Elvis Presley",
     "artist": "Elvis Presley",
@@ -5007,6 +5087,26 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Elvis Presley was a young singer from Tupelo, Mississippi, who had recorded for Sun Records in Memphis before signing to RCA. His first album mixed rockabilly, country and rhythm and blues, including \"Blue Suede Shoes\". It was the first rock and roll album to reach number one on the Billboard chart, and its pink-and-green cover was famously copied by the Clash."
+  },
+  {
+    "id": "gene-vincent-and-his-blue-caps-bluejean-bop",
+    "title": "Bluejean Bop!",
+    "artist": "Gene Vincent & His Blue Caps",
+    "releaseDate": "1956",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Gene Vincent was an American rockabilly singer from Virginia, known for his leather clothes and a leg badly injured in a motorcycle accident. After the hit \"Be-Bop-A-Lula\", his band recorded Bluejean Bop!, featuring the wild, inventive guitar playing of Cliff Gallup. It influenced the Beatles and many British rockers."
+  },
+  {
+    "id": "fats-domino-this-is-fats-domino",
+    "title": "This Is Fats Domino!",
+    "artist": "Fats Domino",
+    "releaseDate": "1956",
+    "genre": "Rock",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Fats Domino was an American singer and pianist from New Orleans, one of the first rock and roll stars, with a rolling piano style and a warm voice. This Is Fats Domino! includes his famous version of \"Blueberry Hill\", which became one of his biggest hits. He sold more records than almost anyone in the 1950s except Elvis Presley."
   },
   {
     "id": "taylor-swift-the-life-of-a-showgirl",
