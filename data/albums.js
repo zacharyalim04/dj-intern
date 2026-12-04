@@ -13349,6 +13349,26 @@ window.DJ_ALBUMS = [
     "history": "Jeff Parker is a guitarist known for playing in the post-rock band Tortoise. Suite for Max Brown is named after his mother, Maxine, and mixes jazz with hip-hop beats he made himself, including sampling. His daughter Ruby sings on one song."
   },
   {
+    "id": "alabaster-deplume-to-cy-and-lee-instrumentals-vol-1",
+    "title": "To Cy & Lee: Instrumentals Vol. 1",
+    "artist": "Alabaster DePlume",
+    "releaseDate": "2020",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Alabaster DePlume is a saxophonist and poet from Manchester who worked with adults with learning disabilities. This album collects gentle, wobbly instrumentals inspired by the musicians he worked with, Cy and Lee. Its simple, warm melodies made it a favorite of the London jazz scene."
+  },
+  {
+    "id": "sam-gendel-satin-doll",
+    "title": "Satin Doll",
+    "artist": "Sam Gendel",
+    "releaseDate": "2020",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sam Gendel is a saxophonist from Los Angeles who plays with lots of effects. Satin Doll reworks famous jazz standards, like Duke Ellington's title track, with strange, warped saxophone sounds and modern beats. It was released by Nonesuch and showed a new way of treating old songs."
+  },
+  {
     "id": "matana-roberts-coin-coin-chapter-four-memphis",
     "title": "Coin Coin Chapter Four: Memphis",
     "artist": "Matana Roberts",
@@ -13409,6 +13429,26 @@ window.DJ_ALBUMS = [
     "history": "Theon Cross is a tuba player from London who played in Sons of Kemet. Fyah, his debut album, uses the tuba as the bass line for a mix of jazz, grime, dub and Caribbean music. Nubya Garcia plays saxophone on it."
   },
   {
+    "id": "yazz-ahmed-polyhymnia",
+    "title": "Polyhymnia",
+    "artist": "Yazz Ahmed",
+    "releaseDate": "2019",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Yazz Ahmed is a British-Bahraini trumpeter whose music mixes jazz with Arabic scales and melodies. Polyhymnia, named after the Greek muse of sacred poetry, is a suite of pieces honoring inspiring women such as Rosa Parks and Malala Yousafzai. It was praised as one of the best jazz albums of its year."
+  },
+  {
+    "id": "the-comet-is-coming-trust-in-the-lifeforce-of-the-deep-mystery",
+    "title": "Trust in the Lifeforce of the Deep Mystery",
+    "artist": "The Comet Is Coming",
+    "releaseDate": "2019",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Comet Is Coming are a London trio led by saxophonist Shabaka Hutchings, with keyboardist Dan Leavers and drummer Max Hallett. This album, released on Impulse!, mixes cosmic jazz with electronic and dance music. It was nominated for the Mercury Prize."
+  },
+  {
     "id": "makaya-mccraven-universal-beings",
     "title": "Universal Beings",
     "artist": "Makaya McCraven",
@@ -13437,6 +13477,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Sons of Kemet were a London band led by saxophonist Shabaka Hutchings, with tuba player Theon Cross and two drummers. Your Queen Is a Reptile challenges the British monarchy, and each song is named after an inspiring Black woman, like \"My Queen Is Harriet Tubman.\" It was nominated for the Mercury Prize."
+  },
+  {
+    "id": "louis-cole-time",
+    "title": "Time",
+    "artist": "Louis Cole",
+    "releaseDate": "2018",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Louis Cole is a drummer and multi-instrumentalist from Los Angeles and half of the duo Knower. Time mixes funk, jazz and electronic pop with his falsetto voice and incredibly fast drumming. Songs like \"F It Up\" and \"Things\" became popular online, and he became a cult favorite."
   },
   {
     "id": "jaimie-branch-fly-or-die",
@@ -13577,6 +13627,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Tigran Hamasyan is a jazz pianist from Gyumri, Armenia, who won the Thelonious Monk Piano Competition in 2006. Mockroot mixes Armenian folk songs with jazz, electronic sounds and complex rhythms inspired by metal bands like Meshuggah. It was released on Nonesuch."
+  },
+  {
+    "id": "binker-and-moses-dem-ones",
+    "title": "Dem Ones",
+    "artist": "Binker and Moses",
+    "releaseDate": "2015",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Binker and Moses are the London duo of saxophonist Binker Golding and drummer Moses Boyd. Their debut was recorded with just sax and drums, playing energetic, spiritual jazz influenced by John Coltrane. It won several awards and helped launch the new London jazz scene."
   },
   {
     "id": "tony-bennett-and-lady-gaga-cheek-to-cheek",
@@ -14199,6 +14259,16 @@ window.DJ_ALBUMS = [
     "history": "Dave Holland is an English bassist who played with Miles Davis during his electric period. His debut on ECM features saxophonists Sam Rivers and Anthony Braxton with drummer Barry Altschul. It balances free improvisation with catchy, folk-like melodies, and the title track was inspired by birdsong outside his London flat."
   },
   {
+    "id": "billy-cobham-spectrum",
+    "title": "Spectrum",
+    "artist": "Billy Cobham",
+    "releaseDate": "1973",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Billy Cobham is a drummer born in Panama who played with Miles Davis and the Mahavishnu Orchestra. Spectrum, his first solo album, is powerful jazz fusion with guitarist Tommy Bolin and keyboardist Jan Hammer. Its track \"Stratus\" was sampled by Massive Attack on \"Safe from Harm\"."
+  },
+  {
     "id": "mulatu-astatke-mulatu-of-ethiopia",
     "title": "Mulatu of Ethiopia",
     "artist": "Mulatu Astatke",
@@ -14409,6 +14479,26 @@ window.DJ_ALBUMS = [
     "history": "Herbie Mann was a jazz flautist from Brooklyn who loved mixing jazz with music from around the world. He recorded Memphis Underground with the American Sound Studio house band in Memphis, adding guitarists Sonny Sharrock and Larry Coryell. Its mix of jazz, soul and funk was a big hit."
   },
   {
+    "id": "the-tony-williams-lifetime-emergency",
+    "title": "Emergency!",
+    "artist": "The Tony Williams Lifetime",
+    "releaseDate": "1969",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Tony Williams became Miles Davis's drummer at just 17. He formed Lifetime as a trio with guitarist John McLaughlin and organist Larry Young. Emergency! is loud, distorted and wild, mixing jazz with rock. It came out before Miles Davis's Bitches Brew and is seen as one of the first jazz fusion albums."
+  },
+  {
+    "id": "john-mclaughlin-extrapolation",
+    "title": "Extrapolation",
+    "artist": "John McLaughlin",
+    "releaseDate": "1969",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "John McLaughlin is an English guitarist who soon joined Miles Davis and later led the Mahavishnu Orchestra. Extrapolation, his debut, recorded in London with saxophonist John Surman, mixes fast, complex guitar lines with jazz in unusual time signatures. It showed his remarkable speed and inventive style."
+  },
+  {
     "id": "louis-armstrong-what-a-wonderful-world",
     "title": "What a Wonderful World",
     "artist": "Louis Armstrong",
@@ -14457,6 +14547,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lonnie Smith was an organist from Buffalo, New York, known later as Dr. Lonnie Smith and for wearing a turban. His Blue Note debut features trumpeter Lee Morgan and mixes jazz with funk, soul and Latin percussion. Tracks like \"Son of Ice Bag\" became favorites with DJs and hip-hop producers."
+  },
+  {
+    "id": "elvin-jones-puttin-it-together",
+    "title": "Puttin' It Together",
+    "artist": "Elvin Jones",
+    "releaseDate": "1968",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Elvin Jones was the drummer in John Coltrane's classic quartet, famous for his powerful, rolling rhythms. Puttin' It Together, his first album for Blue Note, is a trio with saxophonist Joe Farrell and bassist Jimmy Garrison, with no piano. The open space lets Jones's drumming take center stage."
+  },
+  {
+    "id": "rahsaan-roland-kirk-the-inflated-tear",
+    "title": "The Inflated Tear",
+    "artist": "Rahsaan Roland Kirk",
+    "releaseDate": "1968",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rahsaan Roland Kirk was a blind multi-instrumentalist who could play three saxophones at once, along with flute and whistles. The Inflated Tear's title track is about the eye injury that blinded him as a baby. The album mixes jazz, blues and gospel, and it shows his emotional, playful style."
   },
   {
     "id": "miles-davis-miles-smiles",
@@ -14589,6 +14699,16 @@ window.DJ_ALBUMS = [
     "history": "Cecil Taylor was a classically trained pianist who played free jazz with ferocious energy, treating the piano like a set of drums. Unit Structures, recorded for Blue Note, is a complex group work built from structured sections. He continued performing into his eighties."
   },
   {
+    "id": "gabor-szabo-spellbinder",
+    "title": "Spellbinder",
+    "artist": "Gábor Szabó",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gábor Szabó was a Hungarian guitarist who fled to the US after the 1956 uprising. Spellbinder mixes jazz with Hungarian folk, Indian music and pop. Its track \"Gypsy Queen\" was later turned into part of Santana's \"Black Magic Woman/Gypsy Queen\", and its exotic sound influenced rock guitarists."
+  },
+  {
     "id": "herbie-hancock-maiden-voyage",
     "title": "Maiden Voyage",
     "artist": "Herbie Hancock",
@@ -14697,6 +14817,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Ramsey Lewis was a jazz pianist from Chicago. The In Crowd was recorded live at the Bohemian Caverns club in Washington, D.C. Its title track, a cover of Dobie Gray's song, became a top 5 pop hit and won a Grammy, a rare crossover for a jazz trio."
+  },
+  {
+    "id": "moacir-santos-coisas",
+    "title": "Coisas",
+    "artist": "Moacir Santos",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Moacir Santos was a Brazilian composer, saxophonist and arranger who taught many bossa nova musicians. Coisas, which means Things, has numbered pieces mixing Afro-Brazilian rhythms with big-band jazz. It was little known for decades but later rediscovered and is seen as a masterpiece of Brazilian jazz."
   },
   {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
@@ -14909,6 +15039,26 @@ window.DJ_ALBUMS = [
     "history": "Paul Desmond was the alto saxophonist of the Dave Brubeck Quartet and wrote its hit \"Take Five\". Take Ten, recorded with guitarist Jim Hall, plays on that title. Desmond's light, dry tone floats over bossa nova rhythms on songs like \"Alone Together\" and \"Theme from Black Orpheus\"."
   },
   {
+    "id": "gerry-mulligan-night-lights",
+    "title": "Night Lights",
+    "artist": "Gerry Mulligan",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gerry Mulligan was a baritone saxophonist and arranger and a leader of the West Coast cool jazz style. Night Lights, with Art Farmer and Jim Hall, is slow and relaxed, made for late at night. Mulligan also plays piano on the title track. It is one of the gentlest classic jazz albums."
+  },
+  {
+    "id": "johnny-hartman-i-just-dropped-by-to-say-hello",
+    "title": "I Just Dropped By to Say Hello",
+    "artist": "Johnny Hartman",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Johnny Hartman was a baritone singer famous for his album with John Coltrane. On this record for Impulse!, he sings ballads and standards with musicians such as guitarist Kenny Burrell and pianist Hank Jones. His smooth, deep voice made him a favorite of jazz ballad fans."
+  },
+  {
     "id": "bill-evans-trio-waltz-for-debby",
     "title": "Waltz for Debby",
     "artist": "Bill Evans Trio",
@@ -14987,6 +15137,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Jackie McLean was an alto saxophonist from New York who played with Charles Mingus and Art Blakey. Let Freedom Ring, recorded for Blue Note, pushed his bebop playing toward free jazz, with high, crying notes. It marked a turning point in his career."
+  },
+  {
+    "id": "nancy-wilson-and-cannonball-adderley-nancy-wilson-and-cannonball-adderley",
+    "title": "Nancy Wilson and Cannonball Adderley",
+    "artist": "Nancy Wilson & Cannonball Adderley",
+    "releaseDate": "1962",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Singer Nancy Wilson came from Ohio and was encouraged by alto saxophonist Cannonball Adderley to move to New York. This album mixes vocal songs by Wilson with instrumentals by Adderley's band. Her version of \"Save Your Love for Me\" became a hit, and the album made her a star."
   },
   {
     "id": "miles-davis-someday-my-prince-will-come",
@@ -15447,6 +15607,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "This session put trumpeter Dizzy Gillespie with two great tenor saxophonists, Sonny Stitt and Sonny Rollins. On tracks like \"The Eternal Triangle\", Stitt and Rollins trade solos in a friendly duel. It is a fun, competitive bebop jam that shows three masters at full power."
+  },
+  {
+    "id": "ben-webster-soulville",
+    "title": "Soulville",
+    "artist": "Ben Webster",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ben Webster was a tenor saxophonist famous for his breathy, warm tone on ballads. He played with Duke Ellington's orchestra in the early 1940s. Soulville, with pianist Oscar Peterson, is mostly slow blues and ballads, and it shows his tender, whispering sound."
   },
   {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
