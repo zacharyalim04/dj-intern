@@ -23089,6 +23089,16 @@ window.DJ_ALBUMS = [
     "history": "Perturbator is James Kent, a French producer from Paris whose music is inspired by 1980s horror and cyberpunk films. Dangerous Days is dark, heavy synthwave with pounding drums and dramatic synthesizers. His music was used in the video game Hotline Miami, which made him popular."
   },
   {
+    "id": "vessel-punish-honey",
+    "title": "Punish, Honey",
+    "artist": "Vessel",
+    "releaseDate": "2014",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Vessel is the alias of Sebastian Gainsborough, an English producer from Bristol. Punish, Honey was released by the label Tri Angle and uses homemade instruments and scrap metal recordings alongside harsh techno rhythms. The result is grimy, industrial and strange, and critics praised its bold sound."
+  },
+  {
     "id": "gesaffelstein-aleph",
     "title": "Aleph",
     "artist": "Gesaffelstein",
@@ -23339,6 +23349,16 @@ window.DJ_ALBUMS = [
     "history": "Nina Kraviz is a DJ and producer from Irkutsk in Siberia who trained as a dentist before turning to music. Her debut, released on the label Rekids, mixes deep house and techno with her own whispered vocals. Tracks like \"Ghetto Kraviz\" made her one of the most famous DJs in techno."
   },
   {
+    "id": "lorn-ask-the-dust",
+    "title": "Ask the Dust",
+    "artist": "Lorn",
+    "releaseDate": "2012",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lorn is the alias of Marcos Ortega, an American electronic producer from Illinois. Ask the Dust was released by the British label Ninja Tune and is full of heavy, slow beats, distorted bass and dark, gloomy moods. His music later turned up in video games and trailers, and fans of dark beat music love it."
+  },
+  {
     "id": "oneohtrix-point-never-replica",
     "title": "Replica",
     "artist": "Oneohtrix Point Never",
@@ -23477,6 +23497,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Julianna Barwick is a musician from Louisiana who grew up singing in church choirs. The Magic Place is built almost entirely from her voice, looped and layered into swelling, wordless choirs. It was named after a tree on her family's farm and was praised for its spiritual, peaceful feel."
+  },
+  {
+    "id": "machinedrum-room-s",
+    "title": "Room(s)",
+    "artist": "Machinedrum",
+    "releaseDate": "2011",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Machinedrum is the alias of Travis Stewart, an American producer from North Carolina. Room(s) was released on the British label Planet Mu and mixes fast Chicago footwork rhythms with jungle, R&B samples and dreamy synths. Critics praised it, and it helped bring footwork ideas to new listeners."
   },
   {
     "id": "deadmau5-4x4-12",
@@ -23687,6 +23717,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Shackleton is Sam Shackleton, an English producer who co-founded the label Skull Disco. Three EPs, released by the German label Perlon, mixes dubstep with dark, rolling percussion inspired by African and Middle Eastern music and eerie vocal samples. It was named one of the best albums of 2009 by many critics."
+  },
+  {
+    "id": "lusine-a-certain-distance",
+    "title": "A Certain Distance",
+    "artist": "Lusine",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lusine is the project of Jeff McIlwain, an American electronic producer from Texas who later settled in Seattle. A Certain Distance was released on Ghostly International and mixes soft techno beats, chopped vocals and warm melodies. Its track \"Two Dots\" became one of his best-known songs."
+  },
+  {
+    "id": "ben-frost-by-the-throat",
+    "title": "By the Throat",
+    "artist": "Ben Frost",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ben Frost is an Australian composer and producer who moved to Reykjavík, Iceland, and joined the label Bedroom Community. By the Throat mixes quiet strings and piano with crushing noise, distorted guitar and recordings of wolves howling. It is a dark, tense album that sits between ambient, classical and metal."
   },
   {
     "id": "deadmau5-random-album-title",
@@ -24007,6 +24057,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Booka Shade are a German duo of Walter Merziger and Arno Kammermeier from Berlin, co-founders of the Get Physical label. Movements is melodic, warm minimal house. Its track \"Body Language\", with M.A.N.D.Y., and \"Mandarine Girl\" became big club hits across Europe."
+  },
+  {
+    "id": "clark-body-riddle",
+    "title": "Body Riddle",
+    "artist": "Clark",
+    "releaseDate": "2006",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Clark is the alias of Chris Clark, an English electronic musician who signed to Warp Records while still young. Body Riddle mixes crunchy, broken drums with lush melodies and live instruments, sounding both rough and beautiful. Many fans consider it his best album and a high point of 2000s Warp."
   },
   {
     "id": "pendulum-hold-your-colour",
@@ -24729,6 +24789,26 @@ window.DJ_ALBUMS = [
     "history": "Asian Dub Foundation are a band from London of British Asian musicians who mix punk, jungle, dub and bhangra with political lyrics about racism and injustice. Rafi's Revenge, named after the Bollywood singer Mohammed Rafi, was nominated for the Mercury Prize."
   },
   {
+    "id": "pole-1",
+    "title": "1",
+    "artist": "Pole",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Pole is the project of Stefan Betke, a German producer from Berlin. He named it after a Waldorf filter that he had dropped and broken, and its crackles and pops became his sound. The album 1 combines those clicks with deep, slow dub bass, and it became a key record of minimal dub techno."
+  },
+  {
+    "id": "lo-fidelity-allstars-how-to-operate-with-a-blown-mind",
+    "title": "How to Operate with a Blown Mind",
+    "artist": "Lo Fidelity Allstars",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lo Fidelity Allstars were an English big beat band from Leeds, signed to Skint Records, the home of Fatboy Slim. How to Operate with a Blown Mind mixes breakbeats, funk, punk attitude and the mumbled vocals of a singer called the Wrekked Train. Its singles were popular in British clubs at the peak of big beat."
+  },
+  {
     "id": "the-prodigy-the-fat-of-the-land",
     "title": "The Fat of the Land",
     "artist": "The Prodigy",
@@ -24877,6 +24957,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Plaid are an English duo of Andy Turner and Ed Handley who were members of The Black Dog. Not for Threes, their first album for the Warp label, mixes playful melodies with complex, glitchy rhythms. Björk sings on \"Lilith\", and the album is a favorite of fans of intelligent dance music."
+  },
+  {
+    "id": "monolake-hongkong",
+    "title": "Hongkong",
+    "artist": "Monolake",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Monolake was founded in Berlin by Robert Henke and Gerhard Behles, who later helped create the music software Ableton Live. Hongkong was their first album, released on the label Chain Reaction, and uses field recordings from the city alongside slow, deep dub techno. It is admired by minimal techno fans."
+  },
+  {
+    "id": "bentley-rhythm-ace-bentley-rhythm-ace",
+    "title": "Bentley Rhythm Ace",
+    "artist": "Bentley Rhythm Ace",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bentley Rhythm Ace were an English big beat duo from Birmingham, made up of Richard March, formerly of the band Pop Will Eat Itself, and Michael Stokes. Their debut album was built from cheap thrift-store records, silly samples and big breakbeats. Its single \"Bentley's Gonna Sort You Out!\" became a hit."
   },
   {
     "id": "aphex-twin-richard-d-james-album",
@@ -25497,6 +25597,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bomb the Bass is the project of Tim Simenon, an English producer from London. His single \"Beat Dis\", built entirely from samples of other records, became a UK hit in 1988. Into the Dragon mixes hip-hop, house and breakbeats, and helped bring sampling culture into British pop."
+  },
+  {
+    "id": "mr-fingers-amnesia",
+    "title": "Amnesia",
+    "artist": "Mr. Fingers",
+    "releaseDate": "1988",
+    "genre": "Electronic",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Mr. Fingers is the alias of Larry Heard, a Chicago producer who helped create deep house. Amnesia gathers his early tracks, including \"Can You Feel It\" and \"Mystery of Love\", built from simple drum machines and dreamy synth chords. These tracks gave house music a softer, more emotional side."
   },
   {
     "id": "pet-shop-boys-actually",
