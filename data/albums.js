@@ -19839,6 +19839,16 @@ window.DJ_ALBUMS = [
     "history": "Bibio is Stephen Wilkinson, a producer from the English Midlands. Ambivalence Avenue, his first album on Warp, mixes folk guitar, soul, hip-hop beats and hazy electronic textures. Its warm, nostalgic sound, like faded home movies, made it a favorite of fans of Boards of Canada."
   },
   {
+    "id": "sub-focus-sub-focus",
+    "title": "Sub Focus",
+    "artist": "Sub Focus",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sub Focus is Nick Douwma, an English drum and bass producer on the label RAM Records. His self-titled debut mixes heavy drum and bass with dubstep and electro sounds. Tracks like \"Timewarp\" and \"Rock It\" made him one of the leading names in UK bass music."
+  },
+  {
     "id": "deadmau5-random-album-title",
     "title": "Random Album Title",
     "artist": "deadmau5",
@@ -19907,6 +19917,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Hercules and Love Affair was led by New York DJ Andy Butler. The debut album mixes disco, house and dance music with Antony Hegarty's (now Anohni's) distinctive voice. \"Blind\" became a club hit and was named one of the best songs of the year. The album celebrates gay club culture."
+  },
+  {
+    "id": "paul-kalkbrenner-berlin-calling",
+    "title": "Berlin Calling",
+    "artist": "Paul Kalkbrenner",
+    "releaseDate": "2008",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paul Kalkbrenner is a German techno producer from Leipzig who grew up in East Berlin. Berlin Calling is the soundtrack to a film in which he starred as a DJ struggling with drug addiction. Its melodic track \"Sky and Sand\", made with his brother Fritz, became a huge hit in Germany."
   },
   {
     "id": "daft-punk-alive-2007",
@@ -19979,6 +19999,36 @@ window.DJ_ALBUMS = [
     "history": "Stars of the Lid are the duo of Brian McBride and Adam Wiltzie, who met in Austin, Texas. This double album has long, slow pieces of drones, strings, horns and processed guitar. Its peaceful, sad sound made it one of the most loved ambient albums of the 2000s."
   },
   {
+    "id": "the-cinematic-orchestra-ma-fleur",
+    "title": "Ma Fleur",
+    "artist": "The Cinematic Orchestra",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Cinematic Orchestra are an English group led by Jason Swinscoe on the Ninja Tune label, who mix jazz, electronic beats and orchestral sounds. Ma Fleur is gentle and sad, written like a soundtrack for an imaginary film. Its song \"To Build a Home\", sung by Patrick Watson, became widely loved."
+  },
+  {
+    "id": "digitalism-idealism",
+    "title": "Idealism",
+    "artist": "Digitalism",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Digitalism are a German duo from Hamburg, Jens Moelle and İsmail Tüfekçi, who began as DJs in a record shop. Idealism, on the French label Kitsuné, mixes electro house with indie rock energy. Tracks like \"Pogo\" and \"Zdarlight\" made them a big name in the late-2000s electro scene."
+  },
+  {
+    "id": "simian-mobile-disco-attack-decay-sustain-release",
+    "title": "Attack Decay Sustain Release",
+    "artist": "Simian Mobile Disco",
+    "releaseDate": "2007",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Simian Mobile Disco are an English duo of James Ford and Jas Shaw, who were in the indie band Simian. Their debut mixes electro and acid house with catchy vocals. Tracks like \"Hustler\" and \"It's the Beat\" made it a key album of the late-2000s British dance scene."
+  },
+  {
     "id": "hot-chip-the-warning",
     "title": "The Warning",
     "artist": "Hot Chip",
@@ -20037,6 +20087,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Ratatat are a Brooklyn duo of guitarist Mike Stroud and producer Evan Mast. Classics is mostly instrumental, with layered, melodic guitar riffs over hip-hop and electronic beats. Tracks like \"Wildcat\", with a big cat's roar, and \"Lex\" made them popular in the indie and blog era."
+  },
+  {
+    "id": "booka-shade-movements",
+    "title": "Movements",
+    "artist": "Booka Shade",
+    "releaseDate": "2006",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Booka Shade are a German duo of Walter Merziger and Arno Kammermeier from Berlin, co-founders of the Get Physical label. Movements is melodic, warm minimal house. Its track \"Body Language\", with M.A.N.D.Y., and \"Mandarine Girl\" became big club hits across Europe."
   },
   {
     "id": "pendulum-hold-your-colour",
@@ -20239,6 +20299,16 @@ window.DJ_ALBUMS = [
     "history": "2manydjs are the Belgian brothers David and Stephen Dewaele, also known as the band Soulwax. This mix album mashes up dozens of songs, from Destiny's Child and Dolly Parton to the Stooges and Kylie Minogue. It took months to clear the samples and became a landmark of the mash-up craze."
   },
   {
+    "id": "paul-oakenfold-bunkka",
+    "title": "Bunkka",
+    "artist": "Paul Oakenfold",
+    "releaseDate": "2002",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Paul Oakenfold is an English DJ who helped bring acid house to Britain after visiting Ibiza in 1987. Bunkka was his first artist album, mixing trance with rock and pop guests like Shifty Shellshock and Nelly Furtado. \"Starry Eyed Surprise\" became a hit and the album \"Ready Steady Go\" appeared in films."
+  },
+  {
     "id": "aphex-twin-drukqs",
     "title": "Drukqs",
     "artist": "Aphex Twin",
@@ -20317,6 +20387,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Miss Kittin and The Hacker are French DJs and producers from Grenoble. Their first album is cold, robotic electroclash, with deadpan, spoken vocals about fame and nightlife. Songs like \"Frank Sinatra\" and \"1982\" made them stars of the electroclash scene."
+  },
+  {
+    "id": "telepopmusik-genetic-world",
+    "title": "Genetic World",
+    "artist": "Télépopmusik",
+    "releaseDate": "2001",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Télépopmusik were a French electronic trio from Paris. Genetic World mixes downtempo trip-hop, hip-hop and soft vocals. Its track \"Breathe\", sung by Angela McCluskey, became famous worldwide after it was used in a Mitsubishi car commercial and was nominated for a Grammy."
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -20429,6 +20509,36 @@ window.DJ_ALBUMS = [
     "history": "Peaches is Merrill Nisker, a Canadian musician who moved to Berlin. The Teaches of Peaches is built on a cheap drum machine with raunchy, funny lyrics about sex and gender. \"Fuck the Pain Away\" became her signature song and was used in films such as Lost in Translation."
   },
   {
+    "id": "kid-koala-carpal-tunnel-syndrome",
+    "title": "Carpal Tunnel Syndrome",
+    "artist": "Kid Koala",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kid Koala is a Canadian turntablist from Montreal known for making music by scratching records. Carpal Tunnel Syndrome, released by Ninja Tune, is full of playful scratching, jazz and old samples, and came with a comic book he drew himself. He later toured with Gorillaz."
+  },
+  {
+    "id": "darude-before-the-storm",
+    "title": "Before the Storm",
+    "artist": "Darude",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Darude is Ville Virtanen, a producer from Finland. His debut Before the Storm includes \"Sandstorm\", a trance instrumental with a pounding, repeating synth riff. It became a hit around the world, a staple at sports events, and later one of the internet's best-known memes."
+  },
+  {
+    "id": "alice-deejay-who-needs-guitars-anyway",
+    "title": "Who Needs Guitars Anyway?",
+    "artist": "Alice Deejay",
+    "releaseDate": "2000",
+    "genre": "Electronic",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Alice Deejay were a Dutch dance project with singer Judith Pronk. Their only album, Who Needs Guitars Anyway?, is bright, catchy Eurodance and trance. It includes \"Better Off Alone\", a huge hit across Europe that was later sampled in many songs."
+  },
+  {
     "id": "the-chemical-brothers-surrender",
     "title": "Surrender",
     "artist": "The Chemical Brothers",
@@ -20539,6 +20649,16 @@ window.DJ_ALBUMS = [
     "history": "Le Tigre were a band formed by Kathleen Hanna of Bikini Kill, with Johanna Fateman and JD Samson. Their debut mixes punk with electronic beats, samples and cheerleading chants. Its songs are about feminism, queer culture and art. \"Deceptacon\" became their best-known song."
   },
   {
+    "id": "mr-scruff-keep-it-unreal",
+    "title": "Keep It Unreal",
+    "artist": "Mr. Scruff",
+    "releaseDate": "1999",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mr. Scruff is an English DJ and producer from Manchester known for his funny cartoon fish drawings and very long DJ sets. Keep It Unreal, on Ninja Tune, mixes funk, jazz, hip-hop and old samples. Its track \"Get a Move On!\" became well known from TV commercials."
+  },
+  {
     "id": "fatboy-slim-you-ve-come-a-long-way-baby",
     "title": "You've Come a Long Way, Baby",
     "artist": "Fatboy Slim",
@@ -20627,6 +20747,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "UNKLE was a project of James Lavelle, founder of Mo' Wax Records, with DJ Shadow. Psyence Fiction is dark, cinematic trip-hop with guest singers such as Thom Yorke, Richard Ashcroft and Mike D. \"Rabbit in Your Headlights\", with Yorke, became famous for its video."
+  },
+  {
+    "id": "shpongle-are-you-shpongled",
+    "title": "Are You Shpongled?",
+    "artist": "Shpongle",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Shpongle are an English duo of producer Simon Posford and flautist Raja Ram, known for psychedelic electronic music. Are You Shpongled? mixes psytrance, ambient music, Indian instruments and strange vocal samples. Its trippy sound made it a cult classic of psychedelic chill-out music."
+  },
+  {
+    "id": "armand-van-helden-2-future-4-u",
+    "title": "2 Future 4 U",
+    "artist": "Armand Van Helden",
+    "releaseDate": "1998",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Armand Van Helden is an American DJ and producer from Boston known for his remixes and speed garage sound. 2 Future 4 U mixes house with hip-hop beats and samples. It includes \"U Don't Know Me\", sung by Duane Harden, which became a UK number one in 1999."
   },
   {
     "id": "the-prodigy-the-fat-of-the-land",
@@ -20757,6 +20897,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Delerium are a Canadian electronic project of Bill Leeb and Rhys Fulber, who also made harsh industrial music as Front Line Assembly. Karma is lush, atmospheric music mixing world music, chants and trip-hop. Its song \"Silence\", sung by Sarah McLachlan, became a trance hit after a remix by Tiësto."
+  },
+  {
+    "id": "coldcut-let-us-play",
+    "title": "Let Us Play!",
+    "artist": "Coldcut",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Coldcut are an English duo of Matt Black and Jonathan More who pioneered sampling and remix culture in the 1980s and founded the record label Ninja Tune. Let Us Play! mixes breakbeats, hip-hop, jazz samples and spoken word, and came with software for mixing video on a computer."
   },
   {
     "id": "aphex-twin-richard-d-james-album",
@@ -20957,6 +21107,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "A Guy Called Gerald is Gerald Simpson, a producer from Manchester who co-founded 808 State and made the acid house classic \"Voodoo Ray\". Black Secret Technology is a dense, dark jungle album with complex breakbeats and deep bass. Critics called it one of the best drum and bass albums."
+  },
+  {
+    "id": "bt-ima",
+    "title": "Ima",
+    "artist": "BT",
+    "releaseDate": "1995",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "BT is Brian Transeau, an American producer from Maryland who trained in classical music. His debut Ima mixes trance, ambient and breakbeats with long, emotional builds. Tracks like \"Loving You More\", sung by Vincent Covello, became hits in the UK, and the album helped shape progressive trance."
   },
   {
     "id": "massive-attack-protection",
@@ -21197,6 +21357,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "C+C Music Factory were a group formed by producers Robert Clivillés and David Cole. Their debut includes \"Gonna Make You Sweat (Everybody Dance Now)\", which topped the US chart. Its vocals were sung by Martha Wash but mimed by another singer in the video, which led to lawsuits and changes in crediting singers."
+  },
+  {
+    "id": "the-shamen-en-tact",
+    "title": "En-Tact",
+    "artist": "The Shamen",
+    "releaseDate": "1990",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Shamen were a Scottish band from Aberdeen who started as psychedelic rock and turned to acid house. En-Tact mixes rave beats with pop songs and psychedelic ideas. It includes \"Move Any Mountain\" and \"Pro>Gen\", and the band soon had a UK number one with \"Ebeneezer Goode\"."
   },
   {
     "id": "808-state-90",
