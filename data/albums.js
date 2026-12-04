@@ -34539,6 +34539,36 @@ window.DJ_ALBUMS = [
     "history": "TesseracT are a progressive metal band from Milton Keynes, England, and leaders of the djent scene. One, their debut, mixes complex, rhythmic guitar riffs with soaring clean vocals and atmospheric passages. It includes the six-part \"Concealing Fate\"."
   },
   {
+    "id": "red-fang-murder-the-mountains",
+    "title": "Murder the Mountains",
+    "artist": "Red Fang",
+    "releaseDate": "2011",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Red Fang are a stoner metal band from Portland, Oregon, famous for their funny, low-budget music videos full of beer and mayhem. Murder the Mountains, released by Relapse, is heavy, catchy and groovy, with big riffs and gruff vocals. Songs like \"Wires\" made them favorites of the 2010s heavy rock scene."
+  },
+  {
+    "id": "graveyard-hisingen-blues",
+    "title": "Hisingen Blues",
+    "artist": "Graveyard",
+    "releaseDate": "2011",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Graveyard are a rock band from Gothenburg, Sweden, named after the island of Hisingen where they grew up. Hisingen Blues mixes heavy 1970s hard rock with blues, soul and raw, emotional vocals. It became their breakthrough and won awards in Sweden."
+  },
+  {
+    "id": "uncle-acid-and-the-deadbeats-blood-lust",
+    "title": "Blood Lust",
+    "artist": "Uncle Acid & the Deadbeats",
+    "releaseDate": "2011",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Uncle Acid & the Deadbeats are an English band from Cambridge led by Kevin Starrs. Blood Lust, first self-released in tiny numbers, mixes Black Sabbath riffs with Beatles-like vocal harmonies and lyrics inspired by horror films and cult murders. It quickly built a large cult following online."
+  },
+  {
     "id": "ghost-opus-eponymous",
     "title": "Opus Eponymous",
     "artist": "Ghost",
@@ -34709,6 +34739,16 @@ window.DJ_ALBUMS = [
     "history": "Eluveitie are a Swiss folk metal band who mix melodic death metal with folk instruments like the hurdy-gurdy, bagpipes and tin whistle. Slania includes songs sung in Gaulish, the ancient Celtic language of the Helvetii tribes who once lived in Switzerland. \"Inis Mona\" became their best-known song."
   },
   {
+    "id": "harvey-milk-life-the-best-game-in-town",
+    "title": "Life... The Best Game in Town",
+    "artist": "Harvey Milk",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Harvey Milk were a band from Athens, Georgia, known for slow, crushingly heavy sludge metal mixed with moments of beauty and humor. Life... The Best Game in Town, released by Hydra Head, is one of their most praised albums. They were a big influence on later sludge bands."
+  },
+  {
     "id": "wolves-in-the-throne-room-two-hunters",
     "title": "Two Hunters",
     "artist": "Wolves in the Throne Room",
@@ -34827,6 +34867,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Warning were an English doom metal band led by Patrick Walker. Watching from a Distance has five long, slow songs with heavy guitars and Walker's sad, emotional vocals about lost love. It is often called one of the most moving doom metal albums."
+  },
+  {
+    "id": "the-sword-age-of-winters",
+    "title": "Age of Winters",
+    "artist": "The Sword",
+    "releaseDate": "2006",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Sword are a heavy metal band from Austin, Texas. Their debut Age of Winters mixes Black Sabbath-style doom riffs with fantasy lyrics about Norse gods and witches. Its song \"Freya\" appeared in the video game Guitar Hero II, which brought them many young fans."
   },
   {
     "id": "bullet-for-my-valentine-the-poison",
@@ -35067,6 +35117,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Necrophagist were a German technical death metal band led by guitarist and singer Muhammed Suiçmez. Epitaph is extremely fast and precise, with neoclassical guitar solos influenced by classical music. Though the band only made two albums, it influenced many later technical death metal bands."
+  },
+  {
+    "id": "witchcraft-witchcraft",
+    "title": "Witchcraft",
+    "artist": "Witchcraft",
+    "releaseDate": "2004",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Witchcraft are a band from Örebro, Sweden, led by Magnus Pelander, who play heavy rock inspired by 1970s doom bands like Pentagram. Their debut was released by Rise Above Records, the label of Cathedral singer Lee Dorrian. It helped start a revival of vintage-sounding heavy rock."
   },
   {
     "id": "linkin-park-meteora",
@@ -35609,6 +35669,16 @@ window.DJ_ALBUMS = [
     "history": "Iced Earth are an American heavy metal band from Florida led by guitarist Jon Schaffer, with singer Matt Barlow at the time. Something Wicked This Way Comes mixes thrash and power metal with fast, galloping riffs. It ends with a trilogy of songs telling a science fiction story about the origins of humanity."
   },
   {
+    "id": "orange-goblin-time-travelling-blues",
+    "title": "Time Travelling Blues",
+    "artist": "Orange Goblin",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Orange Goblin are an English heavy metal band from London led by singer Ben Ward. Time Travelling Blues, released by Rise Above Records, mixes stoner rock riffs with space rock and psychedelic themes. They became one of Britain's leading stoner metal bands."
+  },
+  {
     "id": "deftones-around-the-fur",
     "title": "Around the Fur",
     "artist": "Deftones",
@@ -35697,6 +35767,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Arcturus are a Norwegian band with members from the black metal scene, including drummer Hellhammer of Mayhem and singer Garm of Ulver. La Masquerade Infernale mixes metal with opera, classical music, electronic sounds and theatrical vocals. It is a landmark of avant-garde metal."
+  },
+  {
+    "id": "fu-manchu-the-action-is-go",
+    "title": "The Action Is Go",
+    "artist": "Fu Manchu",
+    "releaseDate": "1997",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fu Manchu are a stoner rock band from Orange County, California, known for songs about vans, skateboarding and muscle cars. The Action Is Go, with former Kyuss drummer Brant Bjork, is full of fuzzy, heavy riffs and laid-back vocals. It is a key album of 1990s stoner rock."
   },
   {
     "id": "type-o-negative-october-rust",
