@@ -10139,6 +10139,16 @@ window.DJ_ALBUMS = [
     "history": "Namie Amuro was a Japanese singer and dancer from Okinawa who influenced fashion and youth culture in Japan in the 1990s. Sweet 19 Blues was produced by Tetsuya Komuro and mixes pop with R&B and dance music. It sold over three million copies in Japan."
   },
   {
+    "id": "george-michael-older",
+    "title": "Older",
+    "artist": "George Michael",
+    "releaseDate": "1996",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "George Michael was an English singer and songwriter from London, formerly of Wham! Older is a quiet, jazzy and personal album made after a long legal fight with his record label and the death of his partner. It includes \"Jesus to a Child\" and \"Fastlove\", both UK number-one hits."
+  },
+  {
     "id": "dubstar-disgraceful",
     "title": "Disgraceful",
     "artist": "Dubstar",
@@ -10269,6 +10279,26 @@ window.DJ_ALBUMS = [
     "history": "Laura Pausini is an Italian singer from Solarolo in Emilia-Romagna who won the newcomers' contest at the Sanremo Music Festival in 1993 with \"La solitudine\". Her debut album includes the song, which became a hit across Europe and Latin America. She later recorded in Spanish too and became a global star."
   },
   {
+    "id": "celine-dion-the-colour-of-my-love",
+    "title": "The Colour of My Love",
+    "artist": "Celine Dion",
+    "releaseDate": "1993",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Celine Dion is a Canadian singer from Charlemagne, Quebec, famous for her powerful voice. The Colour of My Love made her an international star. It includes \"The Power of Love\", a number-one hit in America, and \"Think Twice\", which spent seven weeks at number one in the UK."
+  },
+  {
+    "id": "m-people-elegant-slumming",
+    "title": "Elegant Slumming",
+    "artist": "M People",
+    "releaseDate": "1993",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "M People were an English dance-pop band from Manchester with singer Heather Small. Elegant Slumming mixes house music with soul and pop, and won the Mercury Prize. It includes \"Moving On Up\" and \"One Night in Heaven\"."
+  },
+  {
     "id": "annie-lennox-diva",
     "title": "Diva",
     "artist": "Annie Lennox",
@@ -10377,6 +10407,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Roxette were a Swedish pop duo made up of Per Gessle and Marie Fredriksson. Joyride was their third album and became a worldwide best-seller. Its title song, with a whistled hook, reached number one in America and many other countries, and the album also includes \"Fading Like a Flower\"."
+  },
+  {
+    "id": "michael-bolton-time-love-and-tenderness",
+    "title": "Time, Love & Tenderness",
+    "artist": "Michael Bolton",
+    "releaseDate": "1991",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Michael Bolton is an American singer from New Haven, Connecticut, famous for his powerful, raspy voice. Time, Love & Tenderness was his biggest album and reached number one in America. It includes his Grammy-winning version of Percy Sledge's \"When a Man Loves a Woman\" and \"Love Is a Wonderful Thing\"."
+  },
+  {
+    "id": "mariah-carey-emotions",
+    "title": "Emotions",
+    "artist": "Mariah Carey",
+    "releaseDate": "1991",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Mariah Carey is an American singer from New York famous for her five-octave vocal range. Emotions, her second album, was influenced by 1960s and 1970s soul and gospel music. Its title song, with its very high whistle-register notes, was her fifth straight number-one hit in America."
   },
   {
     "id": "george-michael-listen-without-prejudice-vol-1",
@@ -10557,6 +10607,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Phil Collins is an English singer, songwriter and drummer from London. ...But Seriously has more serious songs about social problems than his earlier pop albums. It includes \"Another Day in Paradise\", about homelessness, which won the Grammy for Record of the Year, and spent many weeks at number one in the UK."
+  },
+  {
+    "id": "elton-john-sleeping-with-the-past",
+    "title": "Sleeping with the Past",
+    "artist": "Elton John",
+    "releaseDate": "1989",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Elton John is an English singer and pianist from Pinner, Middlesex. Sleeping with the Past was inspired by 1960s and 1970s soul music. It includes \"Sacrifice\", which became his first solo number-one hit in the UK, and reached number one there too."
   },
   {
     "id": "roxette-look-sharp",
@@ -11399,6 +11459,26 @@ window.DJ_ALBUMS = [
     "history": "Billy Joel is an American singer and pianist from New York. An Innocent Man is a tribute to the doo-wop, soul and early rock music he loved as a teenager. It includes \"Uptown Girl\", inspired by model Christie Brinkley, and \"Tell Her About It\", a number-one hit in America."
   },
   {
+    "id": "wham-fantastic",
+    "title": "Fantastic",
+    "artist": "Wham!",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wham! were an English pop duo made up of George Michael and Andrew Ridgeley. Fantastic, their debut album, mixes pop, funk and soul with lyrics about young people out of work. It reached number one in the UK and includes \"Young Guns (Go for It!)\" and \"Club Tropicana\"."
+  },
+  {
+    "id": "elton-john-too-low-for-zero",
+    "title": "Too Low for Zero",
+    "artist": "Elton John",
+    "releaseDate": "1983",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Elton John is an English singer and pianist from Pinner, Middlesex. Too Low for Zero was his first album in years written entirely with his lyricist Bernie Taupin and recorded with his classic band. It includes \"I'm Still Standing\" and \"I Guess That's Why They Call It the Blues\" with Stevie Wonder on harmonica."
+  },
+  {
     "id": "michael-jackson-thriller",
     "title": "Thriller",
     "artist": "Michael Jackson",
@@ -11547,6 +11627,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Fleetwood Mac are a British-American rock band who became one of the biggest pop acts of the 1970s. Mirage followed the experimental Tusk with a smoother, more radio-friendly sound. It includes Stevie Nicks's \"Gypsy\" and Christine McVie's \"Hold Me\", and reached number one in America."
+  },
+  {
+    "id": "lionel-richie-lionel-richie",
+    "title": "Lionel Richie",
+    "artist": "Lionel Richie",
+    "releaseDate": "1982",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Lionel Richie is an American singer and songwriter from Tuskegee, Alabama, formerly of the Commodores. His self-titled debut solo album was a huge success, mixing soft ballads with pop. It includes \"Truly\", a number-one hit in America, and \"You Are\"."
   },
   {
     "id": "japan-tin-drum",
@@ -11809,6 +11899,16 @@ window.DJ_ALBUMS = [
     "history": "Billy Joel is an American singer, songwriter and pianist from New York, called the Piano Man. Glass Houses has a harder, guitar-driven rock sound influenced by new wave. It includes \"It's Still Rock and Roll to Me\", his first number-one hit in America, and \"You May Be Right\"."
   },
   {
+    "id": "barbra-streisand-guilty",
+    "title": "Guilty",
+    "artist": "Barbra Streisand",
+    "releaseDate": "1980",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Barbra Streisand is an American singer and actress from Brooklyn, New York. Guilty was written and produced by Barry Gibb of the Bee Gees and became her best-selling studio album. It includes \"Woman in Love\", a number-one hit in America and the UK, and the title duet with Gibb, which won a Grammy."
+  },
+  {
     "id": "michael-jackson-off-the-wall",
     "title": "Off the Wall",
     "artist": "Michael Jackson",
@@ -11959,6 +12059,16 @@ window.DJ_ALBUMS = [
     "history": "Little River Band are an Australian soft-rock band from Melbourne, known for smooth vocal harmonies. Diamantina Cocktail includes \"Help Is on Its Way\" and \"Happy Anniversary\" and became their breakthrough in America. They were one of the first Australian bands to have long-lasting success in the United States."
   },
   {
+    "id": "linda-ronstadt-simple-dreams",
+    "title": "Simple Dreams",
+    "artist": "Linda Ronstadt",
+    "releaseDate": "1977",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Linda Ronstadt is an American singer from Tucson, Arizona, famous for singing many different styles. Simple Dreams was produced by Peter Asher and spent five weeks at number one in America. It includes her versions of Buddy Holly's \"It's So Easy\", the Rolling Stones' \"Tumbling Dice\" and Warren Zevon's \"Poor Poor Pitiful Me\"."
+  },
+  {
     "id": "abba-arrival",
     "title": "Arrival",
     "artist": "ABBA",
@@ -12047,6 +12157,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Billy Joel is an American singer, songwriter and pianist from New York. Turnstiles was made after he moved back to New York from Los Angeles, and many songs are about that return. It includes \"New York State of Mind\", \"Say Goodbye to Hollywood\" and \"Summer, Highland Falls\"."
+  },
+  {
+    "id": "barry-manilow-this-one-s-for-you",
+    "title": "This One's for You",
+    "artist": "Barry Manilow",
+    "releaseDate": "1976",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Barry Manilow is an American singer, songwriter and pianist from Brooklyn, New York. This One's for You includes the ballad \"Looks Like We Made It\", which reached number one in America, and \"Weekend in New England\". Its warm, romantic pop made him one of the biggest stars of the 1970s."
   },
   {
     "id": "10cc-the-original-soundtrack",
@@ -12397,6 +12517,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Elton John is an English singer, pianist and composer who writes songs with lyricist Bernie Taupin. Tumbleweed Connection is a concept album inspired by the American Old West and Southern rock. It has no hit singles but is loved by fans for songs like \"Burn Down the Mission\" and \"Amoreena\"."
+  },
+  {
+    "id": "carpenters-close-to-you",
+    "title": "Close to You",
+    "artist": "Carpenters",
+    "releaseDate": "1970",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Carpenters were an American brother-and-sister duo from Connecticut, raised in California, made up of Karen and Richard Carpenter. Close to You was their breakthrough album, with Karen's warm, low voice and Richard's lush arrangements. It includes \"(They Long to Be) Close to You\" and \"We've Only Just Begun\"."
   },
   {
     "id": "scott-walker-scott-4",
