@@ -19359,6 +19359,16 @@ window.DJ_ALBUMS = [
     "history": "Yarbrough & Peoples were an American R&B duo from Dallas, made up of Cavin Yarbrough and Alisa Peoples, who later married. The Two of Us includes \"Don't Stop the Music\", an electronic funk song with a slowed-down robotic voice, which became a number-one R&B hit and a club favorite."
   },
   {
+    "id": "prince-dirty-mind",
+    "title": "Dirty Mind",
+    "artist": "Prince",
+    "releaseDate": "1980",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Prince was an American singer, songwriter and multi-instrumentalist from Minneapolis. Dirty Mind was his third album, recorded mostly alone in his home studio, and mixes funk, new wave and rock with bold, sexual lyrics. Its raw, stripped-down sound became the template for the Minneapolis sound."
+  },
+  {
     "id": "sister-sledge-we-are-family",
     "title": "We Are Family",
     "artist": "Sister Sledge",
@@ -19397,6 +19407,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Anita Ward is an American singer from Memphis who was a schoolteacher before her music career. Songs of Love includes \"Ring My Bell\", written by Frederick Knight, with its famous electronic drum sound. It reached number one in the US and UK and became a disco classic."
+  },
+  {
+    "id": "teddy-pendergrass-teddy",
+    "title": "Teddy",
+    "artist": "Teddy Pendergrass",
+    "releaseDate": "1979",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Teddy Pendergrass was an American singer from Philadelphia who first became famous as the lead singer of Harold Melvin & the Blue Notes. Teddy was his third solo album and includes \"Come Go with Me\" and \"Turn Off the Lights\". His deep, passionate voice made him one of the biggest R&B stars of the late 1970s."
   },
   {
     "id": "marvin-gaye-here-my-dear",
@@ -19487,6 +19507,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "A Taste of Honey were an American disco and R&B band from Los Angeles, led by guitarist Janice-Marie Johnson and bassist Hazel Payne, both of whom sang. Their debut album includes \"Boogie Oogie Oogie\", a number-one hit that won them the Grammy Award for Best New Artist."
+  },
+  {
+    "id": "chaka-khan-chaka",
+    "title": "Chaka",
+    "artist": "Chaka Khan",
+    "releaseDate": "1978",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Chaka Khan is an American singer from Chicago who first became famous with the funk band Rufus. Chaka was her first solo album, produced by Arif Mardin, and includes \"I'm Every Woman\", written by Ashford & Simpson, which became an anthem and was later covered by Whitney Houston."
   },
   {
     "id": "ann-sexton-the-beginning",
@@ -19979,6 +20009,16 @@ window.DJ_ALBUMS = [
     "history": "B.T. Express were an American funk and disco band from Brooklyn, whose name stood for Brooklyn Trucking Express. Their debut album includes the title song and \"Express\", two big hits with tight horn riffs and long, danceable grooves. The record helped bridge funk and the coming disco boom."
   },
   {
+    "id": "stevie-wonder-fulfillingness-first-finale",
+    "title": "Fulfillingness' First Finale",
+    "artist": "Stevie Wonder",
+    "releaseDate": "1974",
+    "genre": "R&B / Soul",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Stevie Wonder is an American singer, songwriter and multi-instrumentalist from Michigan, blind from infancy and a child star at Motown. Fulfillingness' First Finale was made after he survived a serious car accident. It includes \"Boogie On Reggae Woman\" and \"You Haven't Done Nothin'\", and won the Grammy for Album of the Year."
+  },
+  {
     "id": "marvin-gaye-let-s-get-it-on",
     "title": "Let's Get It On",
     "artist": "Marvin Gaye",
@@ -20127,6 +20167,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bloodstone were an American soul and funk band from Kansas City, Missouri, who first started as a doo-wop group. Natural High was recorded in England with producer Mike Vernon, and its title song, a slow, sweet falsetto ballad, became their biggest hit. The song was later sampled by many hip-hop artists."
+  },
+  {
+    "id": "james-brown-the-payback",
+    "title": "The Payback",
+    "artist": "James Brown",
+    "releaseDate": "1973",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "James Brown was an American singer and bandleader from South Carolina, known as the Godfather of Soul. The Payback was originally made as a film soundtrack but was rejected, so he released it himself. Its long, hard funk grooves, especially the title track, were later sampled by countless hip-hop producers."
   },
   {
     "id": "stevie-wonder-talking-book",
@@ -20299,6 +20349,26 @@ window.DJ_ALBUMS = [
     "history": "The Main Ingredient were an American soul vocal group from Harlem, New York, with Cuba Gooding Sr., the father of the actor Cuba Gooding Jr., as lead singer. Bitter Sweet includes \"Everybody Plays the Fool\", a gentle song of advice to a heartbroken friend that became a big pop and R&B hit."
   },
   {
+    "id": "aretha-franklin-young-gifted-and-black",
+    "title": "Young, Gifted and Black",
+    "artist": "Aretha Franklin",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Aretha Franklin was an American singer from Memphis, raised in Detroit, known as the Queen of Soul. Young, Gifted and Black is warm and gospel-rooted, with her playing piano on many songs. It includes \"Rock Steady\", \"Day Dreaming\" and her version of Nina Simone's title song, and won a Grammy."
+  },
+  {
+    "id": "al-green-i-m-still-in-love-with-you",
+    "title": "I'm Still in Love with You",
+    "artist": "Al Green",
+    "releaseDate": "1972",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Al Green is an American soul singer from Arkansas, famous for his smooth, sweet falsetto and his work with producer Willie Mitchell at Hi Records in Memphis. I'm Still in Love with You includes the title song and \"Love and Happiness\", and his cover of Kris Kristofferson's \"For the Good Times\"."
+  },
+  {
     "id": "sly-and-the-family-stone-there-s-a-riot-goin-on",
     "title": "There's a Riot Goin' On",
     "artist": "Sly and the Family Stone",
@@ -20467,6 +20537,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Honey Cone were an American girl group from Los Angeles, signed to Hot Wax, a label of the former Motown songwriters Holland-Dozier-Holland. Sweet Replies includes \"Want Ads\", a sassy song about a woman advertising for a new man, which became a number-one hit. The group was led by singer Edna Wright."
+  },
+  {
+    "id": "isaac-hayes-black-moses",
+    "title": "Black Moses",
+    "artist": "Isaac Hayes",
+    "releaseDate": "1971",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Isaac Hayes was an American singer, songwriter and producer from Tennessee who co-wrote many Stax hits with David Porter. Black Moses is a double album of long, lush, orchestral soul covers. It came with a famous fold-out cover in the shape of a cross showing Hayes in robes, and it influenced later slow-jam soul."
   },
   {
     "id": "minnie-riperton-come-to-my-garden",
@@ -20647,6 +20727,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Rare Earth were a rock and soul band from Detroit, one of the first white bands signed to Motown, which named its new rock label after them. Get Ready includes a 21-minute version of the Temptations' song, with long jams and a drum solo. A shortened version became a big hit."
+  },
+  {
+    "id": "sly-and-the-family-stone-stand",
+    "title": "Stand!",
+    "artist": "Sly and the Family Stone",
+    "releaseDate": "1969",
+    "genre": "R&B / Soul",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Sly and the Family Stone were an American band from San Francisco, led by Sly Stone, with men and women of different races playing together. Stand! mixes funk, soul, rock and psychedelia, with messages about unity and pride. It includes \"Everyday People\", \"I Want to Take You Higher\" and \"Sing a Simple Song\"."
   },
   {
     "id": "aretha-franklin-lady-soul",
@@ -20949,6 +21039,16 @@ window.DJ_ALBUMS = [
     "history": "Bobby Hebb was an American singer and songwriter from Nashville who performed as a child on the Grand Ole Opry. He wrote \"Sunny\" after his brother was killed, and the bright, jazzy song became a big hit around the world. It is one of the most recorded songs ever, covered by hundreds of artists."
   },
   {
+    "id": "otis-redding-the-otis-redding-dictionary-of-soul",
+    "title": "The Otis Redding Dictionary of Soul",
+    "artist": "Otis Redding",
+    "releaseDate": "1966",
+    "genre": "R&B / Soul",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Otis Redding was an American soul singer from Georgia, one of the great voices of Stax Records in Memphis. Complete & Unbelievable: The Otis Redding Dictionary of Soul includes \"Try a Little Tenderness\", which builds from a quiet ballad into an explosive climax, and \"Fa-Fa-Fa-Fa-Fa (Sad Song)\"."
+  },
+  {
     "id": "otis-redding-otis-blue-otis-redding-sings-soul",
     "title": "Otis Blue: Otis Redding Sings Soul",
     "artist": "Otis Redding",
@@ -21227,6 +21327,16 @@ window.DJ_ALBUMS = [
     "popularity": "legendary",
     "addedOn": "2026-12-04",
     "history": "Howlin' Wolf was a blues singer from Mississippi famous for his huge size and powerful, growling voice. Moanin' in the Moonlight collects singles from Chess Records, including \"Smokestack Lightnin'\" and \"Evil\". His raw sound influenced the Rolling Stones, Led Zeppelin and many others."
+  },
+  {
+    "id": "ray-charles-ray-charles",
+    "title": "Ray Charles",
+    "artist": "Ray Charles",
+    "releaseDate": "1957",
+    "genre": "R&B / Soul",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Ray Charles was an American singer and pianist from Georgia, raised in Florida, who helped create soul music by mixing gospel with rhythm and blues. His first album gathers early Atlantic singles, including \"I Got a Woman\", a gospel-based song that became a big hit. It was later reissued as Hallelujah I Love Her So."
   },
   {
     "id": "big-joe-turner-the-boss-of-the-blues",
