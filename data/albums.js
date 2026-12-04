@@ -539,6 +539,16 @@ window.DJ_ALBUMS = [
     "history": "Alabama Shakes were a band from Athens, Alabama, led by singer and guitarist Brittany Howard. Their debut is raw, soulful rock and roll. \"Hold On\" became a hit, and Howard's powerful voice was praised widely. It was nominated for three Grammys."
   },
   {
+    "id": "jack-white-blunderbuss",
+    "title": "Blunderbuss",
+    "artist": "Jack White",
+    "releaseDate": "2012",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jack White is an American musician from Detroit, best known from the White Stripes. Blunderbuss was his first solo album and mixes blues rock, country and soul with piano and organ, recorded with separate bands of male and female musicians. It includes \"Sixteen Saltines\" and \"Love Interruption\" and debuted at number one."
+  },
+  {
     "id": "the-black-keys-el-camino",
     "title": "El Camino",
     "artist": "The Black Keys",
@@ -627,6 +637,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Hayley Williams moved to Franklin, Tennessee, as a teenager and was signed to a label at 14, but she insisted on forming a band rather than going solo. Riot!, Paramore's second album, includes \"Misery Business\" and made them one of the biggest pop punk bands. Williams later stopped performing \"Misery Business\" for a time because of lyrics she regretted."
+  },
+  {
+    "id": "queens-of-the-stone-age-era-vulgaris",
+    "title": "Era Vulgaris",
+    "artist": "Queens of the Stone Age",
+    "releaseDate": "2007",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Queens of the Stone Age are an American rock band led by Josh Homme. Era Vulgaris is dark, strange and twisted, with jagged, robotic riffs and sarcastic lyrics. It includes \"Sick, Sick, Sick\" and \"Make It wit Chu\", and guests include Julian Casablancas of the Strokes and Trent Reznor."
   },
   {
     "id": "my-chemical-romance-the-black-parade",
@@ -899,6 +919,16 @@ window.DJ_ALBUMS = [
     "history": "Nickelback are a band from Hanna, Alberta, Canada, led by Chad Kroeger. Silver Side Up includes \"How You Remind Me\", which was the most played song on US radio in 2002. The album sold millions, and the band became one of the most successful, and most mocked, rock bands of the 2000s."
   },
   {
+    "id": "muse-origin-of-symmetry",
+    "title": "Origin of Symmetry",
+    "artist": "Muse",
+    "releaseDate": "2001",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Muse are an English rock band from Teignmouth, Devon, led by singer and guitarist Matt Bellamy. Origin of Symmetry mixes heavy rock with classical piano, church organ and soaring falsetto vocals. It includes \"Plug In Baby\", \"New Born\" and their cover of \"Feeling Good\", and is a fan favorite."
+  },
+  {
     "id": "coldplay-parachutes",
     "title": "Parachutes",
     "artist": "Coldplay",
@@ -937,6 +967,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Powderfinger were an Australian rock band from Brisbane led by singer Bernard Fanning. Odyssey Number Five became one of the best-selling Australian albums of its time. It includes \"My Happiness\", which also became a hit in the US, and won many awards in Australia."
+  },
+  {
+    "id": "queens-of-the-stone-age-rated-r",
+    "title": "Rated R",
+    "artist": "Queens of the Stone Age",
+    "releaseDate": "2000",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Queens of the Stone Age are an American rock band from Palm Desert, California, led by Josh Homme, formerly of Kyuss. Rated R mixes heavy desert rock with catchy hooks, horns and odd experiments. It includes \"Feel Good Hit of the Summer\" and \"The Lost Art of Keeping a Secret\" and was their breakthrough."
+  },
+  {
+    "id": "the-white-stripes-de-stijl",
+    "title": "De Stijl",
+    "artist": "The White Stripes",
+    "releaseDate": "2000",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The White Stripes were an American rock duo from Detroit made up of Jack White and Meg White. De Stijl, named after a Dutch art movement, was recorded in Jack's living room and mixes raw blues, garage rock and simple pop. It includes \"Hello Operator\" and \"Apple Blossom\" and was dedicated to the blues musician Blind Willie McTell."
   },
   {
     "id": "red-hot-chili-peppers-californication",
@@ -1037,6 +1087,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Fastball are an American rock band from Austin, Texas. All the Pain Money Can Buy includes \"The Way\", inspired by a news story about an elderly couple who drove off to a family reunion and disappeared. The catchy, mysterious song became a big radio hit."
+  },
+  {
+    "id": "pearl-jam-yield",
+    "title": "Yield",
+    "artist": "Pearl Jam",
+    "releaseDate": "1998",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pearl Jam are an American rock band from Seattle, led by singer Eddie Vedder. Yield is more relaxed and collaborative than earlier albums, with all band members writing songs. It includes \"Given to Fly\" and \"Do the Evolution\", whose music video was an animated film made with comic artist Todd McFarlane."
   },
   {
     "id": "spiritualized-ladies-and-gentlemen-we-are-floating-in-space",
@@ -1169,6 +1229,26 @@ window.DJ_ALBUMS = [
     "history": "The Wallflowers are an American rock band led by Jakob Dylan, the son of Bob Dylan. Bringing Down the Horse was produced by T Bone Burnett and sold millions. It includes \"One Headlight\", which won two Grammys, and \"6th Avenue Heartache\"."
   },
   {
+    "id": "soundgarden-down-on-the-upside",
+    "title": "Down on the Upside",
+    "artist": "Soundgarden",
+    "releaseDate": "1996",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Soundgarden were an American rock band from Seattle, led by singer Chris Cornell. Down on the Upside was their last album before they broke up for many years, and it mixes heavy grunge with acoustic and psychedelic touches. It includes \"Pretty Noose\", \"Burden in My Hand\" and \"Blow Up the Outside World\"."
+  },
+  {
+    "id": "rage-against-the-machine-evil-empire",
+    "title": "Evil Empire",
+    "artist": "Rage Against the Machine",
+    "releaseDate": "1996",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rage Against the Machine were an American rock band from Los Angeles who mixed rap, metal and funk with radical politics. Evil Empire was their second album, with Tom Morello's inventive guitar sounds and Zack de la Rocha's furious rapping. It includes \"Bulls on Parade\" and debuted at number one."
+  },
+  {
     "id": "oasis-what-s-the-story-morning-glory",
     "title": "(What's the Story) Morning Glory?",
     "artist": "Oasis",
@@ -1277,6 +1357,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Collective Soul are an American rock band from Stockholm, Georgia, led by singer and songwriter Ed Roland. Their self-titled second album sold millions and was full of catchy post-grunge songs. It includes \"December\", \"The World I Know\" and \"Where the River Flows\"."
+  },
+  {
+    "id": "alice-in-chains-alice-in-chains",
+    "title": "Alice in Chains",
+    "artist": "Alice in Chains",
+    "releaseDate": "1995",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Alice in Chains were an American rock band from Seattle, known for the dark, harmonized vocals of Layne Staley and Jerry Cantrell. Their self-titled album, nicknamed Tripod for the three-legged dog on its cover, is heavy, slow and bleak. It includes \"Grind\" and \"Heaven Beside You\" and debuted at number one."
   },
   {
     "id": "nirvana-mtv-unplugged-in-new-york",
@@ -1467,6 +1557,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Blues Traveler are an American rock band from New Jersey led by singer and harmonica player John Popper, famous for his fast harmonica solos. Four mixes rock with blues and jam band music. It includes \"Run-Around\", which won a Grammy, and \"Hook\", and sold millions."
+  },
+  {
+    "id": "stone-temple-pilots-purple",
+    "title": "Purple",
+    "artist": "Stone Temple Pilots",
+    "releaseDate": "1994",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Stone Temple Pilots are an American rock band from San Diego, led at the time by singer Scott Weiland. Purple mixes grunge with psychedelic and classic rock touches. It includes \"Interstate Love Song\", \"Vasoline\" and \"Big Empty\", and debuted at number one in America."
   },
   {
     "id": "pearl-jam-vs",
@@ -1669,6 +1769,16 @@ window.DJ_ALBUMS = [
     "history": "Chris Bell was an American singer and guitarist from Memphis who co-founded Big Star with Alex Chilton. He recorded these songs in the 1970s after leaving the band, but they were not released as an album until 1992, years after he died in a car crash in 1978. Its title track and \"You and Your Sister\" are now cult classics."
   },
   {
+    "id": "faith-no-more-angel-dust",
+    "title": "Angel Dust",
+    "artist": "Faith No More",
+    "releaseDate": "1992",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Faith No More were an American rock band from San Francisco, led by singer Mike Patton. Angel Dust is strange, dark and varied, mixing metal, funk, lounge music and samples. It includes \"Midlife Crisis\" and a cover of the Commodores' \"Easy\", and is now seen as one of the most influential alternative metal albums."
+  },
+  {
     "id": "u2-achtung-baby",
     "title": "Achtung Baby",
     "artist": "U2",
@@ -1837,6 +1947,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "The Black Crowes are an American rock band from Atlanta led by brothers Chris and Rich Robinson. Their debut mixes 1970s rock and roll with Southern soul and blues. It includes a cover of Otis Redding's \"Hard to Handle\" and the ballad \"She Talks to Angels\", and sold millions."
+  },
+  {
+    "id": "jane-s-addiction-ritual-de-lo-habitual",
+    "title": "Ritual de lo Habitual",
+    "artist": "Jane's Addiction",
+    "releaseDate": "1990",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jane's Addiction were an American rock band from Los Angeles, led by singer Perry Farrell, who later founded the Lollapalooza festival. Ritual de lo Habitual mixes alternative rock, funk and psychedelia with long, ambitious songs. It includes \"Been Caught Stealing\", a hit, and the long \"Three Days\"."
   },
   {
     "id": "nirvana-bleach",
