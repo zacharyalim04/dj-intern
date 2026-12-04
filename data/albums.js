@@ -25236,7 +25236,7 @@ window.DJ_ALBUMS = [
     "genre": "Jazz",
     "popularity": "underground",
     "addedOn": "2026-12-04",
-    "history": "Charles Mingus was an American jazz bassist and composer from Arizona, raised in Los Angeles. Let My Children Hear Music features his compositions arranged for a large orchestra. Mingus considered it one of his best albums, and it includes \"The Shoes of the Fisherman's Wife Are Some Jive Ass Slippers\"."
+    "history": "Charles Mingus was an American jazz bassist and composer from Arizona, raised in Los Angeles. Let My Children Hear Music features his compositions arranged for a large orchestra. Mingus considered it one of his best albums, and it includes \"The Chill of Death\", which Mingus narrates himself."
   },
   {
     "id": "alice-coltrane-journey-in-satchidananda",
