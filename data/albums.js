@@ -17449,6 +17449,26 @@ window.DJ_ALBUMS = [
     "history": "The RH Factor was a project led by trumpeter Roy Hargrove that mixed jazz with hip-hop, funk and neo-soul. Hard Groove features guest singers including Erykah Badu, D'Angelo and Common. It brought jazz playing into the world of the Soulquarians and modern R&B."
   },
   {
+    "id": "lizz-wright-salt",
+    "title": "Salt",
+    "artist": "Lizz Wright",
+    "releaseDate": "2003",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lizz Wright is an American singer from Georgia who grew up singing gospel in her father's church. Her debut Salt, released by Verve, mixes jazz, soul, gospel and folk with her deep, warm alto voice. It made her a leading new voice in vocal jazz."
+  },
+  {
+    "id": "tord-gustavsen-trio-changing-places",
+    "title": "Changing Places",
+    "artist": "Tord Gustavsen Trio",
+    "releaseDate": "2003",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tord Gustavsen is a Norwegian jazz pianist. Changing Places, his trio's first album for the ECM label, is slow, quiet and melodic, influenced by gospel, Scandinavian folk and Caribbean music. Its gentle, peaceful sound became unusually popular for a jazz record."
+  },
+  {
     "id": "norah-jones-come-away-with-me",
     "title": "Come Away with Me",
     "artist": "Norah Jones",
@@ -17849,6 +17869,16 @@ window.DJ_ALBUMS = [
     "history": "Al Di Meola is an American guitarist from New Jersey who became famous in Chick Corea's band Return to Forever. Elegant Gypsy mixes jazz fusion with rock and Spanish flamenco influences and his very fast picking. It includes \"Mediterranean Sundance\", a duet with flamenco guitarist Paco de Lucía."
   },
   {
+    "id": "jean-luc-ponty-enigmatic-ocean",
+    "title": "Enigmatic Ocean",
+    "artist": "Jean-Luc Ponty",
+    "releaseDate": "1977",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jean-Luc Ponty is a French jazz violinist who played with Frank Zappa and the Mahavishnu Orchestra. Enigmatic Ocean is jazz fusion with electric violin, keyboards and the guitars of Allan Holdsworth and Daryl Stuermer. Its flowing, cosmic suites made it one of his most successful albums."
+  },
+  {
     "id": "george-benson-breezin",
     "title": "Breezin'",
     "artist": "George Benson",
@@ -17989,6 +18019,16 @@ window.DJ_ALBUMS = [
     "history": "Ralph Towner is an American guitarist and pianist, a member of the band Oregon, known for playing jazz on 12-string and classical guitars. Solstice, recorded for ECM with saxophonist Jan Garbarek, bassist Eberhard Weber and drummer Jon Christensen, is a calm, wintry album."
   },
   {
+    "id": "jim-hall-concierto",
+    "title": "Concierto",
+    "artist": "Jim Hall",
+    "releaseDate": "1975",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jim Hall was an American jazz guitarist known for his soft, thoughtful style. Concierto, produced by Creed Taylor for CTI Records, features Chet Baker, Paul Desmond, Ron Carter and Steve Gadd. Its centerpiece is a long jazz version of Joaquín Rodrigo's Concierto de Aranjuez, arranged by Don Sebesky."
+  },
+  {
     "id": "idris-muhammad-promise-of-the-sun",
     "title": "Promise of the Sun",
     "artist": "Idris Muhammad",
@@ -18097,6 +18137,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Crystal Silence is a duo album by vibraphonist Gary Burton and pianist Chick Corea, recorded for ECM in Oslo. With no bass or drums, the two instruments ring and float together in quiet, delicate pieces. The duo played together for decades afterwards and won several Grammys."
+  },
+  {
+    "id": "joe-pass-virtuoso",
+    "title": "Virtuoso",
+    "artist": "Joe Pass",
+    "releaseDate": "1973",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joe Pass was an American jazz guitarist from New Jersey who overcame drug addiction to become one of the most admired guitarists in jazz. Virtuoso, made for Norman Granz's Pablo label, is a solo album on which he plays melody, chords and bass lines at the same time on jazz standards."
   },
   {
     "id": "mulatu-astatke-mulatu-of-ethiopia",
@@ -18829,6 +18879,16 @@ window.DJ_ALBUMS = [
     "history": "Shirley Scott was an organist from Philadelphia, known as the Queen of the Organ. This live album was recorded with her husband, saxophonist Stanley Turrentine, for Impulse!. Its warm, bluesy soul jazz shows her swinging, groovy style on the Hammond B-3 organ."
   },
   {
+    "id": "jan-johansson-jazz-pa-svenska",
+    "title": "Jazz på svenska",
+    "artist": "Jan Johansson",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jan Johansson was a Swedish jazz pianist who played with Stan Getz. Jazz på svenska, meaning Jazz in Swedish, is a duo album with bassist Georg Riedel of simple, beautiful versions of Swedish folk songs. It became one of the best-selling jazz albums in Sweden. Johansson died in a car crash in 1968."
+  },
+  {
     "id": "charles-mingus-the-black-saint-and-the-sinner-lady",
     "title": "The Black Saint and the Sinner Lady",
     "artist": "Charles Mingus",
@@ -19489,6 +19549,16 @@ window.DJ_ALBUMS = [
     "history": "Harold Land was an American tenor saxophonist who played in the famous quintet of Clifford Brown and Max Roach. The Fox, recorded in Los Angeles, is fast, fiery hard bop with the young trumpeter Dupree Bolton and pianist Elmo Hope. It is a favorite of West Coast jazz fans."
   },
   {
+    "id": "jacques-loussier-play-bach",
+    "title": "Play Bach",
+    "artist": "Jacques Loussier",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Jacques Loussier was a French pianist who studied classical music in Paris. With his trio of bass and drums, he played the music of Johann Sebastian Bach as swinging jazz. Play Bach was a big success in Europe and led to a long series of albums that sold millions."
+  },
+  {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
     "title": "Moanin'",
     "artist": "Art Blakey and the Jazz Messengers",
@@ -19709,6 +19779,16 @@ window.DJ_ALBUMS = [
     "history": "Johnny Griffin was an American tenor saxophonist from Chicago, nicknamed the Little Giant, famous for playing extremely fast. A Blowin' Session, recorded for Blue Note, is a friendly battle between three tenor players: Griffin, John Coltrane and Hank Mobley, with Art Blakey on drums."
   },
   {
+    "id": "blossom-dearie-blossom-dearie",
+    "title": "Blossom Dearie",
+    "artist": "Blossom Dearie",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Blossom Dearie was an American jazz singer and pianist known for her tiny, girlish voice and witty style. Her first album for Verve, a trio record with guitarist Herb Ellis, is light, playful and swinging. She later sang songs for the educational TV series Schoolhouse Rock!."
+  },
+  {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
     "title": "Ella and Louis",
     "artist": "Ella Fitzgerald & Louis Armstrong",
@@ -19817,6 +19897,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Julie London was an actress and singer famous for her soft, smoky voice. Her debut was recorded with just guitarist Barney Kessel and bassist Ray Leatherwood. It includes \"Cry Me a River\", which became a big hit and her signature song. The album's intimate, simple sound influenced later singers."
+  },
+  {
+    "id": "helen-merrill-helen-merrill",
+    "title": "Helen Merrill",
+    "artist": "Helen Merrill",
+    "releaseDate": "1955",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Helen Merrill is an American jazz singer from New York with a soft, smoky voice. Her debut album was arranged by a young Quincy Jones and features the trumpeter Clifford Brown. Its versions of \"Don't Explain\" and \"You'd Be So Nice to Come Home To\" made it a classic of vocal jazz."
   },
   {
     "id": "chet-baker-chet-baker-sings",
