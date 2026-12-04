@@ -35439,6 +35439,16 @@ window.DJ_ALBUMS = [
     "history": "Thou are a sludge metal band from Baton Rouge, Louisiana, and Emma Ruth Rundle is a singer-songwriter. This collaboration mixes Thou's crushing riffs with Rundle's haunting voice and grunge-style melodies. It was praised as one of the best metal albums of 2020."
   },
   {
+    "id": "paysage-d-hiver-im-wald",
+    "title": "Im Wald",
+    "artist": "Paysage d'Hiver",
+    "releaseDate": "2020",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Paysage d'Hiver is the solo project of Tobias Möckl, known as Wintherr, a Swiss musician who for years only released his music on demo tapes. Im Wald, which means in the forest, was his first proper full-length album. It is about two hours long, with buzzing, cold black metal and long, ambient winter soundscapes."
+  },
+  {
     "id": "blood-incantation-hidden-history-of-the-human-race",
     "title": "Hidden History of the Human Race",
     "artist": "Blood Incantation",
@@ -36069,6 +36079,26 @@ window.DJ_ALBUMS = [
     "history": "Kvelertak are a band from Stavanger, Norway, who sing in Norwegian. Their debut mixes black metal, punk, hardcore and classic rock with catchy, party-like energy. Produced by Kurt Ballou of Converge, it was praised worldwide and won Norway's Spellemann awards."
   },
   {
+    "id": "ihsahn-after",
+    "title": "After",
+    "artist": "Ihsahn",
+    "releaseDate": "2010",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Ihsahn is a Norwegian musician who was the singer and guitarist of the black metal band Emperor. After is his third solo album and mixes progressive metal with black metal shrieks, clean singing and long, dramatic songs. Its most unusual feature is the wild saxophone playing of Jørgen Munkeby of the band Shining."
+  },
+  {
+    "id": "bongripper-satan-worshipping-doom",
+    "title": "Satan Worshipping Doom",
+    "artist": "Bongripper",
+    "releaseDate": "2010",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bongripper are an American instrumental doom metal band from Chicago, known for jokey titles and extremely heavy, slow songs. Satan Worshipping Doom is made of very long pieces built from huge, crushing riffs, with no vocals at all. The band released it themselves, and it became a favorite in the underground doom scene."
+  },
+  {
     "id": "baroness-blue-record",
     "title": "Blue Record",
     "artist": "Baroness",
@@ -36207,6 +36237,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Harvey Milk were a band from Athens, Georgia, known for slow, crushingly heavy sludge metal mixed with moments of beauty and humor. Life... The Best Game in Town, released by Hydra Head, is one of their most praised albums. They were a big influence on later sludge bands."
+  },
+  {
+    "id": "toxic-holocaust-an-overdose-of-death",
+    "title": "An Overdose of Death...",
+    "artist": "Toxic Holocaust",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Toxic Holocaust began as the one-man project of Joel Grind from Portland, Oregon, who played every instrument himself on early records. An Overdose of Death... was released by Relapse and mixes thrash, punk and early black metal into fast, raw songs. It was part of the 2000s revival of 1980s-style thrash."
+  },
+  {
+    "id": "esoteric-the-maniacal-vale",
+    "title": "The Maniacal Vale",
+    "artist": "Esoteric",
+    "releaseDate": "2008",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Esoteric are an English funeral doom band from Birmingham, the home city of Black Sabbath. Funeral doom is the slowest and heaviest style of doom metal. The Maniacal Vale is a double album of very long, crushing songs, with deep growled vocals and psychedelic guitar layers. Fans see it as one of the best albums of the style."
   },
   {
     "id": "wolves-in-the-throne-room-two-hunters",
@@ -36669,6 +36719,16 @@ window.DJ_ALBUMS = [
     "history": "Akercocke were an English extreme metal band from London, famous for playing on stage wearing smart suits. Choronzon mixes death metal and black metal with progressive passages, electronic sounds and occult themes. Its title is the name of a demon from the writings of the occultist Aleister Crowley."
   },
   {
+    "id": "agoraphobic-nosebleed-altered-states-of-america",
+    "title": "Altered States of America",
+    "artist": "Agoraphobic Nosebleed",
+    "releaseDate": "2003",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Agoraphobic Nosebleed are an American grindcore band from Massachusetts, led by guitarist Scott Hull of Pig Destroyer, who uses a drum machine instead of a drummer. Altered States of America packs 100 songs into about 20 minutes and was released on a tiny three-inch CD. It is famous as one of the most extreme records ever made."
+  },
+  {
     "id": "agalloch-the-mantle",
     "title": "The Mantle",
     "artist": "Agalloch",
@@ -36859,6 +36919,16 @@ window.DJ_ALBUMS = [
     "history": "Avantasia is a metal opera project created by Tobias Sammet, singer of the German band Edguy. The Metal Opera tells a fantasy story about a young monk in the Middle Ages, with different singers playing each character, including Michael Kiske of Helloween. It mixes power metal with symphonic sounds."
   },
   {
+    "id": "pig-destroyer-prowler-in-the-yard",
+    "title": "Prowler in the Yard",
+    "artist": "Pig Destroyer",
+    "releaseDate": "2001",
+    "genre": "Metal",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pig Destroyer are an American grindcore band from Alexandria, Virginia, led by singer and lyricist J.R. Hayes and guitarist Scott Hull. Prowler in the Yard was released by Relapse Records and is a dark concept album about a stalker and a broken relationship. Its short, savage songs made it a modern grindcore classic."
+  },
+  {
     "id": "linkin-park-hybrid-theory",
     "title": "Hybrid Theory",
     "artist": "Linkin Park",
@@ -36997,6 +37067,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Goatsnake are an American doom metal band from Los Angeles, featuring guitarist Greg Anderson, who also co-founded Sunn O))) and the label Southern Lord. Flower of Disease mixes slow, heavy riffs with bluesy, soulful singing by Pete Stahl. Fans see it as one of the best doom albums of its time."
+  },
+  {
+    "id": "discordance-axis-the-inalienable-dreamless",
+    "title": "The Inalienable Dreamless",
+    "artist": "Discordance Axis",
+    "releaseDate": "2000",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Discordance Axis were an American grindcore band from New Jersey, made up of singer Jon Chang, guitarist Rob Marton and drummer Dave Witte. The Inalienable Dreamless was their final album, released by Hydra Head. Its very fast, precise and complex songs are often named among the greatest grindcore records ever made."
   },
   {
     "id": "korn-issues",
@@ -37209,6 +37289,16 @@ window.DJ_ALBUMS = [
     "history": "Orange Goblin are an English heavy metal band from London led by singer Ben Ward. Time Travelling Blues, released by Rise Above Records, mixes stoner rock riffs with space rock and psychedelic themes. They became one of Britain's leading stoner metal bands."
   },
   {
+    "id": "iron-monkey-our-problem",
+    "title": "Our Problem",
+    "artist": "Iron Monkey",
+    "releaseDate": "1998",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Iron Monkey were an English sludge metal band from Nottingham, known for very slow, heavy and nasty riffs and screamed vocals. Our Problem was their second and final album with singer Johnny Morrow, who died in 2002. It was released by Earache Records and is now seen as a classic of British sludge metal."
+  },
+  {
     "id": "deftones-around-the-fur",
     "title": "Around the Fur",
     "artist": "Deftones",
@@ -37307,6 +37397,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Fu Manchu are a stoner rock band from Orange County, California, known for songs about vans, skateboarding and muscle cars. The Action Is Go, with former Kyuss drummer Brant Bjork, is full of fuzzy, heavy riffs and laid-back vocals. It is a key album of 1990s stoner rock."
+  },
+  {
+    "id": "gorgoroth-under-the-sign-of-hell",
+    "title": "Under the Sign of Hell",
+    "artist": "Gorgoroth",
+    "releaseDate": "1997",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Gorgoroth are a Norwegian black metal band from Bergen, named after a place in J.R.R. Tolkien's The Lord of the Rings. Under the Sign of Hell was their third album, with very fast, raw and aggressive black metal and shrieking vocals. It is seen as one of their most important records of the 1990s Norwegian scene."
   },
   {
     "id": "type-o-negative-october-rust",
@@ -38337,6 +38437,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Sabbat were an English thrash metal band from Nottingham whose singer, Martin Walkyier, wrote poetic lyrics about paganism, folklore and religion. History of a Time to Come is fast, dramatic thrash. Guitarist Andy Sneap later became a famous metal producer and joined Judas Priest on tour."
+  },
+  {
+    "id": "sanctuary-refuge-denied",
+    "title": "Refuge Denied",
+    "artist": "Sanctuary",
+    "releaseDate": "1988",
+    "genre": "Metal",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sanctuary were an American heavy metal band from Seattle, featuring singer Warrel Dane, who later founded Nevermore. Refuge Denied was their debut album and was produced by Dave Mustaine of Megadeth. It mixes power metal, thrash and Dane's soaring high vocals, and includes a cover of Jefferson Airplane's \"White Rabbit\"."
   },
   {
     "id": "napalm-death-scum",
