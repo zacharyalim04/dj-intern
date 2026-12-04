@@ -40119,6 +40119,16 @@ window.DJ_ALBUMS = [
     "history": "Robi Draco Rosa is a Puerto Rican singer who was a member of the boy band Menudo and later co-wrote Ricky Martin's \"Livin' la Vida Loca\". Vagabundo, produced by Phil Manzanera of Roxy Music, is dark, poetic rock in Spanish. It became a cult classic of Latin rock."
   },
   {
+    "id": "enrique-morente-and-lagartija-nick-omega",
+    "title": "Omega",
+    "artist": "Enrique Morente & Lagartija Nick",
+    "releaseDate": "1996",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Enrique Morente was a Spanish flamenco singer from Granada who loved to experiment. On Omega he joined the Granada rock band Lagartija Nick to sing poems by Federico García Lorca and songs by Leonard Cohen, who was himself inspired by Lorca. It shocked flamenco purists and is now a classic."
+  },
+  {
     "id": "shakira-pies-descalzos",
     "title": "Pies Descalzos",
     "artist": "Shakira",
@@ -40409,6 +40419,16 @@ window.DJ_ALBUMS = [
     "history": "Daniela Mercury is a singer and dancer from Salvador, Bahia, in Brazil. O canto da cidade is full of axé music, the joyful carnival style of her city. Its title song became a huge hit, and the album sold millions, making her one of Brazil's biggest stars."
   },
   {
+    "id": "kiko-veneno-echate-un-cantecito",
+    "title": "Échate un Cantecito",
+    "artist": "Kiko Veneno",
+    "releaseDate": "1992",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kiko Veneno is a Spanish singer-songwriter born in Figueres who grew up in Andalusia. Échate un Cantecito was a big comeback that mixed rumba, flamenco, rock and pop with funny, warm lyrics about everyday life. Songs like \"Echo de Menos\" made it one of the most loved Spanish albums of the 1990s."
+  },
+  {
     "id": "luis-miguel-romance",
     "title": "Romance",
     "artist": "Luis Miguel",
@@ -40529,6 +40549,16 @@ window.DJ_ALBUMS = [
     "history": "Cazuza was a Brazilian singer and poet from Rio de Janeiro who first found fame with the rock band Barão Vermelho. Ideologia was recorded after he learned he had HIV. Its songs \"Ideologia\" and \"Brasil\" criticize Brazilian society and politics, and he died in 1990."
   },
   {
+    "id": "ketama-toumani-diabate-and-danny-thompson-songhai",
+    "title": "Songhai",
+    "artist": "Ketama, Toumani Diabaté & Danny Thompson",
+    "releaseDate": "1988",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Songhai brought together the Spanish flamenco group Ketama, the Malian kora player Toumani Diabaté and the English jazz and folk bassist Danny Thompson. Produced by Joe Boyd, it blends flamenco guitars and singing with the harp-like kora of West Africa. It is a landmark of world music fusion."
+  },
+  {
     "id": "gipsy-kings-gipsy-kings",
     "title": "Gipsy Kings",
     "artist": "Gipsy Kings",
@@ -40557,6 +40587,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Julio Iglesias is a Spanish singer who was a goalkeeper for Real Madrid's youth team before a car crash ended his football career. Un Hombre Solo, with songs written by Manuel Alejandro, is a set of dramatic romantic ballads. It won the Grammy for Best Latin Pop Performance."
+  },
+  {
+    "id": "pata-negra-blues-de-la-frontera",
+    "title": "Blues de la Frontera",
+    "artist": "Pata Negra",
+    "releaseDate": "1987",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pata Negra were a duo of brothers Raimundo and Rafael Amador, gypsy guitarists from Seville. Blues de la Frontera mixes flamenco with blues and rock, with fiery electric and acoustic guitars. It is often named one of the greatest Spanish albums ever."
   },
   {
     "id": "soda-stereo-signos",
@@ -40867,6 +40907,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Beto Guedes is a Brazilian singer and guitarist from Minas Gerais and a member of the Clube da Esquina group with Milton Nascimento and Lô Borges. His first solo album mixes Beatles-influenced pop and rock with the folk music of Minas Gerais. It is a cult favorite of Brazilian music collectors."
+  },
+  {
+    "id": "veneno-veneno",
+    "title": "Veneno",
+    "artist": "Veneno",
+    "releaseDate": "1977",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Veneno was a trio of Kiko Veneno and the brothers Raimundo and Rafael Amador from Seville. Their only album mixes flamenco with rock, blues and surreal, playful lyrics. It sold little at the time but became a cult classic and a foundation of the new flamenco movement."
   },
   {
     "id": "tom-ze-estudando-o-samba",
