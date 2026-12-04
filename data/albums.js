@@ -18226,7 +18226,7 @@ window.DJ_ALBUMS = [
     "genre": "R&B / Soul",
     "popularity": "cult",
     "addedOn": "2026-12-04",
-    "history": "Amerie is an American R&B singer born in New Jersey to a military family and partly raised in Korea and Germany. Touch includes \"1 Thing\", produced by Rich Harrison, built on a pounding, go-go-style drum break. The song became a big hit and is often named one of the best R&B songs of the 2000s."
+    "history": "Amerie is an American R&B singer born in Massachusetts to a military family and partly raised in Korea and Germany. Touch includes \"1 Thing\", produced by Rich Harrison, built on a pounding, go-go-style drum break. The song became a big hit and is often named one of the best R&B songs of the 2000s."
   },
   {
     "id": "john-legend-get-lifted",
