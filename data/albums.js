@@ -24809,6 +24809,16 @@ window.DJ_ALBUMS = [
     "history": "Einstürzende Neubauten, meaning \"Collapsing New Buildings\", are a band from West Berlin led by Blixa Bargeld. Kollaps, their debut, is built from metal, power tools and found objects banged as instruments, with screamed vocals. It was a landmark of industrial music."
   },
   {
+    "id": "liaisons-dangereuses-liaisons-dangereuses",
+    "title": "Liaisons Dangereuses",
+    "artist": "Liaisons Dangereuses",
+    "releaseDate": "1981",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Liaisons Dangereuses were a German trio of Chrislo Haas, formerly of DAF, Beate Bartel and singer Krishna Goineau. Their only album mixes hard electronic beats with vocals in German, French and Spanish. Its track \"Los Niños del Parque\" influenced Detroit techno producers and the EBM style."
+  },
+  {
     "id": "laurie-spiegel-the-expanding-universe",
     "title": "The Expanding Universe",
     "artist": "Laurie Spiegel",
@@ -24859,6 +24869,26 @@ window.DJ_ALBUMS = [
     "history": "Laraaji is an American musician who was playing his electric zither in Washington Square Park in New York when Brian Eno heard him and invited him to record. Day of Radiance, produced by Eno as part of his Ambient series, is full of shimmering, hammered zither patterns."
   },
   {
+    "id": "fad-gadget-fireside-favourites",
+    "title": "Fireside Favourites",
+    "artist": "Fad Gadget",
+    "releaseDate": "1980",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Fad Gadget was the stage name of Frank Tovey, an English musician who was one of the first artists signed to Mute Records. Fireside Favourites mixes cold synthesizers with industrial noise and dark humor. His wild, physical live shows and electronic sound influenced Depeche Mode and many synth bands."
+  },
+  {
+    "id": "john-foxx-metamatic",
+    "title": "Metamatic",
+    "artist": "John Foxx",
+    "releaseDate": "1980",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Foxx is an English singer and the founder of Ultravox. Metamatic, his first solo album after leaving the band, is cold, minimal synth-pop about cities, machines and loneliness. Songs like \"Underpass\" made it a key album of early 1980s electronic music."
+  },
+  {
     "id": "yellow-magic-orchestra-solid-state-survivor",
     "title": "Solid State Survivor",
     "artist": "Yellow Magic Orchestra",
@@ -24887,6 +24917,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Throbbing Gristle were an English group who invented the term industrial music. 20 Jazz Funk Greats has a cheerful cover photo, taken at Beachy Head, a famous suicide spot. Its music mixes disco, ambient and noise, and \"Hot on the Heels of Love\" influenced electronic dance music."
+  },
+  {
+    "id": "thomas-leer-and-robert-rental-the-bridge",
+    "title": "The Bridge",
+    "artist": "Thomas Leer & Robert Rental",
+    "releaseDate": "1979",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Thomas Leer and Robert Rental were Scottish musicians who made electronic music at home on cheap equipment. The Bridge, released on Throbbing Gristle's Industrial Records, has one side of strange electronic pop songs and one side of ambient soundscapes. It is a cult classic of early DIY electronic music."
+  },
+  {
+    "id": "holger-czukay-movies",
+    "title": "Movies",
+    "artist": "Holger Czukay",
+    "releaseDate": "1979",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Holger Czukay was a German musician and the bassist of the band Can, who studied with composer Karlheinz Stockhausen. Movies mixes rock grooves with sounds he recorded from shortwave radio and TV. Its track \"Persian Love\", built around a recording of an Iranian singer, became an early classic of sampling."
   },
   {
     "id": "kraftwerk-the-man-machine",
@@ -25009,6 +25059,16 @@ window.DJ_ALBUMS = [
     "history": "Mort Garson was a composer and arranger who made Plantasia, an album of warm Moog synthesizer music designed to help houseplants grow. It was given away to customers of a Los Angeles plant shop called Mother Earth and to people who bought a mattress at Sears. Long forgotten, it was reissued in 2019 and became a cult favorite."
   },
   {
+    "id": "louis-and-bebe-barron-forbidden-planet",
+    "title": "Forbidden Planet",
+    "artist": "Louis and Bebe Barron",
+    "releaseDate": "1976",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Louis and Bebe Barron were an American couple who built their own electronic circuits and recorded the strange sounds they made. Their music for the 1956 science fiction film Forbidden Planet was the first film score made entirely with electronics. The soundtrack album was finally released twenty years later, in 1976."
+  },
+  {
     "id": "kraftwerk-radio-activity",
     "title": "Radio-Activity",
     "artist": "Kraftwerk",
@@ -25099,6 +25159,16 @@ window.DJ_ALBUMS = [
     "history": "Tonto's Expanding Head Band was a duo of Malcolm Cecil and Robert Margouleff, who built TONTO, one of the largest synthesizers in the world. Zero Time is a warm, spacey album made entirely on it. Stevie Wonder heard it and hired them to work on his classic albums Talking Book and Innervisions."
   },
   {
+    "id": "popol-vuh-in-den-garten-pharaos",
+    "title": "In den Gärten Pharaos",
+    "artist": "Popol Vuh",
+    "releaseDate": "1971",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Popol Vuh were a German group led by Florian Fricke, named after a sacred book of the Maya. In den Gärten Pharaos mixes Moog synthesizer, church organ and hand percussion into long, meditative pieces. Fricke later made music for many of Werner Herzog's films, such as Aguirre, the Wrath of God."
+  },
+  {
     "id": "bruce-haack-the-electric-lucifer",
     "title": "The Electric Lucifer",
     "artist": "Bruce Haack",
@@ -25157,6 +25227,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Morton Subotnick is an American composer who helped develop the Buchla synthesizer in California. Silver Apples of the Moon was the first piece of electronic music commissioned especially for a record, by the Nonesuch label. Its bubbling, rhythmic sounds surprised listeners and it sold well for an experimental work."
+  },
+  {
+    "id": "pierre-henry-and-michel-colombier-messe-pour-le-temps-present",
+    "title": "Messe pour le temps présent",
+    "artist": "Pierre Henry & Michel Colombier",
+    "releaseDate": "1967",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pierre Henry was a French composer and a pioneer of musique concrète, music made from recorded sounds. With composer Michel Colombier he made this music for a ballet by Maurice Béjart. It mixes electronic sounds with rock, and its track \"Psyché Rock\" later inspired the theme of the TV cartoon Futurama."
   },
   {
     "id": "perrey-and-kingsley-the-in-sound-from-way-out",
