@@ -7319,6 +7319,16 @@ window.DJ_ALBUMS = [
     "history": "Lil Durk is a rapper from Chicago's South Side, known for his melodic, emotional style. 7220 is named after the address of his grandmother's house. It includes \"Broadway Girls\" with Morgan Wallen and \"Ahhh Ha,\" and was his first album to debut at number one."
   },
   {
+    "id": "yeat-2-alive",
+    "title": "2 Alivë",
+    "artist": "Yeat",
+    "releaseDate": "2022",
+    "genre": "Hip-Hop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Yeat is a rapper from Oregon known for his strange, mumbled flows, new slang and the sound of bells in his beats. 2 Alivë was his major-label debut and reached the top 10 in the US. Songs like \"Poppin\" made him one of the most talked-about young rappers of the early 2020s."
+  },
+  {
     "id": "boldy-james-and-the-alchemist-bo-jackson",
     "title": "Bo Jackson",
     "artist": "Boldy James & The Alchemist",
@@ -7607,6 +7617,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Rico Nasty is a rapper from Maryland known for mixing rap with punk energy, screamed vocals and bright, colorful style. Nightmare Vacation, her debut album, features producers such as 100 gecs' Dylan Brady and Kenny Beats. It mixes aggressive songs like \"IPHONE\" with playful, poppier tracks."
+  },
+  {
+    "id": "lil-baby-my-turn",
+    "title": "My Turn",
+    "artist": "Lil Baby",
+    "releaseDate": "2020",
+    "genre": "Hip-Hop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Lil Baby is a rapper from Atlanta who began rapping after serving time in prison. My Turn was the best-selling album of 2020 in the US. Its deluxe version added \"The Bigger Picture\", a song about police brutality and racism released after the murder of George Floyd."
   },
   {
     "id": "roddy-ricch-please-excuse-me-for-being-antisocial",
@@ -7909,6 +7929,16 @@ window.DJ_ALBUMS = [
     "history": "Nipsey Hussle was a rapper and businessman from South Los Angeles, famous for selling mixtapes for $100 each. Victory Lap, his long-awaited debut album, was nominated for a Grammy. Hussle invested in his community, and his murder outside his clothing store in 2019 caused enormous grief."
   },
   {
+    "id": "uicideboy-i-want-to-die-in-new-orleans",
+    "title": "I Want to Die in New Orleans",
+    "artist": "$uicideboy$",
+    "releaseDate": "2018",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "$uicideboy$ are cousins Ruby da Cherry and $crim from New Orleans. Their debut studio album mixes dark trap beats with lyrics about depression, addiction and suicide, influenced by Memphis rap and metal. It reached the Billboard top 10 and built a huge, devoted fanbase."
+  },
+  {
     "id": "rapsody-laila-s-wisdom",
     "title": "Laila's Wisdom",
     "artist": "Rapsody",
@@ -8039,6 +8069,16 @@ window.DJ_ALBUMS = [
     "history": "Loyle Carner is a rapper from South London known for his gentle, honest lyrics. Yesterday's Gone has songs about his family, including his mother and late stepfather, set to jazzy, soulful beats. It was nominated for the Mercury Prize, and he became one of the leading voices of UK hip-hop."
   },
   {
+    "id": "lil-peep-come-over-when-you-re-sober-pt-1",
+    "title": "Come Over When You're Sober, Pt. 1",
+    "artist": "Lil Peep",
+    "releaseDate": "2017",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lil Peep was a rapper and singer from Long Island who mixed rap with emo and pop-punk, singing about depression and drug use. His debut studio album was released shortly before his death from an accidental overdose at 21. Songs like \"Awful Things\" made him a key figure of emo rap."
+  },
+  {
     "id": "danny-brown-atrocity-exhibition",
     "title": "Atrocity Exhibition",
     "artist": "Danny Brown",
@@ -8119,6 +8159,16 @@ window.DJ_ALBUMS = [
     "history": "Kanye West changed the name and track list of The Life of Pablo several times before releasing it, and kept editing it after release, calling it a living album. It mixes gospel, with Kirk Franklin on \"Ultralight Beam,\" with chaotic rap. It first came out only on the streaming service Tidal. The song \"Famous\" reignited his feud with Taylor Swift."
   },
   {
+    "id": "flatbush-zombies-3001-a-laced-odyssey",
+    "title": "3001: A Laced Odyssey",
+    "artist": "Flatbush Zombies",
+    "releaseDate": "2016",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Flatbush Zombies are a trio from Brooklyn of Meechy Darko, Zombie Juice and Erick the Architect, who produces their beats. Their debut album is dark and psychedelic, with lyrics about drugs, death and spirituality. Meechy's raspy, intense voice made the group stand out."
+  },
+  {
     "id": "travis-scott-rodeo",
     "title": "Rodeo",
     "artist": "Travis Scott",
@@ -8177,6 +8227,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Oddisee is a rapper and producer from Washington, D.C., with a Sudanese father. The Good Fight mixes warm, jazzy beats with thoughtful lyrics about hard work, self-doubt and being a working musician. Its relaxed, live-band sound made it a favorite of fans of conscious hip-hop."
+  },
+  {
+    "id": "action-bronson-mr-wonderful",
+    "title": "Mr. Wonderful",
+    "artist": "Action Bronson",
+    "releaseDate": "2015",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Action Bronson is a rapper and former chef from Queens, famous for his food references and his voice, which was often compared to Ghostface Killah's. Mr. Wonderful mixes rap with soul, rock and piano ballads, and includes \"Easy Rider\". He later hosted TV shows about food."
   },
   {
     "id": "j-cole-2014-forest-hills-drive",
@@ -8309,6 +8369,16 @@ window.DJ_ALBUMS = [
     "history": "A$AP Rocky is from Harlem and leads the A$AP Mob collective. His debut album debuted at number one and mixes New York rap with the slowed-down sounds of Houston and Memphis. \"F**kin' Problems,\" with Drake, 2 Chainz and Kendrick Lamar, became a huge hit, and Skrillex produced one track."
   },
   {
+    "id": "a-ap-ferg-trap-lord",
+    "title": "Trap Lord",
+    "artist": "A$AP Ferg",
+    "releaseDate": "2013",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "A$AP Ferg is a rapper from Harlem and a member of the A$AP Mob. Trap Lord, his debut, mixes trap beats with his energetic, varied flows. \"Shabba\", a tribute to the dancehall singer Shabba Ranks, and \"Work\" were hits, and it showed his playful personality."
+  },
+  {
     "id": "roc-marciano-reloaded",
     "title": "Reloaded",
     "artist": "Roc Marciano",
@@ -8367,6 +8437,36 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Ab-Soul is a rapper from Carson, California, and a member of Black Hippy with Kendrick Lamar, ScHoolboy Q and Jay Rock. Control System is full of conspiracy theories, philosophy and personal pain, including songs about his girlfriend Alori Joh, who died by suicide. It is often called his best album."
+  },
+  {
+    "id": "meek-mill-dreams-and-nightmares",
+    "title": "Dreams and Nightmares",
+    "artist": "Meek Mill",
+    "releaseDate": "2012",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Meek Mill is a rapper from Philadelphia signed to Rick Ross's Maybach Music. The title track of his debut album starts softly and then explodes into a fierce rap that became an anthem played at sports events. His long legal battle later made him an advocate for criminal justice reform."
+  },
+  {
+    "id": "big-k-r-i-t-live-from-the-underground",
+    "title": "Live from the Underground",
+    "artist": "Big K.R.I.T.",
+    "releaseDate": "2012",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Big K.R.I.T. is a rapper and producer from Meridian, Mississippi. His debut on Def Jam has soulful beats he produced himself, inspired by UGK and 8Ball & MJG. It features B.B. King on one song and explores Southern identity, faith and struggle."
+  },
+  {
+    "id": "killer-mike-r-a-p-music",
+    "title": "R.A.P. Music",
+    "artist": "Killer Mike",
+    "releaseDate": "2012",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Killer Mike is a rapper from Atlanta who first appeared on OutKast songs. R.A.P. Music was produced entirely by El-P, and it led to them forming Run the Jewels. It includes \"Reagan\", an angry song about Ronald Reagan and the war on drugs, and was praised as one of the best albums of 2012."
   },
   {
     "id": "drake-take-care",
@@ -8479,6 +8579,16 @@ window.DJ_ALBUMS = [
     "history": "Shad is a rapper from London, Ontario, born in Kenya to Rwandan parents. TSOL won the Juno Award for Rap Recording of the Year over Drake. He later hosted CBC Radio's culture show q and the Netflix series Hip-Hop Evolution."
   },
   {
+    "id": "rick-ross-teflon-don",
+    "title": "Teflon Don",
+    "artist": "Rick Ross",
+    "releaseDate": "2010",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Rick Ross is a rapper from Miami known for his deep voice and lavish, mafia-boss image. Teflon Don, named after the mobster John Gotti, features grand, luxurious beats and guests like Jay-Z and Kanye West. \"Aston Martin Music\" and \"B.M.F. (Blowin' Money Fast)\" made it a critical and commercial hit."
+  },
+  {
     "id": "gucci-mane-the-state-vs-radric-davis",
     "title": "The State vs. Radric Davis",
     "artist": "Gucci Mane",
@@ -8547,6 +8657,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Blu is a rapper from Los Angeles and Exile is a producer, and together they made Below the Heavens, an album about growing up, faith, relationships and money problems. Its warm soul samples and honest lyrics made it a cult classic of underground West Coast rap, and it is often called one of the best albums of its decade."
+  },
+  {
+    "id": "el-p-i-ll-sleep-when-you-re-dead",
+    "title": "I'll Sleep When You're Dead",
+    "artist": "El-P",
+    "releaseDate": "2007",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "El-P is a rapper and producer from Brooklyn who founded the Definitive Jux label. I'll Sleep When You're Dead is dense and noisy, with dark, sci-fi beats and paranoid lyrics about fear and modern life. It features Trent Reznor, Cat Power and the Mars Volta, and he later formed Run the Jewels."
   },
   {
     "id": "clipse-hell-hath-no-fury",
@@ -8729,6 +8849,26 @@ window.DJ_ALBUMS = [
     "history": "Wiley is a London MC and producer known as the Godfather of Grime. Treddin' on Thin Ice was his debut album, with raw, icy beats in the style he called eskibeat. It helped define the grime sound that came from East London's council estates and pirate radio."
   },
   {
+    "id": "jadakiss-kiss-of-death",
+    "title": "Kiss of Death",
+    "artist": "Jadakiss",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Jadakiss is a rapper from Yonkers, New York, and a member of the LOX, famous for his raspy voice and his laugh. Kiss of Death includes \"Why\", which asked pointed questions about politics and society, causing controversy over a line about George W. Bush. The album reached number one in the US."
+  },
+  {
+    "id": "twista-kamikaze",
+    "title": "Kamikaze",
+    "artist": "Twista",
+    "releaseDate": "2004",
+    "genre": "Hip-Hop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Twista is a rapper from Chicago once listed by Guinness as the fastest rapper in the world. Kamikaze includes \"Slow Jamz\", with Kanye West and Jamie Foxx, which reached number one in the US, and \"Overnight Celebrity\". It made him a mainstream star after years in the underground."
+  },
+  {
     "id": "jay-z-the-black-album",
     "title": "The Black Album",
     "artist": "Jay-Z",
@@ -8797,6 +8937,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Brother Ali is a rapper from Minneapolis who was born with albinism and converted to Islam as a teenager. Shadows on the Sun, his debut on the Rhymesayers label, produced by Ant of Atmosphere, is full of honest, personal stories. It includes \"Forest Whitaker.\""
+  },
+  {
+    "id": "immortal-technique-revolutionary-vol-2",
+    "title": "Revolutionary Vol. 2",
+    "artist": "Immortal Technique",
+    "releaseDate": "2003",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Immortal Technique is a rapper born in Peru who grew up in Harlem. Revolutionary Vol. 2 is fierce, political rap attacking racism, capitalism and the US government. Released independently, it sold well without a major label, and \"Dance with the Devil\" became an underground classic."
   },
   {
     "id": "talib-kweli-quality",
@@ -9089,6 +9239,26 @@ window.DJ_ALBUMS = [
     "history": "Nelly is a rapper from St. Louis who put his city on the hip-hop map. Country Grammar's title track, built on a children's playground chant, became a big hit. The album, with its sing-song melodies and Midwestern slang, sold millions and was one of the best-selling rap albums ever."
   },
   {
+    "id": "the-lox-we-are-the-streets",
+    "title": "We Are the Streets",
+    "artist": "The LOX",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The LOX are a trio from Yonkers of Jadakiss, Styles P and Sheek Louch. After a public dispute with Bad Boy Records, they joined Ruff Ryders. We Are the Streets is hard, gritty New York rap, mostly produced by Swizz Beatz, and \"Wild Out\" became a favorite."
+  },
+  {
+    "id": "dead-prez-let-s-get-free",
+    "title": "Let's Get Free",
+    "artist": "Dead Prez",
+    "releaseDate": "2000",
+    "genre": "Hip-Hop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Dead Prez are a duo of stic.man and M-1 from Florida and Brooklyn. Let's Get Free is political rap with lyrics about Black liberation, education and police brutality. \"Hip-Hop\" became famous for its bass line, and \"Be Healthy\" talked about diet, which was unusual in rap."
+  },
+  {
     "id": "dr-dre-2001",
     "title": "2001",
     "artist": "Dr. Dre",
@@ -9247,6 +9417,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Black Eyed Peas began in Los Angeles as a hip-hop trio of will.i.am, apl.de.ap and Taboo. Their debut is jazzy, positive alternative hip-hop with live instruments, quite different from the pop hits they had later with Fergie. Songs like \"Joints & Jam\" made it a favorite of underground fans."
+  },
+  {
+    "id": "devin-the-dude-the-dude",
+    "title": "The Dude",
+    "artist": "Devin the Dude",
+    "releaseDate": "1998",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Devin the Dude is a rapper from Houston known for his laid-back, funny songs about everyday life, women and smoking weed. His debut album on Rap-A-Lot is slow and soulful. He was praised by artists like Dr. Dre, and he became a cult favorite and an underrated legend of Southern rap."
   },
   {
     "id": "company-flow-funcrusher-plus",
@@ -9747,6 +9927,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Lords of the Underground were a group from Newark, New Jersey, with production by Marley Marl and K-Def. Their debut is gritty East Coast hip-hop with jazzy, funky beats. Singles like \"Chief Rocka\" and \"Funky Child\" were hits on rap radio and made them popular in the boom-bap era."
+  },
+  {
+    "id": "8ball-and-mjg-comin-out-hard",
+    "title": "Comin' Out Hard",
+    "artist": "8Ball & MJG",
+    "releaseDate": "1993",
+    "genre": "Hip-Hop",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "8Ball & MJG are a duo from Memphis who moved to Houston to record. Their debut mixes smooth, slow funk beats with stories of hustling and street life. Its laid-back style helped define Southern rap and influenced later artists such as UGK and OutKast."
   },
   {
     "id": "dr-dre-the-chronic",
