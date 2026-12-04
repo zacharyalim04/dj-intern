@@ -23229,6 +23229,36 @@ window.DJ_ALBUMS = [
     "history": "Cymbals Eat Guitars were a band from Staten Island, New York, led by Joseph D'Agostino. Their second album, produced by John Agnello, is noisy and ambitious, opening with the eight-minute \"Rifle Eyesight (Proper Name)\". Its sound recalls 90s bands like Pavement and Built to Spill."
   },
   {
+    "id": "youth-lagoon-the-year-of-hibernation",
+    "title": "The Year of Hibernation",
+    "artist": "Youth Lagoon",
+    "releaseDate": "2011",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Youth Lagoon is the project of Trevor Powers from Boise, Idaho. The Year of Hibernation was recorded mostly alone and is about his anxiety and childhood memories. Its soft, echoing vocals and warm keyboards made it a favorite of the early 2010s bedroom pop scene."
+  },
+  {
+    "id": "cults-cults",
+    "title": "Cults",
+    "artist": "Cults",
+    "releaseDate": "2011",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cults are a duo from New York of Madeline Follin and Brian Oblivion, who met as film students. Their debut mixes 1960s girl-group pop with dreamy indie sounds and dark samples of cult leaders. Its single \"Go Outside\" became a big indie hit."
+  },
+  {
+    "id": "grouplove-never-trust-a-happy-song",
+    "title": "Never Trust a Happy Song",
+    "artist": "Grouplove",
+    "releaseDate": "2011",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Grouplove are a band from Los Angeles whose members met at an artists' residency in Crete. Their debut is loud, joyful indie pop with shouted group vocals. Its single \"Tongue Tied\" became a hit after it was used in an Apple iPod commercial."
+  },
+  {
     "id": "women-public-strain",
     "title": "Public Strain",
     "artist": "Women",
@@ -23327,6 +23357,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Titus Andronicus are a punk band from New Jersey led by Patrick Stickles. The Monitor is a concept album that compares his move from New Jersey to Boston with the American Civil War, with readings from Abraham Lincoln and Walt Whitman. Its long, anthemic songs made it a modern indie classic."
+  },
+  {
+    "id": "best-coast-crazy-for-you",
+    "title": "Crazy for You",
+    "artist": "Best Coast",
+    "releaseDate": "2010",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Best Coast are a duo from Los Angeles of singer Bethany Cosentino and Bobb Bruno. Crazy for You is sunny, fuzzy surf pop with simple lyrics about boys, boredom, weed and California. Songs like \"Boyfriend\" made them a favorite of the 2010 lo-fi indie scene."
+  },
+  {
+    "id": "wavves-king-of-the-beach",
+    "title": "King of the Beach",
+    "artist": "Wavves",
+    "releaseDate": "2010",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wavves are a band from San Diego led by Nathan Williams, who started the project recording lo-fi songs in his bedroom. King of the Beach was cleaner and catchier than his first albums, mixing surf rock, punk and pop. Its title track became one of the band's best-known songs."
   },
   {
     "id": "the-xx-xx",
@@ -23467,6 +23517,36 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Bat for Lashes is Natasha Khan, an English singer of Pakistani heritage. Two Suns is a dreamy, mystical album about a blonde alter ego named Pearl. It includes \"Daniel\" and a duet with Scott Walker, and it was nominated for the Mercury Prize."
+  },
+  {
+    "id": "the-pains-of-being-pure-at-heart-the-pains-of-being-pure-at-heart",
+    "title": "The Pains of Being Pure at Heart",
+    "artist": "The Pains of Being Pure at Heart",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Pains of Being Pure at Heart were a band from New York led by Kip Berman. Their debut mixes fuzzy shoegaze guitars with sweet, jangly indie pop inspired by 1980s British bands. Songs like \"Young Adult Friction\" made them favorites of indie blogs."
+  },
+  {
+    "id": "girls-album",
+    "title": "Album",
+    "artist": "Girls",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Girls were a band from San Francisco led by Christopher Owens, who grew up in a religious cult before joining the city's music scene. Album mixes 1950s and 1960s pop with surf rock and shoegaze. Its songs \"Lust for Life\" and \"Hellhole Ratrace\" were loved by indie fans."
+  },
+  {
+    "id": "edward-sharpe-and-the-magnetic-zeros-up-from-below",
+    "title": "Up from Below",
+    "artist": "Edward Sharpe and the Magnetic Zeros",
+    "releaseDate": "2009",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Edward Sharpe and the Magnetic Zeros were a large band from Los Angeles led by Alex Ebert, who invented the character Edward Sharpe. Up from Below mixes folk, gospel and 1960s psychedelic pop. Its single \"Home\", a whistling duet with Jade Castrinos, became a widely used hit."
   },
   {
     "id": "vampire-weekend-vampire-weekend",
@@ -23649,6 +23729,16 @@ window.DJ_ALBUMS = [
     "history": "Feist is Leslie Feist, a Canadian singer who also played with Broken Social Scene. The Reminder includes \"1234\", a cheerful song that became a hit after it was used in an Apple iPod advert. It also includes \"I Feel It All\", and the album was nominated for four Grammys."
   },
   {
+    "id": "the-wombats-a-guide-to-love-loss-and-desperation",
+    "title": "A Guide to Love, Loss & Desperation",
+    "artist": "The Wombats",
+    "releaseDate": "2007",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Wombats are an English band from Liverpool. Their first major album mixes catchy indie rock with funny, anxious lyrics about love and nightlife. It includes \"Let's Dance to Joy Division\" and \"Moving to New York\", which became indie disco favorites."
+  },
+  {
     "id": "joanna-newsom-ys",
     "title": "Ys",
     "artist": "Joanna Newsom",
@@ -23757,6 +23847,36 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Regina Spektor is a singer and pianist born in Moscow who grew up in the Bronx. Begin to Hope, her major-label album, mixes quirky piano pop with folk and classical touches. \"Fidelity\" and \"Samson\" became popular, and her playful vocal style made her an indie star."
+  },
+  {
+    "id": "camera-obscura-let-s-get-out-of-this-country",
+    "title": "Let's Get Out of This Country",
+    "artist": "Camera Obscura",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Camera Obscura were a band from Glasgow led by singer Tracyanne Campbell. Let's Get Out of This Country mixes indie pop with 1960s girl-group sounds, strings and horns. Songs like \"Lloyd, I'm Ready to Be Heartbroken\", an answer to Lloyd Cole, made it their best-loved album."
+  },
+  {
+    "id": "the-radio-dept-pet-grief",
+    "title": "Pet Grief",
+    "artist": "The Radio Dept.",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "The Radio Dept. are a Swedish band from Lund led by Johan Duncanson. Pet Grief is dreamy, hazy indie pop with soft vocals, drum machines and fuzzy guitars. Their songs were used in Sofia Coppola's film Marie Antoinette, which brought them new fans."
+  },
+  {
+    "id": "cold-war-kids-robbers-and-cowards",
+    "title": "Robbers & Cowards",
+    "artist": "Cold War Kids",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cold War Kids are a band from Long Beach, California, led by singer Nathan Willett. Robbers & Cowards mixes indie rock with piano, blues and soul influences, and its lyrics tell stories of crime, guilt and poverty. \"Hang Me Up to Dry\" became their breakthrough song."
   },
   {
     "id": "wolf-parade-apologies-to-the-queen-mary",
@@ -23919,6 +24039,16 @@ window.DJ_ALBUMS = [
     "history": "Metric are a Canadian band led by singer Emily Haines, who also played with Broken Social Scene. Live It Out mixes new wave synths with garage rock guitars. Songs like \"Monster Hospital\", which samples \"I Fought the Law\", and \"Poster of a Girl\" made it popular."
   },
   {
+    "id": "maximo-park-a-certain-trigger",
+    "title": "A Certain Trigger",
+    "artist": "Maxïmo Park",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Maxïmo Park are an English band from Newcastle led by singer Paul Smith, known for his bowler hat and energetic stage moves. Their debut, released on the electronic label Warp, is jerky, catchy indie rock. It includes \"Apply Some Pressure\" and earned a Mercury Prize nomination."
+  },
+  {
     "id": "interpol-antics",
     "title": "Antics",
     "artist": "Interpol",
@@ -24017,6 +24147,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Keane are a band from Battle, East Sussex, with no guitarist: Tim Rice-Oxley played piano. Their debut includes \"Somewhere Only We Know\" and \"Everybody's Changing\". It was the best-selling British album of 2004, and it won the Brit Award for Best Album."
+  },
+  {
+    "id": "the-go-team-thunder-lightning-strike",
+    "title": "Thunder, Lightning, Strike",
+    "artist": "The Go! Team",
+    "releaseDate": "2004",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Go! Team are a band from Brighton, England, started by Ian Parton as a bedroom project. Thunder, Lightning, Strike mixes cheerleader chants, 1970s TV theme horns, hip-hop breakbeats and noisy guitars. Its joyful, sample-heavy sound earned a Mercury Prize nomination."
+  },
+  {
+    "id": "the-futureheads-the-futureheads",
+    "title": "The Futureheads",
+    "artist": "The Futureheads",
+    "releaseDate": "2004",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Futureheads are a band from Sunderland, England, known for sharp guitars and four-part vocal harmonies. Their debut was produced partly by Andy Gill of Gang of Four. It includes a fast cover of Kate Bush's \"Hounds of Love\", which became a UK hit."
   },
   {
     "id": "sun-kil-moon-ghosts-of-the-great-highway",
@@ -24289,6 +24439,16 @@ window.DJ_ALBUMS = [
     "history": "Liars are a band formed in Los Angeles who moved to New York, part of the early 2000s dance-punk scene. Their debut mixes punk energy with repetitive, danceable rhythms. Its last song lasts about 30 minutes, built from a single repeated loop, and it hinted at the experimental direction they took later."
   },
   {
+    "id": "kings-of-convenience-quiet-is-the-new-loud",
+    "title": "Quiet Is the New Loud",
+    "artist": "Kings of Convenience",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kings of Convenience are a Norwegian duo from Bergen, Erlend Øye and Eirik Bøe. Quiet Is the New Loud is soft and gentle, with two acoustic guitars and close harmonies often compared to Simon & Garfunkel. Its title became a name for the quiet acoustic indie of the early 2000s."
+  },
+  {
     "id": "radiohead-kid-a",
     "title": "Kid A",
     "artist": "Radiohead",
@@ -24517,6 +24677,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Braid are a band from Champaign, Illinois, part of the Midwest emo scene. Frame & Canvas is full of twisting guitar lines, tricky rhythms and shouted vocals. It was produced by J. Robbins and is often named one of the most important emo albums of the 1990s."
+  },
+  {
+    "id": "arab-strap-philophobia",
+    "title": "Philophobia",
+    "artist": "Arab Strap",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Arab Strap were a Scottish duo from Falkirk of Aidan Moffat and Malcolm Middleton. Philophobia, whose title means fear of love, is slow and quiet, with Moffat speaking brutally honest, funny and sad lyrics about sex, drinking and relationships over Middleton's sparse guitar."
   },
   {
     "id": "modest-mouse-the-lonesome-crowded-west",
