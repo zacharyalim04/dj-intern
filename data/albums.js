@@ -30109,6 +30109,16 @@ window.DJ_ALBUMS = [
     "history": "Pabllo Vittar is a Brazilian drag queen and singer, the most-followed drag performer in the world on social media. 111 mixes pop with Brazilian forró, brega and funk, with lyrics in Portuguese, Spanish and English. It features Charli XCX and Thalía, and it is a bold, colorful celebration of queer culture."
   },
   {
+    "id": "buscabulla-regresa",
+    "title": "Regresa",
+    "artist": "Buscabulla",
+    "releaseDate": "2020",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Buscabulla are a duo from Puerto Rico of Raquel Berrios and Luis Alfredo del Valle. They moved back to the island after Hurricane María, and Regresa is about returning home. It mixes dreamy synth-pop with Caribbean rhythms and lyrics about memory and loss."
+  },
+  {
     "id": "becky-g-mala-santa",
     "title": "Mala Santa",
     "artist": "Becky G",
@@ -30339,6 +30349,16 @@ window.DJ_ALBUMS = [
     "history": "Maluma grew up in Medellín, Colombia, and played youth soccer before turning to music. His name comes from the first letters of the names of his mother, father and sister. F.A.M.E. includes collaborations with Prince Royce and Jason Derulo."
   },
   {
+    "id": "baco-exu-do-blues-bluesman",
+    "title": "Bluesman",
+    "artist": "Baco Exu do Blues",
+    "releaseDate": "2018",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Baco Exu do Blues is a rapper from Salvador, Bahia, in Brazil. Bluesman mixes rap with blues, soul and Brazilian music, exploring Black identity, depression and love. Its short film and powerful lyrics made it one of the most praised Brazilian albums of its year."
+  },
+  {
     "id": "ozuna-odisea",
     "title": "Odisea",
     "artist": "Ozuna",
@@ -30429,6 +30449,16 @@ window.DJ_ALBUMS = [
     "history": "Christian Nodal is a singer from Caborca, Sonora, Mexico. His debut album mixes mariachi trumpets and violins with the accordion and bass of norteño music, a blend he called mariacheño. Its single \"Adiós amor\" became a huge hit when he was just 18 and made him one of the youngest stars of regional Mexican music."
   },
   {
+    "id": "dayme-arocena-cubafonia",
+    "title": "Cubafonía",
+    "artist": "Daymé Arocena",
+    "releaseDate": "2017",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Daymé Arocena is a singer from Havana with a powerful, jazz-trained voice. Cubafonía, released by Brownswood Recordings, mixes jazz and soul with Cuban rhythms like rumba, son and Afro-Cuban religious music. Her energetic voice made her a favorite of the global jazz scene."
+  },
+  {
     "id": "j-balvin-energia",
     "title": "Energía",
     "artist": "J Balvin",
@@ -30437,6 +30467,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Energía was the album that made J Balvin one of the faces of the reggaeton boom. His smooth, melodic flow on hits like \"Ginza\" and \"Safari,\" with Pharrell Williams, showed how reggaeton could become global pop while staying in Spanish. Balvin later spoke openly about his struggles with depression and anxiety during this period of rising fame."
+  },
+  {
+    "id": "ile-ilevitable",
+    "title": "iLevitable",
+    "artist": "iLe",
+    "releaseDate": "2016",
+    "genre": "Latin",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "iLe is Ileana Cabra, a singer from Puerto Rico who was part of the group Calle 13 with her brothers. iLevitable, her solo debut, revisits classic boleros and Caribbean music of the 1940s and 1950s with a modern touch. It won the Grammy for Best Latin Rock, Urban or Alternative Album."
   },
   {
     "id": "bomba-estereo-amanecer",
@@ -30487,6 +30527,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Mon Laferte is Norma Monserrat Bustamante from Viña del Mar, Chile, who moved to Mexico City to pursue music. Vol. 1 mixes rock, bolero, cumbia and ranchera, including \"Tu Falta de Querer.\" It became her breakthrough and made her a star across Latin America."
+  },
+  {
+    "id": "elza-soares-a-mulher-do-fim-do-mundo",
+    "title": "A Mulher do Fim do Mundo",
+    "artist": "Elza Soares",
+    "releaseDate": "2015",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Elza Soares was a Brazilian samba singer who had a hard life, rising from poverty in Rio de Janeiro. At 78, she released this album of experimental songs mixing samba with punk, noise and electronic music. Its lyrics about violence against women, race and sexuality made it a sensation, and it won a Latin Grammy."
   },
   {
     "id": "ana-tijoux-vengo",
@@ -30819,6 +30869,16 @@ window.DJ_ALBUMS = [
     "history": "Céu is a singer-songwriter from São Paulo. Her debut album mixes Brazilian samba and MPB with reggae, dub, jazz and electronic beats. Its warm, laid-back sound made it popular outside Brazil, and it was nominated for a Grammy in the US. It was released internationally by Starbucks' Hear Music label."
   },
   {
+    "id": "belanova-dulce-beat",
+    "title": "Dulce beat",
+    "artist": "Belanova",
+    "releaseDate": "2005",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Belanova are a synth-pop trio from Guadalajara, Mexico, with singer Denisse Guerrero. Dulce beat mixes electronic dance beats with sweet melodies. Songs like \"Me pregunto\" and \"Por ti\" made it a big success in Mexico and across Latin America."
+  },
+  {
     "id": "rbd-rebelde",
     "title": "Rebelde",
     "artist": "RBD",
@@ -31009,6 +31069,16 @@ window.DJ_ALBUMS = [
     "history": "Lila Downs is a singer with a Mixtec mother from Oaxaca and an American father. La Línea, meaning The Line, is about the US-Mexico border and the migrants who cross it. It mixes Mexican folk with jazz, hip-hop and Indigenous languages, and her powerful voice made her internationally famous."
   },
   {
+    "id": "gotan-project-la-revancha-del-tango",
+    "title": "La revancha del tango",
+    "artist": "Gotan Project",
+    "releaseDate": "2001",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Gotan Project were a Paris-based group of French, Argentine and Swiss musicians. Their name reverses the syllables of \"tango\". La revancha del tango mixes traditional tango with electronic beats, dub and jazz. It was a huge success and created a new style called electrotango."
+  },
+  {
     "id": "la-oreja-de-van-gogh-el-viaje-de-copperpot",
     "title": "El Viaje de Copperpot",
     "artist": "La Oreja de Van Gogh",
@@ -31139,6 +31209,16 @@ window.DJ_ALBUMS = [
     "history": "Orishas are a Cuban hip-hop group who formed in Paris. Their debut mixes rap with traditional Cuban music like son, rumba and guaguancó. \"537 C.U.B.A.\", which uses the melody of the classic \"Chan Chan\", became a hit in Europe, and the album helped bring Cuban hip-hop to the world."
   },
   {
+    "id": "joaquin-sabina-19-dias-y-500-noches",
+    "title": "19 días y 500 noches",
+    "artist": "Joaquín Sabina",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joaquín Sabina is a singer-songwriter from Úbeda, Spain, famous for his rough voice and witty, poetic lyrics about nightlife and heartbreak. 19 días y 500 noches mixes rock with Latin rhythms, and its title song about a failed love affair became one of his most famous. It is often called his best album."
+  },
+  {
     "id": "shakira-donde-estan-los-ladrones",
     "title": "Dónde Están los Ladrones?",
     "artist": "Shakira",
@@ -31227,6 +31307,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Los Amigos Invisibles are a band from Caracas, Venezuela, who mix funk, disco and acid jazz with Latin rhythms. This album was released on David Byrne's Luaka Bop label. Its playful, sexy dance music made them popular in the US, and they later moved to New York."
+  },
+  {
+    "id": "elvis-crespo-suavemente",
+    "title": "Suavemente",
+    "artist": "Elvis Crespo",
+    "releaseDate": "1998",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Elvis Crespo is a merengue singer born in New York and raised in Puerto Rico. His solo debut includes \"Suavemente\", a fast, catchy merengue that became a worldwide party anthem and spent many weeks at number one on Billboard's Latin chart. It is still played at weddings and parties across Latin America."
   },
   {
     "id": "marc-anthony-contra-la-corriente",
@@ -31557,6 +31647,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Selena Quintanilla was a Mexican-American singer from Texas who became the Queen of Tejano music. Entre a mi mundo includes \"Como la flor\", which became her signature song. It was her breakthrough in Mexico and helped make her the most famous Tejano artist before she was murdered in 1995."
+  },
+  {
+    "id": "daniela-mercury-o-canto-da-cidade",
+    "title": "O canto da cidade",
+    "artist": "Daniela Mercury",
+    "releaseDate": "1992",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Daniela Mercury is a singer and dancer from Salvador, Bahia, in Brazil. O canto da cidade is full of axé music, the joyful carnival style of her city. Its title song became a huge hit, and the album sold millions, making her one of Brazil's biggest stars."
   },
   {
     "id": "luis-miguel-romance",
@@ -31969,6 +32069,16 @@ window.DJ_ALBUMS = [
     "history": "Silvio Rodríguez was a Cuban singer-songwriter and a leader of the Nueva Trova movement, which blended folk with politics and poetry. Días y flores, his first studio album, includes \"Sueño con serpientes\" and \"Santiago de Chile,\" written after the 1973 coup. His songs became anthems across Latin America."
   },
   {
+    "id": "rita-lee-and-tutti-frutti-fruto-proibido",
+    "title": "Fruto proibido",
+    "artist": "Rita Lee & Tutti Frutti",
+    "releaseDate": "1975",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Rita Lee was a singer from São Paulo who had been a member of Os Mutantes. Fruto proibido, recorded with her band Tutti Frutti, is a rock album with glam and hard rock influences. Songs like \"Ovelha negra\" made it a classic, and Lee became known as the Queen of Brazilian Rock."
+  },
+  {
     "id": "celia-cruz-and-johnny-pacheco-celia-and-johnny",
     "title": "Celia & Johnny",
     "artist": "Celia Cruz & Johnny Pacheco",
@@ -32019,6 +32129,16 @@ window.DJ_ALBUMS = [
     "history": "Sui Generis were the Argentine duo of Charly García and Nito Mestre. Their third album is ambitious progressive folk rock with full-band arrangements. Its lyrics took aim at the military, the church and the police, and some songs had to be cut or changed because of censorship. García later became the biggest name in Argentine rock."
   },
   {
+    "id": "clara-nunes-alvorecer",
+    "title": "Alvorecer",
+    "artist": "Clara Nunes",
+    "releaseDate": "1974",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Clara Nunes was a samba singer from Minas Gerais, Brazil, famous for her powerful voice and for celebrating Afro-Brazilian religion and culture. Alvorecer includes \"Conto de areia\" and became one of the best-selling records by a female singer in Brazil at that time."
+  },
+  {
     "id": "pescado-rabioso-artaud",
     "title": "Artaud",
     "artist": "Pescado Rabioso",
@@ -32067,6 +32187,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Paco de Lucía was a Spanish flamenco guitarist from Algeciras, one of the greatest guitarists of the 20th century. Fuente y caudal includes \"Entre dos aguas\", a rumba with bongos and bass that became a surprise hit in Spain and brought flamenco to a much wider audience."
+  },
+  {
+    "id": "raul-seixas-krig-ha-bandolo",
+    "title": "Krig-ha, Bandolo!",
+    "artist": "Raul Seixas",
+    "releaseDate": "1973",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Raul Seixas was a singer from Salvador, Bahia, known as the father of Brazilian rock. Krig-ha, Bandolo!, whose title comes from the Tarzan comics, mixes rock with Brazilian music and mystical ideas. Songs like \"Ouro de tolo\" and \"Metamorfose ambulante\" became classics."
   },
   {
     "id": "milton-nascimento-and-lo-borges-clube-da-esquina",
@@ -32197,6 +32327,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Pianist Eddie Palmieri was one of the boldest bandleaders in New York salsa. Harlem River Drive was a side project that mixed Latin rhythms with funk, soul and jazz, and the lyrics spoke about poverty and racism in the city. It sold poorly at first, but it later became a sought-after record for crate diggers and DJs."
+  },
+  {
+    "id": "joan-manuel-serrat-mediterraneo",
+    "title": "Mediterráneo",
+    "artist": "Joan Manuel Serrat",
+    "releaseDate": "1971",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Joan Manuel Serrat is a singer-songwriter from Barcelona who sings in Spanish and Catalan. Mediterráneo, recorded during the Franco dictatorship, celebrates the sea, landscapes and people of his homeland. Its title song is often voted the greatest Spanish song of the 20th century."
+  },
+  {
+    "id": "erasmo-carlos-carlos-erasmo",
+    "title": "Carlos, Erasmo",
+    "artist": "Erasmo Carlos",
+    "releaseDate": "1971",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Erasmo Carlos was a singer from Rio de Janeiro and a leader of the Jovem Guarda, Brazil's 60s youth music scene. He wrote many hits with Roberto Carlos. Carlos, Erasmo is a more mature, soulful album mixing rock, samba and psychedelic sounds, and it later became a cult classic."
   },
   {
     "id": "quilapayun-cantata-santa-maria-de-iquique",
