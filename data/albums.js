@@ -42549,6 +42549,16 @@ window.DJ_ALBUMS = [
     "history": "Chayanne is a Puerto Rican singer, actor and dancer who started as a child in the boy band Los Chicos. Atado a Tu Amor is one of his most successful albums and includes the romantic ballad \"Dejaría Todo\", which became one of the biggest Latin hits of the late 1990s."
   },
   {
+    "id": "pepe-aguilar-por-mujeres-como-tu",
+    "title": "Por Mujeres Como Tú",
+    "artist": "Pepe Aguilar",
+    "releaseDate": "1998",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Pepe Aguilar is a Mexican singer from a famous musical family, the son of the ranchera stars Antonio Aguilar and Flor Silvestre. Por Mujeres Como Tú includes the title song, a heartfelt ballad that became one of his signature hits. His strong voice brought traditional mariachi and ranchera music to new listeners."
+  },
+  {
     "id": "marc-anthony-contra-la-corriente",
     "title": "Contra la Corriente",
     "artist": "Marc Anthony",
@@ -42967,6 +42977,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Los Rodríguez were a band formed in Madrid by Argentines Andrés Calamaro and Ariel Rot with Spanish musicians. Sin Documentos mixes rock with rumba, flamenco and Latin rhythms. Its title track and \"Dulce Condena\" made it one of the most loved rock albums in Spanish."
+  },
+  {
+    "id": "los-temerarios-tu-ultima-cancion",
+    "title": "Tu Última Canción",
+    "artist": "Los Temerarios",
+    "releaseDate": "1993",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Los Temerarios are a Mexican band from Zacatecas, led by brothers Adolfo and Gustavo Ángel, known for soft, romantic grupero ballads with keyboards and gentle guitars. Tu Última Canción includes the title song, a sad farewell ballad that became one of their most loved hits across Mexico and among Mexican-Americans."
   },
   {
     "id": "mana-donde-jugaran-los-ninos",
@@ -43399,6 +43419,16 @@ window.DJ_ALBUMS = [
     "history": "Ultraje a Rigor are a Brazilian rock band from São Paulo, led by singer Roger Moreira, known for funny, sarcastic lyrics about Brazilian life. Nós Vamos Invadir Sua Praia was their debut album, released as Brazil was leaving military rule. It was full of hits and became a classic of 1980s Brazilian rock."
   },
   {
+    "id": "isabel-pantoja-marinero-de-luces",
+    "title": "Marinero de Luces",
+    "artist": "Isabel Pantoja",
+    "releaseDate": "1985",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Isabel Pantoja is a Spanish singer from Seville, famous for copla and romantic ballads. Marinero de Luces was her first album after the death of her husband, the bullfighter Paquirri, and its songs, written by José Luis Perales, are full of grief and love. It became one of the best-selling albums in Spanish history."
+  },
+  {
     "id": "ruben-blades-y-seis-del-solar-buscando-america",
     "title": "Buscando América",
     "artist": "Rubén Blades y Seis del Solar",
@@ -43677,6 +43707,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "João Bosco is a Brazilian singer, guitarist and songwriter from Minas Gerais, known for his rhythmic guitar playing. Most of his famous songs were written with the lyricist Aldir Blanc. Galos de Briga mixes samba, jazz and Afro-Brazilian rhythms with sharp lyrics written under the military dictatorship."
+  },
+  {
+    "id": "elis-regina-falso-brilhante",
+    "title": "Falso Brilhante",
+    "artist": "Elis Regina",
+    "releaseDate": "1976",
+    "genre": "Latin",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Elis Regina was a Brazilian singer from Porto Alegre, often called the greatest singer in Brazilian history. Falso Brilhante came from a hit stage show and includes \"Como Nossos Pais\" and \"Velha Roupa Colorida\", both written by Belchior. Her passionate, precise singing made it one of the classics of Brazilian music."
   },
   {
     "id": "hector-lavoe-la-voz",
@@ -44037,6 +44077,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Eduardo Mateo was a Uruguayan singer, guitarist and composer from Montevideo, a pioneer of mixing candombe, the drum music of Afro-Uruguayans, with rock and bossa nova. His first solo album is gentle, strange and beautiful. He was famously unpredictable, but he is now seen as a genius of Uruguayan music."
+  },
+  {
+    "id": "nino-bravo-un-beso-y-una-flor",
+    "title": "Un Beso y una Flor",
+    "artist": "Nino Bravo",
+    "releaseDate": "1972",
+    "genre": "Latin",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "Nino Bravo was a Spanish singer from the Valencia region, known for his powerful, soaring voice. Un Beso y una Flor includes the title song, a dramatic ballad about saying goodbye, and \"Libre\". He died in a car accident in 1973 at only 28, and his songs remain classics in Spain and Latin America."
   },
   {
     "id": "victor-jara-el-derecho-de-vivir-en-paz",
