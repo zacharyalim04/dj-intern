@@ -22,11 +22,19 @@ const keys = new Set(albums.map((a) => key(a.title, a.artist)));
 const today = new Date().toISOString().slice(0, 10);
 let added = 0;
 const skipped = [];
+const rejected = [];
 
 for (const batchFile of process.argv.slice(2)) {
   const batch = JSON.parse(fs.readFileSync(batchFile, "utf8"));
   for (const row of batch.albums) {
-    const [title, artist, releaseDate, popularity, history] = row;
+    let [title, artist, releaseDate, popularity, history] = row;
+    if (/^\d{4}-\d{2}$/.test(releaseDate)) releaseDate = releaseDate.slice(0, 4); // month only: keep the year
+    const bad =
+      !title || !artist || /placeholder/i.test(title + artist + history) ? "placeholder or missing field" :
+      !/^\d{4}(-\d{2}-\d{2})?$/.test(releaseDate) ? `bad date "${releaseDate}"` :
+      !sandbox.window.DJ_BINS.some((b) => b.key === popularity) ? `bad popularity "${popularity}"` :
+      !history || history.length < 200 ? "history too short" : null;
+    if (bad) { rejected.push(`${title} – ${artist}: ${bad}`); continue; }
     if (keys.has(key(title, artist))) { skipped.push(`${title} – ${artist}`); continue; }
     let id = slug(artist + " " + title).slice(0, 80);
     while (ids.has(id)) id += "-x";
@@ -39,5 +47,6 @@ for (const batchFile of process.argv.slice(2)) {
 
 const start = src.indexOf("window.DJ_ALBUMS");
 fs.writeFileSync(file, src.slice(0, start) + "window.DJ_ALBUMS = " + JSON.stringify(albums, null, 2) + ";\n");
+if (rejected.length) console.log("REJECTED:\n  " + rejected.join("\n  "));
 console.log(`Added ${added}. Skipped ${skipped.length} duplicates${skipped.length ? ": " + skipped.join("; ") : ""}.`);
 execFileSync("node", [path.join(__dirname, "sort-catalog.js")], { stdio: "inherit" });

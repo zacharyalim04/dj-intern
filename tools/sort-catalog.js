@@ -27,8 +27,14 @@ for (const a of albums) {
   if (!/^\d{4}(-\d{2}-\d{2})?$/.test(a.releaseDate)) problems.push(`${tag}: releaseDate must be YYYY-MM-DD or YYYY`);
 }
 
-const counts = Object.fromEntries(genres.map((g) => [g, albums.filter((a) => a.genre === g).length]));
-console.log("Albums per genre:", counts);
+const table = genres.map((g) => {
+  const row = { genre: g };
+  for (const b of bins) row[b.label] = albums.filter((a) => a.genre === g && a.popularity === b.key).length;
+  row.total = albums.filter((a) => a.genre === g).length;
+  return row;
+});
+console.table(table);
+console.log(`Total: ${albums.length}`);
 
 if (problems.length) {
   console.error(problems.join("\n"));
