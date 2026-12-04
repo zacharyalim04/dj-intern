@@ -11919,6 +11919,16 @@ window.DJ_ALBUMS = [
     "history": "After the huge success of Come Away with Me, Norah Jones made Feels Like Home with more country and folk influences. It includes \"Sunrise\" and a duet with Dolly Parton. It sold one million copies in its first week in the US."
   },
   {
+    "id": "madeleine-peyroux-careless-love",
+    "title": "Careless Love",
+    "artist": "Madeleine Peyroux",
+    "releaseDate": "2004",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Madeleine Peyroux is an American singer who busked on the streets of Paris as a teenager. Careless Love, produced by Larry Klein, features her warm voice, often compared to Billie Holiday, on songs by Leonard Cohen, Bob Dylan and Hank Williams. It sold over a million copies, a huge success for a jazz album."
+  },
+  {
     "id": "jamie-cullum-twentysomething",
     "title": "Twentysomething",
     "artist": "Jamie Cullum",
@@ -11979,6 +11989,26 @@ window.DJ_ALBUMS = [
     "history": "Diana Krall is a pianist and singer from Nanaimo, British Columbia, who studied at Berklee College of Music. The Look of Love features lush arrangements by Claus Ogerman, who had worked with Frank Sinatra. It became one of the best-selling jazz albums of its time. She later married Elvis Costello."
   },
   {
+    "id": "bill-frisell-good-dog-happy-man",
+    "title": "Good Dog, Happy Man",
+    "artist": "Bill Frisell",
+    "releaseDate": "1999",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bill Frisell is a guitarist known for mixing jazz with American folk, country and blues. Good Dog, Happy Man features pedal steel guitarist Greg Leisz and includes a cover of the folk song \"Shenandoah\". Its slow, dreamy, open sound is very different from bebop and is loved by listeners who usually don't like jazz."
+  },
+  {
+    "id": "cassandra-wilson-blue-light-til-dawn",
+    "title": "Blue Light 'til Dawn",
+    "artist": "Cassandra Wilson",
+    "releaseDate": "1993",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cassandra Wilson is a singer from Jackson, Mississippi, known for her deep, smoky contralto. Her first album for Blue Note, produced by Craig Street, mixes jazz with blues, folk and rock covers, including songs by Robert Johnson, Joni Mitchell and Van Morrison. It set a new, earthy direction for jazz singing."
+  },
+  {
     "id": "kenny-g-breathless",
     "title": "Breathless",
     "artist": "Kenny G",
@@ -11987,6 +12017,26 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Kenny G is a saxophonist from Seattle who became the face of smooth jazz. Breathless, with \"Forever in Love\" and \"The Moment,\" became the best-selling instrumental album of all time. Many jazz musicians criticized his music, but he became hugely popular, and his \"Going Home\" is played to close shops across China."
+  },
+  {
+    "id": "shirley-horn-here-s-to-life",
+    "title": "Here's to Life",
+    "artist": "Shirley Horn",
+    "releaseDate": "1992",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Shirley Horn was a singer and pianist from Washington, D.C., known for singing ballads extremely slowly. Here's to Life features lush string arrangements by Johnny Mandel. Its title song, about looking back on life without regret, became her signature, and the album topped the Billboard jazz chart."
+  },
+  {
+    "id": "john-zorn-naked-city",
+    "title": "Naked City",
+    "artist": "John Zorn",
+    "releaseDate": "1990",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "John Zorn is a saxophonist and composer from New York's downtown avant-garde scene. Naked City, named after his band, jumps between jazz, surf rock, film music, country and very fast grindcore, sometimes within seconds. It includes covers of film themes, and the band featured Bill Frisell on guitar."
   },
   {
     "id": "harry-connick-jr-when-harry-met-sally",
@@ -12089,6 +12139,16 @@ window.DJ_ALBUMS = [
     "history": "Pat Metheny grew up in Missouri and became a guitar teacher at Berklee at 19. His debut album, Bright Size Life, was recorded as a trio with bassist Jaco Pastorius. Its clean, lyrical guitar sound set the tone for his long career, during which he won 20 Grammys."
   },
   {
+    "id": "kenny-wheeler-gnu-high",
+    "title": "Gnu High",
+    "artist": "Kenny Wheeler",
+    "releaseDate": "1976",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Kenny Wheeler was a Canadian trumpeter and flugelhorn player who lived in England. Gnu High on ECM features Keith Jarrett, in one of the rare times he played as a sideman on that label, plus Dave Holland and Jack DeJohnette. Its long, lyrical compositions show Wheeler's sad, beautiful melodic style."
+  },
+  {
     "id": "keith-jarrett-the-koln-concert",
     "title": "The Köln Concert",
     "artist": "Keith Jarrett",
@@ -12149,6 +12209,16 @@ window.DJ_ALBUMS = [
     "history": "Abdullah Ibrahim, once known as Dollar Brand, is a pianist from Cape Town, South Africa. \"Mannenberg,\" the title song, mixes jazz with South African township music and became an unofficial anthem of the anti-apartheid struggle. Its name comes from a Cape Town township."
   },
   {
+    "id": "eberhard-weber-the-colours-of-chloe",
+    "title": "The Colours of Chloë",
+    "artist": "Eberhard Weber",
+    "releaseDate": "1974",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Eberhard Weber is a German bassist who played a custom electric upright bass with a singing tone. His debut on the ECM label mixes jazz with the slow, layered textures of classical and minimalist music. It was quite different from American jazz of the time and helped define the spacious ECM sound."
+  },
+  {
     "id": "herbie-hancock-head-hunters",
     "title": "Head Hunters",
     "artist": "Herbie Hancock",
@@ -12177,6 +12247,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pianist Chick Corea played with Miles Davis before forming Return to Forever, which mixed jazz with Brazilian music. Light as a Feather features Brazilian singer Flora Purim and her husband, percussionist Airto Moreira. It includes \"Spain,\" which opens with a quote from Rodrigo's Concierto de Aranjuez and became one of the most-played jazz standards of its era."
+  },
+  {
+    "id": "dave-holland-conference-of-the-birds",
+    "title": "Conference of the Birds",
+    "artist": "Dave Holland",
+    "releaseDate": "1973",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Dave Holland is an English bassist who played with Miles Davis during his electric period. His debut on ECM features saxophonists Sam Rivers and Anthony Braxton with drummer Barry Altschul. It balances free improvisation with catchy, folk-like melodies, and the title track was inspired by birdsong outside his London flat."
   },
   {
     "id": "mulatu-astatke-mulatu-of-ethiopia",
@@ -12319,6 +12399,16 @@ window.DJ_ALBUMS = [
     "history": "The Art Ensemble of Chicago grew out of the AACM, a Chicago collective of experimental Black musicians, and performed in face paint and African costumes. Les Stances à Sophie was recorded in Paris as a soundtrack for a French film. It features singer Fontella Bass, famous for \"Rescue Me,\" and mixes free jazz with funk."
   },
   {
+    "id": "charlie-haden-liberation-music-orchestra",
+    "title": "Liberation Music Orchestra",
+    "artist": "Charlie Haden",
+    "releaseDate": "1970",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bassist Charlie Haden formed the Liberation Music Orchestra with arranger Carla Bley to make protest music. The album mixes free jazz with songs from the Spanish Civil War and a piece about the 1968 Democratic Convention. Its players included Don Cherry and Gato Barbieri, and it became a landmark of political jazz."
+  },
+  {
     "id": "miles-davis-in-a-silent-way",
     "title": "In a Silent Way",
     "artist": "Miles Davis",
@@ -12359,6 +12449,16 @@ window.DJ_ALBUMS = [
     "history": "For Alto is a double album of solo alto saxophone, believed to be the first full album of its kind in jazz. Anthony Braxton, a Chicago musician who also loved chess and mathematics, titled his pieces with diagrams instead of words. It opened the door to solo improvised saxophone music."
   },
   {
+    "id": "les-mccann-and-eddie-harris-swiss-movement",
+    "title": "Swiss Movement",
+    "artist": "Les McCann & Eddie Harris",
+    "releaseDate": "1969",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Pianist Les McCann and saxophonist Eddie Harris had barely rehearsed together before they played the Montreux Jazz Festival in Switzerland. The live recording became a hit. Its opener, \"Compared to What\", is a funky protest song about the Vietnam War and hypocrisy, and it went on to be sampled and covered many times."
+  },
+  {
     "id": "louis-armstrong-what-a-wonderful-world",
     "title": "What a Wonderful World",
     "artist": "Louis Armstrong",
@@ -12397,6 +12497,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Chick Corea recorded Now He Sings, Now He Sobs with bassist Miroslav Vitouš and drummer Roy Haynes. Its title comes from the I Ching. The trio's interactive, crystalline playing became a model for jazz piano trios. Months later, Corea joined Miles Davis's electric band."
+  },
+  {
+    "id": "lonnie-smith-think",
+    "title": "Think!",
+    "artist": "Lonnie Smith",
+    "releaseDate": "1968",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Lonnie Smith was an organist from Buffalo, New York, known later as Dr. Lonnie Smith and for wearing a turban. His Blue Note debut features trumpeter Lee Morgan and mixes jazz with funk, soul and Latin percussion. Tracks like \"Son of Ice Bag\" became favorites with DJs and hip-hop producers."
   },
   {
     "id": "miles-davis-miles-smiles",
@@ -12589,6 +12699,26 @@ window.DJ_ALBUMS = [
     "history": "Bobby Hutcherson was a vibraphone player from Los Angeles. Dialogue, his debut album as a leader for Blue Note, features Freddie Hubbard, Sam Rivers and pianist Andrew Hill. It is a bold, adventurous record that pushed jazz into new, freer directions."
   },
   {
+    "id": "sam-rivers-fuchsia-swing-song",
+    "title": "Fuchsia Swing Song",
+    "artist": "Sam Rivers",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sam Rivers was a saxophonist who had briefly played with Miles Davis. His Blue Note debut, with pianist Jaki Byard, bassist Ron Carter and drummer Tony Williams, balances hard bop with freer, more adventurous playing. Rivers later ran Studio Rivbea, a New York loft space important to the 1970s avant-garde scene."
+  },
+  {
+    "id": "cal-tjader-soul-sauce",
+    "title": "Soul Sauce",
+    "artist": "Cal Tjader",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Cal Tjader was a vibraphonist from St. Louis who played a key role in Latin jazz. Soul Sauce's title track is a version of \"Guachi Guaro\" by Dizzy Gillespie and Chano Pozo, and it became a hit single. The album mixes cool jazz with Afro-Cuban percussion and was one of the best-selling Latin jazz records of the 1960s."
+  },
+  {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
     "title": "Getz/Gilberto",
     "artist": "Stan Getz & João Gilberto",
@@ -12657,6 +12787,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Louis Armstrong recorded \"Hello, Dolly!\" from the Broadway musical as a minor job, but it became a hit. In May 1964, it knocked the Beatles' \"Can't Buy Me Love\" off the top of the Billboard Hot 100, making Armstrong, at 62, one of the oldest artists to have a number one. Its success led his label to quickly assemble an album around it."
+  },
+  {
+    "id": "grachan-moncur-iii-evolution",
+    "title": "Evolution",
+    "artist": "Grachan Moncur III",
+    "releaseDate": "1964",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Grachan Moncur III was a trombonist whose debut as a leader featured Jackie McLean, Lee Morgan, Bobby Hutcherson and Tony Williams. Its compositions are moody and unusual, using space and dark harmonies instead of standard song forms. It is seen as one of the most adventurous records Blue Note released in the 1960s."
   },
   {
     "id": "charles-mingus-the-black-saint-and-the-sinner-lady",
@@ -12767,6 +12907,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kenny Burrell is a Detroit guitarist known for his smooth, bluesy playing. Midnight Blue, made with saxophonist Stanley Turrentine and conga player Ray Barretto, is a late-night blues album. It became one of the best-selling Blue Note records, and the label's graphic design for it is famous."
+  },
+  {
+    "id": "kenny-dorham-una-mas",
+    "title": "Una Mas",
+    "artist": "Kenny Dorham",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Kenny Dorham was a trumpeter from Texas who played with Charlie Parker and Art Blakey but was often overlooked. Una Mas, recorded for Blue Note, features a young Joe Henderson and Herbie Hancock. Its long title track uses a Latin rhythm, and it is often named as one of Dorham's best records."
   },
   {
     "id": "bill-evans-trio-waltz-for-debby",
@@ -12899,6 +13049,46 @@ window.DJ_ALBUMS = [
     "history": "Gil Evans was an arranger and bandleader from Canada, famous for his work with Miles Davis on albums like Sketches of Spain. Out of the Cool, recorded for Impulse!, showcases his rich, unusual orchestral sound. It includes \"La Nevada.\""
   },
   {
+    "id": "booker-little-out-front",
+    "title": "Out Front",
+    "artist": "Booker Little",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Booker Little was a trumpeter from Memphis who died of kidney failure at 23, the same year this album came out. Out Front features Eric Dolphy and Max Roach. Its compositions use unusual harmonies and changing tempos, and they show a young musician developing a new way of writing for small jazz groups."
+  },
+  {
+    "id": "abbey-lincoln-straight-ahead",
+    "title": "Straight Ahead",
+    "artist": "Abbey Lincoln",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Abbey Lincoln was a singer and actor who became a strong voice for civil rights. Straight Ahead, recorded with Max Roach, Eric Dolphy and Coleman Hawkins, has lyrics about Black pride and African heritage. Some critics attacked it as too political, but it is now seen as a brave and important record."
+  },
+  {
+    "id": "oliver-nelson-the-blues-and-the-abstract-truth",
+    "title": "The Blues and the Abstract Truth",
+    "artist": "Oliver Nelson",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Oliver Nelson was a saxophonist and arranger from St. Louis. This album, with Freddie Hubbard, Eric Dolphy and Bill Evans, uses blues forms and the chords of standard songs in fresh ways. Its opening track, \"Stolen Moments\", became a jazz standard and has been covered by many musicians."
+  },
+  {
+    "id": "lee-konitz-motion",
+    "title": "Motion",
+    "artist": "Lee Konitz",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Lee Konitz was an alto saxophonist from Chicago known for his cool, light tone. Motion is a trio album with drummer Elvin Jones and bassist Sonny Dallas, playing well-known standards without stating the melodies. Konitz improvises long, flowing lines from start to finish, and many saxophonists study it."
+  },
+  {
     "id": "miles-davis-sketches-of-spain",
     "title": "Sketches of Spain",
     "artist": "Miles Davis",
@@ -12999,6 +13189,16 @@ window.DJ_ALBUMS = [
     "history": "Max Roach was a drummer from Brooklyn who helped create bebop. We Insist!, also called the Freedom Now Suite, is a protest album about civil rights and the history of slavery. Singer Abbey Lincoln's screams on \"Triptych\" became one of the most powerful moments in jazz."
   },
   {
+    "id": "tina-brooks-true-blue",
+    "title": "True Blue",
+    "artist": "Tina Brooks",
+    "releaseDate": "1960",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tina Brooks was a tenor saxophonist from North Carolina whose warm, sad tone made him a favorite among musicians. True Blue, with Freddie Hubbard, was the only album of his released during his lifetime, as Blue Note shelved his other sessions. He died of drug-related illness at 42, and the album later gained a cult following."
+  },
+  {
     "id": "the-dave-brubeck-quartet-time-out",
     "title": "Time Out",
     "artist": "The Dave Brubeck Quartet",
@@ -13089,6 +13289,16 @@ window.DJ_ALBUMS = [
     "history": "Sun Ra was a bandleader from Birmingham, Alabama, who claimed to be from Saturn. Jazz in Silhouette was recorded in Chicago with his Arkestra and released on his own label. It includes \"Enlightenment\" and is considered one of his most accessible records, mixing swing with exotic sounds."
   },
   {
+    "id": "mal-waldron-left-alone",
+    "title": "Left Alone",
+    "artist": "Mal Waldron",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Mal Waldron was Billie Holiday's last regular pianist. He recorded this album shortly after her death, and its title track, which they had written together, is played as a tribute by alto saxophonist Jackie McLean. The record is especially loved in Japan, where Waldron was a big star."
+  },
+  {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
     "title": "Moanin'",
     "artist": "Art Blakey and the Jazz Messengers",
@@ -13149,6 +13359,16 @@ window.DJ_ALBUMS = [
     "history": "Count Basie led one of the great swing big bands, famous for its relaxed, powerful rhythm section. The Atomic Mr. Basie, nicknamed for its cover photo of a nuclear explosion, features compositions and arrangements by Neal Hefti, including \"Li'l Darlin'.\" It revived the band's popularity."
   },
   {
+    "id": "sonny-clark-cool-struttin",
+    "title": "Cool Struttin'",
+    "artist": "Sonny Clark",
+    "releaseDate": "1958",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sonny Clark was a pianist from Pennsylvania who recorded for Blue Note in the late 1950s and died at just 31. Cool Struttin', with Jackie McLean on alto sax and Art Farmer on trumpet, is relaxed, bluesy hard bop. It became hugely popular in Japan, and its cover photo of a woman's legs walking down a street is one of the most famous in jazz."
+  },
+  {
     "id": "the-miles-davis-quintet-round-about-midnight",
     "title": "'Round About Midnight",
     "artist": "The Miles Davis Quintet",
@@ -13207,6 +13427,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Saxophonist Art Pepper did not know he was recording this album with Miles Davis's rhythm section until the morning of the session. He had not played for weeks, his saxophone had a cracked cork, and he was struggling with heroin addiction. Despite this, the relaxed session became one of the classics of West Coast jazz."
+  },
+  {
+    "id": "dizzy-gillespie-sonny-stitt-and-sonny-rollins-sonny-side-up",
+    "title": "Sonny Side Up",
+    "artist": "Dizzy Gillespie, Sonny Stitt & Sonny Rollins",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "This session put trumpeter Dizzy Gillespie with two great tenor saxophonists, Sonny Stitt and Sonny Rollins. On tracks like \"The Eternal Triangle\", Stitt and Rollins trade solos in a friendly duel. It is a fun, competitive bebop jam that shows three masters at full power."
   },
   {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
@@ -13279,6 +13509,16 @@ window.DJ_ALBUMS = [
     "history": "Sarah Vaughan grew up in Newark, New Jersey, and won the Apollo Theater's amateur contest before joining Earl Hines's band. Her nickname was \"Sassy.\" On this album, recorded with a small group featuring trumpeter Clifford Brown, she sings with relaxed confidence. It includes a famous version of \"Lullaby of Birdland.\""
   },
   {
+    "id": "erroll-garner-concert-by-the-sea",
+    "title": "Concert by the Sea",
+    "artist": "Erroll Garner",
+    "releaseDate": "1955",
+    "genre": "Jazz",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Erroll Garner was a self-taught pianist from Pittsburgh who never learned to read music. This live album was recorded in a small hall in Carmel, California. His joyful, orchestral playing, with the left hand strumming like a guitar, made it one of the best-selling jazz records of the 1950s."
+  },
+  {
     "id": "chet-baker-chet-baker-sings",
     "title": "Chet Baker Sings",
     "artist": "Chet Baker",
@@ -13327,6 +13567,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Charlie Parker, the genius of bebop, had long dreamed of recording with strings. Charlie Parker with Strings sets his alto saxophone against an orchestra in lush versions of standards. Some jazz fans thought it was too commercial, but Parker considered it among his favorite recordings. \"Just Friends\" is its most celebrated track."
+  },
+  {
+    "id": "benny-goodman-the-famous-1938-carnegie-hall-jazz-concert",
+    "title": "The Famous 1938 Carnegie Hall Jazz Concert",
+    "artist": "Benny Goodman",
+    "releaseDate": "1950",
+    "genre": "Jazz",
+    "popularity": "legendary",
+    "addedOn": "2026-12-04",
+    "history": "On 16 January 1938, Benny Goodman's band played the first jazz concert at Carnegie Hall, a symbol of high culture. The racially mixed lineup included Gene Krupa, Lionel Hampton, Teddy Wilson and members of Count Basie's band. The recordings were forgotten in a closet until 1950, and their release became one of the best-selling jazz albums ever."
   },
   {
     "id": "mary-lou-williams-zodiac-suite",
