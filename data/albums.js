@@ -7719,6 +7719,16 @@ window.DJ_ALBUMS = [
     "history": "Spellling is Chrystia Cabral, a singer and composer from Oakland, California. The Turning Wheel, released by Sacred Bones, is a huge, theatrical art pop album recorded with dozens of musicians, including strings and horns. Its mix of 1970s soul, prog and fantasy made it one of the most praised albums of 2021."
   },
   {
+    "id": "lorde-solar-power",
+    "title": "Solar Power",
+    "artist": "Lorde",
+    "releaseDate": "2021",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Lorde is a New Zealand singer and songwriter from Auckland. Solar Power, made with producer Jack Antonoff, swaps the dark synths of her earlier albums for bright acoustic guitars. Its songs about summer, nature and leaving fame behind include the title track and \"Stoned at the Nail Salon\"."
+  },
+  {
     "id": "bree-runway-2000and4eva",
     "title": "2000AND4EVA",
     "artist": "Bree Runway",
@@ -7919,6 +7929,16 @@ window.DJ_ALBUMS = [
     "history": "Selena Gomez is an American singer and actress from Grand Prairie, Texas. Rare is a personal album about self-love and healing after a difficult relationship. It includes \"Lose You to Love Me\", her first number-one hit in America, and debuted at number one on the Billboard 200."
   },
   {
+    "id": "miley-cyrus-plastic-hearts",
+    "title": "Plastic Hearts",
+    "artist": "Miley Cyrus",
+    "releaseDate": "2020",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Miley Cyrus is an American singer and actor from Tennessee. Plastic Hearts turns to rock and 1980s glam, with guests including Billy Idol, Joan Jett and Dua Lipa. It includes the disco-rock single \"Midnight Sky\" and \"Prisoner\", her duet with Dua Lipa."
+  },
+  {
     "id": "harry-styles-fine-line",
     "title": "Fine Line",
     "artist": "Harry Styles",
@@ -8097,6 +8117,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Maggie Rogers is an American singer-songwriter from Maryland. She became famous when a video of Pharrell Williams reacting with amazement to her song \"Alaska\" in a class at New York University went viral. Her debut album mixes folk, pop and electronic dance music and reached number two in the US."
+  },
+  {
+    "id": "mabel-high-expectations",
+    "title": "High Expectations",
+    "artist": "Mabel",
+    "releaseDate": "2019",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Mabel is a British-Swedish singer and songwriter, and the daughter of singer Neneh Cherry. High Expectations, her debut album, mixes pop with R&B and dance music. It includes \"Don't Call Me Up\", a breakup song that became a big hit in the United Kingdom, and \"Mad Love\"."
   },
   {
     "id": "sabrina-carpenter-singular-act-i",
@@ -8387,6 +8417,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Kesha is an American singer and songwriter from Los Angeles, raised partly in Nashville, who became famous with party anthems like \"Tik Tok\". Rainbow was her first album in five years, made after a long legal fight with her former producer. It includes \"Praying\", an emotional ballad, and was nominated for a Grammy."
+  },
+  {
+    "id": "katy-perry-witness",
+    "title": "Witness",
+    "artist": "Katy Perry",
+    "releaseDate": "2017",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Katy Perry is an American pop singer from Santa Barbara, California. Witness has a darker, dance-pop sound with more political lyrics than her earlier albums. It includes \"Chained to the Rhythm\" with Skip Marley, \"Bon Appétit\" with Migos and \"Swish Swish\" with Nicki Minaj."
+  },
+  {
+    "id": "zara-larsson-so-good",
+    "title": "So Good",
+    "artist": "Zara Larsson",
+    "releaseDate": "2017",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Zara Larsson is a Swedish pop singer from Stockholm who first became famous by winning a talent show as a child. So Good was her first international album. It includes \"Lush Life\", \"Never Forget You\" with MNEK, \"Ain't My Fault\" and the title track with Ty Dolla Sign."
   },
   {
     "id": "bruno-mars-24k-magic",
@@ -9389,6 +9439,26 @@ window.DJ_ALBUMS = [
     "history": "Britney Spears is an American pop singer from Mississippi. Circus was her comeback album after a difficult period in her personal life. It includes \"Womanizer\", her first number-one hit in America in nearly ten years, and the title song, and debuted at number one."
   },
   {
+    "id": "jason-mraz-we-sing-we-dance-we-steal-things",
+    "title": "We Sing. We Dance. We Steal Things.",
+    "artist": "Jason Mraz",
+    "releaseDate": "2008",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Jason Mraz is an American singer and songwriter from Virginia. This album mixes acoustic pop with reggae and soul. It includes \"I'm Yours\", a relaxed ukulele-led song that became one of the longest-running hits on the American charts, and \"Lucky\", a duet with Colbie Caillat."
+  },
+  {
+    "id": "jonas-brothers-a-little-bit-longer",
+    "title": "A Little Bit Longer",
+    "artist": "Jonas Brothers",
+    "releaseDate": "2008",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Jonas Brothers are an American pop-rock band of three brothers from New Jersey: Kevin, Joe and Nick. A Little Bit Longer reached number one in America. Its title song, written by Nick, is about living with type 1 diabetes. It also includes \"Burnin' Up\" and \"Lovebug\"."
+  },
+  {
     "id": "onerepublic-dreaming-out-loud",
     "title": "Dreaming Out Loud",
     "artist": "OneRepublic",
@@ -9979,6 +10049,16 @@ window.DJ_ALBUMS = [
     "history": "Britney Spears is an American pop singer from Mississippi, raised in Louisiana. Britney, her third album, has a more grown-up sound with producers like the Neptunes. It includes \"I'm a Slave 4 U\", famous for her performance with a snake at the MTV Video Music Awards, and \"Overprotected\"."
   },
   {
+    "id": "nsync-celebrity",
+    "title": "Celebrity",
+    "artist": "NSYNC",
+    "releaseDate": "2001",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "NSYNC were an American boy band formed in Orlando, Florida, with Justin Timberlake and JC Chasez as lead singers. Celebrity, their last album, has more R&B and electronic sounds, and the members co-wrote many songs. It includes \"Pop\", \"Gone\" and \"Girlfriend\"."
+  },
+  {
     "id": "robbie-williams-sing-when-you-re-winning",
     "title": "Sing When You're Winning",
     "artist": "Robbie Williams",
@@ -10047,6 +10127,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kylie Minogue is an Australian singer and actress from Melbourne. Light Years was her comeback album after a more experimental period, returning to fun disco and dance-pop. It includes \"Spinning Around\", which reached number one in the UK, and the camp party song \"Your Disco Needs You\"."
+  },
+  {
+    "id": "backstreet-boys-black-and-blue",
+    "title": "Black & Blue",
+    "artist": "Backstreet Boys",
+    "releaseDate": "2000",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Backstreet Boys are an American boy band formed in Orlando, Florida. Black & Blue followed their huge album Millennium and sold more than a million copies in its first week in America. It includes the ballad \"Shape of My Heart\" and the songs \"The Call\" and \"More than That\"."
+  },
+  {
+    "id": "atomic-kitten-right-now",
+    "title": "Right Now",
+    "artist": "Atomic Kitten",
+    "releaseDate": "2000",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Atomic Kitten were an English girl group from Liverpool. Right Now was their debut album, and it was re-released after singer Kerry Katona left and Jenny Frost joined. The new version added \"Whole Again\", a ballad that became a number-one hit in the United Kingdom."
   },
   {
     "id": "christina-aguilera-christina-aguilera",
@@ -10137,6 +10237,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Gabrielle is an English singer from London, known for her soulful voice and the eyepatch she wore early in her career. Rise was her third album, and its title track samples Bob Dylan's \"Knockin' on Heaven's Door\", one of the few times he allowed a sample of his work. The song and album both topped the British charts."
+  },
+  {
+    "id": "s-club-7-s-club",
+    "title": "S Club",
+    "artist": "S Club 7",
+    "releaseDate": "1999",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "S Club 7 were a British pop group put together for their own children's television series, Miami 7. S Club was their debut album, full of bright, catchy pop for young fans. It includes \"Bring It All Back\", a number-one hit in the United Kingdom, and \"S Club Party\"."
   },
   {
     "id": "cher-believe",
@@ -10879,6 +10989,16 @@ window.DJ_ALBUMS = [
     "history": "Elton John is an English singer and pianist from Pinner, Middlesex. Sleeping with the Past was inspired by 1960s and 1970s soul music. It includes \"Sacrifice\", which became his first solo number-one hit in the UK, and reached number one there too."
   },
   {
+    "id": "tears-for-fears-the-seeds-of-love",
+    "title": "The Seeds of Love",
+    "artist": "Tears for Fears",
+    "releaseDate": "1989",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Tears for Fears are an English pop duo, Roland Orzabal and Curt Smith, from Bath. The Seeds of Love took years to make and was very expensive, with a lush sound influenced by the Beatles, jazz and soul. It includes \"Sowing the Seeds of Love\" and \"Woman in Chains\", sung with Oleta Adams."
+  },
+  {
     "id": "roxette-look-sharp",
     "title": "Look Sharp!",
     "artist": "Roxette",
@@ -11567,6 +11687,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Tina Turner was an American singer from Tennessee who first became famous with Ike & Tina Turner. Private Dancer was her huge comeback album, selling millions of copies around the world. It includes \"What's Love Got to Do with It\", her first number-one solo hit in America, and the title song written by Mark Knopfler."
+  },
+  {
+    "id": "wang-chung-points-on-the-curve",
+    "title": "Points on the Curve",
+    "artist": "Wang Chung",
+    "releaseDate": "1984",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wang Chung are an English new wave band led by singer Jack Hues. Points on the Curve has synthesizer-heavy pop with moody lyrics. It includes \"Dance Hall Days\", their biggest hit, which looks back on young love and carefree times, and \"Don't Let Go\"."
   },
   {
     "id": "anri-timely",
