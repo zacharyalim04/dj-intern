@@ -15879,6 +15879,16 @@ window.DJ_ALBUMS = [
     "history": "Kurt Vile is a Philadelphia guitarist who worked as a forklift driver while making his first records, and he was a founding member of the War on Drugs. Wakin on a Pretty Daze is relaxed and sprawling, with long, hazy songs like the nine-minute opener \"Wakin on a Pretty Day.\" The cover is a mural painted in Philadelphia."
   },
   {
+    "id": "beach-fossils-clash-the-truth",
+    "title": "Clash the Truth",
+    "artist": "Beach Fossils",
+    "releaseDate": "2013-02-19",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Beach Fossils are a band from Brooklyn led by Dustin Payseur, known for jangly, dreamy guitar pop. Clash the Truth, released on Captured Tracks, includes \"Careless\" and \"Sleep Apnea.\" It was a key album in the Brooklyn indie scene of the early 2010s."
+  },
+  {
     "id": "mutual-benefit-love-s-crushing-diamond",
     "title": "Love's Crushing Diamond",
     "artist": "Mutual Benefit",
@@ -15907,6 +15917,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Kevin Parker made Lonerism partly in Perth and partly while living in Paris, and the album is about feeling cut off from other people. The cover photo shows a crowd in Paris's Luxembourg Gardens seen through an iron fence, as if the listener is shut outside. Songs like \"Feels Like We Only Go Backwards\" and \"Elephant\" made Tame Impala festival favorites."
+  },
+  {
+    "id": "diiv-oshin",
+    "title": "Oshin",
+    "artist": "DIIV",
+    "releaseDate": "2012-06-26",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "DIIV are a band from Brooklyn led by Zachary Cole Smith, who started the project after playing in Beach Fossils. Oshin is dreamy, watery guitar rock inspired by krautrock and shoegaze, including \"Doused.\" It became a cult favorite."
   },
   {
     "id": "beach-house-bloom",
@@ -15949,6 +15969,16 @@ window.DJ_ALBUMS = [
     "history": "Real Estate are from Ridgewood, New Jersey, and their gentle, chiming guitar music evokes suburban afternoons. Days, their second album, includes \"It's Real\" and \"Green Aisles.\" Guitarist Matt Mondanile left the band in 2017."
   },
   {
+    "id": "washed-out-within-and-without",
+    "title": "Within and Without",
+    "artist": "Washed Out",
+    "releaseDate": "2011-07-12",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Washed Out is Ernest Greene, a musician from Georgia who became a leader of chillwave, a style of hazy, warm electronic pop. Within and Without, his debut album on Sub Pop, includes \"Amor Fati\" and \"Eyes Be Closed.\" Its cover photo of a couple embracing became iconic."
+  },
+  {
     "id": "bon-iver-bon-iver-bon-iver",
     "title": "Bon Iver, Bon Iver",
     "artist": "Bon Iver",
@@ -15967,6 +15997,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Mark Foster moved to Los Angeles from Ohio and worked writing jingles for commercials before forming Foster the People. \"Pumped Up Kicks\" sounds like a sunny pop song, but its lyrics are told from the point of view of a troubled teenager planning violence, meant to draw attention to youth isolation and gun violence. It became a massive hit, and Torches was nominated for a Grammy."
+  },
+  {
+    "id": "destroyer-kaputt",
+    "title": "Kaputt",
+    "artist": "Destroyer",
+    "releaseDate": "2011-01-25",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Destroyer is the project of Dan Bejar from Vancouver, who is also a member of The New Pornographers. Kaputt surprised fans by turning to smooth 1980s soft rock, with saxophones, trumpets and synths. Critics named it one of the best albums of the year."
   },
   {
     "id": "women-public-strain",
@@ -15997,6 +16037,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Brothers Win and Will Butler grew up in the suburbs of Houston, and The Suburbs is about growing up in sprawling neighborhoods, nostalgia and losing innocence. It won the Grammy for Album of the Year, a surprise that led many viewers to search online for who the band was. \"Sprawl II (Mountains Beyond Mountains)\" became a highlight."
+  },
+  {
+    "id": "wild-nothing-gemini",
+    "title": "Gemini",
+    "artist": "Wild Nothing",
+    "releaseDate": "2010-05-25",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Wild Nothing is Jack Tatum, who recorded Gemini by himself while at college in Blacksburg, Virginia. It is dreamy, 1980s-style indie pop inspired by bands like The Cure and Cocteau Twins, including \"Chinatown\" and \"Summer Holiday.\""
   },
   {
     "id": "the-national-high-violet",
@@ -16209,6 +16259,16 @@ window.DJ_ALBUMS = [
     "history": "The Killers came from Las Vegas, and Sam's Town is named after a casino there. After their glittery debut, singer Brandon Flowers wanted to make a grand, Springsteen-inspired album about America. \"When You Were Young\" became a hit, and the album later became a favorite of fans despite mixed reviews."
   },
   {
+    "id": "beirut-gulag-orkestar",
+    "title": "Gulag Orkestar",
+    "artist": "Beirut",
+    "releaseDate": "2006-05-09",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Beirut is the project of Zach Condon from Santa Fe, New Mexico, who made Gulag Orkestar at just 19. Inspired by a trip to Europe, it mixes indie folk with Balkan brass band music, ukulele and accordion. It includes \"Postcards from Italy.\""
+  },
+  {
     "id": "arctic-monkeys-whatever-people-say-i-am-that-s-what-i-m-not",
     "title": "Whatever People Say I Am, That's What I'm Not",
     "artist": "Arctic Monkeys",
@@ -16219,6 +16279,26 @@ window.DJ_ALBUMS = [
     "history": "Arctic Monkeys gave away demos at their early gigs, and fans shared them online, building a huge following before the band had a record deal. Their debut, sharp and funny songs about nights out in Sheffield, became the fastest-selling debut album in UK history. The title comes from a line in the 1960 film Saturday Night and Sunday Morning. It won the Mercury Prize."
   },
   {
+    "id": "tv-on-the-radio-return-to-cookie-mountain",
+    "title": "Return to Cookie Mountain",
+    "artist": "TV on the Radio",
+    "releaseDate": "2006",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "TV on the Radio are a band from Brooklyn who mix rock, soul, electronic sounds and doo-wop harmonies. Return to Cookie Mountain includes \"Wolf Like Me,\" and David Bowie sings backing vocals on \"Province.\" Critics named it one of the best albums of the 2000s."
+  },
+  {
+    "id": "wolf-parade-apologies-to-the-queen-mary",
+    "title": "Apologies to the Queen Mary",
+    "artist": "Wolf Parade",
+    "releaseDate": "2005-09-27",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Wolf Parade are a band from Montreal led by singers Spencer Krug and Dan Boeckner. Apologies to the Queen Mary, their debut on Sub Pop, was produced by Isaac Brock of Modest Mouse. It includes \"I'll Believe in Anything\" and \"Shine a Light.\""
+  },
+  {
     "id": "death-cab-for-cutie-plans",
     "title": "Plans",
     "artist": "Death Cab for Cutie",
@@ -16227,6 +16307,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Plans was Death Cab for Cutie's first album on a major label, Atlantic. It includes \"I Will Follow You into the Dark,\" a simple acoustic song about love and death, and \"Soul Meets Body.\" It was nominated for a Grammy. The band had become well known after being mentioned on the TV show The O.C."
+  },
+  {
+    "id": "the-new-pornographers-twin-cinema",
+    "title": "Twin Cinema",
+    "artist": "The New Pornographers",
+    "releaseDate": "2005-08-23",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The New Pornographers are a Canadian supergroup led by A.C. Newman, with singer Neko Case and Destroyer's Dan Bejar. Twin Cinema is full of energetic, hook-filled power pop, including \"Sing Me Spanish Techno\" and \"The Bones of an Idol.\""
   },
   {
     "id": "sufjan-stevens-illinois",
@@ -16249,6 +16339,26 @@ window.DJ_ALBUMS = [
     "history": "Gorillaz are a cartoon band created by Blur singer Damon Albarn and Tank Girl artist Jamie Hewlett, who first had the idea while sharing a flat and watching MTV. Demon Days, produced by Danger Mouse, is a dark concept album about a world falling apart. \"Feel Good Inc.\" features De La Soul, and actor Dennis Hopper narrates a fable on one track. The animated members, like 2-D and Murdoc, give interviews in character."
   },
   {
+    "id": "the-mountain-goats-the-sunset-tree",
+    "title": "The Sunset Tree",
+    "artist": "The Mountain Goats",
+    "releaseDate": "2005-04-26",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "The Mountain Goats are led by John Darnielle, a singer-songwriter who started out recording on a boombox. The Sunset Tree is about growing up with his abusive stepfather, including \"This Year,\" with its famous chorus \"I am gonna make it through this year if it kills me.\""
+  },
+  {
+    "id": "okkervil-river-black-sheep-boy",
+    "title": "Black Sheep Boy",
+    "artist": "Okkervil River",
+    "releaseDate": "2005-04-05",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Okkervil River are a band from Austin, Texas, led by singer-songwriter Will Sheff. Black Sheep Boy is a concept album built around a song by 1960s folk singer Tim Hardin. Its dramatic, literary songs made it one of the most praised indie albums of the year."
+  },
+  {
     "id": "bloc-party-silent-alarm",
     "title": "Silent Alarm",
     "artist": "Bloc Party",
@@ -16257,6 +16367,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Bloc Party were a London band led by Kele Okereke, the son of Nigerian immigrants. Their debut Silent Alarm combines jittery post-punk guitars with lyrics about politics, war and youth. \"Banquet\" and \"Helicopter\" became hits. It was nominated for the Mercury Prize."
+  },
+  {
+    "id": "bright-eyes-i-m-wide-awake-it-s-morning",
+    "title": "I'm Wide Awake, It's Morning",
+    "artist": "Bright Eyes",
+    "releaseDate": "2005-01-25",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Bright Eyes is the band of Conor Oberst from Omaha, Nebraska. I'm Wide Awake, It's Morning is a folk album about New York, war and love, with Emmylou Harris singing on several songs. It includes \"First Day of My Life,\" one of his most beloved songs."
+  },
+  {
+    "id": "clap-your-hands-say-yeah-clap-your-hands-say-yeah",
+    "title": "Clap Your Hands Say Yeah",
+    "artist": "Clap Your Hands Say Yeah",
+    "releaseDate": "2005",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Clap Your Hands Say Yeah are a band led by Alec Ounsworth, who met at college in Connecticut. They self-released their debut album without a label, and it became famous through music blogs, selling tens of thousands of copies. It includes \"The Skin of My Yellow Country Teeth.\""
   },
   {
     "id": "interpol-antics",
@@ -16379,6 +16509,16 @@ window.DJ_ALBUMS = [
     "history": "Songs: Ohia was the project of Jason Molina, from Ohio, who wrote haunting songs about loneliness and darkness. The Magnolia Electric Co. was recorded live by Steve Albini with a full band, sounding like Neil Young and Crazy Horse. Molina later renamed his band after the album. He struggled with alcoholism and died in 2013 at 39."
   },
   {
+    "id": "broken-social-scene-you-forgot-it-in-people",
+    "title": "You Forgot It in People",
+    "artist": "Broken Social Scene",
+    "releaseDate": "2002-10-15",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Broken Social Scene are a large collective from Toronto whose members have included Feist and Emily Haines of Metric. You Forgot It in People mixes indie rock, post-rock and pop, including \"Anthems for a Seventeen Year-Old Girl.\" It won a Juno Award."
+  },
+  {
     "id": "interpol-turn-on-the-bright-lights",
     "title": "Turn On the Bright Lights",
     "artist": "Interpol",
@@ -16469,6 +16609,16 @@ window.DJ_ALBUMS = [
     "history": "Unwound were a noise rock band from Olympia, Washington, who had spent the 1990s releasing raw, intense records. For Leaves Turn Inside You, they built their own studio and spent a long time on a sprawling double album full of strings, keyboards and atmosphere. It was their final album; they broke up in 2002."
   },
   {
+    "id": "sparklehorse-it-s-a-wonderful-life",
+    "title": "It's a Wonderful Life",
+    "artist": "Sparklehorse",
+    "releaseDate": "2001",
+    "genre": "Indie / Alternative",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Sparklehorse was the project of Mark Linkous from Virginia, known for strange, dreamy lo-fi songs. It's a Wonderful Life features guests including PJ Harvey and Tom Waits. Linkous worked with Danger Mouse on the album Dark Night of the Soul before his death in 2010."
+  },
+  {
     "id": "radiohead-kid-a",
     "title": "Kid A",
     "artist": "Radiohead",
@@ -16547,6 +16697,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Stephin Merritt originally planned to write a hundred love songs for a stage revue, but settled on 69 for an album. The triple album covers every style of love song, from country to punk to show tunes, sung by Merritt and friends. It is witty, sad and clever, and became a landmark of indie pop."
+  },
+  {
+    "id": "built-to-spill-keep-it-like-a-secret",
+    "title": "Keep It Like a Secret",
+    "artist": "Built to Spill",
+    "releaseDate": "1999-02-02",
+    "genre": "Indie / Alternative",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Built to Spill are a band from Boise, Idaho, led by singer and guitarist Doug Martsch, known for long, winding guitar solos. Keep It Like a Secret is tighter and catchier than their earlier work, including \"Carry the Zero\" and \"Center of the Universe.\" It is a classic of 1990s indie rock."
   },
   {
     "id": "silver-jews-american-water",
