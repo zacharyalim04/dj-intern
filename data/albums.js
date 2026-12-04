@@ -57279,6 +57279,16 @@ window.DJ_ALBUMS = [
     "history": "Héctor el Father is a Puerto Rican reggaeton singer who was one of the genre's biggest stars in the 2000s before leaving music to become a preacher. The Bad Boy was his debut solo album, with hard, street-style reggaeton. Its raw, energetic sound made him one of the most popular voices of reggaeton's golden era."
   },
   {
+    "id": "gustavo-cerati-ahi-vamos",
+    "title": "Ahí Vamos",
+    "artist": "Gustavo Cerati",
+    "releaseDate": "2006",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Gustavo Cerati was an Argentine singer, songwriter and guitarist, the leader of Soda Stereo. Ahí Vamos, one of his last solo albums, returned to a guitar-driven rock sound. It includes \"Crimen\" and \"La Excepción\", and it won a Latin Grammy Award."
+  },
+  {
     "id": "wisin-and-yandel-pa-l-mundo",
     "title": "Pa'l Mundo",
     "artist": "Wisin & Yandel",
@@ -57357,6 +57367,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Aventura were a bachata group from the Bronx in New York, led by singer Romeo Santos. They brought the Dominican bachata style to a young, bilingual audience, mixing it with R&B and hip-hop. God's Project includes \"La Boda\" and \"Ella y Yo\" with reggaeton star Don Omar."
+  },
+  {
+    "id": "los-bunkers-vida-de-perros",
+    "title": "Vida de Perros",
+    "artist": "Los Bunkers",
+    "releaseDate": "2005",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Bunkers are a Chilean rock band from Concepción, inspired by 1960s British rock and Latin American folk. Vida de Perros has melodic guitar rock with thoughtful lyrics. It helped make them one of the most successful Chilean bands of the 2000s."
   },
   {
     "id": "rbd-rebelde",
@@ -57999,6 +58019,16 @@ window.DJ_ALBUMS = [
     "history": "Marc Anthony is an American singer from New York of Puerto Rican heritage, famous for his salsa recordings. His self-titled album was his first in English, mixing pop ballads with Latin rhythms. It includes \"I Need to Know\", which became a top-five hit in America."
   },
   {
+    "id": "panteon-rococo-a-la-izquierda-de-la-tierra",
+    "title": "A la Izquierda de la Tierra",
+    "artist": "Panteón Rococó",
+    "releaseDate": "1999",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Panteón Rococó are a Mexican ska band from Mexico City known for energetic horns and political lyrics. A la Izquierda de la Tierra, their debut album, mixes ska with punk, reggae and Latin rhythms. It includes \"La Dosis Perfecta\", one of their best-known songs."
+  },
+  {
     "id": "shakira-donde-estan-los-ladrones",
     "title": "Dónde Están los Ladrones?",
     "artist": "Shakira",
@@ -58127,6 +58157,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Pepe Aguilar is a Mexican singer from a famous musical family, the son of the ranchera stars Antonio Aguilar and Flor Silvestre. Por Mujeres Como Tú includes the title song, a heartfelt ballad that became one of his signature hits. His strong voice brought traditional mariachi and ranchera music to new listeners."
+  },
+  {
+    "id": "los-piojos-azul",
+    "title": "Azul",
+    "artist": "Los Piojos",
+    "releaseDate": "1998",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Piojos were an Argentine rock band from El Palomar led by singer Andrés Ciro Martínez. Azul mixes rock and roll with Argentine styles like murga and candombe. It was one of their most successful albums, and the band became famous for huge, passionate concerts."
   },
   {
     "id": "marc-anthony-contra-la-corriente",
@@ -58539,6 +58579,16 @@ window.DJ_ALBUMS = [
     "history": "Marc Anthony is an American salsa singer of Puerto Rican heritage from New York City. Todo a Su Tiempo, his second salsa album, made him one of the biggest names in tropical music and earned a Grammy nomination. It includes \"Te Conozco Bien\" and \"Hasta Ayer\"."
   },
   {
+    "id": "los-autenticos-decadentes-mi-vida-loca",
+    "title": "Mi Vida Loca",
+    "artist": "Los Auténticos Decadentes",
+    "releaseDate": "1995",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Los Auténticos Decadentes are an Argentine band from Buenos Aires known for wild, festive music. Mi Vida Loca mixes rock with cumbia, ska, mariachi and other Latin styles. Its party songs became huge hits across Latin America and made the band a favorite at celebrations."
+  },
+  {
     "id": "selena-amor-prohibido",
     "title": "Amor Prohibido",
     "artist": "Selena",
@@ -58757,6 +58807,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Celia Cruz was a Cuban singer known as the Queen of Salsa, famous for her powerful voice and her cry of \"¡Azúcar!\". Azúcar Negra was recorded late in her long career and shows she was still full of energy. Its title track celebrates Black Cuban pride and heritage."
+  },
+  {
+    "id": "fobia-leche",
+    "title": "Leche",
+    "artist": "Fobia",
+    "releaseDate": "1993",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Fobia are a Mexican rock band from Mexico City led by singer Leonardo de Lozanne. Leche, their third album, has playful, quirky pop-rock with surreal lyrics. It helped make them one of the leading bands of the rock en español movement in Mexico in the 1990s."
   },
   {
     "id": "mana-donde-jugaran-los-ninos",
@@ -58987,6 +59047,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Texas Tornados were a Tex-Mex supergroup of Doug Sahm, Augie Meyers, Freddy Fender and accordion player Flaco Jiménez. Their debut mixes conjunto, country, rock and roll and blues, sung in English and Spanish. It won a Grammy and celebrated the border music of Texas."
+  },
+  {
+    "id": "los-prisioneros-corazones",
+    "title": "Corazones",
+    "artist": "Los Prisioneros",
+    "releaseDate": "1990",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Los Prisioneros are a Chilean rock band from San Miguel in Santiago, led by singer Jorge González. Corazones has a softer, electronic pop sound and is about love and heartbreak. It includes \"Tren al Sur\", one of the most famous Chilean songs, about a childhood train trip."
   },
   {
     "id": "mano-negra-puta-s-fever",
@@ -59279,6 +59349,16 @@ window.DJ_ALBUMS = [
     "history": "Eddie Santiago is a Puerto Rican salsa singer known as \"El Rey de la Salsa Romántica\". Atrevido y Diferente was his debut solo album and helped make salsa romántica, a smoother, love-focused style of salsa, very popular across Latin America in the late 1980s."
   },
   {
+    "id": "los-enanitos-verdes-contrarreloj",
+    "title": "Contrarreloj",
+    "artist": "Los Enanitos Verdes",
+    "releaseDate": "1986",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Enanitos Verdes are an Argentine rock band from Mendoza led by singer Marciano Cantero. Contrarreloj was an early success for the band, with catchy new wave and pop-rock songs. It helped them become one of the most popular Argentine bands across Latin America."
+  },
+  {
     "id": "hombres-g-hombres-g",
     "title": "Hombres G",
     "artist": "Hombres G",
@@ -59499,6 +59579,36 @@ window.DJ_ALBUMS = [
     "history": "Los Lobos are a Mexican-American rock band from East Los Angeles. How Will the Wolf Survive? mixes rock and roll, blues and traditional Mexican music. It was their first full album on a major label, and its title song, about Mexican-American life, was later covered by Waylon Jennings."
   },
   {
+    "id": "charly-garcia-piano-bar",
+    "title": "Piano Bar",
+    "artist": "Charly García",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Charly García is an Argentine rock musician and one of the most important figures in Spanish-language rock. Piano Bar, recorded with a tight rock band, has energetic songs about life in Buenos Aires after the military dictatorship. It includes \"Demoliendo Hoteles\" and \"Raros Peinados Nuevos\"."
+  },
+  {
+    "id": "los-abuelos-de-la-nada-himno-de-mi-corazon",
+    "title": "Himno de Mi Corazón",
+    "artist": "Los Abuelos de la Nada",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Los Abuelos de la Nada were an Argentine rock band led by singer Miguel Abuelo, with Andrés Calamaro on keyboards. Himno de Mi Corazón mixes new wave, reggae and rock with playful, poetic lyrics. Its title track became one of the best-loved songs in Argentine rock."
+  },
+  {
+    "id": "el-tri-simplemente",
+    "title": "Simplemente",
+    "artist": "El Tri",
+    "releaseDate": "1984",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "El Tri are a Mexican rock band from Mexico City led by singer Alex Lora, who earlier led the band Three Souls in My Mind. Simplemente was their first album under the name El Tri. Their raw blues-rock songs about the struggles of ordinary people made them legends of Mexican rock."
+  },
+  {
     "id": "charly-garcia-clics-modernos",
     "title": "Clics Modernos",
     "artist": "Charly García",
@@ -59667,6 +59777,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Gilberto Gil is a Brazilian singer, songwriter and guitarist from Bahia who later served as Brazil's Minister of Culture. Realce was partly recorded in Los Angeles and mixes Brazilian music with disco, funk and reggae. It includes the title song and a Portuguese version of Bob Marley's \"No Woman, No Cry\"."
+  },
+  {
+    "id": "seru-giran-la-grasa-de-las-capitales",
+    "title": "La Grasa de las Capitales",
+    "artist": "Serú Girán",
+    "releaseDate": "1979",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Serú Girán were an Argentine rock band with Charly García, David Lebón, Pedro Aznar and Oscar Moro, sometimes called the Argentine Beatles. La Grasa de las Capitales mixes rock, jazz and pop. Its title track criticizes shallow city culture and television, written during the military dictatorship."
   },
   {
     "id": "willie-colon-and-ruben-blades-siembra",
