@@ -4019,6 +4019,16 @@ window.DJ_ALBUMS = [
     "history": "Ashnikko is Ashton Casey, a blue-haired rapper and singer from North Carolina who moved to London. Demidevil is a short mixtape mixing pop-punk, trap and nursery-rhyme hooks with gleefully crude lyrics. It followed the viral success of \"Daisy\" on TikTok and features Grimes and Princess Nokia."
   },
   {
+    "id": "twice-formula-of-love-o-t-3",
+    "title": "Formula of Love: O+T=<3",
+    "artist": "Twice",
+    "releaseDate": "2021",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Twice are a nine-member South Korean girl group from JYP Entertainment, formed through a TV reality show. Formula of Love was their third Korean album, with a science-lab theme and the lead single \"Scientist\". It sold strongly in Korea and charted in the US Billboard 200."
+  },
+  {
     "id": "bree-runway-2000and4eva",
     "title": "2000AND4EVA",
     "artist": "Bree Runway",
@@ -4167,6 +4177,26 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Okay Kaya is Kaya Wilkins, a Norwegian-American musician, actor and model based in New York. Her second album on Jagjaguwar is quiet bedroom pop with dry, darkly funny lyrics about mental health, loneliness and her own body. Its odd, deadpan humor made it a favorite among fans of indie pop."
+  },
+  {
+    "id": "bts-map-of-the-soul-7",
+    "title": "Map of the Soul: 7",
+    "artist": "BTS",
+    "releaseDate": "2020",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "BTS are a South Korean boy band whose fans are called ARMY. Map of the Soul: 7 marked seven years since their debut, and its title refers to Carl Jung's ideas about the self. It includes \"ON\" and topped charts around the world, and it was one of the best-selling albums of 2020."
+  },
+  {
+    "id": "blackpink-the-album",
+    "title": "The Album",
+    "artist": "Blackpink",
+    "releaseDate": "2020",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Blackpink are a South Korean girl group of Jisoo, Jennie, Rosé and Lisa. The Album was their first full-length studio album, with songs like \"How You Like That\", \"Ice Cream\" with Selena Gomez, and \"Lovesick Girls\". It sold over a million copies and set records for a K-pop girl group."
   },
   {
     "id": "harry-styles-fine-line",
@@ -5089,6 +5119,16 @@ window.DJ_ALBUMS = [
     "history": "Little Boots is Victoria Hesketh from Blackpool, England, who topped the BBC's Sound of 2009 poll. Her debut album Hands includes \"New in Town\" and \"Remedy,\" produced by RedOne. She became known for performing with a Tenori-on, a light-up Japanese electronic instrument."
   },
   {
+    "id": "owl-city-ocean-eyes",
+    "title": "Ocean Eyes",
+    "artist": "Owl City",
+    "releaseDate": "2009",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Owl City is Adam Young, a musician from Owatonna, Minnesota, who made music in his parents' basement at night while working in a warehouse. Ocean Eyes includes \"Fireflies\", a dreamy electronic pop song that became a surprise number one in the US. Its innocent, sugary style made him popular online."
+  },
+  {
     "id": "beyonce-i-am-sasha-fierce",
     "title": "I Am... Sasha Fierce",
     "artist": "Beyoncé",
@@ -5159,6 +5199,16 @@ window.DJ_ALBUMS = [
     "history": "Adele grew up in Tottenham, London, and studied at the BRIT School. A friend posted her demo on MySpace, and a record label contacted her. 19, named after her age when writing it, includes \"Chasing Pavements\" and a cover of Bob Dylan's \"Make You Feel My Love.\" She won the Grammy for Best New Artist."
   },
   {
+    "id": "duffy-rockferry",
+    "title": "Rockferry",
+    "artist": "Duffy",
+    "releaseDate": "2008",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Duffy is a Welsh singer who sang in a retro 60s soul style. Her debut includes \"Mercy\", which topped the UK chart, and the title song \"Rockferry\". The album won a Grammy and was one of the best-selling albums of 2008 in the UK. She later stepped away from music, revealing she had survived a kidnapping."
+  },
+  {
     "id": "onerepublic-dreaming-out-loud",
     "title": "Dreaming Out Loud",
     "artist": "OneRepublic",
@@ -5207,6 +5257,36 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Rihanna grew up in Barbados and was signed by Jay-Z as a teenager. For Good Girl Gone Bad, she cut her hair short and took on an edgier image. \"Umbrella,\" written by The-Dream and Tricky Stewart and reportedly offered first to Britney Spears, topped charts worldwide and won a Grammy. The album made her a global superstar."
+  },
+  {
+    "id": "leona-lewis-spirit",
+    "title": "Spirit",
+    "artist": "Leona Lewis",
+    "releaseDate": "2007",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Leona Lewis won the UK talent show The X Factor in 2006. Her debut album includes \"Bleeding Love\", co-written by Ryan Tedder, which became a number one in many countries, including the US. Spirit became one of the fastest-selling debut albums in British history."
+  },
+  {
+    "id": "kate-nash-made-of-bricks",
+    "title": "Made of Bricks",
+    "artist": "Kate Nash",
+    "releaseDate": "2007",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-04",
+    "history": "Kate Nash is a singer from London who became famous through MySpace. Her debut includes \"Foundations\", a piano-pop song about a couple arguing, sung in a strong London accent. It reached number one in the UK, and she later moved toward punk and spoke out for women in music."
+  },
+  {
+    "id": "mika-life-in-cartoon-motion",
+    "title": "Life in Cartoon Motion",
+    "artist": "Mika",
+    "releaseDate": "2007",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Mika is a singer born in Beirut who grew up in Paris and London. His debut includes \"Grace Kelly\", a falsetto-filled hit that mocked record executives who wanted him to sound like other singers. His colourful, theatrical style was often compared to Freddie Mercury, and the album sold millions."
   },
   {
     "id": "taylor-swift-taylor-swift",
@@ -5267,6 +5347,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Nelly Furtado is a Canadian singer of Portuguese descent who first became known for \"I'm Like a Bird.\" Loose, produced mostly by Timbaland, switched to a sexy dance-pop sound with \"Promiscuous,\" \"Maneater\" and \"Say It Right.\" It sold over ten million copies."
+  },
+  {
+    "id": "lily-allen-alright-still",
+    "title": "Alright, Still",
+    "artist": "Lily Allen",
+    "releaseDate": "2006",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Lily Allen is a London singer who built a fanbase on MySpace before her album came out. Alright, Still mixes ska, reggae and pop with sharp, cheeky lyrics about London life and ex-boyfriends. \"Smile\" became a UK number one, and her honest, witty style made her a star."
+  },
+  {
+    "id": "the-pussycat-dolls-pcd",
+    "title": "PCD",
+    "artist": "The Pussycat Dolls",
+    "releaseDate": "2005",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Pussycat Dolls began as a burlesque dance troupe in Los Angeles and became a pop group led by Nicole Scherzinger. Their debut includes \"Don't Cha\", with Busta Rhymes, and \"Buttons\", with Snoop Dogg. It sold millions, and the group's sexy image and dance routines made them a big draw on TV."
   },
   {
     "id": "kelly-clarkson-breakaway",
@@ -5399,6 +5499,16 @@ window.DJ_ALBUMS = [
     "history": "Avril Lavigne grew up in Napanee, a small town in Ontario, and was signed to a record deal at 16. Let Go mixed pop with punk-rock attitude, and her skater style of baggy pants and neckties became iconic. \"Complicated\" and \"Sk8er Boi\" became huge hits, making her a voice for teenagers who did not fit in."
   },
   {
+    "id": "vanessa-carlton-be-not-nobody",
+    "title": "Be Not Nobody",
+    "artist": "Vanessa Carlton",
+    "releaseDate": "2002",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Vanessa Carlton is a singer and pianist from Pennsylvania who studied ballet. Her debut album includes \"A Thousand Miles\", with its bright piano riff and a video of her playing piano while being pushed through the streets. The song was nominated for Grammys and later became famous again thanks to the comedy film White Chicks."
+  },
+  {
     "id": "shakira-laundry-service",
     "title": "Laundry Service",
     "artist": "Shakira",
@@ -5437,6 +5547,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Sophie Ellis-Bextor started as the singer of indie band theaudience before singing on Spiller's hit \"Groovejet.\" Her debut solo album Read My Lips includes \"Murder on the Dancefloor,\" which returned to the charts 22 years later after it was used in the film Saltburn."
+  },
+  {
+    "id": "michelle-branch-the-spirit-room",
+    "title": "The Spirit Room",
+    "artist": "Michelle Branch",
+    "releaseDate": "2001",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Michelle Branch is a singer-songwriter from Sedona, Arizona, who was still a teenager when she made this album. It mixes acoustic guitar pop with rock, and hits like \"Everywhere\" and \"All You Wanted\" made her one of the first young singer-songwriters to break through in the early 2000s pop scene."
   },
   {
     "id": "robbie-williams-sing-when-you-re-winning",
@@ -5559,6 +5679,36 @@ window.DJ_ALBUMS = [
     "history": "Cornelius is Keigo Oyamada, a Tokyo musician named after a character from the film Planet of the Apes. Fantasma is a playful collage of pop, rock, noise and samples, built with endless studio tricks. Its US release introduced Shibuya-kei to new fans, and Oyamada later remixed Beck and composed music for TV and games."
   },
   {
+    "id": "hanson-middle-of-nowhere",
+    "title": "Middle of Nowhere",
+    "artist": "Hanson",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Hanson are three brothers from Tulsa, Oklahoma, who were still children when they became famous. Middle of Nowhere includes \"MMMBop\", a catchy song with a nonsense chorus that topped charts in many countries. The brothers played their own instruments, and the album sold millions."
+  },
+  {
+    "id": "savage-garden-savage-garden",
+    "title": "Savage Garden",
+    "artist": "Savage Garden",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "Savage Garden were an Australian duo of singer Darren Hayes and multi-instrumentalist Daniel Jones. Their debut includes \"Truly Madly Deeply\", which topped the US charts, and \"I Want You\", with its fast, tongue-twisting chorus. The album sold millions around the world."
+  },
+  {
+    "id": "all-saints-all-saints",
+    "title": "All Saints",
+    "artist": "All Saints",
+    "releaseDate": "1997",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "All Saints were a British girl group, named after the street in London where their recording studio was. Their debut includes \"Never Ever\", a slow song with a spoken intro that sold over a million copies in the UK, and a cover of the Red Hot Chili Peppers' \"Under the Bridge\". They were seen as a cooler alternative to the Spice Girls."
+  },
+  {
     "id": "spice-girls-spice",
     "title": "Spice",
     "artist": "Spice Girls",
@@ -5669,6 +5819,16 @@ window.DJ_ALBUMS = [
     "history": "Mariah Carey grew up on Long Island and worked as a waitress and backup singer while trying to break into music. Her demo tape reached Sony executive Tommy Mottola at a party. Her debut showcased her five-octave range and whistle notes, produced four number one singles, and won her the Grammy for Best New Artist."
   },
   {
+    "id": "wilson-phillips-wilson-phillips",
+    "title": "Wilson Phillips",
+    "artist": "Wilson Phillips",
+    "releaseDate": "1990",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Wilson Phillips were Carnie and Wendy Wilson, daughters of Brian Wilson of the Beach Boys, and Chynna Phillips, daughter of John and Michelle Phillips of the Mamas & the Papas. Their debut, full of sweet three-part harmonies, produced three number-one singles, including \"Hold On\", and became one of the best-selling albums by a female group."
+  },
+  {
     "id": "the-blue-nile-hats",
     "title": "Hats",
     "artist": "The Blue Nile",
@@ -5739,6 +5899,16 @@ window.DJ_ALBUMS = [
     "history": "Erasure are the duo of Vince Clarke, who also co-founded Depeche Mode and Yazoo, and singer Andy Bell. The Innocents includes \"A Little Respect\" and \"Chains of Love,\" and reached number one in the UK. Andy Bell was one of the first openly gay pop stars of the era."
   },
   {
+    "id": "new-kids-on-the-block-hangin-tough",
+    "title": "Hangin' Tough",
+    "artist": "New Kids on the Block",
+    "releaseDate": "1988",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-04",
+    "history": "New Kids on the Block were a Boston boy band put together by producer Maurice Starr. Hangin' Tough made them huge stars, with hits like \"You Got It (The Right Stuff)\" and \"I'll Be Loving You (Forever)\". It sold millions and helped create the template for later boy bands like Backstreet Boys and *NSYNC."
+  },
+  {
     "id": "george-michael-faith",
     "title": "Faith",
     "artist": "George Michael",
@@ -5807,6 +5977,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-04",
     "history": "Bananarama are a London group formed by Sara Dallin, Keren Woodward and Siobhan Fahey. Wow!, produced by the hit-making team Stock Aitken Waterman, includes \"I Heard a Rumour\" and \"Love in the First Degree.\" They became one of the most successful girl groups ever."
+  },
+  {
+    "id": "debbie-gibson-out-of-the-blue",
+    "title": "Out of the Blue",
+    "artist": "Debbie Gibson",
+    "releaseDate": "1987",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Debbie Gibson was a teenager from Long Island who wrote and co-produced her own songs. Her debut album includes \"Only in My Dreams\", \"Shake Your Love\" and \"Foolish Beat\". When \"Foolish Beat\" reached number one, she became the youngest person to write, produce and perform a US number-one single."
   },
   {
     "id": "xtc-skylarking",
@@ -6129,6 +6309,16 @@ window.DJ_ALBUMS = [
     "history": "Kim Wilde is an English singer, the daughter of 1950s rock and roll singer Marty Wilde. Her debut album includes \"Kids in America,\" written by her father and brother Ricki. The song became a new wave classic covered by many bands."
   },
   {
+    "id": "daryl-hall-and-john-oates-private-eyes",
+    "title": "Private Eyes",
+    "artist": "Daryl Hall & John Oates",
+    "releaseDate": "1981",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Daryl Hall and John Oates were a Philadelphia duo who mixed pop and rock with soul music. Private Eyes was one of their most successful albums, with the number-one hits \"Private Eyes\" and \"I Can't Go for That (No Can Do)\". The second song topped the R&B chart too, rare for a white act at the time."
+  },
+  {
     "id": "miki-matsubara-pocket-park",
     "title": "Pocket Park",
     "artist": "Miki Matsubara",
@@ -6137,6 +6327,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Miki Matsubara was still a teenager when she released her debut single \"Mayonaka no Door (Stay with Me),\" a song about longing for a lost love. Pocket Park, her first album, built on its success. Four decades later, the song went viral on TikTok and topped Spotify's global viral chart, though Matsubara had died of cancer in 2004."
+  },
+  {
+    "id": "diana-ross-diana",
+    "title": "Diana",
+    "artist": "Diana Ross",
+    "releaseDate": "1980",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Diana Ross had led the Supremes before going solo. For Diana she worked with Nile Rodgers and Bernard Edwards of Chic, whose funky disco grooves gave her a fresh sound. \"Upside Down\" went to number one in the US, and \"I'm Coming Out\" became a gay pride anthem. Ross remixed the album herself, which annoyed Chic."
   },
   {
     "id": "michael-jackson-off-the-wall",
@@ -6389,6 +6589,26 @@ window.DJ_ALBUMS = [
     "history": "After a panic attack on a plane in 1964, Brian Wilson stopped touring with the Beach Boys and stayed home to write. Inspired by the Beatles' Rubber Soul, he set out to make an album with no filler. With lyricist Tony Asher and top session players known as the Wrecking Crew, he wrote songs about growing up and losing innocence. The album even ends with the sounds of his dogs and a passing train. Paul McCartney called \"God Only Knows\" his favorite song."
   },
   {
+    "id": "the-mamas-and-the-papas-if-you-can-believe-your-eyes-and-ears",
+    "title": "If You Can Believe Your Eyes and Ears",
+    "artist": "The Mamas & the Papas",
+    "releaseDate": "1966",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Mamas & the Papas were a vocal group of John Phillips, Michelle Phillips, Denny Doherty and Cass Elliot. Their debut includes \"California Dreamin'\" and \"Monday, Monday\", which topped the US chart. Their rich harmonies made them stars of the mid-60s folk-pop scene."
+  },
+  {
+    "id": "the-monkees-the-monkees",
+    "title": "The Monkees",
+    "artist": "The Monkees",
+    "releaseDate": "1966",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Monkees were a band put together for a TV comedy show about a young rock group. Their first album, with songs by writers like Tommy Boyce and Bobby Hart, includes \"Last Train to Clarksville\". It topped the US chart for many weeks, and the band later fought to play their own instruments."
+  },
+  {
     "id": "petula-clark-downtown",
     "title": "Downtown",
     "artist": "Petula Clark",
@@ -6399,6 +6619,16 @@ window.DJ_ALBUMS = [
     "history": "Petula Clark was a British child star who became a pop singer in France and Britain. Songwriter Tony Hatch wrote \"Downtown\" after his first visit to New York. It became a number one hit in the US, making her the first British woman of the rock era to top the American charts."
   },
   {
+    "id": "the-shangri-las-leader-of-the-pack",
+    "title": "Leader of the Pack",
+    "artist": "The Shangri-Las",
+    "releaseDate": "1965",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Shangri-Las were a girl group from Queens, New York, of two sets of sisters. Their producer, Shadow Morton, made dramatic songs full of sound effects. The title song, about a girl whose motorbike-riding boyfriend dies in a crash, topped the charts. Their tough, tragic style influenced punk bands."
+  },
+  {
     "id": "the-supremes-where-did-our-love-go",
     "title": "Where Did Our Love Go",
     "artist": "The Supremes",
@@ -6407,6 +6637,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Supremes were three young women from Detroit's Brewster housing projects, led by Diana Ross. They were called the \"no-hit Supremes\" at Motown before the songwriting team Holland–Dozier–Holland gave them \"Where Did Our Love Go,\" first offered to the Marvelettes. It began a run of five consecutive number one hits."
+  },
+  {
+    "id": "the-ronettes-presenting-the-fabulous-ronettes-featuring-veronica",
+    "title": "Presenting the Fabulous Ronettes Featuring Veronica",
+    "artist": "The Ronettes",
+    "releaseDate": "1964",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Ronettes were a New York girl group led by Veronica Bennett, later Ronnie Spector. This album collects singles made with producer Phil Spector, using his \"Wall of Sound\" of many instruments recorded together. \"Be My Baby\", with its famous drum intro, is one of the most loved pop songs of the 1960s."
   },
   {
     "id": "clipse-let-god-sort-em-out",
