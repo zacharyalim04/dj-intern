@@ -21879,6 +21879,16 @@ window.DJ_ALBUMS = [
     "history": "Dan Deacon is an American composer and electronic musician from Baltimore, famous for leading crowd games and dance contests at his shows. Bromst mixes noisy, joyful electronic music with live drums, xylophones and choirs. It is a dense, euphoric record that builds and repeats like minimalist classical music."
   },
   {
+    "id": "shackleton-three-eps",
+    "title": "Three EPs",
+    "artist": "Shackleton",
+    "releaseDate": "2009",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Shackleton is Sam Shackleton, an English producer who co-founded the label Skull Disco. Three EPs, released by the German label Perlon, mixes dubstep with dark, rolling percussion inspired by African and Middle Eastern music and eerie vocal samples. It was named one of the best albums of 2009 by many critics."
+  },
+  {
     "id": "deadmau5-random-album-title",
     "title": "Random Album Title",
     "artist": "deadmau5",
@@ -23019,6 +23029,16 @@ window.DJ_ALBUMS = [
     "history": "Coldcut are an English duo of Matt Black and Jonathan More who pioneered sampling and remix culture in the 1980s and founded the record label Ninja Tune. Let Us Play! mixes breakbeats, hip-hop, jazz samples and spoken word, and came with software for mixing video on a computer."
   },
   {
+    "id": "plaid-not-for-threes",
+    "title": "Not for Threes",
+    "artist": "Plaid",
+    "releaseDate": "1997",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Plaid are an English duo of Andy Turner and Ed Handley who were members of The Black Dog. Not for Threes, their first album for the Warp label, mixes playful melodies with complex, glitchy rhythms. Björk sings on \"Lilith\", and the album is a favorite of fans of intelligent dance music."
+  },
+  {
     "id": "aphex-twin-richard-d-james-album",
     "title": "Richard D. James Album",
     "artist": "Aphex Twin",
@@ -23237,6 +23257,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "BT is Brian Transeau, an American producer from Maryland who trained in classical music. His debut Ima mixes trance, ambient and breakbeats with long, emotional builds. Tracks like \"Loving You More\", sung by Vincent Covello, became hits in the UK, and the album helped shape progressive trance."
+  },
+  {
+    "id": "mouse-on-mars-iaora-tahiti",
+    "title": "Iaora Tahiti",
+    "artist": "Mouse on Mars",
+    "releaseDate": "1995",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Mouse on Mars are a German duo from Cologne and Düsseldorf, Jan St. Werner and Andi Toma. Their debut Iaora Tahiti mixes ambient sounds, dub, krautrock and playful, bubbly electronic textures. It helped launch the German experimental electronic scene of the 1990s."
+  },
+  {
+    "id": "oval-94diskont",
+    "title": "94diskont",
+    "artist": "Oval",
+    "releaseDate": "1995",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Oval is the project of Markus Popp, a German musician from Berlin. To make 94diskont he scratched and painted on CDs so that they skipped and glitched, then turned the sounds into soft, shimmering pieces. It became a key album of glitch music, a style built from digital errors."
   },
   {
     "id": "massive-attack-protection",
@@ -23989,6 +24029,46 @@ window.DJ_ALBUMS = [
     "history": "Isao Tomita was a Japanese composer who turned piano pieces by Claude Debussy into lush synthesizer arrangements using a Moog. He spent months programming sounds that imitated whistles, bells and voices. Snowflakes Are Dancing was nominated for four Grammy Awards and became a bestseller in the United States."
   },
   {
+    "id": "tonto-s-expanding-head-band-zero-time",
+    "title": "Zero Time",
+    "artist": "Tonto's Expanding Head Band",
+    "releaseDate": "1971",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Tonto's Expanding Head Band was a duo of Malcolm Cecil and Robert Margouleff, who built TONTO, one of the largest synthesizers in the world. Zero Time is a warm, spacey album made entirely on it. Stevie Wonder heard it and hired them to work on his classic albums Talking Book and Innervisions."
+  },
+  {
+    "id": "bruce-haack-the-electric-lucifer",
+    "title": "The Electric Lucifer",
+    "artist": "Bruce Haack",
+    "releaseDate": "1970",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Bruce Haack was a Canadian electronic music pioneer who made children's records and built his own instruments. The Electric Lucifer, released by Columbia, is a psychedelic concept album about a battle between heaven and hell, with vocoder voices and homemade synthesizers. It is now seen as far ahead of its time."
+  },
+  {
+    "id": "white-noise-an-electric-storm",
+    "title": "An Electric Storm",
+    "artist": "White Noise",
+    "releaseDate": "1969",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "White Noise was a project of American musician David Vorhaus with Delia Derbyshire and Brian Hodgson of the BBC Radiophonic Workshop, who created the Doctor Who theme sound. An Electric Storm was built from cut-up tape loops and early synthesizers, mixing psychedelic pop with spooky sound collage. It became a cult classic."
+  },
+  {
+    "id": "terry-riley-a-rainbow-in-curved-air",
+    "title": "A Rainbow in Curved Air",
+    "artist": "Terry Riley",
+    "releaseDate": "1969",
+    "genre": "Electronic",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Terry Riley is an American composer from California and a pioneer of minimalism. On A Rainbow in Curved Air he plays electric organ and other instruments with tape-delay loops, building shimmering, repeating patterns. It influenced The Who's \"Baba O'Riley\", partly named after him, and many electronic musicians."
+  },
+  {
     "id": "wendy-carlos-switched-on-bach",
     "title": "Switched-On Bach",
     "artist": "Wendy Carlos",
@@ -23999,6 +24079,16 @@ window.DJ_ALBUMS = [
     "history": "Wendy Carlos recorded pieces by Johann Sebastian Bach on a Moog synthesizer, building each part one note at a time on tape. At the time, few people had heard a synthesizer. The album became one of the first classical records to sell a million copies, won three Grammys and made the Moog famous around the world."
   },
   {
+    "id": "morton-subotnick-silver-apples-of-the-moon",
+    "title": "Silver Apples of the Moon",
+    "artist": "Morton Subotnick",
+    "releaseDate": "1967",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Morton Subotnick is an American composer who helped develop the Buchla synthesizer in California. Silver Apples of the Moon was the first piece of electronic music commissioned especially for a record, by the Nonesuch label. Its bubbling, rhythmic sounds surprised listeners and it sold well for an experimental work."
+  },
+  {
     "id": "perrey-and-kingsley-the-in-sound-from-way-out",
     "title": "The In Sound from Way Out!",
     "artist": "Perrey and Kingsley",
@@ -24007,6 +24097,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Jean-Jacques Perrey and Gershon Kingsley made this album by cutting and splicing tape loops and early electronic sounds into playful, catchy tunes. It was one of the first pop records to use electronic music. Its tracks have been used in cartoons, commercials and TV shows, and the Beastie Boys borrowed its title for an album."
+  },
+  {
+    "id": "raymond-scott-soothing-sounds-for-baby",
+    "title": "Soothing Sounds for Baby",
+    "artist": "Raymond Scott",
+    "releaseDate": "1964",
+    "genre": "Electronic",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Raymond Scott was an American composer whose jazz tunes were used in many Looney Tunes cartoons, and an inventor of early electronic instruments. Soothing Sounds for Baby is a series of gentle, repetitive electronic pieces made to calm infants. It is now seen as an early example of ambient and minimal electronic music."
   },
   {
     "id": "cigarettes-after-sex-x-s",
