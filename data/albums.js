@@ -24879,6 +24879,26 @@ window.DJ_ALBUMS = [
     "history": "The Mahavishnu Orchestra was a jazz fusion band led by English guitarist John McLaughlin. Visions of the Emerald Beyond was made by a new lineup including violinist Jean-Luc Ponty, drummer Narada Michael Walden and a string section. It mixes fusion with funk and Indian-influenced spiritual themes."
   },
   {
+    "id": "miles-davis-agharta",
+    "title": "Agharta",
+    "artist": "Miles Davis",
+    "releaseDate": "1975",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter who led jazz into electric fusion. Agharta was recorded live in Osaka, Japan, during an afternoon concert in 1975. It features two guitarists, Pete Cosey and Reggie Lucas, playing loud, distorted funk-rock jams, and was one of his last recordings before a long break from music."
+  },
+  {
+    "id": "wayne-shorter-native-dancer",
+    "title": "Native Dancer",
+    "artist": "Wayne Shorter",
+    "releaseDate": "1975",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Wayne Shorter was an American saxophonist and composer from Newark, New Jersey. Native Dancer was made with Brazilian singer and songwriter Milton Nascimento and mixes jazz with Brazilian music. Herbie Hancock also plays on it, and it includes \"Ponta de Areia\" and \"Beauty and the Beast\"."
+  },
+  {
     "id": "idris-muhammad-promise-of-the-sun",
     "title": "Promise of the Sun",
     "artist": "Idris Muhammad",
@@ -24987,6 +25007,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "John Coltrane was an American saxophonist from North Carolina who explored free and spiritual jazz near the end of his life. Interstellar Space is a set of duets with drummer Rashied Ali, recorded in 1967 and released years after his death. Each track is named after a planet, like \"Mars\" and \"Jupiter\"."
+  },
+  {
+    "id": "herbie-hancock-thrust",
+    "title": "Thrust",
+    "artist": "Herbie Hancock",
+    "releaseDate": "1974",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Herbie Hancock is an American jazz pianist from Chicago who mixed jazz with funk and electronic music. Thrust followed his huge album Head Hunters and kept its funky groove with the Headhunters band. It features drummer Mike Clark and includes \"Actual Proof\" and \"Butterfly\"."
   },
   {
     "id": "herbie-hancock-head-hunters",
@@ -25197,6 +25227,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Keith Jarrett is an American pianist from Allentown, Pennsylvania. Facing You was his first solo piano album and his first for the German label ECM, recorded in Oslo in a single day. Its flowing, improvised pieces mix jazz, folk and gospel and led to his famous solo concerts."
+  },
+  {
+    "id": "charles-mingus-let-my-children-hear-music",
+    "title": "Let My Children Hear Music",
+    "artist": "Charles Mingus",
+    "releaseDate": "1972",
+    "genre": "Jazz",
+    "popularity": "underground",
+    "addedOn": "2026-12-04",
+    "history": "Charles Mingus was an American jazz bassist and composer from Arizona, raised in Los Angeles. Let My Children Hear Music features his compositions arranged for a large orchestra. Mingus considered it one of his best albums, and it includes \"The Shoes of the Fisherman's Wife Are Some Jive Ass Slippers\"."
   },
   {
     "id": "alice-coltrane-journey-in-satchidananda",
@@ -25739,6 +25779,16 @@ window.DJ_ALBUMS = [
     "history": "Thelonious Monk was an American jazz pianist and composer from North Carolina, raised in New York. Underground was made with his quartet, including saxophonist Charlie Rouse. Its cover, showing Monk as a French resistance fighter with a machine gun, won a Grammy, and it includes \"Ugly Beauty\"."
   },
   {
+    "id": "miles-davis-miles-in-the-sky",
+    "title": "Miles in the Sky",
+    "artist": "Miles Davis",
+    "releaseDate": "1968",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter and bandleader from Illinois. Miles in the Sky was the first album where his quintet used electric instruments, with Herbie Hancock on electric piano. Guitarist George Benson plays on one track, and the album points toward the electric jazz fusion Davis soon created."
+  },
+  {
     "id": "miles-davis-miles-smiles",
     "title": "Miles Smiles",
     "artist": "Miles Davis",
@@ -25979,6 +26029,16 @@ window.DJ_ALBUMS = [
     "history": "John Coltrane was an American saxophonist from North Carolina. Meditations is a spiritual suite that builds on his album A Love Supreme but in a much freer, more intense style. It adds a second saxophonist, Pharoah Sanders, and a second drummer, Rashied Ali, to his quartet."
   },
   {
+    "id": "sonny-rollins-alfie",
+    "title": "Alfie",
+    "artist": "Sonny Rollins",
+    "releaseDate": "1966",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Sonny Rollins is an American tenor saxophonist from New York City. Alfie is the soundtrack to the British film of the same name starring Michael Caine, arranged by Oliver Nelson for a big band. It includes the main theme and \"He's Younger Than You Are\"."
+  },
+  {
     "id": "herbie-hancock-maiden-voyage",
     "title": "Maiden Voyage",
     "artist": "Herbie Hancock",
@@ -26187,6 +26247,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Wes Montgomery was an American jazz guitarist from Indianapolis, famous for playing with his thumb and using octaves. Smokin' at the Half Note was recorded partly live at the Half Note club in New York with the Wynton Kelly Trio. Guitarists like Pat Metheny have called it one of the greatest jazz guitar albums."
+  },
+  {
+    "id": "thelonious-monk-solo-monk",
+    "title": "Solo Monk",
+    "artist": "Thelonious Monk",
+    "releaseDate": "1965",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Thelonious Monk was an American jazz pianist and composer from North Carolina, raised in New York. Solo Monk is an album of solo piano performances mixing his own tunes with old standards. It shows his love of stride piano and includes \"Ruby, My Dear\" and \"Dinah\"."
   },
   {
     "id": "stan-getz-and-joao-gilberto-getz-gilberto",
@@ -26587,6 +26657,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Dexter Gordon was an American tenor saxophonist from Los Angeles who moved to Europe in the 1960s. Our Man in Paris was recorded in Paris for Blue Note with pianist Bud Powell and plays bebop standards like \"A Night in Tunisia\" and \"Scrapple from the Apple\". It shows his big, warm and witty playing."
+  },
+  {
+    "id": "john-coltrane-impressions",
+    "title": "Impressions",
+    "artist": "John Coltrane",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina. Impressions includes live recordings from the Village Vanguard in New York with Eric Dolphy and his classic quartet. Its title track is a fast, intense jam based on the same chords as Miles Davis's \"So What\"."
+  },
+  {
+    "id": "thelonious-monk-criss-cross",
+    "title": "Criss-Cross",
+    "artist": "Thelonious Monk",
+    "releaseDate": "1963",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Thelonious Monk was an American jazz pianist and composer known for his odd, angular melodies. Criss-Cross was recorded with his quartet featuring saxophonist Charlie Rouse for Columbia Records. It includes new versions of his older tunes, such as \"Hackensack\", \"Rhythm-a-Ning\" and \"Eronel\"."
   },
   {
     "id": "bill-evans-trio-waltz-for-debby",
@@ -27037,6 +27127,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Cannonball Adderley was an American alto saxophonist from Tampa, Florida. Know What I Mean? was recorded with pianist Bill Evans and the Modern Jazz Quartet's rhythm section of Percy Heath and Connie Kay. It includes \"Waltz for Debby\", a gentle tune Evans wrote for his niece."
+  },
+  {
+    "id": "john-coltrane-ole-coltrane",
+    "title": "Olé Coltrane",
+    "artist": "John Coltrane",
+    "releaseDate": "1961",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina. Olé Coltrane was his last album for Atlantic Records and has Spanish and Middle Eastern influences. Its long title track features two bassists and guests Freddie Hubbard and Eric Dolphy, who is credited under a fake name for contract reasons."
   },
   {
     "id": "miles-davis-sketches-of-spain",
@@ -27519,6 +27619,16 @@ window.DJ_ALBUMS = [
     "history": "Jimmy Smith was an American jazz organist from Pennsylvania who made the Hammond B-3 organ popular in jazz. The Sermon! was recorded for Blue Note with musicians including Lee Morgan, Art Blakey and Kenny Burrell. Its title track is a long, slow blues jam that lasts about twenty minutes."
   },
   {
+    "id": "miles-davis-workin-with-the-miles-davis-quintet",
+    "title": "Workin' with the Miles Davis Quintet",
+    "artist": "Miles Davis",
+    "releaseDate": "1959",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter from Illinois. Workin' is one of four albums recorded by his first great quintet, with John Coltrane, Red Garland, Paul Chambers and Philly Joe Jones, in two sessions for Prestige in 1956. It includes a gentle version of \"It Never Entered My Mind\"."
+  },
+  {
     "id": "art-blakey-and-the-jazz-messengers-moanin",
     "title": "Moanin'",
     "artist": "Art Blakey and the Jazz Messengers",
@@ -27667,6 +27777,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sonny Rollins is an American tenor saxophonist from New York City. Freedom Suite was recorded as a trio with bassist Oscar Pettiford and drummer Max Roach. Its long title piece was a statement about the lack of freedom for Black Americans, and was one of the first political jazz albums."
+  },
+  {
+    "id": "john-coltrane-soultrane",
+    "title": "Soultrane",
+    "artist": "John Coltrane",
+    "releaseDate": "1958",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "John Coltrane was an American saxophonist from North Carolina. Soultrane was recorded for Prestige with pianist Red Garland, bassist Paul Chambers and drummer Art Taylor. It shows his \"sheets of sound\" style, playing many fast notes in a row, and includes \"Russian Lullaby\" and \"I Want to Talk About You\"."
   },
   {
     "id": "the-miles-davis-quintet-round-about-midnight",
@@ -27837,6 +27957,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Miles Davis was an American trumpeter from Illinois. Cookin' was one of four albums his first great quintet, with John Coltrane, Red Garland, Paul Chambers and Philly Joe Jones, recorded in two marathon sessions for Prestige. It opens with a gentle, muted version of \"My Funny Valentine\"."
+  },
+  {
+    "id": "miles-davis-bags-groove",
+    "title": "Bags' Groove",
+    "artist": "Miles Davis",
+    "releaseDate": "1957",
+    "genre": "Jazz",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Miles Davis was an American trumpeter from Illinois. Bags' Groove was recorded in 1954 with vibraphonist Milt Jackson, pianist Thelonious Monk and saxophonist Sonny Rollins. Its title track, named after Jackson's nickname, became a jazz standard, and the album also includes Rollins's tunes \"Oleo\" and \"Airegin\"."
   },
   {
     "id": "ella-fitzgerald-and-louis-armstrong-ella-and-louis",
