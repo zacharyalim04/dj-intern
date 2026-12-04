@@ -21526,7 +21526,7 @@ window.DJ_ALBUMS = [
     "genre": "R&B / Soul",
     "popularity": "hit",
     "addedOn": "2026-12-04",
-    "history": "702 were an American R&B vocal group from Las Vegas, named after the city's area code. Their second album includes \"Where My Girls At?\", written and produced by Missy Elliott, which became their biggest hit. The album mixes catchy R&B with hip-hop beats."
+    "history": "702 were an American R&B vocal group from Las Vegas, named after the city's area code. Their second album includes \"Where My Girls At?\", written by Missy Elliott, which became their biggest hit. The album mixes catchy R&B with hip-hop beats."
   },
   {
     "id": "dave-hollister-ghetto-hymns",
