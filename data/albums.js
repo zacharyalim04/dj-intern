@@ -33919,6 +33919,16 @@ window.DJ_ALBUMS = [
     "history": "The National are an American indie rock band from Cincinnati, Ohio, now based in Brooklyn, with singer Matt Berninger. Trouble Will Find Me is a gentle, sad album about anxiety and growing older. It includes \"Demons\" and \"I Need My Girl\" and reached the top three in America."
   },
   {
+    "id": "my-bloody-valentine-m-b-v",
+    "title": "m b v",
+    "artist": "My Bloody Valentine",
+    "releaseDate": "2013",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "My Bloody Valentine are an Irish-English band led by Kevin Shields, pioneers of the shoegaze style. m b v was released suddenly on their website twenty-two years after their classic Loveless. Its layered, warped guitar sounds continue Loveless's style, and its last songs move toward drum and bass rhythms."
+  },
+  {
     "id": "mac-demarco-2",
     "title": "2",
     "artist": "Mac DeMarco",
@@ -34197,6 +34207,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Radiohead are an English rock band from Abingdon, Oxfordshire, led by Thom Yorke. The King of Limbs, their eighth album, is built on looped, layered rhythms and electronic textures. It was released first as a download from their own website, and includes \"Lotus Flower\", whose video shows Yorke's strange, energetic dancing."
+  },
+  {
+    "id": "arctic-monkeys-suck-it-and-see",
+    "title": "Suck It and See",
+    "artist": "Arctic Monkeys",
+    "releaseDate": "2011",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Arctic Monkeys are an English rock band from Sheffield led by Alex Turner. Suck It and See, their fourth album, has a lighter, jangly sound with romantic, witty lyrics. It was recorded in Los Angeles and includes \"Don't Sit Down 'Cause I've Moved Your Chair\" and \"Reckless Serenade\"."
   },
   {
     "id": "women-public-strain",
@@ -35359,6 +35379,16 @@ window.DJ_ALBUMS = [
     "history": "Wilco are an American rock band from Chicago led by Jeff Tweedy. A Ghost Is Born mixes quiet, fragile songs with long, noisy guitar jams and krautrock-style grooves, including the long \"Spiders (Kidsmoke)\". It won two Grammy Awards and was recorded during a hard time for Tweedy."
   },
   {
+    "id": "the-libertines-the-libertines",
+    "title": "The Libertines",
+    "artist": "The Libertines",
+    "releaseDate": "2004",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Libertines are an English rock band from London led by Carl Barât and Pete Doherty. Their second album was made during Doherty's battles with drug addiction and his split with the band. It includes \"Can't Stand Me Now\", about the pair's broken friendship, and reached number one in the UK."
+  },
+  {
     "id": "sun-kil-moon-ghosts-of-the-great-highway",
     "title": "Ghosts of the Great Highway",
     "artist": "Sun Kil Moon",
@@ -35667,6 +35697,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Sonic Youth were an American rock band from New York City led by Thurston Moore and Kim Gordon. Murray Street, named after the street where their studio was located near the World Trade Center, has a calmer, more melodic sound. It was the first album where Jim O'Rourke was an official member."
+  },
+  {
+    "id": "doves-the-last-broadcast",
+    "title": "The Last Broadcast",
+    "artist": "Doves",
+    "releaseDate": "2002",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Doves are an English rock band from Manchester made up of Jimi Goodwin and twin brothers Jez and Andy Williams. The Last Broadcast is a big, atmospheric album with layered guitars and choirs. It reached number one in the UK and includes \"There Goes the Fear\" and \"Pounding\"."
   },
   {
     "id": "the-microphones-the-glow-pt-2",
@@ -36259,6 +36299,16 @@ window.DJ_ALBUMS = [
     "history": "Belle and Sebastian are a Scottish indie pop band from Glasgow led by Stuart Murdoch. The Boy with the Arab Strap, their third album, shares more songwriting and singing among the band members. Its gentle, literary pop songs include the title track and \"Is It Wicked Not to Care?\"."
   },
   {
+    "id": "garbage-version-2-0",
+    "title": "Version 2.0",
+    "artist": "Garbage",
+    "releaseDate": "1998",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Garbage are a rock band formed in Madison, Wisconsin, with Scottish singer Shirley Manson and producer Butch Vig. Version 2.0 mixes rock guitars with electronic beats and samples. It includes \"Push\" and \"Special\" and was nominated for a Grammy for Album of the Year."
+  },
+  {
     "id": "modest-mouse-the-lonesome-crowded-west",
     "title": "The Lonesome Crowded West",
     "artist": "Modest Mouse",
@@ -36467,6 +36517,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pavement were an American indie rock band from Stockton, California, led by Stephen Malkmus, and one of the defining bands of 1990s indie rock. Brighten the Corners is calmer and more polished than their early records, with witty, laid-back songs like \"Stereo\" and \"Shady Lane\". Fans praise its relaxed charm."
+  },
+  {
+    "id": "primal-scream-vanishing-point",
+    "title": "Vanishing Point",
+    "artist": "Primal Scream",
+    "releaseDate": "1997",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Primal Scream are a Scottish rock band from Glasgow led by Bobby Gillespie. Vanishing Point was inspired by the 1971 road movie of the same name and mixes dub, rock and electronic music. It includes \"Kowalski\" and \"Burning Wheel\" and was the first album with bassist Mani of the Stone Roses."
   },
   {
     "id": "belle-and-sebastian-if-you-re-feeling-sinister",
@@ -36689,6 +36749,26 @@ window.DJ_ALBUMS = [
     "history": "R.E.M. were an American rock band from Athens, Georgia. New Adventures in Hi-Fi was partly recorded during soundchecks and on stage during their 1995 world tour. It was the last album with drummer Bill Berry and includes \"E-Bow the Letter\" with Patti Smith and \"Electrolite\"."
   },
   {
+    "id": "manic-street-preachers-everything-must-go",
+    "title": "Everything Must Go",
+    "artist": "Manic Street Preachers",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Manic Street Preachers are a Welsh rock band from Blackwood. Everything Must Go was their first album after the disappearance of guitarist and lyricist Richey Edwards, though it uses some of his lyrics. Its big, anthemic sound made them stars, and it includes \"A Design for Life\"."
+  },
+  {
+    "id": "suede-coming-up",
+    "title": "Coming Up",
+    "artist": "Suede",
+    "releaseDate": "1996",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "Suede are an English rock band from London led by singer Brett Anderson. Coming Up was their first album after guitarist Bernard Butler left, with teenage guitarist Richard Oakes taking his place. It is bright and catchy, includes \"Trash\" and \"Beautiful Ones\", and reached number one in the UK."
+  },
+  {
     "id": "pulp-different-class",
     "title": "Different Class",
     "artist": "Pulp",
@@ -36837,6 +36917,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pavement were an American indie rock band from Stockton, California, led by Stephen Malkmus. Wowee Zowee, their third album, is a long, messy and adventurous record that jumps between punk, country and odd ballads. It confused some fans at first but later became a favorite, with songs like \"Grounded\" and \"Rattled by the Rush\"."
+  },
+  {
+    "id": "the-verve-a-northern-soul",
+    "title": "A Northern Soul",
+    "artist": "The Verve",
+    "releaseDate": "1995",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Verve were an English rock band from Wigan led by singer Richard Ashcroft. A Northern Soul, their second album, was made during a stressful time, and the band briefly broke up soon after its release. It includes \"History\" and \"On Your Own\", and its sweeping guitar sound pointed to their later success."
   },
   {
     "id": "built-to-spill-there-s-nothing-wrong-with-love",
@@ -37359,6 +37449,26 @@ window.DJ_ALBUMS = [
     "history": "Lilys were an American indie rock band led by Kurt Heasley, with a changing lineup over many years. In the Presence of Nothing was their debut album and is a loud, dreamy shoegaze record strongly inspired by My Bloody Valentine. Heasley later changed styles completely to 1960s-style pop, but this album stays a shoegaze favorite."
   },
   {
+    "id": "the-cure-wish",
+    "title": "Wish",
+    "artist": "The Cure",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Cure are an English rock band from Crawley, West Sussex, led by Robert Smith. Wish mixes dreamy, layered guitar songs with bright pop. It includes \"Friday I'm in Love\" and \"High\" and was their highest-charting album, reaching number one in the UK and number two in America."
+  },
+  {
+    "id": "ride-going-blank-again",
+    "title": "Going Blank Again",
+    "artist": "Ride",
+    "releaseDate": "1992",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "Ride are an English rock band from Oxford, one of the main shoegaze bands. Going Blank Again, their second album, has a brighter, more psychedelic sound than their debut. It opens with \"Leave Them All Behind\", an eight-minute song that reached the UK top ten, and includes \"Twisterella\"."
+  },
+  {
     "id": "my-bloody-valentine-loveless",
     "title": "Loveless",
     "artist": "My Bloody Valentine",
@@ -37779,6 +37889,16 @@ window.DJ_ALBUMS = [
     "history": "Pixies were an American alternative rock band from Boston led by Black Francis with bassist Kim Deal. Come On Pilgrim was their first release, a short mini-album made from their early demo tape. It includes \"Caribou\" and \"Vamos\", with lyrics mixing English and Spanish."
   },
   {
+    "id": "the-jesus-and-mary-chain-darklands",
+    "title": "Darklands",
+    "artist": "The Jesus and Mary Chain",
+    "releaseDate": "1987",
+    "genre": "Indie / Alternative",
+    "popularity": "cult",
+    "addedOn": "2026-12-04",
+    "history": "The Jesus and Mary Chain are a Scottish rock band from East Kilbride led by brothers Jim and William Reid. Darklands dropped most of the screeching feedback of their debut in favor of gentler, darker pop songs. It includes \"April Skies\", their biggest UK hit, and \"Happy When It Rains\"."
+  },
+  {
     "id": "the-smiths-the-queen-is-dead",
     "title": "The Queen Is Dead",
     "artist": "The Smiths",
@@ -37847,6 +37967,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Smiths were an English band from Manchester led by singer Morrissey and guitarist Johnny Marr. Meat Is Murder was their second album and their only one to reach number one in Britain. It mixes jangly guitars with angrier, more political songs, including \"How Soon Is Now?\" on some editions and the anti-meat title track."
+  },
+  {
+    "id": "the-cure-the-head-on-the-door",
+    "title": "The Head on the Door",
+    "artist": "The Cure",
+    "releaseDate": "1985",
+    "genre": "Indie / Alternative",
+    "popularity": "hit",
+    "addedOn": "2026-12-04",
+    "history": "The Cure are an English rock band led by singer and guitarist Robert Smith. The Head on the Door is more colorful and varied than their earlier gloomy albums, mixing pop, flamenco guitar and new wave. It includes \"In Between Days\" and \"Close to Me\" and helped make them popular in America."
   },
   {
     "id": "cocteau-twins-treasure",
