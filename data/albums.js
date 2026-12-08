@@ -8259,6 +8259,26 @@ window.DJ_ALBUMS = [
     "history": "Kylie Minogue is an Australian pop singer and one of the best-selling female artists of all time. Tension has catchy, club-ready dance-pop. It includes \"Padam Padam\", which became a viral hit and won a Grammy Award, her first in nearly twenty years."
   },
   {
+    "id": "jimin-face",
+    "title": "Face",
+    "artist": "Jimin",
+    "releaseDate": "2023",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Jimin is a South Korean singer and dancer from Busan, a member of BTS. Face is his first solo album and includes the single Like Crazy. Its songs about love, longing and self-discovery mix R&B, pop and dance, and it debuted at number one on the Billboard 200."
+  },
+  {
+    "id": "jungkook-golden",
+    "title": "Golden",
+    "artist": "Jungkook",
+    "releaseDate": "2023",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Jungkook is a South Korean singer and songwriter from Busan, the youngest member of BTS. Golden is his first solo album and features the single Seven, featuring Latto. The album mixes pop, R&B and dance music and became one of the most successful solo albums of 2023."
+  },
+  {
     "id": "taylor-swift-midnights",
     "title": "Midnights",
     "artist": "Taylor Swift",
@@ -8377,6 +8397,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Hikaru Utada is one of the best-selling artists in Japanese history, famous since their 1999 debut First Love. Bad Mode, their eighth Japanese album, was co-produced with Floating Points and A. G. Cook. It is bilingual, mixing Japanese and English, and has a cool, minimal sound influenced by UK club music and house."
+  },
+  {
+    "id": "blackpink-born-pink",
+    "title": "Born Pink",
+    "artist": "Blackpink",
+    "releaseDate": "2022",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-08",
+    "history": "Blackpink are a South Korean girl group from Seoul formed by YG Entertainment, with members Jisoo, Jennie, Rosé and Lisa. Born Pink is their second studio album and debuted at number one on the Billboard 200. It includes the single Shut Down, a bold track that showed the group's global reach."
+  },
+  {
+    "id": "rm-indigo",
+    "title": "Indigo",
+    "artist": "RM",
+    "releaseDate": "2022",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "RM is a South Korean rapper and songwriter from Seoul, the leader of BTS. Indigo is his first solo album and reflects on his youth, his interests in art and literature, and his search for identity. It features guest artists and mixes hip-hop with soft, personal pop."
   },
   {
     "id": "adele-30",
@@ -8577,6 +8617,16 @@ window.DJ_ALBUMS = [
     "popularity": "rising",
     "addedOn": "2026-12-08",
     "history": "Tones and I is an Australian singer and songwriter who started as a street busker in Byron Bay. Welcome to the Madhouse, her debut album, followed her worldwide hit \"Dance Monkey\". It mixes pop with electronic beats and personal lyrics about fame and anxiety."
+  },
+  {
+    "id": "iu-lilac",
+    "title": "Lilac",
+    "artist": "IU",
+    "releaseDate": "2021",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "IU is a South Korean singer and songwriter from Seoul, one of the most successful solo artists in the country. Lilac is her studio album and includes the title track Celebrity, a warm, relaxed song about how fame changes a person. The album was praised for its soft, mature sound."
   },
   {
     "id": "bree-runway-2000and4eva",
@@ -8787,6 +8837,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Miley Cyrus is an American singer and actor from Tennessee. Plastic Hearts turns to rock and 1980s glam, with guests including Billy Idol, Joan Jett and Dua Lipa. It includes the disco-rock single \"Midnight Sky\" and \"Prisoner\", her duet with Dua Lipa."
+  },
+  {
+    "id": "twice-eyes-wide-open",
+    "title": "Eyes Wide Open",
+    "artist": "Twice",
+    "releaseDate": "2020",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Twice are a South Korean girl group from Seoul formed by JYP Entertainment. Eyes Wide Open is a Korean album with bright, upbeat pop songs. Its title track I Can't Stop Me became a big hit in South Korea and Japan and showed the group's bold, colorful style."
   },
   {
     "id": "harry-styles-fine-line",
@@ -9189,6 +9249,26 @@ window.DJ_ALBUMS = [
     "history": "5 Seconds of Summer are an Australian pop-rock band from Sydney who first became famous by posting cover songs on YouTube. Youngblood, their third album, has a darker, more electronic sound. Its title track became their biggest hit, and the album reached number one in America and Australia."
   },
   {
+    "id": "bts-love-yourself-tear",
+    "title": "Love Yourself: Tear",
+    "artist": "BTS",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-08",
+    "history": "BTS are a South Korean boy band from Seoul, formed by Big Hit Entertainment. Love Yourself: Tear is part of their Love Yourself series, which explores self-love and growing up. It debuted at number one on the Billboard 200 and includes the single Fake Love, a dramatic hip-hop song about a relationship built on illusion."
+  },
+  {
+    "id": "namie-amuro-finally",
+    "title": "Finally",
+    "artist": "Namie Amuro",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Namie Amuro is a Japanese singer from Okinawa, one of the most successful female pop singers in Japan. Finally was released just before her retirement in 2018. It mixes dance-pop with emotional ballads and was a fitting farewell to a star who had been a major presence in Japanese pop since the 1990s."
+  },
+  {
     "id": "charli-xcx-pop-2",
     "title": "Pop 2",
     "artist": "Charli XCX",
@@ -9469,6 +9549,16 @@ window.DJ_ALBUMS = [
     "history": "Aurora is a Norwegian singer and songwriter from Bergen with a soft, ethereal voice. Her debut album mixes electronic pop with folk and dreamy, nature-inspired lyrics. It includes \"Runaway\", which later found a huge audience online, and \"Running with the Wolves\"."
   },
   {
+    "id": "bts-wings",
+    "title": "Wings",
+    "artist": "BTS",
+    "releaseDate": "2016",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-08",
+    "history": "BTS are a South Korean boy band from Seoul. Wings was released as part of a trilogy of albums about youth and temptation. It includes Blood Sweat and Tears, a song about falling into temptation, and became one of the group's breakthrough albums in South Korea and Japan."
+  },
+  {
     "id": "troye-sivan-blue-neighbourhood",
     "title": "Blue Neighbourhood",
     "artist": "Troye Sivan",
@@ -9647,6 +9737,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Florence + the Machine are an English band from London led by singer Florence Welch. How Big, How Blue, How Beautiful is a personal album about heartbreak, chaos and recovery, produced mostly by Markus Dravs. It includes \"Ship to Wreck\" and \"What Kind of Man\" and reached number one in the UK and America."
+  },
+  {
+    "id": "psy-psy-6-six-rules-part-1",
+    "title": "Psy 6 (Six Rules), Part 1",
+    "artist": "PSY",
+    "releaseDate": "2015",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "PSY is a South Korean singer and rapper from Seoul, famous worldwide for the song Gangnam Style. Psy 6 (Six Rules), Part 1 is his sixth album and includes the single Hangover, featuring Snoop Dogg. It mixes hip-hop, dance and pop and continued his playful, comedic style."
   },
   {
     "id": "charli-xcx-sucker",
@@ -9887,6 +9987,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Helene Fischer is a German singer born in Siberia who moved to Germany as a child and became the biggest star of Schlager, German pop music. Farbenspiel includes \"Atemlos durch die Nacht\", an upbeat dance-pop song that became a huge hit in Germany and a party anthem."
+  },
+  {
+    "id": "exo-xoxo",
+    "title": "XOXO",
+    "artist": "EXO",
+    "releaseDate": "2013",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "EXO are a South Korean boy band formed by SM Entertainment, split into Korean and Chinese units. XOXO was their debut album, released in both Korean and Chinese versions. Its songs mix dance pop with dramatic choreography and helped make EXO one of the biggest K-pop groups of the decade."
   },
   {
     "id": "ellie-goulding-halcyon",
@@ -10347,6 +10457,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Saturdays were a British-Irish girl group from London. Wordshaker, their second album, has bright, catchy electropop. It includes \"Ego\" and \"Forever Is Over\", and showed a slightly darker, more grown-up side of the group."
+  },
+  {
+    "id": "girls-generation-gee",
+    "title": "Gee",
+    "artist": "Girls' Generation",
+    "releaseDate": "2009",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-08",
+    "history": "Girls' Generation are a South Korean girl group from Seoul formed by SM Entertainment. Gee is their mini album, released in 2009, and its title track became one of the most successful K-pop songs of its era. The catchy song made the group famous across Asia and marked a turning point for K-pop girl groups."
   },
   {
     "id": "beyonce-i-am-sasha-fierce",
@@ -11477,6 +11597,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-08",
     "history": "Savage Garden were an Australian pop duo from Brisbane, Darren Hayes and Daniel Jones. Affirmation, their second and final album, has polished, emotional pop songs. It includes \"I Knew I Loved You\", which reached number one in America, and the title track."
+  },
+  {
+    "id": "hikaru-utada-first-love",
+    "title": "First Love",
+    "artist": "Hikaru Utada",
+    "releaseDate": "1999",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-08",
+    "history": "Hikaru Utada is a Japanese singer and songwriter from New York, raised partly in Tokyo. First Love was her debut album, written when she was still a teenager. It became one of the best-selling albums in Japanese history and includes the ballad First Love, a romantic and emotional song."
   },
   {
     "id": "cher-believe",
