@@ -619,6 +619,16 @@ window.DJ_ALBUMS = [
     "history": "Death were three brothers, David, Bobby and Dannis Hackney, who played fierce punk rock in Detroit in the early 1970s, before punk had a name. Record labels wanted them to change their name, and they refused, so their 1974 recordings sat unreleased. Decades later, record collectors and Bobby's own sons rediscovered the music, and Drag City released the recordings in 2009. The story was told in the documentary A Band Called Death."
   },
   {
+    "id": "the-temper-trap-conditions",
+    "title": "Conditions",
+    "artist": "The Temper Trap",
+    "releaseDate": "2009",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "The Temper Trap are an Australian rock band from Melbourne with singer Dougy Mandagi, known for his high falsetto. Conditions, their debut album, has soaring indie rock. It includes \"Sweet Disposition\", which became a worldwide hit after it was used in the film 500 Days of Summer."
+  },
+  {
     "id": "kings-of-leon-only-by-the-night",
     "title": "Only by the Night",
     "artist": "Kings of Leon",
@@ -979,6 +989,26 @@ window.DJ_ALBUMS = [
     "history": "Good Charlotte are an American pop-punk band from Waldorf, Maryland, led by twin brothers Joel and Benji Madden. The Young and the Hopeless was their breakthrough album. It includes \"Lifestyles of the Rich & the Famous\" and \"The Anthem\", about refusing to live an ordinary life."
   },
   {
+    "id": "the-vines-highly-evolved",
+    "title": "Highly Evolved",
+    "artist": "The Vines",
+    "releaseDate": "2002",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-08",
+    "history": "The Vines are an Australian rock band from Sydney led by singer Craig Nicholls. Highly Evolved, their debut album, mixes garage rock with Beatles-style melodies and grunge. It includes \"Get Free\", and its success made them part of the early-2000s garage rock revival."
+  },
+  {
+    "id": "silverchair-diorama",
+    "title": "Diorama",
+    "artist": "Silverchair",
+    "releaseDate": "2002",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Silverchair are an Australian rock band from Newcastle, New South Wales, who became famous as teenagers. Diorama, led by singer Daniel Johns, moved from grunge to grand, orchestral rock with strings arranged by Van Dyke Parks. It includes \"The Greatest View\" and won many ARIA Awards."
+  },
+  {
     "id": "the-white-stripes-white-blood-cells",
     "title": "White Blood Cells",
     "artist": "The White Stripes",
@@ -1257,6 +1287,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Pearl Jam are an American rock band from Seattle, led by singer Eddie Vedder. Yield is more relaxed and collaborative than earlier albums, with all band members writing songs. It includes \"Given to Fly\" and \"Do the Evolution\", whose music video was an animated film made with comic artist Todd McFarlane."
+  },
+  {
+    "id": "the-living-end-the-living-end",
+    "title": "The Living End",
+    "artist": "The Living End",
+    "releaseDate": "1998",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "The Living End are an Australian punk rock band from Melbourne, known for mixing punk with rockabilly and a double bass. Their debut album reached number one in Australia. It includes \"Prisoner of Society\" and \"All Torn Down\"."
   },
   {
     "id": "spiritualized-ladies-and-gentlemen-we-are-floating-in-space",
@@ -2559,6 +2599,16 @@ window.DJ_ALBUMS = [
     "history": "Bryan Adams is a Canadian rock singer and songwriter from Ontario. Into the Fire followed his huge album Reckless and has more serious lyrics about war, history and social problems. It includes \"Heat of the Night\" and \"Hearts on Fire\"."
   },
   {
+    "id": "icehouse-man-of-colours",
+    "title": "Man of Colours",
+    "artist": "Icehouse",
+    "releaseDate": "1987",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Icehouse are an Australian rock band from Sydney led by singer Iva Davies. Man of Colours was their most successful album, reaching number one in Australia. It includes \"Crazy\" and \"Electric Blue\", co-written with John Oates of Hall & Oates, which became a hit in America."
+  },
+  {
     "id": "bon-jovi-slippery-when-wet",
     "title": "Slippery When Wet",
     "artist": "Bon Jovi",
@@ -2607,6 +2657,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Steve Winwood is an English singer and multi-instrumentalist who played with the Spencer Davis Group, Traffic and Blind Faith. Back in the High Life was his comeback album. It includes \"Higher Love\", with backing vocals by Chaka Khan, which reached number one in America and won the Grammy Award for Record of the Year."
+  },
+  {
+    "id": "hunters-and-collectors-human-frailty",
+    "title": "Human Frailty",
+    "artist": "Hunters & Collectors",
+    "releaseDate": "1986",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-08",
+    "history": "Hunters & Collectors were an Australian rock band from Melbourne led by singer Mark Seymour. Human Frailty has powerful, emotional rock songs with horns. It includes \"Throw Your Arms Around Me\", a love song that became one of the most loved songs in Australian music."
   },
   {
     "id": "the-jesus-and-mary-chain-psychocandy",
@@ -2769,6 +2829,16 @@ window.DJ_ALBUMS = [
     "history": "Heart are an American rock band from Seattle led by sisters Ann and Nancy Wilson. Their self-titled 1985 album was a big comeback and their first to reach number one in America. It includes the power ballads \"What About Love\", \"Never\" and \"These Dreams\", which reached number one."
   },
   {
+    "id": "jimmy-barnes-for-the-working-class-man",
+    "title": "For the Working Class Man",
+    "artist": "Jimmy Barnes",
+    "releaseDate": "1985",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Jimmy Barnes is a Scottish-born Australian rock singer, famous for his raw, powerful voice as the singer of Cold Chisel. For the Working Class Man was a big solo success in Australia. Its title track, written by Jonathan Cain of Journey, became an anthem for ordinary workers."
+  },
+  {
     "id": "the-replacements-let-it-be",
     "title": "Let It Be",
     "artist": "The Replacements",
@@ -2909,6 +2979,16 @@ window.DJ_ALBUMS = [
     "history": "Glenn Frey was an American singer and guitarist from Detroit and a founder of the Eagles. The Allnighter, his second solo album, includes \"Smuggler's Blues\", which inspired an episode of the television series Miami Vice in which he also acted, and \"Sexy Girl\"."
   },
   {
+    "id": "inxs-the-swing",
+    "title": "The Swing",
+    "artist": "INXS",
+    "releaseDate": "1984",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "INXS were an Australian rock band from Sydney led by singer Michael Hutchence. The Swing mixed rock with funk and dance rhythms. It includes \"Original Sin\", produced by Nile Rodgers, which reached number one in Australia and helped launch their international success."
+  },
+  {
     "id": "the-police-synchronicity",
     "title": "Synchronicity",
     "artist": "The Police",
@@ -3037,6 +3117,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Minor Threat were an American hardcore punk band from Washington, D.C., led by singer Ian MacKaye. Out of Step, their only full album, was released on their own label, Dischord Records. Their songs about avoiding drugs and alcohol inspired the straight edge movement."
+  },
+  {
+    "id": "greg-kihn-band-kihnspiracy",
+    "title": "Kihnspiracy",
+    "artist": "Greg Kihn Band",
+    "releaseDate": "1983",
+    "genre": "Rock",
+    "popularity": "cult",
+    "addedOn": "2026-12-08",
+    "history": "The Greg Kihn Band were an American rock band from Berkeley, California, led by singer Greg Kihn. Kihnspiracy includes \"Jeopardy\", a new wave song with a famous music video set at a wedding, which became their biggest hit and was parodied by Weird Al Yankovic."
+  },
+  {
+    "id": "men-at-work-cargo",
+    "title": "Cargo",
+    "artist": "Men at Work",
+    "releaseDate": "1983",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Men at Work were an Australian rock band from Melbourne led by singer Colin Hay. Cargo followed their huge debut Business as Usual. It includes \"Overkill\", about sleepless nights and worry, and \"It's a Mistake\", about the fear of war, and it reached the top five in America."
   },
   {
     "id": "mission-of-burma-vs",
@@ -3207,6 +3307,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Misfits were an American punk band from Lodi, New Jersey, led by singer Glenn Danzig. Walk Among Us, their debut album, mixes fast punk with catchy 1950s-style melodies and lyrics inspired by horror and science-fiction films. It helped create the style called horror punk."
+  },
+  {
+    "id": "eddie-money-no-control",
+    "title": "No Control",
+    "artist": "Eddie Money",
+    "releaseDate": "1982",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Eddie Money was an American rock singer from Brooklyn, New York, who worked as a police trainee before turning to music. No Control mixes hard rock with pop hooks. It includes \"Think I'm in Love\" and \"Shakin'\", both popular on rock radio and MTV."
   },
   {
     "id": "journey-escape",
@@ -3697,6 +3807,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "The Cars were an American new wave band from Boston led by singer and songwriter Ric Ocasek. Panorama, their third album, is darker and more experimental than their first two. It includes \"Touch and Go\", with its unusual rhythm, and shows the band trying new sounds."
+  },
+  {
+    "id": "split-enz-true-colours",
+    "title": "True Colours",
+    "artist": "Split Enz",
+    "releaseDate": "1980",
+    "genre": "Rock",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Split Enz were a New Zealand rock band led by brothers Tim and Neil Finn, later of Crowded House. True Colours brought them international success with a catchy new wave sound. It includes \"I Got You\", written by Neil Finn, which reached number one in Australia and New Zealand."
   },
   {
     "id": "the-clash-london-calling",
