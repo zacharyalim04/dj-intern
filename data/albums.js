@@ -60989,6 +60989,26 @@ window.DJ_ALBUMS = [
     "history": "Ximena Sariñana is a Mexican singer, songwriter and actor from Guadalajara. No Todo lo Puedes Dar mixes pop with electronic sounds and personal lyrics. It shows her moving toward bright, modern pop after her earlier jazz-influenced albums."
   },
   {
+    "id": "mana-sirenas-ante-el-mar",
+    "title": "Sirenas Ante el Mar",
+    "artist": "Maná",
+    "releaseDate": "2014",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Maná are a Mexican rock band from Guadalajara. Sirenas Ante el Mar is one of their later studio albums, with the band's familiar blend of rock, pop and Latin rhythms. Its songs continue their long tradition of combining romance with social themes."
+  },
+  {
+    "id": "shakira-shakira",
+    "title": "Shakira",
+    "artist": "Shakira",
+    "releaseDate": "2014",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Shakira is a Colombian singer and songwriter from Barranquilla, one of the best-selling Latin artists in history. Her album Shakira, released in 2014, mixes pop, rock and Latin rhythms. It features the duet Can't Remember to Forget You with Rihanna, a major hit in several countries."
+  },
+  {
     "id": "marc-anthony-3-0",
     "title": "3.0",
     "artist": "Marc Anthony",
@@ -61147,6 +61167,26 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Vetusta Morla are a Spanish indie rock band from Tres Cantos, near Madrid, named after a turtle in the novel The NeverEnding Story. Mapas, their second album, has big, emotional songs with layered guitars and percussion. It reached number one in Spain and includes \"Los Días Raros\"."
+  },
+  {
+    "id": "mana-drama-y-luz",
+    "title": "Drama y Luz",
+    "artist": "Maná",
+    "releaseDate": "2011",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Maná are a Mexican rock band from Guadalajara, one of the most successful Spanish-language bands of all time. Drama y Luz mixes rock with ballads and Latin rhythms, and its songs deal with love, justice and the environment. It was a major success across Latin America and Spain."
+  },
+  {
+    "id": "calle-13-multi-viral",
+    "title": "Multi Viral",
+    "artist": "Calle 13",
+    "releaseDate": "2011",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Calle 13 are a Puerto Rican urban music duo from San Juan, made up of the rapper Residente and the producer Visitante. Multi Viral mixes reggaeton with hip-hop and other Latin styles, with political and social lyrics. It continued the group's habit of mixing protest songs with dance rhythms."
   },
   {
     "id": "calle-13-entren-los-que-quieran",
@@ -61347,6 +61387,16 @@ window.DJ_ALBUMS = [
     "popularity": "underground",
     "addedOn": "2026-12-04",
     "history": "Systema Solar are a Colombian band from the Caribbean coast who mix local styles like cumbia and champeta with hip-hop and electronic music. Their debut album is loud, colorful and full of dance energy, inspired by the sound-system parties of Barranquilla and Cartagena."
+  },
+  {
+    "id": "don-omar-the-last-don",
+    "title": "The Last Don",
+    "artist": "Don Omar",
+    "releaseDate": "2009",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Don Omar is a Puerto Rican reggaeton singer from San Juan, known as El Rey. The Last Don mixes reggaeton with dance and pop influences. It was one of the most successful reggaeton albums of its time and helped spread the genre across Europe and Latin America."
   },
   {
     "id": "ximena-sarinana-mediocre",
@@ -62069,6 +62119,16 @@ window.DJ_ALBUMS = [
     "history": "Paulina Rubio is a Mexican singer and actor from Mexico City, known as the Golden Girl of Latin pop. Border Girl was her first album mostly in English, aimed at the American market. It includes \"Don't Say Goodbye\" and mixes pop with Latin rhythms."
   },
   {
+    "id": "thalia-arrasando",
+    "title": "Arrasando",
+    "artist": "Thalía",
+    "releaseDate": "2002",
+    "genre": "Latin",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Thalía is a Mexican singer and actress from Mexico City. Arrasando was an upbeat album of pop and Latin dance songs, with a more confident, energetic sound. It helped make her one of the biggest Latin pop stars of the early 2000s."
+  },
+  {
     "id": "celia-cruz-la-negra-tiene-tumbao",
     "title": "La Negra Tiene Tumbao",
     "artist": "Celia Cruz",
@@ -62257,6 +62317,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Alejandro Sanz is a Spanish singer and songwriter from Madrid. El Alma al Aire followed his huge album Más and mixes Latin pop ballads with flamenco touches. It includes \"Cuando Nadie Me Ve\" and the title track, and it won major awards at the first Latin Grammy ceremonies."
+  },
+  {
+    "id": "luis-miguel-amarte-es-un-placer",
+    "title": "Amarte Es un Placer",
+    "artist": "Luis Miguel",
+    "releaseDate": "2000",
+    "genre": "Latin",
+    "popularity": "mega",
+    "addedOn": "2026-12-08",
+    "history": "Luis Miguel is a Mexican singer born in Puerto Rico, known for his romantic ballads and boleros. Amarte Es un Placer, released in 2000, is one of the best-selling Spanish-language albums of all time. It includes its title song, a sweeping romantic ballad that became a huge hit across Latin America."
   },
   {
     "id": "gustavo-cerati-bocanada",
@@ -63117,6 +63187,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Gloria Trevi is a Mexican singer and songwriter from Monterrey, famous in the early 1990s for her wild hair, rebellious attitude and bold lyrics. Más Turbada Que Nunca mixes pop and rock with humor and defiance. She was one of the most popular and controversial Mexican stars of her time."
+  },
+  {
+    "id": "cachao-cachao-como-su-ritmo-no-hay-dos",
+    "title": "Cachao...Como Su Ritmo No Hay Dos",
+    "artist": "Cachao",
+    "releaseDate": "1994",
+    "genre": "Latin",
+    "popularity": "cult",
+    "addedOn": "2026-12-08",
+    "history": "Cachao, born Israel López, was a Cuban double bassist and composer from Havana who was a pioneer of mambo. This album came late in his long career, when he returned to wide attention in the 1990s. It shows his elegant bass playing and the rhythmic style that influenced salsa for decades."
   },
   {
     "id": "gloria-estefan-mi-tierra",
