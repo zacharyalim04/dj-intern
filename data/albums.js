@@ -8449,6 +8449,16 @@ window.DJ_ALBUMS = [
     "history": "ABBA are a Swedish pop group who became one of the best-selling acts in history in the 1970s. Voyage was their first album in forty years. It includes \"I Still Have Faith in You\" and \"Don't Shut Me Down\", and its release came with a concert show in London using digital avatars of the band."
   },
   {
+    "id": "tones-and-i-welcome-to-the-madhouse",
+    "title": "Welcome to the Madhouse",
+    "artist": "Tones and I",
+    "releaseDate": "2021",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-08",
+    "history": "Tones and I is an Australian singer and songwriter who started as a street busker in Byron Bay. Welcome to the Madhouse, her debut album, followed her worldwide hit \"Dance Monkey\". It mixes pop with electronic beats and personal lyrics about fame and anxiety."
+  },
+  {
     "id": "bree-runway-2000and4eva",
     "title": "2000AND4EVA",
     "artist": "Bree Runway",
@@ -9037,6 +9047,26 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Anne-Marie is an English singer and songwriter from Essex who was a karate champion as a child. Speak Your Mind, her debut album, has catchy, honest pop songs. It includes \"Ciao Adios\", \"2002\" and \"Friends\" with Marshmello, all big hits."
+  },
+  {
+    "id": "amy-shark-love-monster",
+    "title": "Love Monster",
+    "artist": "Amy Shark",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "rising",
+    "addedOn": "2026-12-08",
+    "history": "Amy Shark is an Australian singer and songwriter from the Gold Coast. Love Monster, her debut album, mixes pop with indie rock and honest lyrics about relationships and self-doubt. It reached number one in Australia and includes \"I Said Hi\" and \"All Loved Up\"."
+  },
+  {
+    "id": "5-seconds-of-summer-youngblood",
+    "title": "Youngblood",
+    "artist": "5 Seconds of Summer",
+    "releaseDate": "2018",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "5 Seconds of Summer are an Australian pop-rock band from Sydney who first became famous by posting cover songs on YouTube. Youngblood, their third album, has a darker, more electronic sound. Its title track became their biggest hit, and the album reached number one in America and Australia."
   },
   {
     "id": "charli-xcx-pop-2",
@@ -10089,6 +10119,16 @@ window.DJ_ALBUMS = [
     "history": "Ellie Goulding is an English singer and songwriter from Herefordshire. Lights, her debut album, mixes folk-style singing with electronic pop. It includes \"Starry Eyed\" and the title track \"Lights\", which became a big hit in America, and it reached number one in the United Kingdom."
   },
   {
+    "id": "angus-and-julia-stone-down-the-way",
+    "title": "Down the Way",
+    "artist": "Angus & Julia Stone",
+    "releaseDate": "2010",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-08",
+    "history": "Angus & Julia Stone are an Australian folk-pop duo, a brother and sister from Sydney. Down the Way, their second album, has soft, dreamy acoustic songs with their gentle voices. It includes \"Big Jet Plane\" and reached number one in Australia, winning several ARIA Awards."
+  },
+  {
     "id": "rihanna-rated-r",
     "title": "Rated R",
     "artist": "Rihanna",
@@ -10347,6 +10387,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Jonas Brothers are an American pop-rock band of three brothers from New Jersey: Kevin, Joe and Nick. A Little Bit Longer reached number one in America. Its title song, written by Nick, is about living with type 1 diabetes. It also includes \"Burnin' Up\" and \"Lovebug\"."
+  },
+  {
+    "id": "sia-some-people-have-real-problems",
+    "title": "Some People Have Real Problems",
+    "artist": "Sia",
+    "releaseDate": "2008",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-08",
+    "history": "Sia is an Australian singer and songwriter from Adelaide, later famous for hiding her face with large wigs. Some People Have Real Problems mixes soulful pop with quirky, emotional songs. It includes \"The Girl You Lost to Cocaine\" and was her first album to chart in America."
   },
   {
     "id": "onerepublic-dreaming-out-loud",
@@ -10649,6 +10699,16 @@ window.DJ_ALBUMS = [
     "history": "Rachel Stevens is an English singer from London, first famous as a member of the group S Club 7. Come and Get It, her second solo album, has slick, inventive dance-pop. It includes \"Some Girls\" and \"I Said Never Again (But Here We Are)\", and it is admired by pop fans."
   },
   {
+    "id": "natalie-imbruglia-counting-down-the-days",
+    "title": "Counting Down the Days",
+    "artist": "Natalie Imbruglia",
+    "releaseDate": "2005",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-08",
+    "history": "Natalie Imbruglia is an Australian singer and actor from Sydney. Counting Down the Days, her third album, has gentle pop-rock songs about love and longing. It includes \"Shiver\" and reached number one in the United Kingdom, her first chart-topping album there."
+  },
+  {
     "id": "kelly-clarkson-breakaway",
     "title": "Breakaway",
     "artist": "Kelly Clarkson",
@@ -10777,6 +10837,16 @@ window.DJ_ALBUMS = [
     "popularity": "cult",
     "addedOn": "2026-12-04",
     "history": "Emma Bunton is an English singer, known as Baby Spice in the Spice Girls. Free Me, her second solo album, has a warm, 1960s-inspired sound with Latin and bossa nova touches. It includes \"Maybe\" and the title track \"Free Me\"."
+  },
+  {
+    "id": "missy-higgins-the-sound-of-white",
+    "title": "The Sound of White",
+    "artist": "Missy Higgins",
+    "releaseDate": "2004",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Missy Higgins is an Australian singer and songwriter from Melbourne. The Sound of White, her debut album, has honest, piano-led pop songs. It includes \"Scar\" and \"The Special Two\" and reached number one in Australia, becoming one of the best-selling Australian albums of its time."
   },
   {
     "id": "mandy-moore-coverage",
@@ -11277,6 +11347,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Geri Halliwell is an English singer, known as Ginger Spice in the Spice Girls. Schizophonic was her first solo album after leaving the group in 1998. It includes \"Mi Chico Latino\", \"Lift Me Up\" and \"Bag It Up\", all number-one hits in the United Kingdom."
+  },
+  {
+    "id": "savage-garden-affirmation",
+    "title": "Affirmation",
+    "artist": "Savage Garden",
+    "releaseDate": "1999",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-08",
+    "history": "Savage Garden were an Australian pop duo from Brisbane, Darren Hayes and Daniel Jones. Affirmation, their second and final album, has polished, emotional pop songs. It includes \"I Knew I Loved You\", which reached number one in America, and the title track."
   },
   {
     "id": "cher-believe",
@@ -11979,6 +12059,16 @@ window.DJ_ALBUMS = [
     "history": "Whitney Houston was an American singer from Newark, New Jersey, famous for her powerful voice. I'm Your Baby Tonight moved her toward R&B and new jack swing, with producers L.A. Reid and Babyface. Its title song and \"All the Man That I Need\" both reached number one in America."
   },
   {
+    "id": "kylie-minogue-rhythm-of-love",
+    "title": "Rhythm of Love",
+    "artist": "Kylie Minogue",
+    "releaseDate": "1990",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Kylie Minogue is an Australian pop singer from Melbourne who first became famous on the soap opera Neighbours. Rhythm of Love, her third album, gave her a more grown-up, sophisticated dance-pop image. It includes \"Better the Devil You Know\" and \"Step Back in Time\"."
+  },
+  {
     "id": "the-blue-nile-hats",
     "title": "Hats",
     "artist": "The Blue Nile",
@@ -12597,6 +12687,16 @@ window.DJ_ALBUMS = [
     "popularity": "mega",
     "addedOn": "2026-12-04",
     "history": "Lionel Richie is an American singer and songwriter from Tuskegee, Alabama, formerly of the Commodores. Dancing on the Ceiling followed his huge album Can't Slow Down. Its title song had a famous video where the dancers seem to dance on the ceiling, and it also includes \"Say You, Say Me\"."
+  },
+  {
+    "id": "john-farnham-whispering-jack",
+    "title": "Whispering Jack",
+    "artist": "John Farnham",
+    "releaseDate": "1986",
+    "genre": "Pop",
+    "popularity": "mega",
+    "addedOn": "2026-12-08",
+    "history": "John Farnham is an English-born Australian singer, a former teen idol and singer of Little River Band. Whispering Jack was his huge comeback and became one of the best-selling albums in Australian history. It includes \"You're the Voice\", a powerful anthem with bagpipes."
   },
   {
     "id": "kate-bush-hounds-of-love",
@@ -13569,6 +13669,16 @@ window.DJ_ALBUMS = [
     "history": "Barbra Streisand is an American singer and actress from Brooklyn, New York. Guilty was written and produced by Barry Gibb of the Bee Gees and became her best-selling studio album. It includes \"Woman in Love\", a number-one hit in America and the UK, and the title duet with Gibb, which won a Grammy."
   },
   {
+    "id": "kenny-rogers-gideon",
+    "title": "Gideon",
+    "artist": "Kenny Rogers",
+    "releaseDate": "1980",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-08",
+    "history": "Kenny Rogers was an American country and pop singer from Houston, Texas. Gideon is a concept album about a Texas cowboy looking back on his life, written with Kim Carnes and Dave Ellingson. It includes \"Don't Fall in Love with a Dreamer\", a duet with Carnes."
+  },
+  {
     "id": "michael-jackson-off-the-wall",
     "title": "Off the Wall",
     "artist": "Michael Jackson",
@@ -13717,6 +13827,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "Little River Band are an Australian soft rock band from Melbourne known for smooth vocal harmonies. Sleeper Catcher was a big success in America. It includes \"Reminiscing\", a nostalgic song about an old romance, and \"Lady\"."
+  },
+  {
+    "id": "olivia-newton-john-totally-hot",
+    "title": "Totally Hot",
+    "artist": "Olivia Newton-John",
+    "releaseDate": "1978",
+    "genre": "Pop",
+    "popularity": "hit",
+    "addedOn": "2026-12-08",
+    "history": "Olivia Newton-John was an English-born Australian singer and actor, famous for the film Grease. Totally Hot gave her a tougher, rockier image after the film's success. It includes \"A Little More Love\" and the title track, and it was a big hit in America."
   },
   {
     "id": "billy-joel-the-stranger",
@@ -14507,6 +14627,16 @@ window.DJ_ALBUMS = [
     "popularity": "hit",
     "addedOn": "2026-12-04",
     "history": "The Monkees were an American pop band formed for a TV show about a band. Headquarters was the first album where the members played most of the instruments themselves. It reached number one in America and includes \"Randy Scouse Git\" and \"Shades of Gray\"."
+  },
+  {
+    "id": "the-seekers-georgy-girl",
+    "title": "Georgy Girl",
+    "artist": "The Seekers",
+    "releaseDate": "1967",
+    "genre": "Pop",
+    "popularity": "cult",
+    "addedOn": "2026-12-08",
+    "history": "The Seekers were an Australian folk-pop group from Melbourne with singer Judith Durham. The album includes \"Georgy Girl\", the theme song from a British film, which became a big hit in America and Britain. Their clean harmonies made them one of the first Australian groups to succeed internationally."
   },
   {
     "id": "the-beach-boys-pet-sounds",
