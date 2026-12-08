@@ -1,6 +1,6 @@
-# 44 albums added in the Haiku 5.5 run: check after 7pm
+# 38 albums added in the Haiku 5.5 run: check after 7pm
 
-Every album below was added from memory, not checked against a source. Histories and years may contain mistakes.
+Every album below was added from memory, not checked against a source. Years, popularity levels and histories may contain mistakes.
 
 ## r39-pop (Pop)
 
@@ -48,10 +48,4 @@ Every album below was added from memory, not checked against a source. Histories
 - [ ] PSY - Psy 6 (Six Rules), Part 1 (2015, hit)
 - [ ] Hikaru Utada - First Love (1999, mega)
 - [ ] Namie Amuro - Finally (2018, hit)
-- [ ] Yoasobi - The Book (2021, hit)
-- [ ] Perfume - Game (2008, hit)
-- [ ] Kyary Pamyu Pamyu - Pamyu Pamyu Revolution (2012, hit)
-- [ ] Fujii Kaze - Help Ever Hurt Never (2022, hit)
-- [ ] Yellow Magic Orchestra - BGM (1981, cult)
-- [ ] Tatsuro Yamashita - For You (1982, cult)
 
