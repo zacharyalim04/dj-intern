@@ -1,4 +1,4 @@
-# 38 albums added in the Haiku 5.5 run: check after 7pm
+# 46 albums added in the Haiku 5.5 run: check after 7pm
 
 Every album below was added from memory, not checked against a source. Years, popularity levels and histories may contain mistakes.
 
@@ -48,4 +48,15 @@ Every album below was added from memory, not checked against a source. Years, po
 - [ ] PSY - Psy 6 (Six Rules), Part 1 (2015, hit)
 - [ ] Hikaru Utada - First Love (1999, mega)
 - [ ] Namie Amuro - Finally (2018, hit)
+
+## r41-latin (Latin)
+
+- [ ] Maná - Drama y Luz (2011, hit)
+- [ ] Maná - Sirenas Ante el Mar (2014, hit)
+- [ ] Shakira - Shakira (2014, hit)
+- [ ] Cachao - Cachao...Como Su Ritmo No Hay Dos (1994, cult)
+- [ ] Calle 13 - Multi Viral (2011, hit)
+- [ ] Don Omar - The Last Don (2009, hit)
+- [ ] Thalía - Arrasando (2002, hit)
+- [ ] Luis Miguel - Amarte Es un Placer (2000, mega)
 
